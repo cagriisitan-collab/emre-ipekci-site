@@ -2,7 +2,7 @@ import { aracAlt, KONT } from './_araclar.mjs';
 const sec = (v, a, ek = '') => `<label class="sec"><input type="radio" name="birim" value="${v}"${v === 'y40' ? ' checked' : ''}><span>${a}${ek ? `<small>${ek}</small>` : ''}</span></label>`;
 const al = (ad, n, v, o = '') => `<label class="yk-al">${ad}<input type="number" inputmode="decimal" name="${n}" value="${v}" min="0" step="any"${o}></label>`;
 export default {
-  dosya: 'konteyner-yukleme.html', ust: 'araclar.html', baslik: 'Konteyner yükleme', js: ['konteyner-yukleme'],
+  dosya: 'konteyner-yukleme.html', ust: 'araclar.html', baslik: 'Konteyner yükleme', sinif: 'genis', js: ['konteyner-yukleme'],
   aciklama: 'Kolinizin ya da paletinizin ölçüsünü yazın; 20’lik, 40’lık, yüksek konteynere ve tır dorsesine kaç tane sığdığını üç boyutlu görün.',
   govde: `<section class="yk">
 <div class="yk-sahne"><canvas id="yk-tuval" tabindex="0" role="img" aria-label="Yüklenen konteynerin üç boyutlu görünümü. Ok tuşlarıyla çevrilebilir."></canvas><p class="yk-ipucu">Çevirmek için sürükleyin</p><p class="yk-rozet" data-rozet aria-hidden="true"></p><button type="button" class="dugme petrol yk-yeniden" data-yeniden>Baştan yükle</button></div>

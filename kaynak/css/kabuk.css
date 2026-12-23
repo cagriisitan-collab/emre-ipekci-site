@@ -1,5 +1,6 @@
 /* üst bant */
-.ust { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: clamp(.8rem, 2.4vw, 2rem); height: var(--ust-boy); padding-inline: var(--kenar); background: var(--ust-zemin, #fff); color: var(--ust-renk, var(--murekkep)); transition: background-color .3s, color .3s; view-transition-name: ust; }
+.ust { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: clamp(.8rem, 2.4vw, 2rem); height: var(--ust-boy); padding-inline: max(var(--kenar), calc((100% - 78rem) / 2)); background: var(--ust-zemin, #fff); color: var(--ust-renk, var(--murekkep)); transition: background-color .3s, color .3s; view-transition-name: ust; }
+.genis .ust { padding-inline: var(--kenar); }
 .marka { font: 840 1.25rem/1 var(--bas); font-stretch: 128%; text-decoration: none; white-space: nowrap; margin-right: auto; padding-block: .6rem; }
 .menu { display: flex; gap: clamp(.8rem, 1.9vw, 1.7rem); }
 .menu a { font-weight: 650; text-decoration: none; padding-block: .6rem; box-shadow: inset 0 0 0 currentColor; }
@@ -21,6 +22,7 @@
 .kutu h1 { font-size: 10.6cqi; font-weight: 850; font-stretch: 120%; line-height: 1; letter-spacing: 0; white-space: nowrap; padding-top: .22em; }
 .kutu-no { position: absolute; right: 2.6%; top: 9%; font: 1.9cqi/1.35 Konteyner, var(--bas); text-align: right; }
 .k22 { display: none; }
+.giris-metni { display: grid; gap: .9rem; }
 .giris-metni > * { max-width: 62ch; }
 .giris-metni { padding-block: clamp(1.6rem, 4vw, 2.8rem) clamp(1rem, 2vw, 1.6rem); font-size: clamp(1.12rem, 1.6vw, 1.3rem); line-height: 1.5; }
 @media (max-width: 44rem) {

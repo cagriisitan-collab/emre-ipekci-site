@@ -45,13 +45,16 @@ const kod = location.hash.slice(1).split('-');
 if (kod.length === 10 && BIRIM[kod[0]]) { E.birim.value = kod[0]; E.hazir.value = kod[9] in HAZIR ? kod[9] : 'ozel'; [E.boy.value, E.en.value, E.yuk.value] = kod.slice(1, 4).map((x) => +x / 10); E.kg.value = +kod[4]; E.pay.value = +kod[5] / 10; E.adet.value = +kod[6] || ''; E.yatir.checked = kod[7] === '1'; E.ustuste.checked = kod[8] === '1'; }
 $('[data-kopyala]').addEventListener('click', async (e) => { const b = e.currentTarget, m = b.textContent; history.replaceState(null, '', `#${son}`); try { await navigator.clipboard.writeText(location.href); b.textContent = 'Kopyalandı'; } catch { b.textContent = 'Adres çubuğundan kopyalayın'; } setTimeout(() => (b.textContent = m), 2200); });
 hesapla(); ilk = false;
+// telefonda sayı ekrandan çıkınca sahnenin köşesinde görünür
+new IntersectionObserver(([e]) => $('[data-rozet]').classList.toggle('gorunur', !e.isIntersecting), { rootMargin: `-${Math.round(innerHeight * 0.44 + 64)}px 0px 0px` }).observe(sayiE);
 
-/* üç boyutlu görünüm */
+/* üç boyutlu görünüm; açılamazsa düz çizim */
+const dinle = () => { const kap = tuval.parentElement, olc = () => G.boyut(kap.clientWidth, kap.clientHeight, devicePixelRatio); olc(); new ResizeObserver(olc).observe(kap); son = ''; const h = location.hash; hesapla(); if (!h) history.replaceState(null, '', location.pathname + location.search); };
 (async () => {
   try {
+    const dene = document.createElement('canvas').getContext('webgl2'); if (!dene) throw 0; dene.getExtension('WEBGL_lose_context')?.loseContext();
     const { yukleme } = await import('./sahne/yukleme.js'); G = yukleme(tuval);
-    const kap = tuval.parentElement, olc = () => G.boyut(kap.clientWidth, kap.clientHeight, devicePixelRatio);
-    olc(); new ResizeObserver(olc).observe(kap); son = ''; const h = location.hash; hesapla(); if (!h) history.replaceState(null, '', location.pathname + location.search); tuval.classList.add('hazir');
+    dinle();
     let tut = null;
     tuval.addEventListener('pointerdown', (e) => { tut = [e.clientX, e.clientY]; tuval.setPointerCapture(e.pointerId); });
     tuval.addEventListener('pointermove', (e) => { if (!tut) return; G.cevir((e.clientX - tut[0]) * 0.007, (e.clientY - tut[1]) * 0.005); tut = [e.clientX, e.clientY]; });
@@ -59,5 +62,8 @@ hesapla(); ilk = false;
     tuval.addEventListener('keydown', (e) => { const y = { ArrowLeft: [-0.12, 0], ArrowRight: [0.12, 0], ArrowUp: [0, 0.1], ArrowDown: [0, -0.1] }[e.key]; if (y) { e.preventDefault(); G.cevir(...y); } });
     $('[data-yeniden]').addEventListener('click', () => G.yenidenOynat());
     window.__yuk = G;
-  } catch (e) { tuval.hidden = true; $('.yk-ipucu').textContent = 'Tarayıcınız üç boyutlu görünümü açamadı. Hesap çalışmaya devam ediyor.'; $('[data-yeniden]').hidden = true; }
+  } catch {
+    const { yukleme2b } = await import('./parca/yukleme2b.js'); G = yukleme2b(tuval); dinle();
+    $('.yk-ipucu').textContent = 'Tarayıcınız üç boyutlu görünümü desteklemiyor, düz çizim gösteriliyor'; $('[data-yeniden]').hidden = true; tuval.removeAttribute('tabindex'); tuval.style.cursor = 'default';
+  }
 })();

@@ -1,6 +1,6 @@
 /* ---------- yolculuk ---------- */
 .ana { background: #0d3b45; }
-.ana .ust { position: fixed; inset: 0 0 auto; background: transparent; --ust-renk: #fff; }
+.ana .ust { position: fixed; inset: 0 0 auto; padding-inline: var(--kenar); background: transparent; --ust-renk: #fff; }
 .ana .ust[data-ton=koyu] { --ust-renk: var(--murekkep); }
 .ana .ust[data-ton=dolu] { background: #fff; --ust-renk: var(--murekkep); }
 

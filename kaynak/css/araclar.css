@@ -40,7 +40,7 @@ caption { text-align: left; font-weight: 700; padding-bottom: .6rem; }
 .yk-sahne { grid-area: sahne; position: relative; min-height: 0; overflow: hidden; }
 .yk-sahne canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
 .yk-sahne canvas:active { cursor: grabbing; }
-.yk-ipucu { position: absolute; right: var(--kenar); top: 1rem; font-size: .95rem; color: var(--ikinci); pointer-events: none; }
+.yk-ipucu { position: absolute; left: var(--kenar); right: var(--kenar); text-align: right; top: 1rem; font-size: .95rem; color: var(--ikinci); pointer-events: none; }
 .yk-rozet { display: none; position: absolute; left: var(--kenar); bottom: .9rem; font: 800 1.15rem/1 var(--bas); pointer-events: none; }
 .yk-rozet b { font-size: 2rem; }
 .yk-yeniden { position: absolute; right: var(--kenar); bottom: 1.1rem; }
@@ -71,7 +71,8 @@ caption { text-align: left; font-weight: 700; padding-bottom: .6rem; }
   .yk-sayi b { font-size: 4.2rem; }
   .yk-mesaj { max-width: none; min-height: 3.1em; }
   .yk-ipucu { top: .6rem; }
-  .yk-rozet { display: block; }
+  .yk-rozet { display: block; opacity: 0; transition: opacity .2s; }
+  .yk-rozet.gorunur { opacity: 1; }
   .yk-yeniden { bottom: .7rem; min-height: 2.75rem; padding-inline: 1rem; }
   .yk-form { grid-template-columns: 1fr; }
   .yk-kutu { grid-template-columns: 1fr 1fr; order: 0; }

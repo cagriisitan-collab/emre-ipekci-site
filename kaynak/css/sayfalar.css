@@ -28,7 +28,7 @@
 }
 
 /* ---------- sözlük ---------- */
-.taslak { margin-top: .7rem; font-size: 1.02rem; color: var(--ikinci); }
+.taslak { font-size: 1.02rem; color: var(--ikinci); }
 .sz { display: grid; grid-template-columns: 15rem 1fr; gap: 2rem clamp(2rem, 5vw, 5rem); padding-block: 1rem clamp(3rem, 7vw, 5rem); align-items: start; }
 .sz-yan { position: sticky; top: calc(var(--ust-boy) + 1rem); display: grid; gap: .5rem; }
 .sz-harf { display: grid; grid-template-columns: repeat(5, 1fr); gap: .3rem; margin-top: .6rem; }
