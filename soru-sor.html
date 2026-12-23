@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Soru sor | Emre İpekçi</title>
+<meta name="description" content="Lojistik hakkında soru sorun ya da kulübünüzü kaydedin.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+body{margin:0;background:#fff}
+*{box-sizing:border-box}
+a{color:#0b3f47}a:hover{color:#c23a22}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+input,textarea{font:inherit;color:#10242b;background:#fff;border:2px solid #10242b;border-radius:0;padding:11px 14px;width:100%;min-width:0}
+button{font:inherit;cursor:pointer}
+[role=group] button{background:#fff;color:#10242b}[role=group] button[aria-pressed=true]{background:#10242b;color:#fff}
+#kulup-alani{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:20px}#kulup-alani[hidden]{display:none}
+#oneriler li{border-top:1px solid #c9d3d3}#oneriler a{display:block;padding:14px 0;font-size:18px;font-weight:600;line-height:1.3;color:#10242b;text-decoration:none}#oneriler a:hover{color:#c23a22}
+</style>
+</head>
+<body>
+<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #10242b; background: #ffffff; overflow: hidden">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; max-width: 1240px; margin: 0 auto; padding: 16px 20px">
+<a href="index.html" style="font-size: 24px; font-weight: 800; font-stretch: 112%; text-decoration: none; color: #10242b">Emre İpekçi</a>
+<nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 16px; font-weight: 500">
+<a href="yazilar.html" style="text-decoration: none; padding: 10px 0">Yazılar</a>
+<a href="https://www.emreipekci.com/lojistik-terimleri-sozlugum/" style="text-decoration: none; padding: 10px 0">Terimler sözlüğü</a>
+<a href="https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ" style="text-decoration: none; padding: 10px 0">Ders notları</a>
+<a href="hakkimda.html" style="text-decoration: none; padding: 10px 0">Hakkımda</a>
+<a href="soru-sor.html" style="text-decoration: none; padding: 10px 20px; background: #c23a22; color: #ffffff; font-weight: 600">Soru sor</a>
+</nav>
+</header>
+
+<section style="background-color: #c23a22; background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 6px, rgba(255,255,255,.05) 6px 12px, transparent 12px 30px); color: #ffffff; border-bottom: 8px solid #10242b">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 20px 60px">
+<h1 style="margin: 0; max-width: 860px; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.04; font-weight: 800; font-stretch: 108%; text-wrap: balance">Aklınıza takılanı sorun</h1>
+<p style="margin: 18px 0 0; max-width: 620px; font-size: 19px">Sorunuzu yazarken daha önce yanıtlanmış benzer yazılar yanda belirir; belki cevabınız hazırdır.</p>
+</div>
+</section>
+<section style="max-width: 1240px; margin: 0 auto; padding: 56px 20px 80px">
+<div role="group" aria-label="Form türü" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px">
+<button type="button" id="sec-soru" aria-pressed="true" style="min-height: 48px; padding: 10px 22px; border: 2px solid #10242b; font-weight: 700">Soru sor</button>
+<button type="button" id="sec-kulup" aria-pressed="false" style="min-height: 48px; padding: 10px 22px; border: 2px solid #10242b; font-weight: 700">Lojistik kulübünü kaydet</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 72px">
+<form id="form" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 220px; min-width: 0"><label for="ad" style="display: block; margin-bottom: 6px; font-weight: 700">Adınız</label><input id="ad" autocomplete="name" required></div>
+<div style="flex: 1 1 220px; min-width: 0"><label for="mail" style="display: block; margin-bottom: 6px; font-weight: 700">E-posta adresiniz</label><input id="mail" type="email" autocomplete="email" required></div>
+</div>
+<fieldset id="kulup-alani" hidden disabled>
+<div style="flex: 1 1 220px; min-width: 0"><label for="uni" style="display: block; margin-bottom: 6px; font-weight: 700">Üniversite</label><input id="uni" required></div>
+<div style="flex: 1 1 220px; min-width: 0"><label for="kulup" style="display: block; margin-bottom: 6px; font-weight: 700">Kulübün adı</label><input id="kulup" required></div>
+</fieldset>
+<div><label id="soru-etiket" for="soru" style="display: block; margin-bottom: 6px; font-weight: 700">Sorunuz</label><textarea id="soru" rows="7" required placeholder="Örneğin: Staj için hangi firmalara başvurmalıyım?" style="display: block; resize: vertical"></textarea></div>
+<div><button id="gonder" type="submit" style="padding: 14px 28px; border: 0; background: #c23a22; color: #ffffff; font-weight: 700">Soruyu gönder</button></div>
+<p id="durum" role="status" style="margin: 0; font-weight: 600"></p>
+</form>
+<aside style="flex: 1 1 360px; min-width: 0">
+<h2 id="oneri-baslik" style="margin: 0 0 14px; font-size: 26px; line-height: 1.15; font-weight: 800">Buradan başlayabilirsiniz</h2>
+<ul id="oneriler" aria-live="polite" style="margin: 0; padding: 0; list-style: none">
+
+</ul>
+<p style="margin: 0; padding-top: 18px; border-top: 1px solid #c9d3d3; font-size: 16px; color: #46595f">Yoğun dönemlerde yanıt gecikebilir. Facebook sayfasından da yazabilirsiniz: <a href="https://www.facebook.com/lojistik.emreipekci">lojistik.emreipekci</a></p>
+</aside>
+</div>
+</section>
+
+<footer style="background: #10242b; color: #dcebec">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 48px; max-width: 1240px; margin: 0 auto; padding: 52px 20px">
+<div style="flex: 1 1 320px; min-width: 0"><strong style="font-size: 22px; font-weight: 800; font-stretch: 112%; color: #ffffff">Emre İpekçi</strong><p style="margin: 8px 0 0; max-width: 380px; font-size: 16px">Lojistik ve tedarik zinciri üzerine yazılar, 2010’dan beri.</p><p style="margin: 14px 0 0; font-size: 15px">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="https://www.emreipekci.com/" style="color: #ffffff">www.emreipekci.com</a></p></div>
+<nav aria-label="Alt menü" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 16px">
+<a href="yazilar.html" style="color: #ffffff; padding: 10px 0">Yazılar</a>
+<a href="hakkimda.html" style="color: #ffffff; padding: 10px 0">Hakkımda</a>
+<a href="soru-sor.html" style="color: #ffffff; padding: 10px 0">İletişim</a>
+<a href="https://www.facebook.com/lojistik.emreipekci" style="color: #ffffff; padding: 10px 0">Facebook</a>
+<a href="https://www.x.com/emreipekci" style="color: #ffffff; padding: 10px 0">X</a>
+<a href="https://www.linkedin.com/in/emreipekci/" style="color: #ffffff; padding: 10px 0">LinkedIn</a>
+</nav>
+</div>
+</footer>
+</div>
+<script src="js/yazilar-veri.js"></script>
+<script src="js/soru-sor.js"></script>
+</body>
+</html>

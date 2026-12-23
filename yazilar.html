@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Yazılar | Emre İpekçi</title>
+<meta name="description" content="Lojistik ve tedarik zinciri üzerine 108 yazılık arşiv.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+body{margin:0;background:#fff}
+*{box-sizing:border-box}
+a{color:#0b3f47}a:hover{color:#c23a22}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+input,textarea{font:inherit;color:#10242b;background:#fff;border:2px solid #10242b;border-radius:0;padding:11px 14px;width:100%;min-width:0}
+button{font:inherit;cursor:pointer}
+#konular button{min-height:44px;padding:8px 16px;border:2px solid #10242b;font-size:16px;font-weight:600;background:#fff;color:#10242b}
+#konular button[aria-pressed=true]{background:#10242b;color:#fff}
+.yil{display:flex;flex-wrap:wrap;gap:8px 40px;margin-top:28px;padding-top:18px;border-top:3px solid #10242b}
+.yil h2{flex:0 0 150px;margin:0;font-size:40px;line-height:1;font-weight:800;font-stretch:112%}
+.yil ul{flex:999 1 420px;min-width:0;margin:0;padding:0;list-style:none}
+.yil li{border-bottom:1px solid #c9d3d3}
+.yil a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:13px 0;color:#10242b;text-decoration:none}
+.yil a:hover{color:#c23a22}
+.yil strong{flex:1 1 340px;min-width:0;font-size:19px;line-height:1.3;font-weight:600}
+.yil span{font-size:15px;color:#46595f}
+</style>
+</head>
+<body>
+<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #10242b; background: #ffffff; overflow: hidden">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; max-width: 1240px; margin: 0 auto; padding: 16px 20px">
+<a href="index.html" style="font-size: 24px; font-weight: 800; font-stretch: 112%; text-decoration: none; color: #10242b">Emre İpekçi</a>
+<nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 16px; font-weight: 500">
+<a href="yazilar.html" style="text-decoration: none; padding: 10px 0">Yazılar</a>
+<a href="https://www.emreipekci.com/lojistik-terimleri-sozlugum/" style="text-decoration: none; padding: 10px 0">Terimler sözlüğü</a>
+<a href="https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ" style="text-decoration: none; padding: 10px 0">Ders notları</a>
+<a href="hakkimda.html" style="text-decoration: none; padding: 10px 0">Hakkımda</a>
+<a href="soru-sor.html" style="text-decoration: none; padding: 10px 20px; background: #c23a22; color: #ffffff; font-weight: 600">Soru sor</a>
+</nav>
+</header>
+
+<section style="background-color: #0b3f47; background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 6px, rgba(255,255,255,.05) 6px 12px, transparent 12px 30px); color: #ffffff; border-bottom: 8px solid #10242b">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 20px 60px">
+<h1 style="margin: 0; max-width: 860px; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.04; font-weight: 800; font-stretch: 108%; text-wrap: balance">Yazılar</h1>
+<p style="margin: 18px 0 0; max-width: 620px; font-size: 19px">2010’dan 2019’a uzanan 108 yazı. Başlıkta arayın ya da konuya göre daraltın.</p>
+</div>
+</section>
+<section style="max-width: 1240px; margin: 0 auto; padding: 44px 20px 80px">
+<label for="ara" style="display: block; font-weight: 700; margin-bottom: 8px">Yazılarda ara</label>
+<input id="ara" type="search" placeholder="Örneğin: konteyner, staj, depo" style="max-width: 620px; font-size: 18px">
+<div id="konular" role="group" aria-label="Konu" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0">
+
+</div>
+<p id="ozet" aria-live="polite" style="margin: 28px 0 0; font-weight: 700">108 yazı</p>
+<div id="liste"></div>
+<p id="bos" hidden style="margin: 28px 0 0; font-size: 19px">Bu aramayla eşleşen yazı yok. <a href="soru-sor.html" style="font-weight: 700">Emre Hoca’ya sorun</a>.</p>
+<button id="kalan" type="button" style="margin-top: 32px; padding: 13px 24px; border: 0; background: #0b3f47; color: #ffffff; font-weight: 700">Kalan yazıları göster</button>
+</section>
+
+<footer style="background: #10242b; color: #dcebec">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 48px; max-width: 1240px; margin: 0 auto; padding: 52px 20px">
+<div style="flex: 1 1 320px; min-width: 0"><strong style="font-size: 22px; font-weight: 800; font-stretch: 112%; color: #ffffff">Emre İpekçi</strong><p style="margin: 8px 0 0; max-width: 380px; font-size: 16px">Lojistik ve tedarik zinciri üzerine yazılar, 2010’dan beri.</p><p style="margin: 14px 0 0; font-size: 15px">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="https://www.emreipekci.com/" style="color: #ffffff">www.emreipekci.com</a></p></div>
+<nav aria-label="Alt menü" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 16px">
+<a href="yazilar.html" style="color: #ffffff; padding: 10px 0">Yazılar</a>
+<a href="hakkimda.html" style="color: #ffffff; padding: 10px 0">Hakkımda</a>
+<a href="soru-sor.html" style="color: #ffffff; padding: 10px 0">İletişim</a>
+<a href="https://www.facebook.com/lojistik.emreipekci" style="color: #ffffff; padding: 10px 0">Facebook</a>
+<a href="https://www.x.com/emreipekci" style="color: #ffffff; padding: 10px 0">X</a>
+<a href="https://www.linkedin.com/in/emreipekci/" style="color: #ffffff; padding: 10px 0">LinkedIn</a>
+</nav>
+</div>
+</footer>
+</div>
+<script src="js/yazilar-veri.js"></script>
+<script src="js/yazilar.js"></script>
+</body>
+</html>
