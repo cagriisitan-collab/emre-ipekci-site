@@ -2,100 +2,76 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ücrete esas ağırlık (chargeable weight) | Emre İpekçi</title>
+<meta name="description" content="Yükünüzün ölçüsünü ve tartısını yazın; deniz, kara ve hava yolunda navlunun hangi ağırlık üzerinden hesaplanacağını görün.">
 <meta name="robots" content="noindex">
-<title>Ücrete Esas Ağırlık (Chargeable Weight) | Emre İpekçi</title>
-<meta name="description" content="Parsiyel taşımada ücrete esas ağırlık nasıl bulunur? Hesaplayıcı ile deneyin.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
-<style>
-body{margin:0;background:#fff}
-*{box-sizing:border-box}
-a{color:#0b3f47}a:hover{color:#c23a22}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
-input,textarea{font:inherit;color:#10242b;background:#fff;border:2px solid #10242b;border-radius:0;padding:11px 14px;width:100%;min-width:0}
-button{font:inherit;cursor:pointer}
-</style>
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Emre İpekçi">
+<meta property="og:title" content="Ücrete esas ağırlık (chargeable weight)">
+<meta property="og:description" content="Yükünüzün ölçüsünü ve tartısını yazın; deniz, kara ve hava yolunda navlunun hangi ağırlık üzerinden hesaplanacağını görün.">
+<meta property="og:url" content="https://cagriisitan-collab.github.io/emre-ipekci-site/ucrete-esas-agirlik.html">
+<meta property="og:image" content="https://cagriisitan-collab.github.io/emre-ipekci-site/varlik/gorsel/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="varlik/gorsel/simge.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
+<link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="varlik/css/site.css?v=a33b6ee7">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #10242b; background: #ffffff; overflow: hidden">
-
-<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; max-width: 1240px; margin: 0 auto; padding: 16px 20px">
-<a href="index.html" style="font-size: 24px; font-weight: 800; font-stretch: 112%; text-decoration: none; color: #10242b">Emre İpekçi</a>
-<nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 16px; font-weight: 500">
-<a href="yazilar.html" style="text-decoration: none; padding: 10px 0">Yazılar</a>
-<a href="https://www.emreipekci.com/lojistik-terimleri-sozlugum/" style="text-decoration: none; padding: 10px 0">Terimler sözlüğü</a>
-<a href="https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ" style="text-decoration: none; padding: 10px 0">Ders notları</a>
-<a href="hakkimda.html" style="text-decoration: none; padding: 10px 0">Hakkımda</a>
-<a href="soru-sor.html" style="text-decoration: none; padding: 10px 20px; background: #c23a22; color: #ffffff; font-weight: 600">Soru sor</a>
-</nav>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+<a class="marka" href="./">Emre İpekçi</a>
+<nav class="menu" aria-label="Ana menü"><a href="yazilar.html">Yazılar</a><a href="araclar.html" aria-current="page">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav>
+<button class="ara-dugme" type="button" data-ara aria-label="Sitede ara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.6 15.6 5 5"/></svg><kbd aria-hidden="true">/</kbd></button>
+<button class="menu-dugme" type="button" data-menu aria-expanded="false" aria-controls="cekmece">Menü</button>
 </header>
-
-<article>
-<section style="background: #f0b429">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px 64px; max-width: 1240px; margin: 0 auto; padding: 60px 20px">
-<div style="flex: 1 1 460px; min-width: 0">
-<p style="margin: 0 0 14px; font-weight: 600"><a href="yazilar.html" style="color: #10242b">Terimler sözlüğü</a></p>
-<h1 style="margin: 0; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.04; font-weight: 800; font-stretch: 108%; text-wrap: balance">Ücrete Esas Ağırlık (Chargeable Weight)</h1>
-<p style="margin: 18px 0 0">Emre İpekçi, 2 Nisan 2019</p>
-</div>
-<svg role="img" aria-label="Terazide dengede duran büyük bir pamuk balyası ile küçük bir demir blok" viewBox="0 0 520 320" style="flex: 1 1 420px; min-width: 0; width: 100%; height: auto">
-<path d="M0 296H520V320H0Z" fill="#10242b"></path><path d="M250 92H270V280H250Z" fill="#10242b"></path><path d="M190 296Q200 270 260 270Q320 270 330 296Z" fill="#10242b"></path>
-<path d="M90 84H430V98H90Z" fill="#10242b"></path><circle cx="260" cy="91" r="16" fill="#c23a22"></circle>
-<path d="M100 96L40 236M100 96L160 236M420 96L360 236M420 96L480 236" stroke="#10242b" stroke-width="3"></path>
-<path d="M24 236H176Q168 262 100 262Q32 262 24 236ZM344 236H496Q488 262 420 262Q352 262 344 236Z" fill="#0b3f47"></path>
-<path d="M38 236Q22 214 40 196Q28 166 58 158Q70 134 100 144Q132 132 144 160Q174 166 162 196Q180 216 162 236Z" fill="#ffffff"></path><path d="M60 198Q76 184 92 198M104 176Q120 162 136 178M100 220Q116 206 132 220" stroke="#b9cccd" stroke-width="4" fill="none" stroke-linecap="round"></path>
-<path d="M392 206H448V236H392Z" fill="#46595f"></path><path d="M392 206L402 196H458L448 206Z" fill="#7d9097"></path><path d="M448 206L458 196V226L448 236Z" fill="#2c3d43"></path>
-<text x="100" y="288" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#10242b">1 kg pamuk</text><text x="420" y="288" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#10242b">1 kg demir</text>
-</svg>
-</div>
+<main id="icerik">
+<div class="kutu-bas" style="--renk:var(--mavi)"><div class="kutu"><h1 data-sig>Ücrete esas ağırlık</h1><p class="kutu-no" aria-hidden="true">EMRU 260003 6<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>
+<section class="orta uc">
+<div class="uc-sol"><p class="uc-giris">Navlunu bazen tartı belirler, bazen kaplanan yer. İkisinden ağır basan, ücrete esas ağırlıktır.</p>
+<form id="uc-form" novalidate><fieldset><legend>Yük kalemleri</legend><div data-kalemler><div class="kalem" data-kalem><span class="kalem-no">1.</span><label>Boy (cm)<input type="number" inputmode="decimal" min="0" step="any" data-boy value="120"></label><label>En (cm)<input type="number" inputmode="decimal" min="0" step="any" data-en value="80"></label><label>Yükseklik (cm)<input type="number" inputmode="decimal" min="0" step="any" data-yuk value="100"></label><label>Adet<input type="number" inputmode="decimal" min="0" step="any" data-adet value="3"></label><button type="button" class="kalem-sil" data-sil aria-label="1. kalemi sil">Sil</button></div></div><button type="button" class="dugme cizgi" data-ekle>Kalem ekle</button></fieldset>
+<label class="uc-kg">Toplam tartı (kg)<input type="number" inputmode="decimal" min="0" step="any" name="kg" value="600"></label></form>
+<p class="uc-toplam">Toplam hacim <b data-m3></b>, üst üste konamazsa dorsede <b data-ldm></b> lademetre yer tutar.</p></div>
+<div class="uc-sag">
+<fieldset class="uc-yol"><legend class="gizli">Taşıma türü</legend><label class="sec"><input type="radio" name="yol" value="0"><span>Deniz yolu</span></label><label class="sec"><input type="radio" name="yol" value="1" checked><span>Kara yolu</span></label><label class="sec"><input type="radio" name="yol" value="2"><span>Hava yolu</span></label></fieldset>
+<svg class="terazi" viewBox="0 0 520 330" role="img" aria-labelledby="terazi-ad"><title id="terazi-ad">Tartı ile hacmi karşılaştıran terazi</title>
+<path d="M246 86h28l10 206h-48z" fill="#0b3f47"/><rect x="170" y="292" width="180" height="18" fill="#0b3f47"/>
+<g class="kol" data-kol><path d="M58 72 260 58l202 14v14L260 82 58 86z" fill="#10242b"/><circle cx="260" cy="72" r="15" fill="#efb32a"/></g>
+<g class="kefe" data-kefe="0"><path d="M72 80 24 190M72 80l48 110" stroke="#10242b" stroke-width="3"/><path d="M14 190h116l-18 18H32z" fill="#10242b"/><g data-agirlik><path d="M42 190v-34q0-8 8-8h44q8 0 8 8v34z" fill="#5d6f76"/><path d="M62 148v-10q0-10 10-10t10 10v10" fill="none" stroke="#5d6f76" stroke-width="7"/><text x="72" y="177" text-anchor="middle" fill="#fff" font-size="21" font-weight="750">kg</text></g></g>
+<g class="kefe" data-kefe="1"><path d="M448 80l-48 110M448 80l48 110" stroke="#10242b" stroke-width="3"/><path d="M390 190h116l-18 18h-80z" fill="#10242b"/><g data-kutu><path d="M414 128h68v62h-68z" fill="#d39c5c"/><path d="M414 128h68v62h-68zM442 128h12v20h-12z" fill="none" stroke="#7a4d1c" stroke-width="3"/><text x="448" y="177" text-anchor="middle" fill="#3b240b" font-size="21" font-weight="750">m³</text></g></g>
+<g class="terazi-yazi" text-anchor="middle" font-size="19"><text x="72" y="262">Tartı</text><text x="72" y="288" font-weight="750" data-t0></text><text x="448" y="262">Hacmin karşılığı</text><text x="448" y="288" font-weight="750" data-t1></text></g></svg>
+<p class="uc-sonuc" aria-live="polite"><span data-yol-ad>Kara yolunda</span> ücrete esas ağırlık <b data-esas></b><small data-neden></small></p>
+<ul class="ucret-sonuc" data-uc-hepsi aria-label="Üç taşıma türü birlikte"></ul></div>
 </section>
-<div style="max-width: 720px; margin: 0 auto; padding: 56px 20px 0; font-size: 19px; line-height: 1.65">
-<p style="margin: 0">Parsiyel (grupaj) taşımada aynı araca birden çok göndericinin yükü biner. Navlunu paylaştırmak için her yükün iki değeri karşılaştırılır: tartıdaki ağırlığı ve kapladığı yer. Büyük olan, ücrete esas ağırlıktır.</p>
-<h2 style="margin: 40px 0 0; font-size: 30px; line-height: 1.15; font-weight: 800">Neden iki ölçü var?</h2>
-<p style="margin: 14px 0 0">Bir kilo pamukla bir kilo demir aynı ağırlıktadır ama pamuk çok daha fazla yer kaplar. Araç ya ağırlık sınırına ya da hacim sınırına önce ulaşır; hesap bu yüzden ikisini birden gözetir.</p>
-</div>
-<section aria-labelledby="hesap" style="margin-top: 56px; background: #0b3f47; color: #ffffff">
-<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; max-width: 1240px; margin: 0 auto; padding: 60px 20px">
-<div style="flex: 1 1 380px; min-width: 0">
-<h2 id="hesap" style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 800">Kendi yükünüzü hesaplayın</h2>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 16px; margin-top: 26px">
-<div><label for="en" style="display: block; margin-bottom: 6px; font-weight: 600">En (cm)</label><input id="en" type="number" min="0" inputmode="decimal" value="80"></div>
-<div><label for="boy" style="display: block; margin-bottom: 6px; font-weight: 600">Boy (cm)</label><input id="boy" type="number" min="0" inputmode="decimal" value="120"></div>
-<div><label for="yuk" style="display: block; margin-bottom: 6px; font-weight: 600">Yükseklik (cm)</label><input id="yuk" type="number" min="0" inputmode="decimal" value="150"></div>
-</div>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; gap: 16px; margin-top: 16px">
-<div><label for="adet" style="display: block; margin-bottom: 6px; font-weight: 600">Adet</label><input id="adet" type="number" min="0" inputmode="numeric" value="2"></div>
-<div><label for="kg" style="display: block; margin-bottom: 6px; font-weight: 600">Toplam brüt ağırlık (kg)</label><input id="kg" type="number" min="0" inputmode="decimal" value="600"></div>
-</div>
-<p style="margin: 22px 0 0; font-size: 19px">Toplam hacim: <strong><span id="hacim">2,88</span> m³</strong></p>
-</div>
-<div id="modlar" aria-live="polite" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<section class="arac-alt"><div class="orta arac-alt-ic">
+<div class="arac-metin"><h2>Neden iki ölçü var?</h2><p>Bir kilo pamukla bir kilo demir aynı ağırlıktadır ama pamuk çok daha fazla yer kaplar. Araç ya ağırlık sınırına ya hacim sınırına önce ulaşır. Parsiyel taşımada aynı aracı paylaşan yükler arasında navlunu adil bölmek için her yükün iki değeri karşılaştırılır, büyük olan alınır.</p>
+<p>Bir metreküp deniz yolunda 1000 kg, kara yolunda 333 kg, hava yolunda 167 kg sayılır. Kargo firmalarının desi hesabı da aynı mantıkla çalışır.</p>
+<p>Hava yolunda bir ayrıntı daha var: yükün çevresine başka ürün konamıyorsa ölçüler, konteynerin iç ölçülerine kadar uzatılarak hesaplanabilir.</p>
+<p class="kaynak">Emre İpekçi’nin 2 Nisan 2019 tarihli yazısından özetlendi. Lademetre: taban alanı bölü 2,4 metre dorse genişliği.</p></div>
+<aside><h3>Emre Hoca’nın yazıları</h3><ul class="arac-yazi"><li><a href="https://www.emreipekci.com/ucrete-esas-agirlik-chargeable-weight/" target="_blank" rel="noopener">Ücrete Esas Ağırlık (Chargeable Weight)</a><time datetime="2019-04-02">2 Nisan 2019</time></li><li><a href="https://www.emreipekci.com/kara-operasyon-sureci-html/" target="_blank" rel="noopener">Kara Operasyon Süreci</a><time datetime="2011-07-20">20 Temmuz 2011</time></li><li><a href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" target="_blank" rel="noopener">Taşımacılık Modelleri ve İntermodal Taşımacılık</a><time datetime="2019-04-11">11 Nisan 2019</time></li></ul></aside>
 
-</div>
-</div>
-</section>
-<div style="max-width: 720px; margin: 0 auto; padding: 56px 20px 72px; font-size: 19px; line-height: 1.65">
-<h2 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 800">Her taşıma modunun sabiti farklı</h2>
-<p style="margin: 14px 0 0">Bir metreküp, deniz yolunda 1000 kg, kara yolunda 333 kg, hava yolunda 167 kg sayılır. Kargo firmalarının desi hesabı da aynı mantıkla çalışır.</p>
-<p style="margin: 18px 0 0">Hava yolunda bir ayrıntı daha var: yükün çevresine başka ürün konamıyorsa ölçüler, konteynerin iç ölçülerine kadar uzatılarak hesaplanabilir.</p>
-<p style="margin: 32px 0 0; padding-top: 22px; border-top: 3px solid #10242b">Sırada: <a href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" style="font-weight: 700">Taşımacılık Modelleri ve İntermodal Taşımacılık</a></p>
-</div>
-</article>
-
-<footer style="background: #10242b; color: #dcebec">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 48px; max-width: 1240px; margin: 0 auto; padding: 52px 20px">
-<div style="flex: 1 1 320px; min-width: 0"><strong style="font-size: 22px; font-weight: 800; font-stretch: 112%; color: #ffffff">Emre İpekçi</strong><p style="margin: 8px 0 0; max-width: 380px; font-size: 16px">Lojistik ve tedarik zinciri üzerine yazılar, 2010’dan beri.</p><p style="margin: 14px 0 0; font-size: 15px">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="https://www.emreipekci.com/" style="color: #ffffff">www.emreipekci.com</a></p></div>
-<nav aria-label="Alt menü" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 16px">
-<a href="yazilar.html" style="color: #ffffff; padding: 10px 0">Yazılar</a>
-<a href="hakkimda.html" style="color: #ffffff; padding: 10px 0">Hakkımda</a>
-<a href="soru-sor.html" style="color: #ffffff; padding: 10px 0">İletişim</a>
-<a href="https://www.facebook.com/lojistik.emreipekci" style="color: #ffffff; padding: 10px 0">Facebook</a>
-<a href="https://www.x.com/emreipekci" style="color: #ffffff; padding: 10px 0">X</a>
-<a href="https://www.linkedin.com/in/emreipekci/" style="color: #ffffff; padding: 10px 0">LinkedIn</a>
-</nav>
+</div></section>
+<nav class="oteki" aria-label="Diğer araçlar"><div class="orta"><a href="konteyner-yukleme.html"><b>Konteyner yükleme</b><span>Kolinizin ölçüsünü yazın, konteynere kaç tane sığdığını üç boyutlu görün.</span></a><a href="incoterms.html"><b>Incoterms 2020</b><span>On bir teslim şeklinde masrafı ve riski kimin, nereye kadar taşıdığını izleyin.</span></a><a href="konteyner-no.html"><b>Konteyner numarası</b><span>On bir haneyi çözün, kontrol basamağının tutup tutmadığına bakın.</span></a></div></nav>
+<template id="kalem-kalip"><div class="kalem" data-kalem><span class="kalem-no">0.</span><label>Boy (cm)<input type="number" inputmode="decimal" min="0" step="any" data-boy value=""></label><label>En (cm)<input type="number" inputmode="decimal" min="0" step="any" data-en value=""></label><label>Yükseklik (cm)<input type="number" inputmode="decimal" min="0" step="any" data-yuk value=""></label><label>Adet<input type="number" inputmode="decimal" min="0" step="any" data-adet value=""></label><button type="button" class="kalem-sil" data-sil aria-label="0. kalemi sil">Sil</button></div></template>
+</main>
+<footer class="alt">
+<div class="alt-ic">
+<p class="alt-ad" aria-hidden="true" data-sig>Emre İpekçi</p>
+<nav class="alt-baglar" aria-label="Site"><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav>
+<nav class="alt-baglar" aria-label="Profiller"><a href="https://akademik.yok.gov.tr/academician-details?authorGuidId=24AA1C34910080D0" target="_blank" rel="noopener">YÖK Akademik</a><a href="https://scholar.google.com/citations?user=m1aeLUUAAAAJ&hl=tr" target="_blank" rel="noopener">Google Scholar</a><a href="https://orcid.org/0000-0002-0389-2089" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/in/emreipekci/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.x.com/emreipekci" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/lojistik.emreipekci" target="_blank" rel="noopener">Facebook</a></nav>
+<p class="alt-not">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="https://www.emreipekci.com/">www.emreipekci.com</a></p>
 </div>
 </footer>
-</div>
-<script src="js/hesaplayici.js"></script>
+<dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html" aria-current="page">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav></dialog>
+<dialog class="ara-kutu" id="ara" aria-label="Sitede ara"></dialog>
+<script type="module" src="varlik/js/ortak.js?v=90c09000"></script>
+<script type="module" src="varlik/js/ucrete-esas-agirlik.js?v=80a9c0b2"></script>
 </body>
 </html>

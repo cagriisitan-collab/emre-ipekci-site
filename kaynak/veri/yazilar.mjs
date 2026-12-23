@@ -1,0 +1,151 @@
+// emreipekci.com'daki 108 yazı: [başlık, adres, konu kodları, tarih]. En yeni en üstte.
+export const YAZILAR = [
+  ["LODER Lojistik Eğitim Standartları: II. “Eğitimcinin Eğitimi” Programı", "loderin-lojistik-egitim-standartlari-les-projesi-kapsaminda-ii-egitimcinin-egitimi-programi-gerceklestirildi", "G", "2019-04-17"],
+  ["Taşımacılık Modelleri ve İntermodal Taşımacılık", "tasimacilik-modelleri-ve-intermodal-tasimacilik", "M", "2019-04-11"],
+  ["Ücrete Esas Ağırlık (Chargeable Weight)", "ucrete-esas-agirlik-chargeable-weight", "DN", "2019-04-02"],
+  ["Tedarik Zinciri Yönetimi", "tedarik-zinciri-yonetimi", "TN", "2019-03-19"],
+  ["Lojistik", "lojistik", "N", "2019-03-12"],
+  ["İntermodal Taşımacılık ve Konteyner", "intermodal-tasimacilik-konteyner", "D", "2018-05-28"],
+  ["Tedarik Zinciri Yönetiminde Yeni Yaklaşımlar", "tedarik-zinciri-yonetiminde-yeni-yaklasimlar", "T", "2017-02-21"],
+  ["Uluslararası Ticarette Tercüme Problemleri", "uluslararasi-ticarette-tercume-problemleri", "G", "2016-11-16"],
+  ["Lojistik Bölümünü Tercih Etmeyi Planlayan Öğrencilerin Aklına Takılan Sorular-2", "lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-sorular-2", "O", "2016-07-19"],
+  ["Lojistik Bölümünü Tercih Etmeyi Planlayan Öğrencilerin Aklına Takılan Sorular-1", "lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-genel-sorular", "O", "2016-07-19"],
+  ["Gelecekte Lojistik Sektörünü Neler Bekliyor?", "gelecekte-lojistik-sektorunu-neler-bekliyor", "G", "2016-05-22"],
+  ["Balıkesir Üniversitesi Lojistik Semineri", "balikesir-universitesi-lojistik-semineri", "S", "2016-05-12"],
+  ["Terörün Lojistiği", "terorun-lojistigi", "G", "2016-03-14"],
+  ["Tedarik Zinciri", "tedarik-zinciri-html", "T", "2015-09-21"],
+  ["Depolama Antrepo Röportaj-2", "depolama-antrepo-roportaj-2-html", "P", "2015-06-11"],
+  ["Hacettepe Üniversitesi Lojistik-Ulaşım Paneli", "hacettepe-universitesi-lojistik-ulasim-paneli-html", "S", "2015-05-19"],
+  ["Depolama Antrepo Röportaj", "depolama-antrepo-roportaj-html", "P", "2015-04-19"],
+  ["Lojistik Akıl-2", "lojistik-akil-2-html", "TN", "2014-12-25"],
+  ["Dahilde İşleme Rejimi", "dahilde-isleme-rejimi-html", "U", "2014-12-14"],
+  ["Işık Üniversitesi Kariyerim Lojistik Semineri", "isik-universitesi-kariyerim-lojistik-semineri", "S", "2014-11-14"],
+  ["Lojistik Akıl", "lojistik-akil-html", "TN", "2014-10-24"],
+  ["İstanbul Kavram MYO Kariyerim Lojistik Semineri", "istanbul-kavram-myo-kariyerim-lojistik-semineri-html", "S", "2014-05-25"],
+  ["Yeşil Farkındalık ve Yeşil Tedarik Zinciri Yönetimi", "yesil-farkindalik-ve-yesil-tedarik-zinciri-yonetimi-html", "YT", "2014-04-29"],
+  ["Lojistikte Yenilikçi Uygulamalar", "lojistikte-yenilikci-uygulamalar-html", "G", "2014-02-08"],
+  ["Lojistik (2014)", "lojistik-html", "NO", "2014-02-01"],
+  ["Ağrı Üniversitesi Lojistik Semineri", "agri-universitesi-lojistik-semineri-html", "S", "2013-12-13"],
+  ["Tehditleri Fırsata Çevirmek", "tehditleri-firsata-cevirmek-html", "D", "2013-08-29"],
+  ["Gümüşhane Üniversitesi Kariyerim Lojistik Semineri", "gumushane-universitesi-kariyerim-lojistik-semineri-html", "S", "2013-05-15"],
+  ["Düzce Üniversitesi Kariyerim Lojistik Semineri", "duzce-universitesi-kariyerim-lojistik-semineri-html", "S", "2013-05-15"],
+  ["Lojistikte Yeşil Çözümler", "lojistikte-yesil-cozumler-html", "Y", "2013-04-22"],
+  ["Lojistik Önlisans Bölümleri (2016 güncel)", "lojistik-onlisans-bolumleri-html", "O", "2013-04-02"],
+  ["Lojistik Lisans Bölümleri (2016 güncel)", "lojistik-lisans-bolumleri-html", "O", "2013-04-01"],
+  ["Ege Üniversitesi Lojistikte İnsan Kaynakları Zirvesi", "ege-universitesi-lojistikte-insan-kaynaklari-zirvesi-html", "S", "2013-03-25"],
+  ["Yeşil Lojistik", "yesil-lojistik", "Y", "2013-02-02"],
+  ["Lojistik Eğitimi", "lojistik-egitimi-html", "Q", "2012-12-20"],
+  ["16. İTÜ Sektör Günleri", "16-itu-sektor-gunleri", "G", "2012-10-21"],
+  ["Lojistikte Tecrübe", "lojistikte-tecrube-html", "Q", "2012-10-09"],
+  ["Lojistik Sektörü ve Çalışma Alanları", "lojistik-sektoru-ve-calisma-alanlari-html", "QN", "2012-08-22"],
+  ["Lojistik İş İmkanları (Temmuz 2012)", "lojistik-is-imkanlari-2-html", "Q", "2012-07-14"],
+  ["Lojistik Staj", "lojistik-staj-html", "Q", "2012-07-09"],
+  ["Dış Ticaret’de Yeni Pazarlar", "dis-ticaretde-yeni-pazarlar-html", "G", "2012-06-30"],
+  ["Tersine Lojistikte Süreç Yönetimi", "tersine-lojistikte-surec-yonetimi-html", "G", "2012-06-25"],
+  ["Lojistik Sektöründe Çalışmak-2", "lojistik-sektorunde-calismak-2-html", "Q", "2012-06-18"],
+  ["Uluslararası Lojistik ve Ticaret Bölümü", "uluslararasi-lojistik-ve-ticaret-bolumu-html", "Q", "2012-06-09"],
+  ["SDÜ 1. Lojistik Günleri", "sdu-1-lojistik-gunleri-html", "S", "2012-06-01"],
+  ["Lojistik İş İmkanları", "lojistik-is-imkanlari-html", "Q", "2012-05-19"],
+  ["Lojistik İş Başvuruları", "lojistik-is-basvurulari-html", "Q", "2012-05-18"],
+  ["Lojistik Dış Kaynak Kullanımı", "lojistik-dis-kaynak-kullanimi-html", "G", "2012-05-10"],
+  ["Lojistikte Yüksek Lisans", "lojistikte-yuksek-lisans-html", "Q", "2012-05-05"],
+  ["Lojistik Depo Yatırımları", "lojistik-depo-yatirimlari-html", "P", "2012-04-28"],
+  ["Türkiye’de Konteyner Taşımacılığı", "turkiyede-konteyner-tasimaciligi", "D", "2012-04-20"],
+  ["Tersine Lojistik", "tersine-lojistik-html", "G", "2012-04-17"],
+  ["Lojistik ve Dış Ticaret", "lojistik-ve-dis-ticaret-html", "Q", "2012-04-09"],
+  ["Lojistik ve İnovasyon", "lojistik-ve-inovasyon-html", "N", "2012-04-07"],
+  ["Dünya’da Konteyner Taşımacılığı", "dunyada-konteyner-tasimaciligi-html", "D", "2012-03-28"],
+  ["Konteyner Taşımacılığı", "konteyner-tasimaciligi-html", "DK", "2012-03-21"],
+  ["Lojistik Tercih", "lojistik-tercih-html", "Q", "2012-03-19"],
+  ["Lojistik Sektörü", "lojistik-sektoru-html", "Q", "2012-03-18"],
+  ["Lojistik Sektöründe Çalışmak", "lojistik-sektorunde-calismak-html", "Q", "2012-03-14"],
+  ["Merhaba Lojistik", "merhaba-lojistik-html", "N", "2012-03-13"],
+  ["Denizyolu Taşımacılığı", "denizyolu-tasimaciligi-html", "D", "2012-03-13"],
+  ["Lojistik Sektöründe Taşıyıcı İşletmeler", "lojistik-sektorunde-tasiyici-isletmeler-html", "DKHR", "2012-02-28"],
+  ["Freight Forwarder Nedir", "freight-forwarder-nedir-html", "G", "2012-02-19"],
+  ["Lojistik Sektörünün Temel Aktörleri", "lojistik-sektorunun-temel-aktorleri", "N", "2012-02-14"],
+  ["AÖF Lojistik Bölümü", "aof-lojistik-bolumu-html", "Q", "2012-02-08"],
+  ["Yeşil Lojistik Uygulamaları", "yesil-lojistik-uygulamalari-html", "Y", "2012-01-28"],
+  ["Havayolu Taşımacılığı", "havayolu-tasimaciligi-html", "H", "2012-01-26"],
+  ["Lojistik Bölümü Okumak", "lojistik-bolumu-okumak-html", "Q", "2012-01-16"],
+  ["Özelleştiremediklerimizden Misiniz?", "ozellestiremediklerimizden-misiniz-html", "R", "2012-01-10"],
+  ["Ankara Lojistik Üssü", "ankara-lojistik-ussu-html", "Q", "2012-01-05"],
+  ["Lojistik Sektöründe Yer Almak", "lojistik-sektorunde-yer-almak-html", "Q", "2012-01-04"],
+  ["Lojistik Bölümü Olan Üniversiteler (2016 güncel)", "lojistik-bolumu-olan-universiteler-html", "O", "2011-12-30"],
+  ["Lojistik Firmalarının Gelecek Hedefleri", "lojistik-firmalarinin-gelecek-hedefleri-html", "G", "2011-12-30"],
+  ["SAP Eğitimleri", "sap-egitimleri-html", "Q", "2011-12-28"],
+  ["Depo Yönetimi ve Kurulum Süreci", "depo-yonetimi-ve-kurulum-sureci-html", "P", "2011-12-22"],
+  ["Lojistik Etkinlik Alanı Oluşturmak", "lojistik-etkinlik-alani-olusturmak-html", "Q", "2011-12-16"],
+  ["4. Lojistik Günü", "4-lojistik-gunu-html", "G", "2011-12-12"],
+  ["Lojistik Nedir", "lojistik-nedir-html", "NDKHR", "2011-12-07"],
+  ["Lojistik’te Müşteri İlişkileri", "lojistikte-musteri-iliskileri-html", "G", "2011-12-03"],
+  ["Komşularımızla Yaşanan Problemler", "komsularimizla-yasanan-problemler-html", "Q", "2011-12-03"],
+  ["Lojistikte Farkındalık Oluşturmak", "lojistikte-farkindalik-olusturmak-html", "G", "2011-11-29"],
+  ["Lojistik Sektörünün Gerçek Büyüklüğü", "lojistik-sektorunun-gercek-buyuklugu-html", "G", "2011-11-23"],
+  ["Lojistik Okumak", "lojistik-okumak-html", "Q", "2011-11-21"],
+  ["İş Başvuru Süreci", "is-basvuru-sureci-html", "Q", "2011-11-21"],
+  ["Lojistik Bölümünün Geleceği", "lojistik-bolumunun-gelecegi-html", "Q", "2011-11-21"],
+  ["Doğru Tercih Yapabilmek", "dogru-tercih-yapabilmek-html", "Q", "2011-11-21"],
+  ["Doğru Okulu Seçebilmek", "dogru-okulu-secebilmek-html", "Q", "2011-11-21"],
+  ["Lojistikte İş Yaşamı", "lojistikte-is-yasami-html", "Q", "2011-11-21"],
+  ["Özel veya Vakıf Üniversitelerinde Lojistik Okumak", "ozel-veya-vakif-universitelerinde-lojistik-okumak-html", "Q", "2011-11-21"],
+  ["Lojistik ve Yabancı Dil", "lojistik-ve-yabanci-dil-html", "Q", "2011-11-21"],
+  ["Lojistik Bölümü Lisans ve Önlisans Farkı", "lojistik-bolumu-lisans-ve-onlisans-farki-html", "Q", "2011-11-21"],
+  ["Lojistik Sektöründe Şirket Birleşmeleri", "lojistik-sektorunde-sirket-birlesmeleri-html", "Q", "2011-11-21"],
+  ["Tercih Döneminde Lojistik", "tercih-doneminde-lojistik-html", "DKHR", "2011-07-21"],
+  ["Kara Operasyon Süreci", "kara-operasyon-sureci-html", "K", "2011-07-20"],
+  ["Lojistikte Bilgi Teknolojileri Kullanımı", "lojistik-ve-bilgi-teknolojileri-kullanimi-html", "G", "2011-05-22"],
+  ["Önce Yeşil İnsan, Sonra Yeşil Lojistik", "once-yesil-insan-sonra-yesil-lojistik-html", "Y", "2011-05-12"],
+  ["Post Modern Lojistik", "post-modern-lojistik-html", "N", "2010-12-31"],
+  ["Logitrans 2010", "logitrans-2010-html", "K", "2010-11-06"],
+  ["Gümrük Müsteşarlığının Görev ve Sorumlulukları", "gumruk-mustesarliginin-gorev-ve-sorumluluklari-html", "U", "2010-10-27"],
+  ["İlk Uluslararası Lojistik Üssümüz", "ilk-uluslararasi-lojistik-ussumuz-html", "K", "2010-10-18"],
+  ["Lojistikte Eksen Kayması", "lojistikte-eksen-kaymasi-html", "G", "2010-10-08"],
+  ["SAP’da Kullanılan Bazı Lojistik Komutları", "sap-da-kullanilan-bazi-lojistik-transectionlari-html", "G", "2010-08-25"],
+  ["SAP ve Lojistik Sürece Etkisi", "sap-ve-lojistik-surece-katkisi-html", "G", "2010-08-20"],
+  ["Lojistiğin en Önemli Kısmı: Depo", "lojistigin-en-onemli-kismi-depo-html", "P", "2010-07-09"],
+  ["Hava Kargo Taşımacılığı", "hava-kargo-tasimaciligi-html", "H", "2010-06-12"],
+  ["Karayolu Taşımacılığı", "karayolu-tasimaciligi-html", "K", "2010-04-22"],
+  ["Globalleşme Türkiye ve Lojistik", "globallesme-turkiye-ve-lojistik-html", "G", "2010-04-04"],
+  ["Biraz Daha Önem Lütfen", "biraz-daha-onem-lutfen-html", "K", "2010-03-08"],
+];
+
+// kod: [ad, adresteki kısa ad, kutu rengi]
+export const KONULAR = {
+  Q: ['Soru cevap', 'soru-cevap', '#f4efe2'],
+  D: ['Deniz yolu', 'denizyolu', '#1f63a8'],
+  K: ['Kara yolu', 'karayolu', '#e0762f'],
+  H: ['Hava yolu', 'havayolu', '#83bcc2'],
+  R: ['Demir yolu', 'demiryolu', '#8c3b2b'],
+  M: ['İntermodal', 'intermodal', '#cf3a21'],
+  T: ['Tedarik zinciri', 'tedarik-zinciri', '#17808a'],
+  P: ['Depo', 'depo', '#efb32a'],
+  Y: ['Yeşil lojistik', 'yesil-lojistik', '#2f7d52'],
+  U: ['Gümrük', 'gumruk', '#8a5f3c'],
+  N: ['Kavramlar', 'kavramlar', '#b93a78'],
+  O: ['Lojistik bölümü', 'lojistik-bolumu', '#dd9f86'],
+  S: ['Seminerler', 'seminerler', '#8a9a4b'],
+  G: ['Sektör ve gündem', 'sektor', '#6c7f87'],
+};
+
+const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+export const tarih = (t, yil = true) => { const [y, a, g] = t.split('-'); return `${+g} ${AYLAR[a - 1]}${yil ? ` ${y}` : ''}`; };
+export const adres = (s) => (s === 'ucrete-esas-agirlik-chargeable-weight' ? 'ucrete-esas-agirlik.html' : `https://www.emreipekci.com/${s}/`);
+export const konuSay = (k) => YAZILAR.filter((y) => y[2].includes(k)).length;
+
+/** ISO 6346 kontrol basamağı: ilk 10 karakterden 11.'yi bulur */
+export function kontrol(on) {
+  let top = 0;
+  for (let i = 0; i < 10; i++) {
+    const c = on[i]; let d = c >= '0' && c <= '9' ? +c : c.charCodeAt(0) - 55;
+    if (d >= 10) d += Math.floor((d - 1) / 10); // A=10, B=12 … 11'in katları atlanır
+    top += d * 2 ** i;
+  }
+  return (top % 11) % 10;
+}
+/** Her yazının konteyner numarası: EMRU + yıl + yıl içindeki sıra + kontrol basamağı */
+export const NO = (() => {
+  const sira = {}, o = {};
+  for (const y of [...YAZILAR].reverse()) { const yil = y[3].slice(0, 4), n = (sira[yil] = (sira[yil] || 0) + 1), on = `EMRU${yil}${String(n).padStart(2, '0')}`; o[y[1]] = `${on.slice(0, 4)} ${on.slice(4)} ${kontrol(on)}`; }
+  return o;
+})();

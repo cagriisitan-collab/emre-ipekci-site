@@ -1,159 +1,172 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" class="ana">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Emre İpekçi | Lojistik ve tedarik zinciri</title>
-<meta name="description" content="Lojistik ve tedarik zinciri konularında 2010’dan beri yazılan 108 yazı.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
-<style>
-body{margin:0;background:#fff}
-*{box-sizing:border-box}
-a{color:#0b3f47}a:hover{color:#c23a22}
-a:focus-visible,button:focus-visible{outline:3px solid #f0b429;outline-offset:3px}
-.k{display:flex;flex-direction:column;justify-content:space-between;min-width:0;height:92px;padding:12px clamp(6px,1.6vw,14px);text-decoration:none;font-stretch:88%;font-weight:700;font-size:clamp(13px,3.2vw,18px);line-height:1.1;border:3px solid rgba(0,0,0,.28);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 3px,rgba(255,255,255,.05) 3px 6px,transparent 6px 14px);transition:transform .2s}
-.k:hover{transform:translateY(-5px)}
-.k span{font-weight:600;font-size:clamp(13px,3vw,15px)}
-.w,.w:hover{color:#fff}.d,.d:hover{color:#10242b}
-.r{display:block;padding:20px 0;border-top:1px solid #c9d3d3;text-decoration:none;color:#10242b}
-@media (prefers-reduced-motion:reduce){.k{transition:none}.k:hover{transform:none}}
-</style>
+<meta name="description" content="Bir çuval fındıkla Çarşamba Ovası’ndan Avrupa’ya üç boyutlu bir lojistik yolculuğu. 2010’dan bu yana 108 yazı, hesaplama araçları ve sözlük.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d3b45">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Emre İpekçi">
+<meta property="og:title" content="Emre İpekçi: lojistik ve tedarik zinciri">
+<meta property="og:description" content="Bir çuval fındıkla Çarşamba Ovası’ndan Avrupa’ya üç boyutlu bir lojistik yolculuğu. 2010’dan bu yana 108 yazı, hesaplama araçları ve sözlük.">
+<meta property="og:url" content="https://cagriisitan-collab.github.io/emre-ipekci-site/">
+<meta property="og:image" content="https://cagriisitan-collab.github.io/emre-ipekci-site/varlik/gorsel/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="varlik/gorsel/simge.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
+<link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="varlik/css/site.css?v=a33b6ee7">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="image" href="varlik/gorsel/durak-0-y.webp" media="(min-aspect-ratio: 21/20)" fetchpriority="high">
+<link rel="preload" as="image" href="varlik/gorsel/durak-0-d.webp" media="(max-aspect-ratio: 21/20)" fetchpriority="high">
 </head>
 <body>
-<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #10242b; background: #ffffff; overflow: hidden">
-
-<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; max-width: 1240px; margin: 0 auto; padding: 16px 20px">
-<a href="index.html" style="font-size: 24px; font-weight: 800; font-stretch: 112%; text-decoration: none; color: #10242b">Emre İpekçi</a>
-<nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 16px; font-weight: 500">
-<a href="yazilar.html" style="text-decoration: none; padding: 10px 0">Yazılar</a>
-<a href="https://www.emreipekci.com/lojistik-terimleri-sozlugum/" style="text-decoration: none; padding: 10px 0">Terimler sözlüğü</a>
-<a href="#ders-notlari" style="text-decoration: none; padding: 10px 0">Ders notları</a>
-<a href="hakkimda.html" style="text-decoration: none; padding: 10px 0">Hakkımda</a>
-<a href="soru-sor.html" style="text-decoration: none; padding: 10px 20px; background: #c23a22; color: #ffffff; font-weight: 600">Soru sor</a>
-</nav>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+<a class="marka" href="./" aria-current="page">Emre İpekçi</a>
+<nav class="menu" aria-label="Ana menü"><a href="yazilar.html">Yazılar</a><a href="araclar.html">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav>
+<button class="ara-dugme" type="button" data-ara aria-label="Sitede ara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.6 15.6 5 5"/></svg><kbd aria-hidden="true">/</kbd></button>
+<button class="menu-dugme" type="button" data-menu aria-expanded="false" aria-controls="cekmece">Menü</button>
 </header>
-
-<section style="position: relative; overflow: hidden; background: #0b3f47; color: #ffffff">
-<svg aria-hidden="true" viewBox="0 0 1360 300" preserveAspectRatio="xMidYMax slice" style="position: absolute; left: 0; right: 0; bottom: 44px; width: 100%; height: 300px">
-<path d="M0 170 C120 90 210 120 320 80 C430 40 520 130 640 110 C780 85 860 30 990 70 C1120 108 1230 60 1360 100 V300 H0Z" fill="#12505a"></path>
-<path d="M0 225 C160 165 280 200 420 170 C600 132 700 205 880 180 C1060 155 1200 190 1360 165 V300 H0Z" fill="#0f4851"></path>
-<rect y="248" width="1360" height="52" fill="#1a6a75"></rect>
-<path d="M0 262H1360M60 278H420M540 284H980M1080 274H1330" stroke="#2f8791" stroke-width="2" fill="none"></path>
-<g transform="translate(70 196)"><path d="M0 34H330L304 66H26Z" fill="#c23a22"></path><path d="M20 58H311L304 66H26Z" fill="#8f2817"></path><path d="M20 4H62V34H20Z" fill="#f3f1ea"></path><path d="M26 10H56V16H26Z" fill="#0b3f47"></path><path d="M74 14H118V34H74ZM166 14H210V34H166ZM258 14H300V34H258Z" fill="#f0b429"></path><path d="M120 14H164V34H120ZM212 14H256V34H212Z" fill="#7fb7bd"></path><path d="M120 -6H164V14H120ZM212 -6H256V14H212Z" fill="#f3f1ea"></path></g>
-</svg>
-<div style="position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px 56px; max-width: 1240px; margin: 0 auto; padding: 0 20px 44px">
-<div style="flex: 1 1 400px; min-width: 0; align-self: flex-start; padding: clamp(40px, 5.3vw, 72px) 0 clamp(0px, calc((100vw - 980px) * .7), 230px)">
-<h1 style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.04; font-weight: 800; font-stretch: 108%; letter-spacing: -0.01em; text-wrap: balance">Lojistik ve tedarik zincirinde merak ettikleriniz</h1>
-<p style="margin: 22px 0 0; max-width: 460px; font-size: 19px; color: #dcebec">Türkiye’nin ilk lojistik bloğu. 2010’dan bu yana 108 yazı. Konteynerlerden konunuzu seçin.</p>
-<p style="margin: 28px 0 0"><a href="yazilar.html" style="display: inline-block; padding: 13px 24px; background: #ffffff; color: #0b3f47; font-weight: 700; text-decoration: none">Tüm yazılara bak</a></p>
-</div>
-<nav aria-label="Konular" style="flex: 1 1 560px; min-width: 0">
-<div aria-hidden="true" style="width: 50%; margin-left: 25%; height: 92px; position: relative">
-<div style="position: absolute; left: 18%; top: clamp(-400px, calc((1056px - 100vw) * 100), 0px); bottom: 14px; width: 3px; background: #7fb7bd"></div>
-<div style="position: absolute; right: 18%; top: clamp(-400px, calc((1056px - 100vw) * 100), 0px); bottom: 14px; width: 3px; background: #7fb7bd"></div>
-<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #f0b429"></div>
-</div>
-<a class="k w" href="soru-sor.html" style="width: 50%; margin: 0 0 40px 25%; background-color: #c23a22">Aklınıza takılanı sorun<span>Soru gönder</span></a>
-<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px">
-<a class="k d" href="yazilar.html#demiryolu" style="grid-column: 2; background-color: #f0b429">Demir yolu<span>4 yazı</span></a>
-<a class="k w" href="yazilar.html#yesil-lojistik" style="grid-column: 3; background-color: #2f7a4f">Yeşil lojistik<span>5 yazı</span></a>
-<a class="k w" href="yazilar.html#depo" style="grid-column: 1; background-color: #1d5fa6">Depo<span>5 yazı</span></a>
-<a class="k d" href="yazilar.html#havayolu" style="background-color: #f3f1ea">Hava yolu<span>5 yazı</span></a>
-<a class="k w" href="yazilar.html#tedarik-zinciri" style="grid-column: span 2; background-color: #c23a22">Tedarik zinciri yönetimi<span>6 yazı</span></a>
-<a class="k d" href="yazilar.html#denizyolu" style="grid-column: span 2; background-color: #7fb7bd">Deniz yolu taşımacılığı<span>10 yazı</span></a>
-<a class="k d" href="yazilar.html#karayolu" style="background-color: #f0b429">Kara yolu<span>9 yazı</span></a>
-<a class="k w" href="yazilar.html#seminerler" style="background-color: #1d5fa6">Seminer<span>9 yazı</span></a>
-<a class="k w" href="yazilar.html#kavramlar" style="background-color: #2f7a4f">Lojistik nedir<span>12 yazı</span></a>
-<a class="k w" href="yazilar.html#soru-cevap" style="grid-column: span 2; background-color: #c23a22">Soru cevap<span>31 yazı</span></a>
-<a class="k d" href="yazilar.html#gumruk" style="background-color: #f3f1ea">Gümrük<span>2 yazı</span></a>
-</div>
-</nav>
-</div>
-<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 44px; background: #10242b; border-top: 6px solid #f0b429"></div>
+<main id="icerik">
+<div class="yol" id="yol" style="--boy:13.15">
+<div class="kadraj" data-ton="acik">
+<div class="sahne" id="sahne" role="img" aria-label="Çarşamba Ovası’ndan Avrupa’daki bir çikolatacıya giden kırmızı konteynerin üç boyutlu yolculuğu"><picture><source media="(min-aspect-ratio: 21/20)" srcset="varlik/gorsel/durak-0-y.webp"><img id="afis" src="varlik/gorsel/durak-0-d.webp" alt="" width="900" height="1800"></picture></div>
+<div class="pus" style="--pus:20 66 76;--g:1"></div><div class="pus" style="--pus:246 219 176"></div><div class="pus" style="--pus:208 232 232"></div><div class="pus" style="--pus:206 230 233"></div><div class="pus" style="--pus:222 232 222"></div><div class="pus" style="--pus:122 58 66"></div><div class="pus" style="--pus:10 44 56"></div><div class="pus" style="--pus:214 234 236"></div>
+<div class="metinler">
+<section class="metin" id="durak-0" data-ton="acik" style="--g:1">
+<h1>Lojistiği bir çuval fındıkla anlatalım</h1>
+<p>Çarşamba Ovası’nda toplandı, Avrupa’da bir çikolatacıya gidecek. Kaydırın, birlikte götürelim.</p>
+<div class="ilk-dugmeler"><button type="button" class="dugme sari" data-oynat><span class="ok" aria-hidden="true"></span><span data-oynat-ad>Yolculuğu oynat</span></button><button type="button" class="dugme cam" data-ad-ac>Konteynere adınızı yazın</button></div>
 </section>
-
-<section style="max-width: 1240px; margin: 0 auto; padding: 80px 20px">
-<div style="display: flex; flex-wrap: wrap; gap: 48px 64px">
-<article style="flex: 1 1 480px; min-width: 0">
-<svg role="img" aria-label="Bir konteynerin kamyondan trene, trenden gemiye aktarılması" viewBox="0 0 600 300" style="display: block; width: 100%; height: auto; background: #dcebec">
-<path d="M0 236H380V300H0Z" fill="#10242b"></path><path d="M380 250H600V300H380Z" fill="#1a6a75"></path>
-<path d="M14 236H190" stroke="#f0b429" stroke-width="4"></path><path d="M200 236H372" stroke="#7fb7bd" stroke-width="4"></path>
-<g><path d="M30 164H130V214H30Z" fill="#c23a22"></path><path d="M44 164V214M58 164V214M72 164V214M86 164V214M100 164V214M116 164V214" stroke="#8f2817" stroke-width="3"></path><path d="M26 214H172V222H26Z" fill="#10242b"></path><path d="M136 176H158L174 196V218H136Z" fill="#1d5fa6"></path><path d="M144 182H156L166 196H144Z" fill="#dcebec"></path><circle cx="50" cy="225" r="11" fill="#10242b" stroke="#fff" stroke-width="3"></circle><circle cx="76" cy="225" r="11" fill="#10242b" stroke="#fff" stroke-width="3"></circle><circle cx="156" cy="225" r="11" fill="#10242b" stroke="#fff" stroke-width="3"></circle></g>
-<g><path d="M216 164H316V214H216Z" fill="#c23a22"></path><path d="M230 164V214M244 164V214M258 164V214M272 164V214M286 164V214M302 164V214" stroke="#8f2817" stroke-width="3"></path><path d="M208 214H378V222H208Z" fill="#10242b"></path><path d="M322 178H352V164H374V214H322Z" fill="#2f7a4f"></path><path d="M348 158H378V165H348Z" fill="#10242b"></path><path d="M357 171H370V187H357Z" fill="#dcebec"></path><path d="M328 166H336V178H328Z" fill="#10242b"></path><path d="M322 196H374V202H322Z" fill="#f0b429"></path><circle cx="230" cy="227" r="8" fill="#10242b" stroke="#fff" stroke-width="3"></circle><circle cx="300" cy="227" r="8" fill="#10242b" stroke="#fff" stroke-width="3"></circle><circle cx="334" cy="227" r="8" fill="#10242b" stroke="#fff" stroke-width="3"></circle><circle cx="360" cy="227" r="8" fill="#10242b" stroke="#fff" stroke-width="3"></circle></g>
-<g><path d="M388 212H600V262H410Z" fill="#0b3f47"></path><path d="M430 162H530V212H430Z" fill="#c23a22"></path><path d="M444 162V212M458 162V212M472 162V212M486 162V212M500 162V212M516 162V212" stroke="#8f2817" stroke-width="3"></path><path d="M546 120H588V212H546Z" fill="#fff"></path><path d="M552 130H582V140H552Z" fill="#0b3f47"></path></g>
-<path d="M80 150C110 96 230 96 262 146M272 146C300 92 440 92 474 146" fill="none" stroke="#10242b" stroke-width="3" stroke-dasharray="7 6"></path><path d="M253 138L263 149L266 134M465 137L475 149L479 134" fill="none" stroke="#10242b" stroke-width="3"></path>
-</svg>
-<h2 style="margin: 24px 0 0; font-size: 32px; line-height: 1.12; font-weight: 800; text-wrap: balance"><a href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" style="text-decoration: none; color: #10242b">Taşımacılık Modelleri ve İntermodal Taşımacılık</a></h2>
-<p style="margin: 12px 0 0; max-width: 560px">Lojistik, bir ürünün ihtiyaç duyulduğu noktaya teslimi ile ancak son bulur. Peki üretildiği yerden oraya hangi yollarla ulaşır?</p>
-<p style="margin: 10px 0 0; font-size: 15px; color: #46595f">11 Nisan 2019, Taşımacılık</p>
-</article>
-<div style="flex: 1 1 380px; min-width: 0">
-<h2 style="margin: 0 0 20px; font-size: 32px; line-height: 1.12; font-weight: 800">Son yazılar</h2>
-<a class="r" href="ucrete-esas-agirlik.html"><strong style="display: block; font-size: 20px; line-height: 1.25">Ücrete Esas Ağırlık (Chargeable Weight)</strong><span style="font-size: 15px; color: #46595f">2 Nisan 2019, Terimler sözlüğü</span></a>
-<a class="r" href="https://www.emreipekci.com/tedarik-zinciri-yonetimi/"><strong style="display: block; font-size: 20px; line-height: 1.25">Tedarik Zinciri Yönetimi</strong><span style="font-size: 15px; color: #46595f">19 Mart 2019, Tedarik zinciri</span></a>
-<a class="r" href="https://www.emreipekci.com/intermodal-tasimacilik-konteyner/"><strong style="display: block; font-size: 20px; line-height: 1.25">İntermodal Taşımacılık ve Konteyner</strong><span style="font-size: 15px; color: #46595f">28 Mayıs 2018, Deniz yolu</span></a>
-<a class="r" href="https://www.emreipekci.com/tedarik-zinciri-yonetiminde-yeni-yaklasimlar/"><strong style="display: block; font-size: 20px; line-height: 1.25">Tedarik Zinciri Yönetiminde Yeni Yaklaşımlar</strong><span style="font-size: 15px; color: #46595f">21 Şubat 2017, Tedarik zinciri</span></a>
-<a class="r" href="https://www.emreipekci.com/gelecekte-lojistik-sektorunu-neler-bekliyor/"><strong style="display: block; font-size: 20px; line-height: 1.25">Gelecekte Lojistik Sektörünü Neler Bekliyor?</strong><span style="font-size: 15px; color: #46595f">22 Mayıs 2016, Lojistik</span></a>
-<p style="margin: 0; padding-top: 20px; border-top: 1px solid #c9d3d3"><a href="yazilar.html" style="font-weight: 700">108 yazının tamamı</a></p>
-</div>
-</div>
+<section class="metin" id="durak-1" data-ton="koyu">
+<h2>Depoda mal beklemez, hazırlanır</h2>
+<p>Çuvallar ayıklanır, paletlenir, konteynere yerleşir. Depo yeri seçilirken gümrüğe, fabrikaya ve ticaret merkezine yakınlığa bakılır.</p>
+<p class="baglar"><a href="https://www.emreipekci.com/depo-yonetimi-ve-kurulum-sureci-html/" target="_blank" rel="noopener">Depo nasıl kurulur?</a><a href="konteyner-yukleme.html">Konteyneri kendiniz yükleyin</a></p>
 </section>
-
-<section style="background: #f0b429; color: #10242b">
-<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; max-width: 1240px; margin: 0 auto; padding: 72px 20px">
-<div style="flex: 1 1 380px; min-width: 0">
-<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.06; font-weight: 800; font-stretch: 108%; text-wrap: balance">Lojistik bölümünü mü düşünüyorsunuz?</h2>
-<p style="margin: 18px 0 0; max-width: 440px; font-size: 18px">Tercih döneminde en çok sorulan sorular ve yanıtları. Okuduktan sonra aklınızda kalan olursa sorun.</p>
+<section class="metin" id="durak-2" data-ton="koyu">
+<h2>Kapıdan kapıya tek başına giden yol</h2>
+<p>Gemi, tren ve uçak kapınıza gelemez; yolculuğun başında da sonunda da bir kamyon vardır.</p>
+<p class="baglar"><a href="yazilar.html#karayolu">Kara yolu üzerine 9 yazı</a><a href="ucrete-esas-agirlik.html">Navlun neye göre hesaplanır?</a></p>
+</section>
+<section class="metin" id="durak-3" data-ton="koyu">
+<h2>Malın yanında evrakı da yolculuk eder</h2>
+<p>Fatura, çeki listesi, menşe ve dolaşım belgeleri tamamsa bariyer kalkar. Biri eksikse mal bekler, bekledikçe masraf yazar.</p>
+<p class="baglar"><a href="https://www.emreipekci.com/dahilde-isleme-rejimi-html/" target="_blank" rel="noopener">Dahilde işleme rejimi</a><a href="incoterms.html">Masraf ve risk kimde?</a></p>
+</section>
+<section class="metin" id="durak-4" data-ton="koyu">
+<h2>Kapak bir kez kapanır</h2>
+<p>Kırmızı kutu tırdan gemiye geçti, içindeki çuvala kimse dokunmadı. Taşıma türü değişirken yük birimi hiç açılmıyorsa adı intermodaldir.</p>
+<p class="baglar"><a href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" target="_blank" rel="noopener">Taşıma modelleri</a><a href="konteyner-no.html">Kutunun numarası ne anlatır?</a></p>
+</section>
+<section class="metin" id="durak-5" data-ton="acik">
+<h2>Acelesi olan yukarıdan gider</h2>
+<p>Hava kargo en hızlısı, en pahalısıdır. Fındık bekler; kesme çiçek, ilaç ve duran fabrikanın yedek parçası beklemez.</p>
+<p class="baglar"><a href="yazilar.html#havayolu">Hava yolu üzerine 5 yazı</a></p>
+</section>
+<section class="metin" id="durak-6" data-ton="acik">
+<h2>Gece boyunca ray üstünde</h2>
+<p id="emisyon-ad">Bir ton yükü bir kilometre taşımanın bedeli, gram CO₂ eşdeğeri:</p>
+<dl class="emisyon" aria-labelledby="emisyon-ad"><div style="--p:0.68%"><dt>Deniz yolu</dt><dd>7</dd></div><div style="--p:2.32%" class="vurgu"><dt>Demir yolu</dt><dd>24</dd></div><div style="--p:3.19%"><dt>İç su yolu</dt><dd>33</dd></div><div style="--p:13.22%"><dt>Kara yolu</dt><dd>137</dd></div><div style="--p:100.00%"><dt>Hava yolu</dt><dd>1.036</dd></div></dl>
+<p class="kaynak"><a href="https://www.eea.europa.eu/en/analysis/publications/rail-and-waterborne-best-for-low-carbon-motorised-transport" target="_blank" rel="noopener">Avrupa Çevre Ajansı</a>, AB-27 ortalaması, 2018</p>
+<p class="baglar"><a href="yazilar.html#demiryolu">Demir yolu üzerine 4 yazı</a><a href="yazilar.html#yesil-lojistik">Yeşil lojistik üzerine 5 yazı</a></p>
+</section>
+<section class="metin" id="durak-7" data-ton="koyu">
+<h2>Fındık yerine ulaştı</h2>
+<blockquote><p>“Lojistik bir ürünün ihtiyaç duyulduğu noktaya teslimi ile ancak son bulur.”</p><footer>Emre İpekçi, <a href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" target="_blank" rel="noopener">11 Nisan 2019</a></footer></blockquote>
+<div class="ilk-dugmeler"><button type="button" class="dugme kirmizi" data-hatira>Yolculuk hatıranızı alın</button><button type="button" class="dugme cam" data-bastan>Başa dön</button></div>
+<p class="kaynak">Yolculuk temsilîdir; güzergâh ve süreler örnektir.</p>
+</section>
 </div>
-<ul style="flex: 1 1 480px; min-width: 0; margin: 0; padding: 0; list-style: none; font-size: 20px; font-weight: 600; line-height: 1.3">
-<li style="border-top: 2px solid #10242b"><a href="https://www.emreipekci.com/lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-genel-sorular/" style="display: block; padding: 15px 0; color: #10242b; text-decoration: none">Öğrencilerin aklına takılan sorular, 1. bölüm</a></li>
-<li style="border-top: 2px solid #10242b"><a href="https://www.emreipekci.com/lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-sorular-2/" style="display: block; padding: 15px 0; color: #10242b; text-decoration: none">Öğrencilerin aklına takılan sorular, 2. bölüm</a></li>
-<li style="border-top: 2px solid #10242b"><a href="https://www.emreipekci.com/lojistik-bolumu-lisans-ve-onlisans-farki-html/" style="display: block; padding: 15px 0; color: #10242b; text-decoration: none">Lisans ve ön lisans arasındaki fark</a></li>
-<li style="border-top: 2px solid #10242b"><a href="https://www.emreipekci.com/lojistik-sektoru-ve-calisma-alanlari-html/" style="display: block; padding: 15px 0; color: #10242b; text-decoration: none">Lojistik sektörü ve çalışma alanları</a></li>
-<li style="border-top: 2px solid #10242b; border-bottom: 2px solid #10242b"><a href="https://www.emreipekci.com/lojistik-staj-html/" style="display: block; padding: 15px 0; color: #10242b; text-decoration: none">Lojistikte staj</a></li>
-</ul>
+<div class="takip">
+<button type="button" class="takip-oynat" data-oynat aria-label="Yolculuğu oynat"><span class="ok" aria-hidden="true"></span></button>
+<nav class="hat" aria-label="Duraklar"><span class="hat-dolu" aria-hidden="true"></span><a href="#durak-0" data-git="0" style="--x:0.00%"><span>Bahçe</span></a><a href="#durak-1" data-git="1" style="--x:14.29%"><span>Depo</span></a><a href="#durak-2" data-git="2" style="--x:28.57%"><span>Kara yolu</span></a><a href="#durak-3" data-git="3" style="--x:42.86%"><span>Gümrük</span></a><a href="#durak-4" data-git="4" style="--x:57.14%"><span>Deniz yolu</span></a><a href="#durak-5" data-git="5" style="--x:71.43%"><span>Hava yolu</span></a><a href="#durak-6" data-git="6" style="--x:85.71%"><span>Demir yolu</span></a><a href="#durak-7" data-git="7" style="--x:100.00%"><span>Teslim</span></a><span class="hat-kutu" aria-hidden="true"></span></nav>
+<p class="takip-yazi" aria-hidden="true"><b data-durum>Fındık toplandı</b><span data-vakit>1. gün, şafak</span></p>
+<button type="button" class="takip-tam" data-tam hidden aria-label="Tam ekran göster" title="Tam ekran göster"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</div>
+</div>
+</div>
+
+<section class="merak" aria-labelledby="merak-b">
+<div class="orta">
+<h2 id="merak-b">Neyi merak ediyorsunuz?</h2>
+<button type="button" class="buyuk-ara" data-ara><span>Örneğin: konşimento, staj, lademetre</span></button>
+<ul class="konular"><li><a href="yazilar.html#denizyolu" style="--r:#1f63a8">Deniz yolu <span>10</span></a></li><li><a href="yazilar.html#karayolu" style="--r:#e0762f">Kara yolu <span>9</span></a></li><li><a href="yazilar.html#havayolu" style="--r:#83bcc2">Hava yolu <span>5</span></a></li><li><a href="yazilar.html#demiryolu" style="--r:#8c3b2b">Demir yolu <span>4</span></a></li><li><a href="yazilar.html#intermodal" style="--r:#cf3a21">İntermodal <span>1</span></a></li><li><a href="yazilar.html#depo" style="--r:#efb32a">Depo <span>5</span></a></li><li><a href="yazilar.html#tedarik-zinciri" style="--r:#17808a">Tedarik zinciri <span>6</span></a></li><li><a href="yazilar.html#yesil-lojistik" style="--r:#2f7d52">Yeşil lojistik <span>5</span></a></li><li><a href="yazilar.html#gumruk" style="--r:#8a5f3c">Gümrük <span>2</span></a></li><li><a href="yazilar.html#kavramlar" style="--r:#b93a78">Kavramlar <span>12</span></a></li><li><a href="yazilar.html#lojistik-bolumu" style="--r:#dd9f86">Lojistik bölümü <span>6</span></a></li><li><a href="yazilar.html#soru-cevap" style="--r:#f4efe2">Soru cevap <span>31</span></a></li></ul>
 </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 88px 20px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px">
-<div data-picture-slot style="flex: 0 1 380px; width: 380px; aspect-ratio: 4 / 5; background: #dcebec; display: flex; align-items: center; justify-content: center; color: #0b3f47; font-weight: 600">Emre Hoca’nın fotoğrafı</div>
-<div style="flex: 1 1 480px; min-width: 0">
-<h2 style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.08; font-weight: 800; text-wrap: balance">Sektörden kürsüye: Dr.&nbsp;Öğr.&nbsp;Üyesi Emre&nbsp;İpekçi</h2>
-<p style="margin: 20px 0 0; max-width: 620px; font-size: 18px">Samsun’da başlayan yolculuk İstanbul’da lojistik eğitimi, Schenker Arkas ve DHL gibi firmalarda sektör deneyimiyle sürdü. Artvin Çoruh Üniversitesi’ndeki yaklaşık 8 yılın ardından Şubat 2024’te Giresun Üniversitesi Görele Uygulamalı Bilimler Yüksekokulu Lojistik Yönetimi Bölümüne atandı.</p>
-<p style="margin: 24px 0 0"><a href="hakkimda.html" style="font-weight: 700">Hikâyenin tamamı</a></p>
+<section class="tezgah" aria-labelledby="tezgah-b">
+<div class="orta">
+<header class="bolum-bas"><h2 id="tezgah-b">Okumak&nbsp;yetmez, deneyin</h2><p>Derste ve stajda işe yarayacak dört araç. Hepsi tarayıcınızda çalışır, girdiğiniz bilgi hiçbir yere gitmez.</p></header>
+<div class="tezgah-ic">
+<a class="tz-yukle" href="konteyner-yukleme.html"><img src="varlik/gorsel/yukleme.webp" alt="Kolilerle dolmakta olan açık kapılı bir konteyner" width="1200" height="800" loading="lazy"><span class="tz-ad">Konteyner yükleme</span><span class="tz-kisa">Kolinizin ölçüsünü yazın, konteynere kaç tane sığdığını üç boyutlu görün.</span></a>
+<div class="tz-no" id="mini-no"><h3><a href="konteyner-no.html">Konteyner numarası</a></h3><form class="no-form mini" data-no-form novalidate>
+<label for="no-gir">Kutunun yan yüzündeki on bir hane</label>
+<input id="no-gir" class="no-gir" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="15" value="MSCU 639870 5" aria-describedby="no-sonuc">
+<p id="no-sonuc" class="no-sonuc" data-no-sonuc aria-live="polite"></p>
+</form></div>
+<div class="tz-ucret" id="mini-ucret"><h3><a href="ucrete-esas-agirlik.html">Ücrete esas ağırlık</a></h3><form class="ucret-form mini" data-ucret-form novalidate>
+<div class="alanlar"><label>Hacim (m³)<input type="number" inputmode="decimal" name="hacim" min="0" step="0.01" value="4"></label><label>Tartı (kg)<input type="number" inputmode="decimal" name="kilo" min="0" step="1" value="900"></label></div>
+<ul class="ucret-sonuc" data-ucret-sonuc aria-live="polite"></ul>
+</form></div>
+<a class="tz-inco" href="incoterms.html"><span class="tz-ad">Incoterms 2020</span><span class="tz-harf" aria-hidden="true"><i style="--y:0">EXW</i><i style="--y:1">FCA</i><i style="--y:2">FAS</i><i style="--y:3">FOB</i><i style="--y:4">CFR</i><i style="--y:5">CIF</i><i style="--y:6">CPT</i><i style="--y:7">CIP</i><i style="--y:8">DAP</i><i style="--y:9">DPU</i><i style="--y:10">DDP</i></span><span class="tz-kisa">On bir teslim şeklinde masrafı ve riski kimin, nereye kadar taşıdığını izleyin.</span></a>
 </div>
 </div>
 </section>
 
-<section id="ders-notlari" style="display: flex; flex-wrap: wrap">
-<div style="flex: 1 1 440px; min-width: 0; padding: 64px max(20px, calc(50vw - 600px)) 64px max(20px, calc((100vw - 1200px) / 2)); padding-right: 48px; background: #1d5fa6; color: #ffffff">
-<h2 style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 800">Ders notları</h2>
-<p style="margin: 14px 0 26px; max-width: 420px">Derslerde kullanılan notların tamamı tek klasörde.</p>
-<a href="https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ" style="display: inline-block; padding: 13px 24px; background: #ffffff; color: #1d5fa6; font-weight: 700; text-decoration: none">Notları indir</a>
+<section class="saha-bolum" aria-labelledby="saha-b">
+<div class="orta">
+<header class="bolum-bas"><h2 id="saha-b">108&nbsp;yazı, 108&nbsp;konteyner</h2><p>Her kutu bir yazı, rengi konusu. Üstüne gelin ya da dokunun, içinde ne olduğunu görün.</p></header>
+<div class="saha" data-saha>
+<p class="saha-etiket" data-saha-etiket aria-live="polite"><span>Bir kutu seçin.</span></p>
+<ol class="saha-yillar" style="--en-cok:37"><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/biraz-daha-onem-lutfen-html/" style="--r:#e0762f" data-k="K" data-t="8 Mart 2010" data-n="EMRU 201001 9" data-b="Biraz Daha Önem Lütfen"></a><a tabindex="-1" href="https://www.emreipekci.com/globallesme-turkiye-ve-lojistik-html/" style="--r:#6c7f87" data-k="G" data-t="4 Nisan 2010" data-n="EMRU 201002 4" data-b="Globalleşme Türkiye ve Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/karayolu-tasimaciligi-html/" style="--r:#e0762f" data-k="K" data-t="22 Nisan 2010" data-n="EMRU 201003 0" data-b="Karayolu Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/hava-kargo-tasimaciligi-html/" style="--r:#83bcc2" data-k="H" data-t="12 Haziran 2010" data-n="EMRU 201004 5" data-b="Hava Kargo Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistigin-en-onemli-kismi-depo-html/" style="--r:#efb32a" data-k="P" data-t="9 Temmuz 2010" data-n="EMRU 201005 0" data-b="Lojistiğin en Önemli Kısmı: Depo"></a><a tabindex="-1" href="https://www.emreipekci.com/sap-ve-lojistik-surece-katkisi-html/" style="--r:#6c7f87" data-k="G" data-t="20 Ağustos 2010" data-n="EMRU 201006 6" data-b="SAP ve Lojistik Sürece Etkisi"></a><a tabindex="-1" href="https://www.emreipekci.com/sap-da-kullanilan-bazi-lojistik-transectionlari-html/" style="--r:#6c7f87" data-k="G" data-t="25 Ağustos 2010" data-n="EMRU 201007 1" data-b="SAP’da Kullanılan Bazı Lojistik Komutları"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-eksen-kaymasi-html/" style="--r:#6c7f87" data-k="G" data-t="8 Ekim 2010" data-n="EMRU 201008 7" data-b="Lojistikte Eksen Kayması"></a><a tabindex="-1" href="https://www.emreipekci.com/ilk-uluslararasi-lojistik-ussumuz-html/" style="--r:#e0762f" data-k="K" data-t="18 Ekim 2010" data-n="EMRU 201009 2" data-b="İlk Uluslararası Lojistik Üssümüz"></a><a tabindex="-1" href="https://www.emreipekci.com/gumruk-mustesarliginin-gorev-ve-sorumluluklari-html/" style="--r:#8a5f3c" data-k="U" data-t="27 Ekim 2010" data-n="EMRU 201010 6" data-b="Gümrük Müsteşarlığının Görev ve Sorumlulukları"></a><a tabindex="-1" href="https://www.emreipekci.com/logitrans-2010-html/" style="--r:#e0762f" data-k="K" data-t="6 Kasım 2010" data-n="EMRU 201011 1" data-b="Logitrans 2010"></a><a tabindex="-1" href="https://www.emreipekci.com/post-modern-lojistik-html/" style="--r:#b93a78" data-k="N" data-t="31 Aralık 2010" data-n="EMRU 201012 7" data-b="Post Modern Lojistik"></a></div><p><b>2010</b> <span>12 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/once-yesil-insan-sonra-yesil-lojistik-html/" style="--r:#2f7d52" data-k="Y" data-t="12 Mayıs 2011" data-n="EMRU 201101 5" data-b="Önce Yeşil İnsan, Sonra Yeşil Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-ve-bilgi-teknolojileri-kullanimi-html/" style="--r:#6c7f87" data-k="G" data-t="22 Mayıs 2011" data-n="EMRU 201102 0" data-b="Lojistikte Bilgi Teknolojileri Kullanımı"></a><a tabindex="-1" href="https://www.emreipekci.com/kara-operasyon-sureci-html/" style="--r:#e0762f" data-k="K" data-t="20 Temmuz 2011" data-n="EMRU 201103 6" data-b="Kara Operasyon Süreci"></a><a tabindex="-1" href="https://www.emreipekci.com/tercih-doneminde-lojistik-html/" style="--r:#1f63a8" data-k="DKHR" data-t="21 Temmuz 2011" data-n="EMRU 201104 1" data-b="Tercih Döneminde Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunde-sirket-birlesmeleri-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201105 7" data-b="Lojistik Sektöründe Şirket Birleşmeleri"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-bolumu-lisans-ve-onlisans-farki-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201106 2" data-b="Lojistik Bölümü Lisans ve Önlisans Farkı"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-ve-yabanci-dil-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201107 8" data-b="Lojistik ve Yabancı Dil"></a><a tabindex="-1" href="https://www.emreipekci.com/ozel-veya-vakif-universitelerinde-lojistik-okumak-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201108 3" data-b="Özel veya Vakıf Üniversitelerinde Lojistik Okumak"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-is-yasami-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201109 9" data-b="Lojistikte İş Yaşamı"></a><a tabindex="-1" href="https://www.emreipekci.com/dogru-okulu-secebilmek-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201110 2" data-b="Doğru Okulu Seçebilmek"></a><a tabindex="-1" href="https://www.emreipekci.com/dogru-tercih-yapabilmek-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201111 8" data-b="Doğru Tercih Yapabilmek"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-bolumunun-gelecegi-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201112 3" data-b="Lojistik Bölümünün Geleceği"></a><a tabindex="-1" href="https://www.emreipekci.com/is-basvuru-sureci-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201113 9" data-b="İş Başvuru Süreci"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-okumak-html/" style="--r:#f4efe2" data-k="Q" data-t="21 Kasım 2011" data-n="EMRU 201114 4" data-b="Lojistik Okumak"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunun-gercek-buyuklugu-html/" style="--r:#6c7f87" data-k="G" data-t="23 Kasım 2011" data-n="EMRU 201115 0" data-b="Lojistik Sektörünün Gerçek Büyüklüğü"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-farkindalik-olusturmak-html/" style="--r:#6c7f87" data-k="G" data-t="29 Kasım 2011" data-n="EMRU 201116 5" data-b="Lojistikte Farkındalık Oluşturmak"></a><a tabindex="-1" href="https://www.emreipekci.com/komsularimizla-yasanan-problemler-html/" style="--r:#f4efe2" data-k="Q" data-t="3 Aralık 2011" data-n="EMRU 201117 0" data-b="Komşularımızla Yaşanan Problemler"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-musteri-iliskileri-html/" style="--r:#6c7f87" data-k="G" data-t="3 Aralık 2011" data-n="EMRU 201118 6" data-b="Lojistik’te Müşteri İlişkileri"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-nedir-html/" style="--r:#b93a78" data-k="NDKHR" data-t="7 Aralık 2011" data-n="EMRU 201119 1" data-b="Lojistik Nedir"></a><a tabindex="-1" href="https://www.emreipekci.com/4-lojistik-gunu-html/" style="--r:#6c7f87" data-k="G" data-t="12 Aralık 2011" data-n="EMRU 201120 5" data-b="4. Lojistik Günü"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-etkinlik-alani-olusturmak-html/" style="--r:#f4efe2" data-k="Q" data-t="16 Aralık 2011" data-n="EMRU 201121 0" data-b="Lojistik Etkinlik Alanı Oluşturmak"></a><a tabindex="-1" href="https://www.emreipekci.com/depo-yonetimi-ve-kurulum-sureci-html/" style="--r:#efb32a" data-k="P" data-t="22 Aralık 2011" data-n="EMRU 201122 6" data-b="Depo Yönetimi ve Kurulum Süreci"></a><a tabindex="-1" href="https://www.emreipekci.com/sap-egitimleri-html/" style="--r:#f4efe2" data-k="Q" data-t="28 Aralık 2011" data-n="EMRU 201123 1" data-b="SAP Eğitimleri"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-firmalarinin-gelecek-hedefleri-html/" style="--r:#6c7f87" data-k="G" data-t="30 Aralık 2011" data-n="EMRU 201124 7" data-b="Lojistik Firmalarının Gelecek Hedefleri"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-bolumu-olan-universiteler-html/" style="--r:#dd9f86" data-k="O" data-t="30 Aralık 2011" data-n="EMRU 201125 2" data-b="Lojistik Bölümü Olan Üniversiteler (2016 güncel)"></a></div><p><b>2011</b> <span>25 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunde-yer-almak-html/" style="--r:#f4efe2" data-k="Q" data-t="4 Ocak 2012" data-n="EMRU 201201 1" data-b="Lojistik Sektöründe Yer Almak"></a><a tabindex="-1" href="https://www.emreipekci.com/ankara-lojistik-ussu-html/" style="--r:#f4efe2" data-k="Q" data-t="5 Ocak 2012" data-n="EMRU 201202 7" data-b="Ankara Lojistik Üssü"></a><a tabindex="-1" href="https://www.emreipekci.com/ozellestiremediklerimizden-misiniz-html/" style="--r:#8c3b2b" data-k="R" data-t="10 Ocak 2012" data-n="EMRU 201203 2" data-b="Özelleştiremediklerimizden Misiniz?"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-bolumu-okumak-html/" style="--r:#f4efe2" data-k="Q" data-t="16 Ocak 2012" data-n="EMRU 201204 8" data-b="Lojistik Bölümü Okumak"></a><a tabindex="-1" href="https://www.emreipekci.com/havayolu-tasimaciligi-html/" style="--r:#83bcc2" data-k="H" data-t="26 Ocak 2012" data-n="EMRU 201205 3" data-b="Havayolu Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/yesil-lojistik-uygulamalari-html/" style="--r:#2f7d52" data-k="Y" data-t="28 Ocak 2012" data-n="EMRU 201206 9" data-b="Yeşil Lojistik Uygulamaları"></a><a tabindex="-1" href="https://www.emreipekci.com/aof-lojistik-bolumu-html/" style="--r:#f4efe2" data-k="Q" data-t="8 Şubat 2012" data-n="EMRU 201207 4" data-b="AÖF Lojistik Bölümü"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunun-temel-aktorleri/" style="--r:#b93a78" data-k="N" data-t="14 Şubat 2012" data-n="EMRU 201208 0" data-b="Lojistik Sektörünün Temel Aktörleri"></a><a tabindex="-1" href="https://www.emreipekci.com/freight-forwarder-nedir-html/" style="--r:#6c7f87" data-k="G" data-t="19 Şubat 2012" data-n="EMRU 201209 5" data-b="Freight Forwarder Nedir"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunde-tasiyici-isletmeler-html/" style="--r:#1f63a8" data-k="DKHR" data-t="28 Şubat 2012" data-n="EMRU 201210 9" data-b="Lojistik Sektöründe Taşıyıcı İşletmeler"></a><a tabindex="-1" href="https://www.emreipekci.com/denizyolu-tasimaciligi-html/" style="--r:#1f63a8" data-k="D" data-t="13 Mart 2012" data-n="EMRU 201211 4" data-b="Denizyolu Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/merhaba-lojistik-html/" style="--r:#b93a78" data-k="N" data-t="13 Mart 2012" data-n="EMRU 201212 0" data-b="Merhaba Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunde-calismak-html/" style="--r:#f4efe2" data-k="Q" data-t="14 Mart 2012" data-n="EMRU 201213 5" data-b="Lojistik Sektöründe Çalışmak"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektoru-html/" style="--r:#f4efe2" data-k="Q" data-t="18 Mart 2012" data-n="EMRU 201214 0" data-b="Lojistik Sektörü"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-tercih-html/" style="--r:#f4efe2" data-k="Q" data-t="19 Mart 2012" data-n="EMRU 201215 6" data-b="Lojistik Tercih"></a><a tabindex="-1" href="https://www.emreipekci.com/konteyner-tasimaciligi-html/" style="--r:#1f63a8" data-k="DK" data-t="21 Mart 2012" data-n="EMRU 201216 1" data-b="Konteyner Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/dunyada-konteyner-tasimaciligi-html/" style="--r:#1f63a8" data-k="D" data-t="28 Mart 2012" data-n="EMRU 201217 7" data-b="Dünya’da Konteyner Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-ve-inovasyon-html/" style="--r:#b93a78" data-k="N" data-t="7 Nisan 2012" data-n="EMRU 201218 2" data-b="Lojistik ve İnovasyon"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-ve-dis-ticaret-html/" style="--r:#f4efe2" data-k="Q" data-t="9 Nisan 2012" data-n="EMRU 201219 8" data-b="Lojistik ve Dış Ticaret"></a><a tabindex="-1" href="https://www.emreipekci.com/tersine-lojistik-html/" style="--r:#6c7f87" data-k="G" data-t="17 Nisan 2012" data-n="EMRU 201220 1" data-b="Tersine Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/turkiyede-konteyner-tasimaciligi/" style="--r:#1f63a8" data-k="D" data-t="20 Nisan 2012" data-n="EMRU 201221 7" data-b="Türkiye’de Konteyner Taşımacılığı"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-depo-yatirimlari-html/" style="--r:#efb32a" data-k="P" data-t="28 Nisan 2012" data-n="EMRU 201222 2" data-b="Lojistik Depo Yatırımları"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-yuksek-lisans-html/" style="--r:#f4efe2" data-k="Q" data-t="5 Mayıs 2012" data-n="EMRU 201223 8" data-b="Lojistikte Yüksek Lisans"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-dis-kaynak-kullanimi-html/" style="--r:#6c7f87" data-k="G" data-t="10 Mayıs 2012" data-n="EMRU 201224 3" data-b="Lojistik Dış Kaynak Kullanımı"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-is-basvurulari-html/" style="--r:#f4efe2" data-k="Q" data-t="18 Mayıs 2012" data-n="EMRU 201225 9" data-b="Lojistik İş Başvuruları"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-is-imkanlari-html/" style="--r:#f4efe2" data-k="Q" data-t="19 Mayıs 2012" data-n="EMRU 201226 4" data-b="Lojistik İş İmkanları"></a><a tabindex="-1" href="https://www.emreipekci.com/sdu-1-lojistik-gunleri-html/" style="--r:#8a9a4b" data-k="S" data-t="1 Haziran 2012" data-n="EMRU 201227 0" data-b="SDÜ 1. Lojistik Günleri"></a><a tabindex="-1" href="https://www.emreipekci.com/uluslararasi-lojistik-ve-ticaret-bolumu-html/" style="--r:#f4efe2" data-k="Q" data-t="9 Haziran 2012" data-n="EMRU 201228 5" data-b="Uluslararası Lojistik ve Ticaret Bölümü"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektorunde-calismak-2-html/" style="--r:#f4efe2" data-k="Q" data-t="18 Haziran 2012" data-n="EMRU 201229 0" data-b="Lojistik Sektöründe Çalışmak-2"></a><a tabindex="-1" href="https://www.emreipekci.com/tersine-lojistikte-surec-yonetimi-html/" style="--r:#6c7f87" data-k="G" data-t="25 Haziran 2012" data-n="EMRU 201230 4" data-b="Tersine Lojistikte Süreç Yönetimi"></a><a tabindex="-1" href="https://www.emreipekci.com/dis-ticaretde-yeni-pazarlar-html/" style="--r:#6c7f87" data-k="G" data-t="30 Haziran 2012" data-n="EMRU 201231 0" data-b="Dış Ticaret’de Yeni Pazarlar"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-staj-html/" style="--r:#f4efe2" data-k="Q" data-t="9 Temmuz 2012" data-n="EMRU 201232 5" data-b="Lojistik Staj"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-is-imkanlari-2-html/" style="--r:#f4efe2" data-k="Q" data-t="14 Temmuz 2012" data-n="EMRU 201233 0" data-b="Lojistik İş İmkanları (Temmuz 2012)"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-sektoru-ve-calisma-alanlari-html/" style="--r:#f4efe2" data-k="QN" data-t="22 Ağustos 2012" data-n="EMRU 201234 6" data-b="Lojistik Sektörü ve Çalışma Alanları"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-tecrube-html/" style="--r:#f4efe2" data-k="Q" data-t="9 Ekim 2012" data-n="EMRU 201235 1" data-b="Lojistikte Tecrübe"></a><a tabindex="-1" href="https://www.emreipekci.com/16-itu-sektor-gunleri/" style="--r:#6c7f87" data-k="G" data-t="21 Ekim 2012" data-n="EMRU 201236 7" data-b="16. İTÜ Sektör Günleri"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-egitimi-html/" style="--r:#f4efe2" data-k="Q" data-t="20 Aralık 2012" data-n="EMRU 201237 2" data-b="Lojistik Eğitimi"></a></div><p><b>2012</b> <span>37 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/yesil-lojistik/" style="--r:#2f7d52" data-k="Y" data-t="2 Şubat 2013" data-n="EMRU 201301 8" data-b="Yeşil Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/ege-universitesi-lojistikte-insan-kaynaklari-zirvesi-html/" style="--r:#8a9a4b" data-k="S" data-t="25 Mart 2013" data-n="EMRU 201302 3" data-b="Ege Üniversitesi Lojistikte İnsan Kaynakları Zirvesi"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-lisans-bolumleri-html/" style="--r:#dd9f86" data-k="O" data-t="1 Nisan 2013" data-n="EMRU 201303 9" data-b="Lojistik Lisans Bölümleri (2016 güncel)"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-onlisans-bolumleri-html/" style="--r:#dd9f86" data-k="O" data-t="2 Nisan 2013" data-n="EMRU 201304 4" data-b="Lojistik Önlisans Bölümleri (2016 güncel)"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-yesil-cozumler-html/" style="--r:#2f7d52" data-k="Y" data-t="22 Nisan 2013" data-n="EMRU 201305 0" data-b="Lojistikte Yeşil Çözümler"></a><a tabindex="-1" href="https://www.emreipekci.com/duzce-universitesi-kariyerim-lojistik-semineri-html/" style="--r:#8a9a4b" data-k="S" data-t="15 Mayıs 2013" data-n="EMRU 201306 5" data-b="Düzce Üniversitesi Kariyerim Lojistik Semineri"></a><a tabindex="-1" href="https://www.emreipekci.com/gumushane-universitesi-kariyerim-lojistik-semineri-html/" style="--r:#8a9a4b" data-k="S" data-t="15 Mayıs 2013" data-n="EMRU 201307 0" data-b="Gümüşhane Üniversitesi Kariyerim Lojistik Semineri"></a><a tabindex="-1" href="https://www.emreipekci.com/tehditleri-firsata-cevirmek-html/" style="--r:#1f63a8" data-k="D" data-t="29 Ağustos 2013" data-n="EMRU 201308 6" data-b="Tehditleri Fırsata Çevirmek"></a><a tabindex="-1" href="https://www.emreipekci.com/agri-universitesi-lojistik-semineri-html/" style="--r:#8a9a4b" data-k="S" data-t="13 Aralık 2013" data-n="EMRU 201309 1" data-b="Ağrı Üniversitesi Lojistik Semineri"></a></div><p><b>2013</b> <span>9 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/lojistik-html/" style="--r:#b93a78" data-k="NO" data-t="1 Şubat 2014" data-n="EMRU 201401 4" data-b="Lojistik (2014)"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistikte-yenilikci-uygulamalar-html/" style="--r:#6c7f87" data-k="G" data-t="8 Şubat 2014" data-n="EMRU 201402 0" data-b="Lojistikte Yenilikçi Uygulamalar"></a><a tabindex="-1" href="https://www.emreipekci.com/yesil-farkindalik-ve-yesil-tedarik-zinciri-yonetimi-html/" style="--r:#2f7d52" data-k="YT" data-t="29 Nisan 2014" data-n="EMRU 201403 5" data-b="Yeşil Farkındalık ve Yeşil Tedarik Zinciri Yönetimi"></a><a tabindex="-1" href="https://www.emreipekci.com/istanbul-kavram-myo-kariyerim-lojistik-semineri-html/" style="--r:#8a9a4b" data-k="S" data-t="25 Mayıs 2014" data-n="EMRU 201404 0" data-b="İstanbul Kavram MYO Kariyerim Lojistik Semineri"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-akil-html/" style="--r:#17808a" data-k="TN" data-t="24 Ekim 2014" data-n="EMRU 201405 6" data-b="Lojistik Akıl"></a><a tabindex="-1" href="https://www.emreipekci.com/isik-universitesi-kariyerim-lojistik-semineri/" style="--r:#8a9a4b" data-k="S" data-t="14 Kasım 2014" data-n="EMRU 201406 1" data-b="Işık Üniversitesi Kariyerim Lojistik Semineri"></a><a tabindex="-1" href="https://www.emreipekci.com/dahilde-isleme-rejimi-html/" style="--r:#8a5f3c" data-k="U" data-t="14 Aralık 2014" data-n="EMRU 201407 7" data-b="Dahilde İşleme Rejimi"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-akil-2-html/" style="--r:#17808a" data-k="TN" data-t="25 Aralık 2014" data-n="EMRU 201408 2" data-b="Lojistik Akıl-2"></a></div><p><b>2014</b> <span>8 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/depolama-antrepo-roportaj-html/" style="--r:#efb32a" data-k="P" data-t="19 Nisan 2015" data-n="EMRU 201501 0" data-b="Depolama Antrepo Röportaj"></a><a tabindex="-1" href="https://www.emreipekci.com/hacettepe-universitesi-lojistik-ulasim-paneli-html/" style="--r:#8a9a4b" data-k="S" data-t="19 Mayıs 2015" data-n="EMRU 201502 6" data-b="Hacettepe Üniversitesi Lojistik-Ulaşım Paneli"></a><a tabindex="-1" href="https://www.emreipekci.com/depolama-antrepo-roportaj-2-html/" style="--r:#efb32a" data-k="P" data-t="11 Haziran 2015" data-n="EMRU 201503 1" data-b="Depolama Antrepo Röportaj-2"></a><a tabindex="-1" href="https://www.emreipekci.com/tedarik-zinciri-html/" style="--r:#17808a" data-k="T" data-t="21 Eylül 2015" data-n="EMRU 201504 7" data-b="Tedarik Zinciri"></a></div><p><b>2015</b> <span>4 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/terorun-lojistigi/" style="--r:#6c7f87" data-k="G" data-t="14 Mart 2016" data-n="EMRU 201601 7" data-b="Terörün Lojistiği"></a><a tabindex="-1" href="https://www.emreipekci.com/balikesir-universitesi-lojistik-semineri/" style="--r:#8a9a4b" data-k="S" data-t="12 Mayıs 2016" data-n="EMRU 201602 2" data-b="Balıkesir Üniversitesi Lojistik Semineri"></a><a tabindex="-1" href="https://www.emreipekci.com/gelecekte-lojistik-sektorunu-neler-bekliyor/" style="--r:#6c7f87" data-k="G" data-t="22 Mayıs 2016" data-n="EMRU 201603 8" data-b="Gelecekte Lojistik Sektörünü Neler Bekliyor?"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-genel-sorular/" style="--r:#dd9f86" data-k="O" data-t="19 Temmuz 2016" data-n="EMRU 201604 3" data-b="Lojistik Bölümünü Tercih Etmeyi Planlayan Öğrencilerin Aklına Takılan Sorular-1"></a><a tabindex="-1" href="https://www.emreipekci.com/lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-sorular-2/" style="--r:#dd9f86" data-k="O" data-t="19 Temmuz 2016" data-n="EMRU 201605 9" data-b="Lojistik Bölümünü Tercih Etmeyi Planlayan Öğrencilerin Aklına Takılan Sorular-2"></a><a tabindex="-1" href="https://www.emreipekci.com/uluslararasi-ticarette-tercume-problemleri/" style="--r:#6c7f87" data-k="G" data-t="16 Kasım 2016" data-n="EMRU 201606 4" data-b="Uluslararası Ticarette Tercüme Problemleri"></a></div><p><b>2016</b> <span>6 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/tedarik-zinciri-yonetiminde-yeni-yaklasimlar/" style="--r:#17808a" data-k="T" data-t="21 Şubat 2017" data-n="EMRU 201701 3" data-b="Tedarik Zinciri Yönetiminde Yeni Yaklaşımlar"></a></div><p><b>2017</b> <span>1 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/intermodal-tasimacilik-konteyner/" style="--r:#1f63a8" data-k="D" data-t="28 Mayıs 2018" data-n="EMRU 201801 0" data-b="İntermodal Taşımacılık ve Konteyner"></a></div><p><b>2018</b> <span>1 yazı</span></p></li><li><div class="istif" aria-hidden="true"><a tabindex="-1" href="https://www.emreipekci.com/lojistik/" style="--r:#b93a78" data-k="N" data-t="12 Mart 2019" data-n="EMRU 201901 6" data-b="Lojistik"></a><a tabindex="-1" href="https://www.emreipekci.com/tedarik-zinciri-yonetimi/" style="--r:#17808a" data-k="TN" data-t="19 Mart 2019" data-n="EMRU 201902 1" data-b="Tedarik Zinciri Yönetimi"></a><a tabindex="-1" href="ucrete-esas-agirlik.html" style="--r:#1f63a8" data-k="DN" data-t="2 Nisan 2019" data-n="EMRU 201903 7" data-b="Ücrete Esas Ağırlık (Chargeable Weight)"></a><a tabindex="-1" href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" style="--r:#cf3a21" data-k="M" data-t="11 Nisan 2019" data-n="EMRU 201904 2" data-b="Taşımacılık Modelleri ve İntermodal Taşımacılık"></a><a tabindex="-1" href="https://www.emreipekci.com/loderin-lojistik-egitim-standartlari-les-projesi-kapsaminda-ii-egitimcinin-egitimi-programi-gerceklestirildi/" style="--r:#6c7f87" data-k="G" data-t="17 Nisan 2019" data-n="EMRU 201905 8" data-b="LODER Lojistik Eğitim Standartları: II. “Eğitimcinin Eğitimi” Programı"></a></div><p><b>2019</b> <span>5 yazı</span></p></li></ol>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; padding: 64px 48px; background: #2f7a4f; color: #ffffff">
-<h2 style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 800">Lojistik kulübünüz mü var?</h2>
-<p style="margin: 14px 0 26px; max-width: 420px">Üniversitenizin kulübünü kaydedin, etkinlikler için iletişimde kalalım.</p>
-<a href="soru-sor.html#kulup" style="display: inline-block; padding: 13px 24px; background: #ffffff; color: #22603d; font-weight: 700; text-decoration: none">Kulübünü kaydet</a>
+<div class="son-yazilar"><h3>Son yazılar</h3><ol><li><a href="https://www.emreipekci.com/tasimacilik-modelleri-ve-intermodal-tasimacilik/" target="_blank" rel="noopener">Taşımacılık Modelleri ve İntermodal Taşımacılık</a><time datetime="2019-04-11">11 Nisan 2019</time></li><li><a href="ucrete-esas-agirlik.html">Ücrete Esas Ağırlık (Chargeable Weight)</a><time datetime="2019-04-02">2 Nisan 2019</time></li><li><a href="https://www.emreipekci.com/tedarik-zinciri-yonetimi/" target="_blank" rel="noopener">Tedarik Zinciri Yönetimi</a><time datetime="2019-03-19">19 Mart 2019</time></li><li><a href="https://www.emreipekci.com/lojistik/" target="_blank" rel="noopener">Lojistik</a><time datetime="2019-03-12">12 Mart 2019</time></li><li><a href="https://www.emreipekci.com/intermodal-tasimacilik-konteyner/" target="_blank" rel="noopener">İntermodal Taşımacılık ve Konteyner</a><time datetime="2018-05-28">28 Mayıs 2018</time></li></ol><p><a class="dugme petrol" href="yazilar.html">108 yazının tamamı</a></p></div>
 </div>
 </section>
 
-<footer style="background: #10242b; color: #dcebec">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 48px; max-width: 1240px; margin: 0 auto; padding: 52px 20px">
-<div style="flex: 1 1 320px; min-width: 0"><strong style="font-size: 22px; font-weight: 800; font-stretch: 112%; color: #ffffff">Emre İpekçi</strong><p style="margin: 8px 0 0; max-width: 380px; font-size: 16px">Lojistik ve tedarik zinciri üzerine yazılar, 2010’dan beri.</p><p style="margin: 14px 0 0; font-size: 15px">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="https://www.emreipekci.com/" style="color: #ffffff">www.emreipekci.com</a></p></div>
-<nav aria-label="Alt menü" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 16px">
-<a href="yazilar.html" style="color: #ffffff; padding: 10px 0">Yazılar</a>
-<a href="hakkimda.html" style="color: #ffffff; padding: 10px 0">Hakkımda</a>
-<a href="soru-sor.html" style="color: #ffffff; padding: 10px 0">İletişim</a>
-<a href="https://www.facebook.com/lojistik.emreipekci" style="color: #ffffff; padding: 10px 0">Facebook</a>
-<a href="https://www.x.com/emreipekci" style="color: #ffffff; padding: 10px 0">X</a>
-<a href="https://www.linkedin.com/in/emreipekci/" style="color: #ffffff; padding: 10px 0">LinkedIn</a>
-</nav>
+<section class="ogrenci" aria-labelledby="ogrenci-b">
+<div class="orta">
+<h2 id="ogrenci-b">Lojistik bölümünü mü düşünüyorsunuz?</h2>
+<p>Tercih döneminde en çok sorulanlar ve yanıtları. Okuduktan sonra aklınızda kalan olursa <a href="soru-sor.html">sorun</a>.</p>
+<ul class="ogrenci-liste"><li><a href="https://www.emreipekci.com/lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-genel-sorular/" target="_blank" rel="noopener">Aklınıza takılan sorular, 1. bölüm</a></li><li><a href="https://www.emreipekci.com/lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-sorular-2/" target="_blank" rel="noopener">Aklınıza takılan sorular, 2. bölüm</a></li><li><a href="https://www.emreipekci.com/lojistik-bolumu-lisans-ve-onlisans-farki-html/" target="_blank" rel="noopener">Lisans ve ön lisans arasındaki fark</a></li><li><a href="https://www.emreipekci.com/lojistik-sektoru-ve-calisma-alanlari-html/" target="_blank" rel="noopener">Sektör ve çalışma alanları</a></li><li><a href="https://www.emreipekci.com/lojistik-staj-html/" target="_blank" rel="noopener">Staj nerede, nasıl yapılır?</a></li><li><a href="https://www.emreipekci.com/lojistikte-yuksek-lisans-html/" target="_blank" rel="noopener">Yüksek lisans</a></li></ul>
+</div>
+</section>
+
+<section class="hoca" aria-labelledby="hoca-b">
+<div class="orta">
+<div class="hoca-ic">
+<h2 id="hoca-b">Sektörden kürsüye</h2>
+<p>Dr. Öğr. Üyesi Emre İpekçi blogu Ocak 2010’da, lojistik öğrencisiyken açtı. Schenker Arkas’ta staj yaptı, DHL’de deniz yolu ve uluslararası tedarik zinciri işlerinde çalıştı. 2016’dan beri üniversitede ders veriyor; bugün Samsun Üniversitesi Denizcilik İşletmeleri Yönetimi Bölümünde.</p>
+<p><a class="dugme petrol" href="hakkimda.html">Hikâyesi ve yayınları</a></p>
+</div>
+<div class="hoca-yan">
+<div><h3>Ders notları</h3><p>Derslerde kullanılan notların tamamı tek klasörde.</p><p><a class="dugme sari" href="https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ" target="_blank" rel="noopener">Notları aç</a></p></div>
+<div><h3>Lojistik kulübünüz mü var?</h3><p>Üniversitenizin kulübünü yazın, etkinlikler için iletişimde kalalım.</p><p><a class="dugme sari" href="soru-sor.html#kulup">Kulübünüzü yazın</a></p></div>
+</div>
+</div>
+</section>
+
+<dialog class="ad-kutu" id="ad-kutu" aria-labelledby="ad-b"><form method="dialog"><h2 id="ad-b">Bu kutu kimin?</h2><p>Yazdığınız ad yolculuk boyunca kırmızı konteynerin üstünde durur. Yalnızca bu tarayıcıda kalır.</p><label for="ad-gir">Adınız ya da kulübünüz</label><input id="ad-gir" type="text" maxlength="20" autocomplete="off" spellcheck="false" placeholder="Örneğin: Ayşe Yılmaz"><p class="ad-onizle" aria-hidden="true"><span data-ad-onizle>EMRE İPEKÇİ</span></p><div class="ilk-dugmeler"><button class="dugme kirmizi" value="yaz">Konteynere yaz</button><button class="dugme cizgi" value="sil" formnovalidate>Emre İpekçi kalsın</button></div></form></dialog>
+<dialog class="hatira-kutu" id="hatira" aria-labelledby="hatira-b"><h2 id="hatira-b">Yolculuk hatıranız</h2><img alt="Yolculuk hatırası görseli" data-hatira-resim width="1080" height="1350"><div class="ilk-dugmeler"><button type="button" class="dugme kirmizi" data-hatira-indir>Görseli indir</button><button type="button" class="dugme cizgi" data-hatira-ad>Adı değiştir</button><button type="button" class="dugme cizgi" data-kapat>Kapat</button></div></dialog>
+</main>
+<footer class="alt">
+<div class="alt-ic">
+<p class="alt-ad" aria-hidden="true" data-sig>Emre İpekçi</p>
+<nav class="alt-baglar" aria-label="Site"><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav>
+<nav class="alt-baglar" aria-label="Profiller"><a href="https://akademik.yok.gov.tr/academician-details?authorGuidId=24AA1C34910080D0" target="_blank" rel="noopener">YÖK Akademik</a><a href="https://scholar.google.com/citations?user=m1aeLUUAAAAJ&hl=tr" target="_blank" rel="noopener">Google Scholar</a><a href="https://orcid.org/0000-0002-0389-2089" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/in/emreipekci/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.x.com/emreipekci" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/lojistik.emreipekci" target="_blank" rel="noopener">Facebook</a></nav>
+<p class="alt-not">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="https://www.emreipekci.com/">www.emreipekci.com</a></p>
 </div>
 </footer>
-</div>
-
+<dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav></dialog>
+<dialog class="ara-kutu" id="ara" aria-label="Sitede ara"></dialog>
+<script type="module" src="varlik/js/ortak.js?v=90c09000"></script>
+<script type="module" src="varlik/js/ana.js?v=e33ebd24"></script>
 </body>
 </html>

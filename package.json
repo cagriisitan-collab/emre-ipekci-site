@@ -1,0 +1,15 @@
+{
+  "name": "emre-ipekci-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "derle": "node kaynak/derle.mjs",
+    "harita": "node kaynak/harita.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "three": "0.170.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

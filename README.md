@@ -1,23 +1,53 @@
-# Emre İpekçi web sitesi: tasarım önerisi
+# emre-ipekci-site
 
-[www.emreipekci.com](https://www.emreipekci.com/) için hazırlanmış yeni tasarım önerisi. Yayındaki site değildir.
+Dr. Öğr. Üyesi Emre İpekçi'nin blogu [emreipekci.com](https://www.emreipekci.com/) için hazırlanan yeni site önerisi.
 
-| Sayfa | Dosya |
+Canlı hâli: https://cagriisitan-collab.github.io/emre-ipekci-site/
+
+Bu bir tasarım önerisidir. Yazıların tamamı Emre İpekçi'nindir ve yayındaki sitede durur; buradaki listeler oraya bağlanır. Arama motorlarına kapalıdır (`noindex`).
+
+## Sayfalar
+
+| Dosya | İçerik |
 | --- | --- |
-| Ana sayfa | `index.html` |
-| Yazılar (arama ve konu süzgeci) | `yazilar.html` |
-| Örnek yazı ve hesaplayıcı | `ucrete-esas-agirlik.html` |
-| Hakkımda | `hakkimda.html` |
-| Soru sor ve kulüp kaydı | `soru-sor.html` |
+| `index.html` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, arama, araçlar, 108 yazı |
+| `yazilar.html` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi |
+| `konteyner-yukleme.html` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
+| `incoterms.html` | On bir teslim şeklinde masraf ve risk |
+| `ucrete-esas-agirlik.html` | Deniz, kara ve hava yolu için ücrete esas ağırlık |
+| `konteyner-no.html` | ISO 6346 numarası ve kontrol basamağı |
+| `sozluk.html` | Lojistik sözlüğü (taslak tanımlar) |
+| `hakkimda.html` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
+| `soru-sor.html` | Soru ve kulüp formu (henüz bir adrese bağlı değil) |
 
-Kurulum gerekmez: `index.html` dosyasını tarayıcıda açmak yeterli.
+## Düzenleme
 
-## Bilinmesi gerekenler
+Site düz HTML, CSS ve JavaScript'tir; sunucu gerektirmez. Kökteki `.html` dosyaları ile `varlik/js` ve `varlik/css` klasörleri `kaynak/` klasöründen üretilir, elle düzenlenmez.
 
-- Yazı bağlantıları yayındaki siteye gider. Örnek yazının metni kısaltılmıştır.
-- Formlar mesaj göndermez.
-- Portre fotoğrafının yeri boştur.
-- YÖK Akademik ve Google Scholar bağlantıları şimdilik mevcut Hakkımda sayfasına gider.
-- Arama motorlarında görünmemesi için sayfalara `noindex` eklenmiştir.
+```
+npm install
+npm run derle
+```
 
-Yazıların ve içeriğin hakları Emre İpekçi’ye aittir.
+| Ne değişecek | Nerede |
+| --- | --- |
+| Yeni yazı eklemek | `kaynak/veri/yazilar.mjs` |
+| Sözlük tanımları | `kaynak/veri/sozluk.mjs` |
+| Özgeçmiş, tezler, makaleler | `kaynak/veri/hoca.mjs` |
+| Yolculuk durakları ve metinleri | `kaynak/veri/duraklar.mjs`, `kaynak/sayfalar/index.mjs` |
+| Menü ve profil bağlantıları | `kaynak/veri/site.mjs` |
+| Üç boyutlu sahne | `kaynak/js/sahne/` |
+
+## Kaynaklar
+
+- Görevler, tezler ve makaleler: [YÖK Akademik](https://akademik.yok.gov.tr/academician-details?authorGuidId=24AA1C34910080D0), 23 Aralık 2026
+- Emisyon değerleri: [Avrupa Çevre Ajansı](https://www.eea.europa.eu/en/analysis/publications/rail-and-waterborne-best-for-low-carbon-motorised-transport), AB-27 ortalaması, 2018
+- Konteyner iç ölçüleri: Hapag-Lloyd'un örnek değerleri
+- Teslim şekilleri: ICC Incoterms 2020 kurallarından sadeleştirildi
+- Harita sınırları: Natural Earth (kamu malı)
+
+## Lisanslar
+
+- Yazı tipleri [Anybody](https://github.com/Etcetera-Type-Co/Anybody) ve [Archivo](https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1; metinleri `varlik/yazi/` klasöründe
+- Üç boyutlu çizim [three.js](https://threejs.org/), MIT; metni `varlik/lisans/` klasöründe
+- Yazılar, ad ve özgeçmiş Emre İpekçi'ye aittir
