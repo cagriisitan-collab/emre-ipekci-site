@@ -17,8 +17,8 @@ export async function cevir(html, f) {
   async function bloklar(kok, kalip = 'paragraph', oz = null) {
     const cikti = []; let satir = [];
     const kes = () => {
-      const s = kirp(satir); satir = []; if (!s.length) return;
-      cikti.push({ type: kalip, ...(oz ? { attrs: { ...oz } } : {}), content: s });
+      for (const p of kalip === 'paragraph' ? paragraflar(satir) : [satir]) { const s = kirp(p); if (s.length) cikti.push({ type: kalip, ...(oz ? { attrs: { ...oz } } : {}), content: s }); }
+      satir = [];
     };
     const metin = (t, isaret) => { t = t.replace(/[\s\u00a0\u200b\ufeff]+/g, ' '); if (!t) return; const son = satir.at(-1); if (son?.type === 'text' && son.text.endsWith(' ') && t.startsWith(' ')) t = t.slice(1); if (!t) return; satir.push({ type: 'text', text: t, ...(isaret.length ? { marks: isaret } : {}) }); };
     async function gez(d, isaret) {
@@ -50,6 +50,14 @@ export async function cevir(html, f) {
   }
 
   return { type: 'doc', content: duzelt(await bloklar(belge.body)) };
+}
+
+/** Eski yazılarda paragraflar çoğu kez satır sonuyla (br) ayrılmış. Boş satır ya da uzun iki satırın arası paragraf sınırı sayılır; kısa satırlar alt alta kalır. */
+function paragraflar(L) {
+  const satirlar = [[]]; for (const x of L) if (x.type === 'hard_break') satirlar.push([]); else satirlar.at(-1).push(x);
+  const boy = (s) => s.reduce((n, x) => n + x.text.trim().length, 0), o = []; let onceki = 0;
+  for (const s of satirlar) { const n = boy(s); if (!n) { onceki = -1; continue; } if (!o.length || onceki === -1 || (onceki > 140 && n > 60)) o.push([...s]); else o.at(-1).push({ type: 'hard_break' }, ...s); onceki = n; }
+  return o;
 }
 
 /** Baştaki ve sondaki boşlukları, satır sonlarını atar; art arda gelen iki satır sonunu tek satır sonuna indirir */
