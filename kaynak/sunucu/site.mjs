@@ -105,7 +105,7 @@ async function yeniAdres(env, v, yol, url) {
   if (ESKI_SAYFA[c]) return ESKI_SAYFA[c]; if (ESKI_SAYFA[c.slice(0, -1)]) return ESKI_SAYFA[c.slice(0, -1)];
   if (c === '/ders-notlari/') return v.hoca.profil.notlar || '/';
   if (/^\/(category|kategori)\/.+/.test(c)) { const son = c.split('/').at(-2), d = son.replace(/-/g, ''), k = Object.values(KONULAR).find((x) => [x[1].replace(/-/g, ''), sade(x[0]).replace(/[^a-z0-9]/g, '')].some((a) => d.startsWith(a))); return `/yazilar/${k ? `#${k[1]}` : ''}`; }
-  if (/^\/(category|kategori|tag|etiket|author|yazar|page|blog|\d{4})(\/|$)/.test(c)) return '/yazilar/';
+  if (/^\/(category|kategori|tag|etiket|icerik|author|yazar|page|blog|\d{4})(\/|$)/.test(c)) return '/yazilar/';
   if (/\/feed\/$/.test(c)) return c.replace(/feed\/$/, '');
   const db = await vt(env).catch(() => null); if (!db) return null;
   if (p && yol === '/') { const r = await db.prepare("SELECT kisa FROM icerik WHERE eski_no = ? AND durum = 'yayin'").bind(p).first('kisa'); return r ? `/${r}/` : null; }

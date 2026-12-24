@@ -33,6 +33,8 @@ export async function tasi(iste, haber) {
   })()); return yuklenen.get(yol); };
   const buyuk = (yol) => yol.replace(/-\d{2,4}x\d{2,4}(\.[a-z]+)$/i, '$1');
   const resimAl = async (adres, yazi, alt = '') => {
+    const blogger = String(adres || '').replace(/^http:/, 'https:').match(/^https:\/\/\d\.bp\.blogspot\.com\/.+\.(?:jpe?g|png|gif)$/i);
+    if (blogger) { const y = blogger[0].replace(/\/s\d+(-[a-z]+)?\//, '/s1600/'); try { const d = await dosyaAl(y, true); return { src: d.adres, alt, yazi: '', en: d.en, boy: d.boy }; } catch (h) { D.sorunlar.push(`${yazi.slug}: resim alınamadı, ${y} (${h.message})`); return null; } }
     const m = String(adres || '').match(YUKLEME); if (!m) { if (adres && !/^data:/.test(adres) && !/s\.w\.org|gravatar/.test(adres)) D.sorunlar.push(`${yazi.slug}: başka sitedeki resim, ${String(adres).slice(0, 120)}`); return null; }
     for (const y of [...new Set([buyuk(m[1]), m[1]])]) { try { const d = await dosyaAl(y, true); return { src: d.adres, alt, yazi: '', en: d.en, boy: d.boy }; } catch (h) { yuklenen.delete(y); if (y === m[1]) D.sorunlar.push(`${yazi.slug}: resim alınamadı, ${y} (${h.message})`); } }
     return null;

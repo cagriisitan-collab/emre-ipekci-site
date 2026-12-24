@@ -181,12 +181,14 @@ export async function sinirliOku(istek, enCok, ileti = 'İstek çok büyük.') {
 /* ---------- eski siteden taşıma ---------- */
 const ESKI = (env) => env.ESKI_SITE || 'https://www.emreipekci.com'; // ESKI_SITE yalnız yerelde denerken
 const IZINLI = [/^\/wp-json\/wp\/v2\/(posts|comments|media)\?[A-Za-z0-9_=&,.%-]{0,400}$/, /^\/wp-content\/uploads\/[^?#\\]{1,400}\.(jpe?g|png|gif|webp|pdf|docx?|xlsx?|pptx?)$/i];
+/** Blogun 2010'daki ilk yazılarının resimleri Blogger'da duruyor */
+const BLOGGER = /^https:\/\/\d\.bp\.blogspot\.com\/[A-Za-z0-9_\/.+%-]{10,300}\.(jpe?g|png|gif)$/i;
 export const TASIMA = {
   /** Eski sitenin herkese açık içeriğini tarayıcıya aktarır. Yalnız o siteye, yalnız yazı, yorum ve yüklenmiş dosyalar için. */
   async 'GET tasi/getir'({ env, oturum, url }) {
-    sahip(oturum); const yol = url.searchParams.get('yol') || ''; if (yol.includes('..') || !IZINLI.some((r) => r.test(yol))) throw new Hata(400, 'Bu adres taşınamaz.');
+    sahip(oturum); const yol = url.searchParams.get('yol') || ''; const blogger = BLOGGER.test(yol); if (yol.includes('..') || (!blogger && !IZINLI.some((r) => r.test(yol)))) throw new Hata(400, 'Bu adres taşınamaz.');
     if (url.origin === ESKI(env)) throw new Hata(410, 'Alan adı artık bu siteye bağlı; eski siteye buradan ulaşılamaz.');
-    const kok = new URL(ESKI(env)); let u = new URL(yol, kok), r;
+    const kok = new URL(blogger ? yol : ESKI(env)); let u = new URL(yol, kok), r;
     for (let i = 0; i < 4; i++) {
       r = await fetch(u, { redirect: 'manual', headers: { accept: yol.startsWith('/wp-json') ? 'application/json' : '*/*', 'user-agent': 'Mozilla/5.0 (compatible; emreipekci-tasima/1.0)' }, signal: AbortSignal.timeout(25000) });
       const y = r.status >= 300 && r.status < 400 && r.headers.get('location'); if (!y) break;
