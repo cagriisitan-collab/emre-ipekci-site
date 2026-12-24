@@ -74,7 +74,7 @@ function duzelt(B) {
   B = B.filter((x) => x.content || !['paragraph', 'heading', 'blockquote'].includes(x.type));
   return B.map((x, i) => {
     if (x.type === 'heading') {
-      const t = duz(x).trim(); if ((i >= B.length - 2 && t.split(/\s+/).length <= 4) || t.length > 140) return { type: 'paragraph', content: x.content.map((c) => (c.type !== 'text' || t.length > 140 ? c : { ...c, marks: [{ type: 'strong' }, ...(c.marks || []).filter((m) => m.type !== 'strong')] })) };
+      const t = duz(x).trim(); const imza = t.split(/\s+/).length <= 4 && (i === B.length - 1 || (i === B.length - 2 && B[i + 1].type === 'paragraph' && duz(B[i + 1]).length < 60)); if (imza || t.length > 140) return { type: 'paragraph', content: x.content.map((c) => (c.type !== 'text' || t.length > 140 ? c : { ...c, marks: [{ type: 'strong' }, ...(c.marks || []).filter((m) => m.type !== 'strong')] })) };
       return { ...x, content: x.content.map((c) => { const m = (c.marks || []).filter((y) => y.type !== 'strong'); const { marks, ...k } = c; return m.length ? { ...k, marks: m } : k; }) };
     }
     const t = kalin(x) ? duz(x).trim() : '', sonra = B[i + 1];
