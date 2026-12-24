@@ -197,7 +197,7 @@ dialog::backdrop { background: rgb(5 25 30 / .62); }
 .arac-cubugu button { display: grid; place-items: center; flex: none; width: 2.42rem; height: 2.9rem; padding: 0; border: 0; background: none; } .arac-cubugu button:hover:not(:disabled) { background: var(--sis); } .arac-cubugu button[aria-pressed=true] { background: var(--secim); color: #fff; } .arac-cubugu button:disabled { opacity: .3; cursor: default; } .arac-cubugu :focus-visible { outline-offset: -3px; box-shadow: none; }
 .ayrac { flex: none; width: 1px; margin: .6rem .22rem; background: var(--cizgi); }
 .tablo-cubugu { display: flex; overflow-x: auto; border-top: 1px solid var(--cizgi); } .tablo-cubugu button { flex: none; min-height: 2.75rem; padding: 0 .8rem; border: 0; background: none; font-weight: 650; font-size: 1rem; } .tablo-cubugu button:hover { background: var(--sis); }
-.dz .ProseMirror { min-height: 45vh; padding-block: 1.2rem 4rem; outline: 0; } .dz [contenteditable=false].ProseMirror { min-height: 0; padding-block: 0; }
+.dz .ProseMirror { min-height: 45vh; padding-block: 1.2rem 4rem; outline: 0; } .dz .ProseMirror:focus-visible { outline: 0; box-shadow: none; } .dz [contenteditable=false].ProseMirror { min-height: 0; padding-block: 0; }
 .dz .ProseMirror:has(> p:only-child > br.ProseMirror-trailingBreak:only-child)::before { content: "Metni buraya yazın ya da Word’den yapıştırın."; position: absolute; color: var(--soluk); pointer-events: none; }
 .dz .ProseMirror-selectednode, .dz li.ProseMirror-selectednode { outline: 3px solid var(--sari); outline-offset: 2px; }
 .dz-resim, .dz-video { margin-block: 1.7em; } .dz-resim img { cursor: grab; } .dz-video .video { margin: 0; } .dz-video { cursor: grab; }
