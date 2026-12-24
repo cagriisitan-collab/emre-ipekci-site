@@ -1,6 +1,6 @@
 # emre-ipekci-site
 
-Dr. Öğr. Üyesi Emre İpekçi'nin sitesi: [emreipekci.com](https://www.emreipekci.com/). Cloudflare üzerinde çalışır; içerik veri tabanındadır, `main` dalına gönderilen her değişiklik kendiliğinden yayına çıkar.
+Dr. Öğr. Üyesi Emre İpekçi'nin sitesi: [emreipekci.com](https://www.emreipekci.com/). Cloudflare üzerinde çalışır; içerik veri tabanındadır, kod `main` dalından derlenip yayınlanır.
 
 Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-collab.github.io/emre-ipekci-site/
 

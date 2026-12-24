@@ -38,7 +38,7 @@ export async function duzenle(c, { no, tur }) {
     durum.textContent = ek || (copte() ? 'Çöpte. Düzenlemek için geri alın.' : kirli ? 'Kaydedilecek…' : k.durum === 'yeni' ? 'Yazmaya başlayınca kendiliğinden kaydedilir.' : k.durum === 'yayin' ? (k.bekleyen ? 'Değişiklikleriniz kaydedildi, sitede henüz görünmüyor.' : 'Yayında.') : `Taslak, ${zaman(k.degisti)} kaydedildi.`);
     yayinD.textContent = farkli ? 'Yayınla' : 'Yayında'; yayinD.disabled = copte() || !farkli; yayinD.hidden = bakD.hidden = copte(); if (icYer) icYer.inert = copte();
   }
-  const ozetYaz = () => { const g = M.al(); ozet.placeholder = ozetCikar(g) || 'Metnin başından kendiliğinden alınır'; kapakNot.textContent = gorsel ? '' : ilkGorsel(g) ? 'Seçmezseniz metindeki ilk resim kullanılır.' : 'Haber listesinde görünür.'; };
+  const ozetYaz = () => { const g = M.al(); ozet.placeholder = ozetCikar(g) || 'Metnin başından kendiliğinden alınır'; kapakNot.textContent = `${haberMi ? 'Haber listesinde ve paylaşınca görünür.' : 'Yazı paylaşılınca görünür.'}${!gorsel && ilkGorsel(g) ? ' Seçmezseniz metindeki ilk resim kullanılır.' : ''}`; };
   const kapakNot = h('p', { class: 'ipucu' });
   function degisti() { if (kapandi || copte()) return; kirli = true; durumYaz(); clearTimeout(saat); saat = setTimeout(() => kaydet().catch((x) => { durumYaz('Kaydedilemedi.'); hataGoster(x); }), 1600); }
   function uygula(y) { const yeni = !k.no; k = y; if (yeni) c.adres(`/yonetim/icerik/${k.no}`); }

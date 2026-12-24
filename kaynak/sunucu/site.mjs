@@ -30,14 +30,16 @@ async function icerikAl(db, hemen) {
   if (!hemen && bellek.v && Date.now() - bellek.zaman < 5000) return bellek;
   const s = await db.prepare("SELECT deger FROM ayar WHERE ad = 'surum'").first('deger');
   if (bellek.v && bellek.surum === s) { bellek.zaman = Date.now(); return bellek; }
-  const [L, B] = await db.batch([
+  const [L, B, H] = await db.batch([
     db.prepare("SELECT tur, kisa, baslik, ozet, gorsel, konu, tarih, govde <> '' AS metin FROM icerik WHERE durum = 'yayin' ORDER BY tarih DESC, no DESC"),
     db.prepare('SELECT ad, deger FROM belge'),
+    db.prepare("SELECT kisa, govde FROM icerik WHERE tur = 'haber' AND durum = 'yayin' AND govde <> '' AND (ozet = '' OR gorsel = '') ORDER BY tarih DESC, no DESC LIMIT 40"),
   ]);
+  const metinden = new Map(H.results.map((r) => { const g = JSON.parse(r.govde); return [r.kisa, { ozet: ozetCikar(g), gorsel: ilkGorsel(g) }]; })); // özeti ya da kapağı seçilmemiş haberler
   const belge = Object.fromEntries(Object.entries(BELGE).map(([k, b]) => [k, b.varsayilan])); for (const b of B.results) if (belge[b.ad]) belge[b.ad] = JSON.parse(b.deger);
   bellek = { surum: s, zaman: Date.now(), v: {
     yazilar: L.results.filter((r) => r.tur === 'yazi').map((r) => [r.baslik, r.kisa, r.konu || 'G', r.tarih, !!r.metin]),
-    haberler: L.results.filter((r) => r.tur === 'haber').map(({ kisa, baslik, ozet, tarih, gorsel }) => ({ kisa, baslik, ozet, tarih, gorsel })),
+    haberler: L.results.filter((r) => r.tur === 'haber').map(({ kisa, baslik, ozet, tarih, gorsel }) => ({ kisa, baslik, ozet: ozet || metinden.get(kisa)?.ozet || '', tarih, gorsel: gorsel || metinden.get(kisa)?.gorsel || '' })),
     sozluk: belge.sozluk.terimler, hoca: belge.ozgecmis, metin: belge.metinler, ayar: { ...belge.ayarlar, sozlukOnayli: belge.sozluk.onayli },
   } };
   return bellek;
