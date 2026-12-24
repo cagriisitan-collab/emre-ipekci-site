@@ -17,7 +17,7 @@ export const SAYFA = {
   '/konteyner-no/': no, '/sozluk/': sozluk, '/hakkimda/': hakkimda, '/soru-sor/': soruSor, '/haberler/': haberlerSayfasi,
 };
 /** Yazıların alamayacağı kısa adresler */
-export const SAYFALAR = new Set([...Object.keys(SAYFA).map((a) => a.slice(1, -1)).filter(Boolean), 'haber', 'yonetim', 'api', 'varlik', 'medya', 'dosya', 'index', 'category', 'tag', 'author', 'page', 'feed', 'iletisim', 'wp-json', 'wp-content', 'wp-admin', 'ders-notlari', 'lojistik-terimleri-sozlugum', 'lojistik-kulubunu-kaydet']);
+export const SAYFALAR = new Set([...Object.keys(SAYFA).map((a) => a.slice(1, -1)).filter(Boolean), 'haber', 'yonetim', 'api', 'varlik', 'medya', 'dosya', 'index', 'category', 'kategori', 'etiket', 'tag', 'author', 'page', 'feed', 'iletisim', 'wp-json', 'wp-content', 'wp-admin', 'ders-notlari', 'lojistik-terimleri-sozlugum', 'lojistik-kulubunu-kaydet']);
 
 /** Eski sitenin sayfa adresleri */
 export const ESKI_SAYFA = { '/iletisim/': '/soru-sor/', '/lojistik-kulubunu-kaydet/': '/soru-sor/#kulup', '/lojistik-terimleri-sozlugum/': '/sozluk/', '/hakkinda/': '/hakkimda/', '/feed/': '/rss.xml', '/comments/feed/': '/rss.xml', '/sitemap_index.xml': '/sitemap.xml', '/wp-sitemap.xml': '/sitemap.xml', '/index.php': '/' };

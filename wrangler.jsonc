@@ -1,7 +1,7 @@
 // Cloudflare kurulumu. Gizli değerler burada durmaz: ANAHTAR ve KURULUM_KODU, Cloudflare'de "secret" olarak tanımlıdır.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "site",
+  "name": "emre-ipekci-site",
   "main": "kaynak/sunucu/index.mjs",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,

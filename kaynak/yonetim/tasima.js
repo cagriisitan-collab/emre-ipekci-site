@@ -21,9 +21,12 @@ export async function tasi(iste, haber) {
   for (let i = 0; i < kapakNo.length; i += 50) for (const m of await tekrar(() => getir(`/wp-json/wp/v2/media?per_page=50&include=${kapakNo.slice(i, i + 50).join(',')}&_fields=id,source_url`)).then((r) => r.json()).catch(() => [])) kapak.set(m.id, m.source_url);
 
   const slug = new Set([...bizde.keys(), ...yazilar.map((y) => y.slug)]), yuklenen = new Map();
+  /** Eski site bir ara sunucu değiştirirken adında Türkçe harf olan dosyaların adı bozulmuş (ü → #U00fc); resimler o yüzden orada açılmıyor. Önce asıl ad, olmazsa bozuk ad denenir. */
+  const dosyaGetir = async (yol) => { try { return await getir(yol); } catch (h) { const ad = decodeURIComponent(yol).normalize('NFC'); if (h.ek?.eski !== 404 || !/[^\x00-\x7f]/.test(ad)) throw h; return getir(ad.replace(/[^\x00-\x7f]/g, (c) => `%23U${c.charCodeAt(0).toString(16).padStart(4, '0')}`)); } };
   /** Eski sitedeki dosyayı buraya yükler; aynı dosya ikinci kez yüklenmez */
-  const dosyaAl = (yol, resim) => { if (!yuklenen.has(yol)) yuklenen.set(yol, (async () => {
-    const r = await getir(yol), b = await r.blob(), ad = decodeURIComponent(yol.split('/').pop());
+  const varOlan = new Map(durum.dosyalar.map((d) => [d.kaynak, d]));
+  const dosyaAl = (yol, resim) => { const v = varOlan.get(decodeURIComponent(yol)); if (v) return Promise.resolve(v); if (!yuklenen.has(yol)) yuklenen.set(yol, (async () => {
+    const r = await dosyaGetir(yol), b = await r.blob(), ad = decodeURIComponent(yol.split('/').pop());
     const k = resim ? await kucult(b) : { blob: b, uzanti: ad.split('.').pop().toLowerCase() }, baslik = { 'content-type': 'application/octet-stream', 'x-ad': encodeURIComponent(`${ad.replace(/\.[^.]+$/, '')}.${k.uzanti}`), 'x-kaynak': encodeURIComponent(decodeURIComponent(yol)) };
     if (resim) { baslik['x-en'] = k.en; baslik['x-boy'] = k.boy; }
     const y = await iste('medya', { method: 'POST', headers: baslik, body: k.blob }).then((x) => x.json()); bildir({ resim: D.resim + 1 }); return y;

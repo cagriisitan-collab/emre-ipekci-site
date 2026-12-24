@@ -198,8 +198,8 @@ export const TASIMA = {
     return new Response(r.body, { headers: b });
   },
   async 'GET tasi/durum'({ db, oturum }) {
-    sahip(oturum); const [a, b, c] = await db.batch([db.prepare("SELECT kisa, govde <> '' AS metin, eski_no FROM icerik WHERE tur = 'yazi'"), db.prepare('SELECT COUNT(*) AS n FROM yorum'), db.prepare('SELECT COUNT(*) AS n FROM medya WHERE kaynak IS NOT NULL')]);
-    return { yazilar: a.results, yorum: b.results[0].n, dosya: c.results[0].n };
+    sahip(oturum); const [a, b, c] = await db.batch([db.prepare("SELECT kisa, govde <> '' AS metin, eski_no FROM icerik WHERE tur = 'yazi'"), db.prepare('SELECT COUNT(*) AS n FROM yorum'), db.prepare('SELECT kaynak, anahtar, uzanti, en, boy FROM medya WHERE kaynak IS NOT NULL')]);
+    return { yazilar: a.results, yorum: b.results[0].n, dosyalar: c.results.map((m) => ({ kaynak: m.kaynak, adres: medyaAdres(m.anahtar, m.uzanti, m.kaynak.split('/').pop()), en: m.en, boy: m.boy })) };
   },
   /** Bir yazının metni. Bu sitede metni olan yazının üstüne yazılmaz. */
   async 'POST tasi/yazi'({ db, oturum, girdi }) {
