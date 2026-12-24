@@ -21,26 +21,32 @@ const IKON = {
   liste: 'M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01', sirali: 'M10 6h10M10 12h10M10 18h10M4 5l1.5-1v4M4 11h2.5L4 14h2.5M4 17h2.2L5 18.4a1.1 1.1 0 1 1-1 1.8', alinti: 'M5 7h6v6c0 2.5-1.5 4-4 4M14 7h6v6c0 2.5-1.5 4-4 4',
   bag: 'M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5', resim: 'M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 5M15 9.5h.01', video: 'M3 6h12v12H3zM15 10l6-3v10l-6-3', dosya: 'M6 3h8l4 4v14H6zM14 3v4h4M9 13h6M9 17h6', tablo: 'M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14', cizgi: 'M4 12h16',
   geri: 'M9 7 4 12l5 5M4 12h10a5 5 0 0 1 5 5v1', ileri: 'M15 7l5 5-5 5M20 12H10a5 5 0 0 0-5 5v1', arti: 'M12 5v14M5 12h14', carpi: 'M6 6l12 12M18 6 6 18', yukari: 'M12 19V5M6 11l6-6 6 6', asagi: 'M12 5v14M6 13l6 6 6-6', sol: 'M15 5l-7 7 7 7', dis: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6', tik: 'M5 12.5l4.5 4.5L19 7.5', duzen: 'M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4', cop: 'M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5',
+  genel: 'M4 11l8-7 8 7v9h-5v-6H9v6H4z', haber: 'M4 10v4h3l8 5V5L7 10zM18.5 9a4 4 0 0 1 0 6', yazi: 'M6 3h12v18H6zM9.5 8h5M9.5 12h5M9.5 16h3', mesaj: 'M3 6h18v12H3zM3.5 7l8.5 6 8.5-6', diger: 'M4 6h16M4 12h16M4 18h16',
+  metin: 'M4 6h16M4 10.5h16M4 15h10M4 19.5h7', kisi: 'M12 11.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 20.5c0-4 3.5-6 8-6s8 2 8 6', sozluk: 'M12 6c-2-1.6-4.6-2-8-2v14c3.4 0 6 .4 8 2 2-1.6 4.6-2 8-2V4c-3.4 0-6 .4-8 2zM12 6v14', ayar: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5', kilit: 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3', yedek: 'M12 4v11M7.5 10.5 12 15l4.5-4.5M4 16v4h16v-4',
+  goz: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z', saat: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3.5 2', cikis: 'M10 4H4v16h6M15 8l4 4-4 4M19 12H9', kopya: 'M9 9h11v11H9zM5 15H4V4h11v1', yanit: 'M9 6 4 11l5 5M4 11h9a6 6 0 0 1 6 6v1', kutu: 'M3 8h18v11H3zM3 8l2-3h14l2 3M10 12h4',
 };
 export const ikon = (ad, n = 22) => { const s = document.createElementNS(SVG, 'svg'); for (const [k, v] of Object.entries({ viewBox: '0 0 24 24', width: n, height: n, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' })) s.setAttribute(k, v); const p = document.createElementNS(SVG, 'path'); p.setAttribute('d', IKON[ad]); s.append(p); return s; };
 
 /* ---------- sunucuyla konuşma ---------- */
-export const olay = new EventTarget(); // 'giris': oturum kapandı, 'dogrula': şifre yeniden sorulmalı
-const bekle = (ad) => new Promise((tamam, vazgec) => { const e = new CustomEvent(ad, { detail: { tamam, vazgec } }); if (!olay.dispatchEvent(e)) return; });
+/** giris.js doldurur. giris: oturum kapandı, dogrula: şifre yeniden sorulmalı. Pencere kapatılırsa {vazgecildi} ile reddeder. */
+export const kapi = { giris: null, dogrula: null };
+const acik = {};
+/** Aynı anda birkaç istek takılsa da tek pencere açılır */
+const sorulsun = (ad) => (acik[ad] ??= Promise.resolve(kapi[ad]()).finally(() => { delete acik[ad]; }));
 
 /**
  * Yönetim ucuna istek. Oturum kapandıysa giriş penceresi açılır, giriş yapılınca istek kendiliğinden yinelenir: yazılanlar kaybolmaz.
  * @param {string} yol 'GET icerik?tur=haber' biçiminde: yöntem ve uç
  */
 export async function iste(yol, govde, { ham = false, baslik = {}, sessiz = false } = {}) {
-  const [yontem, uc] = yol.split(' '); let r;
+  const [yontem, uc] = yol.split(' '), dosya = govde instanceof Blob, yazar = yontem !== 'GET'; let r;
   try {
-    r = await fetch(`/yonetim/api/${uc}`, { method: yontem, headers: { 'x-yonetim': '1', ...(govde !== undefined && !(govde instanceof Blob) ? { 'content-type': 'application/json' } : {}), ...baslik }, body: govde === undefined ? (yontem === 'GET' ? undefined : '{}') : govde instanceof Blob ? govde : JSON.stringify(govde), ...(govde === undefined && yontem !== 'GET' ? { headers: { 'x-yonetim': '1', 'content-type': 'application/json', ...baslik } } : {}) });
+    r = await fetch(`/yonetim/api/${uc}`, { method: yontem, headers: { 'x-yonetim': '1', ...(yazar && !dosya ? { 'content-type': 'application/json' } : {}), ...baslik }, body: !yazar ? undefined : dosya ? govde : JSON.stringify(govde ?? {}) });
   } catch { throw Object.assign(new Error('İnternet bağlantısı kurulamadı. Bağlantınızı kontrol edip yeniden deneyin.'), { ag: true }); }
   if (r.ok) return ham ? r : r.json();
   const y = await r.json().catch(() => ({}));
-  if (!sessiz && y.giris && r.status === 401) { await bekle('giris'); return iste(yol, govde, { ham, baslik, sessiz: true }); }
-  if (!sessiz && y.yeniden) { await bekle('dogrula'); return iste(yol, govde, { ham, baslik, sessiz: true }); }
+  if (!sessiz && y.giris && r.status === 401) { await sorulsun('giris'); return iste(yol, govde, { ham, baslik, sessiz: true }); }
+  if (!sessiz && y.yeniden) { await sorulsun('dogrula'); return iste(yol, govde, { ham, baslik, sessiz: true }); }
   throw Object.assign(new Error(y.hata || `Beklenmeyen bir sorun oldu (${r.status}).`), { durum: r.status, ek: y });
 }
 
@@ -56,10 +62,11 @@ export async function sifreOzeti(sifre, tuz, yineleme) {
 let kutu;
 /** Ekranın altında beliren kısa bildirim. tur: 'iyi' | 'kotu' */
 export function haber(m, tur = 'iyi') {
-  kutu ??= document.body.appendChild(h('div', { class: 'haberler-kutu', role: 'status' }));
+  kutu ??= document.body.appendChild(h('div', { class: 'haberler-kutu', role: 'status', popover: 'manual' }));
+  try { kutu.hidePopover(); kutu.showPopover(); } catch { /* eski tarayıcı: pencerenin altında kalır */ }
   const e = h('p', { class: `haber-kutu ${tur}` }, m); kutu.append(e); setTimeout(() => e.remove(), tur === 'kotu' ? 9000 : 3600);
 }
-export const hataGoster = (x) => { if (x?.vazgecildi) return; console.error(x); haber(x.message || 'Beklenmeyen bir sorun oldu.', 'kotu'); };
+export const hataGoster = (x) => { if (x?.vazgecildi) return; if (!x?.durum) console.error(x); haber(x.message || 'Beklenmeyen bir sorun oldu.', 'kotu'); };
 /** Düğmenin işi bitene kadar ikinci kez basılmasını engeller */
 export const mesgul = (f) => async (e) => { const d = e.currentTarget; if (d.getAttribute('aria-busy')) return; d.setAttribute('aria-busy', 'true'); try { await f(e); } catch (x) { hataGoster(x); } finally { d.removeAttribute('aria-busy'); } };
 export const dugme = (m, f, sinif = 'cizgi', ek = {}) => h('button', { type: 'button', class: `dugme ${sinif}`, onclick: mesgul(f), ...ek }, m);
@@ -79,11 +86,13 @@ export function pencere(baslik, ic, { sinif = '', kapaninca, zorunlu = false } =
   d.addEventListener('click', (e) => { if (e.target === d && asagi === d && !zorunlu) d.close(); });
   d.addEventListener('cancel', (e) => { if (zorunlu) e.preventDefault(); });
   d.addEventListener('close', () => { d.remove(); kapaninca?.(); });
-  document.body.append(d); d.showModal(); return { d, kapat: () => d.close() };
+  document.body.append(d); d.showModal();
+  (d.querySelector('.pencere-ic [autofocus]') || d.querySelector('.pencere-ic :is(input, select, textarea, button, a[href]):not([hidden], [disabled], [tabindex="-1"])'))?.focus({ preventScroll: true });
+  return { d, kapat: () => d.close() };
 }
 /** Onay sorusu: true ya da false */
 export const sor = (baslik, metin, evet, { tehlike = false, hayir = 'Vazgeç' } = {}) => new Promise((ok) => {
-  let c = false; const p = pencere(baslik, [metin && h('p', null, metin), h('div', { class: 'dugmeler' }, h('button', { type: 'button', class: `dugme ${tehlike ? 'kirmizi' : 'petrol'}`, onclick: () => { c = true; p.kapat(); } }, evet), h('button', { type: 'button', class: 'dugme cizgi', onclick: () => p.kapat() }, hayir))], { kapaninca: () => ok(c) });
+  let c = false; const p = pencere(baslik, [metin && h('p', null, metin), h('div', { class: 'dugmeler' }, h('button', { type: 'button', class: `dugme ${tehlike ? 'kirmizi' : 'petrol'}`, onclick: () => { c = true; p.kapat(); } }, evet), h('button', { type: 'button', class: 'dugme cizgi', autofocus: tehlike, onclick: () => p.kapat() }, hayir))], { kapaninca: () => ok(c) });
 });
 /** Form penceresi: kaydet() hata atarsa pencere açık kalır, hata içinde görünür */
 export function formPenceresi(baslik, alanlar, kaydetAd, kaydet, { ek, sinif } = {}) {

@@ -40,6 +40,7 @@ console.log(`${n} sayfa. KB: ${kb(j.metafile)} | ${kb(c.metafile)}`);
 if (YAYIN) {
   const Y = join(KOK, 'yayin'), P = join(Y, 'varlik/yonetim');
   mkdirSync(P, { recursive: true }); for (const k of ['js', 'css']) rmSync(join(Y, 'varlik', k), { recursive: true, force: true }); cpSync(join(KOK, 'varlik'), join(Y, 'varlik'), { recursive: true });
+  for (const [k, d] of [['prosemirror-view', 'prosemirror'], ['uqr', 'uqr']]) copyFileSync(join(KOK, 'node_modules', k, 'LICENSE'), join(Y, 'varlik/lisans', `${d}.txt`));
   const [p, q] = await Promise.all([
     build({ ...ortak, entryPoints: [join(KAYNAK, 'yonetim/panel.js')], outdir: P, format: 'esm', splitting: true, chunkNames: 'y-[hash]', metafile: true }),
     build({ ...ortak, entryPoints: [join(KAYNAK, 'yonetim/panel.css')], outdir: P, external: ['*.woff2'], metafile: true }),

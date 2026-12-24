@@ -18,6 +18,16 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 | `/sozluk/` | Lojistik sözlüğü (taslak tanımlar) |
 | `/hakkimda/` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
 | `/soru-sor/` | Soru ve kulüp formu |
+| `/yonetim` | Yönetim sayfası: haber ve yazı ekleme, sayfaları düzenleme, mesajlar |
+
+## Yönetim sayfası
+
+`/yonetim` adresinden girilir. Haberler, yazılar, sözlük, özgeçmiş, sayfa metinleri, gelen mesajlar ve ayarlar oradan yönetilir. Yazarken kendiliğinden kaydeder; yayındaki bir yazıda yapılan değişiklik “Yayınla” denene kadar sitede görünmez. Her yayından önceki hâl saklanır ve geri getirilebilir.
+
+- Hesabı olan herkes kendi kullanıcı adını ve şifresini kendisi belirler. Şifre sunucuya gönderilmez, tarayıcıda özetlenir.
+- Girişte şifrenin yanında telefondaki doğrulama uygulamasının kodu da sorulur. Telefon yoksa hesap açılırken verilen tek kullanımlık yedek kodlar geçer.
+- Yeni kişi, Güvenlik bölümünden tek kullanımlık davet bağlantısıyla eklenir. “Sahip” her şeyi, “yazar” yalnız içeriği yönetir.
+- Sahip hem telefonunu hem yedek kodlarını kaybederse Cloudflare'de `KURULUM_KODU` için yeni bir değer tanımlanır ve `/yonetim/kurulum#kod` adresi açılır. Aynı kullanıcı adı yazılırsa o hesabın şifresi ve telefonu yenilenir, içeriğe dokunulmaz.
 
 ## Klasörler
 
@@ -49,7 +59,7 @@ Kaynak kodda şifre, şifre özeti ya da anahtar yoktur. Üçü de Cloudflare'de
 | Ad | Ne işe yarar |
 | --- | --- |
 | `ANAHTAR` | Sunucunun gizli anahtarı; hesap ve oturum bilgileri bununla korunur. Değişirse herkesin yeniden hesap açması gerekir |
-| `KURULUM_KODU` | İlk hesabı açan tek kullanımlık kod |
+| `KURULUM_KODU` | İlk hesabı açan ya da kilitlenen sahip hesabını kurtaran tek kullanımlık kod |
 | `TASIMA_KODU` | Eski site taşınırken kullanılan geçici kod; taşıma bitince silinir |
 
 ### Koyu mod
@@ -68,4 +78,5 @@ Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise
 
 - Yazı tipleri [Anybody](https://github.com/Etcetera-Type-Co/Anybody) ve [Archivo](https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1; metinleri `varlik/yazi/` klasöründe
 - Üç boyutlu çizim [three.js](https://threejs.org/), MIT; metni `varlik/lisans/` klasöründe
+- Yönetim sayfasındaki düzenleyici [ProseMirror](https://prosemirror.net/) ve karekod [uqr](https://github.com/unjs/uqr), MIT; metinleri sitede `/varlik/lisans/` altında
 - Yazılar, ad ve özgeçmiş Emre İpekçi'ye aittir

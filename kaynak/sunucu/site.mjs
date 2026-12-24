@@ -42,6 +42,11 @@ async function icerikAl(db, hemen) {
   } };
   return bellek;
 }
+/** Yayındaki içeriğin sürüm numarası; bellekteki yeni sayılıyorsa veri tabanına sorulmaz */
+async function surumOku(env) {
+  if (bellek.v && Date.now() - bellek.zaman < 5000) return bellek.surum;
+  const s = await (await vt(env)).prepare("SELECT deger FROM ayar WHERE ad = 'surum'").first('deger'); if (bellek.v && bellek.surum === s) bellek.zaman = Date.now(); return s;
+}
 /** İstek için şablon içeriği. Veri tabanı yanıt vermezse site varsayılan içerikle ayakta kalır. */
 export async function icerik(env, istek, url) {
   let b; try { b = await icerikAl(await vt(env), cerez(istek, 'taze') === '1'); } catch (h) { console.error('içerik okunamadı', h.message); b = { surum: 'v', v: VARSAYILAN }; }
@@ -72,6 +77,15 @@ export async function site(istek, env, ctx, url) {
   if (yol.startsWith('/varlik/')) return new Response('Yok', { status: 404 });
   if (yol === '/favicon.ico') return yonlen('/varlik/gorsel/simge-180.png');
 
+  // Çizilmiş sayfalar Cloudflare'in önbelleğinde durur. Anahtarda içerik sürümü olduğu için yayınlanan değişiklik beklemeden görünür. Yönetim sayfasına girmiş kişi önbellekten okumaz.
+  const depo = globalThis.caches?.default, sayfa = istek.method === 'GET' && cerez(istek, 'taze') !== '1' && !/[?&](p|page_id)=\d/.test(url.search) && (SAYFA[yol] || /^\/(haber\/)?[a-z0-9-]{1,220}\/$/.test(yol));
+  const anahtar = (s) => new Request(new URL(`/varlik/_sayfa/${YAPI}-${s}${yol}`, url));
+  if (depo && sayfa) {
+    const s = await surumOku(env).catch(() => null), r = s && (await depo.match(anahtar(s)).catch(() => null));
+    if (r) { const b = new Headers(r.headers), e = b.get('etag'); b.set('cache-control', ONBELLEK['cache-control']); b.delete('age'); b.delete('cf-cache-status'); return istek.headers.get('if-none-match') === e ? new Response(null, { status: 304, headers: b }) : new Response(r.body, { headers: b }); }
+  }
+  const sakla = (r, s) => { if (depo && sayfa) { const k = new Response(r.clone().body, r); k.headers.set('cache-control', 'public, max-age=86400'); ctx.waitUntil(depo.put(anahtar(s), k).catch(() => {})); } return r; };
+
   const v = await icerik(env, istek, url), resmi = v.canli.resmi, robot = resmi ? {} : { 'x-robots-tag': 'noindex' };
   if (yol === '/robots.txt') return new Response(resmi ? `User-agent: *\nAllow: /\n\nSitemap: ${url.origin}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n', { headers: { 'content-type': 'text/plain; charset=utf-8' } });
   const iz = `W/"${YAPI}-${v.canli.surum}"`, baslik = { ...ONBELLEK, etag: iz, ...robot }, ayni = istek.headers.get('if-none-match') === iz;
@@ -81,7 +95,7 @@ export async function site(istek, env, ctx, url) {
   if (yol === '/rss.xml') return json(() => rss(v, url.origin), 'application/rss+xml');
 
   if (yol === '/' && /[?&](p|page_id)=\d/.test(url.search)) { const y = await yeniAdres(env, v, yol, url); if (y) return yonlen(y); }
-  if (SAYFA[yol]) { if (ayni) return new Response(null, { status: 304, headers: baslik }); return html(kabuk(SAYFA[yol](v), v, { surum }), 200, baslik); }
+  if (SAYFA[yol]) { if (ayni) return new Response(null, { status: 304, headers: baslik }); return sakla(html(kabuk(SAYFA[yol](v), v, { surum }), 200, baslik), v.canli.surum); }
   if (yol === '/' || yol === '') return yonlen('/');
 
   // yazılar ve haberler
@@ -91,7 +105,7 @@ export async function site(istek, env, ctx, url) {
     if (var_ && !(tur === 'yazi' && !var_[4])) {
       if (ayni) return new Response(null, { status: 304, headers: baslik });
       const db = await vt(env), r = await db.prepare("SELECT * FROM icerik WHERE tur = ? AND kisa = ? AND durum = 'yayin'").bind(tur, t[2]).first();
-      if (r) return html(kabuk(await tekSayfa(db, v, r), v, { surum }), 200, baslik);
+      if (r) return sakla(html(kabuk(await tekSayfa(db, v, r), v, { surum }), 200, baslik), v.canli.surum);
     }
   }
   const y = await yeniAdres(env, v, yol, url); if (y && new URL(y, url.origin).href !== `${url.origin}${url.pathname}`) return yonlen(y);
