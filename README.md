@@ -1,43 +1,56 @@
 # emre-ipekci-site
 
-Dr. Öğr. Üyesi Emre İpekçi'nin blogu [emreipekci.com](https://www.emreipekci.com/) için hazırlanan yeni site önerisi.
+Dr. Öğr. Üyesi Emre İpekçi'nin sitesi: [emreipekci.com](https://www.emreipekci.com/). Cloudflare üzerinde çalışır; içerik veri tabanındadır, `main` dalına gönderilen her değişiklik kendiliğinden yayına çıkar.
 
-Canlı hâli: https://cagriisitan-collab.github.io/emre-ipekci-site/
-
-Bu bir tasarım önerisidir. Yazıların tamamı Emre İpekçi'nindir ve yayındaki sitede durur; buradaki listeler oraya bağlanır. Arama motorlarına kapalıdır (`noindex`).
+Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-collab.github.io/emre-ipekci-site/
 
 ## Sayfalar
 
-| Dosya | İçerik |
+| Adres | İçerik |
 | --- | --- |
-| `index.html` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, arama, araçlar, 108 yazı |
-| `yazilar.html` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi |
-| `konteyner-yukleme.html` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
-| `incoterms.html` | On bir teslim şeklinde masraf ve risk |
-| `ucrete-esas-agirlik.html` | Deniz, kara ve hava yolu için ücrete esas ağırlık |
-| `konteyner-no.html` | ISO 6346 numarası ve kontrol basamağı |
-| `sozluk.html` | Lojistik sözlüğü (taslak tanımlar) |
-| `hakkimda.html` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
-| `soru-sor.html` | Soru ve kulüp formu (henüz bir adrese bağlı değil) |
+| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, arama, araçlar, yazılar |
+| `/yazilar/` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi. Her yazı eski sitedeki adresinde durur |
+| `/haberler/` | Haberler. Yayında haber yoksa menüde görünmez |
+| `/konteyner-yukleme/` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
+| `/incoterms/` | On bir teslim şeklinde masraf ve risk |
+| `/ucrete-esas-agirlik/` | Deniz, kara ve hava yolu için ücrete esas ağırlık |
+| `/konteyner-no/` | ISO 6346 numarası ve kontrol basamağı |
+| `/sozluk/` | Lojistik sözlüğü (taslak tanımlar) |
+| `/hakkimda/` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
+| `/soru-sor/` | Soru ve kulüp formu |
 
-## Düzenleme
+## Klasörler
 
-Site düz HTML, CSS ve JavaScript'tir; sunucu gerektirmez. Kökteki `.html` dosyaları ile `varlik/js` ve `varlik/css` klasörleri `kaynak/` klasöründen üretilir, elle düzenlenmez.
+| Klasör | Ne var |
+| --- | --- |
+| `kaynak/sayfalar/` | Sayfa şablonları |
+| `kaynak/veri/` | Varsayılan içerik: yazı künyeleri, sözlük, özgeçmiş, ana sayfa metinleri |
+| `kaynak/js/`, `kaynak/css/` | Tarayıcı betikleri ve stiller; üç boyutlu sahne `kaynak/js/sahne/` içinde |
+| `kaynak/sunucu/` | Cloudflare Worker: sayfalar, giriş, içerik, mesajlar |
+| `kaynak/yonetim/` | Yönetim sayfası ve eski siteyi taşıyan araç |
+| `varlik/` | Resimler, yazı tipleri ve derlenmiş betikler |
+
+Kökteki `.html` dosyaları ile `varlik/js` ve `varlik/css` klasörleri `npm run derle` ile üretilir, elle düzenlenmez.
+
+## Yerelde çalıştırma
 
 ```
 npm install
-npm run derle
+npm run derle     # tasarım önerisinin düz HTML dosyaları
+npm run sunucu    # sitenin tamamı, http://localhost:8787
 ```
 
-| Ne değişecek | Nerede |
+Yerelde deneme değerleri için `.dev.vars` dosyasına `ANAHTAR` ve `KURULUM_KODU` yazılır. Bu dosya depoya girmez.
+
+## Gizli değerler
+
+Kaynak kodda şifre, şifre özeti ya da anahtar yoktur. Üçü de Cloudflare'de "secret" olarak tanımlanır:
+
+| Ad | Ne işe yarar |
 | --- | --- |
-| Yeni yazı eklemek | `kaynak/veri/yazilar.mjs` |
-| Sözlük tanımları | `kaynak/veri/sozluk.mjs` |
-| Özgeçmiş, tezler, makaleler | `kaynak/veri/hoca.mjs` |
-| Yolculuk durakları ve metinleri | `kaynak/veri/duraklar.mjs`, `kaynak/sayfalar/index.mjs` |
-| Menü ve profil bağlantıları | `kaynak/veri/site.mjs` |
-| Üç boyutlu sahne | `kaynak/js/sahne/` |
-| Açık ve koyu tema renkleri | `kaynak/css/temel.css` |
+| `ANAHTAR` | Sunucunun gizli anahtarı; hesap ve oturum bilgileri bununla korunur. Değişirse herkesin yeniden hesap açması gerekir |
+| `KURULUM_KODU` | İlk hesabı açan tek kullanımlık kod |
+| `TASIMA_KODU` | Eski site taşınırken kullanılan geçici kod; taşıma bitince silinir |
 
 ### Koyu mod
 

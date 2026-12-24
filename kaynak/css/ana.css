@@ -154,7 +154,7 @@ html:not(.js) :is(.takip, .pus, .sahne, [data-oynat], [data-ad-ac], [data-hatira
 .saha-etiket { display: grid; align-content: end; min-height: 5.2rem; margin-bottom: 1.2rem; font-size: 1.1rem; line-height: 1.35; }
 .saha-etiket b { display: block; font: 780 clamp(1.15rem, 2.4vw, 1.7rem)/1.15 var(--bas); font-stretch: 104%; }
 .saha-etiket a { font-weight: 700; }
-.saha-yillar { display: grid; grid-template-columns: repeat(10, 1fr); gap: 0 clamp(.5rem, 1.1vw, 1.1rem); align-items: end; }
+.saha-yillar { display: grid; grid-template-columns: repeat(var(--yil, 10), minmax(0, 1fr)); gap: 0 clamp(.5rem, 1.1vw, 1.1rem); align-items: end; }
 .saha-yillar li { display: grid; }
 .istif { display: flex; flex-wrap: wrap-reverse; gap: 2px; border-bottom: 5px solid var(--ikinci); padding-bottom: 1px; }
 .istif a { flex: 0 0 calc(50% - 1px); aspect-ratio: 12.19 / 5; position: relative; background: linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .2) 0 72%, rgb(255 255 255 / .16) 0) 0 0 / calc(100% / 9) 100%, linear-gradient(rgb(0 0 0 / .22) 7%, transparent 0 92%, rgb(0 0 0 / .22) 0), var(--r); transition: transform .16s, opacity .2s; }

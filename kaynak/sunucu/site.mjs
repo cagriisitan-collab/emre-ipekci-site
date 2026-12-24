@@ -65,7 +65,7 @@ export async function tekSayfa(db, v, r, onizleme = false) {
 /** Ziyaretçi isteği */
 export async function site(istek, env, ctx, url) {
   if (istek.method !== 'GET' && istek.method !== 'HEAD') return new Response('Desteklenmiyor', { status: 405, headers: { allow: 'GET, HEAD' } });
-  if (url.hostname === 'emreipekci.com') { url.hostname = RESMI; url.protocol = 'https:'; return yonlen(url.href); }
+  if (url.hostname === 'emreipekci.com' || (url.hostname === RESMI && url.protocol === 'http:' && !env.ESKI_SITE)) { url.hostname = RESMI; url.protocol = 'https:'; return yonlen(url.href); }
   let yol; try { yol = decodeURIComponent(url.pathname); } catch { return new Response('Adres okunamadı', { status: 400 }); }
   const m = yol.match(/^\/(medya|dosya)\/([a-z0-9]{16,64})(?:\/([a-z0-9-]{1,100}))?\.([a-z]{3,4})$/); if (m) return dosya(env, ctx, istek, m);
   if (/^\/(wp-admin|wp-login|wp-includes|xmlrpc|\.|cgi-bin|vendor|phpmyadmin)/i.test(yol) || /\.(php|asp|aspx|jsp|env|sql|bak)$/i.test(yol)) return new Response('Yok', { status: 404, headers: { 'cache-control': 'public, max-age=86400' } });
@@ -80,6 +80,7 @@ export async function site(istek, env, ctx, url) {
   if (yol === '/sitemap.xml') return json(() => siteHaritasi(v, url.origin), 'application/xml');
   if (yol === '/rss.xml') return json(() => rss(v, url.origin), 'application/rss+xml');
 
+  if (yol === '/' && /[?&](p|page_id)=\d/.test(url.search)) { const y = await yeniAdres(env, v, yol, url); if (y) return yonlen(y); }
   if (SAYFA[yol]) { if (ayni) return new Response(null, { status: 304, headers: baslik }); return html(kabuk(SAYFA[yol](v), v, { surum }), 200, baslik); }
   if (yol === '/' || yol === '') return yonlen('/');
 
@@ -112,7 +113,7 @@ async function yeniAdres(env, v, yol, url) {
   const son = c.slice(1, -1).replace(/\.html?$/, ''), dene = [`/${son}/`, `/${son}-html/`, `/${son.replace(/-html$/, '')}/`];
   if (SAYFA[dene[0]]) return dene[0];
   const r = await db.prepare(`SELECT yeni FROM yonlendirme WHERE eski IN (?, ?, ?)`).bind(...dene).first('yeni'); if (r) return r;
-  for (const d of dene) { const k = d.slice(1, -1); if (k.startsWith('haber/') ? v.haberler.some((h) => `haber/${h.kisa}` === k) : v.yazi(k)) return k.startsWith('haber/') ? `/${k}/` : v.adres(k); }
+  for (const d of dene) { const k = d.slice(1, -1); if (k.startsWith('haber/') ? v.haberler.some((h) => `haber/${h.kisa}` === k) : v.yazi(k) && (v.yazi(k)[4] || !v.canli.resmi)) return k.startsWith('haber/') ? `/${k}/` : v.adres(k); }
   return null;
 }
 
