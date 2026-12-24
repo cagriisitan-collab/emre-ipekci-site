@@ -1,5 +1,5 @@
 /* üst bant */
-.ust { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: clamp(.8rem, 2.4vw, 2rem); height: var(--ust-boy); padding-inline: max(var(--kenar), calc((100% - 78rem) / 2)); background: var(--ust-zemin, #fff); color: var(--ust-renk, var(--murekkep)); transition: background-color .3s, color .3s; view-transition-name: ust; }
+.ust { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: clamp(.8rem, 2.4vw, 2rem); height: var(--ust-boy); padding-inline: max(var(--kenar), calc((100% - 78rem) / 2)); background: var(--ust-zemin, var(--zemin)); color: var(--ust-renk, var(--yazi)); transition: background-color .3s, color .3s; view-transition-name: ust; }
 .genis .ust { padding-inline: var(--kenar); }
 .marka { font: 840 1.25rem/1 var(--bas); font-stretch: 128%; text-decoration: none; white-space: nowrap; margin-right: auto; padding-block: .6rem; }
 .menu { display: flex; gap: clamp(.8rem, 1.9vw, 1.7rem); }
@@ -14,11 +14,11 @@
 /* sayfa başlığı: konteynerin yan yüzü */
 .kutu-bas { padding: clamp(.6rem, 2vw, 1.4rem) var(--kenar) 0; }
 .kutu { --dis: calc(100% / 30); position: relative; container-type: inline-size; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; overflow: hidden; aspect-ratio: 12.19 / 2.9; max-width: 78rem; margin-inline: auto; padding: 0 4.5%; color: #fffdf6; view-transition-name: kutu;
-  background:
+  isolation: isolate; background: var(--renk); }
+.kutu::after { content: ""; position: absolute; inset: 0; z-index: -1; background: /* oluklar ve kirişler */
     linear-gradient(90deg, rgb(0 0 0 / .26) 1.1%, transparent 0 98.9%, rgb(0 0 0 / .26) 0),
     linear-gradient(rgb(0 0 0 / .26) 5%, transparent 0 94%, rgb(0 0 0 / .26) 0),
-    linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .2) 0 63%, rgb(0 0 0 / .09) 0 88%, rgb(255 255 255 / .14) 0) 0 0 / var(--dis) 100%,
-    var(--renk); }
+    linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .2) 0 63%, rgb(0 0 0 / .09) 0 88%, rgb(255 255 255 / .14) 0) 0 0 / var(--dis) 100%; }
 .kutu h1 { font-size: 10.6cqi; font-weight: 850; font-stretch: 120%; line-height: 1; letter-spacing: 0; white-space: nowrap; padding-top: .22em; }
 .kutu-no { position: absolute; right: 2.6%; top: 9%; font: 1.9cqi/1.35 Konteyner, var(--bas); text-align: right; }
 .k22 { display: none; }
@@ -46,11 +46,11 @@
 .alt-ic { width: min(100% - 2 * var(--kenar), 78rem); margin-inline: auto; padding-block: clamp(2.6rem, 6vw, 4.5rem) 2rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.6rem; container-type: inline-size; }
 .alt-ad { min-width: 0; font: 850 10cqi/1 var(--bas); font-stretch: 140%; white-space: nowrap; }
 .alt-baglar { display: flex; flex-wrap: wrap; gap: .2rem 1.6rem; }
-.alt-baglar a { padding-block: .35rem; min-width: 1.75rem; }
+.alt-baglar a { padding: .35rem .45rem; margin-inline: -.45rem; }
 .alt-not { padding-top: 1.2rem; border-top: 1px solid rgb(255 255 255 / .25); font-size: .95rem; }
 
 /* pencereler */
-dialog { border: 0; padding: 0; color: var(--murekkep); }
+dialog { border: 0; padding: 0; background: var(--yuzey); color: var(--yazi); }
 dialog::backdrop { background: rgb(5 25 30 / .62); }
 .cekmece { width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; background: var(--petrol); color: #fff; padding: 0 var(--kenar) 2rem; }
 .cekmece .kapat { display: flex; align-items: center; margin-left: auto; min-height: var(--ust-boy); background: none; border: 0; font-weight: 700; color: inherit; }
@@ -60,7 +60,7 @@ dialog::backdrop { background: rgb(5 25 30 / .62); }
 
 .ara-kutu { width: min(100% - 1.5rem, 44rem); max-width: none; max-height: min(86dvh, 46rem); margin: 6dvh auto auto; border-radius: 4px; overflow: hidden; }
 .ara-kutu[open] { display: flex; flex-direction: column; }
-.ara-ust { display: flex; align-items: center; gap: .6rem; padding: .4rem .5rem .4rem 1.1rem; border-bottom: 2px solid var(--murekkep); }
+.ara-ust { display: flex; align-items: center; gap: .6rem; padding: .4rem .5rem .4rem 1.1rem; border-bottom: 2px solid var(--yazi); }
 .ara-ust input { border: 0; font-size: 1.25rem; min-height: 3.4rem; padding-inline: .4rem; background: none; }
 .ara-ust input:focus-visible { outline: 0; box-shadow: none; }
 .ara-ust button { background: none; border: 0; min-height: 2.75rem; padding-inline: .8rem; font-weight: 700; }
@@ -71,5 +71,5 @@ dialog::backdrop { background: rgb(5 25 30 / .62); }
 .ara-sonuc a b { font-weight: 650; line-height: 1.35; }
 .ara-sonuc a span { grid-column: 2; font-size: .94rem; line-height: 1.4; color: var(--ikinci); }
 .ara-sonuc a:hover, .ara-sonuc a.secili { background: var(--sis); }
-.ara-sonuc mark { background: var(--sari); color: inherit; }
+.ara-sonuc mark { background: var(--sari); color: var(--murekkep); }
 .ara-bos { padding: 1rem .7rem 1.2rem; }

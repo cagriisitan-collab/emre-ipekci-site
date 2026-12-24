@@ -1,0 +1,62 @@
+/* Samsung İnternet'in zorla koyu moduna dayanıklı renkler. Ayrıntı: kaynak/veri/renk.mjs
+   Kural: karartılan yalnızca nötr yüzeyler olsun; konteynerler, düğmeler ve yolculuk kendi renginde kalsın. */
+.sam .dugme:is(.kirmizi, .kirmizi:hover) { background: #000; color: #fff; filter: url(#zk); }
+.sam .dugme.petrol { background: #000; color: #fff; filter: url(#zp); }
+.sam :is(.dugme.sari, .takip-oynat) { background: #000; color: #fff; filter: url(#zs); }
+.sam .ok { filter: url(#cffffff); }
+.sam :is(.sec input:checked + span, .yz-konular button[aria-pressed=true]) { background: #000; color: #fff; box-shadow: none; filter: url(#zk); }
+.sam .dugme.cizgi { box-shadow: inset 0 0 0 2px #6f8a92; }
+
+/* koyu modda gidilmiş bağlantı ve simge soluklaşır; üst bantta parlak kalsın */
+.sam .ust > :is(.marka, .ara-dugme) { filter: url(#zg); }
+
+/* yolculuk */
+.sam.uc3 .metin[data-ton=koyu] > :is(h2, p, blockquote), .sam.uc3 .metin[data-ton=koyu] .dugme.cam, .sam.uc3 .ust[data-ton=koyu] > * { color: #fff; filter: url(#c10242b); }
+.sam.uc3 .metin[data-ton=koyu] .dugme.cam { background: none; box-shadow: inset 0 0 0 2px #fff; }
+.sam.uc3 .ust[data-ton=acik] > *, .sam.uc3 .metin[data-ton=acik] .dugme.cam { filter: url(#cffffff); }
+.sam .hat::before { background: #000; opacity: .34; filter: url(#cffffff); }
+.sam .hat-dolu { background: #000; filter: url(#cefb32a); }
+.sam .hat a::before { background: none; filter: url(#cffffff); }
+.sam .hat a.gecti::before { background: #000; border-color: #000; filter: url(#cefb32a); }
+.sam .hat-kutu { background: none; box-shadow: none; }
+.sam .hat-kutu::before, .sam .hat-kutu::after { content: ""; position: absolute; inset: -2px; background: #000; filter: url(#cffffff); }
+.sam .hat-kutu::after { inset: 0; background: repeating-linear-gradient(90deg, #000 0 4px, rgb(0 0 0 / .8) 4px 5px); filter: url(#ccf3a21); }
+.sam .emisyon dd::before { background: #000; filter: url(#cffffff); }
+.sam .emisyon .vurgu { color: #fff; filter: url(#cefb32a); }
+
+/* tarayıcının ekranın altına koyduğu 'yukarı çık' düğmesi takip bandını örtmesin */
+@media (max-aspect-ratio: 21/20) { .sam .takip { transition: bottom .4s; } .sam.uc3 .takip { bottom: calc(4.3rem + env(safe-area-inset-bottom) + var(--alt-pay)); } }
+
+/* rengi alt katmana alınan yüzeyler */
+.sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p, .yk-bar i) { background: none; position: relative; isolation: isolate; }
+.sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p)::before { content: ""; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: #000; filter: var(--c); }
+.sam :is(.ad-onizle, .tz-inco, .S, .kn-p3.tutmaz p) { --c: url(#ccf3a21); }
+.sam :is(.tz-no, .ogrenci, .hak-sem, .A, .K) { --c: url(#cefb32a); }
+.sam .inco-sec span { --c: url(#c14606b); }
+.sam .inco-sec input:checked + span { --c: url(#ccf3a21); }
+.sam .kn-parca p { --c: url(#c0b3f47); } .sam .kn-p1 p { --c: url(#c1f63a8); } .sam .kn-p3 p { --c: url(#c40565e); } .sam .kn-p3.tut p { --c: url(#c2f7d52); } .sam .kn-p3.tutmaz p { --c: url(#ccf3a21); }
+.sam .tz-harf i { --c: url(#cffffff); } .sam .tz-harf i::before { opacity: .18; }
+.sam :is(.istif a, .inco-sec span, .ad-onizle)::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .22) 0 70%, transparent 0) 0 0 / calc(100% / var(--oluk, 9)) 100%, linear-gradient(rgb(0 0 0 / .22) 7%, transparent 0 92%, rgb(0 0 0 / .22) 0); }
+.sam .ad-onizle { --oluk: 24; }
+.sam :is(.inco-adim, .inco-tablo) .K:not(.risk)::after { content: ""; position: absolute; inset: 0; z-index: -1; width: auto; background: repeating-linear-gradient(135deg, #000 0 7px, transparent 0 14px); filter: url(#ccf3a21); }
+.sam .inco-acik li::before { background: #000; filter: var(--c); }
+.sam .inco-acik li.K { position: relative; }
+.sam .inco-acik li.K::after { content: ""; position: absolute; left: 0; top: 50%; margin-top: -.5rem; width: 1.5rem; height: 1rem; background: repeating-linear-gradient(135deg, #000 0 6px, transparent 0 12px); filter: url(#ccf3a21); }
+
+/* sarı yüzeylerde mürekkep yazı */
+.sam .no-sonuc::before { filter: url(#c40565e); }
+.sam .no-sonuc[data-durum=tut]::before { background: #000; box-shadow: none; filter: url(#c2f7d52); }
+.sam .no-sonuc:is([data-durum=tutmaz], [data-durum=bicim])::before { background: #000; box-shadow: none; filter: url(#ccf3a21); }
+.sam .tz-no :is(h3, label, .no-sonuc span), .sam :is(.ogrenci, .hak-sem) :is(h2, li, .orta > p) { color: #fff; filter: url(#c10242b); }
+
+/* renk şeritleri ve çubuklar */
+.sam .buyuk-ara::before { background: #000; filter: url(#ccf3a21); }
+.sam :is(.konular a, .yz-konular button[style], .yz-yil li a, .sz-liste dl > div, .ara-sonuc a)::before { background: #000; box-shadow: none; filter: var(--c); }
+.sam .yz-konular button[aria-pressed=true]::before { background: #000; box-shadow: none; filter: none; }
+.sam .ucret-sonuc i { background: #000; filter: var(--c); }
+.sam .yk-bar i::before { background: #000; z-index: 1; filter: url(#c17808a); }
+.sam .yk-bar i::after { content: ""; position: absolute; inset: 0; background: #000; opacity: .3; filter: url(#c6f969c); }
+.sam .hak-acik i { background: #000; box-shadow: none; filter: url(#cefb32a); }
+
+/* altındaki yazıyla kaynaşsın diye konan gölge, karartılmış sayfada ışık gibi parlar */
+.sam .hak-harita { box-shadow: none; }

@@ -3,7 +3,7 @@ import { PROFIL } from '../veri/site.mjs';
 export default {
   dosya: 'soru-sor.html', baslik: 'Soru sor', js: ['soru-sor'],
   aciklama: 'Lojistik, staj ya da bölüm tercihi üzerine sorunuzu yazın; yazarken daha önce yanıtlanmış benzer sorular belirir.',
-  govde: `${kutuBaslik({ ad: 'Soru sor', renk: 'var(--yesil)', sira: 8, alt: '<p>Sorunuzu yazarken daha önce yanıtlanmış benzer yazılar belirir; belki cevabınız hazırdır.</p>' })}
+  govde: `${kutuBaslik({ ad: 'Soru sor', renk: '#2f7d52', sira: 8, alt: '<p>Sorunuzu yazarken daha önce yanıtlanmış benzer yazılar belirir; belki cevabınız hazırdır.</p>' })}
 <section class="orta ss">
 <form id="ss-form" novalidate><fieldset class="ss-tur"><legend class="gizli">Ne göndermek istiyorsunuz?</legend><label class="sec"><input type="radio" name="tur" value="soru" checked><span>Soru sormak istiyorum</span></label><label class="sec"><input type="radio" name="tur" value="kulup"><span>Lojistik kulübümüzü yazmak istiyorum</span></label></fieldset>
 <label class="ss-metin"><span data-metin-ad>Sorunuz</span><textarea name="metin" rows="5" required placeholder="Örneğin: Staj için hangi firmalara başvurmalıyım?"></textarea></label>

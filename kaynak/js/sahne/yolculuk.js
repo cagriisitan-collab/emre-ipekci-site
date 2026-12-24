@@ -85,7 +85,15 @@ export function yolculuk(tuval, { kalite = 2, enCokDpr = 2 } = {}) {
   sahne.add(yuk, T1, TR, FL, G, V1, V2, V3, V4, U, L, KM, OT, ...vagonlar, ...takalar, marti);
 
   const FY = new T.CatmullRomCurve3([[97.6, -27], [97.6, -13], [98.6, -8.2], [102.9, -6.5]].map(([x, z]) => new T.Vector3(x, YOL_Y, z))), _t = new T.Vector3(), _o = new T.Object3D(), _f = new T.Vector3(), _c = new T.Vector3();
-  let w = 2, h = 2, giris = 0;
+  // yazının arkasındaki pus: tuvalin içinde çizilir ki tarayıcının zorla koyu modu rengini bozmasın
+  const pusM = new T.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, uniforms: { renk: { value: new T.Vector3() }, guc: { value: 0 }, dik: { value: 0 }, alt: { value: 0.4 } },
+    vertexShader: 'varying vec2 v; void main(){ v=vec2(uv.x,1.-uv.y); gl_Position=vec4(position.xy,0.,1.); }',
+    fragmentShader: `uniform vec3 renk; uniform float guc,dik,alt; varying vec2 v;
+      float ara3(float x,float a,float b,float c,float p,float q){ return x<b?mix(p,q,smoothstep(a,b,x)):q*(1.-smoothstep(b,c,x)); }
+      void main(){ float d=ara3(v.y,alt*.5,alt*.96,alt+.17,.84,.64), r=ara3(length((v-.14)/vec2(.7,max(.62,alt*1.35))),.2,.52,1.,.84,.6); gl_FragColor=vec4(renk,mix(r,d,dik)*guc); }` });
+  const pusS = new T.Scene(), pusK = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1); { const q = new T.Mesh(new T.PlaneGeometry(2, 2), pusM); q.frustumCulled = false; pusS.add(q); }
+  const BANT = 94; // takip bandının boyu, alt boşluğu ve biraz pay
+  let w = 2, h = 2, giris = 0, altPay = 0, altHedef = 0;
 
   function boyut(W, Hh, dpr) {
     w = W; h = Hh; r.setPixelRatio(Math.min(dpr, enCokDpr)); r.setSize(w, h, false);
@@ -133,8 +141,12 @@ export function yolculuk(tuval, { kalite = 2, enCokDpr = 2 } = {}) {
     const tan = Math.tan((FOV / 2) * T.MathUtils.DEG2RAD), mes = g / (2 * tan * kam.aspect);
     kam.position.set(_f.x + mes * Math.sin(az) * Math.cos(el), Math.max(1.6, _f.y + mes * Math.sin(el)), _f.z + mes * Math.cos(az) * Math.cos(el));
     kam.near = Math.max(2, mes * 0.12); kam.far = 3400; kam.fov = FOV;
-    const kx1 = ozel ? 0 : ara(0.13, 0, dik) * w, ky1 = ozel ? h * (ozel.y ?? 0.08) : ara(0.19, 0.235, dik) * h; kam.setViewOffset(w, h, -kx1, -ky1, w, h);
     kam.lookAt(_f); kam.updateMatrixWorld();
+    // dik ekranda konunun tabanı takip bandının üstünde kalır; altPay, tarayıcı çubuğunun örttüğü yer
+    altPay += (altHedef - altPay) * Math.min(1, dt * 7);
+    const deniz = yum(3.5, 3.9, u) * (1 - yum(5.4, 5.8, u)); _t.set(_c.x, ara(YOL_Y, 0, deniz), _c.z + ara(1.6, 9, deniz)).applyMatrix4(kam.matrixWorldInverse);
+    const gorH = h - altPay, taban = (_t.y / _t.z / tan) * (h / 2), odak = Math.max(0.56 * gorH, Math.min(0.735 * gorH, gorH - BANT - taban));
+    const kx1 = ozel ? 0 : ara(0.13, 0, dik) * w, ky1 = ozel ? h * (ozel.y ?? 0.08) : ara(0.19 * h, odak - h / 2, dik); kam.setViewOffset(w, h, -kx1, -ky1, w, h);
 
     // ışık
     sahne.fog.color.copy(S.ufuk).lerp(S.orta, 0.25); sahne.fog.density = S.sis;
@@ -153,12 +165,17 @@ export function yolculuk(tuval, { kalite = 2, enCokDpr = 2 } = {}) {
     r.shadowMap.needsUpdate = true;
     if (kalite > 0) su.yansit(r, sahne, kam);
     r.render(sahne, kam);
+    if (!ozel && pusM.uniforms.guc.value > 0.004) { pusM.uniforms.dik.value = dik; r.autoClear = false; r.shadowMap.autoUpdate = false; r.render(pusS, pusK); r.autoClear = true; r.shadowMap.autoUpdate = true; }
   }
 
   return {
     boyut, ciz, r,
     /** Yakın çekim bir kareyi ayrı bir tuvale verir; ardından boyut() yeniden çağrılmalı */
     foto(u, W, H, ozel = { dx: 1.5, dy: 2.2, g: 34, a: 14, y: 0.02 }) { r.setPixelRatio(1); r.setSize(W, H, false); w = W; h = H; kam.aspect = W / H; giris = 1; ciz(u, 3, [0, 0], 0, ozel); const k = document.createElement('canvas'); k.width = W; k.height = H; k.getContext('2d').drawImage(r.domElement, 0, 0); return k; },
+    /** Yazının arkasındaki pus: 0…255 renk üçlüsü, güç, yazının alt kenarı (yüksekliğe oran) */
+    pus(c, g, alt) { const q = pusM.uniforms; q.renk.value.set(c[0] / 255, c[1] / 255, c[2] / 255); q.guc.value = g; q.alt.value = alt; },
+    /** Ekranın altında tarayıcı çubuğunun örttüğü pay */
+    alt(p, hemen) { altHedef = p; if (hemen) altPay = p; },
     /** Kırmızı konteynere ve kamyonete başka bir ad yazar */
     yaz(ad) { yuk.yaz(ad); KM.yaz(ad); }, bilgi: () => ({ cizim: r.info.render.calls, ucgen: r.info.render.triangles }),
     /** Kalite 0…2 ve en çok piksel yoğunluğu; ardından boyut() çağrılmalı */

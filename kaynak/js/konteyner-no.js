@@ -9,8 +9,8 @@ const A = kur($('#kn'), (n, r) => {
   const gecerli = n.length >= 10 && !/[^A-Z]/.test(n.slice(0, 4)) && !/[^0-9]/.test(n.slice(4));
   T.hidden = O.hidden = !gecerli; if (!gecerli) return;
   const H = [...n.slice(0, 10)], D = H.map(deger), C = D.map((d, i) => d * 2 ** i), t = C.reduce((a, b) => a + b, 0), k = t % 11;
-  const satir = (a, L) => `<tr><th scope="row">${a}</th>${L.map((x) => `<td>${sayi(x)}</td>`).join('')}</tr>`;
-  T.innerHTML = `<tbody><tr class="kn-harf"><th scope="row">Hane</th>${H.map((x) => `<td>${x}</td>`).join('')}</tr>${satir('Değeri', D)}${satir('Çarpanı', H.map((_, i) => 2 ** i))}${satir('Çarpım', C)}</tbody>`;
+  const satir = (a, L, s = '') => `<tr role="row"${s}><th scope="row" role="rowheader">${a}</th>${L.map((x) => `<td role="cell">${x}</td>`).join('')}</tr>`;
+  T.innerHTML = `<tbody role="rowgroup">${satir('Hane', H, ' class="kn-harf"')}${satir('Değeri', D)}${satir('Çarpanı', H.map((_, i) => 2 ** i))}${satir('Çarpım', C.map((x) => sayi(x)))}</tbody>`;
   O.innerHTML = `Toplam ${sayi(t)}. 11’e bölününce kalan <b>${k}</b>${k === 10 ? ', bu yüzden kontrol basamağı <b>0</b>' : ''}.`;
 });
 document.querySelectorAll('[data-ornek]').forEach((b) => b.addEventListener('click', () => A.yaz(b.dataset.ornek)));

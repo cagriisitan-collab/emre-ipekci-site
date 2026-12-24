@@ -24,7 +24,7 @@ function hesapla() {
   if (adet > sinir) m = `${sayi(adet)} ${ad}den ${sayi(n)} tanesi sığdı. Hepsi için ${sayi(Math.ceil(adet / sinir))} ${b === 'dorse' ? 'dorse' : 'konteyner'} gerekir.`.replace('paletden', 'paletten');
   else if (adet) m = `Hepsi sığdı. Aynı ${ad}den ${sayi(sinir - n)} tane daha alır.`.replace('paletden', 'paletten');
   else if (agirlikSinir) m = `Yer var ama taşıma sınırı doldu. Hacme bakılsa ${sayi(r.n)} ${ad} girerdi.`;
-  else m = kg ? `Önce yer doluyor. Taşıma sınırına ${sayi(Math.floor(B.kg - n * kg))} kg var.` : 'Ağırlık yazarsanız taşıma sınırını da denetler.';
+  else m = kg ? `Önce yer doluyor. Taşıma sınırına ${sayi(Math.floor(B.kg - n * kg))}\u00a0kg var.` : 'Ağırlık yazarsanız taşıma sınırını da denetler.';
   yaz(n, B, k, kg, m, K.slice(0, n), ad);
 }
 function yaz(n, B, k, kg, m, K, ad) {

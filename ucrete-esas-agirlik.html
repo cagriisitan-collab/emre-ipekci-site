@@ -6,7 +6,9 @@
 <title>Ücrete esas ağırlık (chargeable weight) | Emre İpekçi</title>
 <meta name="description" content="Yükünüzün ölçüsünü ve tartısını yazın; deniz, kara ve hava yolunda navlunun hangi ağırlık üzerinden hesaplanacağını görün.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b181c" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Emre İpekçi">
@@ -21,10 +23,11 @@
 <link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
 <link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="varlik/css/site.css?v=a09ff4c7">
+<link rel="stylesheet" href="varlik/css/site.css?v=5147a0d4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<script>(function(){if(!/SamsungBrowser/i.test(navigator.userAgent)&&!/[?&]sam\b/.test(location.search))return;document.documentElement.classList.add('sam');var h=function(c){return[0,2,4].map(function(i){return parseInt(c.substr(i,2),16)/255})},f=function(id,a,b){a=h(a);b=h(b);return'<filter id="'+id+'" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k,i){return'<feFunc'+k+' type="linear" slope="'+(b[i]-a[i]).toFixed(4)+'" intercept="'+a[i].toFixed(4)+'"/>'}).join('')+'</feComponentTransfer></filter>'};document.write('<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+'cf3a21 efb32a 0b3f47 14606b 1f63a8 2f7d52 83bcc2 17808a 6f969c 40565e b4531c ffffff 10242b f4efe2 e0762f 8c3b2b 8a5f3c b93a78 dd9f86 8a9a4b 6c7f87'.split(' ').map(function(c){return f('c'+c,c,c)}).join('')+f('zk','cf3a21','ffffff')+f('zp','14606b','ffffff')+f('zs','efb32a','10242b')+'<filter id="zg" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k){return'<feFunc'+k+' type="linear" slope="1.55" intercept="-.06"/>'}).join('')+'</feComponentTransfer></filter></svg>')})()</script>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust">
 <a class="marka" href="./">Emre İpekçi</a>
@@ -33,7 +36,7 @@
 <button class="menu-dugme" type="button" data-menu aria-expanded="false" aria-controls="cekmece">Menü</button>
 </header>
 <main id="icerik">
-<div class="kutu-bas" style="--renk:var(--mavi)"><div class="kutu"><h1 data-sig>Ücrete esas ağırlık</h1><p class="kutu-no" aria-hidden="true">EMRU 260003 6<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>
+<div class="kutu-bas" style="--renk:#1f63a8;--c:url(#c1f63a8)"><div class="kutu"><h1 data-sig>Ücrete esas ağırlık</h1><p class="kutu-no" aria-hidden="true">EMRU 260003 6<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>
 <section class="orta uc">
 <div class="uc-sol"><p class="uc-giris">Navlunu bazen tartı belirler, bazen kaplanan yer. İkisinden ağır basan, ücrete esas ağırlıktır.</p>
 <form id="uc-form" novalidate><fieldset><legend>Yük kalemleri</legend><div data-kalemler><div class="kalem" data-kalem><span class="kalem-no">1.</span><label>Boy (cm)<input type="number" inputmode="decimal" min="0" step="any" data-boy value="120"></label><label>En (cm)<input type="number" inputmode="decimal" min="0" step="any" data-en value="80"></label><label>Yükseklik (cm)<input type="number" inputmode="decimal" min="0" step="any" data-yuk value="100"></label><label>Adet<input type="number" inputmode="decimal" min="0" step="any" data-adet value="3"></label><button type="button" class="kalem-sil" data-sil aria-label="1. kalemi sil">Sil</button></div></div><button type="button" class="dugme cizgi" data-ekle>Kalem ekle</button></fieldset>
@@ -41,12 +44,7 @@
 <p class="uc-toplam">Toplam hacim <b data-m3></b>, üst üste konamazsa dorsede <b data-ldm></b> lademetre yer tutar.</p></div>
 <div class="uc-sag">
 <fieldset class="uc-yol"><legend class="gizli">Taşıma türü</legend><label class="sec"><input type="radio" name="yol" value="0"><span>Deniz yolu</span></label><label class="sec"><input type="radio" name="yol" value="1" checked><span>Kara yolu</span></label><label class="sec"><input type="radio" name="yol" value="2"><span>Hava yolu</span></label></fieldset>
-<svg class="terazi" viewBox="0 0 520 330" role="img" aria-labelledby="terazi-ad"><title id="terazi-ad">Tartı ile hacmi karşılaştıran terazi</title>
-<path d="M246 86h28l10 206h-48z" fill="#0b3f47"/><rect x="170" y="292" width="180" height="18" fill="#0b3f47"/>
-<g class="kol" data-kol><path d="M58 72 260 58l202 14v14L260 82 58 86z" fill="#10242b"/><circle cx="260" cy="72" r="15" fill="#efb32a"/></g>
-<g class="kefe" data-kefe="0"><path d="M72 80 24 190M72 80l48 110" stroke="#10242b" stroke-width="3"/><path d="M14 190h116l-18 18H32z" fill="#10242b"/><g data-agirlik><path d="M42 190v-34q0-8 8-8h44q8 0 8 8v34z" fill="#5d6f76"/><path d="M62 148v-10q0-10 10-10t10 10v10" fill="none" stroke="#5d6f76" stroke-width="7"/><text x="72" y="177" text-anchor="middle" fill="#fff" font-size="21" font-weight="750">kg</text></g></g>
-<g class="kefe" data-kefe="1"><path d="M448 80l-48 110M448 80l48 110" stroke="#10242b" stroke-width="3"/><path d="M390 190h116l-18 18h-80z" fill="#10242b"/><g data-kutu><path d="M414 128h68v62h-68z" fill="#d39c5c"/><path d="M414 128h68v62h-68zM442 128h12v20h-12z" fill="none" stroke="#7a4d1c" stroke-width="3"/><text x="448" y="177" text-anchor="middle" fill="#3b240b" font-size="21" font-weight="750">m³</text></g></g>
-<g class="terazi-yazi" text-anchor="middle" font-size="19"><text x="72" y="262">Tartı</text><text x="72" y="288" font-weight="750" data-t0></text><text x="448" y="262">Hacmin karşılığı</text><text x="448" y="288" font-weight="750" data-t1></text></g></svg>
+<canvas class="terazi" id="terazi" role="img" aria-label="Tartı ile hacmi karşılaştıran terazi; ağır basan kefe aşağı iner"></canvas>
 <p class="uc-sonuc" aria-live="polite"><span data-yol-ad>Kara yolunda</span> ücrete esas ağırlık <b data-esas></b><small data-neden></small></p>
 <ul class="ucret-sonuc" data-uc-hepsi aria-label="Üç taşıma türü birlikte"></ul></div>
 </section>
@@ -71,7 +69,7 @@
 </footer>
 <dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html" aria-current="page">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav></dialog>
 <dialog class="ara-kutu" id="ara" aria-label="Sitede ara"></dialog>
-<script type="module" src="varlik/js/ortak.js?v=90c09000"></script>
-<script type="module" src="varlik/js/ucrete-esas-agirlik.js?v=80a9c0b2"></script>
+<script type="module" src="varlik/js/ortak.js?v=26a3e56c"></script>
+<script type="module" src="varlik/js/ucrete-esas-agirlik.js?v=971ac802"></script>
 </body>
 </html>

@@ -18,6 +18,12 @@ addEventListener('keydown', (e) => {
   if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !yaziyor && !e.ctrlKey && !e.metaKey)) { e.preventDefault(); araAc(); }
 });
 
+/* Samsung İnternet koyu modda resimleri soldurur; tanıtım görselini tuvale alınca soldurmaz */
+if (document.documentElement.classList.contains('sam')) for (const r of $$('img[data-canli]')) {
+  const yap = () => { const t = document.createElement('canvas'); t.width = r.naturalWidth; t.height = r.naturalHeight; t.className = r.className; t.setAttribute('role', 'img'); t.setAttribute('aria-label', r.alt); t.getContext('2d').drawImage(r, 0, 0); r.replaceWith(t); };
+  r.complete && r.naturalWidth ? yap() : r.addEventListener('load', yap, { once: true });
+}
+
 /* konteyner yazısı: her satır, harf genişliği değiştirilerek kutuya tam yerleştirilir */
 function bol(ad) {
   const w = ad.split(' '); if (w.length < 2) return [ad];

@@ -1,5 +1,6 @@
 import { MENU, PROFIL, ADRES, BLOG } from '../veri/site.mjs';
-import { NO, kontrol } from '../veri/yazilar.mjs';
+import { kontrol } from '../veri/yazilar.mjs';
+import { ZIRH } from '../veri/renk.mjs';
 
 export const kacir = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const dis = 'target="_blank" rel="noopener"';
@@ -7,7 +8,7 @@ const dis = 'target="_blank" rel="noopener"';
 /** Sayfa başlığını taşıyan konteyner. sira: sayfanın kutu numarası */
 export const kutuBaslik = ({ ad, renk, sira, alt = '' }) => {
   const on = `EMRU${String(260000 + sira)}`;
-  return `<div class="kutu-bas" style="--renk:${renk}"><div class="kutu"><h1 data-sig>${ad}</h1><p class="kutu-no" aria-hidden="true">${on.slice(0, 4)} ${on.slice(4)} ${kontrol(on)}<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>${alt ? `<div class="orta giris-metni">${alt}</div>` : ''}`;
+  return `<div class="kutu-bas" style="--renk:${renk};--c:url(#c${renk.slice(1)})"><div class="kutu"><h1 data-sig>${ad}</h1><p class="kutu-no" aria-hidden="true">${on.slice(0, 4)} ${on.slice(4)} ${kontrol(on)}<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>${alt ? `<div class="orta giris-metni">${alt}</div>` : ''}`;
 };
 
 const buyutec = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.6 15.6 5 5"/></svg>';
@@ -24,7 +25,8 @@ ${kok}<meta name="viewport" content="width=device-width, initial-scale=1, viewpo
 <title>${kacir(baslik)}</title>
 <meta name="description" content="${kacir(s.aciklama)}">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="${s.tema || '#ffffff'}">
+<meta name="color-scheme" content="light dark">
+${ana ? `<meta name="theme-color" content="${s.tema}">` : '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#0b181c" media="(prefers-color-scheme: dark)">'}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Emre İpekçi">
@@ -43,6 +45,7 @@ ${kok}<meta name="viewport" content="width=device-width, initial-scale=1, viewpo
 <script>document.documentElement.classList.add('js')</script>
 ${s.bas || ''}</head>
 <body>
+${ZIRH}
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust">
 <a class="marka" href="./"${ana ? ' aria-current="page"' : ''}>Emre İpekçi</a>

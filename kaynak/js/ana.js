@@ -12,10 +12,16 @@ const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
 sahaKur(document); noKur($('#mini-no')); ucretKur($('#mini-ucret'));
 
 /* ---------- kaydırma ↔ u ---------- */
+const KOK = document.documentElement, PUS_RENK = DURAKLAR.map((d) => d.pus.split(' ').map(Number));
 const PAY = 0.035, B = []; let toplam = 0;
 for (const d of DURAKLAR) { B.push(toplam); toplam += d.dur + d.yol; }
 let H = kadraj.clientHeight, ustu = 0;
-const olc = () => { H = kadraj.clientHeight; ustu = yol.getBoundingClientRect().top + scrollY; };
+// ekranın altında örtülen pay: tarayıcı çubuğu, Samsung'da ayrıca 'yukarı çık' düğmesi için yükseltilen bant
+const altPay = () => Math.max(0, kadraj.clientHeight - innerHeight) + (KOK.classList.contains('sam') && innerWidth < innerHeight ? 51 : 0);
+const olc = () => {
+  H = kadraj.clientHeight; ustu = yol.getBoundingClientRect().top + scrollY; y3?.alt(altPay());
+  M.forEach((m, i) => { const a = m.offsetTop + m.offsetHeight; m._alt = a / H; PUS[i].style.setProperty('--yb', `${a}px`); PUS[i].style.setProperty('--yo', `${Math.max(62, m._alt * 135).toFixed(1)}%`); });
+};
 const ekran = () => (scrollY - ustu) / H;
 function uBul(s) {
   s = kis(s, 0, toplam); let i = 0; while (i < 7 && s >= B[i + 1]) i++;
@@ -28,12 +34,13 @@ const git = (s, yumusak) => scrollTo({ top: ustu + s * H + 0.5, behavior: yumusa
 /* ---------- her karede ---------- */
 let s = 0, u = 0, etkin = -1, y3, zaman = 0, imlec = [0, 0], hedefImlec = [0, 0], gorunur = true, sonKare = 0, sonHareket = 0, tekKare = 0, gecis = false;
 function yerlestir() {
-  let yeni = 0;
+  let yeni = 0, pi = 0, pg = 0;
   M.forEach((m, i) => {
     const { dur } = DURAKLAR[i], a = B[i], g = (i ? gec(a - 0.2, a + 0.02, s) : 1) * (i < 7 ? 1 - gec(a + dur + 0.02, a + dur + 0.22, s) : 1);
-    if (i && s >= a - 0.2) yeni = i;
+    if (i && s >= a - 0.2) yeni = i; if (g > pg) { pg = g; pi = i; }
     if (m._g !== g) { m._g = g; m.style.setProperty('--g', g.toFixed(3)); PUS[i].style.setProperty('--g', g.toFixed(3)); m.style.setProperty('--kay', `${((1 - g) * (s < a + dur / 2 ? 34 : -34)).toFixed(1)}px`); m.classList.toggle('etkin', g > 0.35); }
   });
+  y3?.pus(PUS_RENK[pi], pg, M[pi]._alt);
   hat.style.setProperty('--ilerleme', (u / 7).toFixed(4));
   if (yeni !== etkin) {
     etkin = yeni; kadraj.dataset.ton = DURAKLAR[yeni].ton;
@@ -77,7 +84,7 @@ function hizOlc(t) {
 /* ---------- üç boyutlu sahne, olmazsa duraklardan resimler ---------- */
 let resimler, ad = null; const zorla = /[?&]3b/.test(location.search);
 function resimliMod() {
-  if (resimler) return; y3 = null; $('canvas', sahne)?.remove();
+  if (resimler) return; y3 = null; KOK.classList.remove('uc3'); $('canvas', sahne)?.remove();
   const yon = innerWidth / innerHeight > 1.05 ? 'y' : 'd';
   resimler = DURAKLAR.map((_, i) => { const r = new Image(); r.className = 'kare'; r.alt = ''; r.decoding = 'async'; r.loading = i < 2 ? 'eager' : 'lazy'; r.src = `varlik/gorsel/durak-${i}-${yon}.webp`; r.style.opacity = i === Math.max(0, etkin) ? 1 : 0; sahne.append(r); return r; });
 }
@@ -90,7 +97,7 @@ async function sahneAc() {
     const y = yolculuk(t, { kalite: SEV[sv][0], enCokDpr: SEV[sv][1] }); y.boyut(kadraj.clientWidth, kadraj.clientHeight, devicePixelRatio);
     if (ad) y.yaz(ad);
     t.addEventListener('webglcontextlost', (e) => { e.preventDefault(); resimliMod(); });
-    await y.hazirla(); y.ciz(u, 0, [0, 0], 0.016); y3 = y; requestAnimationFrame(() => t.classList.add('hazir'));
+    await y.hazirla(); y.alt(altPay(), true); y3 = y; yerlestir(); y.ciz(u, 0, [0, 0], 0.016); requestAnimationFrame(() => { t.classList.add('hazir'); KOK.classList.add('uc3'); });
   } catch { resimliMod(); }
 }
 
@@ -139,6 +146,10 @@ async function hatira() {
   let foto = null; if (y3) { foto = y3.foto(1, 1080, 720); boyutla(); }
   const blob = await hatiraCiz(ad || 'EMRE İPEKÇİ', foto);
   dosya = new File([blob], 'findik-yolculugu.jpg', { type: 'image/jpeg' }); if (hR.src) URL.revokeObjectURL(hR.src); hR.src = URL.createObjectURL(blob);
+  if (KOK.classList.contains('sam')) { // Samsung koyu modda resmi soldurur, tuvali soldurmaz
+    const b = await createImageBitmap(blob), k = $('canvas', hK) || document.createElement('canvas'); k.width = b.width; k.height = b.height; k.className = hR.className; k.getContext('2d').drawImage(b, 0, 0);
+    if (!k.isConnected) { k.setAttribute('role', 'img'); k.setAttribute('aria-label', hR.alt); hR.after(k); hR.hidden = true; }
+  }
   hI.textContent = navigator.canShare?.({ files: [dosya] }) && matchMedia('(pointer: coarse)').matches ? 'Paylaş ya da kaydet' : 'Görseli indir';
   if (!hK.open) hK.showModal();
 }
@@ -154,7 +165,7 @@ addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') { hedefI
 let gen = innerWidth, yuk = kadraj.clientHeight;
 addEventListener('resize', () => { olc(); if (innerWidth === gen && kadraj.clientHeight === yuk) return; gen = innerWidth; yuk = kadraj.clientHeight; if (y3) boyutla(); });
 new IntersectionObserver(([e]) => { gorunur = e.isIntersecting; if (!gorunur) durdur(); }).observe(yol);
-olc(); s = kis(ekran(), 0, toplam); u = uBul(s);
+olc(); document.fonts.ready.then(olc); s = kis(ekran(), 0, toplam); u = uBul(s);
 if (/^#durak-\d$/.test(location.hash)) { s = durakYeri(+location.hash.slice(-1)); requestAnimationFrame(() => git(s)); }
 requestAnimationFrame(kare);
 if (sakin || navigator.connection?.saveData) resimliMod();

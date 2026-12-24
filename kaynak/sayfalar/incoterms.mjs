@@ -18,9 +18,9 @@ const dug = (k) => `<label class="inco-sec"><input type="radio" name="terim" val
 const AD = { S: 'satıcı', A: 'alıcı', K: 'sözleşmeye bağlı' };
 const her = Object.keys(TERIM).filter((k) => !TERIM[k][2]), deniz = Object.keys(TERIM).filter((k) => TERIM[k][2]);
 export default {
-  dosya: 'incoterms.html', ust: 'araclar.html', baslik: 'Incoterms 2020', js: ['incoterms'], tema: '#ffffff',
+  dosya: 'incoterms.html', ust: 'araclar.html', baslik: 'Incoterms 2020', js: ['incoterms'],
   aciklama: 'On bir teslim şeklini seçin; masrafı ve riski satıcının nereye kadar taşıdığını, alıcının nerede devraldığını adım adım görün.',
-  govde: `${kutuBaslik({ ad: 'Incoterms 2020', renk: 'var(--kirmizi)', sira: 2 })}
+  govde: `${kutuBaslik({ ad: 'Incoterms 2020', renk: '#cf3a21', sira: 2 })}
 <section class="orta inco" id="inco">
 <p class="inco-giris">Bir teslim şekli seçin. Kırmızı satıcının, sarı alıcının payını gösterir.</p>
 <fieldset class="inco-secim"><legend class="gizli">Teslim şekli</legend><div><p>Her taşıma türünde</p><div class="inco-grup">${her.map(dug).join('')}</div></div><div><p>Yalnız deniz ve iç su yolunda</p><div class="inco-grup">${deniz.map(dug).join('')}</div></div></fieldset>
@@ -32,7 +32,7 @@ ${ADIM.map(([k, a], i) => `<div class="inco-adim" data-i="${i}"><p>${ikon(k)}<sp
 <ul class="inco-acik" aria-hidden="true"><li class="S">Satıcı</li><li class="A">Alıcı</li><li class="K">Taşıma sözleşmesine bağlı</li></ul>
 <dl class="inco-bilgi"><div><dt>Risk ne zaman geçer?</dt><dd data-risk>${TERIM.FOB[6]}</dd></div><div><dt>İhracat gümrüğü</dt><dd data-ihr></dd></div><div><dt>İthalat gümrüğü</dt><dd data-ith></dd></div><div><dt>Yük sigortası</dt><dd data-sig-b></dd></div><div><dt>Özgün adı</dt><dd data-en lang="en">${TERIM.FOB[0]}</dd></div></dl>
 </section>
-<section class="orta inco-tum" aria-labelledby="tum-b"><h2 id="tum-b">On biri bir arada</h2><p>Masraf dağılımı. Koyu çizgi riskin alıcıya geçtiği yerdir.</p>
+<section class="orta inco-tum" aria-labelledby="tum-b"><h2 id="tum-b">On biri bir arada</h2><p>Masraf dağılımı. Kalın çizgi riskin alıcıya geçtiği yerdir.</p>
 <table class="inco-tablo"><thead><tr><td></td>${ADIM.map(([k, a]) => `<th scope="col"><span class="gizli">${a}</span>${ikon(k)}</th>`).join('')}</tr></thead><tbody>${[...her, ...deniz].map((k) => `<tr><th scope="row"><button type="button" data-terim="${k}">${k}</button></th>${[...TERIM[k][3]].map((c, i) => `<td class="${c}${TERIM[k][4] === i ? ' risk' : ''}"><span class="gizli">${AD[c]}${TERIM[k][4] === i ? ', risk burada geçer' : ''}</span></td>`).join('')}</tr>`).join('')}</tbody></table></section>
 ${aracAlt({
     baslik: 'Sık karıştırılan üç nokta',

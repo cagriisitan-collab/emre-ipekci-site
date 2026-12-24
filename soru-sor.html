@@ -6,7 +6,9 @@
 <title>Soru sor | Emre İpekçi</title>
 <meta name="description" content="Lojistik, staj ya da bölüm tercihi üzerine sorunuzu yazın; yazarken daha önce yanıtlanmış benzer sorular belirir.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b181c" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Emre İpekçi">
@@ -21,10 +23,11 @@
 <link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
 <link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="varlik/css/site.css?v=a09ff4c7">
+<link rel="stylesheet" href="varlik/css/site.css?v=5147a0d4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<script>(function(){if(!/SamsungBrowser/i.test(navigator.userAgent)&&!/[?&]sam\b/.test(location.search))return;document.documentElement.classList.add('sam');var h=function(c){return[0,2,4].map(function(i){return parseInt(c.substr(i,2),16)/255})},f=function(id,a,b){a=h(a);b=h(b);return'<filter id="'+id+'" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k,i){return'<feFunc'+k+' type="linear" slope="'+(b[i]-a[i]).toFixed(4)+'" intercept="'+a[i].toFixed(4)+'"/>'}).join('')+'</feComponentTransfer></filter>'};document.write('<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+'cf3a21 efb32a 0b3f47 14606b 1f63a8 2f7d52 83bcc2 17808a 6f969c 40565e b4531c ffffff 10242b f4efe2 e0762f 8c3b2b 8a5f3c b93a78 dd9f86 8a9a4b 6c7f87'.split(' ').map(function(c){return f('c'+c,c,c)}).join('')+f('zk','cf3a21','ffffff')+f('zp','14606b','ffffff')+f('zs','efb32a','10242b')+'<filter id="zg" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k){return'<feFunc'+k+' type="linear" slope="1.55" intercept="-.06"/>'}).join('')+'</feComponentTransfer></filter></svg>')})()</script>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust">
 <a class="marka" href="./">Emre İpekçi</a>
@@ -33,7 +36,7 @@
 <button class="menu-dugme" type="button" data-menu aria-expanded="false" aria-controls="cekmece">Menü</button>
 </header>
 <main id="icerik">
-<div class="kutu-bas" style="--renk:var(--yesil)"><div class="kutu"><h1 data-sig>Soru sor</h1><p class="kutu-no" aria-hidden="true">EMRU 260008 3<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div><div class="orta giris-metni"><p>Sorunuzu yazarken daha önce yanıtlanmış benzer yazılar belirir; belki cevabınız hazırdır.</p></div>
+<div class="kutu-bas" style="--renk:#2f7d52;--c:url(#c2f7d52)"><div class="kutu"><h1 data-sig>Soru sor</h1><p class="kutu-no" aria-hidden="true">EMRU 260008 3<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div><div class="orta giris-metni"><p>Sorunuzu yazarken daha önce yanıtlanmış benzer yazılar belirir; belki cevabınız hazırdır.</p></div>
 <section class="orta ss">
 <form id="ss-form" novalidate><fieldset class="ss-tur"><legend class="gizli">Ne göndermek istiyorsunuz?</legend><label class="sec"><input type="radio" name="tur" value="soru" checked><span>Soru sormak istiyorum</span></label><label class="sec"><input type="radio" name="tur" value="kulup"><span>Lojistik kulübümüzü yazmak istiyorum</span></label></fieldset>
 <label class="ss-metin"><span data-metin-ad>Sorunuz</span><textarea name="metin" rows="5" required placeholder="Örneğin: Staj için hangi firmalara başvurmalıyım?"></textarea></label>
@@ -53,7 +56,7 @@
 </footer>
 <dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html" aria-current="page">Soru sor</a></nav></dialog>
 <dialog class="ara-kutu" id="ara" aria-label="Sitede ara"></dialog>
-<script type="module" src="varlik/js/ortak.js?v=90c09000"></script>
+<script type="module" src="varlik/js/ortak.js?v=26a3e56c"></script>
 <script type="module" src="varlik/js/soru-sor.js?v=a0d53a4b"></script>
 </body>
 </html>

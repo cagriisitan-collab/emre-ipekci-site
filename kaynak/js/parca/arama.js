@@ -14,7 +14,7 @@ function ara(soru) {
   return { S, arac: sec(ARACLAR, (a) => `${a.ad} ${a.kisa} ${a.ara}`, 3), terim: sec(SOZLUK, (t) => `${t[0]} ${t[1]}`, 5), yazi: sec(YAZILAR, (y) => `${y[0]} ${[...y[2]].map((k) => KONULAR[k][0]).join(' ')}`, 12) };
 }
 const dis = (u) => (u.startsWith('http') ? ' target="_blank" rel="noopener"' : '');
-const satir = (u, r, b, a) => `<a href="${u}"${dis(u)} style="--r:${r}"><b>${b}</b>${a ? `<span>${a}</span>` : ''}</a>`;
+const satir = (u, r, b, a) => `<a href="${u}"${dis(u)} style="--r:${r};--c:url(#c${r.slice(1)})"><b>${b}</b>${a ? `<span>${a}</span>` : ''}</a>`;
 
 export function kur(pencere) {
   pencere.innerHTML = '<div class="ara-ust"><input type="search" aria-label="Sitede ara" placeholder="Bir terim, konu ya da soru yazın" autocomplete="off" spellcheck="false"><button type="button">Kapat</button></div><div class="ara-sonuc" aria-live="polite"></div>';

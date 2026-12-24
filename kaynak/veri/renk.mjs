@@ -1,0 +1,9 @@
+// Samsung İnternet koyu modda siteleri zorla karartır ve bunu kapatmanın bir yolu yoktur.
+// Yalnız o tarayıcıda (html.sam) renkli parçalar, rengi bir SVG süzgecinden alır: süzgeç karartmadan sonra
+// uygulandığı için renk olduğu gibi kalır. c…: ne gelirse gelsin tek renk. z…: siyah zemini renge, beyaz yazıyı yazı rengine çevirir.
+import { KONULAR } from './yazilar.mjs';
+const hex = (h) => h.slice(1);
+export const TEK = [...new Set(['#cf3a21', '#efb32a', '#0b3f47', '#14606b', '#1f63a8', '#2f7d52', '#83bcc2', '#17808a', '#6f969c', '#40565e', '#b4531c', '#ffffff', '#10242b', ...Object.values(KONULAR).map((k) => k[2])])];
+/** Satır içi stil: --r rengin kendisi, --c onu sabitleyen süzgeç */
+export const r = (h) => `--r:${h};--c:url(#c${hex(h)})`;
+export const ZIRH = `<script>(function(){if(!/SamsungBrowser/i.test(navigator.userAgent)&&!/[?&]sam\\b/.test(location.search))return;document.documentElement.classList.add('sam');var h=function(c){return[0,2,4].map(function(i){return parseInt(c.substr(i,2),16)/255})},f=function(id,a,b){a=h(a);b=h(b);return'<filter id="'+id+'" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k,i){return'<feFunc'+k+' type="linear" slope="'+(b[i]-a[i]).toFixed(4)+'" intercept="'+a[i].toFixed(4)+'"/>'}).join('')+'</feComponentTransfer></filter>'};document.write('<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+'${TEK.map(hex).join(' ')}'.split(' ').map(function(c){return f('c'+c,c,c)}).join('')+f('zk','cf3a21','ffffff')+f('zp','14606b','ffffff')+f('zs','efb32a','10242b')+'<filter id="zg" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k){return'<feFunc'+k+' type="linear" slope="1.55" intercept="-.06"/>'}).join('')+'</feComponentTransfer></filter></svg>')})()</script>`;

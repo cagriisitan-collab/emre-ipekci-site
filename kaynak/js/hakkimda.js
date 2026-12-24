@@ -1,15 +1,41 @@
-// Özgeçmiş kaydırıldıkça kırmızı kutu haritada yol alır
-const $$ = (s) => [...document.querySelectorAll(s)], K = document.querySelector('[data-kasa]'), Y = $$('[data-y]'), L = $$('[data-d]'), S = $$('[data-s]'), U = Y.map((y) => y.getTotalLength());
-const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches; let p = 0, hedef = 0, calisiyor = false;
-const adlar = L.map((l) => l.querySelector('.hak-yil').textContent.split(', ').pop());
+// Özgeçmiş kaydırıldıkça kırmızı kutu haritada yol alır. Harita tuvale çizilir: tarayıcının zorla koyu modu renklerini bozamaz.
+import { DURAK, SEMINER } from '../veri/hoca.mjs';
+import { GEN, YUK, TURKIYE, KOMSU, SEHIR } from '../veri/harita.mjs';
+import { renk, SAM, temaDegisince } from './parca/tema.js';
+const T = document.querySelector('#harita'), c = T.getContext('2d'), L = [...document.querySelectorAll('[data-d]')], sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const AD = { Samsun: [0, -20], Ankara: [0, 36], İstanbul: [-14, 34], Kırklareli: [6, -16], Hopa: [-4, -18], Görele: [6, 36] }, SEM = [...new Set(SEMINER.map((s) => s[0]))];
+/** İki şehir arasında yay; uzun yolda daha çok kabarır */
+const yay = (a, b, i) => { const [x1, y1] = SEHIR[a], [x2, y2] = SEHIR[b], dx = x2 - x1, dy = y2 - y1, u = Math.hypot(dx, dy); if (u < 1) return `M${x1} ${y1}`; const k = Math.min(0.3, 46 / u + 0.08) * (i % 2 ? 1 : -1) * (dx > 0 ? 1 : -1); return `M${x1} ${y1}Q${(x1 + x2) / 2 + dy * k} ${(y1 + y2) / 2 - dx * k} ${x2} ${y2}`; };
+const Y = DURAK.slice(1).map((d, i) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'path'), y = yay(DURAK[i].sehir, d.sehir, i); e.setAttribute('d', y); return { e, u: e.getTotalLength(), p: new Path2D(y) }; });
+let p = 0, hedef = 0, calisiyor = false, k = 1, zemin, R;
+
+function hazirla() {
+  const g = T.clientWidth, d = Math.min(3, devicePixelRatio || 1); T.width = Math.round(g * d); T.height = Math.round((g * d * YUK) / GEN); k = T.width / GEN;
+  R = { kara: renk('--kara'), komsu: renk('--komsu'), yazi: renk('--yazi'), petrol: renk('--cubuk') };
+  zemin = document.createElement('canvas'); zemin.width = T.width; zemin.height = T.height; const z = zemin.getContext('2d'); z.scale(k, k);
+  z.fillStyle = R.komsu; z.fill(new Path2D(KOMSU)); z.globalCompositeOperation = 'destination-in';
+  const x = z.createLinearGradient(0, 0, GEN, 0); [[0, 0], [0.1, 1], [0.9, 1], [1, 0]].forEach(([a, b]) => x.addColorStop(a, `rgba(0,0,0,${b})`)); z.fillStyle = x; z.fillRect(0, 0, GEN, YUK);
+  const y = z.createLinearGradient(0, 0, 0, YUK); [[0, 0], [0.15, 1], [0.76, 1], [1, 0]].forEach(([a, b]) => y.addColorStop(a, `rgba(0,0,0,${b})`)); z.fillStyle = y; z.fillRect(0, 0, GEN, YUK);
+  if (SAM) { z.globalCompositeOperation = 'destination-over'; z.fillStyle = renk('--su'); z.fillRect(0, 0, GEN, YUK); }
+  z.globalCompositeOperation = 'source-over'; const t = new Path2D(TURKIYE); z.fillStyle = R.kara; z.fill(t); z.strokeStyle = R.petrol; z.lineWidth = 1.4; z.lineJoin = 'round'; z.stroke(t);
+}
+const daire = (x, y, r, d, s, w) => { c.beginPath(); c.arc(x, y, r, 0, 7); if (d) { c.fillStyle = d; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
+function ciz() {
+  const dar = T.clientWidth < 620, e = Math.round(p), etkin = DURAK[e].sehir; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, T.width, T.height); c.drawImage(zemin, 0, 0); c.scale(k, k);
+  c.lineCap = 'round'; c.strokeStyle = '#cf3a21'; c.lineWidth = dar ? 7 : 5; Y.forEach((y, i) => { const t = Math.min(1, Math.max(0, p - i)); if (t <= 0 || y.u < 1) return; c.setLineDash([y.u * t, y.u + 9]); c.stroke(y.p); }); c.setLineDash([]);
+  for (const s of SEM) daire(...SEHIR[s], dar ? 8 : 6, '#efb32a', '#10242b', 2);
+  for (const s of Object.keys(AD)) daire(...SEHIR[s], dar ? 11 : 9, '#fff', s === etkin ? '#cf3a21' : '#0b3f47', 5);
+  c.font = `700 ${dar ? 34 : 21}px Metin, Arial`; c.textAlign = 'center'; c.lineJoin = 'round';
+  for (const [s, [x, y]] of Object.entries(AD)) { const X = SEHIR[s][0] + x, Z = SEHIR[s][1] + y * (dar ? 1.12 : 1) + (dar && y > 0 ? 8 : 0); c.strokeStyle = R.kara; c.lineWidth = dar ? 10 : 6; c.strokeText(s, X, Z); c.fillStyle = R.yazi; c.fillText(s, X, Z); }
+  const i = Math.min(Y.length - 1, Math.floor(p)), q = Y[i].u > 1 ? Y[i].e.getPointAtLength(Y[i].u * (p - i)) : { x: SEHIR[DURAK[i].sehir][0], y: SEHIR[DURAK[i].sehir][1] }, b = dar ? 1.45 : 1;
+  c.save(); c.translate(q.x, q.y); c.scale(b, b); c.fillStyle = '#cf3a21'; c.fillRect(-31, -13, 62, 26); c.fillStyle = 'rgba(0,0,0,.28)'; for (let a = -24; a < 28; a += 9) c.fillRect(a, -11, 4, 22); c.strokeStyle = '#fff'; c.lineWidth = 3; c.strokeRect(-31, -13, 62, 26); c.restore();
+  L.forEach((l, j) => l.classList.toggle('etkin', j === e));
+}
 function bul() {
   const dar = innerWidth < 832, cizgi = innerHeight * (dar ? 0.57 : 0.46), m = L.map((l) => { const r = l.getBoundingClientRect(); return r.top + Math.min(r.height * 0.5, 90); });
   if (cizgi <= m[0]) hedef = 0; else if (cizgi >= m[m.length - 1]) hedef = m.length - 1; else { let i = 0; while (cizgi > m[i + 1]) i++; const t = (cizgi - m[i]) / (m[i + 1] - m[i]), q = Math.min(1, Math.max(0, (t - 0.22) / 0.56)); hedef = i + q * q * (3 - 2 * q); }
 }
-function ciz() {
-  const i = Math.min(Y.length - 1, Math.floor(p)), t = p - i, yer = U[i] > 1 ? Y[i].getPointAtLength(U[i] * t) : Y[i].getPointAtLength(0); K.setAttribute('transform', `translate(${yer.x.toFixed(1)} ${yer.y.toFixed(1)}) scale(${innerWidth < 832 ? 1.35 : 1})`);
-  Y.forEach((y, j) => (y.style.strokeDashoffset = 1 - Math.min(1, Math.max(0, p - j)))); const e = Math.round(p); L.forEach((l, j) => l.classList.toggle('etkin', j === e)); S.forEach((s) => s.classList.toggle('etkin', s.dataset.s === adlar[e]));
-}
 function kare() { const f = hedef - p; p = sakin || Math.abs(f) < 0.002 ? hedef : p + f * 0.14; ciz(); if (p !== hedef) requestAnimationFrame(kare); else calisiyor = false; }
-const tetik = () => { bul(); if (!calisiyor) { calisiyor = true; requestAnimationFrame(kare); } };
-addEventListener('scroll', tetik, { passive: true }); addEventListener('resize', tetik); bul(); p = hedef; ciz();
+const tetik = () => { bul(); if (!calisiyor && p !== hedef) { calisiyor = true; requestAnimationFrame(kare); } }, yeniden = () => { hazirla(); bul(); p = hedef; ciz(); };
+addEventListener('scroll', tetik, { passive: true }); let g = 0; new ResizeObserver(() => { if (T.clientWidth !== g) { g = T.clientWidth; yeniden(); } }).observe(T);
+temaDegisince(yeniden); document.fonts.load('700 20px Metin', 'İıŞş').then(yeniden);

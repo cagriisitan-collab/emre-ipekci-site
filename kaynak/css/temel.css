@@ -5,18 +5,29 @@
 
 :root {
   --petrol: #0b3f47; --petrol-koyu: #072d34; --kirmizi: #cf3a21; --kirmizi-koyu: #a82c16; --sari: #efb32a; --gok: #83bcc2; --yesil: #2f7d52; --mavi: #1f63a8;
-  --sis: #e4eeee; --beyaz: #fff; --murekkep: #10242b; --ikinci: #40565e; --cizgi: #bccdd0;
+  --murekkep: #10242b; /* değişmez: renkli ve açık yüzeylerin üstündeki yazı */
+  /* temaya göre değişenler */
+  --zemin: #fff; --yuzey: #fff; --yazi: #10242b; --ikinci: #40565e; --soluk: #5d7077; --cizgi: #bccdd0; --sis: #e4eeee; --sis-koyu: #cfdedf;
+  --saha: #d5e6e7; --sahne: #dfecec; --su: #cfe5e8; --komsu: #dde9e6; --kara: #fff; --secim: #10242b; --secili: #fdf3d9; --cubuk: #0b3f47; --cubuk-yol: rgb(11 63 71 / .16); --petrol-dugme: #0b3f47;
+  color-scheme: light dark;
   --kenar: clamp(1.15rem, 4.6vw, 4.5rem); --ust-boy: 4rem;
   --bas: Baslik, "Arial Black", Arial, sans-serif; --met: Metin, Arial, sans-serif;
   accent-color: var(--kirmizi);
 }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zemin: #0b181c; --yuzey: #14272d; --yazi: #e8f1f2; --ikinci: #a6babf; --soluk: #90a6ac; --cizgi: #2d464d; --sis: #14282e; --sis-koyu: #1f3b43;
+    --saha: #0e2329; --sahne: #10272d; --su: #0e242a; --komsu: #14303a; --kara: #26474f; --secim: #cf3a21; --secili: #2c2b18; --cubuk: #83bcc2; --cubuk-yol: rgb(131 188 194 / .2); --petrol-dugme: #14606b;
+  }
+}
 *, ::before, ::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--ust-boy) + 1rem); }
-body { margin: 0; background: var(--beyaz); color: var(--murekkep); font: 400 1.0625rem/1.6 var(--met); -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
+body { margin: 0; background: var(--zemin); color: var(--yazi); font: 400 1.0625rem/1.6 var(--met); -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
 h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 h1, h2, h3 { font-family: var(--bas); font-weight: 820; font-stretch: 112%; line-height: 1.04; letter-spacing: -.012em; text-wrap: balance; }
 h2 { font-size: clamp(1.9rem, 4.4vw, 3.5rem); }
+@media (max-width: 30rem) { h2 { font-size: 7.3vw; } }
 h3 { font-size: 1.35rem; font-stretch: 106%; line-height: 1.15; }
 p { text-wrap: pretty; }
 a { color: inherit; text-decoration-thickness: .1em; text-underline-offset: .2em; }
@@ -42,16 +53,17 @@ time, .sayi { font-variant-numeric: tabular-nums; }
 .dugme.sari { background: var(--sari); color: var(--murekkep); }
 .dugme.kirmizi { background: var(--kirmizi); color: #fff; }
 .dugme.kirmizi:hover { background: var(--kirmizi-koyu); }
-.dugme.petrol { background: var(--petrol); color: #fff; }
+.dugme.petrol { background: var(--petrol-dugme); color: #fff; }
 .dugme.cizgi { background: none; box-shadow: inset 0 0 0 2px currentColor; }
 .dugme.cam { background: color-mix(in srgb, currentColor 14%, transparent); box-shadow: inset 0 0 0 2px color-mix(in srgb, currentColor 55%, transparent); }
 .ilk-dugmeler { display: flex; flex-wrap: wrap; gap: .7rem; }
 
 /* alanlar */
 label { font-weight: 650; }
-input:not([type=checkbox], [type=radio], [type=range]), select, textarea { width: 100%; min-height: 3rem; padding: .55rem .8rem; background: #fff; color: var(--murekkep); border: 2px solid var(--ikinci); border-radius: 3px; }
+input:not([type=checkbox], [type=radio], [type=range]), select, textarea { width: 100%; min-height: 3rem; padding: .55rem .8rem; background: var(--yuzey); color: var(--yazi); border: 2px solid var(--ikinci); border-radius: 3px; }
+::placeholder { color: var(--soluk); opacity: 1; }
 textarea { min-height: 8.5rem; resize: vertical; line-height: 1.5; }
-input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offset: 0; box-shadow: none; border-color: var(--murekkep); }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offset: 0; box-shadow: none; border-color: var(--yazi); }
 input[type=number] { appearance: textfield; -moz-appearance: textfield; font-variant-numeric: tabular-nums; }
 input::-webkit-inner-spin-button { appearance: none; margin: 0; }
 input[type=checkbox], input[type=radio] { width: 1.3rem; height: 1.3rem; margin: 0; flex: none; }

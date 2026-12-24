@@ -6,7 +6,9 @@
 <title>Konteyner numarası | Emre İpekçi</title>
 <meta name="description" content="Konteynerin yan yüzündeki on bir hanelik numarayı çözün, kontrol basamağını ISO 6346 kuralına göre adım adım doğrulayın.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b181c" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Emre İpekçi">
@@ -21,10 +23,11 @@
 <link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
 <link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="varlik/css/site.css?v=a09ff4c7">
+<link rel="stylesheet" href="varlik/css/site.css?v=5147a0d4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<script>(function(){if(!/SamsungBrowser/i.test(navigator.userAgent)&&!/[?&]sam\b/.test(location.search))return;document.documentElement.classList.add('sam');var h=function(c){return[0,2,4].map(function(i){return parseInt(c.substr(i,2),16)/255})},f=function(id,a,b){a=h(a);b=h(b);return'<filter id="'+id+'" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k,i){return'<feFunc'+k+' type="linear" slope="'+(b[i]-a[i]).toFixed(4)+'" intercept="'+a[i].toFixed(4)+'"/>'}).join('')+'</feComponentTransfer></filter>'};document.write('<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+'cf3a21 efb32a 0b3f47 14606b 1f63a8 2f7d52 83bcc2 17808a 6f969c 40565e b4531c ffffff 10242b f4efe2 e0762f 8c3b2b 8a5f3c b93a78 dd9f86 8a9a4b 6c7f87'.split(' ').map(function(c){return f('c'+c,c,c)}).join('')+f('zk','cf3a21','ffffff')+f('zp','14606b','ffffff')+f('zs','efb32a','10242b')+'<filter id="zg" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k){return'<feFunc'+k+' type="linear" slope="1.55" intercept="-.06"/>'}).join('')+'</feComponentTransfer></filter></svg>')})()</script>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust">
 <a class="marka" href="./">Emre İpekçi</a>
@@ -33,15 +36,15 @@
 <button class="menu-dugme" type="button" data-menu aria-expanded="false" aria-controls="cekmece">Menü</button>
 </header>
 <main id="icerik">
-<div class="kutu-bas" style="--renk:var(--yesil)"><div class="kutu"><h1 data-sig>Konteyner numarası</h1><p class="kutu-no" aria-hidden="true">EMRU 260004 1<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>
+<div class="kutu-bas" style="--renk:#2f7d52;--c:url(#c2f7d52)"><div class="kutu"><h1 data-sig>Konteyner numarası</h1><p class="kutu-no" aria-hidden="true">EMRU 260004 1<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>
 <section class="orta kn" id="kn">
 <div class="kn-gir"><form class="no-form" data-no-form novalidate>
 <label for="no-gir">Konteyner numarası</label>
 <input id="no-gir" class="no-gir" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="15" value="MSCU 639870 5" aria-describedby="no-sonuc">
 <p id="no-sonuc" class="no-sonuc" data-no-sonuc aria-live="polite"></p>
-</form><p class="kn-ornek">Örnekler: <button type="button" data-ornek="MSCU6398705">MSCU 639870 5</button> <button type="button" data-ornek="CSQU3054383">CSQU 305438 3</button> <button type="button" data-ornek="EMRU2010019">EMRU 201001 9</button> <button type="button" data-ornek="MSCU6393705">hatalı bir numara</button></p></div>
+</form><p class="kn-ornek"><span>Örnekler:</span> <button type="button" data-ornek="MSCU6398705">MSCU 639870 5</button> <button type="button" data-ornek="CSQU3054383">CSQU 305438 3</button> <button type="button" data-ornek="EMRU2010019">EMRU 201001 9</button> <button type="button" data-ornek="MSCU6393705">hatalı bir numara</button></p></div>
 <div class="kn-cozum"><div class="kn-parca" data-parca aria-hidden="true"></div><dl class="kn-acik" data-acik></dl></div>
-<div class="kn-adim"><h2>Kontrol basamağı nasıl çıkar?</h2><p>Her harfin bir sayı değeri vardır. Değerler sırayla 1, 2, 4, 8… ile çarpılır, toplam 11’e bölünür. Kalan, son hanedir; kalan 10 ise 0 yazılır.</p><div class="tablo-kap" tabindex="0" role="region" aria-label="Hesap adımları"><table class="kn-tablo" data-tablo></table></div><p class="kn-toplam" data-toplam aria-live="polite"></p></div>
+<div class="kn-adim"><h2>Kontrol basamağı nasıl çıkar?</h2><p>Her harfin bir sayı değeri vardır. Değerler sırayla 1, 2, 4, 8… ile çarpılır, toplam 11’e bölünür. Kalan, son hanedir; kalan 10 ise 0 yazılır.</p><div class="tablo-kap" tabindex="0" role="region" aria-label="Hesap adımları"><table class="kn-tablo" role="table" data-tablo></table></div><p class="kn-toplam" data-toplam aria-live="polite"></p></div>
 <div class="kn-kod"><h2>Altındaki dört hane ne der?</h2><p>Numaranın altında bir de ölçü ve tip kodu yazar.</p><fieldset class="kn-kodlar"><legend class="gizli">Ölçü ve tip kodu</legend><label class="sec"><input type="radio" name="kod" value="22G1"><span>22G1</span></label><label class="sec"><input type="radio" name="kod" value="42G1"><span>42G1</span></label><label class="sec"><input type="radio" name="kod" value="45G1" checked><span>45G1</span></label><label class="sec"><input type="radio" name="kod" value="22R1"><span>22R1</span></label><label class="sec"><input type="radio" name="kod" value="45R1"><span>45R1</span></label><label class="sec"><input type="radio" name="kod" value="22U1"><span>22U1</span></label><label class="sec"><input type="radio" name="kod" value="42P1"><span>42P1</span></label><label class="sec"><input type="radio" name="kod" value="22T1"><span>22T1</span></label></fieldset><dl class="kn-kod-acik" data-kod-acik aria-live="polite"></dl></div>
 </section>
 <section class="arac-alt"><div class="orta arac-alt-ic">
@@ -64,7 +67,7 @@
 </footer>
 <dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html" aria-current="page">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav></dialog>
 <dialog class="ara-kutu" id="ara" aria-label="Sitede ara"></dialog>
-<script type="module" src="varlik/js/ortak.js?v=90c09000"></script>
-<script type="module" src="varlik/js/konteyner-no.js?v=18b2e4cc"></script>
+<script type="module" src="varlik/js/ortak.js?v=26a3e56c"></script>
+<script type="module" src="varlik/js/konteyner-no.js?v=8546db9c"></script>
 </body>
 </html>

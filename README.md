@@ -37,6 +37,11 @@ npm run derle
 | Yolculuk durakları ve metinleri | `kaynak/veri/duraklar.mjs`, `kaynak/sayfalar/index.mjs` |
 | Menü ve profil bağlantıları | `kaynak/veri/site.mjs` |
 | Üç boyutlu sahne | `kaynak/js/sahne/` |
+| Açık ve koyu tema renkleri | `kaynak/css/temel.css` |
+
+### Koyu mod
+
+Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise koyu modda siteleri kendisi karartır ve renkleri bozar; bu yüzden yalnız o tarayıcıda konteynerler, düğmeler ve grafikler rengini bir SVG süzgecinden alır (`kaynak/veri/renk.mjs`, `kaynak/css/zirh.css`), harita ile terazi de tuvale çizilir. Bu kipi başka bir tarayıcıda görmek için adresin sonuna `?sam` ekleyin.
 
 ## Kaynaklar
 

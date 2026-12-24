@@ -20,11 +20,11 @@ export function denetle(n) {
 }
 
 export function kur(kok, degisti) {
-  const f = kok.querySelector('[data-no-form]'), g = f.querySelector('input'), o = f.querySelector('[data-no-sonuc]');
+  const f = kok.querySelector('[data-no-form]'), g = f.querySelector('input'), o = f.querySelector('[data-no-sonuc]'), y = document.createElement('span'); o.replaceChildren(y);
   const yap = () => {
     const sonda = g.selectionStart === g.value.length, n = temizle(g.value), b = bicim(n);
     if (sonda && g.value !== b) g.value = b;
-    const r = denetle(n); o.textContent = r.mesaj; o.dataset.durum = r.durum; g.setAttribute('aria-invalid', r.durum === 'tutmaz' || r.durum === 'bicim'); degisti?.(n, r);
+    const r = denetle(n); y.textContent = r.mesaj; o.dataset.durum = r.durum; g.setAttribute('aria-invalid', r.durum === 'tutmaz' || r.durum === 'bicim'); degisti?.(n, r);
   };
   g.addEventListener('input', yap); g.addEventListener('blur', () => { g.value = bicim(temizle(g.value)); });
   f.addEventListener('submit', (e) => e.preventDefault()); yap();

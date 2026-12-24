@@ -1,0 +1,1 @@
+var t=document.documentElement,c=t.classList.contains("sam"),s={"--sahne":"#0b3f47","--su":"#0b3f47","--komsu":"#13525b","--kara":"#2a727d","--yazi":"#ffffff","--cubuk":"#83bcc2"},o=e=>c?s[e]:getComputedStyle(t).getPropertyValue(e).trim(),a=e=>matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",e);export{c as a,o as b,a as c};

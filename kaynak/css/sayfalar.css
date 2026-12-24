@@ -2,9 +2,9 @@
 .yz-ara { display: grid; gap: 1rem; padding-bottom: 1.6rem; }
 .yz-konular { display: flex; flex-wrap: wrap; gap: .5rem; }
 .yz-konular button { display: flex; align-items: center; gap: .55rem; min-height: 2.8rem; padding: .35rem .95rem .35rem 0; background: var(--sis); border: 0; border-radius: 3px; font-weight: 650; overflow: hidden; transition: background-color .15s; }
-.yz-konular button::before { content: ""; width: .65rem; align-self: stretch; margin-block: -.35rem; background: var(--r, var(--murekkep)); box-shadow: inset -1px 0 rgb(0 0 0 / .18); }
-.yz-konular button:hover { background: #cfdedf; }
-.yz-konular button[aria-pressed=true] { background: var(--murekkep); color: #fff; }
+.yz-konular button::before { content: ""; width: .65rem; align-self: stretch; margin-block: -.35rem; background: var(--r, var(--secim)); box-shadow: inset -1px 0 rgb(0 0 0 / .18); }
+.yz-konular button:hover { background: var(--sis-koyu); }
+.yz-konular button[aria-pressed=true] { background: var(--secim); color: #fff; }
 .yz-konular span { font-weight: 500; font-variant-numeric: tabular-nums; }
 .yz-ara input { max-width: 36rem; min-height: 3.5rem; font-size: 1.15rem; }
 .yz-saha { padding-block: 2rem 2.4rem; }
@@ -33,16 +33,17 @@
 .sz-yan { position: sticky; top: calc(var(--ust-boy) + 1rem); display: grid; gap: .5rem; }
 .sz-harf { display: grid; grid-template-columns: repeat(5, 1fr); gap: .3rem; margin-top: .6rem; }
 .sz-harf a { display: grid; place-items: center; min-height: 2.75rem; background: var(--sis); font: 780 1.1rem/1 var(--bas); text-decoration: none; border-radius: 3px; }
-.sz-harf a:hover { background: var(--murekkep); color: #fff; }
+.sz-harf a:hover { background: var(--secim); color: #fff; }
 .sz-liste > section { scroll-margin-top: calc(var(--ust-boy) + .5rem); }
 .sz-liste h2 { font-size: 2.4rem; padding-block: 1.6rem .5rem; }
 .sz-liste > section:first-child h2 { padding-top: 0; }
-.sz-liste dl > div { display: grid; grid-template-columns: minmax(12rem, 1fr) 1.7fr; gap: .3rem 2rem; padding: 1.1rem 0 1.1rem 1.1rem; border-top: 1px solid var(--cizgi); box-shadow: inset .45rem 0 var(--r); scroll-margin-top: calc(var(--ust-boy) + 1rem); }
+.sz-liste dl > div { display: grid; grid-template-columns: minmax(12rem, 1fr) 1.7fr; gap: .3rem 2rem; padding: 1.1rem 0 1.1rem 1.3rem; border-top: 1px solid var(--cizgi); position: relative; scroll-margin-top: calc(var(--ust-boy) + 1rem); }
+.sz-liste dl > div::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: .45rem; background: var(--r); }
 .sz-liste dt { font: 780 1.3rem/1.15 var(--bas); overflow-wrap: anywhere; hyphens: auto; }
 .sz-liste dt small { display: block; margin-top: .35rem; font: 500 .98rem/1.35 var(--met); color: var(--ikinci); }
 .sz-liste dd { display: grid; gap: .3rem; }
 .sz-liste dd a { font-weight: 650; }
-.sz-liste .secili { background: #fdf3d9; }
+.sz-liste .secili { background: var(--secili); }
 @media (max-width: 52rem) {
   .sz { grid-template-columns: 1fr; }
   .sz-yan { position: static; }
@@ -56,19 +57,10 @@
 .hak-giris > p { font-size: clamp(1.12rem, 1.7vw, 1.35rem); line-height: 1.5; max-width: 60ch; }
 .hak-profil { display: flex; flex-wrap: wrap; gap: .1rem 1.6rem; font-weight: 650; }
 .hak-profil a { padding-block: .45rem; }
-.hak-yol { background: #cfe5e8; }
+.hak-yol { background: var(--su); }
 .hak-yol-ic { display: grid; grid-template-columns: 1.85fr 1fr; gap: clamp(1.6rem, 3.6vw, 3.6rem); align-items: start; }
 .hak-harita { position: sticky; top: calc(var(--ust-boy) + 6vh); padding-block: 1.5rem; }
-.hak-harita svg { width: 100%; overflow: visible; }
-.hak-harita .komsu { fill: #dde9e6; }
-.hak-harita .tr { fill: #fff; stroke: var(--petrol); stroke-width: 1.4; stroke-linejoin: round; }
-.hak-harita .yollar path { fill: none; stroke: var(--kirmizi); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1 1; stroke-dashoffset: 1; }
-.hak-harita .sem circle { fill: var(--sari); stroke: var(--murekkep); stroke-width: 2; }
-.hak-harita .sehirler circle { fill: #fff; stroke: var(--petrol); stroke-width: 5; }
-.hak-harita .sehirler text { font: 700 21px var(--met); fill: var(--murekkep); paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
-.hak-harita .etkin circle { stroke: var(--kirmizi); }
-.hak-harita .kasa rect { fill: var(--kirmizi); stroke: #fff; stroke-width: 3; }
-.hak-harita .kasa path { stroke: rgb(0 0 0 / .28); stroke-width: 4; }
+.hak-harita canvas { width: 100%; }
 .hak-acik { display: flex; align-items: center; gap: .5rem; font-size: .98rem; }
 .hak-acik i { width: .8rem; height: .8rem; border-radius: 50%; background: var(--sari); box-shadow: 0 0 0 2px var(--murekkep); }
 .hak-durak { padding-block: 26vh 34vh; display: grid; gap: clamp(3rem, 15vh, 8rem); }
@@ -87,7 +79,7 @@
 .makale li p { color: var(--ikinci); margin-top: .25rem; }
 .makale cite { font-style: italic; }
 .yz-yil .makale .dizin { padding: .1rem .5rem; margin-left: .3rem; background: var(--petrol); color: #fff; font-size: .88rem; font-weight: 650; border-radius: 2px; white-space: nowrap; }
-.hak-sem { background: var(--sari); padding-block: clamp(3rem, 7vw, 5rem); }
+.hak-sem { background: var(--sari); color: var(--murekkep); padding-block: clamp(3rem, 7vw, 5rem); }
 .hak-sem h2 { font-size: clamp(1.8rem, 3.6vw, 2.9rem); }
 .hak-sem ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 2.4rem; margin-block: 1.6rem 1.8rem; }
 .hak-sem li a { display: grid; padding-block: .9rem; border-top: 2px solid rgb(16 36 43 / .35); text-decoration: none; line-height: 1.35; height: 100%; align-content: start; gap: .2rem; }
@@ -97,8 +89,7 @@
 @media (max-width: 52rem) {
   .hak-yol-ic { grid-template-columns: 1fr; gap: 0; }
   .hak-yol .orta { width: 100%; }
-  .hak-harita { top: var(--ust-boy); z-index: 3; background: #cfe5e8; padding: .4rem 0 .5rem; box-shadow: 0 1.2rem 1.2rem -.4rem #cfe5e8; }
-  .hak-harita .sehirler text { font-size: 33px; stroke-width: 9px; }
+  .hak-harita { top: var(--ust-boy); z-index: 3; background: var(--su); padding: .4rem 0 .5rem; box-shadow: 0 1.2rem 1.2rem -.4rem var(--su); }
   .hak-acik { padding-inline: var(--kenar); font-size: .92rem; }
   .hak-durak { padding: 9vh var(--kenar) 24vh; gap: 3.6rem; }
   .hak-tez, .hak-sem ul { grid-template-columns: 1fr; }

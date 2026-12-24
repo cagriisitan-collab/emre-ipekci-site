@@ -2,6 +2,7 @@ import { YAZILAR, KONULAR, konuSay, adres, tarih } from '../veri/yazilar.mjs';
 import { PROFIL } from '../veri/site.mjs';
 import { DURAKLAR } from '../veri/duraklar.mjs';
 import { saha } from './_saha.mjs';
+import { r } from '../veri/renk.mjs';
 import { tezgah } from './_araclar.mjs';
 
 const dis = 'target="_blank" rel="noopener"';
@@ -67,8 +68,8 @@ ${METIN.map((m, i) => `<section class="metin" id="durak-${i}" data-ton="${DURAKL
 <section class="merak" aria-labelledby="merak-b">
 <div class="orta">
 <h2 id="merak-b">Neyi merak ediyorsunuz?</h2>
-<button type="button" class="buyuk-ara" data-ara><span>Örneğin: konşimento, staj, lademetre</span></button>
-<ul class="konular">${['D', 'K', 'H', 'R', 'M', 'P', 'T', 'Y', 'U', 'N', 'O', 'Q'].map((k) => `<li><a href="yazilar.html#${KONULAR[k][1]}" style="--r:${KONULAR[k][2]}">${KONULAR[k][0]} <span>${konuSay(k)}</span></a></li>`).join('')}</ul>
+<button type="button" class="buyuk-ara" data-ara><span>Örneğin: konşimento, staj</span></button>
+<ul class="konular">${['D', 'K', 'H', 'R', 'M', 'P', 'T', 'Y', 'U', 'N', 'O', 'Q'].map((k) => `<li><a href="yazilar.html#${KONULAR[k][1]}" style="${r(KONULAR[k][2])}">${KONULAR[k][0]} <span>${konuSay(k)}</span></a></li>`).join('')}</ul>
 </div>
 </section>
 

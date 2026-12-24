@@ -1,7 +1,7 @@
 // Incoterms 2020: masraf ve risk dağılımı. S satıcı, A alıcı, K sözleşmeye bağlı
 export const ADIM = [
-  ['paket', 'Ambalaj ve hazırlık'], ['yukle', 'Satıcının kapısında yükleme'], ['on', 'Limana ya da terminale götürme'], ['ihr', 'İhracat gümrüğü'], ['gemiye', 'Gemiye yükleme'],
-  ['ana', 'Ana taşıma'], ['bosalt', 'Varış terminalinde boşaltma'], ['ith', 'İthalat gümrüğü ve vergiler'], ['son', 'Alıcının yerine götürme'], ['indir', 'Alıcının yerinde boşaltma'],
+  ['paket', 'Ambalaj ve hazırlık'], ['yukle', 'Satıcıda yükleme'], ['on', 'Limana götürme'], ['ihr', 'İhracat gümrüğü'], ['gemiye', 'Gemiye yükleme'],
+  ['ana', 'Ana taşıma'], ['bosalt', 'Varışta boşaltma'], ['ith', 'İthalat gümrüğü, vergi'], ['son', 'Alıcıya götürme'], ['indir', 'Alıcıda boşaltma'],
 ];
 // kod: [adı, Türkçesi, deniz mi, masraf dizisi, riskin geçtiği adım (bu adım bitince), özet, risk cümlesi, sigorta]
 export const TERIM = {

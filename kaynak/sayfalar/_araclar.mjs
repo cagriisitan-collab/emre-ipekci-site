@@ -28,7 +28,7 @@ ${tablo ? `<div class="arac-tablo">${tablo}</div>` : ''}
 
 /** Dört aracın tanıtımı: ikisi çalışan küçük hâliyle */
 export const tezgah = () => `<div class="tezgah-ic">
-<a class="tz-yukle" href="konteyner-yukleme.html"><img src="varlik/gorsel/yukleme.webp" alt="Kolilerle dolmakta olan açık kapılı bir konteyner" width="1200" height="800" loading="lazy"><span class="tz-ad">Konteyner yükleme</span><span class="tz-kisa">${ARACLAR[0].kisa}</span></a>
+<a class="tz-yukle" href="konteyner-yukleme.html"><img data-canli src="varlik/gorsel/yukleme.webp" alt="Kolilerle dolmakta olan açık kapılı bir konteyner" width="1200" height="800" loading="lazy"><span class="tz-ad">Konteyner yükleme</span><span class="tz-kisa">${ARACLAR[0].kisa}</span></a>
 <div class="tz-no" id="mini-no"><h3><a href="konteyner-no.html">Konteyner numarası</a></h3>${noFormu(true)}</div>
 <div class="tz-ucret" id="mini-ucret"><h3><a href="ucrete-esas-agirlik.html">Ücrete esas ağırlık</a></h3>${ucretFormu(true)}</div>
 <a class="tz-inco" href="incoterms.html"><span class="tz-ad">Incoterms 2020</span><span class="tz-harf" aria-hidden="true">${['EXW', 'FCA', 'FAS', 'FOB', 'CFR', 'CIF', 'CPT', 'CIP', 'DAP', 'DPU', 'DDP'].map((t, i) => `<i style="--y:${i}">${t}</i>`).join('')}</span><span class="tz-kisa">${ARACLAR[1].kisa}</span></a>
