@@ -14,12 +14,3 @@ export const ARACLAR = [
   { dosya: 'ucrete-esas-agirlik.html', ad: 'Ücrete esas ağırlık', kisa: 'Tartı mı ağır basar, hacim mi? Deniz, kara ve hava yolu için hesaplayın.', ara: 'chargeable weight hacimsel ağırlık desi m3 navlun hesaplama' },
   { dosya: 'konteyner-no.html', ad: 'Konteyner numarası', kisa: 'On bir haneyi çözün, kontrol basamağının tutup tutmadığına bakın.', ara: 'iso 6346 kontrol basamağı check digit sahip kodu 45g1 22g1' },
 ];
-export const PROFIL = {
-  yok: 'https://akademik.yok.gov.tr/academician-details?authorGuidId=24AA1C34910080D0',
-  scholar: 'https://scholar.google.com/citations?user=m1aeLUUAAAAJ&hl=tr',
-  orcid: 'https://orcid.org/0000-0002-0389-2089',
-  linkedin: 'https://www.linkedin.com/in/emreipekci/',
-  x: 'https://www.x.com/emreipekci',
-  facebook: 'https://www.facebook.com/lojistik.emreipekci',
-  notlar: 'https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ',
-};

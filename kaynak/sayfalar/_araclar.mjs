@@ -10,7 +10,8 @@ export const ucretFormu = (mini) => `<form class="ucret-form${mini ? ' mini' : '
 <ul class="ucret-sonuc" data-ucret-sonuc aria-live="polite"></ul>
 </form>`;
 
-import { YAZILAR, adres, tarih } from '../veri/yazilar.mjs';
+import { tarih } from '../veri/konu.mjs';
+import { kacir } from '../js/parca/metin.js';
 import { ARACLAR } from '../veri/site.mjs';
 export const KONT = [
   ['20’lik', '5,900 m', '2,352 m', '2,395 m', '2,340 × 2,292 m', '33,2 m³', '28.130 kg'],
@@ -19,9 +20,9 @@ export const KONT = [
   ['Tır dorsesi', '13,60 m', '2,45 m', '2,70 m', 'yandan ve arkadan', '90 m³', '26.000 kg'],
 ];
 /** Araç sayfalarının ortak alt bölümü: açıklama, tablo, ilgili yazılar, öteki araçlar */
-export const aracAlt = ({ baslik, metin, tablo = '', yazilar, bu }) => `<section class="arac-alt"><div class="orta arac-alt-ic">
+export const aracAlt = (v, { baslik, metin, tablo = '', yazilar, bu }) => `<section class="arac-alt"><div class="orta arac-alt-ic">
 <div class="arac-metin"><h2>${baslik}</h2>${metin}</div>
-<aside><h3>Emre Hoca’nın yazıları</h3><ul class="arac-yazi">${yazilar.map((s) => YAZILAR.find((y) => y[1] === s)).map(([b, s, , t]) => `<li><a href="https://www.emreipekci.com/${s}/" target="_blank" rel="noopener">${b}</a><time datetime="${t}">${tarih(t)}</time></li>`).join('')}</ul></aside>
+<aside><h3>Emre Hoca’nın yazıları</h3><ul class="arac-yazi">${yazilar.map(v.yazi).filter(Boolean).map(([b, s, , t]) => `<li><a ${v.git(v.canli ? v.adres(s) : `https://www.emreipekci.com/${s}/`)}>${kacir(b)}</a><time datetime="${t}">${tarih(t)}</time></li>`).join('')}</ul></aside>
 ${tablo ? `<div class="arac-tablo">${tablo}</div>` : ''}
 </div></section>
 <nav class="oteki" aria-label="Diğer araçlar"><div class="orta">${ARACLAR.filter((a) => a.dosya !== bu).map((a) => `<a href="${a.dosya}"><b>${a.ad}</b><span>${a.kisa}</span></a>`).join('')}</div></nav>`;

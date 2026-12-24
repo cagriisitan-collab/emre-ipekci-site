@@ -1,0 +1,1 @@
+var o=document.documentElement.dataset.canli,n=!!o,e,c=()=>e??=n?fetch(o).then(t=>{if(!t.ok)throw new Error(t.status);return t.json()}).catch(t=>{throw e=null,t}):import("./p-AFMFD3PQ.js").then(t=>t.VERI),r=t=>n?`/${t.replace(".html","/")}`:t;export{n as a,c as b,r as c};

@@ -1,7 +1,7 @@
 import { aracAlt } from './_araclar.mjs';
 import { kutuBaslik } from './_kabuk.mjs';
 const kalem = (i, v = ['', '', '', '']) => `<div class="kalem" data-kalem><span class="kalem-no">${i}.</span>${[['Boy (cm)', 'boy'], ['En (cm)', 'en'], ['Yükseklik (cm)', 'yuk'], ['Adet', 'adet']].map(([a, n], j) => `<label>${a}<input type="number" inputmode="decimal" min="0" step="any" data-${n} value="${v[j]}"></label>`).join('')}<button type="button" class="kalem-sil" data-sil aria-label="${i}. kalemi sil">Sil</button></div>`;
-export default {
+export default (v) => ({
   dosya: 'ucrete-esas-agirlik.html', ust: 'araclar.html', baslik: 'Ücrete esas ağırlık (chargeable weight)', js: ['ucrete-esas-agirlik'],
   aciklama: 'Yükünüzün ölçüsünü ve tartısını yazın; deniz, kara ve hava yolunda navlunun hangi ağırlık üzerinden hesaplanacağını görün.',
   govde: `${kutuBaslik({ ad: 'Ücrete esas ağırlık', renk: '#1f63a8', sira: 3 })}
@@ -16,7 +16,7 @@ export default {
 <p class="uc-sonuc" aria-live="polite"><span data-yol-ad>Kara yolunda</span> ücrete esas ağırlık <b data-esas></b><small data-neden></small></p>
 <ul class="ucret-sonuc" data-uc-hepsi aria-label="Üç taşıma türü birlikte"></ul></div>
 </section>
-${aracAlt({
+${aracAlt(v, {
     baslik: 'Neden iki ölçü var?',
     metin: `<p>Bir kilo pamukla bir kilo demir aynı ağırlıktadır ama pamuk çok daha fazla yer kaplar. Araç ya ağırlık sınırına ya hacim sınırına önce ulaşır. Parsiyel taşımada aynı aracı paylaşan yükler arasında navlunu adil bölmek için her yükün iki değeri karşılaştırılır, büyük olan alınır.</p>
 <p>Bir metreküp deniz yolunda 1000 kg, kara yolunda 333 kg, hava yolunda 167 kg sayılır. Kargo firmalarının desi hesabı da aynı mantıkla çalışır.</p>
@@ -25,4 +25,4 @@ ${aracAlt({
     yazilar: ['ucrete-esas-agirlik-chargeable-weight', 'kara-operasyon-sureci-html', 'tasimacilik-modelleri-ve-intermodal-tasimacilik'], bu: 'ucrete-esas-agirlik.html',
   })}
 <template id="kalem-kalip">${kalem(0)}</template>`,
-};
+});

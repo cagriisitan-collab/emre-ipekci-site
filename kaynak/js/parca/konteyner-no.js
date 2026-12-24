@@ -1,5 +1,5 @@
 // ISO 6346 konteyner numarası: biçimlendirme, denetim, çözümleme
-import { kontrol } from '../../veri/yazilar.mjs';
+import { kontrol } from '../../veri/konu.mjs';
 
 export const temizle = (s) => s.replace(/[İı]/g, 'I').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 11);
 export const bicim = (n) => [n.slice(0, 4), n.slice(4, 10), n.slice(10)].filter(Boolean).join(' ');

@@ -17,7 +17,7 @@ const ikon = (k) => `<svg viewBox="0 0 32 32" width="32" height="32" fill="none"
 const dug = (k) => `<label class="inco-sec"><input type="radio" name="terim" value="${k}"${k === 'FOB' ? ' checked' : ''}><span>${k}</span></label>`;
 const AD = { S: 'satıcı', A: 'alıcı', K: 'sözleşmeye bağlı' };
 const her = Object.keys(TERIM).filter((k) => !TERIM[k][2]), deniz = Object.keys(TERIM).filter((k) => TERIM[k][2]);
-export default {
+export default (v) => ({
   dosya: 'incoterms.html', ust: 'araclar.html', baslik: 'Incoterms 2020', js: ['incoterms'],
   aciklama: 'On bir teslim şeklini seçin; masrafı ve riski satıcının nereye kadar taşıdığını, alıcının nerede devraldığını adım adım görün.',
   govde: `${kutuBaslik({ ad: 'Incoterms 2020', renk: '#cf3a21', sira: 2 })}
@@ -34,7 +34,7 @@ ${ADIM.map(([k, a], i) => `<div class="inco-adim" data-i="${i}"><p>${ikon(k)}<sp
 </section>
 <section class="orta inco-tum" aria-labelledby="tum-b"><h2 id="tum-b">On biri bir arada</h2><p>Masraf dağılımı. Kalın çizgi riskin alıcıya geçtiği yerdir.</p>
 <table class="inco-tablo"><thead><tr><td></td>${ADIM.map(([k, a]) => `<th scope="col"><span class="gizli">${a}</span>${ikon(k)}</th>`).join('')}</tr></thead><tbody>${[...her, ...deniz].map((k) => `<tr><th scope="row"><button type="button" data-terim="${k}">${k}</button></th>${[...TERIM[k][3]].map((c, i) => `<td class="${c}${TERIM[k][4] === i ? ' risk' : ''}"><span class="gizli">${AD[c]}${TERIM[k][4] === i ? ', risk burada geçer' : ''}</span></td>`).join('')}</tr>`).join('')}</tbody></table></section>
-${aracAlt({
+${aracAlt(v, {
     baslik: 'Sık karıştırılan üç nokta',
     metin: `<p><strong>Masraf ile risk ayrı yerde geçebilir.</strong> C ile başlayan kurallarda satıcı navlunu varışa kadar öder, risk ise yolun başında alıcıya geçer. Gemi battığında zararı alıcı karşılar.</p>
 <p><strong>Konteynerde FOB yerine FCA.</strong> Konteyner gemiye değil terminale teslim edilir. Uluslararası Ticaret Odası bu yüzden konteyner yükünde FOB, CFR ve CIF yerine FCA, CPT ve CIP kullanılmasını önerir.</p>
@@ -42,4 +42,4 @@ ${aracAlt({
 <p class="kaynak">Tablo, ICC’nin Incoterms 2020 kurallarından sadeleştirildi. FCA’da teslim yeri taşıyıcının terminali, CPT ve CIP’de varış yeri varış terminali kabul edildi. Bağlayıcı olan kuralların resmî metnidir.</p>`,
     yazilar: ['lojistik-ve-dis-ticaret-html', 'dis-ticaretde-yeni-pazarlar-html', 'dahilde-isleme-rejimi-html'], bu: 'incoterms.html',
   })}`,
-};
+});

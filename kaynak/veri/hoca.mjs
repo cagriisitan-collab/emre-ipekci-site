@@ -42,3 +42,20 @@ export const MAKALE = [
   [2021, 'Kentsel Lojistiğin Sınır İlçesi Açısından İncelenmesi: Hopa Örneği', 'İpekçi, Tanyaş', 'Uluslararası Stratejik Boyut Dergisi 1(2)', '', ''],
   [2021, 'Soğuk Zincir Lojistiği Uygulamaları ve Türkiye’de Soğuk Zincir Lojistiğinin Swot Analizi', 'İpekçi, Tanyaş', 'Dicle Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 26', 'TR Dizin', ''],
 ];
+/** Yönetim sayfasında "Özgeçmiş" bölümünün tamamı. {n}: makale sayısı */
+export const HOCA = {
+  unvan: 'Dr. Öğr. Üyesi Emre İpekçi',
+  tanitim: 'Samsun Üniversitesi Siyasal Bilgiler Fakültesi, Denizcilik İşletmeleri Yönetimi Bölümü. Lojistiğe öğrenciyken başladı, DHL’de sürdürdü, on yıldır üniversitede anlatıyor.',
+  arastirma: 'Çalışmaları ulaştırmada emisyon verimliliği, limanlar, demir yolu, soğuk zincir ve üçüncü parti lojistik üzerinde yoğunlaşıyor. YÖK Akademik’te 33 yayın kaydı var; {n} makalesi aşağıda.',
+  kaynak: 'Yayın listesi ve görevler YÖK Akademik’ten alındı, 23 Aralık 2026.',
+  profil: {
+    yok: 'https://akademik.yok.gov.tr/academician-details?authorGuidId=24AA1C34910080D0',
+    scholar: 'https://scholar.google.com/citations?user=m1aeLUUAAAAJ&hl=tr',
+    orcid: 'https://orcid.org/0000-0002-0389-2089',
+    linkedin: 'https://www.linkedin.com/in/emreipekci/',
+    x: 'https://www.x.com/emreipekci',
+    facebook: 'https://www.facebook.com/lojistik.emreipekci',
+    notlar: 'https://drive.google.com/drive/folders/1Mb5Z4nfTyh8hNwYGYUrDtoT8y9qZ94BJ',
+  },
+  durak: DURAK, seminer: SEMINER, tez: TEZ, makale: MAKALE,
+};

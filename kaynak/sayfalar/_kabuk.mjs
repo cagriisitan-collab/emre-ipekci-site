@@ -1,9 +1,10 @@
-import { MENU, PROFIL, ADRES, BLOG } from '../veri/site.mjs';
-import { kontrol } from '../veri/yazilar.mjs';
+import { MENU, ADRES, BLOG } from '../veri/site.mjs';
+import { kontrol } from '../veri/konu.mjs';
 import { ZIRH } from '../veri/renk.mjs';
+import { kacir } from '../js/parca/metin.js';
 
-export const kacir = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const dis = 'target="_blank" rel="noopener"';
+const PROFILLER = [['yok', 'YÖK Akademik'], ['scholar', 'Google Scholar'], ['orcid', 'ORCID'], ['linkedin', 'LinkedIn'], ['x', 'X'], ['facebook', 'Facebook']];
+export const JS_BETIK = "document.documentElement.classList.add('js')";
 
 /** Sayfa başlığını taşıyan konteyner. sira: sayfanın kutu numarası */
 export const kutuBaslik = ({ ad, renk, sira, alt = '' }) => {
@@ -13,36 +14,49 @@ export const kutuBaslik = ({ ad, renk, sira, alt = '' }) => {
 
 const buyutec = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.6 15.6 5 5"/></svg>';
 
-export function kabuk(s, { surum, varMi }) {
-  const ana = s.dosya === 'index.html', baslik = ana ? s.baslik : `${s.baslik} | Emre İpekçi`;
-  const menu = MENU.map(([d, a]) => `<a href="${d}"${s.dosya === d || s.ust === d ? ' aria-current="page"' : ''}>${a}</a>`).join('');
-  const kok = s.dosya === '404.html' ? '<script>document.write(\'<base href="\'+(/github\\.io$/.test(location.hostname)?"/"+location.pathname.split("/")[1]+"/":"/")+\'">\')</script>\n' : '';
-  return `<!doctype html>
-<html lang="tr"${s.sinif ? ` class="${s.sinif}"` : ''}>
+/** Canlı sitede dosya adları yerine düz adresler kullanılır: yazilar.html → /yazilar/ */
+export const canliYol = (d) => (d === 'index.html' || d === './' ? '/' : `/${d.replace(/\.html$/, '')}/`);
+const canliBag = (h) => h.replace(/\b(href|src|srcset)="(?:(\.\/)|([a-z-]+\.html)|(varlik\/[^"]*))(#[^"]*)?"/g, (_, o, kok, sayfa, varlik, capa = '') => `${o}="${kok ? '/' : sayfa ? canliYol(sayfa) : `/${varlik}`}${capa}"`);
+
+/**
+ * Sayfanın bütün HTML'i.
+ * @param {object} s sayfa: {dosya, baslik, aciklama, govde, js, sinif, tema, bas, ust, yol, gorsel, tur}
+ * @param {object} v içerik (baglam.mjs)
+ */
+export function kabuk(s, v, { surum }) {
+  const ana = s.dosya === 'index.html', c = v.canli, baslik = ana ? s.baslik : `${s.baslik} | Emre İpekçi`;
+  const MENULER = c && v.haberler.length ? [['haberler.html', 'Haberler'], ...MENU] : MENU;
+  const menu = MENULER.map(([d, a]) => `<a href="${d}"${s.dosya === d || s.ust === d ? ' aria-current="page"' : ''}>${a}</a>`).join('');
+  const kok = !c && s.dosya === '404.html' ? '<script>document.write(\'<base href="\'+(/github\\.io$/.test(location.hostname)?"/"+location.pathname.split("/")[1]+"/":"/")+\'">\')</script>\n' : '';
+  const taban = c ? `${c.kok}/` : ADRES, adres = c ? `${c.kok}${s.yol ?? canliYol(s.dosya)}` : `${ADRES}${ana ? '' : s.dosya}`, gizli = !c || !c.resmi || s.gizli;
+  const not = !c ? `Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="${BLOG}">www.emreipekci.com</a>` : !c.resmi ? `Bu, yeni sitenin deneme adresidir. Yayındaki site: <a href="${BLOG}">www.emreipekci.com</a>` : 'Yazılar ve ders notları Emre İpekçi’nindir. Kaynak göstererek alıntılayabilirsiniz.';
+  const html = `<!doctype html>
+<html lang="tr"${s.sinif ? ` class="${s.sinif}"` : ''}${c ? ` data-canli="/arama.json?v=${c.surum}"` : ''}>
 <head>
 <meta charset="utf-8">
 ${kok}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${kacir(baslik)}</title>
 <meta name="description" content="${kacir(s.aciklama)}">
-<meta name="robots" content="noindex">
-<meta name="color-scheme" content="light dark">
+${gizli ? '<meta name="robots" content="noindex">\n' : ''}<meta name="color-scheme" content="light dark">
 ${ana ? `<meta name="theme-color" content="${s.tema}">` : '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#0b181c" media="(prefers-color-scheme: dark)">'}
-<meta property="og:type" content="website">
+<meta property="og:type" content="${s.tur || 'website'}">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Emre İpekçi">
 <meta property="og:title" content="${kacir(ana ? 'Emre İpekçi: lojistik ve tedarik zinciri' : s.baslik)}">
 <meta property="og:description" content="${kacir(s.aciklama)}">
-<meta property="og:url" content="${ADRES}${ana ? '' : s.dosya}">
-<meta property="og:image" content="${ADRES}varlik/gorsel/paylasim.jpg">
+<meta property="og:url" content="${kacir(adres)}">
+${s.gorsel ? `<meta property="og:image" content="${kacir(taban.slice(0, -1) + s.gorsel)}">` : `<meta property="og:image" content="${taban}varlik/gorsel/paylasim.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:height" content="630">`}
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="varlik/gorsel/simge.svg" type="image/svg+xml">
+${c ? `<link rel="canonical" href="${kacir(adres)}">
+<link rel="alternate" type="application/rss+xml" title="Emre İpekçi" href="/rss.xml">
+` : ''}<link rel="icon" href="varlik/gorsel/simge.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
 <link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${surum('varlik/css/site.css')}">
-<script>document.documentElement.classList.add('js')</script>
+<script>${JS_BETIK}</script>
 ${s.bas || ''}</head>
 <body>
 ${ZIRH}
@@ -59,9 +73,9 @@ ${s.govde}
 <footer class="alt">
 <div class="alt-ic">
 <p class="alt-ad" aria-hidden="true" data-sig>Emre İpekçi</p>
-<nav class="alt-baglar" aria-label="Site"><a href="./">Ana sayfa</a>${MENU.map(([d, a]) => `<a href="${d}">${a}</a>`).join('')}</nav>
-<nav class="alt-baglar" aria-label="Profiller"><a href="${PROFIL.yok}" ${dis}>YÖK Akademik</a><a href="${PROFIL.scholar}" ${dis}>Google Scholar</a><a href="${PROFIL.orcid}" ${dis}>ORCID</a><a href="${PROFIL.linkedin}" ${dis}>LinkedIn</a><a href="${PROFIL.x}" ${dis}>X</a><a href="${PROFIL.facebook}" ${dis}>Facebook</a></nav>
-<p class="alt-not">Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="${BLOG}">www.emreipekci.com</a></p>
+<nav class="alt-baglar" aria-label="Site"><a href="./">Ana sayfa</a>${MENULER.map(([d, a]) => `<a href="${d}">${a}</a>`).join('')}</nav>
+<nav class="alt-baglar" aria-label="Profiller">${PROFILLER.filter(([k]) => v.hoca.profil[k]).map(([k, a]) => `<a ${v.git(v.hoca.profil[k])}>${a}</a>`).join('')}</nav>
+<p class="alt-not">${not}</p>
 </div>
 </footer>
 <dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a>${menu}</nav></dialog>
@@ -71,4 +85,5 @@ ${(s.js || []).map((j) => `<script type="module" src="${surum(`varlik/js/${j}.js
 </body>
 </html>
 `;
+  return c ? canliBag(html) : html;
 }

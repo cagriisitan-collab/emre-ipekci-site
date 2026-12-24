@@ -1,0 +1,129 @@
+// Ziyaretçinin gördüğü sayfalar
+import { baglam } from '../baglam.mjs';
+import { kabuk } from '../sayfalar/_kabuk.mjs';
+import { yaziSayfasi, haberSayfasi } from '../sayfalar/_yazi.mjs';
+import bulunamadi from '../sayfalar/404.mjs';
+import { KONULAR } from '../veri/konu.mjs';
+import { kacir, sade } from '../js/parca/metin.js';
+import { govdeHtml, ozetCikar, ilkGorsel } from '../govde.mjs';
+import { VARSAYILAN } from '../baglam.mjs';
+import { vt } from './db.mjs';
+import { BELGE } from './belgeler.mjs';
+import { SAYFA, ESKI_SAYFA } from './adresler.mjs';
+import { govdeOku, mime, RESIM } from './icerik.mjs';
+import { cerez } from './oturum.mjs';
+import { YAPI, DOSYA, BETIK } from './surum.gen.mjs';
+
+export const RESMI = 'www.emreipekci.com';
+const surum = (y) => DOSYA[y] || y;
+
+const GUVENLI = {
+  'content-security-policy': `default-src 'none'; script-src 'self' ${BETIK.map((b) => `'${b}'`).join(' ')}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`,
+  'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'referrer-policy': 'strict-origin-when-cross-origin', 'cross-origin-opener-policy': 'same-origin',
+  'permissions-policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()', 'strict-transport-security': 'max-age=31536000',
+};
+export const html = (govde, durum = 200, ek = {}) => new Response(govde, { status: durum, headers: { 'content-type': 'text/html; charset=utf-8', ...GUVENLI, ...ek } });
+
+/* Yayındaki içeriğin listesi: bellekte tutulur, içerik sürümü değişince yenilenir */
+let bellek = { surum: null, zaman: 0, v: null };
+async function icerikAl(db, hemen) {
+  if (!hemen && bellek.v && Date.now() - bellek.zaman < 5000) return bellek;
+  const s = await db.prepare("SELECT deger FROM ayar WHERE ad = 'surum'").first('deger');
+  if (bellek.v && bellek.surum === s) { bellek.zaman = Date.now(); return bellek; }
+  const [L, B] = await db.batch([
+    db.prepare("SELECT tur, kisa, baslik, ozet, gorsel, konu, tarih, govde <> '' AS metin FROM icerik WHERE durum = 'yayin' ORDER BY tarih DESC, no DESC"),
+    db.prepare('SELECT ad, deger FROM belge'),
+  ]);
+  const belge = Object.fromEntries(Object.entries(BELGE).map(([k, b]) => [k, b.varsayilan])); for (const b of B.results) if (belge[b.ad]) belge[b.ad] = JSON.parse(b.deger);
+  bellek = { surum: s, zaman: Date.now(), v: {
+    yazilar: L.results.filter((r) => r.tur === 'yazi').map((r) => [r.baslik, r.kisa, r.konu || 'G', r.tarih, !!r.metin]),
+    haberler: L.results.filter((r) => r.tur === 'haber').map(({ kisa, baslik, ozet, tarih, gorsel }) => ({ kisa, baslik, ozet, tarih, gorsel })),
+    sozluk: belge.sozluk.terimler, hoca: belge.ozgecmis, metin: belge.metinler, ayar: { ...belge.ayarlar, sozlukOnayli: belge.sozluk.onayli },
+  } };
+  return bellek;
+}
+/** İstek için şablon içeriği. Veri tabanı yanıt vermezse site varsayılan içerikle ayakta kalır. */
+export async function icerik(env, istek, url) {
+  let b; try { b = await icerikAl(await vt(env), cerez(istek, 'taze') === '1'); } catch (h) { console.error('içerik okunamadı', h.message); b = { surum: 'v', v: VARSAYILAN }; }
+  const resmi = url.hostname === RESMI;
+  return baglam({ ...b.v, canli: { surum: b.surum, resmi, kok: url.origin } });
+}
+
+const yonlen = (u, d = 301) => new Response(null, { status: d, headers: { location: u, 'cache-control': d === 301 ? 'public, max-age=3600' : 'no-store' } });
+const ONBELLEK = { 'cache-control': 'public, max-age=0, must-revalidate' };
+
+/** Yazı ya da haber satırından sayfa */
+export async function tekSayfa(db, v, r, onizleme = false) {
+  const g = govdeOku(r.govde), y = { baslik: r.baslik || 'Başlıksız', kisa: r.kisa, tarih: r.tarih, html: g ? govdeHtml(g) : '', ozet: r.ozet || (g ? ozetCikar(g) : ''), gorsel: r.gorsel || (g ? ilkGorsel(g) : ''), onizleme };
+  if (r.tur === 'haber') return haberSayfasi(v, { ...y, gorsel: r.gorsel });
+  const konu = [...(r.konu || 'G')], sira = v.yazilar.findIndex((x) => x[1] === r.kisa), k = (x) => x && { adres: v.adres(x[1]), baslik: x[0], renk: KONULAR[x[2][0]][2] };
+  const benzer = v.yazilar.filter((x) => x[1] !== r.kisa && x[2].includes(konu[0])).sort((a, b) => Math.abs(Date.parse(a[3]) - Date.parse(r.tarih)) - Math.abs(Date.parse(b[3]) - Date.parse(r.tarih))).slice(0, 5);
+  const yorum = v.ayar.yorumlar !== false && !onizleme ? (await db.prepare('SELECT no, ust, ad, tarih, metin FROM yorum WHERE yazi = ? ORDER BY no LIMIT 400').bind(r.kisa).all()).results : [];
+  return yaziSayfasi(v, { ...y, konu, benzer, yorum, onceki: sira >= 0 ? k(v.yazilar[sira + 1]) : null, sonraki: sira > 0 ? k(v.yazilar[sira - 1]) : null });
+}
+
+/** Ziyaretçi isteği */
+export async function site(istek, env, ctx, url) {
+  if (istek.method !== 'GET' && istek.method !== 'HEAD') return new Response('Desteklenmiyor', { status: 405, headers: { allow: 'GET, HEAD' } });
+  if (url.hostname === 'emreipekci.com') { url.hostname = RESMI; url.protocol = 'https:'; return yonlen(url.href); }
+  let yol; try { yol = decodeURIComponent(url.pathname); } catch { return new Response('Adres okunamadı', { status: 400 }); }
+  const m = yol.match(/^\/(medya|dosya)\/([a-z0-9]{16,64})(?:\/([a-z0-9-]{1,100}))?\.([a-z]{3,4})$/); if (m) return dosya(env, ctx, istek, m);
+  if (/^\/(wp-admin|wp-login|wp-includes|xmlrpc|\.|cgi-bin|vendor|phpmyadmin)/i.test(yol) || /\.(php|asp|aspx|jsp|env|sql|bak)$/i.test(yol)) return new Response('Yok', { status: 404, headers: { 'cache-control': 'public, max-age=86400' } });
+  if (yol.startsWith('/varlik/')) return new Response('Yok', { status: 404 });
+  if (yol === '/favicon.ico') return yonlen('/varlik/gorsel/simge-180.png');
+
+  const v = await icerik(env, istek, url), resmi = v.canli.resmi, robot = resmi ? {} : { 'x-robots-tag': 'noindex' };
+  if (yol === '/robots.txt') return new Response(resmi ? `User-agent: *\nAllow: /\n\nSitemap: ${url.origin}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n', { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+  const iz = `W/"${YAPI}-${v.canli.surum}"`, baslik = { ...ONBELLEK, etag: iz, ...robot }, ayni = istek.headers.get('if-none-match') === iz;
+  const json = (g, tip) => (ayni ? new Response(null, { status: 304, headers: baslik }) : new Response(g(), { headers: { 'content-type': `${tip}; charset=utf-8`, 'x-content-type-options': 'nosniff', ...baslik } }));
+  if (yol === '/arama.json') return json(() => JSON.stringify({ yazilar: v.yazilar.map(([b, s, k, t]) => [b, v.adres(s), k, t]), haberler: v.haberler.map((h) => [h.baslik, `/haber/${h.kisa}/`, '', h.tarih]), sozluk: v.sozluk.map(([t, a, an]) => [t, a, an]) }), 'application/json');
+  if (yol === '/sitemap.xml') return json(() => siteHaritasi(v, url.origin), 'application/xml');
+  if (yol === '/rss.xml') return json(() => rss(v, url.origin), 'application/rss+xml');
+
+  if (SAYFA[yol]) { if (ayni) return new Response(null, { status: 304, headers: baslik }); return html(kabuk(SAYFA[yol](v), v, { surum }), 200, baslik); }
+  if (yol === '/' || yol === '') return yonlen('/');
+
+  // yazılar ve haberler
+  const t = yol.match(/^\/(haber\/)?([a-z0-9-]{1,220})\/$/);
+  if (t) {
+    const tur = t[1] ? 'haber' : 'yazi', var_ = tur === 'yazi' ? v.yazi(t[2]) : v.haberler.some((h) => h.kisa === t[2]);
+    if (var_ && !(tur === 'yazi' && !var_[4])) {
+      if (ayni) return new Response(null, { status: 304, headers: baslik });
+      const db = await vt(env), r = await db.prepare("SELECT * FROM icerik WHERE tur = ? AND kisa = ? AND durum = 'yayin'").bind(tur, t[2]).first();
+      if (r) return html(kabuk(await tekSayfa(db, v, r), v, { surum }), 200, baslik);
+    }
+  }
+  const y = await yeniAdres(env, v, yol, url); if (y && new URL(y, url.origin).href !== `${url.origin}${url.pathname}`) return yonlen(y);
+  return html(kabuk(bulunamadi(v), { ...v, canli: { ...v.canli, resmi: false } }, { surum }), 404, { 'cache-control': 'no-store', ...robot });
+}
+
+/** Eski WordPress adresleri, eksik eğik çizgiler, değişmiş kısa adresler */
+async function yeniAdres(env, v, yol, url) {
+  const p = +url.searchParams.get('p') || +url.searchParams.get('page_id');
+  const c = `${yol.toLowerCase().replace(/\/+/g, '/').replace(/\/$/, '')}/`;
+  if (ESKI_SAYFA[c]) return ESKI_SAYFA[c]; if (ESKI_SAYFA[c.slice(0, -1)]) return ESKI_SAYFA[c.slice(0, -1)];
+  if (c === '/ders-notlari/') return v.hoca.profil.notlar || '/';
+  if (/^\/category\/.+/.test(c)) { const son = c.split('/').at(-2), d = son.replace(/-/g, ''), k = Object.values(KONULAR).find((x) => [x[1].replace(/-/g, ''), sade(x[0]).replace(/[^a-z0-9]/g, '')].some((a) => d.startsWith(a) || a.startsWith(d))); return `/yazilar/${k ? `#${k[1]}` : ''}`; }
+  if (/^\/(category|tag|author|page|blog|\d{4})(\/|$)/.test(c)) return '/yazilar/';
+  if (/\/feed\/$/.test(c)) return c.replace(/feed\/$/, '');
+  const db = await vt(env).catch(() => null); if (!db) return null;
+  if (p && yol === '/') { const r = await db.prepare("SELECT kisa FROM icerik WHERE eski_no = ? AND durum = 'yayin'").bind(p).first('kisa'); return r ? `/${r}/` : null; }
+  if (/^\/wp-content\/uploads\//.test(yol)) { const r = await db.prepare('SELECT anahtar, uzanti FROM medya WHERE kaynak = ? OR kaynak = ?').bind(yol, yol.replace(/-\d+x\d+(\.[a-z]+)$/i, '$1')).first(); return r ? (RESIM.has(r.uzanti) ? `/medya/${r.anahtar}.${r.uzanti}` : `/dosya/${r.anahtar}/dosya.${r.uzanti}`) : null; }
+  const son = c.slice(1, -1).replace(/\.html?$/, ''), dene = [`/${son}/`, `/${son}-html/`, `/${son.replace(/-html$/, '')}/`];
+  if (SAYFA[dene[0]]) return dene[0];
+  const r = await db.prepare(`SELECT yeni FROM yonlendirme WHERE eski IN (?, ?, ?)`).bind(...dene).first('yeni'); if (r) return r;
+  for (const d of dene) { const k = d.slice(1, -1); if (k.startsWith('haber/') ? v.haberler.some((h) => `haber/${h.kisa}` === k) : v.yazi(k)) return k.startsWith('haber/') ? `/${k}/` : v.adres(k); }
+  return null;
+}
+
+/** Yüklenmiş resim ve belgeler */
+async function dosya(env, ctx, istek, [, tur, anahtar, ad, uz]) {
+  if (!mime(uz) || (tur === 'medya') !== RESIM.has(uz) || (tur === 'dosya' && !ad)) return new Response('Yok', { status: 404 });
+  const depo = globalThis.caches?.default, a = new Request(new URL(`/${tur}/${anahtar}.${uz}`, istek.url)), v = await depo?.match(a).catch(() => null); if (v) return istek.method === 'HEAD' ? new Response(null, v) : v;
+  const d = await env.MEDYA?.getWithMetadata(anahtar, { type: 'arrayBuffer', cacheTtl: 86400 }); if (!d?.value || d.metadata?.u !== uz) return new Response('Yok', { status: 404 });
+  const r = new Response(d.value, { headers: { 'content-type': mime(uz), 'content-length': String(d.value.byteLength), 'cache-control': 'public, max-age=31536000, immutable', 'x-content-type-options': 'nosniff', 'content-security-policy': "default-src 'none'; sandbox", 'content-disposition': `${RESIM.has(uz) || uz === 'pdf' ? 'inline' : 'attachment'}${ad ? `; filename="${ad}.${uz}"` : ''}` } });
+  if (depo) ctx.waitUntil(depo.put(a, r.clone()).catch(() => {})); return r;
+}
+
+const siteHaritasi = (v, kok) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...Object.keys(SAYFA).filter((a) => a !== '/haberler/' || v.haberler.length).map((a) => [a]), ...v.haberler.map((h) => [`/haber/${h.kisa}/`, h.tarih]), ...v.yazilar.filter((y) => y[4]).map((y) => [`/${y[1]}/`, y[3]])].map(([a, t]) => `<url><loc>${kok}${a}</loc>${t ? `<lastmod>${t}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
+const rss = (v, kok) => `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Emre İpekçi</title><link>${kok}/</link><description>Lojistik ve tedarik zinciri</description><language>tr</language><atom:link href="${kok}/rss.xml" rel="self" type="application/rss+xml"/>\n${[...v.haberler.map((h) => [h.baslik, `/haber/${h.kisa}/`, h.tarih, h.ozet]), ...v.yazilar.filter((y) => y[4]).map((y) => [y[0], `/${y[1]}/`, y[3], ''])].sort((a, b) => (a[2] < b[2] ? 1 : -1)).slice(0, 30).map(([b, a, t, o]) => `<item><title>${kacir(b)}</title><link>${kok}${a}</link><guid>${kok}${a}</guid><pubDate>${new Date(`${t}T09:00:00Z`).toUTCString()}</pubDate>${o ? `<description>${kacir(o)}</description>` : ''}</item>`).join('\n')}\n</channel></rss>\n`;

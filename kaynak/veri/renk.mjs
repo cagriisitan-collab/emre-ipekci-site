@@ -1,7 +1,7 @@
 // Samsung İnternet koyu modda siteleri zorla karartır ve bunu kapatmanın bir yolu yoktur.
 // Yalnız o tarayıcıda (html.sam) renkli parçalar, rengi bir SVG süzgecinden alır: süzgeç karartmadan sonra
 // uygulandığı için renk olduğu gibi kalır. c…: ne gelirse gelsin tek renk. z…: siyah zemini renge, beyaz yazıyı yazı rengine çevirir.
-import { KONULAR } from './yazilar.mjs';
+import { KONULAR } from './konu.mjs';
 const hex = (h) => h.slice(1);
 export const TEK = [...new Set(['#cf3a21', '#efb32a', '#0b3f47', '#14606b', '#1f63a8', '#2f7d52', '#83bcc2', '#17808a', '#6f969c', '#40565e', '#b4531c', '#ffffff', '#10242b', ...Object.values(KONULAR).map((k) => k[2])])];
 /** Satır içi stil: --r rengin kendisi, --c onu sabitleyen süzgeç */

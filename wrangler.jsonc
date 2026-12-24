@@ -1,0 +1,20 @@
+// Cloudflare kurulumu. Gizli değerler burada durmaz: ANAHTAR ve KURULUM_KODU, Cloudflare'de "secret" olarak tanımlıdır.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "site",
+  "main": "kaynak/sunucu/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": { "command": "node kaynak/derle.mjs yayin", "watch_dir": "kaynak" },
+  "assets": { "directory": "./yayin", "html_handling": "none", "not_found_handling": "none" },
+  "d1_databases": [{ "binding": "DB", "database_name": "emreipekci", "database_id": "5cf47b71-e1d0-4c9f-9775-58077ccc5283" }],
+  "kv_namespaces": [{ "binding": "MEDYA", "id": "be8444cd42c24fcd903fae7f64f74ff3" }],
+  "send_email": [{ "name": "POSTA" }],
+  "ratelimits": [
+    { "name": "GIRIS_SINIR", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } },
+    { "name": "MESAJ_SINIR", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "triggers": { "crons": ["17 1 * * *"] },
+  "observability": { "enabled": true }
+}

@@ -1,2 +1,6 @@
 node_modules/
 .DS_Store
+yayin/
+.wrangler/
+.dev.vars*
+kaynak/sunucu/surum.gen.mjs

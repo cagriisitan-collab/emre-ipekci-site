@@ -60,3 +60,9 @@
 
 /* altındaki yazıyla kaynaşsın diye konan gölge, karartılmış sayfada ışık gibi parlar */
 .sam .hak-harita { box-shadow: none; }
+
+/* yazının kendi sayfası */
+.sam .yazi-kutu.koyu-yazi :is(h1, p) { color: #fff; filter: url(#c10242b); }
+.sam .yazi-komsu a { border-top-color: transparent; position: relative; }
+.sam .yazi-komsu a::before { content: ""; position: absolute; inset: -.55rem 0 auto; height: .55rem; background: #000; filter: var(--c); }
+.sam .icerik hr { background: #000; filter: url(#ccf3a21); }

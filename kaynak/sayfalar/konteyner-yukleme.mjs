@@ -1,7 +1,7 @@
 import { aracAlt, KONT } from './_araclar.mjs';
 const sec = (v, a, ek = '') => `<label class="sec"><input type="radio" name="birim" value="${v}"${v === 'y40' ? ' checked' : ''}><span>${a}${ek ? `<small>${ek}</small>` : ''}</span></label>`;
 const al = (ad, n, v, o = '') => `<label class="yk-al">${ad}<input type="number" inputmode="decimal" name="${n}" value="${v}" min="0" step="any"${o}></label>`;
-export default {
+export default (v) => ({
   dosya: 'konteyner-yukleme.html', ust: 'araclar.html', baslik: 'Konteyner yükleme', sinif: 'genis', js: ['konteyner-yukleme'],
   aciklama: 'Kolinizin ya da paletinizin ölçüsünü yazın; 20’lik, 40’lık, yüksek konteynere ve tır dorsesine kaç tane sığdığını üç boyutlu görün.',
   govde: `<section class="yk">
@@ -20,11 +20,11 @@ ${al('Boy (cm)', 'boy', 60)}${al('En (cm)', 'en', 40)}${al('Yükseklik (cm)', 'y
 <fieldset class="yk-kural"><legend>Nasıl dizelim?</legend><label class="tik"><input type="checkbox" name="ustuste" checked> Üst üste konabilir</label><label class="tik"><input type="checkbox" name="yatir"> Yan yatırılabilir</label><button type="button" class="dugme cizgi" data-kopyala>Bu yüklemenin bağlantısını kopyala</button></fieldset>
 </form>
 </section>
-${aracAlt({
+${aracAlt(v, {
     baslik: 'Sayı ne söylüyor, ne söylemiyor?',
     metin: `<p>Araç kutuları ardı ardına dizerek kuramsal üst sınırı bulur. Üst üste konabiliyorsa en iyi katı tekrarlar; yan yatırılabiliyorsa kat kat, enine ve boyuna dizilimi deneyip en çok alanı seçer.</p>
 <p>Gerçek yüklemede ağırlığın tabana dengeli dağılması, alttaki kutunun üsttekini taşıması ve yükün sabitlenmesi gerekir; bunlar burada hesaplanmaz. Kara yolunda izin verilen yüklü ağırlık da konteynerin kendi sınırından düşük olabilir: <a href="ucrete-esas-agirlik.html">Emre Hoca’nın yazısı</a> 40’lık konteyner için 26 ton der.</p>`,
     tablo: `<div class="tablo-kap" tabindex="0" role="region" aria-label="Taşıma birimlerinin ölçüleri"><table><caption>Hesapta kullanılan iç ölçüler</caption><thead><tr><th>Birim</th><th>Uzunluk</th><th>En</th><th>Yükseklik</th><th>Kapı, en × yükseklik</th><th>Hacim</th><th>Yük sınırı</th></tr></thead><tbody>${KONT.map((r) => `<tr><th scope="row">${r[0]}</th>${r.slice(1).map((h, i) => `<td data-ad="${['Uzunluk', 'En', 'Yükseklik', 'Kapı, en × yükseklik', 'Hacim', 'Yük sınırı'][i]}">${h}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="kaynak">Konteyner değerleri Hapag-Lloyd’un örnek ölçüleridir; üreticiye ve yapım yılına göre birkaç santim değişir. Dorse ölçüleri yaklaşıktır.</p>`,
     yazilar: ['konteyner-tasimaciligi-html', 'intermodal-tasimacilik-konteyner', 'ucrete-esas-agirlik-chargeable-weight'], bu: 'konteyner-yukleme.html',
   })}`,
-};
+});
