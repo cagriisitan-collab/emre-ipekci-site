@@ -5,14 +5,16 @@ import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync, rmSync, mkdirSync, copyFileSync, cpSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { join, dirname } from 'node:path';
+import { join, dirname, basename } from 'node:path';
 import { kabuk, JS_BETIK } from './sayfalar/_kabuk.mjs';
 import { ZIRH } from './veri/renk.mjs';
 import { baglam, VARSAYILAN } from './baglam.mjs';
 
 const KAYNAK = dirname(fileURLToPath(import.meta.url)), KOK = join(KAYNAK, '..'), YAYIN = process.argv[2] === 'yayin';
 const JS = join(KOK, 'varlik/js'), CSS = join(KOK, 'varlik/css');
-rmSync(JS, { recursive: true, force: true }); rmSync(CSS, { recursive: true, force: true }); mkdirSync(JS, { recursive: true }); mkdirSync(CSS, { recursive: true });
+mkdirSync(JS, { recursive: true }); mkdirSync(CSS, { recursive: true });
+/** Klasörde bu derlemeden kalmayan dosyaları siler. Klasör baştan boşaltılmaz: o sırada siteyi sunan bir şey varsa dosyasız kalmasın */
+const artik = (k, m) => { const yeni = new Set(Object.keys(m.outputs).map((y) => basename(y))); for (const d of readdirSync(k)) if (!yeni.has(d)) rmSync(join(k, d), { force: true }); };
 
 mkdirSync(join(KOK, 'varlik/lisans'), { recursive: true }); copyFileSync(join(KOK, 'node_modules/three/LICENSE'), join(KOK, 'varlik/lisans/three.txt'));
 
@@ -22,6 +24,7 @@ const [j, c] = await Promise.all([
   build({ ...ortak, entryPoints: giris, outdir: JS, format: 'esm', splitting: true, chunkNames: 'p-[hash]', metafile: true }),
   build({ ...ortak, entryPoints: [join(KAYNAK, 'css/site.css')], outdir: CSS, external: ['*.woff2'], metafile: true }),
 ]);
+artik(JS, j.metafile); artik(CSS, c.metafile);
 const ozet = (d) => createHash('sha1').update(readFileSync(d)).digest('hex').slice(0, 8);
 const surum = (yol) => `${yol}?v=${ozet(join(KOK, yol))}`;
 
@@ -36,11 +39,12 @@ console.log(`${n} sayfa. KB: ${kb(j.metafile)} | ${kb(c.metafile)}`);
 
 if (YAYIN) {
   const Y = join(KOK, 'yayin'), P = join(Y, 'varlik/yonetim');
-  rmSync(Y, { recursive: true, force: true }); mkdirSync(P, { recursive: true }); cpSync(join(KOK, 'varlik'), join(Y, 'varlik'), { recursive: true });
+  mkdirSync(P, { recursive: true }); for (const k of ['js', 'css']) rmSync(join(Y, 'varlik', k), { recursive: true, force: true }); cpSync(join(KOK, 'varlik'), join(Y, 'varlik'), { recursive: true });
   const [p, q] = await Promise.all([
     build({ ...ortak, entryPoints: [join(KAYNAK, 'yonetim/panel.js')], outdir: P, format: 'esm', splitting: true, chunkNames: 'y-[hash]', metafile: true }),
     build({ ...ortak, entryPoints: [join(KAYNAK, 'yonetim/panel.css')], outdir: P, external: ['*.woff2'], metafile: true }),
   ]);
+  artik(P, { outputs: { ...p.metafile.outputs, ...q.metafile.outputs } });
   // sürüm numaralı adresler bir yıl saklanabilir; resim ve yazı tipleri bir gün
   writeFileSync(join(Y, '_headers'), ['/varlik/*\n  X-Content-Type-Options: nosniff\n  Cache-Control: public, max-age=86400', ...['js', 'css', 'yonetim'].map((k) => `/varlik/${k}/*\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable`)].join('\n'));
   const dosyalar = [...giris.map((g) => `varlik/js/${g.split(/[\\/]/).pop()}`), 'varlik/css/site.css'], yonetim = ['varlik/yonetim/panel.js', 'varlik/yonetim/panel.css'];
