@@ -50,8 +50,8 @@ function yerlestir() {
   const durum = oynuyor && !hazir() ? 'Sahne hazırlanıyor' : t[2];
   if (durumE.textContent !== durum) durumE.textContent = durum; if (vakitE.textContent !== t[1]) vakitE.textContent = t[1];
 }
-/** Üst bant sahnenin üstündeyken durağın tonunu alır, sahne geçilince düz olur */
-const ustTon = () => { const t = yol.getBoundingClientRect().bottom > 70 ? DURAKLAR[Math.max(0, etkin)].ton : 'dolu'; if (ust.dataset.ton !== t) ust.dataset.ton = t; };
+/** Üst bant sahnenin üstündeyken durağın tonunu alır; takip bandı altına girince düz olur ki yazılar üst üste binmesin */
+const bant = $('.takip'), ustTon = () => { const t = bant.getBoundingClientRect().top > ust.offsetHeight ? DURAKLAR[Math.max(0, etkin)].ton : 'dolu'; if (ust.dataset.ton !== t) ust.dataset.ton = t; };
 const hazir = () => !!(y3 || resimler);
 function kare(simdi) {
   requestAnimationFrame(kare);

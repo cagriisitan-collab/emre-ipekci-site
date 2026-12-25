@@ -26,6 +26,13 @@
 .icerik hr { border: 0; height: .8rem; width: 6.5rem; margin-block: 2.2em; background: linear-gradient(90deg, transparent 50%, rgb(0 0 0 / .22) 0) 0 0 / 7px 100%, var(--kirmizi); }
 .icerik .video { position: relative; aspect-ratio: 16 / 9; background: var(--petrol-koyu); border-radius: var(--kose); overflow: hidden; margin-block: 1.7em; }
 .icerik .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.icerik .ek { margin-block: 1.5em; line-height: 1.4; } .icerik .ek + .ek { margin-top: -1.05em; }
+.icerik .ek a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .2rem 1rem; min-height: 3.6rem; padding-right: 1.1rem; background: var(--sis); border-radius: var(--kose); overflow: hidden; text-decoration: none; color: inherit; font-weight: 400; transition: background-color .15s; }
+.icerik .ek a:hover { background: var(--sis-koyu); } .icerik .ek b { padding-block: .7rem; font-weight: 650; text-align: start; color: var(--lc, inherit); text-decoration: var(--ld, underline); text-decoration-thickness: .09em; text-underline-offset: .22em; } .icerik .ek a:hover b { text-decoration-line: underline; }
+.ek-boy { color: var(--ikinci); font-size: 1rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ek-tur { --r: #cf3a21; display: grid; place-items: center; align-self: stretch; min-width: 6.5em; min-height: 1.9rem; padding: .2em .5em 0; color: #fff; font: .92rem/1 Konteyner, var(--bas); letter-spacing: .02em; background: linear-gradient(90deg, rgb(0 0 0 / .13) 50%, transparent 0) 0 0 / 10px 100%, var(--r); }
+.ek-tur[data-t=WORD] { --r: #1f63a8; } .ek-tur[data-t=EXCEL] { --r: #2a7049; } .ek-tur[data-t=SUNUM] { --r: #b4531c; }
+@media (max-width: 30rem) { .icerik .ek a { grid-template-columns: auto minmax(0, 1fr); gap: 0 .9rem; padding-right: .8rem; } .icerik .ek b { padding-bottom: 0; } .icerik .ek b:last-child { padding-bottom: .7rem; } .ek a .ek-tur { grid-row: 1 / span 2; font-size: .85rem; } .icerik .ek .ek-boy { grid-column: 2; padding-bottom: .6rem; } }
 .icerik .tablo-kap { overflow-x: auto; }
 .icerik table { border-collapse: collapse; width: 100%; font-size: 1rem; line-height: 1.45; }
 .icerik :is(td, th) { padding: .55rem .8rem; border: 1px solid var(--cizgi); text-align: left; vertical-align: top; }

@@ -18,11 +18,11 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 | `/sozluk/` | Lojistik sözlüğü (taslak tanımlar) |
 | `/hakkimda/` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
 | `/soru-sor/` | Soru ve kulüp formu |
-| `/yonetim` | Yönetim sayfası: haber ve yazı ekleme, sayfaları düzenleme, mesajlar |
+| `/yonetim` | Yönetim sayfası: haber, yazı ve dosya ekleme, sayfaları düzenleme, mesajlar |
 
 ## Yönetim sayfası
 
-`/yonetim` adresinden girilir. Haberler, yazılar, sözlük, özgeçmiş, sayfa metinleri, sitenin görünümü, gelen mesajlar ve ayarlar oradan yönetilir. Yazarken kendiliğinden kaydeder; yayındaki bir yazıda yapılan değişiklik “Yayınla” denene kadar sitede görünmez. Her yayından önceki hâl saklanır ve geri getirilebilir.
+`/yonetim` adresinden girilir. Haberler, yazılar, dosyalar, sözlük, özgeçmiş, sayfa metinleri, sitenin görünümü, gelen mesajlar ve ayarlar oradan yönetilir. Yazarken kendiliğinden kaydeder; yayındaki bir yazıda yapılan değişiklik “Yayınla” denene kadar sitede görünmez. Her yayından önceki hâl saklanır ve geri getirilebilir.
 
 - Hesabı olan herkes kendi kullanıcı adını ve şifresini kendisi belirler. Şifre sunucuya gönderilmez, tarayıcıda özetlenir.
 - Girişte şifrenin yanında telefondaki doğrulama uygulamasının kodu da sorulur. Telefon yoksa hesap açılırken verilen tek kullanımlık yedek kodlar geçer.
@@ -37,6 +37,15 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 - Koyu modun renkleri açık moddakilerden türetilir ve yazılar okunur kalacak kadar açılır. Renkli alanların üstündeki yazı da zemine göre kendiliğinden beyaz ya da koyu olur. İkisi de elle seçilebilir.
 - Yazı tiplerinin listesi `kaynak/veri/yazitipleri.mjs`, hazır görünümler `kaynak/veri/gorunumler.mjs` dosyasındadır. Yazı tipleri siteden sunulur, ziyaretçinin tarayıcısı başka bir adrese gitmez; sayfa yalnız seçili olanları indirir.
 - Tek bir yazının içindeki renk, vurgu, boy, yazı tipi ve hizalama ise yazı düzenleyicisinden verilir.
+
+### Dosyalar
+
+PDF, Word, Excel ve PowerPoint dosyaları haberlere, yazılara, makalelere, tezlere ve seminerlere eklenebilir.
+
+- Haberde ve yazıda düzenleyicinin yanındaki “Dosya ekle” düğmesi kullanılır ya da dosya metnin üstüne bırakılır. Makale, tez ve seminerde dosya alanı, Özgeçmiş bölümünde satırın düzenleme penceresindedir.
+- “Dosyalar” bölümü yüklenenleri, nerede kullanıldıklarını ve ne kadar yer kaldığını gösterir. Silinen dosyanın bağlantısı hemen kapanır.
+- Dosyalar resimlerle birlikte Cloudflare KV'de durur: dosya başına en çok 25 MB, toplam 1 GB. İkisi de ücretsiz planın sınırıdır ve `kaynak/dosya.mjs` içinde yazılıdır. Yer yetmezse depo Cloudflare R2'ye taşınabilir.
+- Sunucu dosyanın türünü hem adından hem ilk baytlarından denetler. PDF tarayıcıda açılır, ötekiler iner.
 
 ## Klasörler
 

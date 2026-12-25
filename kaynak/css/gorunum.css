@@ -2,3 +2,4 @@
 .kadraj, .merak, .tz-no, .tz-ucret, .tz-inco, .ogrenci, .hak-sem, .kutu, .alt, .cekmece, .ad-onizle { --bc: currentColor; --ac: currentColor; --lc: currentColor; }
 main :is(p, dd, .icerik, .yazi-kunye, .hak-profil) a:not(.dugme) { color: var(--lc, currentColor); text-decoration-line: var(--ld, underline); }
 main :is(p, dd, .icerik, .yazi-kunye, .hak-profil) a:not(.dugme):hover { text-decoration-line: underline; }
+main .icerik .ek a, main .icerik .ek a:hover { color: inherit; text-decoration-line: none; }

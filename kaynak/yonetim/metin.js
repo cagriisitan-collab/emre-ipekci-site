@@ -9,11 +9,13 @@ import { inputRules, wrappingInputRule, textblockTypeInputRule, smartQuotes, ell
 import { dropCursor } from 'prosemirror-dropcursor';
 import { gapCursor } from 'prosemirror-gapcursor';
 import { tableEditing, goToNextCell, addRowAfter, addColumnAfter, deleteRow, deleteColumn, deleteTable, toggleHeaderRow, isInTable } from 'prosemirror-tables';
-import { h, ikon, iste, haber, hataGoster, mesgul, alan, pencere, formPenceresi } from './arac.js';
+import { h, ikon, iste, haber, hataGoster, mesgul, alan, pencere, formPenceresi, dosyaSec, yukle } from './arac.js';
+import { belgeSec, uygunlar, yuklenmedi, turu } from './dosyalar.js';
 import { sema, belgeOku, videoKodu, yapisanHtml, yapisanTemiz } from './sema.js';
 import { bagTemiz, renkMi, BOYLAR, VURGULAR, HIZALAR } from '../govde.mjs';
 import { YAZILAR, TURLER } from '../veri/yazitipleri.mjs';
 import { karsitlik } from '../gorunum.mjs';
+import { belgeAdi, boyutYaz, adOner } from '../dosya.mjs';
 import { kucult } from './resim.js';
 import { sade } from '../js/parca/metin.js';
 
@@ -25,8 +27,6 @@ export async function resimYukle(dosya) {
   const k = await kucult(dosya), ad = `${(dosya.name || 'resim').replace(/\.[^.]+$/, '')}.${k.uzanti}`;
   return iste('POST medya', k.blob, { baslik: { 'x-ad': encodeURIComponent(ad), 'x-en': String(k.en), 'x-boy': String(k.boy) } });
 }
-/** Dosya seçme penceresi */
-export const dosyaSec = (kabul, coklu = false) => new Promise((ok) => { const g = h('input', { type: 'file', accept: kabul, multiple: coklu, hidden: true, onchange: () => { ok([...g.files]); g.remove(); }, oncancel: () => { ok([]); g.remove(); } }); document.body.append(g); g.click(); });
 /** Yeni resim yükleme ya da daha önce yüklenmişlerden seçme. @returns {Promise<{src, en, boy}[]>} */
 export const resimSec = (coklu = true) => new Promise((ok) => {
   let sonuc = []; const izgara = h('div', { class: 'arsiv' }), dahasi = h('button', { type: 'button', class: 'dugme kucuk cizgi', hidden: true, onclick: mesgul(() => yukle()) }, 'Daha eskiler'); let atla = 0;
@@ -101,11 +101,8 @@ function videoSor(view) {
   formPenceresi('Video ekle', [alan('YouTube adresi', a), alan('Videonun adı', ad, { ipucu: 'Görme engelli okurlar için.' })], 'Ekle', () => { const kod = videoKodu(a.value.trim()); if (!kod) { a.focus(); throw new Error('Bu bir YouTube video adresi değil.'); } blokKoy(view, [N.video.create({ kod, ad: ad.value.trim() })]); }); a.focus();
 }
 async function resimEkle(view) { const R = await resimSec(); if (R.length) blokKoy(view, R.map(resimDugum)); }
-async function dosyaEkle(view) {
-  const [f] = await dosyaSec('.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx'); if (!f) return; if (f.size > 20e6) throw new Error('Dosya en çok 20 MB olabilir. Büyük dosyayı Google Drive’a koyup bağlantısını ekleyin.');
-  haber('Dosya yükleniyor…'); const r = await iste('POST medya', f, { baslik: { 'x-ad': encodeURIComponent(f.name) } }), m = M.link.create({ href: r.adres }), ad = f.name.replace(/\.[^.]+$/, ''), tur = f.name.split('.').pop().toUpperCase();
-  blokKoy(view, [N.paragraph.create(null, sema.text(`${ad} (${tur}, ${f.size > 1e6 ? `${(f.size / 1e6).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(f.size / 1e3))} KB`})`, [m]))]); haber('Dosya eklendi');
-}
+const dosyaDugum = (d) => N.dosya.create({ adres: d.adres, ad: adOner(d.ad), boyut: d.boyut });
+async function dosyaEkle(view) { const L = await belgeSec(); if (L.length) blokKoy(view, L.map(dosyaDugum)); }
 const tabloEkle = (view) => { const hucre = (t) => t.create(null, N.paragraph.create()), satir = (t) => N.table_row.create(null, [0, 1, 2].map(() => hucre(t))); blokKoy(view, [N.table.create(null, [satir(N.table_header), satir(N.table_cell), satir(N.table_cell)])], true); };
 /** Hizalı paragraf boş satıra yapışınca satırın yerini alır; yoksa yalnız metni alınır, hizası kaybolurdu */
 function bosaYapistir(view, dilim) {
@@ -113,10 +110,16 @@ function bosaYapistir(view, dilim) {
   const i = $from.index(-1), a = $from.before(); if (!$from.node(-1).canReplace(i, i + 1, L)) return false;
   const tr = view.state.tr.replaceWith(a, $from.after(), L); view.dispatch(tr.setSelection(TextSelection.near(tr.doc.resolve(a + L.size), -1)).setMeta('paste', true).scrollIntoView()); return true;
 }
-/** Birkaç dosya bırakıldı ya da yapıştırıldı */
+/** Bırakılan ya da yapıştırılan belgeler */
+async function belgelerGeldi(view, F) {
+  const B = uygunlar(F), D = []; if (!B.length) return; haber(B.length > 1 ? `${B.length} dosya yükleniyor…` : 'Dosya yükleniyor…');
+  for (const f of B) { try { D.push(dosyaDugum(await yukle(f))); } catch (x) { yuklenmedi(f, x); } }
+  if (D.length) { blokKoy(view, D); haber(D.length > 1 ? 'Dosyalar eklendi' : 'Dosya eklendi'); }
+}
+/** Bırakılan ya da yapıştırılan resimler */
 async function dosyalarGeldi(view, F) { haber(F.length > 1 ? `${F.length} resim yükleniyor…` : 'Resim yükleniyor…'); const D = []; for (const f of F) { const r = await resimYukle(f); D.push(resimDugum({ src: r.adres, en: r.en, boy: r.boy })); } blokKoy(view, D); }
 
-/* ---------- resim ve video düğümleri ---------- */
+/* ---------- resim, video ve dosya düğümleri ---------- */
 class ResimGorunum {
   constructor(d, view, yer) {
     this.d = d; const degis = (oz) => { const p = yer(); if (p !== undefined) view.dispatch(view.state.tr.setNodeMarkup(p, null, { ...this.d.attrs, ...oz })); };
@@ -133,6 +136,15 @@ class VideoGorunum {
   constructor(d, view, yer) { this.dom = h('div', { class: 'dz-video', contenteditable: 'false' }, h('div', { class: 'video' }, h('iframe', { src: `https://www.youtube-nocookie.com/embed/${d.attrs.kod}`, title: d.attrs.ad || 'Video', loading: 'lazy', allowfullscreen: true })), h('div', { class: 'dz-alt' }, h('button', { type: 'button', class: 'dugme kucuk cizgi', onclick: () => { const p = yer(); view.dispatch(view.state.tr.delete(p, p + d.nodeSize)); view.focus(); } }, ikon('cop', 18), 'Videoyu kaldır'))); }
   stopEvent(e) { return !!e.target.closest?.('button'); } ignoreMutation() { return true; }
 }
+class DosyaGorunum {
+  constructor(d, view, yer) {
+    this.d = d; this.ad = h('input', { type: 'text', maxlength: 160, value: d.attrs.ad, placeholder: 'Dosyanın adı', 'aria-label': 'Dosyanın sitede görünen adı', oninput: () => { const p = yer(); if (p !== undefined) view.dispatch(view.state.tr.setNodeMarkup(p, null, { ...this.d.attrs, ad: this.ad.value })); } });
+    this.dom = h('div', { class: 'dz-dosya', contenteditable: 'false' }, turu(d.attrs.adres), this.ad, d.attrs.boyut && h('span', { class: 'ek-boy' }, boyutYaz(d.attrs.boyut)), h('button', { type: 'button', class: 'simge', 'aria-label': 'Dosyayı metinden kaldır', title: 'Dosyayı metinden kaldır', onclick: () => { const p = yer(); view.dispatch(view.state.tr.delete(p, p + this.d.nodeSize)); view.focus(); } }, ikon('cop', 20)));
+  }
+  update(d) { if (d.type !== N.dosya || d.attrs.adres !== this.d.attrs.adres) return false; this.d = d; if (this.ad.value.trim() !== d.attrs.ad.trim()) this.ad.value = d.attrs.ad; return true; }
+  selectNode() { this.dom.classList.add('ProseMirror-selectednode'); } deselectNode() { this.dom.classList.remove('ProseMirror-selectednode'); }
+  stopEvent(e) { return !!e.target.closest?.('input, button') && !/^drag|^drop/.test(e.type); } ignoreMutation() { return true; }
+}
 
 /* ---------- görünüm ---------- */
 const mac = /Mac|iP(hone|ad)/.test(navigator.platform), tus = (k) => `${mac ? '⌘' : 'Ctrl+'}${k}`;
@@ -140,7 +152,7 @@ const ARACLAR = [
   ['baslik', 'Başlık', baslikYap(2), (s) => icinde(s, 'heading', { level: 2 })], ['altbaslik', 'Alt başlık', baslikYap(3), (s) => icinde(s, 'heading', { level: 3 })],
   ['kalin', `Kalın (${tus('B')})`, toggleMark(M.strong), (s) => etkinIsaret(s, M.strong)], ['egik', `Eğik (${tus('I')})`, toggleMark(M.em), (s) => etkinIsaret(s, M.em)], ['altcizgi', `Altı çizili (${tus('U')})`, toggleMark(M.alti), (s) => etkinIsaret(s, M.alti)], ['bicim', 'Renk, boy, yazı tipi, hizalama', null, null, 'bicim'], ['bag', `Bağlantı (${tus('K')})`, null, (s) => etkinIsaret(s, M.link), bagSor], null,
   ['liste', 'Liste', listeYap(N.bullet_list), (s) => icinde(s, 'bullet_list')], ['sirali', 'Sıralı liste', listeYap(N.ordered_list), (s) => icinde(s, 'ordered_list')], ['alinti', 'Alıntı', alintiYap, (s) => icinde(s, 'blockquote')], null,
-  ['resim', 'Resim ekle', null, null, resimEkle], ['video', 'YouTube videosu ekle', null, null, videoSor], ['dosya', 'PDF ya da Word dosyası ekle', null, null, dosyaEkle], ['tablo', 'Tablo ekle', null, null, tabloEkle], ['cizgi', 'Bölüm çizgisi', null, null, (v) => blokKoy(v, [N.horizontal_rule.create()])], null,
+  ['resim', 'Resim ekle', null, null, resimEkle], ['video', 'YouTube videosu ekle', null, null, videoSor], ['dosya', 'Dosya ekle (PDF, Word, Excel, PowerPoint)', null, null, dosyaEkle], ['tablo', 'Tablo ekle', null, null, tabloEkle], ['cizgi', 'Bölüm çizgisi', null, null, (v) => blokKoy(v, [N.horizontal_rule.create()])], null,
   ['geri', `Geri al (${tus('Z')})`, undo, null], ['ileri', 'Yinele', redo, null],
 ];
 const RENKLER = [['#c1301a', 'Kırmızı'], ['#b4531c', 'Turuncu'], ['#8a6200', 'Hardal'], ['#2a7049', 'Yeşil'], ['#0f6a78', 'Petrol'], ['#1f63a8', 'Mavi'], ['#6a3fa0', 'Mor'], ['#ab2f69', 'Pembe'], ['#5d7077', 'Gri']];
@@ -183,7 +195,7 @@ export function metinDuzenleyici(govde, { degisti, kaydet }) {
   const tazele = (s) => { for (const { d, komut, etkin } of L) { if (etkin) d.setAttribute('aria-pressed', String(!!etkin(s))); if (komut) d.disabled = !komut(s); } tablo.hidden = !isInTable(s); if (!bc.dugum.hidden) bc.tazele(s); };
   const yer = h('div', { class: 'dz' });
   const satirSonu = chainCommands(exitCode, (s, d) => { if (d) d(s.tr.replaceSelectionWith(N.hard_break.create()).scrollIntoView()); return true; });
-  const resimler = (v) => [...(v?.files || [])].filter((f) => /^image\//.test(f.type));
+  const resimler = (v) => [...(v?.files || [])].filter((f) => /^image\//.test(f.type)), belgeler = (v) => [...(v?.files || [])].filter((f) => belgeAdi(f.name, f.type));
   const durum = (doc) => EditorState.create({ doc, plugins: [
     inputRules({ rules: [...smartQuotes, ellipsis, wrappingInputRule(/^\s*([-*•])\s$/, N.bullet_list), wrappingInputRule(/^(\d{1,3})[.)]\s$/, N.ordered_list, (m) => ({ order: +m[1] }), (m, n) => n.childCount + n.attrs.order === +m[1]), wrappingInputRule(/^\s*>\s$/, N.blockquote), textblockTypeInputRule(/^(#{2,4})\s$/, N.heading, (m) => ({ level: m[1].length }))] }),
     keymap({ 'Mod-b': toggleMark(M.strong), 'Mod-i': toggleMark(M.em), 'Mod-u': toggleMark(M.alti), 'Mod-k': () => { bagSor(view); return true; }, 'Mod-z': undo, 'Shift-Mod-z': redo, 'Mod-y': redo, 'Mod-s': () => { kaydet(); return true; }, 'Shift-Enter': satirSonu, 'Mod-Enter': satirSonu, Enter: splitListItem(N.list_item), Tab: chainCommands(goToNextCell(1), sinkListItem(N.list_item)), 'Shift-Tab': chainCommands(goToNextCell(-1), liftListItem(N.list_item)) }),
@@ -191,14 +203,19 @@ export function metinDuzenleyici(govde, { degisti, kaydet }) {
     new Plugin({ view: () => ({ update: (v) => tazele(v.state) }), props: {
       attributes: { class: 'icerik', 'aria-label': 'Metin', 'aria-multiline': 'true', role: 'textbox', lang: 'tr' },
       transformPastedHTML: (m) => yapisanHtml(m, (n) => haber(n > 1 ? `Yapıştırdığınız metindeki ${n} resim alınmadı. Resimleri dosya olarak ekleyin.` : 'Yapıştırdığınız metindeki resim alınmadı. Resmi dosya olarak ekleyin.', 'kotu')), transformPasted: yapisanTemiz,
-      handlePaste: (v, e, dilim) => { const F = resimler(e.clipboardData); if (!F.length || /<(p|table|h\d|li)\b/i.test(e.clipboardData.getData('text/html'))) return bosaYapistir(v, dilim); dosyalarGeldi(v, F).catch(hataGoster); return true; },
-      handleDrop: (v, e, _, tasindi) => { const F = resimler(e.dataTransfer); if (tasindi || !F.length) return false; e.preventDefault(); const p = v.posAtCoords({ left: e.clientX, top: e.clientY }); if (p) v.dispatch(v.state.tr.setSelection(TextSelection.near(v.state.doc.resolve(p.pos)))); dosyalarGeldi(v, F).catch(hataGoster); return true; },
+      handlePaste: (v, e, dilim) => { const F = resimler(e.clipboardData), B = belgeler(e.clipboardData); if (B.length) { belgelerGeldi(v, B).catch(hataGoster); return true; } if (!F.length || /<(p|table|h\d|li)\b/i.test(e.clipboardData.getData('text/html'))) return bosaYapistir(v, dilim); dosyalarGeldi(v, F).catch(hataGoster); return true; },
+      handleDrop: (v, e, _, tasindi) => { const F = resimler(e.dataTransfer), B = belgeler(e.dataTransfer), D = e.dataTransfer?.files; if (tasindi || !D?.length) return false; e.preventDefault(); if (!(F.length || B.length)) { uygunlar([...D]); return true; } const p = v.posAtCoords({ left: e.clientX, top: e.clientY }); if (p) v.dispatch(v.state.tr.setSelection(TextSelection.near(v.state.doc.resolve(p.pos)))); (async () => { if (F.length) await dosyalarGeldi(v, F); if (B.length) await belgelerGeldi(v, B); })().catch(hataGoster); return true; },
       handleClickOn: (v, _, n, y, e) => { if (n.type !== N.image) return false; v.dispatch(v.state.tr.setSelection(NodeSelection.create(v.state.doc, y))); return e.target.tagName === 'IMG'; },
     } }),
   ] });
-  view = new EditorView(yer, { state: durum(belgeOku(govde)), nodeViews: { image: (...a) => new ResimGorunum(...a), video: (...a) => new VideoGorunum(...a) }, dispatchTransaction: (tr) => { view.updateState(view.state.apply(tr)); if (tr.docChanged) degisti(); } });
+  view = new EditorView(yer, { state: durum(belgeOku(govde)), nodeViews: { image: (...a) => new ResimGorunum(...a), video: (...a) => new VideoGorunum(...a), dosya: (...a) => new DosyaGorunum(...a) }, dispatchTransaction: (tr) => { view.updateState(view.state.apply(tr)); if (tr.docChanged) degisti(); } });
   tazele(view.state);
-  return { cubuk: h('div', { class: 'araclar-yer' }, cubuk, bc.dugum, tablo), yer, al: () => view.state.doc.toJSON(), koy: (g) => { view.updateState(durum(belgeOku(g))); }, bos: () => !view.state.doc.textContent.trim() && !view.dom.querySelector('.dz-resim, .dz-video'), odak: () => view.focus(), kapat: () => view.destroy() };
+  return { cubuk: h('div', { class: 'araclar-yer' }, cubuk, bc.dugum, tablo), yer, al: () => view.state.doc.toJSON(), koy: (g) => { view.updateState(durum(belgeOku(g))); }, bos: () => !view.state.doc.textContent.trim() && !view.dom.querySelector('.dz-resim, .dz-video, .dz-dosya'), odak: () => view.focus(),
+    /** Metindeki dosyalar, yerleriyle */
+    dosyalar: () => { const L = []; view.state.doc.descendants((n, p) => { if (n.type === N.dosya) L.push({ ...n.attrs, yer: p }); }); return L; },
+    /** Dosyaları metnin sonuna ekler; sonda boş satır varsa onun önüne */
+    dosyaKoy: (L) => { const { doc } = view.state, son = doc.lastChild, y = doc.content.size - (son.type === N.paragraph && !son.content.size ? son.nodeSize : 0); view.dispatch(view.state.tr.insert(y, L.map(dosyaDugum))); },
+    sec: (p) => { view.dispatch(view.state.tr.setSelection(NodeSelection.create(view.state.doc, p)).scrollIntoView()); view.nodeDOM(p)?.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, kapat: () => view.destroy() };
 }
 /** Eski sürümü göstermek için salt okunur görünüm */
 export function metinGoster(govde) { const y = h('div', { class: 'dz' }), v = new EditorView(y, { state: EditorState.create({ doc: belgeOku(govde) }), editable: () => false, attributes: { class: 'icerik' } }); return { yer: y, kapat: () => v.destroy() }; }

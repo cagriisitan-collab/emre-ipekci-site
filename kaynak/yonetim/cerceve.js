@@ -1,6 +1,7 @@
 // Panelin çerçevesi: menü, sayfalar arası geçiş, kaydedilmemiş iş uyarısı
-import { h, ikon, iste, pencere, hataGoster } from './arac.js';
+import { h, ikon, iste, pencere, hataGoster, bas } from './arac.js';
 import * as B from './bolumler.js';
+import { dosyalar } from './dosyalar.js';
 
 // [adres, ad, simge, sayfa, yalnız sahip]
 const MENU = [
@@ -8,6 +9,7 @@ const MENU = [
   ['haberler', 'Haberler', 'haber', (c) => B.icerikListesi(c, 'haber')],
   ['yazilar', 'Yazılar', 'yazi', (c) => B.icerikListesi(c, 'yazi')],
   ['mesajlar', 'Mesajlar', 'mesaj', B.mesajlar],
+  ['dosyalar', 'Dosyalar', 'dosya', dosyalar],
   ['metinler', 'Sayfa metinleri', 'metin', B.metinler],
   ['ozgecmis', 'Özgeçmiş', 'kisi', B.ozgecmis],
   ['sozluk', 'Sözlük', 'sozluk', B.sozluk],
@@ -54,12 +56,12 @@ export async function cerceve(kok, hesap) {
     if (b === 'icerik' && /^\d+$/.test(x)) return duzenle(c, { no: +x });
     if (x === 'yeni' && (b === 'haberler' || b === 'yazilar')) return duzenle(c, { tur: b === 'haberler' ? 'haber' : 'yazi' });
     if (m && !x) return m[3](c);
-    return { baslik: 'Sayfa bulunamadı', govde: [B.bas('Sayfa bulunamadı', 'Bu adreste bir bölüm yok.'), h('p', null, h('a', { href: '/yonetim' }, 'Genel bakışa dön'))] };
+    return { baslik: 'Sayfa bulunamadı', govde: [bas('Sayfa bulunamadı', 'Bu adreste bir bölüm yok.'), h('p', null, h('a', { href: '/yonetim' }, 'Genel bakışa dön'))] };
   }
   async function ciz(yol, odak = true) {
     const no = ++sira; icerik.setAttribute('aria-busy', 'true'); let s;
     try { s = await sayfa(yol); }
-    catch (x) { if (no !== sira) return; if (!x?.vazgecildi) console.error(x); s = { baslik: 'Açılamadı', govde: [B.bas('Bu bölüm açılamadı', x.message || 'Beklenmeyen bir sorun oldu.'), h('div', { class: 'dugmeler' }, h('button', { type: 'button', class: 'dugme petrol', onclick: () => ciz(yol) }, 'Yeniden dene'))] }; }
+    catch (x) { if (no !== sira) return; if (!x?.vazgecildi) console.error(x); s = { baslik: 'Açılamadı', govde: [bas('Bu bölüm açılamadı', x.message || 'Beklenmeyen bir sorun oldu.'), h('div', { class: 'dugmeler' }, h('button', { type: 'button', class: 'dugme petrol', onclick: () => ciz(yol) }, 'Yeniden dene'))] }; }
     if (no !== sira) return s.kapat?.();
     simdi?.kapat?.(); simdi = s; simdi.yol = yol; icerik.className = s.sinif || ''; icerik.replaceChildren(...s.govde.flat(9).filter(Boolean)); icerik.removeAttribute('aria-busy');
     document.title = `${s.baslik} | Yönetim`; isaretle(); scrollTo(0, 0); s.acildi?.();
@@ -73,6 +75,8 @@ export async function cerceve(kok, hesap) {
     e.preventDefault(); git(a.pathname).catch(hataGoster);
   });
   addEventListener('popstate', async () => { if (simdi?.ayril && !(await simdi.ayril())) return history.pushState(null, '', simdi.yol); ciz(location.pathname); });
+  // yanlış yere bırakılan dosyayı tarayıcı açar, sayfa da kaybolurdu
+  for (const t of ['dragover', 'drop']) addEventListener(t, (e) => { if (!e.defaultPrevented && [...(e.dataTransfer?.types || [])].includes('Files')) { e.preventDefault(); e.dataTransfer.dropEffect = 'none'; } });
   addEventListener('beforeunload', (e) => { if (simdi?.kirli?.()) e.preventDefault(); });
 
   if (/^\/yonetim\/(kurulum|giris)/.test(location.pathname)) history.replaceState(null, '', '/yonetim');

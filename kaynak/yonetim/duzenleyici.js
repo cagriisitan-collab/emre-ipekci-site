@@ -4,6 +4,7 @@ import { sade } from '../js/parca/metin.js';
 import { ozetCikar, ilkGorsel } from '../govde.mjs';
 import { h, ikon, iste, haber, hataGoster, mesgul, dugme, alan, pencere, sor, zaman, bugun } from './arac.js';
 import { metinDuzenleyici, metinGoster, resimSec } from './metin.js';
+import { belgeSec, turu } from './dosyalar.js';
 import { kopyala } from './giris.js';
 
 const kisalt = (s) => sade(String(s)).replace(/&/g, ' ve ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 90).replace(/-+$/, '');
@@ -17,7 +18,7 @@ export async function duzenle(c, { no, tur }) {
   /* ---- alanlar ---- */
   const baslik = h('textarea', { class: 'dz-baslik', rows: 1, maxlength: 200, 'aria-label': 'Başlık', placeholder: `${ne} başlığı`, value: v.baslik, onkeydown: (e) => { if (e.key === 'Enter') { e.preventDefault(); M.odak(); } }, oninput: () => { baslik.value = baslik.value.replace(/\n/g, ' '); boyla(); if (!elleAdres && k.durum !== 'yayin') adres.value = kisalt(baslik.value); degisti(); } });
   const boyla = () => { baslik.style.height = 'auto'; baslik.style.height = `${baslik.scrollHeight + 2}px`; };
-  const M = metinDuzenleyici(v.govde, { degisti: () => degisti(), kaydet: () => kaydet().catch(hataGoster) });
+  const M = metinDuzenleyici(v.govde, { degisti: () => { degisti(); dosyaCiz(); }, kaydet: () => kaydet().catch(hataGoster) });
   const tarihG = h('input', { type: 'date', value: v.tarih, required: true, max: '2100-01-01', oninput: () => tarihG.value && degisti() });
   const ozet = h('textarea', { rows: 3, maxlength: 400, value: v.ozet, oninput: () => degisti() });
   const adres = h('input', { type: 'text', value: v.kisa, maxlength: 90, spellcheck: 'false', autocapitalize: 'none', oninput: () => { elleAdres = true; degisti(); }, onblur: () => { adres.value = kisalt(adres.value) || kisalt(baslik.value); } });
@@ -26,9 +27,12 @@ export async function duzenle(c, { no, tur }) {
   let gorsel = v.gorsel; const kapak = h('div', { class: 'kapak-sec' });
   const kapakCiz = () => kapak.replaceChildren(...[gorsel && h('img', { src: gorsel, alt: 'Kapak resmi' }), h('div', { class: 'dugmeler' }, dugme(gorsel ? 'Değiştir' : 'Kapak resmi seç', async () => { const [r] = await resimSec(false); if (r) { gorsel = r.src; kapakCiz(); degisti(); } }, 'kucuk cizgi'), gorsel && dugme('Kaldır', () => { gorsel = ''; kapakCiz(); degisti(); }, 'kucuk cizgi'))].filter(Boolean));
 
+  const dosyaL = h('ul', { class: 'dz-dosyalar' });
+  const dosyaCiz = () => { const L = M.dosyalar(); dosyaL.hidden = !L.length; dosyaL.replaceChildren(...L.map((d) => h('li', null, h('button', { type: 'button', title: 'Metindeki yerine git', onclick: () => M.sec(d.yer) }, turu(d.adres), h('span', null, d.ad || 'Dosya'))))); };
+
   const deger = () => ({ baslik: baslik.value.trim(), ozet: ozet.value, govde: M.al(), gorsel, konu, tarih: tarihG.value || v.tarih, kisa: adres.value });
   /** Ekrandaki alanları verilen içerikle doldurur */
-  const doldur = (d) => { baslik.value = d.baslik; ozet.value = d.ozet; M.koy(d.govde); gorsel = d.gorsel; konu = d.konu; tarihG.value = d.tarih; adres.value = d.kisa; konuCiz(); kapakCiz(); boyla(); ozetYaz(); };
+  const doldur = (d) => { baslik.value = d.baslik; ozet.value = d.ozet; M.koy(d.govde); gorsel = d.gorsel; konu = d.konu; tarihG.value = d.tarih; adres.value = d.kisa; konuCiz(); kapakCiz(); dosyaCiz(); boyla(); ozetYaz(); };
 
   /* ---- durum ---- */
   const durum = h('p', { class: 'dz-durum', role: 'status' }), yayinD = dugme('Yayınla', () => yayinla(), 'sari'), bakD = dugme('Önizle', () => onizle(), 'cizgi'), dahaD = h('button', { type: 'button', class: 'simge', 'aria-label': 'Diğer işlemler', title: 'Diğer işlemler', onclick: mesgul(() => dahasi()) }, ikon('diger'));
@@ -93,7 +97,7 @@ export async function duzenle(c, { no, tur }) {
     }, 'kucuk cizgi'))));
   }
 
-  konuCiz(); kapakCiz(); ozetYaz();
+  konuCiz(); kapakCiz(); dosyaCiz(); ozetYaz();
   const govde = [
     h('div', { class: 'dz-ust' }, h('a', { class: 'geri', href: liste }, ikon('sol', 20), h('span', null, haberMi ? 'Haberler' : 'Yazılar')), durum, h('div', { class: 'dz-ust-dugme' }, copte() ? dugme('Çöpten geri al', () => islem('gerial', 'Geri alındı, taslaklarda duruyor', () => c.git(`/yonetim/icerik/${k.no}`, { yerine: true })), 'sari') : null, bakD, yayinD, dahaD)),
     icYer = h('div', { class: 'dz-ic' },
@@ -101,6 +105,7 @@ export async function duzenle(c, { no, tur }) {
       h('aside', { class: 'dz-yan', 'aria-label': 'Yayın bilgileri' },
         !haberMi && h('fieldset', null, h('legend', null, 'Konular'), konular),
         alan('Tarih', tarihG), h('fieldset', null, h('legend', null, 'Kapak resmi'), kapak, kapakNot),
+        h('fieldset', null, h('legend', null, 'Dosyalar'), dosyaL, h('div', { class: 'dugmeler' }, dugme('Dosya ekle', async () => { const L = await belgeSec(); if (L.length) M.dosyaKoy(L); }, 'kucuk cizgi')), h('p', { class: 'ipucu' }, 'PDF, Word, Excel ya da PowerPoint. Metnin sonuna eklenir.', h('span', { class: 'fareli' }, ' Sürükleyerek başka yere taşıyabilirsiniz.'))),
         alan('Özet', ozet, { ipucu: 'Listelerde, aramada ve paylaşınca görünür.' }),
         alan('Adres', adres, { ipucu: `emreipekci.com${haberMi ? '/haber' : ''}/ adresinden sonra gelen kısım. Yayındayken değiştirirseniz eski adres yenisine yönlenir.` }))),
   ];

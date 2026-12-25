@@ -4,11 +4,10 @@ import { METINLER } from '../veri/metinler.mjs';
 import { SEHIR } from '../veri/harita.mjs';
 import { ARACLAR } from '../veri/site.mjs';
 import { sade } from '../js/parca/metin.js';
-import { h, ikon, iste, haber, hataGoster, mesgul, dugme, alan, secim, anahtar, pencere, sor, formPenceresi, zaman, bugun, indir, sifreOzeti } from './arac.js';
+import { h, ikon, iste, haber, hataGoster, mesgul, dugme, alan, secim, anahtar, pencere, sor, formPenceresi, zaman, bugun, indir, sifreOzeti, bas } from './arac.js';
+import { dosyaAlani } from './dosyalar.js';
 import { yeniSifre, telefonKur, yedekKodlar, kopyala } from './giris.js';
 
-/** Sayfa başlığı, altında kısa bilgi, yanında düğmeler */
-export const bas = (ad, metin, ek) => h('header', { class: 'bas' }, h('div', null, h('h1', null, ad), metin && h('p', null, metin)), ek && h('div', { class: 'dugmeler' }, ek));
 const bagDugme = (yol, ad, sinif, simge) => h('a', { class: `dugme ${sinif}`, href: yol }, simge && ikon(simge, 20), ad);
 const bolum = (ad, ...ic) => h('section', { class: 'bolum' }, h('h2', null, ad), ic);
 const bos = (m) => h('p', { class: 'bos' }, m);
@@ -159,15 +158,15 @@ export const ozgecmis = () => belgeSayfasi({
         satirlar({ ad: 'Yolculuk', ekleAd: 'Durak ekle', L: d.durak, degisti, goster: (x) => [x.bas, `${x.yil}, ${x.sehir}`], alanlar: (x) => {
           const s = secim(SEHIRLER, x?.sehir ?? 'Samsun'), y = metinAlani('Yıl', x?.yil, 30, { ipucu: 'Örneğin: 2019–2023 ya da 2025’ten beri' }), b = metinAlani('Başlık', x?.bas, 80), m = metinAlani('Metin', x?.metin, 500, { satir: 4 });
           return { dugum: [alan('Şehir', s, { ipucu: 'Haritada bu şehir işaretlenir.' }), y.a, b.a, m.a], al: () => ({ sehir: s.value, yil: gerek(y.g, 'Yıl'), bas: gerek(b.g, 'Başlık'), metin: m.g.value.trim() }) }; } }),
-        satirlar({ ad: `Makaleler (${d.makale.length})`, ekleAd: 'Makale ekle', L: d.makale, degisti, sirali: false, basa: true, goster: (x) => [x[1], [x[0], x[3], x[4]].filter(Boolean).join(', ')], alanlar: (x) => {
-          const ad = metinAlani('Makalenin adı', x?.[1], 400, { satir: 3 }), yz = metinAlani('Yazarlar', x?.[2] ?? 'İpekçi', 300, { ipucu: 'Soyadlarını virgülle ayırın.' }), de = metinAlani('Dergi, cilt ve sayı', x?.[3], 300), yil = h('input', { type: 'number', min: 1990, max: 2100, value: x?.[0] ?? new Date().getFullYear() }), di = metinAlani('Dizin', x?.[4], 40, { ipucu: 'SSCI, Scopus, TR Dizin gibi. Yoksa boş bırakın.' }), doi = metinAlani('DOI', x?.[5], 200, { ipucu: 'Örneğin: 10.31671/doujournal.1960295' });
-          return { dugum: [ad.a, yz.a, de.a, alan('Yıl', yil), di.a, doi.a], al: () => [+gerek(yil, 'Yıl'), gerek(ad.g, 'Makalenin adı'), gerek(yz.g, 'Yazarlar'), gerek(de.g, 'Dergi'), di.g.value.trim(), doi.g.value.trim()] }; } }),
-        satirlar({ ad: 'Tezler', ekleAd: 'Tez ekle', L: d.tez, degisti, goster: (x) => [x[1], [x[0], x[2]].filter(Boolean).join('. ')], alanlar: (x) => {
-          const t = metinAlani('Türü ve yılı', x?.[0], 60, { ipucu: 'Örneğin: Doktora, 2023' }), ad = metinAlani('Tezin adı', x?.[1], 300, { satir: 3 }), u = metinAlani('Üniversite ve danışman', x?.[2], 200);
-          return { dugum: [t.a, ad.a, u.a], al: () => [gerek(t.g, 'Tür ve yıl'), gerek(ad.g, 'Tezin adı'), u.g.value.trim()] }; } }),
-        satirlar({ ad: 'Seminerler', ekleAd: 'Seminer ekle', L: d.seminer, degisti, goster: (x) => [x[2], `${x[3]}, ${x[0] === x[1] ? x[0] : `${x[0]}, ${x[1]}`}`], alanlar: (x) => {
-          const ad = metinAlani('Seminerin adı', x?.[2], 160), s = secim(SEHIRLER, x?.[0] ?? 'Samsun'), yil = h('input', { type: 'number', min: 1990, max: 2100, value: x?.[3] ?? new Date().getFullYear() }), y = metinAlani('Üzerine yazdığınız yazı', x?.[4], 200, { ipucu: 'Varsa yazının adresini yapıştırın.' });
-          return { dugum: [ad.a, alan('Şehir', s, { ipucu: 'Haritada bu şehir işaretlenir.' }), alan('Yıl', yil), y.a], al: () => [s.value, x?.[0] === s.value ? x[1] : s.value, gerek(ad.g, 'Seminerin adı'), +gerek(yil, 'Yıl'), y.g.value.trim()] }; } }),
+        satirlar({ ad: `Makaleler (${d.makale.length})`, ekleAd: 'Makale ekle', L: d.makale, degisti, sirali: false, basa: true, goster: (x) => [x[1], [x[0], x[3], x[4], x[6] && 'dosyası var'].filter(Boolean).join(', ')], alanlar: (x) => {
+          const ad = metinAlani('Makalenin adı', x?.[1], 400, { satir: 3 }), yz = metinAlani('Yazarlar', x?.[2] ?? 'İpekçi', 300, { ipucu: 'Soyadlarını virgülle ayırın.' }), de = metinAlani('Dergi, cilt ve sayı', x?.[3], 300), yil = h('input', { type: 'number', min: 1990, max: 2100, value: x?.[0] ?? new Date().getFullYear() }), di = metinAlani('Dizin', x?.[4], 40, { ipucu: 'SSCI, Scopus, TR Dizin gibi. Yoksa boş bırakın.' }), doi = metinAlani('DOI', x?.[5], 200, { ipucu: 'Örneğin: 10.31671/doujournal.1960295' }), dos = dosyaAlani('Makalenin dosyası', x?.[6], 'Sitede makalenin yanında açılır. Bazı dergiler basılı hâlinin başka sitede paylaşılmasına izin vermez, önce derginin koşullarına bakın.');
+          return { dugum: [ad.a, yz.a, de.a, h('div', { class: 'yil-yan' }, alan('Yıl', yil), di.a), doi.a, dos.a], al: () => [+gerek(yil, 'Yıl'), gerek(ad.g, 'Makalenin adı'), gerek(yz.g, 'Yazarlar'), gerek(de.g, 'Dergi'), di.g.value.trim(), doi.g.value.trim(), dos.al()] }; } }),
+        satirlar({ ad: 'Tezler', ekleAd: 'Tez ekle', L: d.tez, degisti, goster: (x) => [x[1], [x[0], x[2], x[3] && 'Dosyası var'].filter(Boolean).join('. ')], alanlar: (x) => {
+          const t = metinAlani('Türü ve yılı', x?.[0], 60, { ipucu: 'Örneğin: Doktora, 2023' }), ad = metinAlani('Tezin adı', x?.[1], 300, { satir: 3 }), u = metinAlani('Üniversite ve danışman', x?.[2], 200), dos = dosyaAlani('Tezin dosyası', x?.[3]);
+          return { dugum: [t.a, ad.a, u.a, dos.a], al: () => [gerek(t.g, 'Tür ve yıl'), gerek(ad.g, 'Tezin adı'), u.g.value.trim(), dos.al()] }; } }),
+        satirlar({ ad: 'Seminerler', ekleAd: 'Seminer ekle', L: d.seminer, degisti, goster: (x) => [x[2], `${x[3]}, ${x[0] === x[1] ? x[0] : `${x[0]}, ${x[1]}`}${x[5] ? ', dosyası var' : ''}`], alanlar: (x) => {
+          const ad = metinAlani('Seminerin adı', x?.[2], 160), s = secim(SEHIRLER, x?.[0] ?? 'Samsun'), yil = h('input', { type: 'number', min: 1990, max: 2100, value: x?.[3] ?? new Date().getFullYear() }), y = metinAlani('Üzerine yazdığınız yazı', x?.[4], 200, { ipucu: 'Varsa yazının adresini yapıştırın.' }), dos = dosyaAlani('Sunum ya da program', x?.[5]);
+          return { dugum: [ad.a, h('div', { class: 'yil-yan' }, alan('Yıl', yil), alan('Şehir', s, { ipucu: 'Haritada bu şehir işaretlenir.' })), y.a, dos.a], al: () => [s.value, x?.[0] === s.value ? x[1] : s.value, gerek(ad.g, 'Seminerin adı'), +gerek(yil, 'Yıl'), y.g.value.trim(), dos.al()] }; } }),
       ],
       al: () => ({ unvan: unvan.al(), tanitim: tanitim.al(), arastirma: arastirma.al(), kaynak: kaynak.al(), profil: Object.fromEntries(P.map((p) => [p.k, p.g.value.trim()])), durak: d.durak, seminer: d.seminer, tez: d.tez, makale: d.makale }),
     };
@@ -213,7 +212,7 @@ export const ayarlar = () => belgeSayfasi({
 const OLAY = {
   giris: 'Giriş yapıldı', 'giris-yedek': 'Yedek kodla giriş yapıldı', 'giris-yanlis': 'Yanlış şifre denendi', 'kod-yanlis': 'Şifre doğru, telefon kodu yanlış', 'hesap-acildi': 'Hesap açıldı', 'hesap-sifirlandi': 'Şifre ve telefon baştan kuruldu', 'oturum-kapatildi': 'Başka oturumlar kapatıldı',
   'sifre-degisti': 'Şifre değişti', 'telefon-degisti': 'Doğrulama telefonu değişti', 'yedek-kod-yenilendi': 'Yedek kodlar yenilendi', 'sifirlama-baglantisi': 'Sıfırlama bağlantısı oluşturuldu', davet: 'Davet oluşturuldu', 'yetki-degisti': 'Yetki değişti', 'hesap-acildi-yeniden': 'Hesap yeniden açıldı', 'hesap-kapatildi': 'Hesap kapatıldı',
-  yayinlandi: 'Yayınlandı', guncellendi: 'Yayındaki içerik güncellendi', 'yayindan-kalkti': 'Yayından kaldırıldı', 'cope-atildi': 'Çöpe atıldı', 'copten-alindi': 'Çöpten geri alındı', silindi: 'Kalıcı olarak silindi', 'bolum-kaydedildi': 'Bölüm kaydedildi', 'yedek-alindi': 'Yedek indirildi', 'eski-site-tasindi': 'Eski site taşındı',
+  yayinlandi: 'Yayınlandı', guncellendi: 'Yayındaki içerik güncellendi', 'yayindan-kalkti': 'Yayından kaldırıldı', 'cope-atildi': 'Çöpe atıldı', 'copten-alindi': 'Çöpten geri alındı', silindi: 'Kalıcı olarak silindi', 'bolum-kaydedildi': 'Bölüm kaydedildi', 'yedek-alindi': 'Yedek indirildi', 'eski-site-tasindi': 'Eski site taşındı', 'dosya-eklendi': 'Dosya eklendi', 'dosya-silindi': 'Dosya silindi',
 };
 const SUPHELI = new Set(['giris-yanlis', 'kod-yanlis']);
 export async function guvenlik(c) {
@@ -256,7 +255,7 @@ const gunSaat = (ms) => new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month
 /* ---------- yedek ---------- */
 export const yedek = () => ({ baslik: 'Yedek', govde: [
   bas('Yedek', 'Sitedeki bütün içerik tek dosyada.'),
-  h('section', { class: 'bolum' }, h('p', null, 'Dosyada yazılar, haberler, sözlük, özgeçmiş, sayfa metinleri, mesajlar ve yorumlar bulunur. Şifreler ve oturumlar yedeğe girmez. Resimlerin kendisi değil, adresleri yazılıdır.'), h('p', null, 'Dosyada mesaj yazanların e-posta adresleri de olduğu için onu kimseyle paylaşmayın.'),
+  h('section', { class: 'bolum' }, h('p', null, 'Dosyada yazılar, haberler, sözlük, özgeçmiş, sayfa metinleri, mesajlar ve yorumlar bulunur. Şifreler ve oturumlar yedeğe girmez. Resim ve dosyaların kendisi değil, adresleri yazılıdır.'), h('p', null, 'Dosyada mesaj yazanların e-posta adresleri de olduğu için onu kimseyle paylaşmayın.'),
     h('div', { class: 'dugmeler' }, dugme('Yedeği indir', async () => { const r = await iste('POST yedek', undefined, { ham: true }); indir(await r.blob(), `emreipekci-yedek-${bugun()}.json`); haber('Yedek indirildi'); }, 'petrol'))),
   h('section', { class: 'bolum' }, h('h2', null, 'Kendiliğinden alınan yedek'), h('p', null, 'Veri tabanı Cloudflare’de de saklanır ve son yedi gün içindeki herhangi bir ana geri döndürülebilir. Yayınladığınız her yazının ve kaydettiğiniz her bölümün son 25 sürümü de panelde durur.')),
 ] });

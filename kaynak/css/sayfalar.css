@@ -106,3 +106,10 @@
 .ss-yan h2 { font-size: calc(1.6rem * var(--bb, 1)); }
 .ss-yan > p { margin-top: 1.4rem; }
 @media (max-width: 52rem) { .ss { grid-template-columns: 1fr; } .ss-iki, .ss-kulup { grid-template-columns: 1fr; } .ss-tur .sec { flex: 1 1 100%; } }
+
+/* makale, tez ve seminer satırının altındaki dosya */
+main a.ek-bag { display: inline-flex !important; align-items: center; gap: .6rem; width: fit-content; height: auto; min-height: 2rem; margin-top: .4rem; padding: 0; border: 0; font-size: 1rem; font-weight: 600; text-decoration: none; }
+main a.ek-bag::before { display: none; }
+main .ek-bag .ek-tur { min-width: 0; min-height: 1.65rem; align-self: center; padding-inline: .75em; border-radius: 2px; color: #fff; font-size: .8rem; }
+main .ek-bag .ek-ne { padding: 0; color: var(--lc, inherit); text-decoration: var(--ld, underline); text-decoration-thickness: .09em; text-underline-offset: .22em; } main .ek-bag:hover .ek-ne { text-decoration-line: underline; }
+.hak-sem li.ekli > :first-child { height: auto; padding-bottom: 0; } .hak-sem li.ekli { padding-bottom: .9rem; }

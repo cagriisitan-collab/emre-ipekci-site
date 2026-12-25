@@ -2,6 +2,7 @@
 // Böylece bir hesaba girilse bile sayfaya çalışan kod konamaz: tanınmayan her düğüm, öznitelik ve adres atılır.
 import { kacir, sade } from './js/parca/metin.js';
 import { YAZILAR, aile } from './veri/yazitipleri.mjs';
+import { belgeTemiz, belgeKarti } from './dosya.mjs';
 
 const EN_COK_DUGUM = 20000, EN_DERIN = 14;
 export const EN_COK_GOVDE = 600_000; // karakter
@@ -32,6 +33,7 @@ const DUGUM = {
   horizontal_rule: [null], hard_break: [null],
   image: [null, (a) => { const src = gorselTemiz(a.src); return src && { src, alt: metin(a.alt, 300), yazi: metin(a.yazi, 400), en: tam(a.en, 1, 8000, null), boy: tam(a.boy, 1, 8000, null) }; }],
   video: [null, (a) => { const kod = videoTemiz(a.kod); return kod && { kod, ad: metin(a.ad, 200) }; }],
+  dosya: [null, (a) => { const adres = belgeTemiz(a.adres); return adres && { adres, ad: metin(a.ad, 160).trim(), boyut: tam(a.boyut, 1, 3e7, null) }; }],
   table: [false], table_row: [false],
   table_cell: [false, (a) => ({ colspan: tam(a.colspan, 1, 40, 1), rowspan: tam(a.rowspan, 1, 200, 1) })],
 };
@@ -107,6 +109,7 @@ export function govdeHtml(d, renk = (r) => [r, r]) {
       case 'hard_break': return '<br>';
       case 'image': return `<figure><img${oz({ src: x.attrs.src, width: x.attrs.en, height: x.attrs.boy })} alt="${kacir(x.attrs.alt)}" loading="lazy" decoding="async">${x.attrs.yazi ? `<figcaption>${kacir(x.attrs.yazi)}</figcaption>` : ''}</figure>`;
       case 'video': return `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${x.attrs.kod}" title="${kacir(x.attrs.ad || 'Video')}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+      case 'dosya': return belgeKarti(x.attrs);
       case 'table': return `<div class="tablo-kap" tabindex="0" role="region" aria-label="Tablo"><table>${ic(x)}</table></div>`;
       case 'table_row': return `<tr>${ic(x)}</tr>`;
       case 'table_cell': return hucre(x, 'td');

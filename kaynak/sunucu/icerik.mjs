@@ -2,6 +2,7 @@
 import { KONULAR } from '../veri/konu.mjs';
 import { sade } from '../js/parca/metin.js';
 import { govdeTemiz, gorselTemiz, ilkGorsel, ozetCikar, duz, EN_COK_GOVDE } from '../govde.mjs';
+import { BELGE_TUR, EN_COK_BELGE, ALAN_SINIRI, uzanti, dosyaAdi } from '../dosya.mjs';
 import { Hata } from './hata.mjs';
 import { surumArtir, kayitYaz } from './db.mjs';
 import { rastgele } from './guvenlik.mjs';
@@ -140,33 +141,66 @@ export const ICERIK = {
     return { liste: L.slice(0, 48).map((m) => ({ ...m, adres: `/medya/${m.anahtar}.${m.uzanti}` })), devam: L.length > 48 };
   },
   async 'POST medya'(c) { return medyaYaz(c); },
+  /** Yüklenen belgeler, nerede kullanıldıkları ve depoda kalan yer */
+  async 'GET dosya'({ db }) {
+    const [L, A, I, B] = await db.batch([
+      db.prepare("SELECT anahtar, uzanti, ad, boyut, zaman, kim FROM medya WHERE uzanti NOT IN ('webp', 'jpg', 'png') ORDER BY zaman DESC, anahtar LIMIT 1000"),
+      db.prepare('SELECT COALESCE(SUM(boyut), 0) AS dolu FROM medya'),
+      db.prepare("SELECT no, tur, baslik, durum, govde, bekleyen FROM icerik WHERE instr(govde, '/dosya/') OR instr(bekleyen, '/dosya/')"),
+      db.prepare("SELECT ad, deger FROM belge WHERE instr(deger, '/dosya/')"),
+    ]), yer = {}, topla = (metin, ad, yol) => { for (const [, k] of metin.matchAll(/\/dosya\/([a-z0-9]{16,64})\//g)) { const D = (yer[k] ??= []); if (!D.some((x) => x.yol === yol)) D.push({ ad, yol }); } };
+    for (const r of I.results) topla(`${r.govde} ${r.bekleyen ?? ''}`, `${r.baslik || 'Başlıksız'}${r.durum === 'cop' ? ' (çöpte)' : r.durum === 'taslak' ? ' (taslak)' : ''}`, `/yonetim/icerik/${r.no}`);
+    for (const r of B.results) topla(r.deger, BELGE[r.ad]?.ad ?? r.ad, `/yonetim/${r.ad}`);
+    return { liste: L.results.map((m) => ({ ...m, adres: medyaAdres(m.anahtar, m.uzanti, m.ad), yer: yer[m.anahtar] ?? [] })), alan: { dolu: A.results[0].dolu, sinir: ALAN_SINIRI } };
+  },
+  async 'DELETE dosya'({ db, env, url, oturum, istek }) {
+    const a = String(url.searchParams.get('anahtar')), m = await db.prepare('SELECT ad, uzanti, kim FROM medya WHERE anahtar = ?').bind(a).first(), h = oturum.hesap;
+    if (!m || RESIM.has(m.uzanti)) throw new Hata(404, 'Bu dosya artık yok.');
+    if (h.rol !== 'sahip' && m.kim !== h.no) throw new Hata(403, 'Yalnız kendi yüklediğiniz dosyaları silebilirsiniz.');
+    await db.batch([db.prepare('DELETE FROM medya WHERE anahtar = ?').bind(a), kayitYaz(db, 'dosya-silindi', { hesap: h.no, ayrinti: m.ad, iz: iz(istek) })]); // önce kaydı: indirme o anda her yerde kapanır
+    await env.MEDYA.delete(a); return {};
+  },
 };
 
 /* Dosyanın türüne adına değil ilk baytlarına bakarak karar verilir */
-const TUR = {
+const RESIM_TUR = {
   webp: ['image/webp', (b) => ascii(b, 0, 4) === 'RIFF' && ascii(b, 8, 12) === 'WEBP'], jpg: ['image/jpeg', (b) => b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff], png: ['image/png', (b) => ascii(b, 1, 4) === 'PNG' && b[0] === 0x89],
-  pdf: ['application/pdf', (b) => ascii(b, 0, 5) === '%PDF-'], docx: ['application/vnd.openxmlformats-officedocument.wordprocessingml.document', zip], xlsx: ['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', zip], pptx: ['application/vnd.openxmlformats-officedocument.presentationml.presentation', zip],
-  doc: ['application/msword', ole], xls: ['application/vnd.ms-excel', ole], ppt: ['application/vnd.ms-powerpoint', ole],
 };
 function ascii(b, i, j) { return String.fromCharCode(...b.slice(i, j)); }
 function zip(b) { return b[0] === 0x50 && b[1] === 0x4b && b[2] === 3 && b[3] === 4; }
 function ole(b) { return b[0] === 0xd0 && b[1] === 0xcf && b[2] === 0x11 && b[3] === 0xe0; }
-export const RESIM = new Set(['webp', 'jpg', 'png']);
-export const mime = (u) => TUR[u]?.[0];
+const pdf = (b) => ascii(b, 0, b.length).includes('%PDF-'); // bazı programlar başına birkaç bayt ekler
+export const RESIM = new Set(Object.keys(RESIM_TUR));
+export const mime = (u) => (RESIM.has(u) ? RESIM_TUR[u][0] : Object.hasOwn(BELGE_TUR, u) ? BELGE_TUR[u][1] : null);
+const imza = (u) => (RESIM.has(u) ? RESIM_TUR[u][1] : u === 'pdf' ? pdf : u.length === 4 || u.startsWith('od') ? zip : ole);
 const anahtarUret = () => [...rastgele(24)].map((x) => 'abcdefghijklmnopqrstuvwxyz012345'[x & 31]).join('');
 
 async function medyaYaz({ db, env, istek, oturum }) {
   if (!env.MEDYA) throw new Hata(503, 'Dosya deposu bağlı değil.');
-  const ad = satirMetin(decodeURIComponent(istek.headers.get('x-ad') || 'dosya'), 120), uz = (ad.match(/\.([a-z]{3,4})$/i)?.[1] || '').toLowerCase().replace('jpeg', 'jpg'), T = Object.hasOwn(TUR, uz) && TUR[uz];
-  if (!T) throw new Hata(415, 'Bu tür dosya eklenemez. Resim, PDF, Word, Excel ya da PowerPoint seçin.');
-  const sinir = RESIM.has(uz) ? 8e6 : 20e6, b = new Uint8Array(await sinirliOku(istek, sinir, `Dosya en çok ${sinir / 1e6} MB olabilir.`));
-  if (!T[1](b)) throw new Hata(415, 'Dosyanın içeriği adındaki türe uymuyor.');
-  const kaynak = satirMetin(decodeURIComponent(istek.headers.get('x-kaynak') || ''), 500) || null, sayi = (h) => { const n = +istek.headers.get(h); return Number.isInteger(n) && n > 0 && n < 20000 ? n : null; };
+  const basi = (h) => { try { return decodeURIComponent(istek.headers.get(h) || ''); } catch { throw new Hata(400, 'İstek okunamadı.'); } };
+  const ad = dosyaAdi(basi('x-ad')), uz = uzanti(ad).replace('jpeg', 'jpg'), resim = RESIM.has(uz), sinir = resim ? 8e6 : EN_COK_BELGE, buyuk = `Dosya en çok ${sinir / 1e6} MB olabilir.`, uymuyor = 'Dosyanın içeriği adındaki türe uymuyor.';
+  if (!mime(uz)) throw new Hata(415, 'Bu tür dosya eklenemez. Resim, PDF, Word, Excel ya da PowerPoint seçin.');
+  const kaynak = satirMetin(basi('x-kaynak'), 500) || null, sayi = (h) => { const n = +istek.headers.get(h); return Number.isInteger(n) && n > 0 && n < 20000 ? n : null; };
   if (kaynak) { const v = await db.prepare('SELECT anahtar, uzanti, en, boy FROM medya WHERE kaynak = ?').bind(kaynak).first(); if (v) return { ...v, adres: medyaAdres(v.anahtar, v.uzanti, ad) }; }
+  let boyut = Math.trunc(+istek.headers.get('content-length')) || 0; if (boyut > sinir) throw new Hata(413, buyuk);
+  if ((await db.prepare('SELECT COALESCE(SUM(boyut), 0) AS t FROM medya').first('t')) + boyut > ALAN_SINIRI) throw new Hata(507, 'Dosya alanı doldu. Yönetimdeki Dosyalar bölümünden kullanmadıklarınızı silin.');
   const anahtar = anahtarUret(), en = sayi('x-en'), boy = sayi('x-boy');
-  await env.MEDYA.put(anahtar, b, { metadata: { u: uz } });
-  await db.prepare('INSERT OR IGNORE INTO medya (anahtar, uzanti, ad, en, boy, boyut, kaynak, zaman, kim) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').bind(anahtar, uz, ad, en, boy, b.length, kaynak, Date.now(), oturum.hesap.no).run();
-  return { anahtar, uzanti: uz, en, boy, adres: medyaAdres(anahtar, uz, ad) };
+  if (resim) {
+    const b = new Uint8Array(await sinirliOku(istek, sinir, buyuk)); if (!imza(uz)(b.subarray(0, 32))) throw new Hata(415, uymuyor);
+    boyut = b.length; await env.MEDYA.put(anahtar, b, { metadata: { u: uz } });
+  } else {
+    // belge büyük olabilir: ilk baytları türü doğrular, gerisi belleğe alınmadan depoya akar
+    if (!boyut || !istek.body) throw new Hata(411, 'Dosya boş ya da boyutu okunamadı.');
+    const o = istek.body.getReader({ mode: 'byob' }), { value: bas } = await o.readAtLeast(Math.min(1024, boyut), new Uint8Array(1024)); o.releaseLock();
+    if (!bas?.length || !imza(uz)(bas)) throw new Hata(415, uymuyor);
+    const { readable, writable } = new FixedLengthStream(boyut), aktar = async () => { const y = writable.getWriter(); await y.write(bas); y.releaseLock(); await istek.body.pipeTo(writable); };
+    await Promise.all([env.MEDYA.put(anahtar, readable, { metadata: { u: uz } }), aktar()]);
+  }
+  await db.batch([
+    db.prepare('INSERT OR IGNORE INTO medya (anahtar, uzanti, ad, en, boy, boyut, kaynak, zaman, kim) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').bind(anahtar, uz, ad, en, boy, boyut, kaynak, Date.now(), oturum.hesap.no),
+    ...(resim || kaynak ? [] : [kayitYaz(db, 'dosya-eklendi', { hesap: oturum.hesap.no, ayrinti: ad, iz: iz(istek) })]),
+  ]);
+  return { anahtar, uzanti: uz, en, boy, ad, boyut, adres: medyaAdres(anahtar, uz, ad) };
 }
 const medyaAdres = (a, u, ad) => (RESIM.has(u) ? `/medya/${a}.${u}` : `/dosya/${a}/${kisalt(ad.replace(/\.[^.]+$/, '')) || 'dosya'}.${u}`);
 

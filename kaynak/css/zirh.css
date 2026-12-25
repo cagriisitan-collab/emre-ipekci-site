@@ -64,3 +64,7 @@
 .sam .yazi-komsu a { border-top-color: transparent; position: relative; }
 .sam .yazi-komsu a::before { content: ""; position: absolute; inset: -.55rem 0 auto; height: .55rem; background: #000; filter: var(--c); }
 .sam .icerik hr { background: #000; filter: url(#r-kirmizi); }
+
+/* dosya türleri; sarı yüzeyde satırın bütünü mürekkep rengine döndüğü için yalnız çerçeve */
+.sam .ek-tur { background: #000; color: #fff !important; filter: url(#z-PDF); } .sam .ek-tur[data-t=WORD] { filter: url(#z-WORD); } .sam .ek-tur[data-t=EXCEL] { filter: url(#z-EXCEL); } .sam .ek-tur[data-t=SUNUM] { filter: url(#z-SUNUM); }
+.sam .hak-sem .ek-tur { background: none; box-shadow: inset 0 0 0 2px #fff; filter: none; }

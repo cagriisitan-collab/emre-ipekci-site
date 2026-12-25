@@ -52,6 +52,23 @@ export async function iste(yol, govde, { ham = false, baslik = {}, sessiz = fals
   throw Object.assign(new Error(y.hata || `Beklenmeyen bir sorun oldu (${r.status}).`), { durum: r.status, ek: y });
 }
 
+/**
+ * Dosya yükler. fetch ilerlemeyi bildirmediği için XMLHttpRequest ile.
+ * @param {(oran: number) => void} ilerle @param {AbortSignal} [dur]
+ */
+export const yukle = (dosya, ilerle, dur, sessiz = false) => new Promise((ok, olmadi) => {
+  const x = new XMLHttpRequest(), hata = (m, ek) => olmadi(Object.assign(new Error(m), ek)); x.open('POST', '/yonetim/api/medya'); x.setRequestHeader('x-yonetim', '1'); x.setRequestHeader('x-ad', encodeURIComponent(dosya.name));
+  x.upload.onprogress = (e) => { if (e.lengthComputable) ilerle?.(e.loaded / e.total); };
+  x.onerror = () => hata('Dosya yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.', { ag: true }); x.onabort = () => hata('', { vazgecildi: true });
+  x.onload = () => {
+    let y = {}; try { y = JSON.parse(x.responseText); } catch { /* aşağıda genel hata */ }
+    if (x.status < 300 && y.adres) return ok(y);
+    if (!sessiz && y.giris && x.status === 401) return sorulsun('giris').then(() => yukle(dosya, ilerle, dur, true)).then(ok, olmadi);
+    hata(y.hata || `Dosya yüklenemedi (${x.status}).`, { durum: x.status, ek: y });
+  };
+  if (dur?.aborted) return hata('', { vazgecildi: true }); dur?.addEventListener('abort', () => x.abort(), { once: true }); x.send(dosya);
+});
+
 /** Şifreyi tarayıcıda özetler; sunucuya yalnız sonuç gider */
 export async function sifreOzeti(sifre, tuz, yineleme) {
   const te = new TextEncoder(), coz = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
@@ -61,6 +78,10 @@ export async function sifreOzeti(sifre, tuz, yineleme) {
 }
 
 /* ---------- küçük parçalar ---------- */
+/** Sayfa başlığı, altında kısa bilgi, yanında düğmeler */
+export const bas = (ad, metin, ek) => h('header', { class: 'bas' }, h('div', null, h('h1', null, ad), metin && h('p', null, metin)), ek && h('div', { class: 'dugmeler' }, ek));
+/** Cihazdan dosya seçme penceresi */
+export const dosyaSec = (kabul, coklu = false) => new Promise((ok) => { const g = h('input', { type: 'file', accept: kabul, multiple: coklu, hidden: true, onchange: () => { ok([...g.files]); g.remove(); }, oncancel: () => { ok([]); g.remove(); } }); document.body.append(g); g.click(); });
 let kutu;
 /** Ekranın altında beliren kısa bildirim. tur: 'iyi' | 'kotu' */
 export function haber(m, tur = 'iyi') {

@@ -12,6 +12,7 @@ import { vt } from './db.mjs';
 import { BELGE } from './belgeler.mjs';
 import { SAYFA, ESKI_SAYFA } from './adresler.mjs';
 import { govdeOku, mime, RESIM } from './icerik.mjs';
+import { BELGE_TUR } from '../dosya.mjs';
 import { cerez } from './oturum.mjs';
 import { YAPI, DOSYA, BETIK } from './surum.gen.mjs';
 
@@ -79,7 +80,7 @@ export async function site(istek, env, ctx, url) {
   if (istek.method !== 'GET' && istek.method !== 'HEAD') return new Response('Desteklenmiyor', { status: 405, headers: { allow: 'GET, HEAD' } });
   if (url.hostname === 'emreipekci.com' || (url.hostname === RESMI && url.protocol === 'http:' && !env.ESKI_SITE)) { url.hostname = RESMI; url.protocol = 'https:'; return yonlen(url.href); }
   let yol; try { yol = decodeURIComponent(url.pathname); } catch { return new Response('Adres okunamadı', { status: 400 }); }
-  const m = yol.match(/^\/(medya|dosya)\/([a-z0-9]{16,64})(?:\/([a-z0-9-]{1,100}))?\.([a-z]{3,4})$/); if (m) return dosya(env, ctx, istek, m);
+  const m = yol.match(/^\/(medya|dosya)\/([a-z0-9]{16,64})(?:\/([a-z0-9-]{1,100}))?\.([a-z]{3,4})$/), y0 = m && (await (m[1] === 'medya' ? resim : belge)(env, ctx, istek, m)); if (y0) return y0;
   if (/^\/(wp-admin|wp-login|wp-includes|xmlrpc|\.|cgi-bin|vendor|phpmyadmin)/i.test(yol) || /\.(php|asp|aspx|jsp|env|sql|bak)$/i.test(yol)) return new Response('Yok', { status: 404, headers: { 'cache-control': 'public, max-age=86400' } });
   if (yol.startsWith('/varlik/')) return new Response('Yok', { status: 404 });
   if (yol === '/favicon.ico') return yonlen('/varlik/gorsel/simge-180.png');
@@ -138,13 +139,27 @@ async function yeniAdres(env, v, yol, url) {
   return null;
 }
 
-/** Yüklenmiş resim ve belgeler */
-async function dosya(env, ctx, istek, [, tur, anahtar, ad, uz]) {
-  if (!mime(uz) || (tur === 'medya') !== RESIM.has(uz) || (tur === 'dosya' && !ad)) return new Response('Yok', { status: 404 });
-  const depo = globalThis.caches?.default, a = new Request(new URL(`/${tur}/${anahtar}.${uz}`, istek.url)), v = await depo?.match(a).catch(() => null); if (v) return istek.method === 'HEAD' ? new Response(null, v) : v;
+/** Yüklenmiş resimler: adresi hiç değişmediği için kalıcı önbellekte durur */
+async function resim(env, ctx, istek, [, , anahtar, ad, uz]) {
+  if (!RESIM.has(uz) || ad) return new Response('Yok', { status: 404 });
+  const depo = globalThis.caches?.default, a = new Request(new URL(`/medya/${anahtar}.${uz}`, istek.url)), v = await depo?.match(a).catch(() => null); if (v) return istek.method === 'HEAD' ? new Response(null, v) : v;
   const d = await env.MEDYA?.getWithMetadata(anahtar, { type: 'arrayBuffer', cacheTtl: 86400 }); if (!d?.value || d.metadata?.u !== uz) return new Response('Yok', { status: 404 });
-  const r = new Response(d.value, { headers: { 'content-type': mime(uz), 'content-length': String(d.value.byteLength), 'cache-control': 'public, max-age=31536000, immutable', 'x-content-type-options': 'nosniff', 'content-security-policy': "default-src 'none'; sandbox", 'content-disposition': `${RESIM.has(uz) || uz === 'pdf' ? 'inline' : 'attachment'}${ad ? `; filename="${ad}.${uz}"` : ''}` } });
+  const r = new Response(d.value, { headers: { 'content-type': mime(uz), 'content-length': String(d.value.byteLength), 'cache-control': 'public, max-age=31536000, immutable', 'x-content-type-options': 'nosniff', 'content-security-policy': "default-src 'none'; sandbox", 'content-disposition': 'inline' } });
   if (depo) ctx.waitUntil(depo.put(a, r.clone()).catch(() => {})); return r;
+}
+/** Yüklenmiş belgeler. Silinen dosya her yerde hemen kapansın diye önce veri tabanına bakılır; yoksa sitenin "bulunamadı" sayfası çıkar */
+async function belge(env, ctx, istek, [, , anahtar, ad, uz]) {
+  if (!ad || !Object.hasOwn(BELGE_TUR, uz) || !env.MEDYA) return null;
+  const m = await (await vt(env)).prepare('SELECT ad, uzanti, boyut FROM medya WHERE anahtar = ?').bind(anahtar).first(); if (m?.uzanti !== uz) return null;
+  const pdf = uz === 'pdf', iz = `"${anahtar}"`, b = {
+    'content-type': mime(uz), etag: iz, 'cache-control': 'private, no-cache', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY',
+    'content-security-policy': pdf ? "frame-ancestors 'none'; base-uri 'none'; form-action 'none'" : "default-src 'none'; sandbox", // PDF'i tarayıcının kendi görüntüleyicisi açar
+    'content-disposition': `${pdf ? 'inline' : 'attachment'}; filename="${ad}.${uz}"; filename*=UTF-8''${encodeURIComponent(m.ad).replace(/['()*]/g, (c) => `%${c.charCodeAt(0).toString(16)}`)}`,
+  };
+  if (istek.headers.get('if-none-match') === iz) return new Response(null, { status: 304, headers: b });
+  b['content-length'] = String(m.boyut); if (istek.method === 'HEAD') return new Response(null, { headers: b });
+  const d = await env.MEDYA.get(anahtar, { type: 'stream', cacheTtl: 3600 }); if (!d) return null;
+  const f = new FixedLengthStream(m.boyut); ctx.waitUntil(d.pipeTo(f.writable).catch(() => {})); return new Response(f.readable, { headers: b });
 }
 
 const siteHaritasi = (v, kok) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...Object.keys(SAYFA).filter((a) => a !== '/haberler/' || v.haberler.length).map((a) => [a]), ...v.haberler.map((h) => [`/haber/${h.kisa}/`, h.tarih]), ...v.yazilar.filter((y) => y[4]).map((y) => [`/${y[1]}/`, y[3]])].map(([a, t]) => `<url><loc>${kok}${a}</loc>${t ? `<lastmod>${t}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;

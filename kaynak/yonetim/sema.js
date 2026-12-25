@@ -3,12 +3,15 @@ import { Schema, DOMParser, Slice, Fragment } from 'prosemirror-model';
 import { tableNodes } from 'prosemirror-tables';
 import { govdeHtml, bagTemiz, gorselTemiz, videoTemiz, renkMi, BOYLAR, VURGULAR, HIZALAR } from '../govde.mjs';
 import { okunur } from '../gorunum.mjs';
+import { belgeTuru, belgeTemiz, boyutYaz } from '../dosya.mjs';
 import { YAZILAR, aile } from '../veri/yazitipleri.mjs';
 import { h } from './arac.js';
 
 const T = tableNodes({ tableGroup: 'block', cellContent: 'block+', cellAttributes: {} });
 const sayi = (d, a) => { const n = parseInt(d.getAttribute(a), 10); return n > 0 && n < 8000 ? n : null; };
-const resimOku = (i, yazi = '') => { const src = gorselTemiz(i?.getAttribute('src')); return src && { src, alt: i.getAttribute('alt') || '', yazi, en: sayi(i, 'width'), boy: sayi(i, 'height') }; };
+/** Bu siteden kopyalanan bir adresin yolu: tarayıcı panoya adresi bütünüyle koyar */
+const yolu = (u) => { try { const x = new URL(u, location.origin); return x.origin === location.origin ? x.pathname : ''; } catch { return ''; } };
+const resimOku = (i, yazi = '') => { const src = gorselTemiz(yolu(i?.getAttribute('src'))); return src && { src, alt: i.getAttribute('alt') || '', yazi, en: sayi(i, 'width'), boy: sayi(i, 'height') }; };
 /** Yapıştırılan ya da yazılan adresteki video kodu */
 export const videoKodu = (u) => { const m = String(u || '').match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^#\s]*&)?v=|embed\/|shorts\/|live\/))([A-Za-z0-9_-]{11})/); return m && videoTemiz(m[1]); };
 
@@ -34,6 +37,9 @@ export const sema = new Schema({
       parseDOM: [{ tag: 'figure', getAttrs: (d) => resimOku(d.querySelector('img'), d.querySelector('figcaption')?.textContent.trim()) || false }, { tag: 'img[src]', getAttrs: (d) => resimOku(d) || false }],
       toDOM: ({ attrs: a }) => ['figure', ['img', { src: a.src, alt: a.alt, ...(a.en ? { width: a.en, height: a.boy } : {}) }], ...(a.yazi ? [['figcaption', a.yazi]] : [])] },
     video: { attrs: { kod: {}, ad: { default: '' } }, group: 'block', draggable: true, parseDOM: [{ tag: 'iframe[src]', getAttrs: (d) => { const kod = videoKodu(d.getAttribute('src')); return kod ? { kod, ad: d.title || '' } : false; } }], toDOM: ({ attrs: a }) => ['div', { class: 'video' }, ['iframe', { src: `https://www.youtube-nocookie.com/embed/${a.kod}`, title: a.ad || 'Video', allowfullscreen: '' }]] },
+    dosya: { attrs: { adres: {}, ad: { default: '' }, boyut: { default: null } }, group: 'block', draggable: true,
+      parseDOM: [{ tag: 'p.ek', priority: 60, getAttrs: (d) => { const adres = belgeTemiz(yolu(d.querySelector('a')?.getAttribute('href'))); return adres ? { adres, ad: d.querySelector('b')?.textContent.trim() || '', boyut: parseInt(d.dataset.boyut, 10) || null } : false; } }],
+      toDOM: ({ attrs: a }) => { const t = belgeTuru(a.adres); return h('p', { class: 'ek', 'data-boyut': a.boyut }, h('a', { href: new URL(a.adres, location.origin).href }, h('span', { class: 'ek-tur', 'data-t': t }, t), h('b', null, a.ad || 'Dosya'), a.boyut && h('span', { class: 'ek-boy' }, boyutYaz(a.boyut)))); } },
     table: { ...T.table, toDOM: () => ['div', { class: 'tablo-kap' }, ['table', ['tbody', 0]]] }, table_row: T.table_row, table_cell: T.table_cell, table_header: T.table_header,
     text: { group: 'inline' },
     hard_break: { inline: true, group: 'inline', selectable: false, parseDOM: [{ tag: 'br' }], toDOM: () => ['br'] },
@@ -95,7 +101,7 @@ export function yapisanHtml(html, resimVar) {
     if (e.closest('h1, h2, h3, h4, h5, h6, th')) continue;
     for (const [desen, ad, ust] of [[/font-weight:\s*(bold|[6-9]\d\d)/i, 'strong', 'b, strong'], [/font-style:\s*italic/i, 'em', 'i, em']]) if (desen.test(s) && !e.closest(ust) && e.childNodes.length) sar(e, b.createElement(ad));
   }
-  const R = [...b.querySelectorAll('img')].filter((i) => !gorselTemiz(i.getAttribute('src')) && (+i.getAttribute('width') || 99) > 3); if (R.length) resimVar(R.length);
+  const R = [...b.querySelectorAll('img')].filter((i) => !gorselTemiz(yolu(i.getAttribute('src'))) && (+i.getAttribute('width') || 99) > 3); if (R.length) resimVar(R.length);
   return b.body.innerHTML;
 }
 /** Tablo hücresinin ya da paragrafın içine yapışan boş paragrafları atar */
