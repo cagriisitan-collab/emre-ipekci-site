@@ -117,7 +117,7 @@ export async function site(istek, env, ctx, url) {
     }
   }
   const y = await yeniAdres(env, v, yol, url); if (y && new URL(y, url.origin).href !== `${url.origin}${url.pathname}`) return yonlen(y);
-  return html(kabuk(bulunamadi(v), { ...v, canli: { ...v.canli, resmi: false } }, { surum }), 404, { 'cache-control': 'no-store', ...robot });
+  return html(kabuk({ ...bulunamadi(v), gizli: true }, v, { surum }), 404, { 'cache-control': 'no-store', ...robot });
 }
 
 /** Eski WordPress adresleri, eksik eğik çizgiler, değişmiş kısa adresler */
