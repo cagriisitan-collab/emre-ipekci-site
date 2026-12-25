@@ -4,7 +4,7 @@ const kalem = (i, v = ['', '', '', '']) => `<div class="kalem" data-kalem><span 
 export default (v) => ({
   dosya: 'ucrete-esas-agirlik.html', ust: 'araclar.html', baslik: 'Ücrete esas ağırlık (chargeable weight)', js: ['ucrete-esas-agirlik'],
   aciklama: 'Yükünüzün ölçüsünü ve tartısını yazın; deniz, kara ve hava yolunda navlunun hangi ağırlık üzerinden hesaplanacağını görün.',
-  govde: `${kutuBaslik({ ad: 'Ücrete esas ağırlık', renk: '#1f63a8', sira: 3 })}
+  govde: `${kutuBaslik({ ad: 'Ücrete esas ağırlık', kutu: 'ucret', sira: 3 })}
 <section class="orta uc">
 <div class="uc-sol"><p class="uc-giris">Navlunu bazen tartı belirler, bazen kaplanan yer. İkisinden ağır basan, ücrete esas ağırlıktır.</p>
 <form id="uc-form" novalidate><fieldset><legend>Yük kalemleri</legend><div data-kalemler>${kalem(1, [120, 80, 100, 3])}</div><button type="button" class="dugme cizgi" data-ekle>Kalem ekle</button></fieldset>

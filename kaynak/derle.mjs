@@ -7,7 +7,7 @@ import { readdirSync, readFileSync, writeFileSync, rmSync, mkdirSync, copyFileSy
 import { fileURLToPath } from 'node:url';
 import { join, dirname, basename } from 'node:path';
 import { kabuk, JS_BETIK } from './sayfalar/_kabuk.mjs';
-import { ZIRH } from './veri/renk.mjs';
+import { ZIRH } from './veri/zirh.mjs';
 import { baglam, VARSAYILAN } from './baglam.mjs';
 
 const KAYNAK = dirname(fileURLToPath(import.meta.url)), KOK = join(KAYNAK, '..'), YAYIN = process.argv[2] === 'yayin';

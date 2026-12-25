@@ -3,7 +3,7 @@ import { kutuBaslik } from './_kabuk.mjs';
 export default (v) => ({
   dosya: 'konteyner-no.html', ust: 'araclar.html', baslik: 'Konteyner numarası', js: ['konteyner-no'],
   aciklama: 'Konteynerin yan yüzündeki on bir hanelik numarayı çözün, kontrol basamağını ISO 6346 kuralına göre adım adım doğrulayın.',
-  govde: `${kutuBaslik({ ad: 'Konteyner numarası', renk: '#2f7d52', sira: 4 })}
+  govde: `${kutuBaslik({ ad: 'Konteyner numarası', kutu: 'numara', sira: 4 })}
 <section class="orta kn" id="kn">
 <div class="kn-gir">${noFormu(false)}<p class="kn-ornek"><span>Örnekler:</span> <button type="button" data-ornek="MSCU6398705">MSCU 639870 5</button> <button type="button" data-ornek="CSQU3054383">CSQU 305438 3</button> <button type="button" data-ornek="EMRU2010019">EMRU 201001 9</button> <button type="button" data-ornek="MSCU6393705">hatalı bir numara</button></p></div>
 <div class="kn-cozum"><div class="kn-parca" data-parca aria-hidden="true"></div><dl class="kn-acik" data-acik></dl></div>

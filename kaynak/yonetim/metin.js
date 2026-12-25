@@ -11,7 +11,9 @@ import { gapCursor } from 'prosemirror-gapcursor';
 import { tableEditing, goToNextCell, addRowAfter, addColumnAfter, deleteRow, deleteColumn, deleteTable, toggleHeaderRow, isInTable } from 'prosemirror-tables';
 import { h, ikon, iste, haber, hataGoster, mesgul, alan, pencere, formPenceresi } from './arac.js';
 import { sema, belgeOku, videoKodu, yapisanHtml, yapisanTemiz } from './sema.js';
-import { bagTemiz } from '../govde.mjs';
+import { bagTemiz, renkMi, BOYLAR, VURGULAR, HIZALAR } from '../govde.mjs';
+import { YAZILAR, TURLER } from '../veri/yazitipleri.mjs';
+import { karsitlik } from '../gorunum.mjs';
 import { kucult } from './resim.js';
 import { sade } from '../js/parca/metin.js';
 
@@ -49,6 +51,22 @@ const listeYap = (tur) => (s, d) => {
   for (let i = r.depth; i >= 0; i--) { const n = $from.node(i); if (n.type !== N.bullet_list && n.type !== N.ordered_list) continue; if (n.type === tur) return liftListItem(N.list_item)(s, d); if (d) d(s.tr.setNodeMarkup($from.before(i), tur)); return true; }
   return wrapInList(tur)(s, d);
 };
+/** Seçili yerin biçimi: {r: …} gibi öznitelikler, biçimsizse null, karışıksa undefined */
+function bicim(s, tur) {
+  const { from, to, $from, empty } = s.selection; if (empty) return tur.isInSet(s.storedMarks || $from.marks())?.attrs || null;
+  let v, ilk = true, ayni = true; s.doc.nodesBetween(from, to, (n) => { if (!n.isText) return; const a = tur.isInSet(n.marks)?.attrs || null; if (ilk) { v = a; ilk = false; } else if (JSON.stringify(v) !== JSON.stringify(a)) ayni = false; }); return ilk ? null : ayni ? v : undefined;
+}
+/** Seçim yoksa ve imleç bir sözcüğün içindeyse o sözcük, Word'deki gibi */
+function sozcuk(s) {
+  const { $from, from, to, empty } = s.selection; if (!empty) return [from, to]; const m = $from.parent.textBetween(0, $from.parent.content.size, null, '\ufffc'), i = $from.parentOffset, harf = /[\p{L}\p{N}’'-]/u; if (!harf.test(m[i - 1] || '') || !harf.test(m[i] || '')) return null;
+  let a = i, b = i; while (a > 0 && harf.test(m[a - 1])) a--; while (b < m.length && harf.test(m[b])) b++; return [$from.start() + a, $from.start() + b];
+}
+/** Biçimi verir; oz null ise kaldırır. Hiçbir şey seçili değilse bundan sonra yazılacaklara uygulanır */
+const bicimVer = (tur, oz) => (s, d) => { const y = sozcuk(s); let tr = s.tr; if (!y) tr = oz ? tr.addStoredMark(tur.create(oz)) : tr.removeStoredMark(tur); else { tr = tr.removeMark(...y, tur); if (oz) tr = tr.addMark(...y, tur.create(oz)); } if (d) d(tr); return true; };
+const hizala = (hiza) => (s, d) => { const { from, to } = s.selection; let tr = s.tr; s.doc.nodesBetween(from, to, (n, y) => { if (n.isTextblock && 'hiza' in n.attrs && n.attrs.hiza !== hiza) tr = tr.setNodeMarkup(y, null, { ...n.attrs, hiza }); }); if (d) d(tr); return true; };
+const hizasi = (s) => { const n = s.selection.$from.parent; return n.attrs?.hiza || null; };
+/** Elle verilen bütün biçimleri kaldırır; başlık, liste ve bağlantılar kalır */
+const bicimTemizle = (s, d) => { const y = sozcuk(s) || [s.selection.$from.start(), s.selection.$from.end()]; let tr = s.tr; for (const ad in M) if (ad !== 'link') tr = tr.removeMark(...y, M[ad]); s.doc.nodesBetween(...y, (n, k) => { if (n.isTextblock && n.attrs.hiza) tr = tr.setNodeMarkup(k, null, { ...n.attrs, hiza: null }); }); if (d) d(tr.setStoredMarks([])); return true; };
 const alintiYap = (s, d) => (icinde(s, 'blockquote') ? lift(s, d) : wrapIn(N.blockquote)(s, d));
 /** Bloğu imlecin olduğu yere koyar, boş satırı onunla değiştirir, arkasında yazılacak satır bırakır */
 function blokKoy(view, L, icine = false) {
@@ -89,6 +107,12 @@ async function dosyaEkle(view) {
   blokKoy(view, [N.paragraph.create(null, sema.text(`${ad} (${tur}, ${f.size > 1e6 ? `${(f.size / 1e6).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(f.size / 1e3))} KB`})`, [m]))]); haber('Dosya eklendi');
 }
 const tabloEkle = (view) => { const hucre = (t) => t.create(null, N.paragraph.create()), satir = (t) => N.table_row.create(null, [0, 1, 2].map(() => hucre(t))); blokKoy(view, [N.table.create(null, [satir(N.table_header), satir(N.table_cell), satir(N.table_cell)])], true); };
+/** Hizalı paragraf boş satıra yapışınca satırın yerini alır; yoksa yalnız metni alınır, hizası kaybolurdu */
+function bosaYapistir(view, dilim) {
+  const { $from, empty } = view.state.selection, L = dilim.content; let hizali = false; L.forEach((n) => { hizali ||= !!n.attrs.hiza; }); if (!hizali || !empty || $from.parent.type !== N.paragraph || $from.parent.content.size) return false;
+  const i = $from.index(-1), a = $from.before(); if (!$from.node(-1).canReplace(i, i + 1, L)) return false;
+  const tr = view.state.tr.replaceWith(a, $from.after(), L); view.dispatch(tr.setSelection(TextSelection.near(tr.doc.resolve(a + L.size), -1)).setMeta('paste', true).scrollIntoView()); return true;
+}
 /** Birkaç dosya bırakıldı ya da yapıştırıldı */
 async function dosyalarGeldi(view, F) { haber(F.length > 1 ? `${F.length} resim yükleniyor…` : 'Resim yükleniyor…'); const D = []; for (const f of F) { const r = await resimYukle(f); D.push(resimDugum({ src: r.adres, en: r.en, boy: r.boy })); } blokKoy(view, D); }
 
@@ -114,11 +138,34 @@ class VideoGorunum {
 const mac = /Mac|iP(hone|ad)/.test(navigator.platform), tus = (k) => `${mac ? '⌘' : 'Ctrl+'}${k}`;
 const ARACLAR = [
   ['baslik', 'Başlık', baslikYap(2), (s) => icinde(s, 'heading', { level: 2 })], ['altbaslik', 'Alt başlık', baslikYap(3), (s) => icinde(s, 'heading', { level: 3 })],
-  ['kalin', `Kalın (${tus('B')})`, toggleMark(M.strong), (s) => etkinIsaret(s, M.strong)], ['egik', `Eğik (${tus('I')})`, toggleMark(M.em), (s) => etkinIsaret(s, M.em)], ['bag', `Bağlantı (${tus('K')})`, null, (s) => etkinIsaret(s, M.link), bagSor], null,
+  ['kalin', `Kalın (${tus('B')})`, toggleMark(M.strong), (s) => etkinIsaret(s, M.strong)], ['egik', `Eğik (${tus('I')})`, toggleMark(M.em), (s) => etkinIsaret(s, M.em)], ['altcizgi', `Altı çizili (${tus('U')})`, toggleMark(M.alti), (s) => etkinIsaret(s, M.alti)], ['bicim', 'Renk, boy, yazı tipi, hizalama', null, null, 'bicim'], ['bag', `Bağlantı (${tus('K')})`, null, (s) => etkinIsaret(s, M.link), bagSor], null,
   ['liste', 'Liste', listeYap(N.bullet_list), (s) => icinde(s, 'bullet_list')], ['sirali', 'Sıralı liste', listeYap(N.ordered_list), (s) => icinde(s, 'ordered_list')], ['alinti', 'Alıntı', alintiYap, (s) => icinde(s, 'blockquote')], null,
   ['resim', 'Resim ekle', null, null, resimEkle], ['video', 'YouTube videosu ekle', null, null, videoSor], ['dosya', 'PDF ya da Word dosyası ekle', null, null, dosyaEkle], ['tablo', 'Tablo ekle', null, null, tabloEkle], ['cizgi', 'Bölüm çizgisi', null, null, (v) => blokKoy(v, [N.horizontal_rule.create()])], null,
   ['geri', `Geri al (${tus('Z')})`, undo, null], ['ileri', 'Yinele', redo, null],
 ];
+const RENKLER = [['#c1301a', 'Kırmızı'], ['#b4531c', 'Turuncu'], ['#8a6200', 'Hardal'], ['#2a7049', 'Yeşil'], ['#0f6a78', 'Petrol'], ['#1f63a8', 'Mavi'], ['#6a3fa0', 'Mor'], ['#ab2f69', 'Pembe'], ['#5d7077', 'Gri']];
+/** Metnin yazı tipi, boyu, rengi ve hizası. yap(komut): komutu düzenleyicide çalıştırır */
+function bicimCubugu(yap) {
+  const T = [], dugmeli = (ad, L, al, ver) => { const D = L.map(([v, etiket, ic, oz]) => h('button', { type: 'button', 'aria-label': etiket, title: etiket, ...oz, onmousedown: (e) => e.preventDefault(), onclick: () => yap(ver(v)) }, ic)); T.push((s) => { const x = al(s); D.forEach((d, i) => d.setAttribute('aria-pressed', String(x === L[i][0]))); }); return D; };
+  const grup = (ad, ...ic) => h('div', { class: 'bc-grup', role: 'group', 'aria-label': ad }, h('span', null, ad), h('div', null, ic));
+  const tip = h('select', { 'aria-label': 'Yazı tipi', 'data-gecici': true, onchange: () => yap(bicimVer(M.tip, tip.value ? { y: tip.value } : null)) }, h('option', { value: '' }, 'Sitenin yazısı'), TURLER.map(([t, ad]) => h('optgroup', { label: ad }, Object.entries(YAZILAR).filter(([, y]) => y.tur === t).map(([k, y]) => h('option', { value: k }, y.ad)))), h('option', { value: '?', hidden: true }, 'Karışık'));
+  T.push((s) => { const b = bicim(s, M.tip); tip.value = b === undefined ? '?' : b?.y || ''; });
+  const oz = h('input', { type: 'color', 'aria-label': 'Başka renk', title: 'Başka renk', 'data-gecici': true, value: '#c1301a', onchange: () => renkMi(oz.value) && yap(bicimVer(M.renk, { r: oz.value })) }), uyari = h('p', { class: 'bc-uyari' });
+  T.push((s) => { const b = bicim(s, M.renk); if (b?.r) oz.value = b.r; uyari.textContent = b?.r && !bicim(s, M.vurgu) && karsitlik(b.r, '#ffffff') < 4.5 ? 'Bu renk beyaz zeminde zor okunur.' : ''; });
+  const kutu = (r) => h('i', { stil: { background: r } }), YOK = () => h('i', { class: 'bc-yok' });
+  return {
+    dugum: h('div', { class: 'bicim-cubugu', role: 'toolbar', 'aria-label': 'Yazı biçimi', hidden: true },
+      grup('Yazı tipi', tip),
+      grup('Boy', dugmeli('Boy', [['k', BOYLAR.k, h('b', { class: 'bc-k' }, 'A')], ['', 'Normal', h('b', null, 'A')], ['b', BOYLAR.b, h('b', { class: 'bc-b' }, 'A')], ['c', BOYLAR.c, h('b', { class: 'bc-c' }, 'A')]], (s) => { const b = bicim(s, M.boy); return b === undefined ? '?' : b?.b || ''; }, (v) => bicimVer(M.boy, v ? { b: v } : null))),
+      grup('Hizalama', dugmeli('Hizalama', [['', 'Sola yasla', ikon('hizasol', 20)], ['orta', HIZALAR.orta, ikon('hizaorta', 20)], ['sag', HIZALAR.sag, ikon('hizasag', 20)], ['iki', HIZALAR.iki, ikon('hizaiki', 20)]], (s) => hizasi(s) || '', (v) => hizala(v || null))),
+      h('button', { type: 'button', class: 'bc-temizle', onmousedown: (e) => e.preventDefault(), onclick: () => yap(bicimTemizle) }, 'Biçimi temizle'),
+      h('i', { class: 'bc-satir' }),
+      grup('Renk', dugmeli('Renk', [['', 'Sitenin rengi', YOK()], ...RENKLER.map(([r, ad]) => [r, ad, kutu(r)])], (s) => { const b = bicim(s, M.renk); return b === undefined ? '?' : b?.r || ''; }, (v) => bicimVer(M.renk, v ? { r: v } : null)), h('span', { class: 'bc-baska' }, oz)),
+      grup('Vurgu', dugmeli('Vurgu', [['', 'Vurgusuz', YOK()], ...Object.entries(VURGULAR).map(([k, ad]) => [k, ad, h('i', { class: `bc-v m-${k}` })])], (s) => { const b = bicim(s, M.vurgu); return b === undefined ? '?' : b?.r || ''; }, (v) => bicimVer(M.vurgu, v ? { r: v } : null))),
+      uyari),
+    tazele: (s) => { for (const f of T) f(s); },
+  };
+}
 const TABLO = [['Satır ekle', addRowAfter], ['Sütun ekle', addColumnAfter], ['Satırı sil', deleteRow], ['Sütunu sil', deleteColumn], ['Başlık satırı', toggleHeaderRow], ['Tabloyu sil', deleteTable]];
 
 /**
@@ -129,28 +176,29 @@ export function metinDuzenleyici(govde, { degisti, kaydet }) {
   let view; const L = []; // araç düğmeleri
   const cubuk = h('div', { class: 'arac-cubugu', role: 'toolbar', 'aria-label': 'Metin araçları' }, ARACLAR.map((a) => {
     if (!a) return h('i', { class: 'ayrac' }); const [s, ad, komut, etkin, is] = a;
-    const d = h('button', { type: 'button', 'aria-label': ad, title: ad, onmousedown: (e) => e.preventDefault(), onclick: async () => { try { if (is) await is(view); else { komut(view.state, view.dispatch, view); view.focus(); } } catch (x) { hataGoster(x); } } }, ikon(s)); L.push({ d, komut, etkin }); return d;
+    const d = h('button', { type: 'button', 'aria-label': ad, title: ad, onmousedown: (e) => e.preventDefault(), ...(is === 'bicim' ? { 'aria-expanded': 'false', 'aria-controls': 'bicim-cubugu' } : {}), onclick: async () => { try { if (is === 'bicim') { bc.dugum.hidden = !bc.dugum.hidden; d.setAttribute('aria-expanded', String(!bc.dugum.hidden)); bc.tazele(view.state); view.focus(); } else if (is) await is(view); else { komut(view.state, view.dispatch, view); view.focus(); } } catch (x) { hataGoster(x); } } }, ikon(s)); L.push({ d, komut, etkin }); return d;
   }));
+  const bc = bicimCubugu((komut) => { komut(view.state, view.dispatch); view.focus(); }); bc.dugum.id = 'bicim-cubugu';
   const tablo = h('div', { class: 'tablo-cubugu', role: 'toolbar', 'aria-label': 'Tablo araçları', hidden: true }, TABLO.map(([ad, k]) => h('button', { type: 'button', onmousedown: (e) => e.preventDefault(), onclick: () => { k(view.state, view.dispatch); view.focus(); } }, ad)));
-  const tazele = (s) => { for (const { d, komut, etkin } of L) { if (etkin) d.setAttribute('aria-pressed', String(!!etkin(s))); if (komut) d.disabled = !komut(s); } tablo.hidden = !isInTable(s); };
+  const tazele = (s) => { for (const { d, komut, etkin } of L) { if (etkin) d.setAttribute('aria-pressed', String(!!etkin(s))); if (komut) d.disabled = !komut(s); } tablo.hidden = !isInTable(s); if (!bc.dugum.hidden) bc.tazele(s); };
   const yer = h('div', { class: 'dz' });
   const satirSonu = chainCommands(exitCode, (s, d) => { if (d) d(s.tr.replaceSelectionWith(N.hard_break.create()).scrollIntoView()); return true; });
   const resimler = (v) => [...(v?.files || [])].filter((f) => /^image\//.test(f.type));
   const durum = (doc) => EditorState.create({ doc, plugins: [
     inputRules({ rules: [...smartQuotes, ellipsis, wrappingInputRule(/^\s*([-*•])\s$/, N.bullet_list), wrappingInputRule(/^(\d{1,3})[.)]\s$/, N.ordered_list, (m) => ({ order: +m[1] }), (m, n) => n.childCount + n.attrs.order === +m[1]), wrappingInputRule(/^\s*>\s$/, N.blockquote), textblockTypeInputRule(/^(#{2,4})\s$/, N.heading, (m) => ({ level: m[1].length }))] }),
-    keymap({ 'Mod-b': toggleMark(M.strong), 'Mod-i': toggleMark(M.em), 'Mod-k': () => { bagSor(view); return true; }, 'Mod-z': undo, 'Shift-Mod-z': redo, 'Mod-y': redo, 'Mod-s': () => { kaydet(); return true; }, 'Shift-Enter': satirSonu, 'Mod-Enter': satirSonu, Enter: splitListItem(N.list_item), Tab: chainCommands(goToNextCell(1), sinkListItem(N.list_item)), 'Shift-Tab': chainCommands(goToNextCell(-1), liftListItem(N.list_item)) }),
+    keymap({ 'Mod-b': toggleMark(M.strong), 'Mod-i': toggleMark(M.em), 'Mod-u': toggleMark(M.alti), 'Mod-k': () => { bagSor(view); return true; }, 'Mod-z': undo, 'Shift-Mod-z': redo, 'Mod-y': redo, 'Mod-s': () => { kaydet(); return true; }, 'Shift-Enter': satirSonu, 'Mod-Enter': satirSonu, Enter: splitListItem(N.list_item), Tab: chainCommands(goToNextCell(1), sinkListItem(N.list_item)), 'Shift-Tab': chainCommands(goToNextCell(-1), liftListItem(N.list_item)) }),
     keymap(baseKeymap), history(), dropCursor({ color: false, class: 'dz-birak', width: 3 }), gapCursor(), tableEditing(),
     new Plugin({ view: () => ({ update: (v) => tazele(v.state) }), props: {
       attributes: { class: 'icerik', 'aria-label': 'Metin', 'aria-multiline': 'true', role: 'textbox', lang: 'tr' },
       transformPastedHTML: (m) => yapisanHtml(m, (n) => haber(n > 1 ? `Yapıştırdığınız metindeki ${n} resim alınmadı. Resimleri dosya olarak ekleyin.` : 'Yapıştırdığınız metindeki resim alınmadı. Resmi dosya olarak ekleyin.', 'kotu')), transformPasted: yapisanTemiz,
-      handlePaste: (v, e) => { const F = resimler(e.clipboardData); if (!F.length || /<(p|table|h\d|li)\b/i.test(e.clipboardData.getData('text/html'))) return false; dosyalarGeldi(v, F).catch(hataGoster); return true; },
+      handlePaste: (v, e, dilim) => { const F = resimler(e.clipboardData); if (!F.length || /<(p|table|h\d|li)\b/i.test(e.clipboardData.getData('text/html'))) return bosaYapistir(v, dilim); dosyalarGeldi(v, F).catch(hataGoster); return true; },
       handleDrop: (v, e, _, tasindi) => { const F = resimler(e.dataTransfer); if (tasindi || !F.length) return false; e.preventDefault(); const p = v.posAtCoords({ left: e.clientX, top: e.clientY }); if (p) v.dispatch(v.state.tr.setSelection(TextSelection.near(v.state.doc.resolve(p.pos)))); dosyalarGeldi(v, F).catch(hataGoster); return true; },
       handleClickOn: (v, _, n, y, e) => { if (n.type !== N.image) return false; v.dispatch(v.state.tr.setSelection(NodeSelection.create(v.state.doc, y))); return e.target.tagName === 'IMG'; },
     } }),
   ] });
   view = new EditorView(yer, { state: durum(belgeOku(govde)), nodeViews: { image: (...a) => new ResimGorunum(...a), video: (...a) => new VideoGorunum(...a) }, dispatchTransaction: (tr) => { view.updateState(view.state.apply(tr)); if (tr.docChanged) degisti(); } });
   tazele(view.state);
-  return { cubuk: h('div', { class: 'araclar-yer' }, cubuk, tablo), yer, al: () => view.state.doc.toJSON(), koy: (g) => { view.updateState(durum(belgeOku(g))); }, bos: () => !view.state.doc.textContent.trim() && !view.dom.querySelector('.dz-resim, .dz-video'), odak: () => view.focus(), kapat: () => view.destroy() };
+  return { cubuk: h('div', { class: 'araclar-yer' }, cubuk, bc.dugum, tablo), yer, al: () => view.state.doc.toJSON(), koy: (g) => { view.updateState(durum(belgeOku(g))); }, bos: () => !view.state.doc.textContent.trim() && !view.dom.querySelector('.dz-resim, .dz-video'), odak: () => view.focus(), kapat: () => view.destroy() };
 }
 /** Eski sürümü göstermek için salt okunur görünüm */
 export function metinGoster(govde) { const y = h('div', { class: 'dz' }), v = new EditorView(y, { state: EditorState.create({ doc: belgeOku(govde) }), editable: () => false, attributes: { class: 'icerik' } }); return { yer: y, kapat: () => v.destroy() }; }

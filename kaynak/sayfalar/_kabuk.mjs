@@ -1,17 +1,20 @@
 import { MENU, ADRES, BLOG } from '../veri/site.mjs';
 import { kontrol } from '../veri/konu.mjs';
-import { ZIRH } from '../veri/renk.mjs';
+import { ZIRH } from '../veri/zirh.mjs';
+import { kutuRenk } from '../veri/renk.mjs';
+import { gorunumBas, yaziYuzu } from '../gorunum.mjs';
 import { kacir } from '../js/parca/metin.js';
 
 const PROFILLER = [['yok', 'YÖK Akademik'], ['scholar', 'Google Scholar'], ['orcid', 'ORCID'], ['linkedin', 'LinkedIn'], ['x', 'X'], ['facebook', 'Facebook']];
 export const JS_BETIK = "document.documentElement.classList.add('js')";
 
-/** Sayfa başlığını taşıyan konteyner. sira: sayfanın kutu numarası */
-export const kutuBaslik = ({ ad, renk, sira, alt = '' }) => {
+/** Sayfa başlığını taşıyan konteyner. kutu: rengi (veri/renk.mjs KUTULAR), sira: sayfanın kutu numarası */
+export const kutuBaslik = ({ ad, kutu, sira, alt = '' }) => {
   const on = `EMRU${String(260000 + sira)}`;
-  return `<div class="kutu-bas" style="--renk:${renk};--c:url(#c${renk.slice(1)})"><div class="kutu"><h1 data-sig>${ad}</h1><p class="kutu-no" aria-hidden="true">${on.slice(0, 4)} ${on.slice(4)} ${kontrol(on)}<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>${alt ? `<div class="orta giris-metni">${alt}</div>` : ''}`;
+  return `<div class="kutu-bas" style="${kutuRenk(kutu)}"><div class="kutu"><h1 data-sig>${ad}</h1><p class="kutu-no" aria-hidden="true">${on.slice(0, 4)} ${on.slice(4)} ${kontrol(on)}<br><span class="k45">45G1</span><span class="k22">22G1</span></p></div></div>${alt ? `<div class="orta giris-metni">${alt}</div>` : ''}`;
 };
 
+const OZGUN_GORUNUM = {};
 const buyutec = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.6 15.6 5 5"/></svg>';
 
 /** Canlı sitede dosya adları yerine düz adresler kullanılır: yazilar.html → /yazilar/ */
@@ -25,20 +28,21 @@ const canliBag = (h) => h.replace(/\b(href|src|srcset)="(?:(\.\/)|([a-z-]+\.html
  */
 export function kabuk(s, v, { surum }) {
   const ana = s.dosya === 'index.html', c = v.canli, baslik = ana ? s.baslik : `${s.baslik} | Emre İpekçi`;
+  const g = gorunumBas(v.gorunum || OZGUN_GORUNUM), [acikBant, koyuBant] = g.bant, ekYazi = (s.tipler || []).filter((k) => !g.tipler.includes(k)).map(yaziYuzu).join(''); // yönetimdeki Görünüm bölümünde seçilenler
   const MENULER = c && v.haberler.length ? [['haberler.html', 'Haberler'], ...MENU] : MENU;
   const menu = MENULER.map(([d, a]) => `<a href="${d}"${s.dosya === d || s.ust === d ? ' aria-current="page"' : ''}>${a}</a>`).join('');
   const kok = !c && s.dosya === '404.html' ? '<script>document.write(\'<base href="\'+(/github\\.io$/.test(location.hostname)?"/"+location.pathname.split("/")[1]+"/":"/")+\'">\')</script>\n' : '';
   const taban = c ? `${c.kok}/` : ADRES, adres = c ? `${c.kok}${s.yol ?? canliYol(s.dosya)}` : `${ADRES}${ana ? '' : s.dosya}`, gizli = !c || !c.resmi || s.gizli;
   const not = !c ? `Bu sayfa bir tasarım önerisidir. Yayındaki site: <a href="${BLOG}">www.emreipekci.com</a>` : !c.resmi ? `Bu, yeni sitenin deneme adresidir. Yayındaki site: <a href="${BLOG}">www.emreipekci.com</a>` : 'Yazılar ve ders notları Emre İpekçi’nindir. Kaynak göstererek alıntılayabilirsiniz.';
   const html = `<!doctype html>
-<html lang="tr"${s.sinif ? ` class="${s.sinif}"` : ''}${c ? ` data-canli="/arama.json?v=${c.surum}"` : ''}>
+<html lang="tr"${s.sinif ? ` class="${s.sinif}"` : ''}${c ? ` data-canli="/arama.json?v=${c.surum}"` : ''}${g.zirh ? ` data-z="${g.zirh}"` : ''}${c?.bak ? ' data-bak' : ''}>
 <head>
 <meta charset="utf-8">
 ${kok}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${kacir(baslik)}</title>
 <meta name="description" content="${kacir(s.aciklama)}">
-${gizli ? '<meta name="robots" content="noindex">\n' : ''}<meta name="color-scheme" content="light dark">
-${ana ? `<meta name="theme-color" content="${s.tema}">` : '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#0b181c" media="(prefers-color-scheme: dark)">'}
+${gizli ? '<meta name="robots" content="noindex">\n' : ''}<meta name="color-scheme" content="${g.sema}">
+${ana ? `<meta name="theme-color" content="${s.tema}">` : `<meta name="theme-color" content="${acikBant}" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="${koyuBant}" media="(prefers-color-scheme: dark)">`}
 <meta property="og:type" content="${s.tur || 'website'}">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Emre İpekçi">
@@ -53,10 +57,9 @@ ${c ? `<link rel="canonical" href="${kacir(adres)}">
 <link rel="alternate" type="application/rss+xml" title="Emre İpekçi" href="/rss.xml">
 ` : ''}<link rel="icon" href="varlik/gorsel/simge.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
-<link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
+${g.yazilar.map((y) => `<link rel="preload" href="varlik/yazi/${y}" as="font" type="font/woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="${surum('varlik/css/site.css')}">
-<script>${JS_BETIK}</script>
+${g.css || c?.bak ? `<style id="gorunum">${g.css}</style>\n` : ''}${ekYazi ? `<style>${ekYazi}</style>\n` : ''}<script>${JS_BETIK}</script>
 ${s.bas || ''}</head>
 <body>
 ${ZIRH}

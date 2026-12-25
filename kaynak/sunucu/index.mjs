@@ -4,7 +4,8 @@ import { vt, geceTemizligi } from './db.mjs';
 import { GIRIS, HESAP, oturumBul, sahip } from './oturum.mjs';
 import { ICERIK, TASIMA, sinirliOku } from './icerik.mjs';
 import { mesajAl, denemePostasi } from './mesaj.mjs';
-import { site, icerik, tekSayfa, html } from './site.mjs';
+import { site, icerik, tekSayfa, html, BAK_BASLIK } from './site.mjs';
+import { SAYFA } from './adresler.mjs';
 import { kabuk } from '../sayfalar/_kabuk.mjs';
 import { DOSYA } from './surum.gen.mjs';
 import { esit, ozet } from './guvenlik.mjs';
@@ -40,7 +41,7 @@ async function api(istek, env, ctx, url) {
 }
 
 const YONETIM_BASLIK = {
-  'content-security-policy': "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'",
+  'content-security-policy': "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'",
   'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', 'referrer-policy': 'no-referrer',
 };
 /** Yönetim sayfasının iskeleti: içinde hiçbir bilgi yoktur, her şey oturum doğrulandıktan sonra istenir */
@@ -74,13 +75,22 @@ async function onizleme(istek, env, url) {
   return html(kabuk(await tekSayfa(db, v, { ...r, ...(b || {}) }, r.durum !== 'yayin' || !!b), v, { surum: (y) => DOSYA[y] || y }), 200, { 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' });
 }
 
+/** Görünüm bölümünün canlı önizlemesi: sitenin kendi sayfası. /yonetim/bak/ ana sayfa, /yonetim/bak/yazilar/ yazılar, /yonetim/bak/yazi/ başlıklı bir yazı */
+async function bak(istek, env, url) {
+  const db = await vt(env); if (!(await oturumBul(db, istek))) return html('<!doctype html><meta charset="utf-8"><p>Oturumunuz kapandı.</p>', 401, BAK_BASLIK);
+  const v = await icerik(env, istek, url), yol = url.pathname.slice('/yonetim/bak'.length) || '/'; v.canli.bak = true; let s = Object.hasOwn(SAYFA, yol) && SAYFA[yol](v);
+  if (yol === '/yazi/') { const r = (await db.prepare(`SELECT * FROM icerik WHERE tur = 'yazi' AND durum = 'yayin' AND govde <> '' ORDER BY govde LIKE '%"heading"%' DESC, tarih DESC LIMIT 1`).first()); s = r ? await tekSayfa(db, v, r) : SAYFA['/yazilar/'](v); }
+  if (!s) return html('<!doctype html><meta charset="utf-8"><p>Bu sayfa yok.</p>', 404, BAK_BASLIK);
+  return html(kabuk(s, v, { surum: (y) => DOSYA[y] || y }), 200, BAK_BASLIK);
+}
+
 export default {
   async fetch(istek, env, ctx) {
     const url = new URL(istek.url), yol = url.pathname;
     try {
       if (yol.startsWith('/yonetim/api/')) return await api(istek, env, ctx, url);
       if (yol === '/api/mesaj') { if (istek.method !== 'POST') throw new Hata(405, 'Desteklenmiyor'); kendiSitemiz(istek, url); return json(await mesajAl(istek, env, ctx, url)); }
-      if (yol === '/yonetim' || yol.startsWith('/yonetim/')) { if (istek.method !== 'GET') throw new Hata(405, 'Desteklenmiyor'); return /^\/yonetim\/onizle\/\d+$/.test(yol) ? await onizleme(istek, env, url) : yonetimSayfasi(); }
+      if (yol === '/yonetim' || yol.startsWith('/yonetim/')) { if (istek.method !== 'GET') throw new Hata(405, 'Desteklenmiyor'); return /^\/yonetim\/onizle\/\d+$/.test(yol) ? await onizleme(istek, env, url) : yol.startsWith('/yonetim/bak/') ? await bak(istek, env, url) : yonetimSayfasi(); }
       return await site(istek, env, ctx, url);
     } catch (h) {
       const api_ = yol.startsWith('/yonetim/api/') || yol.startsWith('/api/');

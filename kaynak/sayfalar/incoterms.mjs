@@ -20,7 +20,7 @@ const her = Object.keys(TERIM).filter((k) => !TERIM[k][2]), deniz = Object.keys(
 export default (v) => ({
   dosya: 'incoterms.html', ust: 'araclar.html', baslik: 'Incoterms 2020', js: ['incoterms'],
   aciklama: 'On bir teslim şeklini seçin; masrafı ve riski satıcının nereye kadar taşıdığını, alıcının nerede devraldığını adım adım görün.',
-  govde: `${kutuBaslik({ ad: 'Incoterms 2020', renk: '#cf3a21', sira: 2 })}
+  govde: `${kutuBaslik({ ad: 'Incoterms 2020', kutu: 'incoterms', sira: 2 })}
 <section class="orta inco" id="inco">
 <p class="inco-giris">Bir teslim şekli seçin. Kırmızı satıcının, sarı alıcının payını gösterir.</p>
 <fieldset class="inco-secim"><legend class="gizli">Teslim şekli</legend><div><p>Her taşıma türünde</p><div class="inco-grup">${her.map(dug).join('')}</div></div><div><p>Yalnız deniz ve iç su yolunda</p><div class="inco-grup">${deniz.map(dug).join('')}</div></div></fieldset>

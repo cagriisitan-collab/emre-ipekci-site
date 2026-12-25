@@ -11,6 +11,7 @@ const MENU = [
   ['metinler', 'Sayfa metinleri', 'metin', B.metinler],
   ['ozgecmis', 'Özgeçmiş', 'kisi', B.ozgecmis],
   ['sozluk', 'Sözlük', 'sozluk', B.sozluk],
+  ['gorunum', 'Görünüm', 'gorunum', async () => (await import('./gorunum.js')).gorunum(), true],
   ['ayarlar', 'Ayarlar', 'ayar', B.ayarlar, true],
   ['guvenlik', 'Güvenlik', 'kilit', B.guvenlik],
   ['yedek', 'Yedek', 'yedek', B.yedek, true],
@@ -18,7 +19,7 @@ const MENU = [
 const duzenle = async (c, s) => (await import('./duzenleyici.js')).duzenle(c, s);
 
 export async function cerceve(kok, hesap) {
-  const menu = MENU.filter((m) => !m[4] || hesap.rol === 'sahip'), icerik = h('main', { id: 'icerik', tabindex: -1 }), rozetler = [];
+  const menu = MENU.filter((m) => !m[4] || hesap.rol === 'sahip'), icerik = h('main', { id: 'icerik', tabindex: -1 }), rozetler = [], son = menu.findIndex((m) => m[0] === 'ayarlar' || m[0] === 'guvenlik'); // son: içerik bölümlerinin bittiği yer
   const cikis = async () => { if (simdi?.ayril && !(await simdi.ayril())) return; try { await iste('POST cikis', undefined, { sessiz: true }); } catch { /* oturum zaten kapalı */ } location.assign('/yonetim'); };
   const bag = ([yol, ad, simge], boy = 22) => h('a', { href: `/yonetim${yol && `/${yol}`}`, 'data-bolum': yol }, ikon(simge, boy), h('span', null, ad), yol === 'mesajlar' && rozetYap());
   function rozetYap() { const r = h('b', { class: 'rozet', hidden: true }); rozetler.push(r); return r; }
@@ -32,7 +33,7 @@ export async function cerceve(kok, hesap) {
     h('div', { class: 'panel' },
       h('header', { class: 'yan' },
         h('p', { class: 'yan-marka' }, 'Emre İpekçi'),
-        h('nav', { class: 'yan-menu', 'aria-label': 'Yönetim' }, menu.slice(0, 4).map((m) => bag(m)), h('hr'), menu.slice(4, 7).map((m) => bag(m)), h('hr'), menu.slice(7).map((m) => bag(m))),
+        h('nav', { class: 'yan-menu', 'aria-label': 'Yönetim' }, menu.slice(0, 4).map((m) => bag(m)), h('hr'), menu.slice(4, son).map((m) => bag(m)), h('hr'), menu.slice(son).map((m) => bag(m))),
         h('div', { class: 'yan-alt' }, h('a', { href: '/', target: '_blank', rel: 'noopener' }, ikon('dis'), h('span', null, 'Siteyi aç')), h('button', { type: 'button', onclick: cikis }, ikon('cikis'), h('span', null, 'Çıkış yap')), h('p', null, hesap.ad))),
       icerik,
       h('nav', { class: 'alt-menu', 'aria-label': 'Yönetim' }, menu.slice(0, 4).map((m) => { const a = bag(m, 24); a.querySelector('span').textContent = m[0] ? m[1] : 'Genel'; return a; }), dahaFazla)));

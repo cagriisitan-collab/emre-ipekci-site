@@ -3,5 +3,9 @@
 const KOK = document.documentElement;
 export const SAM = KOK.classList.contains('sam');
 const SABIT = { '--sahne': '#0b3f47', '--su': '#0b3f47', '--komsu': '#13525b', '--kara': '#2a727d', '--yazi': '#ffffff', '--cubuk': '#83bcc2' };
-export const renk = (n) => (SAM ? SABIT[n] : getComputedStyle(KOK).getPropertyValue(n).trim());
-export const temaDegisince = (f) => matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', f);
+const oku = (n) => getComputedStyle(KOK).getPropertyValue(n).trim();
+export const renk = (n) => (SAM && SABIT[n]) || oku(n);
+/** Tuvalde kullanılacak yazı tipi: '--bas' başlık, '--met' metin */
+export const yaziTipi = (n) => oku(n) || 'Arial';
+/** Açık ve koyu görünüm arasında geçince; yönetimdeki önizlemede renk ya da yazı tipi değişince ('gorunum' olayı) */
+export const temaDegisince = (f) => { matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', f); addEventListener('gorunum', f); };

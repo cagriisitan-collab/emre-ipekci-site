@@ -22,19 +22,28 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 
 ## Yönetim sayfası
 
-`/yonetim` adresinden girilir. Haberler, yazılar, sözlük, özgeçmiş, sayfa metinleri, gelen mesajlar ve ayarlar oradan yönetilir. Yazarken kendiliğinden kaydeder; yayındaki bir yazıda yapılan değişiklik “Yayınla” denene kadar sitede görünmez. Her yayından önceki hâl saklanır ve geri getirilebilir.
+`/yonetim` adresinden girilir. Haberler, yazılar, sözlük, özgeçmiş, sayfa metinleri, sitenin görünümü, gelen mesajlar ve ayarlar oradan yönetilir. Yazarken kendiliğinden kaydeder; yayındaki bir yazıda yapılan değişiklik “Yayınla” denene kadar sitede görünmez. Her yayından önceki hâl saklanır ve geri getirilebilir.
 
 - Hesabı olan herkes kendi kullanıcı adını ve şifresini kendisi belirler. Şifre sunucuya gönderilmez, tarayıcıda özetlenir.
 - Girişte şifrenin yanında telefondaki doğrulama uygulamasının kodu da sorulur. Telefon yoksa hesap açılırken verilen tek kullanımlık yedek kodlar geçer.
 - Yeni kişi, Güvenlik bölümünden tek kullanımlık davet bağlantısıyla eklenir. “Sahip” her şeyi, “yazar” yalnız içeriği yönetir.
 - Sahip hem telefonunu hem yedek kodlarını kaybederse Cloudflare'de `KURULUM_KODU` için yeni bir değer tanımlanır ve `/yonetim/kurulum#kod` adresi açılır. Aynı kullanıcı adı yazılırsa o hesabın şifresi ve telefonu yenilenir, içeriğe dokunulmaz.
 
+### Görünüm
+
+“Görünüm” bölümü bütün sitenin yazı tiplerini, renklerini, boyutlarını ve köşelerini değiştirir. Yanında sitenin canlı önizlemesi durur; önizlemede bir başlığa ya da düğmeye dokununca onun ayarı açılır. “Kaydet” denene kadar ziyaretçiler bir şey görmez, eski hâller geri getirilebilir. Bölümü yalnız “sahip” hesapları görür.
+
+- Seçilen değerler `kaynak/gorunum.mjs` içinde CSS değişkenlerine çevrilir. Yalnız özgün hâlden farklı olanlar saklanır; hiçbir şey seçilmediyse sayfaya hiçbir şey eklenmez.
+- Koyu modun renkleri açık moddakilerden türetilir ve yazılar okunur kalacak kadar açılır. Renkli alanların üstündeki yazı da zemine göre kendiliğinden beyaz ya da koyu olur. İkisi de elle seçilebilir.
+- Yazı tiplerinin listesi `kaynak/veri/yazitipleri.mjs`, hazır görünümler `kaynak/veri/gorunumler.mjs` dosyasındadır. Yazı tipleri siteden sunulur, ziyaretçinin tarayıcısı başka bir adrese gitmez; sayfa yalnız seçili olanları indirir.
+- Tek bir yazının içindeki renk, vurgu, boy, yazı tipi ve hizalama ise yazı düzenleyicisinden verilir.
+
 ## Klasörler
 
 | Klasör | Ne var |
 | --- | --- |
 | `kaynak/sayfalar/` | Sayfa şablonları |
-| `kaynak/veri/` | Varsayılan içerik: yazı künyeleri, sözlük, özgeçmiş, ana sayfa metinleri |
+| `kaynak/veri/` | Varsayılan içerik: yazı künyeleri, sözlük, özgeçmiş, ana sayfa metinleri; yazı tipleri ve hazır görünümler |
 | `kaynak/js/`, `kaynak/css/` | Tarayıcı betikleri ve stiller; üç boyutlu sahne `kaynak/js/sahne/` içinde |
 | `kaynak/sunucu/` | Cloudflare Worker: sayfalar, giriş, içerik, mesajlar |
 | `kaynak/yonetim/` | Yönetim sayfası ve eski siteyi taşıyan araç |
@@ -64,7 +73,7 @@ Kaynak kodda şifre, şifre özeti ya da anahtar yoktur. Üçü de Cloudflare'de
 
 ### Koyu mod
 
-Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise koyu modda siteleri kendisi karartır ve renkleri bozar; bu yüzden yalnız o tarayıcıda konteynerler, düğmeler ve grafikler rengini bir SVG süzgecinden alır (`kaynak/veri/renk.mjs`, `kaynak/css/zirh.css`), harita ile terazi de tuvale çizilir. Bu kipi başka bir tarayıcıda görmek için adresin sonuna `?sam` ekleyin.
+Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise koyu modda siteleri kendisi karartır ve renkleri bozar; bu yüzden yalnız o tarayıcıda konteynerler, düğmeler ve grafikler rengini bir SVG süzgecinden alır (`kaynak/veri/zirh.mjs`, `kaynak/css/zirh.css`), harita ile terazi de tuvale çizilir. Bu kipi başka bir tarayıcıda görmek için adresin sonuna `?sam` ekleyin.
 
 ## Kaynaklar
 
@@ -76,7 +85,8 @@ Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise
 
 ## Lisanslar
 
-- Yazı tipleri [Anybody](https://github.com/Etcetera-Type-Co/Anybody) ve [Archivo](https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1; metinleri `varlik/yazi/` klasöründe
+- Özgün yazı tipleri [Anybody](https://github.com/Etcetera-Type-Co/Anybody) ve [Archivo](https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1; metinleri `varlik/yazi/` klasöründe
+- Görünüm bölümünde seçilebilen öteki yazı tipleri (Arimo, Big Shoulders, Bitter, Bodoni Moda, Bricolage Grotesque, Caveat, EB Garamond, Gelasio, Inter, Literata, Montserrat, Nunito, Open Sans, Oswald, Poppins, Roboto, Saira, Source Serif 4, Tinos), SIL Open Font License 1.1; metinleri `varlik/lisans/yazi/` klasöründe. Dosyalar Türkçe ve Batı Avrupa harfleriyle sınırlandı, boyları birbirine yaklaştırıldı
 - Üç boyutlu çizim [three.js](https://threejs.org/), MIT; metni `varlik/lisans/` klasöründe
 - Yönetim sayfasındaki düzenleyici [ProseMirror](https://prosemirror.net/) ve karekod [uqr](https://github.com/unjs/uqr), MIT; metinleri sitede `/varlik/lisans/` altında
 - Yazılar, ad ve özgeçmiş Emre İpekçi'ye aittir

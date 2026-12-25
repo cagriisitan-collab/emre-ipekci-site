@@ -10,7 +10,7 @@ export default (v) => {
   return {
   dosya: 'hakkimda.html', baslik: 'Hakkımda', js: ['hakkimda'],
   aciklama: 'Dr. Öğr. Üyesi Emre İpekçi: Samsun’dan başlayıp Samsun’a dönen yol, tezleri, makaleleri ve seminer yazıları.',
-  govde: `${kutuBaslik({ ad: 'Hakkımda', renk: '#cf3a21', sira: 7 })}
+  govde: `${kutuBaslik({ ad: 'Hakkımda', kutu: 'hakkimda', sira: 7 })}
 <section class="orta hak-giris"><h2>${kacir(H.unvan)}</h2><p>${kacir(H.tanitim)}</p>
 <nav class="hak-profil" aria-label="Akademik profiller ve ders notları">${PROFILLER.filter(([k]) => P[k]).map(([k, a]) => `<a ${v.git(P[k])}>${a}</a>`).join('')}</nav></section>
 <section class="hak-yol" id="yolculuk" aria-label="Özgeçmiş"><div class="orta hak-yol-ic">

@@ -87,18 +87,19 @@ export async function mesajlar({ rozet }) {
   return { baslik: 'Mesajlar', govde: [bas('Mesajlar', '“Soru sor” sayfasından yazılanlar.'), sekme, not, ul] };
 }
 
-/* ---------- belgeler: sözlük, özgeçmiş, sayfa metinleri, ayarlar ---------- */
+/* ---------- belgeler: sözlük, özgeçmiş, sayfa metinleri, görünüm, ayarlar ---------- */
 /**
  * Kaydet çubuğu, çakışma ve eski sürümler hepsinde aynıdır.
- * kur(deger, degisti): {dugum, al()}. degisti(): bir alan değişti
+ * kur(deger, degisti): {dugum, al(), yenile?(deger), kapat?()}. degisti(): bir alan değişti.
+ * yenile varsa sayfa baştan çizilmez ve bir şeyin değişip değişmediğini kendisi söyler: degisti(false) eski hâle dönüldü demektir
  */
-async function belgeSayfasi({ ad, baslik, giris, kur, ustDugme }) {
+export async function belgeSayfasi({ ad, baslik, giris, kur, ustDugme }) {
   let b = await iste(`GET belge?ad=${ad}`), kirli = false, f;
   const yer = h('div', { class: 'belge' }), hata = h('p', { class: 'hata', role: 'alert' });
   const cubuk = h('div', { class: 'kaydet-cubugu', hidden: true }, h('p', null, 'Kaydedilmemiş değişiklik var.'), hata, h('div', { class: 'dugmeler' }, dugme('Kaydet', () => kaydet(), 'sari'), dugme('Vazgeç', async () => { if (await sor('Değişiklikler silinsin mi?', 'Son kaydettiğiniz hâle dönülür.', 'Değişiklikleri sil', { tehlike: true })) ciz(b.deger); }, 'cam')));
-  const degisti = () => { kirli = true; cubuk.hidden = false; };
-  const ciz = (deger, yeni = false) => { f = kur(structuredClone(deger), degisti); yer.replaceChildren(...[f.dugum].flat(9).filter(Boolean)); kirli = yeni; cubuk.hidden = !yeni; hata.textContent = ''; };
-  yer.addEventListener('input', (e) => { if (!e.target.closest('[data-gecici]')) degisti(); });
+  const degisti = (x = true) => { kirli = x; cubuk.hidden = !x; };
+  const ciz = (deger, yeni = false) => { if (f?.yenile) { f.yenile(structuredClone(deger), !yeni); degisti(yeni); hata.textContent = ''; return; } f = kur(structuredClone(deger), degisti); yer.replaceChildren(...[f.dugum].flat(9).filter(Boolean)); kirli = yeni; cubuk.hidden = !yeni; hata.textContent = ''; };
+  yer.addEventListener('input', (e) => { if (!f.yenile && !e.target.closest('[data-gecici]')) degisti(); });
   async function kaydet(surum = b.surum) {
     hata.textContent = '';
     try { b = await iste('PUT belge', { ad, surum, deger: f.al() }); ciz(b.deger); haber('Kaydedildi, sitede görünüyor'); return true; }

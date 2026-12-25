@@ -86,7 +86,7 @@ let resimler, ad = null; const zorla = /[?&]3b/.test(location.search);
 function resimliMod() {
   if (resimler) return; y3 = null; KOK.classList.remove('uc3'); $('canvas', sahne)?.remove();
   const yon = innerWidth / innerHeight > 1.05 ? 'y' : 'd';
-  resimler = DURAKLAR.map((_, i) => { const r = new Image(); r.className = 'kare'; r.alt = ''; r.decoding = 'async'; r.loading = i < 2 ? 'eager' : 'lazy'; r.src = `varlik/gorsel/durak-${i}-${yon}.webp`; r.style.opacity = i === Math.max(0, etkin) ? 1 : 0; sahne.append(r); return r; });
+  resimler = DURAKLAR.map((_, i) => { const r = new Image(); r.className = 'kare'; r.alt = ''; r.decoding = 'async'; r.loading = i < 2 ? 'eager' : 'lazy'; r.src = new URL(`../gorsel/durak-${i}-${yon}.webp`, import.meta.url); r.style.opacity = i === Math.max(0, etkin) ? 1 : 0; sahne.append(r); return r; });
 }
 async function sahneAc() {
   try {
@@ -168,6 +168,6 @@ new IntersectionObserver(([e]) => { gorunur = e.isIntersecting; if (!gorunur) du
 olc(); document.fonts.ready.then(olc); s = kis(ekran(), 0, toplam); u = uBul(s);
 if (/^#durak-\d$/.test(location.hash)) { s = durakYeri(+location.hash.slice(-1)); requestAnimationFrame(() => git(s)); }
 requestAnimationFrame(kare);
-if (sakin || navigator.connection?.saveData) resimliMod();
+if (sakin || navigator.connection?.saveData || 'bak' in KOK.dataset) resimliMod(); // yönetimdeki önizlemede de resimler yeter
 else { const ac = () => (window.requestIdleCallback || ((f) => setTimeout(f, 120)))(sahneAc, { timeout: 900 }); if (document.readyState === 'complete') ac(); else addEventListener('load', ac, { once: true }); }
 window.__yol = { git, uBul, durakYeri, bilgi: () => ({ s, u, hazir: !!y3, resim: !!resimler, kalite: y3?.kalite }) };

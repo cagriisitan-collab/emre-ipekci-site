@@ -1,6 +1,6 @@
 // Özgeçmiş kaydırıldıkça kırmızı kutu haritada yol alır. Harita tuvale çizilir: tarayıcının zorla koyu modu renklerini bozamaz.
 import { GEN, YUK, TURKIYE, KOMSU } from '../veri/sinir.mjs';
-import { renk, SAM, temaDegisince } from './parca/tema.js';
+import { renk, SAM, temaDegisince, yaziTipi } from './parca/tema.js';
 const T = document.querySelector('#harita'), c = T.getContext('2d'), L = [...document.querySelectorAll('[data-d]')], sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // yolun şehirleri ve seminer noktaları sayfayla birlikte gelir: [ad, x, y]. Haritada yeri olmayan durakta kutu bir önceki şehirde bekler
 const YOL = JSON.parse(T.dataset.yol), SEM = JSON.parse(T.dataset.sem).filter(Boolean); YOL.forEach((s, i) => { YOL[i] = s || YOL[i - 1] || YOL.find(Boolean) || ['Samsun', 556.5, 93.9]; });
@@ -13,7 +13,7 @@ let p = 0, hedef = 0, calisiyor = false, k = 1, zemin, R;
 
 function hazirla() {
   const g = T.clientWidth, d = Math.min(3, devicePixelRatio || 1); T.width = Math.round(g * d); T.height = Math.round((g * d * YUK) / GEN); k = T.width / GEN;
-  R = { kara: renk('--kara'), komsu: renk('--komsu'), yazi: renk('--yazi'), petrol: renk('--cubuk') };
+  R = { kara: renk('--kara'), komsu: renk('--komsu'), yazi: renk('--yazi'), petrol: renk('--cubuk'), yol: renk('--kirmizi'), sehir: renk('--petrol'), met: yaziTipi('--met') };
   zemin = document.createElement('canvas'); zemin.width = T.width; zemin.height = T.height; const z = zemin.getContext('2d'); z.scale(k, k);
   z.fillStyle = R.komsu; z.fill(new Path2D(KOMSU)); z.globalCompositeOperation = 'destination-in';
   const x = z.createLinearGradient(0, 0, GEN, 0); [[0, 0], [0.1, 1], [0.9, 1], [1, 0]].forEach(([a, b]) => x.addColorStop(a, `rgba(0,0,0,${b})`)); z.fillStyle = x; z.fillRect(0, 0, GEN, YUK);
@@ -24,13 +24,13 @@ function hazirla() {
 const daire = (x, y, r, d, s, w) => { c.beginPath(); c.arc(x, y, r, 0, 7); if (d) { c.fillStyle = d; c.fill(); } if (s) { c.strokeStyle = s; c.lineWidth = w; c.stroke(); } };
 function ciz() {
   const dar = T.clientWidth < 620, e = Math.round(p), etkin = YOL[e][0]; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, T.width, T.height); c.drawImage(zemin, 0, 0); c.scale(k, k);
-  c.lineCap = 'round'; c.strokeStyle = '#cf3a21'; c.lineWidth = dar ? 7 : 5; Y.forEach((y, i) => { const t = Math.min(1, Math.max(0, p - i)); if (t <= 0 || y.u < 1) return; c.setLineDash([y.u * t, y.u + 9]); c.stroke(y.p); }); c.setLineDash([]);
+  c.lineCap = 'round'; c.strokeStyle = R.yol; c.lineWidth = dar ? 7 : 5; Y.forEach((y, i) => { const t = Math.min(1, Math.max(0, p - i)); if (t <= 0 || y.u < 1) return; c.setLineDash([y.u * t, y.u + 9]); c.stroke(y.p); }); c.setLineDash([]);
   for (const [, x, y] of SEM) daire(x, y, dar ? 8 : 6, '#efb32a', '#10242b', 2);
-  for (const s of Object.keys(AD)) daire(...SEHIR[s], dar ? 11 : 9, '#fff', s === etkin ? '#cf3a21' : '#0b3f47', 5);
-  c.font = `700 ${dar ? 34 : 21}px Metin, Arial`; c.textAlign = 'center'; c.lineJoin = 'round';
+  for (const s of Object.keys(AD)) daire(...SEHIR[s], dar ? 11 : 9, '#fff', s === etkin ? R.yol : R.sehir, 5);
+  c.font = `700 ${dar ? 34 : 21}px ${R.met}`; c.textAlign = 'center'; c.lineJoin = 'round';
   for (const [s, [x, y]] of Object.entries(AD)) { const X = SEHIR[s][0] + x, Z = SEHIR[s][1] + y * (dar ? 1.12 : 1) + (dar && y > 0 ? 8 : 0); c.strokeStyle = R.kara; c.lineWidth = dar ? 10 : 6; c.strokeText(s, X, Z); c.fillStyle = R.yazi; c.fillText(s, X, Z); }
   const i = Math.max(0, Math.min(Y.length - 1, Math.floor(p))), q = Y[i]?.u > 1 ? Y[i].e.getPointAtLength(Y[i].u * (p - i)) : { x: YOL[i][1], y: YOL[i][2] }, b = dar ? 1.45 : 1;
-  c.save(); c.translate(q.x, q.y); c.scale(b, b); c.fillStyle = '#cf3a21'; c.fillRect(-31, -13, 62, 26); c.fillStyle = 'rgba(0,0,0,.28)'; for (let a = -24; a < 28; a += 9) c.fillRect(a, -11, 4, 22); c.strokeStyle = '#fff'; c.lineWidth = 3; c.strokeRect(-31, -13, 62, 26); c.restore();
+  c.save(); c.translate(q.x, q.y); c.scale(b, b); c.fillStyle = R.yol; c.fillRect(-31, -13, 62, 26); c.fillStyle = 'rgba(0,0,0,.28)'; for (let a = -24; a < 28; a += 9) c.fillRect(a, -11, 4, 22); c.strokeStyle = '#fff'; c.lineWidth = 3; c.strokeRect(-31, -13, 62, 26); c.restore();
   L.forEach((l, j) => l.classList.toggle('etkin', j === e));
 }
 function bul() {
@@ -40,4 +40,5 @@ function bul() {
 function kare() { const f = hedef - p; p = sakin || Math.abs(f) < 0.002 ? hedef : p + f * 0.14; ciz(); if (p !== hedef) requestAnimationFrame(kare); else calisiyor = false; }
 const tetik = () => { bul(); if (!calisiyor && p !== hedef) { calisiyor = true; requestAnimationFrame(kare); } }, yeniden = () => { hazirla(); bul(); p = hedef; ciz(); };
 addEventListener('scroll', tetik, { passive: true }); let g = 0; new ResizeObserver(() => { if (T.clientWidth !== g) { g = T.clientWidth; yeniden(); } }).observe(T);
-temaDegisince(yeniden); document.fonts.load('700 20px Metin', 'İıŞş').then(yeniden);
+const yazili = () => document.fonts.load(`700 20px ${yaziTipi('--met')}`, 'İıŞş').then(yeniden, yeniden);
+temaDegisince(yazili); yazili();

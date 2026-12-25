@@ -1,4 +1,4 @@
-// Tek parça belgeler: sözlük, özgeçmiş, sayfa metinleri, ayarlar. Her birinin varsayılanı kodda, değiştirilmiş hâli veri tabanındadır.
+// Tek parça belgeler: sözlük, özgeçmiş, sayfa metinleri, görünüm, ayarlar. Her birinin varsayılanı kodda, değiştirilmiş hâli veri tabanındadır.
 import { SOZLUK } from '../veri/sozluk.mjs';
 import { HOCA } from '../veri/hoca.mjs';
 import { METINLER, METIN } from '../veri/metinler.mjs';
@@ -6,6 +6,7 @@ import { KONULAR } from '../veri/konu.mjs';
 import { SEHIR } from '../veri/harita.mjs';
 import { ARACLAR } from '../veri/site.mjs';
 import { bagTemiz } from '../govde.mjs';
+import { gorunumKisa } from '../gorunum.mjs';
 import { Hata } from './hata.mjs';
 
 const yazi = (x, n, ad, zorunlu = false) => { const m = String(x ?? '').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').replace(/\s*\n\s*/g, ' ').trim(); if (zorunlu && !m) throw new Hata(400, `${ad} boş kalamaz.`); if (m.length > n) throw new Hata(400, `${ad} en çok ${n} karakter olabilir, şu an ${m.length}.`); return m; };
@@ -41,6 +42,7 @@ export const BELGE = {
     ad: 'Sayfa metinleri', varsayilan: METIN,
     temiz: (d) => Object.fromEntries(METINLER.map(([k, bolum, alan, v, n]) => [k, yazi(d[k] ?? v, n, `${bolum}, ${alan.toLocaleLowerCase('tr')}`, true)])),
   },
+  gorunum: { ad: 'Görünüm', varsayilan: {}, sahip: true, temiz: gorunumKisa }, // yalnız özgünden farklı olanlar durur
   ayarlar: {
     ad: 'Ayarlar', varsayilan: { yorumlar: true, bildirim: '' }, sahip: true,
     temiz: (d) => { const b = yazi(d.bildirim, 200, 'E-posta adresi'); if (b && !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>".]{2,}$/.test(b)) throw new Hata(400, 'E-posta adresi eksik ya da yanlış yazılmış.'); return { yorumlar: d.yorumlar !== false, bildirim: b }; },

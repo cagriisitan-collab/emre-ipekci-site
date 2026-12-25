@@ -5,7 +5,8 @@ import { yaziSayfasi, haberSayfasi } from '../sayfalar/_yazi.mjs';
 import bulunamadi from '../sayfalar/404.mjs';
 import { KONULAR } from '../veri/konu.mjs';
 import { kacir, sade } from '../js/parca/metin.js';
-import { govdeHtml, ozetCikar, ilkGorsel } from '../govde.mjs';
+import { govdeHtml, govdeYazilari, ozetCikar, ilkGorsel } from '../govde.mjs';
+import { metinRengi } from '../gorunum.mjs';
 import { VARSAYILAN } from '../baglam.mjs';
 import { vt } from './db.mjs';
 import { BELGE } from './belgeler.mjs';
@@ -17,11 +18,15 @@ import { YAPI, DOSYA, BETIK } from './surum.gen.mjs';
 export const RESMI = 'www.emreipekci.com';
 const surum = (y) => DOSYA[y] || y;
 
+/** Sayfanın güvenlik kuralı. ata: sayfayı içinde gösterebilecek yer */
+const kural = (ata) => `default-src 'none'; script-src 'self' ${BETIK.map((b) => `'${b}'`).join(' ')}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors ${ata}; object-src 'none'`;
 const GUVENLI = {
-  'content-security-policy': `default-src 'none'; script-src 'self' ${BETIK.map((b) => `'${b}'`).join(' ')}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`,
+  'content-security-policy': kural("'none'"),
   'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'referrer-policy': 'strict-origin-when-cross-origin', 'cross-origin-opener-policy': 'same-origin',
   'permissions-policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()', 'strict-transport-security': 'max-age=31536000',
 };
+/** Görünüm bölümündeki önizleme, yönetim sayfasının içinde açılır; başka bir site yine gösteremez */
+export const BAK_BASLIK = { 'content-security-policy': kural("'self'"), 'x-frame-options': 'SAMEORIGIN', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' };
 export const html = (govde, durum = 200, ek = {}) => new Response(govde, { status: durum, headers: { 'content-type': 'text/html; charset=utf-8', ...GUVENLI, ...ek } });
 
 /* Yayındaki içeriğin listesi: bellekte tutulur, içerik sürümü değişince yenilenir */
@@ -40,7 +45,7 @@ async function icerikAl(db, hemen) {
   bellek = { surum: s, zaman: Date.now(), v: {
     yazilar: L.results.filter((r) => r.tur === 'yazi').map((r) => [r.baslik, r.kisa, r.konu || 'G', r.tarih, !!r.metin]),
     haberler: L.results.filter((r) => r.tur === 'haber').map(({ kisa, baslik, ozet, tarih, gorsel }) => ({ kisa, baslik, ozet: ozet || metinden.get(kisa)?.ozet || '', tarih, gorsel: gorsel || metinden.get(kisa)?.gorsel || '' })),
-    sozluk: belge.sozluk.terimler, hoca: belge.ozgecmis, metin: belge.metinler, ayar: { ...belge.ayarlar, sozlukOnayli: belge.sozluk.onayli },
+    sozluk: belge.sozluk.terimler, hoca: belge.ozgecmis, metin: belge.metinler, gorunum: belge.gorunum, ayar: { ...belge.ayarlar, sozlukOnayli: belge.sozluk.onayli },
   } };
   return bellek;
 }
@@ -61,12 +66,12 @@ const ONBELLEK = { 'cache-control': 'public, max-age=0, must-revalidate' };
 
 /** Yazı ya da haber satırından sayfa */
 export async function tekSayfa(db, v, r, onizleme = false) {
-  const g = govdeOku(r.govde), y = { baslik: r.baslik || 'Başlıksız', kisa: r.kisa, tarih: r.tarih, html: g ? govdeHtml(g) : '', ozet: r.ozet || (g ? ozetCikar(g) : ''), gorsel: r.gorsel || (g ? ilkGorsel(g) : ''), onizleme };
-  if (r.tur === 'haber') return haberSayfasi(v, { ...y, gorsel: r.gorsel });
-  const konu = [...(r.konu || 'G')], sira = v.yazilar.findIndex((x) => x[1] === r.kisa), k = (x) => x && { adres: v.adres(x[1]), baslik: x[0], renk: KONULAR[x[2][0]][2] };
+  const g = govdeOku(r.govde), y = { baslik: r.baslik || 'Başlıksız', kisa: r.kisa, tarih: r.tarih, html: g ? govdeHtml(g, metinRengi(v.gorunum)) : '', ozet: r.ozet || (g ? ozetCikar(g) : ''), gorsel: r.gorsel || (g ? ilkGorsel(g) : ''), onizleme }, tipler = g ? govdeYazilari(g) : [];
+  if (r.tur === 'haber') return { ...haberSayfasi(v, { ...y, gorsel: r.gorsel }), tipler };
+  const konu = [...(r.konu || 'G')], sira = v.yazilar.findIndex((x) => x[1] === r.kisa), k = (x) => x && { adres: v.adres(x[1]), baslik: x[0], konu: x[2][0] };
   const benzer = v.yazilar.filter((x) => x[1] !== r.kisa && x[2].includes(konu[0])).sort((a, b) => Math.abs(Date.parse(a[3]) - Date.parse(r.tarih)) - Math.abs(Date.parse(b[3]) - Date.parse(r.tarih))).slice(0, 5);
   const yorum = v.ayar.yorumlar !== false && !onizleme ? (await db.prepare('SELECT no, ust, ad, tarih, metin FROM yorum WHERE yazi = ? ORDER BY no LIMIT 400').bind(r.kisa).all()).results : [];
-  return yaziSayfasi(v, { ...y, konu, benzer, yorum, onceki: sira >= 0 ? k(v.yazilar[sira + 1]) : null, sonraki: sira > 0 ? k(v.yazilar[sira - 1]) : null });
+  return { ...yaziSayfasi(v, { ...y, konu, benzer, yorum, onceki: sira >= 0 ? k(v.yazilar[sira + 1]) : null, sonraki: sira > 0 ? k(v.yazilar[sira - 1]) : null }), tipler };
 }
 
 /** Ziyaretçi isteği */

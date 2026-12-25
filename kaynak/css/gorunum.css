@@ -1,0 +1,4 @@
+/* Görünüm bölümünden gelen yazı renkleri. Renkli yüzeylerde ve yolculukta başlık ile bağlantı, yüzeyin kendi yazı rengini alır. */
+.kadraj, .merak, .tz-no, .tz-ucret, .tz-inco, .ogrenci, .hak-sem, .kutu, .alt, .cekmece, .ad-onizle { --bc: currentColor; --ac: currentColor; --lc: currentColor; }
+main :is(p, dd, .icerik, .yazi-kunye, .hak-profil) a:not(.dugme) { color: var(--lc, currentColor); text-decoration-line: var(--ld, underline); }
+main :is(p, dd, .icerik, .yazi-kunye, .hak-profil) a:not(.dugme):hover { text-decoration-line: underline; }

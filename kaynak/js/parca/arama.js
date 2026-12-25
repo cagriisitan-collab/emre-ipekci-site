@@ -1,6 +1,7 @@
 // Site içi arama: araçlar, sözlük, yazılar
 import { KONULAR, tarih } from '../../veri/konu.mjs';
 import { ARACLAR, MENU } from '../../veri/site.mjs';
+import { r, rr } from '../../veri/renk.mjs';
 import { puan, sozcukler, vurgula, sade, kacir } from './metin.js';
 import { veriAl, sayfa } from './veri.js';
 
@@ -14,20 +15,20 @@ function ara(soru) {
   return { S, arac: sec(ARACLAR, (a) => `${a.ad} ${a.kisa} ${a.ara}`, 3), terim: sec(V.sozluk, (t) => `${t[0]} ${t[1]}`, 5), haber: sec(V.haberler, (h) => h[0], 4), yazi: sec(V.yazilar, (y) => `${y[0]} ${[...y[2]].map((k) => KONULAR[k][0]).join(' ')}`, 12) };
 }
 const dis = (u) => (u.startsWith('http') ? ' target="_blank" rel="noopener"' : '');
-const satir = (u, r, b, a) => `<a href="${kacir(u)}"${dis(u)} style="--r:${r};--c:url(#c${r.slice(1)})"><b>${b}</b>${a ? `<span>${a}</span>` : ''}</a>`;
+const satir = (u, r, b, a) => `<a href="${kacir(u)}"${dis(u)} style="${r}"><b>${b}</b>${a ? `<span>${a}</span>` : ''}</a>`;
 
 export function kur(pencere) {
   pencere.innerHTML = '<div class="ara-ust"><input type="search" aria-label="Sitede ara" placeholder="Bir terim, konu ya da soru yazın" autocomplete="off" spellcheck="false"><button type="button">Kapat</button></div><div class="ara-sonuc" aria-live="polite"></div>';
   const g = pencere.querySelector('input'), o = pencere.querySelector('.ara-sonuc'); let sira = -1;
   const ciz = () => {
-    const r = ara(g.value); sira = -1;
-    if (!r) { o.innerHTML = `<h3>Araçlar</h3>${ARACLAR.map((a) => satir(sayfa(a.dosya), '#efb32a', a.ad, a.kisa)).join('')}<h3>Sayfalar</h3>${[...(V.haberler.length ? [['haberler.html', 'Haberler']] : []), ...MENU].map(([d, a]) => satir(sayfa(d), '#0b3f47', a)).join('')}`; return; }
-    const { S } = r;
+    const bulunan = ara(g.value); sira = -1;
+    if (!bulunan) { o.innerHTML = `<h3>Araçlar</h3>${ARACLAR.map((a) => satir(sayfa(a.dosya), rr('sari'), a.ad, a.kisa)).join('')}<h3>Sayfalar</h3>${[...(V.haberler.length ? [['haberler.html', 'Haberler']] : []), ...MENU].map(([d, a]) => satir(sayfa(d), rr('petrol'), a)).join('')}`; return; }
+    const { S } = bulunan;
     const p = [
-      r.arac.length && `<h3>Araçlar</h3>${r.arac.map((a) => satir(sayfa(a.dosya), '#efb32a', vurgula(a.ad, S), a.kisa)).join('')}`,
-      r.terim.length && `<h3>Sözlük</h3>${r.terim.map((t) => satir(terimAdres(t[0]), '#cf3a21', vurgula(t[0], S), kacir(t[2]))).join('')}`,
-      r.haber.length && `<h3>Haberler</h3>${r.haber.map((h) => satir(h[1], '#0b3f47', vurgula(h[0], S), tarih(h[3]))).join('')}`,
-      r.yazi.length && `<h3>Yazılar</h3>${r.yazi.map((y) => satir(y[1], KONULAR[y[2][0]][2], vurgula(y[0], S), `${KONULAR[y[2][0]][0]}, ${tarih(y[3])}`)).join('')}`,
+      bulunan.arac.length && `<h3>Araçlar</h3>${bulunan.arac.map((a) => satir(sayfa(a.dosya), rr('sari'), vurgula(a.ad, S), a.kisa)).join('')}`,
+      bulunan.terim.length && `<h3>Sözlük</h3>${bulunan.terim.map((t) => satir(terimAdres(t[0]), rr('kirmizi'), vurgula(t[0], S), kacir(t[2]))).join('')}`,
+      bulunan.haber.length && `<h3>Haberler</h3>${bulunan.haber.map((h) => satir(h[1], rr('petrol'), vurgula(h[0], S), tarih(h[3]))).join('')}`,
+      bulunan.yazi.length && `<h3>Yazılar</h3>${bulunan.yazi.map((y) => satir(y[1], r(y[2][0]), vurgula(y[0], S), `${KONULAR[y[2][0]][0]}, ${tarih(y[3])}`)).join('')}`,
     ].filter(Boolean);
     o.innerHTML = p.join('') || `<p class="ara-bos">“${g.value.replace(/[<>&]/g, '')}” için sonuç yok. Daha kısa bir sözcük deneyin ya da <a href="${sayfa('soru-sor.html')}" style="display:inline;padding:0;text-decoration:underline">Emre Hoca’ya sorun</a>.</p>`;
   };

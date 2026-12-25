@@ -13,9 +13,10 @@ import { kacir } from './js/parca/metin.js';
  * @param {object} i
  * @param {Array}  i.yazilar  [başlık, kısa adres, konu kodları, tarih, metni bu sitede mi][], en yeni en üstte
  * @param {Array}  i.haberler {kisa, baslik, ozet, tarih, gorsel}[], en yeni en üstte
+ * @param {object|null} i.gorunum yönetimde seçilen yazı tipi ve renkler (gorunum.mjs); yoksa özgün görünüm
  * @param {object|null} i.canli sunucuda çalışırken {surum, resmi}; düz HTML üretilirken null
  */
-export function baglam({ yazilar, haberler = [], sozluk, hoca, metin, ayar = {}, canli = null }) {
+export function baglam({ yazilar, haberler = [], sozluk, hoca, metin, ayar = {}, gorunum = null, canli = null }) {
   const var_ = new Map(yazilar.map((y) => [y[1], y])), no = kutuNolari(yazilar);
   const adres = (kisa) => {
     if (canli) return var_.get(kisa)?.[4] ? `/${kisa}/` : `${BLOG}${kisa}/`;
@@ -24,7 +25,7 @@ export function baglam({ yazilar, haberler = [], sozluk, hoca, metin, ayar = {},
   /** Bağlantının öznitelikleri: başka siteye gidiyorsa yeni sekmede açılır */
   const git = (u) => (u.startsWith('http') ? `href="${kacir(u)}" target="_blank" rel="noopener"` : `href="${kacir(u)}"`);
   return {
-    yazilar, haberler, sozluk, hoca, ayar, canli, no, adres, git,
+    yazilar, haberler, sozluk, hoca, ayar, gorunum, canli, no, adres, git,
     n: yazilar.length,
     yazi: (kisa) => var_.get(kisa),
     /** Yazı yayındaysa ona bağlantı, değilse hiçbir şey */

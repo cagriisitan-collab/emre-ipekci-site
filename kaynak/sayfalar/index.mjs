@@ -85,7 +85,7 @@ ${haberler(v)}<section class="merak" aria-labelledby="merak-b">
 <div class="orta">
 <h2 id="merak-b">${v.metin('merakb')}</h2>
 <button type="button" class="buyuk-ara" data-ara><span>Örneğin: konşimento, staj</span></button>
-<ul class="konular">${['D', 'K', 'H', 'R', 'M', 'P', 'T', 'Y', 'U', 'N', 'O', 'Q'].map((k) => `<li><a href="yazilar.html#${KONULAR[k][1]}" style="${r(KONULAR[k][2])}">${KONULAR[k][0]} <span>${v.konuSay(k)}</span></a></li>`).join('')}</ul>
+<ul class="konular">${['D', 'K', 'H', 'R', 'M', 'P', 'T', 'Y', 'U', 'N', 'O', 'Q'].map((k) => `<li><a href="yazilar.html#${KONULAR[k][1]}" style="${r(k)}">${KONULAR[k][0]} <span>${v.konuSay(k)}</span></a></li>`).join('')}</ul>
 </div>
 </section>
 

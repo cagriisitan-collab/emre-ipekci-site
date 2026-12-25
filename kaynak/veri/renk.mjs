@@ -1,9 +1,21 @@
-// Samsung İnternet koyu modda siteleri zorla karartır ve bunu kapatmanın bir yolu yoktur.
-// Yalnız o tarayıcıda (html.sam) renkli parçalar, rengi bir SVG süzgecinden alır: süzgeç karartmadan sonra
-// uygulandığı için renk olduğu gibi kalır. c…: ne gelirse gelsin tek renk. z…: siyah zemini renge, beyaz yazıyı yazı rengine çevirir.
+// Sitenin renkli parçaları birer kimlikle anılır: t-D deniz yolu konusu, k-yazilar Yazılar sayfasının kutusu, r-sari sarı yüzeyler.
+// Özgün renk burada yazar; yönetimdeki Görünüm bölümü aynı adlı CSS değişkenini (--t-D, --k-yazilar) vererek değiştirir (kaynak/gorunum.mjs).
 import { KONULAR } from './konu.mjs';
-const hex = (h) => h.slice(1);
-export const TEK = [...new Set(['#cf3a21', '#efb32a', '#0b3f47', '#14606b', '#1f63a8', '#2f7d52', '#83bcc2', '#17808a', '#6f969c', '#40565e', '#b4531c', '#ffffff', '#10242b', ...Object.values(KONULAR).map((k) => k[2])])];
-/** Satır içi stil: --r rengin kendisi, --c onu sabitleyen süzgeç */
-export const r = (h) => `--r:${h};--c:url(#c${hex(h)})`;
-export const ZIRH = `<script>(function(){if(!/SamsungBrowser/i.test(navigator.userAgent)&&!/[?&]sam\\b/.test(location.search))return;document.documentElement.classList.add('sam');var h=function(c){return[0,2,4].map(function(i){return parseInt(c.substr(i,2),16)/255})},f=function(id,a,b){a=h(a);b=h(b);return'<filter id="'+id+'" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k,i){return'<feFunc'+k+' type="linear" slope="'+(b[i]-a[i]).toFixed(4)+'" intercept="'+a[i].toFixed(4)+'"/>'}).join('')+'</feComponentTransfer></filter>'};document.write('<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+'${TEK.map(hex).join(' ')}'.split(' ').map(function(c){return f('c'+c,c,c)}).join('')+f('zk','cf3a21','ffffff')+f('zp','14606b','ffffff')+f('zs','efb32a','10242b')+'<filter id="zg" color-interpolation-filters="sRGB"><feComponentTransfer>'+['R','G','B'].map(function(k){return'<feFunc'+k+' type="linear" slope="1.55" intercept="-.06"/>'}).join('')+'</feComponentTransfer></filter></svg>')})()</script>`;
+
+/** Sayfa başlığı kutuları: [ad, özgün renk] */
+export const KUTULAR = {
+  haberler: ['Haberler', '#0b3f47'], yazilar: ['Yazılar', '#1f63a8'], araclar: ['Araçlar', '#0b3f47'], sozluk: ['Sözlük', '#b4531c'], hakkimda: ['Hakkımda', '#cf3a21'], soru: ['Soru sor', '#2f7d52'],
+  incoterms: ['Incoterms 2020', '#cf3a21'], numara: ['Konteyner numarası', '#2f7d52'], ucret: ['Ücrete esas ağırlık', '#1f63a8'], yok: ['Bulunamayan sayfa', '#40565e'],
+};
+const parlaklik = (h) => { const [r, g, b] = [1, 3, 5].map((i) => { const c = parseInt(h.slice(i, i + 2), 16) / 255; return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+/** Açık renkli kutunun üstüne koyu yazı gelir */
+export const koyuYazi = (renk) => parlaklik(renk) > 0.24;
+
+/** Satır içi stil, konu rengi: --r rengin kendisi, --c onu Samsung'da sabitleyen süzgeç */
+export const r = (k) => `--r:var(--t-${k},${KONULAR[k][2]});--c:url(#t-${k})`;
+/** Satır içi stil, sitenin ana renklerinden biri: petrol, kirmizi, sari */
+export const rr = (ad) => `--r:var(--${ad});--c:url(#r-${ad})`;
+/** Satır içi stil, sayfa başlığı kutusu */
+export const kutuRenk = (ad) => `--renk:var(--k-${ad},${KUTULAR[ad][1]});--kyz:var(--ky-${ad},var(--ky,#fffdf6));--c:url(#k-${ad})`;
+/** Satır içi stil, yazının kendi sayfasındaki kutu: rengi konusundan */
+export const konuKutu = (k) => `--renk:var(--t-${k},${KONULAR[k][2]});--kyz:var(--ty-${k},var(--ky,${koyuYazi(KONULAR[k][2]) ? '#10242b' : '#fffdf6'}));--c:url(#t-${k})`;
