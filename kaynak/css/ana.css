@@ -5,12 +5,13 @@
 .ana .ust[data-ton=dolu] { background: var(--ust-z, var(--zemin)); --ust-renk: var(--ust-y, var(--yazi)); }
 .ana .ust:not([data-ton=dolu]) { --rc: currentColor; --nc: currentColor; }
 
-.yol { position: relative; height: calc(var(--boy) * 100vh); height: calc(var(--boy) * 100lvh); --alt-pay: 0px; }
-@supports (height: 100dvh) { .yol { --alt-pay: calc(100lvh - 100dvh); } }
-.kadraj { position: sticky; top: 0; height: 100vh; height: 100lvh; overflow: hidden; background: #0d3b45; color: #fff; isolation: isolate; }
+/* sahne bir ekran boyundadır, sayfa olağan biçimde kayar; geniş ekranda alttaki bölümün ucu görünür */
+.yol { height: 100vh; height: 100svh; min-height: 17rem; }
+@media (min-aspect-ratio: 21/20) and (min-height: 40rem) { .yol { height: calc(100vh - 3.2rem); height: calc(100svh - 3.2rem); } }
+.kadraj { position: relative; height: 100%; overflow: hidden; background: #0d3b45; color: #fff; isolation: isolate; }
 .kadraj[data-ton=koyu] { color: var(--murekkep); }
 .sahne, .sahne picture, .sahne img, .sahne canvas { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
-.sahne img { object-fit: cover; height: calc(100% - var(--alt-pay)); object-position: 50% 100%; }
+.sahne img { object-fit: cover; object-position: 50% 100%; }
 .sahne img.kare { transition: opacity .5s; }
 .sahne canvas { opacity: 0; transition: opacity .7s; }
 .sahne canvas.hazir { opacity: 1; }
@@ -44,7 +45,7 @@
 .emisyon .vurgu { color: #efb32a; }
 
 /* takip bandı */
-.takip { position: absolute; z-index: 3; left: var(--kenar); right: var(--kenar); bottom: calc(1.1rem + env(safe-area-inset-bottom) + var(--alt-pay)); display: grid; grid-template-columns: auto 1fr minmax(15.5rem, auto) auto; align-items: center; gap: 1.6rem; color: #fff; background: rgb(7 45 52 / .88); border-radius: var(--kose-b); padding: .55rem; }
+.takip { position: absolute; z-index: 3; left: var(--kenar); right: var(--kenar); bottom: calc(1.1rem + env(safe-area-inset-bottom)); display: grid; grid-template-columns: auto 1fr minmax(15.5rem, auto) auto; align-items: center; gap: 1.6rem; color: #fff; background: rgb(7 45 52 / .88); border-radius: var(--kose-b); padding: .55rem; }
 .takip-oynat { width: 3rem; height: 3rem; display: grid; place-items: center; border: 0; border-radius: var(--dk, var(--kose)); background: var(--sari); color: var(--sari-y); }
 .hat { position: relative; height: 3rem; margin-inline: 1.9rem; }
 .hat::before, .hat-dolu { content: ""; position: absolute; left: 0; top: .95rem; height: 4px; width: 100%; background: rgb(255 255 255 / .32); }
@@ -54,9 +55,7 @@
 .hat a.gecti::before { background: #efb32a; border-color: #efb32a; }
 .hat a:hover span, .hat a[aria-current] span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .hat-kutu { position: absolute; top: calc(.95rem - 9px); left: calc(var(--ilerleme, 0) * 100%); width: 40px; height: 15px; margin-left: -20px; pointer-events: none; background: repeating-linear-gradient(90deg, rgb(0 0 0 / .22) 0 2px, transparent 2px 5px), #cf3a21; box-shadow: 0 0 0 2px #fff; }
-.takip-oynat[hidden] + .hat { grid-column: 1 / 3; } /* hareket azaltılmışsa oynat düğmesi yok */
 .takip-tam { width: 3rem; height: 3rem; display: grid; place-items: center; background: none; border: 0; color: inherit; }
-:fullscreen .ust { opacity: 0; pointer-events: none; }
 .takip-yazi { display: grid; line-height: 1.3; }
 .takip-yazi b { font-weight: 700; }
 .takip-yazi span { font-size: .95rem; }
@@ -70,7 +69,6 @@
   .metin .baglar { gap: 0 1.3rem; }
   .takip { grid-template-columns: auto 1fr; gap: .15rem .9rem; padding: .5rem; padding-right: 1.1rem; }
   .takip-oynat { grid-row: span 2; }
-  .takip-oynat[hidden] ~ * { grid-column: 1 / -1; }
   .takip-tam { display: none; }
   .hat { height: 1.3rem; order: 3; margin-inline: .4rem .5rem; }
   .hat::before, .hat-dolu { top: .55rem; }
@@ -98,7 +96,7 @@
   .metin .dugme { min-height: 2.5rem; padding: .4rem 1rem; }
   .emisyon { gap: 0; font-size: .88rem; }
   .emisyon dd::before { height: .6rem; }
-  .takip { padding: .2rem; bottom: calc(.5rem + env(safe-area-inset-bottom) + var(--alt-pay)); }
+  .takip { padding: .2rem; bottom: calc(.5rem + env(safe-area-inset-bottom)); }
   .takip-oynat, .takip-tam { height: 2.5rem; }
   .hat { height: 2.5rem; }
   .hat::before, .hat-dolu { top: .62rem; }

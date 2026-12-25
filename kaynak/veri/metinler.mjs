@@ -2,7 +2,7 @@
 // [anahtar, bölüm, alanın adı, varsayılan metin, en çok harf]. {n}: yazı sayısı.
 export const METINLER = [
   ['d0b', '1. durak: Bahçe', 'Başlık', 'Lojistiği bir çuval fındıkla anlatalım', 60],
-  ['d0p', '1. durak: Bahçe', 'Metin', 'Çarşamba Ovası’nda toplandı, Avrupa’da bir çikolatacıya gidecek. Kaydırın, birlikte götürelim.', 220],
+  ['d0p', '1. durak: Bahçe', 'Metin', 'Çarşamba Ovası’nda toplandı, Avrupa’da bir çikolatacıya gidecek. Başlatın, birlikte götürelim.', 220],
   ['d1b', '2. durak: Depo', 'Başlık', 'Depoda mal beklemez, hazırlanır', 60],
   ['d1p', '2. durak: Depo', 'Metin', 'Çuvallar ayıklanır, paletlenir, konteynere yerleşir. Depo yeri seçilirken gümrüğe, fabrikaya ve ticaret merkezine yakınlığa bakılır.', 220],
   ['d2b', '3. durak: Kara yolu', 'Başlık', 'Kapıdan kapıya tek başına giden yol', 60],

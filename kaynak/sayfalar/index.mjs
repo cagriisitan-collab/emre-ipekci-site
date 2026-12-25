@@ -15,7 +15,7 @@ const metinler = (v) => {
   return [
     `<h1>${m('d0b')}</h1>
 <p>${m('d0p')}</p>
-<div class="ilk-dugmeler"><button type="button" class="dugme sari" data-oynat><span class="ok" aria-hidden="true"></span><span data-oynat-ad>Yolculuğu oynat</span></button><button type="button" class="dugme cam" data-ad-ac>Konteynere adınızı yazın</button></div>`,
+<div class="ilk-dugmeler"><button type="button" class="dugme sari" data-oynat><span class="ok" aria-hidden="true"></span><span data-oynat-ad>Yolculuğu başlat</span></button><button type="button" class="dugme cam" data-ad-ac>Konteynere adınızı yazın</button></div>`,
     `<h2>${m('d1b')}</h2>
 <p>${m('d1p')}</p>
 <p class="baglar">${yazi('depo-yonetimi-ve-kurulum-sureci-html', 'Depo nasıl kurulur?')}<a href="konteyner-yukleme.html">Konteyneri kendiniz yükleyin</a></p>`,
@@ -65,15 +65,15 @@ export default (v) => ({
   bas: `<link rel="preload" as="image" href="varlik/gorsel/durak-0-y.webp" media="(min-aspect-ratio: 21/20)" fetchpriority="high">
 <link rel="preload" as="image" href="varlik/gorsel/durak-0-d.webp" media="(max-aspect-ratio: 21/20)" fetchpriority="high">
 `,
-  govde: `<div class="yol" id="yol" style="--boy:${DURAKLAR.reduce((t, d) => t + d.dur + d.yol, 0) + 1}">
+  govde: `<div class="yol" id="yol">
 <div class="kadraj" data-ton="acik">
 <div class="sahne" id="sahne" role="img" aria-label="Çarşamba Ovası’ndan Avrupa’daki bir çikolatacıya giden kırmızı konteynerin üç boyutlu yolculuğu"><picture><source media="(min-aspect-ratio: 21/20)" srcset="varlik/gorsel/durak-0-y.webp"><img id="afis" src="varlik/gorsel/durak-0-d.webp" alt="" width="900" height="1800"></picture></div>
 ${DURAKLAR.map((d, i) => `<div class="pus" style="--pus:${d.pus}${i ? '' : ';--g:1'}"></div>`).join('')}
-<div class="metinler">
+<div class="metinler" aria-live="polite">
 ${metinler(v).map((m, i) => `<section class="metin" id="durak-${i}" data-ton="${DURAKLAR[i].ton}"${i ? '' : ' style="--g:1"'}>\n${m}\n</section>`).join('\n')}
 </div>
 <div class="takip">
-<button type="button" class="takip-oynat" data-oynat aria-label="Yolculuğu oynat"><span class="ok" aria-hidden="true"></span></button>
+<button type="button" class="takip-oynat" data-oynat aria-label="Yolculuğu başlat"><span class="ok" aria-hidden="true"></span></button>
 <nav class="hat" aria-label="Duraklar"><span class="hat-dolu" aria-hidden="true"></span>${DURAKLAR.map((d, i) => `<a href="#durak-${i}" data-git="${i}" style="--x:${(i / 7 * 100).toFixed(2)}%"><span>${d.ad}</span></a>`).join('')}<span class="hat-kutu" aria-hidden="true"></span></nav>
 <p class="takip-yazi" aria-hidden="true"><b data-durum>Fındık toplandı</b><span data-vakit>1. gün, şafak</span></p>
 <button type="button" class="takip-tam" data-tam hidden aria-label="Tam ekran göster" title="Tam ekran göster"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>

@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="varlik/gorsel/simge-180.png">
 <link rel="preload" href="varlik/yazi/baslik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="varlik/yazi/metin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="varlik/css/site.css?v=ef64db6b">
+<link rel="stylesheet" href="varlik/css/site.css?v=3f7d79af">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" as="image" href="varlik/gorsel/durak-0-y.webp" media="(min-aspect-ratio: 21/20)" fetchpriority="high">
 <link rel="preload" as="image" href="varlik/gorsel/durak-0-d.webp" media="(max-aspect-ratio: 21/20)" fetchpriority="high">
@@ -37,15 +37,15 @@
 <button class="menu-dugme" type="button" data-menu aria-expanded="false" aria-controls="cekmece">Menü</button>
 </header>
 <main id="icerik">
-<div class="yol" id="yol" style="--boy:13.15">
+<div class="yol" id="yol">
 <div class="kadraj" data-ton="acik">
 <div class="sahne" id="sahne" role="img" aria-label="Çarşamba Ovası’ndan Avrupa’daki bir çikolatacıya giden kırmızı konteynerin üç boyutlu yolculuğu"><picture><source media="(min-aspect-ratio: 21/20)" srcset="varlik/gorsel/durak-0-y.webp"><img id="afis" src="varlik/gorsel/durak-0-d.webp" alt="" width="900" height="1800"></picture></div>
 <div class="pus" style="--pus:20 66 76;--g:1"></div><div class="pus" style="--pus:246 219 176"></div><div class="pus" style="--pus:208 232 232"></div><div class="pus" style="--pus:206 230 233"></div><div class="pus" style="--pus:222 232 222"></div><div class="pus" style="--pus:122 58 66"></div><div class="pus" style="--pus:10 44 56"></div><div class="pus" style="--pus:214 234 236"></div>
-<div class="metinler">
+<div class="metinler" aria-live="polite">
 <section class="metin" id="durak-0" data-ton="acik" style="--g:1">
 <h1>Lojistiği bir çuval fındıkla anlatalım</h1>
-<p>Çarşamba Ovası’nda toplandı, Avrupa’da bir çikolatacıya gidecek. Kaydırın, birlikte götürelim.</p>
-<div class="ilk-dugmeler"><button type="button" class="dugme sari" data-oynat><span class="ok" aria-hidden="true"></span><span data-oynat-ad>Yolculuğu oynat</span></button><button type="button" class="dugme cam" data-ad-ac>Konteynere adınızı yazın</button></div>
+<p>Çarşamba Ovası’nda toplandı, Avrupa’da bir çikolatacıya gidecek. Başlatın, birlikte götürelim.</p>
+<div class="ilk-dugmeler"><button type="button" class="dugme sari" data-oynat><span class="ok" aria-hidden="true"></span><span data-oynat-ad>Yolculuğu başlat</span></button><button type="button" class="dugme cam" data-ad-ac>Konteynere adınızı yazın</button></div>
 </section>
 <section class="metin" id="durak-1" data-ton="koyu">
 <h2>Depoda mal beklemez, hazırlanır</h2>
@@ -87,7 +87,7 @@
 </section>
 </div>
 <div class="takip">
-<button type="button" class="takip-oynat" data-oynat aria-label="Yolculuğu oynat"><span class="ok" aria-hidden="true"></span></button>
+<button type="button" class="takip-oynat" data-oynat aria-label="Yolculuğu başlat"><span class="ok" aria-hidden="true"></span></button>
 <nav class="hat" aria-label="Duraklar"><span class="hat-dolu" aria-hidden="true"></span><a href="#durak-0" data-git="0" style="--x:0.00%"><span>Bahçe</span></a><a href="#durak-1" data-git="1" style="--x:14.29%"><span>Depo</span></a><a href="#durak-2" data-git="2" style="--x:28.57%"><span>Kara yolu</span></a><a href="#durak-3" data-git="3" style="--x:42.86%"><span>Gümrük</span></a><a href="#durak-4" data-git="4" style="--x:57.14%"><span>Deniz yolu</span></a><a href="#durak-5" data-git="5" style="--x:71.43%"><span>Hava yolu</span></a><a href="#durak-6" data-git="6" style="--x:85.71%"><span>Demir yolu</span></a><a href="#durak-7" data-git="7" style="--x:100.00%"><span>Teslim</span></a><span class="hat-kutu" aria-hidden="true"></span></nav>
 <p class="takip-yazi" aria-hidden="true"><b data-durum>Fındık toplandı</b><span data-vakit>1. gün, şafak</span></p>
 <button type="button" class="takip-tam" data-tam hidden aria-label="Tam ekran göster" title="Tam ekran göster"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
@@ -169,6 +169,6 @@
 <dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a><a href="yazilar.html">Yazılar</a><a href="araclar.html">Araçlar</a><a href="sozluk.html">Sözlük</a><a href="hakkimda.html">Hakkımda</a><a href="soru-sor.html">Soru sor</a></nav></dialog>
 <dialog class="ara-kutu" id="ara" aria-label="Sitede ara"></dialog>
 <script type="module" src="varlik/js/ortak.js?v=b972eaaf"></script>
-<script type="module" src="varlik/js/ana.js?v=bd91f905"></script>
+<script type="module" src="varlik/js/ana.js?v=9c657dbb"></script>
 </body>
 </html>

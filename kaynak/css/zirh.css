@@ -24,8 +24,6 @@
 .sam .emisyon dd::before { background: #000; filter: url(#r-beyaz); }
 .sam .emisyon .vurgu { color: #fff; filter: url(#s-sari); }
 
-/* tarayıcının ekranın altına koyduğu 'yukarı çık' düğmesi takip bandını örtmesin */
-@media (max-aspect-ratio: 21/20) { .sam .takip { transition: bottom .4s; } .sam.uc3 .takip { bottom: calc(4.3rem + env(safe-area-inset-bottom) + var(--alt-pay)); } }
 
 /* rengi alt katmana alınan yüzeyler */
 .sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p, .yk-bar i) { background: none; position: relative; isolation: isolate; }

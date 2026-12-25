@@ -1,4 +1,4 @@
-// Yolculuğun sekiz durağı. ton: yazı rengi (acik = koyu gökyüzünde beyaz yazı). sure: ekran boyu cinsinden durak + yol payı.
+// Yolculuğun sekiz durağı. ton: yazı rengi (acik = koyu gökyüzünde beyaz yazı). dur, yol: durakta ve sonraki yolda geçen pay; oynatma süresi bunlardan hesaplanır.
 export const DURAKLAR = [
   { ad: 'Bahçe', pus: '20 66 76', yer: 'Çarşamba Ovası', ton: 'acik', dur: 0.55, yol: 0.75 },
   { ad: 'Depo', pus: '246 219 176', yer: 'Tekkeköy', ton: 'koyu', dur: 0.6, yol: 0.8 },

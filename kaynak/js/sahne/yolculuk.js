@@ -1,4 +1,4 @@
-// Yolculuk sahnesi: u = 0…7 durak numarası. Sayfa kaydırıldıkça u ilerler, her şey u'dan hesaplanır.
+// Yolculuk sahnesi: u = 0…7 durak numarası. Oynatıldıkça u ilerler, her şey u'dan hesaplanır.
 import * as T from 'three';
 import { ara, dog, kis, yum, sur, Kur, mat, rast } from './alet.js';
 import { KUTU, RENK, konteyner, tir, traktor, forklift, gemi, vinc, ucak, lokomotif, vagon, kamyonet, taka, otomobiller, GEMI_YUVA, TIR_YUK_Y, VAGON_Y, VAGON_ARA, isikMat, istif } from './tasitlar.js';
@@ -93,7 +93,7 @@ export function yolculuk(tuval, { kalite = 2, enCokDpr = 2 } = {}) {
       void main(){ float d=ara3(v.y,alt*.5,alt*.96,alt+.17,.84,.64), r=ara3(length((v-.14)/vec2(.7,max(.62,alt*1.35))),.2,.52,1.,.84,.6); gl_FragColor=vec4(renk,mix(r,d,dik)*guc); }` });
   const pusS = new T.Scene(), pusK = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1); { const q = new T.Mesh(new T.PlaneGeometry(2, 2), pusM); q.frustumCulled = false; pusS.add(q); }
   const BANT = 94; // takip bandının boyu, alt boşluğu ve biraz pay
-  let w = 2, h = 2, giris = 0, altPay = 0, altHedef = 0;
+  let w = 2, h = 2, giris = 0;
 
   function boyut(W, Hh, dpr) {
     w = W; h = Hh; r.setPixelRatio(Math.min(dpr, enCokDpr)); r.setSize(w, h, false);
@@ -142,10 +142,9 @@ export function yolculuk(tuval, { kalite = 2, enCokDpr = 2 } = {}) {
     kam.position.set(_f.x + mes * Math.sin(az) * Math.cos(el), Math.max(1.6, _f.y + mes * Math.sin(el)), _f.z + mes * Math.cos(az) * Math.cos(el));
     kam.near = Math.max(2, mes * 0.12); kam.far = 3400; kam.fov = FOV;
     kam.lookAt(_f); kam.updateMatrixWorld();
-    // dik ekranda konunun tabanı takip bandının üstünde kalır; altPay, tarayıcı çubuğunun örttüğü yer
-    altPay += (altHedef - altPay) * Math.min(1, dt * 7);
+    // dik ekranda konunun tabanı takip bandının üstünde kalır
     const deniz = yum(3.5, 3.9, u) * (1 - yum(5.4, 5.8, u)); _t.set(_c.x, ara(YOL_Y, 0, deniz), _c.z + ara(1.6, 9, deniz)).applyMatrix4(kam.matrixWorldInverse);
-    const gorH = h - altPay, taban = (_t.y / _t.z / tan) * (h / 2), odak = Math.max(0.56 * gorH, Math.min(0.735 * gorH, gorH - BANT - taban));
+    const taban = (_t.y / _t.z / tan) * (h / 2), odak = Math.max(0.56 * h, Math.min(0.735 * h, h - BANT - taban));
     const kx1 = ozel ? 0 : ara(0.13, 0, dik) * w, ky1 = ozel ? h * (ozel.y ?? 0.08) : ara(0.19 * h, odak - h / 2, dik); kam.setViewOffset(w, h, -kx1, -ky1, w, h);
 
     // ışık
@@ -174,8 +173,6 @@ export function yolculuk(tuval, { kalite = 2, enCokDpr = 2 } = {}) {
     foto(u, W, H, ozel = { dx: 1.5, dy: 2.2, g: 34, a: 14, y: 0.02 }) { r.setPixelRatio(1); r.setSize(W, H, false); w = W; h = H; kam.aspect = W / H; giris = 1; ciz(u, 3, [0, 0], 0, ozel); const k = document.createElement('canvas'); k.width = W; k.height = H; k.getContext('2d').drawImage(r.domElement, 0, 0); return k; },
     /** Yazının arkasındaki pus: 0…255 renk üçlüsü, güç, yazının alt kenarı (yüksekliğe oran) */
     pus(c, g, alt) { const q = pusM.uniforms; q.renk.value.set(c[0] / 255, c[1] / 255, c[2] / 255); q.guc.value = g; q.alt.value = alt; },
-    /** Ekranın altında tarayıcı çubuğunun örttüğü pay */
-    alt(p, hemen) { altHedef = p; if (hemen) altPay = p; },
     /** Kırmızı konteynere ve kamyonete başka bir ad yazar */
     yaz(ad) { yuk.yaz(ad); KM.yaz(ad); }, bilgi: () => ({ cizim: r.info.render.calls, ucgen: r.info.render.triangles }),
     /** Kalite 0…2 ve en çok piksel yoğunluğu; ardından boyut() çağrılmalı */
