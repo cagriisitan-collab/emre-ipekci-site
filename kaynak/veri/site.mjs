@@ -8,6 +8,25 @@ export const MENU = [
   ['hakkimda.html', 'Hakkımda'],
   ['soru-sor.html', 'Soru sor'],
 ];
+/** Bölüm seçecek öğrencilere yazılar: [yazı adresi, bağlantı metni] */
+export const TERCIH = [
+  ['lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-genel-sorular', 'Aklınıza takılan sorular, 1. bölüm'],
+  ['lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-sorular-2', 'Aklınıza takılan sorular, 2. bölüm'],
+  ['lojistik-bolumu-lisans-ve-onlisans-farki-html', 'Lisans ve ön lisans arasındaki fark'],
+  ['lojistik-sektoru-ve-calisma-alanlari-html', 'Sektör ve çalışma alanları'],
+  ['lojistik-staj-html', 'Staj nerede, nasıl yapılır?'],
+  ['lojistikte-yuksek-lisans-html', 'Yüksek lisans'],
+];
+/** Haber ve yazı sayfalarının yanındaki menüler: [kimlik, yönetimdeki adı, yönetimdeki açıklaması] (sayfalar/_yan.mjs) */
+export const YAN_MENU = [
+  ['ilgili', 'İlgili yazılar', 'Yazının yanında aynı konudakiler, haberin yanında metne en yakın yazılar.'],
+  ['haberler', 'Haberler', 'Haberin yanında öteki haberler, yazının yanında son haberler.'],
+  ['terim', 'Geçen terimler', 'Metinde geçen sözlük terimleri.'],
+  ['tercih', 'Bölüm tercihi', 'Yalnız lojistik bölümü ve soru cevap yazılarında.'],
+  ['araclar', 'Araçlar', 'Dört hesaplama aracı.'],
+  ['konular', 'Konular', 'Yazı konuları ve her birindeki yazı sayısı.'],
+  ['sor', 'Soru sor', 'Soru formuna götüren kutu.'],
+];
 export const ARACLAR = [
   { dosya: 'konteyner-yukleme.html', ad: 'Konteyner yükleme', kisa: 'Kolinizin ölçüsünü yazın, konteynere kaç tane sığdığını üç boyutlu görün.', ara: 'yükleme simülasyonu palet koli kaç tane sığar doluluk 20lik 40lık high cube dorse istif' },
   { dosya: 'incoterms.html', ad: 'Incoterms 2020', kisa: 'On bir teslim şeklinde masrafı ve riski kimin, nereye kadar taşıdığını izleyin.', ara: 'teslim şekilleri exw fca fas fob cfr cif cpt cip dap dpu ddp risk masraf sigorta' },

@@ -2,7 +2,7 @@
 import { KONULAR, tarih } from '../veri/konu.mjs';
 import { METINLER } from '../veri/metinler.mjs';
 import { SEHIR } from '../veri/harita.mjs';
-import { ARACLAR } from '../veri/site.mjs';
+import { ARACLAR, YAN_MENU } from '../veri/site.mjs';
 import { sade } from '../js/parca/metin.js';
 import { h, ikon, iste, haber, hataGoster, mesgul, dugme, alan, secim, anahtar, pencere, sor, formPenceresi, zaman, bugun, indir, sifreOzeti, bas } from './arac.js';
 import { dosyaAlani } from './dosyalar.js';
@@ -200,11 +200,12 @@ export const sozluk = () => belgeSayfasi({
 export const ayarlar = () => belgeSayfasi({
   ad: 'ayarlar', baslik: 'Ayarlar',
   kur(d) {
-    const y = h('input', { type: 'checkbox', role: 'switch', checked: d.yorumlar }), e = h('input', { type: 'email', autocomplete: 'email', maxlength: 200, value: d.bildirim, placeholder: 'ad@ornek.com' });
+    const Y = YAN_MENU.map(([k, ad, not]) => [k, ad, not, h('input', { type: 'checkbox', role: 'switch', checked: d.yan?.[k] !== false })]), y = h('input', { type: 'checkbox', role: 'switch', checked: d.yorumlar }), e = h('input', { type: 'email', autocomplete: 'email', maxlength: 200, value: d.bildirim, placeholder: 'ad@ornek.com' });
     return { dugum: [
       h('section', { class: 'bolum' }, h('h2', null, 'Eski yorumlar'), h('label', { class: 'anahtar' }, y, h('span', null, h('b', null, 'Yazıların altında eski yorumlar görünsün'), h('small', null, 'Eski siteden gelen okur yorumları. Yeni yoruma kapalıdır.')))),
+      h('section', { class: 'bolum' }, h('h2', null, 'Yazının yanındaki menüler'), h('p', null, 'Geniş ekranda haberin ve yazının sağında, telefonda altında durur. Kısa yazıda hepsi birden görünmez, sığanlar gelir.'), Y.map(([, ad, not, k]) => h('label', { class: 'anahtar' }, k, h('span', null, h('b', null, ad), h('small', null, not))))),
       h('section', { class: 'bolum' }, h('h2', null, 'Yeni mesaj haberi'), alan('E-posta adresi', e, { ipucu: '“Soru sor” sayfasından mesaj gelince bu adrese haber gider. Adresin bir kez Cloudflare’de onaylanması gerekir. Boş bırakırsanız mesajları yalnız bu panelde görürsünüz.' }), h('p', null, dugme('Deneme e-postası gönder', async () => { await iste('POST bildirim/dene', { eposta: e.value.trim() }); haber('Gönderildi, gelen kutunuza bakın.'); }, 'kucuk cizgi'))),
-    ], al: () => ({ yorumlar: y.checked, bildirim: e.value.trim() }) };
+    ], al: () => ({ yorumlar: y.checked, bildirim: e.value.trim(), yan: Object.fromEntries(Y.map(([k, , , x]) => [k, x.checked])) }) };
   },
 });
 

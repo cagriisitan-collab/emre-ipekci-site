@@ -80,6 +80,10 @@ Kaynak kodda şifre, şifre özeti ya da anahtar yoktur. Üçü de Cloudflare'de
 | `KURULUM_KODU` | İlk hesabı açan ya da kilitlenen sahip hesabını kurtaran tek kullanımlık kod |
 | `TASIMA_KODU` | Eski site taşınırken kullanılan geçici kod; taşıma bitince silinir |
 
+### Yazının yanındaki menüler
+
+Haberin ve yazının sağındaki sütunda site içi menüler durur: ilgili yazılar, haberler, metinde geçen sözlük terimleri, araçlar, konular ve soru kutusu. Kaç tanesinin görüneceği yazının boyuna bağlıdır; telefonda yazının altına iner. Yönetimdeki “Ayarlar” bölümünden tek tek kapatılabilirler (`kaynak/sayfalar/_yan.mjs`).
+
 ### Koyu mod
 
 Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise koyu modda siteleri kendisi karartır ve renkleri bozar; bu yüzden yalnız o tarayıcıda konteynerler, düğmeler ve grafikler rengini bir SVG süzgecinden alır (`kaynak/veri/zirh.mjs`, `kaynak/css/zirh.css`), harita ile terazi de tuvale çizilir. Bu kipi başka bir tarayıcıda görmek için adresin sonuna `?sam` ekleyin.

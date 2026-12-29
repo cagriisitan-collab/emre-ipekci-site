@@ -70,7 +70,7 @@ export async function tekSayfa(db, v, r, onizleme = false) {
   const g = govdeOku(r.govde), y = { baslik: r.baslik || 'Başlıksız', kisa: r.kisa, tarih: r.tarih, html: g ? govdeHtml(g, metinRengi(v.gorunum)) : '', ozet: r.ozet || (g ? ozetCikar(g) : ''), gorsel: r.gorsel || (g ? ilkGorsel(g) : ''), onizleme }, tipler = g ? govdeYazilari(g) : [];
   if (r.tur === 'haber') return { ...haberSayfasi(v, { ...y, gorsel: r.gorsel }), tipler };
   const konu = [...(r.konu || 'G')], sira = v.yazilar.findIndex((x) => x[1] === r.kisa), k = (x) => x && { adres: v.adres(x[1]), baslik: x[0], konu: x[2][0] };
-  const benzer = v.yazilar.filter((x) => x[1] !== r.kisa && x[2].includes(konu[0])).sort((a, b) => Math.abs(Date.parse(a[3]) - Date.parse(r.tarih)) - Math.abs(Date.parse(b[3]) - Date.parse(r.tarih))).slice(0, 5);
+  const benzer = v.yazilar.filter((x) => x[1] !== r.kisa && x[2].includes(konu[0])).sort((a, b) => Math.abs(Date.parse(a[3]) - Date.parse(r.tarih)) - Math.abs(Date.parse(b[3]) - Date.parse(r.tarih))).slice(0, 10);
   const yorum = v.ayar.yorumlar !== false && !onizleme ? (await db.prepare('SELECT no, ust, ad, tarih, metin FROM yorum WHERE yazi = ? ORDER BY no LIMIT 400').bind(r.kisa).all()).results : [];
   return { ...yaziSayfasi(v, { ...y, konu, benzer, yorum, onceki: sira >= 0 ? k(v.yazilar[sira + 1]) : null, sonraki: sira > 0 ? k(v.yazilar[sira - 1]) : null }), tipler };
 }

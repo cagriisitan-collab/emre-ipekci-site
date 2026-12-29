@@ -4,7 +4,7 @@ import { HOCA } from '../veri/hoca.mjs';
 import { METINLER, METIN } from '../veri/metinler.mjs';
 import { KONULAR } from '../veri/konu.mjs';
 import { SEHIR } from '../veri/harita.mjs';
-import { ARACLAR } from '../veri/site.mjs';
+import { ARACLAR, YAN_MENU } from '../veri/site.mjs';
 import { bagTemiz } from '../govde.mjs';
 import { gorunumKisa } from '../gorunum.mjs';
 import { belgeTemiz } from '../dosya.mjs';
@@ -47,8 +47,8 @@ export const BELGE = {
   },
   gorunum: { ad: 'Görünüm', varsayilan: {}, sahip: true, temiz: gorunumKisa }, // yalnız özgünden farklı olanlar durur
   ayarlar: {
-    ad: 'Ayarlar', varsayilan: { yorumlar: true, bildirim: '' }, sahip: true,
-    temiz: (d) => { const b = yazi(d.bildirim, 200, 'E-posta adresi'); if (b && !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>".]{2,}$/.test(b)) throw new Hata(400, 'E-posta adresi eksik ya da yanlış yazılmış.'); return { yorumlar: d.yorumlar !== false, bildirim: b }; },
+    ad: 'Ayarlar', varsayilan: { yorumlar: true, bildirim: '', yan: Object.fromEntries(YAN_MENU.map(([k]) => [k, true])) }, sahip: true,
+    temiz: (d) => { const b = yazi(d.bildirim, 200, 'E-posta adresi'); if (b && !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>".]{2,}$/.test(b)) throw new Hata(400, 'E-posta adresi eksik ya da yanlış yazılmış.'); return { yorumlar: d.yorumlar !== false, bildirim: b, yan: Object.fromEntries(YAN_MENU.map(([k]) => [k, d.yan?.[k] !== false])) }; },
   },
 };
 export const belgeOku = async (db, ad) => { const r = await db.prepare('SELECT deger, surum, degisti FROM belge WHERE ad = ?').bind(ad).first(); return r ? { deger: JSON.parse(r.deger), surum: r.surum, degisti: r.degisti } : { deger: BELGE[ad].varsayilan, surum: 0, degisti: null }; };

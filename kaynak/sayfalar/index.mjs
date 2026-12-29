@@ -5,6 +5,7 @@ import { saha } from './_saha.mjs';
 import { r } from '../veri/renk.mjs';
 import { tezgah } from './_araclar.mjs';
 import { haberListesi } from './_haber.mjs';
+import { TERCIH } from '../veri/site.mjs';
 
 const dis = 'target="_blank" rel="noopener"';
 const EMISYON = [['Deniz yolu', 7], ['Demir yolu', 24], ['İç su yolu', 33], ['Kara yolu', 137], ['Hava yolu', 1036]];
@@ -45,8 +46,6 @@ const metinler = (v) => {
 
 /** Metnin sonundaki "sorun" sözcüğü soru formuna götürür; metin değiştirildiyse sona bağlantı eklenir */
 const sorBagi = (m) => (/sorun\.$/.test(m) ? m.replace(/sorun\.$/, '<a href="soru-sor.html">sorun</a>.') : `${m} <a href="soru-sor.html">Soru sorun</a>.`);
-const O = ['lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-genel-sorular', 'lojistik-bolumunu-tercih-etmeyi-planlayan-ogrencilerin-aklina-takilan-sorular-2', 'lojistik-bolumu-lisans-ve-onlisans-farki-html', 'lojistik-sektoru-ve-calisma-alanlari-html', 'lojistik-staj-html', 'lojistikte-yuksek-lisans-html'];
-const OAD = ['Aklınıza takılan sorular, 1. bölüm', 'Aklınıza takılan sorular, 2. bölüm', 'Lisans ve ön lisans arasındaki fark', 'Sektör ve çalışma alanları', 'Staj nerede, nasıl yapılır?', 'Yüksek lisans'];
 
 /** Yayında haber varsa ana sayfada en son üçü görünür */
 const haberler = (v) => (v.haberler.length ? `<section class="haberler" aria-labelledby="haber-b">
@@ -108,7 +107,7 @@ ${saha(v)}
 <div class="orta">
 <h2 id="ogrenci-b">${v.metin('ogrencib')}</h2>
 <p>${sorBagi(v.metin('ogrencip'))}</p>
-<ul class="ogrenci-liste">${O.map((s, i) => v.yaziBag(s, OAD[i])).filter(Boolean).map((b) => `<li>${b}</li>`).join('')}</ul>
+<ul class="ogrenci-liste">${TERCIH.map(([s, ad]) => v.yaziBag(s, ad)).filter(Boolean).map((b) => `<li>${b}</li>`).join('')}</ul>
 </div>
 </section>
 

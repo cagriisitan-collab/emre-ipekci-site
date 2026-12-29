@@ -49,7 +49,7 @@
 
 /* renk şeritleri ve çubuklar */
 .sam .buyuk-ara::before { background: #000; filter: url(#r-kirmizi); }
-.sam :is(.konular a, .yz-konular button[style], .yz-yil li a, .sz-liste dl > div, .ara-sonuc a)::before { background: #000; box-shadow: none; filter: var(--c); }
+.sam :is(.konular a, .yz-konular button[style], .yz-yil li a, .sz-liste dl > div, .ara-sonuc a, .yan-liste a[style], .yan-konu a)::before { background: #000; box-shadow: none; filter: var(--c); }
 .sam .yz-konular button[aria-pressed=true]::before { background: #000; box-shadow: none; filter: none; }
 .sam .ucret-sonuc i { background: #000; filter: var(--c); }
 .sam .yk-bar i::before { background: #000; z-index: 1; filter: url(#r-cubuk); }
@@ -60,7 +60,7 @@
 .sam .hak-harita { box-shadow: none; }
 
 /* yazının kendi sayfası */
-.sam .yazi-kutu.koyu-yazi :is(h1, p) { color: #fff; filter: url(#r-murekkep); }
+.sam :is(.yazi-kutu, .yan-kutu).koyu-yazi :is(h1, h2, p) { color: #fff; filter: url(#r-murekkep); }
 .sam .yazi-komsu a { border-top-color: transparent; position: relative; }
 .sam .yazi-komsu a::before { content: ""; position: absolute; inset: -.55rem 0 auto; height: .55rem; background: #000; filter: var(--c); }
 .sam .icerik hr { background: #000; filter: url(#r-kirmizi); }
