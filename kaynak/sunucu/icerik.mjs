@@ -1,6 +1,6 @@
 // Yönetim uçları: haber, yazı, belgeler, mesajlar, dosyalar, eski siteden taşıma, yedek
 import { KONULAR } from '../veri/konu.mjs';
-import { sade } from '../js/parca/metin.js';
+import { kisalt } from '../adres.mjs';
 import { govdeTemiz, gorselTemiz, ilkGorsel, ozetCikar, duz, EN_COK_GOVDE } from '../govde.mjs';
 import { BELGE_TUR, EN_COK_BELGE, ALAN_SINIRI, uzanti, dosyaAdi } from '../dosya.mjs';
 import { Hata } from './hata.mjs';
@@ -10,21 +10,22 @@ import { sahip, taze, iz } from './oturum.mjs';
 import { BELGE, belgeOku } from './belgeler.mjs';
 import { SAYFALAR } from './adresler.mjs';
 
-const kisalt = (s) => sade(String(s ?? '')).replace(/&/g, ' ve ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 90).replace(/-+$/, '');
 const tarihAl = (t) => { if (!/^\d{4}-\d{2}-\d{2}$/.test(t) || Number.isNaN(Date.parse(t)) || new Date(t).toISOString().slice(0, 10) !== t) throw new Hata(400, 'Tarih geçerli değil.', { alan: 'tarih' }); return t; };
 const satirMetin = (x, n) => String(x ?? '').replace(/[\u0000-\u001f]/g, ' ').replace(/ +/g, ' ').trim().slice(0, n);
 const no_ = (x) => { const n = +x; if (!Number.isInteger(n) || n < 1) throw new Hata(400, 'İstek eksik.'); return n; };
 export const govdeOku = (g) => (g ? JSON.parse(g) : null);
 
+const EN_UZUN_ADRES = 200; // başlıktan türetilen 90'da kalır; eski siteden gelen daha uzun adresler olduğu gibi durur
 /** Gelen alanları denetler; yazılabilir hâlini döndürür */
 function alanlar(tur, a) {
   const govde = govdeTemiz(a.govde), g = JSON.stringify(govde); if (g.length > EN_COK_GOVDE) throw new Hata(413, 'Metin çok uzun. İki ayrı yazıya bölün.');
   const konu = tur === 'yazi' ? [...new Set(String(a.konu ?? ''))].filter((k) => KONULAR[k]).slice(0, 4).join('') : '';
-  return { baslik: satirMetin(a.baslik, 200), ozet: satirMetin(a.ozet, 400), govde: g, gorsel: gorselTemiz(a.gorsel) || '', konu, tarih: tarihAl(String(a.tarih)), kisa: kisalt(a.kisa) || kisalt(a.baslik) };
+  return { baslik: satirMetin(a.baslik, 200), ozet: satirMetin(a.ozet, 400), govde: g, gorsel: gorselTemiz(a.gorsel) || '', konu, tarih: tarihAl(String(a.tarih)), kisa: kisalt(a.kisa, EN_UZUN_ADRES) || kisalt(a.baslik) };
 }
 /** Adres başka bir içerikte ya da sabit bir sayfada kullanılıyorsa sonuna sayı eklenir */
 async function bosKisa(db, tur, kisa, no) {
-  const k = kisa || `adsiz-${no || 'yeni'}`, L = new Set((await db.prepare('SELECT kisa FROM icerik WHERE tur = ? AND no <> ? AND (kisa = ? OR kisa LIKE ?)').bind(tur, no || 0, k, `${k}-%`).all()).results.map((r) => r.kisa));
+  // "adres-2" gibiler LIKE ile değil aralıkla aranır: D1, 50 bayttan uzun LIKE kalıbını reddeder. Sıralamada '.' tam '-' işaretinin ardındadır
+  const k = kisa || `adsiz-${no || 'yeni'}`, L = new Set((await db.prepare('SELECT kisa FROM icerik WHERE tur = ? AND no <> ? AND (kisa = ? OR (kisa > ? AND kisa < ?))').bind(tur, no || 0, k, `${k}-`, `${k}.`).all()).results.map((r) => r.kisa));
   const dolu = (x) => L.has(x) || (tur === 'yazi' && SAYFALAR.has(x)); if (!dolu(k)) return k;
   for (let i = 2; ; i++) if (!dolu(`${k}-${i}`)) return `${k}-${i}`;
 }

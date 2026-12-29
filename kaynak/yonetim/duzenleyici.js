@@ -1,13 +1,12 @@
 // Haber ve yazı düzenleme sayfası: kendiliğinden kaydeder, yayındaki içeriğe siz "yayınla" diyene kadar dokunmaz
 import { KONULAR } from '../veri/konu.mjs';
-import { sade } from '../js/parca/metin.js';
+import { kisalt } from '../adres.mjs';
 import { ozetCikar, ilkGorsel } from '../govde.mjs';
 import { h, ikon, iste, haber, hataGoster, mesgul, dugme, alan, pencere, sor, zaman, bugun } from './arac.js';
 import { metinDuzenleyici, metinGoster, resimSec } from './metin.js';
 import { belgeSec, turu } from './dosyalar.js';
 import { kopyala } from './giris.js';
 
-const kisalt = (s) => sade(String(s)).replace(/&/g, ' ve ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 90).replace(/-+$/, '');
 const BOS = (tur) => ({ no: 0, tur, durum: 'yeni', surum: 0, baslik: '', ozet: '', govde: null, gorsel: '', konu: '', tarih: bugun(), kisa: '', bekleyen: null });
 
 export async function duzenle(c, { no, tur }) {
@@ -21,7 +20,7 @@ export async function duzenle(c, { no, tur }) {
   const M = metinDuzenleyici(v.govde, { degisti: () => { degisti(); dosyaCiz(); }, kaydet: () => kaydet().catch(hataGoster) });
   const tarihG = h('input', { type: 'date', value: v.tarih, required: true, max: '2100-01-01', oninput: () => tarihG.value && degisti() });
   const ozet = h('textarea', { rows: 3, maxlength: 400, value: v.ozet, oninput: () => degisti() });
-  const adres = h('input', { type: 'text', value: v.kisa, maxlength: 90, spellcheck: 'false', autocapitalize: 'none', oninput: () => { elleAdres = true; degisti(); }, onblur: () => { adres.value = kisalt(adres.value) || kisalt(baslik.value); } });
+  const adres = h('input', { type: 'text', value: v.kisa, maxlength: 200, spellcheck: 'false', autocapitalize: 'none', oninput: () => { elleAdres = true; degisti(); }, onblur: () => { adres.value = kisalt(adres.value, 200) || kisalt(baslik.value); } });
   let konu = v.konu; const konular = h('div', { class: 'konu-sec', role: 'group', 'aria-label': 'Konular' });
   const konuCiz = () => konular.replaceChildren(...Object.entries(KONULAR).map(([kod, [ad, , renk]]) => h('button', { type: 'button', 'aria-pressed': String(konu.includes(kod)), stil: { '--r': renk }, onclick: () => { if (konu.includes(kod)) konu = konu.replace(kod, ''); else if (konu.length >= 4) return haber('En çok dört konu seçebilirsiniz.', 'kotu'); else konu += kod; konuCiz(); degisti(); } }, h('i', { class: 'renk' }), ad, konu[0] === kod && h('small', null, 'kutunun rengi'))));
   let gorsel = v.gorsel; const kapak = h('div', { class: 'kapak-sec' });
