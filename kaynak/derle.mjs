@@ -25,7 +25,7 @@ const [j, c] = await Promise.all([
   build({ ...ortak, entryPoints: [join(KAYNAK, 'css/site.css')], outdir: CSS, external: ['*.woff2'], metafile: true }),
 ]);
 artik(JS, j.metafile); artik(CSS, c.metafile);
-const ozet = (d) => createHash('sha1').update(readFileSync(d)).digest('hex').slice(0, 8);
+const ozet = (d) => createHash('sha1').update('2').update(readFileSync(d)).digest('hex').slice(0, 8); // '2': önbellek kuralı değişince artırılır, eski kuralla saklanmış dosyalar bir daha kullanılmaz
 const surum = (yol) => `${yol}?v=${ozet(join(KOK, yol))}`;
 
 const v = baglam(VARSAYILAN);
@@ -46,8 +46,9 @@ if (YAYIN) {
     build({ ...ortak, entryPoints: [join(KAYNAK, 'yonetim/panel.css')], outdir: P, external: ['*.woff2'], metafile: true }),
   ]);
   artik(P, { outputs: { ...p.metafile.outputs, ...q.metafile.outputs } });
-  // sürüm numaralı adresler bir yıl saklanabilir; resim ve yazı tipleri bir gün
-  writeFileSync(join(Y, '_headers'), ['/varlik/*\n  X-Content-Type-Options: nosniff\n  Cache-Control: public, max-age=86400', ...['js', 'css', 'yonetim'].map((k) => `/varlik/${k}/*\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable`)].join('\n'));
+  // Yayın değişirken yeni sayfa birkaç saniye eski sunucuya düşebilir ve eski dosyayı yeni adresiyle alır. Bu yüzden adı sabit dosyalar her açılışta sorulur;
+  // bir yıl saklananlar, adı içeriğinden türeyen parçalardır (p-, y-). Resim ve yazı tipleri bir gün saklanır.
+  writeFileSync(join(Y, '_headers'), ['/varlik/*\n  X-Content-Type-Options: nosniff\n  Cache-Control: public, max-age=86400', ...[['js/', 'max-age=0, must-revalidate'], ['css/', 'max-age=0, must-revalidate'], ['yonetim/', 'max-age=0, must-revalidate'], ['js/p-', 'max-age=31536000, immutable'], ['yonetim/y-', 'max-age=31536000, immutable']].map(([k, sure]) => `/varlik/${k}*\n  ! Cache-Control\n  Cache-Control: public, ${sure}`)].join('\n'));
   const dosyalar = [...giris.map((g) => `varlik/js/${g.split(/[\\/]/).pop()}`), 'varlik/css/site.css'], yonetim = ['varlik/yonetim/panel.js', 'varlik/yonetim/panel.css'];
   const betik = (m) => `sha256-${createHash('sha256').update(m).digest('base64')}`, zirh = ZIRH.match(/^<script>([\s\S]*)<\/script>$/)[1];
   const D = Object.fromEntries([...dosyalar.map((d) => [d, surum(d)]), ...yonetim.map((d) => [d, `${d}?v=${ozet(join(Y, d))}`])]);
