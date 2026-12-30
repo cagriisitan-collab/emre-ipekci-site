@@ -134,4 +134,6 @@ export function ozetCikar(d, n = 170) {
   const k = m.slice(0, n), b = k.lastIndexOf(' ');
   return `${k.slice(0, b > n * 0.6 ? b : n).replace(/[\s,;:.!?-]+$/, '')}…`;
 }
-export const ilkGorsel = (d) => { for (const x of d.content || []) { if (x.type === 'image') return x.attrs.src; const i = x.content && ilkGorsel(x); if (i) return i; } return ''; };
+/** Metindeki ilk resim: {src, en, boy} */
+export const ilkResim = (d) => { for (const x of d.content || []) { if (x.type === 'image') return x.attrs; const i = x.content && ilkResim(x); if (i) return i; } return null; };
+export const ilkGorsel = (d) => ilkResim(d)?.src || '';

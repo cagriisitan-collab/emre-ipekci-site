@@ -80,7 +80,6 @@ const acik = (v) => Object.fromEntries(YAN_MENU.map(([k]) => [k, v.ayar.yan?.[k]
 export function haberYani(v, y, ek = 0) {
   const A = acik(v), metin = `${y.baslik}. ${duzMetin(y.html)}`, yakin = yakinYazilar(v, y.baslik, metin);
   return yan(sec(yaziBoyu(y.html) + ek, [
-    A.haberler && MENU.haberler(v, v.haberler.filter((h) => h.kisa !== y.kisa).slice(0, 4), 'Öteki haberler'),
     A.ilgili && MENU.yazilar(v, yakin.yazilar, 'İlgili yazılar', yakin.konu),
     A.terim && MENU.terim(v, gecenTerimler(v, metin)),
     A.araclar && MENU.araclar(),

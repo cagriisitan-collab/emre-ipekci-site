@@ -4,12 +4,13 @@ import { BUYUK } from './parca/metin.js';
 import { kur as noKur } from './parca/konteyner-no.js';
 import { kur as ucretKur } from './parca/ucret.js';
 import { kur as sahaKur } from './parca/saha.js';
+import { kur as mansetKur } from './parca/manset.js';
 
 const $ = (s, k = document) => k.querySelector(s), $$ = (s, k = document) => [...k.querySelectorAll(s)];
 const kis = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), gec = (a, b, x) => { const t = kis((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 const yol = $('#yol'), kadraj = $('.kadraj'), sahne = $('#sahne'), ust = $('.ust'), M = $$('.metin'), PUS = $$('.pus'), hat = $('.hat'), HA = $$('.hat a'), durumE = $('[data-durum]'), vakitE = $('[data-vakit]');
 const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
-sahaKur(document); noKur($('#mini-no')); ucretKur($('#mini-ucret'));
+sahaKur(document); noKur($('#mini-no')); ucretKur($('#mini-ucret')); mansetKur($('[data-manset]'));
 
 /* ---------- yer (ekran boyu) ↔ u (durak numarası) ---------- */
 const KOK = document.documentElement, PUS_RENK = DURAKLAR.map((d) => d.pus.split(' ').map(Number));

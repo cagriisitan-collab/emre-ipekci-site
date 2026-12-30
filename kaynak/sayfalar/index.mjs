@@ -4,7 +4,7 @@ import { DURAKLAR } from '../veri/duraklar.mjs';
 import { saha } from './_saha.mjs';
 import { r } from '../veri/renk.mjs';
 import { tezgah } from './_araclar.mjs';
-import { haberListesi } from './_haber.mjs';
+import { manset, mansetBol, haberIzgara } from './_haber.mjs';
 import { TERCIH } from '../veri/site.mjs';
 
 const dis = 'target="_blank" rel="noopener"';
@@ -47,16 +47,19 @@ const metinler = (v) => {
 /** Metnin sonundaki "sorun" sözcüğü soru formuna götürür; metin değiştirildiyse sona bağlantı eklenir */
 const sorBagi = (m) => (/sorun\.$/.test(m) ? m.replace(/sorun\.$/, '<a href="soru-sor.html">sorun</a>.') : `${m} <a href="soru-sor.html">Soru sorun</a>.`);
 
-/** Yayında haber varsa ana sayfada en son üçü görünür */
-const haberler = (v) => (v.haberler.length ? `<section class="haberler" aria-labelledby="haber-b">
+/** Yayında haber varsa yolculuğun altında manşet döner */
+const haberler = (v) => {
+  if (!v.haberler.length) return ''; const [m, k] = mansetBol(v.haberler);
+  return `<section class="haberler" aria-labelledby="haber-b">
 <div class="orta">
-<header class="bolum-bas"><h2 id="haber-b">Haberler</h2></header>
-${haberListesi(v, v.haberler.slice(0, 3), 'h3')}
-${v.haberler.length > 3 ? '<p><a class="dugme petrol" href="haberler.html">Bütün haberler</a></p>' : ''}
+<header class="haber-bas"><h2 id="haber-b">Haberler</h2>${v.haberler.length > 1 ? '<a class="dugme petrol" href="haberler.html">Bütün haberler</a>' : ''}</header>
+${manset(m)}
+${k.length ? haberIzgara(k, 'h3', { sinif: 'uclu' }) : ''}
 </div>
 </section>
 
-` : '');
+`;
+};
 
 /** Canlı gemi haritasına götüren kutu */
 const gemi = (v) => `<section class="gemi-bolum" aria-labelledby="gemi-b"><div class="orta">

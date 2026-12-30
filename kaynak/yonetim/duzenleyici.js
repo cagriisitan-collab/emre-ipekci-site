@@ -24,7 +24,7 @@ export async function duzenle(c, { no, tur }) {
   let konu = v.konu; const konular = h('div', { class: 'konu-sec', role: 'group', 'aria-label': 'Konular' });
   const konuCiz = () => konular.replaceChildren(...Object.entries(KONULAR).map(([kod, [ad, , renk]]) => h('button', { type: 'button', 'aria-pressed': String(konu.includes(kod)), stil: { '--r': renk }, onclick: () => { if (konu.includes(kod)) konu = konu.replace(kod, ''); else if (konu.length >= 4) return haber('En çok dört konu seçebilirsiniz.', 'kotu'); else konu += kod; konuCiz(); degisti(); } }, h('i', { class: 'renk' }), ad, konu[0] === kod && h('small', null, 'kutunun rengi'))));
   let gorsel = v.gorsel; const kapak = h('div', { class: 'kapak-sec' });
-  const kapakCiz = () => kapak.replaceChildren(...[gorsel && h('img', { src: gorsel, alt: 'Kapak resmi' }), h('div', { class: 'dugmeler' }, dugme(gorsel ? 'Değiştir' : 'Kapak resmi seç', async () => { const [r] = await resimSec(false); if (r) { gorsel = r.src; kapakCiz(); degisti(); } }, 'kucuk cizgi'), gorsel && dugme('Kaldır', () => { gorsel = ''; kapakCiz(); degisti(); }, 'kucuk cizgi'))].filter(Boolean));
+  const kapakCiz = () => { if (!gorsel) olcuYaz(0, 0); kapak.replaceChildren(...[gorsel && h('img', { src: gorsel, alt: 'Kapak resmi', onload: ({ currentTarget: r }) => olcuYaz(r.naturalWidth, r.naturalHeight) }), h('div', { class: 'dugmeler' }, dugme(gorsel ? 'Değiştir' : 'Kapak resmi seç', async () => { const [r] = await resimSec(false); if (r) { gorsel = r.src; olcuYaz(r.en, r.boy); kapakCiz(); degisti(); } }, 'kucuk cizgi'), gorsel && dugme('Kaldır', () => { gorsel = ''; kapakCiz(); degisti(); }, 'kucuk cizgi'))].filter(Boolean)); };
 
   const dosyaL = h('ul', { class: 'dz-dosyalar' });
   const dosyaCiz = () => { const L = M.dosyalar(); dosyaL.hidden = !L.length; dosyaL.replaceChildren(...L.map((d) => h('li', null, h('button', { type: 'button', title: 'Metindeki yerine git', onclick: () => M.sec(d.yer) }, turu(d.adres), h('span', null, d.ad || 'Dosya'))))); };
@@ -41,8 +41,12 @@ export async function duzenle(c, { no, tur }) {
     durum.textContent = ek || (copte() ? 'Çöpte. Düzenlemek için geri alın.' : kirli ? 'Kaydedilecek…' : k.durum === 'yeni' ? 'Yazmaya başlayınca kendiliğinden kaydedilir.' : k.durum === 'yayin' ? (k.bekleyen ? 'Değişiklikleriniz kaydedildi, sitede henüz görünmüyor.' : 'Yayında.') : `Taslak, ${zaman(k.degisti)} kaydedildi.`);
     yayinD.textContent = farkli ? 'Yayınla' : 'Yayında'; yayinD.disabled = copte() || !farkli; yayinD.hidden = bakD.hidden = copte(); if (icYer) icYer.inert = copte();
   }
-  const ozetYaz = () => { const g = M.al(); ozet.placeholder = ozetCikar(g) || 'Metnin başından kendiliğinden alınır'; kapakNot.textContent = `${haberMi ? 'Haber listesinde ve paylaşınca görünür.' : 'Yazı paylaşılınca görünür.'}${!gorsel && ilkGorsel(g) ? ' Seçmezseniz metindeki ilk resim kullanılır.' : ''}`; };
-  const kapakNot = h('p', { class: 'ipucu' });
+  const ozetYaz = () => { const g = M.al(); ozet.placeholder = ozetCikar(g) || 'Metnin başından kendiliğinden alınır'; kapakNot.textContent = `${haberMi ? 'Manşette, haber kartında ve paylaşınca görünür. En iyisi, en az 1200 piksel genişliğinde yatay bir fotoğraf.' : 'Yazı paylaşılınca görünür.'}${!gorsel && ilkGorsel(g) ? ' Seçmezseniz metindeki ilk resim kullanılır.' : ''}`; };
+  const kapakNot = h('p', { class: 'ipucu' }), olcuNot = h('p', { class: 'ipucu', role: 'status' });
+  /** Kapağın manşette nasıl duracağı seçilir seçilmez söylenir (sayfalar/_haber.mjs, bicim) */
+  function olcuYaz(en, boy) {
+    olcuNot.textContent = !haberMi || !en ? '' : en < 700 ? `Bu resim küçük (${en} × ${boy} piksel). Manşette büyütülmez, başlığın yanında durur.` : en / boy < 1.2 ? 'Bu resim dik ya da kare. Manşette kırpılmaz, başlığın yanında afiş gibi asılı durur.' : en < 1100 ? `Bu resim ${en} piksel genişliğinde, manşette biraz bulanık görünebilir.` : '';
+  }
   function degisti() { if (kapandi || copte()) return; kirli = true; durumYaz(); clearTimeout(saat); saat = setTimeout(() => kaydet().catch((x) => { durumYaz('Kaydedilemedi.'); hataGoster(x); }), 1600); }
   function uygula(y) { const yeni = !k.no; k = y; if (yeni) c.adres(`/yonetim/icerik/${k.no}`); }
 
@@ -103,9 +107,9 @@ export async function duzenle(c, { no, tur }) {
       h('div', { class: 'dz-ana' }, h('h1', { class: 'gizli' }, no ? `${ne} düzenle` : `${ne} ekle`), baslik, M.cubuk, M.yer),
       h('aside', { class: 'dz-yan', 'aria-label': 'Yayın bilgileri' },
         !haberMi && h('fieldset', null, h('legend', null, 'Konular'), konular),
-        alan('Tarih', tarihG), h('fieldset', null, h('legend', null, 'Kapak resmi'), kapak, kapakNot),
+        alan('Tarih', tarihG), h('fieldset', null, h('legend', null, 'Kapak resmi'), kapak, olcuNot, kapakNot),
         h('fieldset', null, h('legend', null, 'Dosyalar'), dosyaL, h('div', { class: 'dugmeler' }, dugme('Dosya ekle', async () => { const L = await belgeSec(); if (L.length) M.dosyaKoy(L); }, 'kucuk cizgi')), h('p', { class: 'ipucu' }, 'PDF, Word, Excel ya da PowerPoint. Metnin sonuna eklenir.', h('span', { class: 'fareli' }, ' Sürükleyerek başka yere taşıyabilirsiniz.'))),
-        alan('Özet', ozet, { ipucu: 'Listelerde, aramada ve paylaşınca görünür.' }),
+        alan('Özet', ozet, { ipucu: haberMi ? 'Manşette, haber kartında ve haberin başında görünür. Boş bırakırsanız manşet ile kart metnin başını gösterir.' : 'Listelerde, aramada ve paylaşınca görünür.' }),
         alan('Adres', adres, { ipucu: `emreipekci.com${haberMi ? '/haber' : ''}/ adresinden sonra gelen kısım. Yayındayken değiştirirseniz eski adres yenisine yönlenir.` }))),
   ];
   durumYaz();

@@ -12,7 +12,7 @@ import { kacir } from './js/parca/metin.js';
 /**
  * @param {object} i
  * @param {Array}  i.yazilar  [başlık, kısa adres, konu kodları, tarih, metni bu sitede mi][], en yeni en üstte
- * @param {Array}  i.haberler {kisa, baslik, ozet, tarih, gorsel}[], en yeni en üstte
+ * @param {Array}  i.haberler {kisa, baslik, ozet, tarih, gorsel, en, boy}[], en yeni en üstte; en ve boy kapağın pikseli, bilinmiyorsa 0
  * @param {object|null} i.gorunum yönetimde seçilen yazı tipi ve renkler (gorunum.mjs); yoksa özgün görünüm
  * @param {object|null} i.canli sunucuda çalışırken {surum, resmi}; düz HTML üretilirken null
  */

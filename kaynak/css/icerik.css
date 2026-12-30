@@ -95,21 +95,6 @@
 @media (max-width: 44rem) { .yazi-kutu { --dis: calc(100% / 15); aspect-ratio: auto; min-height: 12.5rem; } .yazi-kutu h1 { font-size: calc(clamp(1.6rem, 7.4cqi, 2.4rem) * var(--kb, 1)); padding-top: 0; } .yazi-kutu .kutu-no { font-size: 1.05rem; } .yazi-kutu .kutu-no br { display: inline; } .yazi-komsu a { padding: 1rem; } }
 @media (max-width: 30rem) { .yazi-komsu { grid-template-columns: 1fr; } .yazi-komsu .sonraki { text-align: left; } }
 
-/* ---------- haberler ---------- */
-.haberler { padding-block: clamp(3rem, 7vw, 5.5rem) clamp(1rem, 3vw, 2rem); }
-.haberler .dugme { margin-top: 1.6rem; }
-.haberler-sayfa { padding-block: clamp(1.8rem, 4vw, 3rem) clamp(3rem, 7vw, 5rem); }
-.haber-liste { display: grid; }
-.haber-liste a { display: grid; grid-template-columns: clamp(12rem, 26vw, 20rem) minmax(0, 1fr); gap: .8rem clamp(1.2rem, 3vw, 2.6rem); padding-block: 1.5rem; border-top: 2px solid var(--cizgi); text-decoration: none; align-items: start; }
-.haber-liste .resimsiz a { grid-template-columns: minmax(0, 1fr); }
-.haber-liste img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--kose); background: var(--sis); }
-.haber-ic { display: grid; gap: .5rem; max-width: 46rem; }
-.haber-ic time { color: var(--ikinci); font-weight: 650; }
-.haber-ic h2 { font-size: calc(clamp(1.35rem, 2.7vw, 2.1rem) * var(--bb, 1)); line-height: 1.12; } .haber-ic h3 { font-size: calc(clamp(1.35rem, 2.7vw, 2.1rem) * var(--ab, 1)); line-height: 1.12; }
-.haber-liste a:hover :is(h2, h3) { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
-.haber-ozet { font-size: 1.1rem; line-height: 1.5; }
-@media (max-width: 44rem) { .haber-liste a { grid-template-columns: minmax(0, 1fr); } }
-
 .hak-sem li div { display: grid; padding-block: .9rem; border-top: 2px solid color-mix(in srgb, currentColor 35%, transparent); line-height: 1.35; gap: .2rem; }
 .ss-tuzak { position: absolute; left: -200vw; }
 .ss-gizlilik { color: var(--ikinci); font-size: 1rem; max-width: 56ch; }

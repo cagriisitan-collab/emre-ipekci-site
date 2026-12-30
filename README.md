@@ -8,9 +8,9 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 
 | Adres | İçerik |
 | --- | --- |
-| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, gemi haritası, arama, araçlar, yazılar |
+| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, dönen haber manşeti, arama, araçlar, gemi haritası, yazılar |
 | `/yazilar/` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi. Her yazı eski sitedeki adresinde durur |
-| `/haberler/` | Haberler. Yayında haber yoksa menüde görünmez |
+| `/haberler/` | Haberler: fotoğraflı kartlar, arama, tarih süzgeci, sayfa numaraları. Yayında haber yoksa menüde görünmez |
 | `/konteyner-yukleme/` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
 | `/incoterms/` | On bir teslim şeklinde masraf ve risk |
 | `/ucrete-esas-agirlik/` | Deniz, kara ve hava yolu için ücrete esas ağırlık |
@@ -47,6 +47,16 @@ PDF, Word, Excel ve PowerPoint dosyaları haberlere, yazılara, makalelere, tezl
 - “Dosyalar” bölümü yüklenenleri, nerede kullanıldıklarını ve ne kadar yer kaldığını gösterir. Silinen dosyanın bağlantısı hemen kapanır.
 - Dosyalar resimlerle birlikte Cloudflare KV'de durur: dosya başına en çok 25 MB, toplam 1 GB. İkisi de ücretsiz planın sınırıdır ve `kaynak/dosya.mjs` içinde yazılıdır. Yer yetmezse depo Cloudflare R2'ye taşınabilir.
 - Sunucu dosyanın türünü hem adından hem ilk baytlarından denetler. PDF tarayıcıda açılır, ötekiler iner.
+
+## Haberler
+
+Yönetimdeki “Haberler” bölümünden eklenir. Yayında haber yoksa site menüsünde ve ana sayfada görünmez.
+
+- **Manşet:** Ana sayfada, yolculuğun hemen altında. En yeni haberler 7 saniyede bir kendiliğinden değişir (en çok beş haber). Oklarla, noktalarla ve parmakla da geçilir. Fare üstündeyken, klavyeyle içindeyken ve ekranda görünmezken bekler, düğmesiyle durdurulur. Hareketi azaltmayı seçmiş aygıtta kendiliğinden dönmez.
+- **Kartlar:** Altıncı haberden sonra manşetin altında üç kart daha görünür. `/haberler/` sayfasında bütün haberler dokuzar dokuzar durur; arama ve tarih süzgeci dördüncü haberle gelir. Her haberin altında öteki üç haber vardır.
+- **Resim:** Haberin kapağı, seçilmediyse metindeki ilk resim. Fotoğraf manşeti kaplar. Dik resim (afiş) ve 700 pikselden küçük resim kırpılmaz, konteyner yüzünün üstüne asılır; resimsiz haberde konteyner yüzü boş durur.
+
+Şablonlar `kaynak/sayfalar/_haber.mjs`, biçim `kaynak/css/haber.css`, manşetin hareketi `kaynak/js/parca/manset.js`, liste sayfası `kaynak/js/haberler.js`.
 
 ## Gemi haritası
 

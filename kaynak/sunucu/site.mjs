@@ -5,7 +5,7 @@ import { yaziSayfasi, haberSayfasi } from '../sayfalar/_yazi.mjs';
 import bulunamadi from '../sayfalar/404.mjs';
 import { KONULAR } from '../veri/konu.mjs';
 import { kacir, sade } from '../js/parca/metin.js';
-import { govdeHtml, govdeYazilari, ozetCikar, ilkGorsel } from '../govde.mjs';
+import { govdeHtml, govdeYazilari, ozetCikar, ilkGorsel, ilkResim, duz } from '../govde.mjs';
 import { metinRengi } from '../gorunum.mjs';
 import { VARSAYILAN } from '../baglam.mjs';
 import { vt } from './db.mjs';
@@ -36,16 +36,18 @@ async function icerikAl(db, hemen) {
   if (!hemen && bellek.v && Date.now() - bellek.zaman < 5000) return bellek;
   const s = await db.prepare("SELECT deger FROM ayar WHERE ad = 'surum'").first('deger');
   if (bellek.v && bellek.surum === s) { bellek.zaman = Date.now(); return bellek; }
-  const [L, B, H] = await db.batch([
+  const [L, B, H, M] = await db.batch([
     db.prepare("SELECT tur, kisa, baslik, ozet, gorsel, konu, tarih, govde <> '' AS metin FROM icerik WHERE durum = 'yayin' ORDER BY tarih DESC, no DESC"),
     db.prepare('SELECT ad, deger FROM belge'),
     db.prepare("SELECT kisa, govde FROM icerik WHERE tur = 'haber' AND durum = 'yayin' AND govde <> '' AND (ozet = '' OR gorsel = '') ORDER BY tarih DESC, no DESC LIMIT 40"),
+    db.prepare("SELECT i.kisa, m.en, m.boy FROM icerik i JOIN medya m ON m.anahtar = substr(i.gorsel, 8, instr(i.gorsel, '.') - 8) WHERE i.tur = 'haber' AND i.durum = 'yayin' AND i.gorsel <> ''"), // kapakların ölçüsü: dik ve küçük resimler kırpılmadan gösterilir
   ]);
-  const metinden = new Map(H.results.map((r) => { const g = JSON.parse(r.govde); return [r.kisa, { ozet: ozetCikar(g), gorsel: ilkGorsel(g) }]; })); // özeti ya da kapağı seçilmemiş haberler
+  const metinden = new Map(H.results.map((r) => { const g = JSON.parse(r.govde); return [r.kisa, { ozet: ozetCikar(g), resim: ilkResim(g) }]; })), olcu = new Map(M.results.map((r) => [r.kisa, r])); // özeti ya da kapağı seçilmemiş haberler
+  const haber = ({ kisa, baslik, ozet, tarih, gorsel }) => { const m = metinden.get(kisa), o = gorsel ? olcu.get(kisa) : m?.resim; return { kisa, baslik, ozet: ozet || m?.ozet || '', tarih, gorsel: gorsel || m?.resim?.src || '', en: o?.en || 0, boy: o?.boy || 0 }; };
   const belge = Object.fromEntries(Object.entries(BELGE).map(([k, b]) => [k, b.varsayilan])); for (const b of B.results) if (belge[b.ad]) belge[b.ad] = JSON.parse(b.deger);
   bellek = { surum: s, zaman: Date.now(), v: {
     yazilar: L.results.filter((r) => r.tur === 'yazi').map((r) => [r.baslik, r.kisa, r.konu || 'G', r.tarih, !!r.metin]),
-    haberler: L.results.filter((r) => r.tur === 'haber').map(({ kisa, baslik, ozet, tarih, gorsel }) => ({ kisa, baslik, ozet: ozet || metinden.get(kisa)?.ozet || '', tarih, gorsel: gorsel || metinden.get(kisa)?.gorsel || '' })),
+    haberler: L.results.filter((r) => r.tur === 'haber').map(haber),
     sozluk: belge.sozluk.terimler, hoca: belge.ozgecmis, metin: belge.metinler, gorunum: belge.gorunum, ayar: { ...belge.ayarlar, sozlukOnayli: belge.sozluk.onayli },
   } };
   return bellek;
@@ -68,7 +70,10 @@ const ONBELLEK = { 'cache-control': 'public, max-age=0, must-revalidate' };
 /** Yazı ya da haber satırından sayfa */
 export async function tekSayfa(db, v, r, onizleme = false) {
   const g = govdeOku(r.govde), y = { baslik: r.baslik || 'Başlıksız', kisa: r.kisa, tarih: r.tarih, html: g ? govdeHtml(g, metinRengi(v.gorunum)) : '', ozet: r.ozet || (g ? ozetCikar(g) : ''), gorsel: r.gorsel || (g ? ilkGorsel(g) : ''), onizleme }, tipler = g ? govdeYazilari(g) : [];
-  if (r.tur === 'haber') return { ...haberSayfasi(v, { ...y, gorsel: r.gorsel }), tipler };
+  if (r.tur === 'haber') { // elle yazılan özet haberin başında da durur; metnin başında zaten geçiyorsa iki kez yazılmaz
+    const sik = (x) => sade(x).replace(/[^a-z0-9]+/g, ''), giris = r.ozet && !sik(g ? duz(g).slice(0, 900) : '').includes(sik(r.ozet).slice(0, 60)) ? r.ozet : '';
+    return { ...haberSayfasi(v, { ...y, gorsel: r.gorsel, giris }), tipler };
+  }
   const konu = [...(r.konu || 'G')], sira = v.yazilar.findIndex((x) => x[1] === r.kisa), k = (x) => x && { adres: v.adres(x[1]), baslik: x[0], konu: x[2][0] };
   const benzer = v.yazilar.filter((x) => x[1] !== r.kisa && x[2].includes(konu[0])).sort((a, b) => Math.abs(Date.parse(a[3]) - Date.parse(r.tarih)) - Math.abs(Date.parse(b[3]) - Date.parse(r.tarih))).slice(0, 10);
   const yorum = v.ayar.yorumlar !== false && !onizleme ? (await db.prepare('SELECT no, ust, ad, tarih, metin FROM yorum WHERE yazi = ? ORDER BY no LIMIT 400').bind(r.kisa).all()).results : [];

@@ -23,7 +23,7 @@ export const TERCIH = [
 /** Haber ve yazı sayfalarının yanındaki menüler: [kimlik, yönetimdeki adı, yönetimdeki açıklaması] (sayfalar/_yan.mjs) */
 export const YAN_MENU = [
   ['ilgili', 'İlgili yazılar', 'Yazının yanında aynı konudakiler, haberin yanında metne en yakın yazılar.'],
-  ['haberler', 'Haberler', 'Haberin yanında öteki haberler, yazının yanında son haberler.'],
+  ['haberler', 'Haberler', 'Yazının yanında son haberler. Haberin sayfasında öteki haberler zaten altta durur.'],
   ['terim', 'Geçen terimler', 'Metinde geçen sözlük terimleri.'],
   ['tercih', 'Bölüm tercihi', 'Yalnız lojistik bölümü ve soru cevap yazılarında.'],
   ['araclar', 'Araçlar', 'Dört hesaplama aracı.'],
