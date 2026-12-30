@@ -84,9 +84,9 @@
 .hk-yazi { display: grid; grid-template-rows: auto auto 1fr; align-content: start; gap: .55rem; padding: 1.1rem 1.2rem 1.2rem; }
 .hk-yazi time { color: var(--ikinci); font-weight: 650; }
 .hk-yazi :is(h2, h3) { font-family: var(--ara); font-size: calc(clamp(1.2rem, 1.8vw, 1.45rem) * var(--ab, 1)); font-weight: var(--aw, 820); font-stretch: var(--as, 104%); font-style: var(--ae, normal); line-height: 1.2; letter-spacing: var(--aa, -.012em); text-transform: var(--at, none); color: var(--ac, currentColor); }
-.hk-yazi a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; text-decoration: none; }
-.hk-yazi a::after { content: ""; position: absolute; inset: 0; }
-.haber-kart:hover a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.hk-yazi :is(h2, h3) a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; text-decoration: none; }
+.hk-yazi :is(h2, h3) a::after { content: ""; position: absolute; inset: 0; }
+.haber-kart:hover :is(h2, h3) a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .hk-yazi p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; align-self: start; line-height: 1.5; }
 .hk-oku { align-self: end; justify-self: start; font-weight: 700; text-decoration: underline; text-decoration-thickness: .1em; text-underline-offset: .2em; }
 @media (min-width: 44.01rem) { /* tek haber: resim solda, yazı sağda */

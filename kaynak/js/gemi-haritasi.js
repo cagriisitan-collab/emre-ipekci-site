@@ -67,16 +67,25 @@ T.addEventListener('click', (e) => { const m = enYakin(e, 44); if (m) { ust = nu
 
 /* ---------- canlı harita ---------- */
 const AC = $('[data-ac]'), TAM = $('[data-tam]'), KAPAT = $('[data-kapat-harita]'), BEKLE = $('[data-bekle]'), NOT = $('[data-not]'), HEPSI = $('[data-hep]'), DIS = $('[data-dis]'), ILK_NOT = NOT.textContent, ILK_DIS = DIS.textContent;
-let acik = false, saat = 0;
+let acik = false, saat = 0, gorundu = 0, basildi = false; // basildi: görünen haritanın içine dokunuldu
 const hal = (h, yazisi = '') => { K.dataset.hal = h; BEKLE.textContent = yazisi; if (h === 'geliyor' && !sakin) oynat(); };
+addEventListener('blur', () => { if (gorundu && document.activeElement?.parentElement === H) basildi = true; });
+const kaldir = () => { gorundu = 0; H.querySelector('iframe')?.remove(); H.querySelector('.gh-takil')?.remove(); };
+/** Harita açıkken bir bağlantıya basıldı ve kutunun içinde başka bir sayfa açıldı. MarineTraffic haritadan başka sayfasını burada göstermez, kutu boş kalır: çıkış yolu verilir */
+function takildi() {
+  if (H.querySelector('.gh-takil')) return; const p = document.createElement('div'); p.className = 'gh-takil'; p.setAttribute('role', 'status');
+  p.innerHTML = '<p>MarineTraffic bu sayfayı haritanın içinde göstermiyor. Gemiyi kendi sitesinde yeni sekmede açabilirsiniz.</p><div><a class="dugme sari" target="_blank" rel="noopener">MarineTraffic’te aç</a><button type="button" class="dugme cizgi">Haritaya dön</button></div>';
+  p.querySelector('a').href = disAdres(yer); p.querySelector('button').addEventListener('click', () => { getir(); KAPAT.focus({ preventScroll: true }); }); H.append(p);
+}
 function getir() {
-  clearTimeout(saat); H.querySelector('iframe')?.remove(); hal('geliyor', 'Canlı harita geliyor…');
+  clearTimeout(saat); kaldir(); hal('geliyor', 'Canlı harita geliyor…');
   saat = setTimeout(() => {
     // her yer için yeni çerçeve: var olanın adresi değiştirilseydi tarayıcının Geri düğmesi haritalar arasında dolaşırdı
-    const f = document.createElement('iframe'), goster = () => { clearTimeout(saat); if (f.isConnected && K.dataset.hal === 'geliyor') hal('acik'); };
+    const f = document.createElement('iframe'), goster = () => { clearTimeout(saat); if (f.isConnected && K.dataset.hal === 'geliyor') { hal('acik'); gorundu = 1; basildi = false; } };
     f.title = `${yer.ad}, MarineTraffic canlı gemi haritası (İngilizce)`; f.referrerPolicy = 'strict-origin-when-cross-origin';
-    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox'); f.src = gomme(yer, H.clientWidth < 520);
-    f.addEventListener('load', () => { clearTimeout(saat); saat = setTimeout(goster, 1500); }); // sayfa yüklendikten sonra gemileri çizmesi bir iki saniye sürüyor
+    // gemi kartındaki bağlantı MarineTraffic'in sayfasını yeni sekmede ya da bu sekmede açabilir; ikisine de izin var
+    f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation'); f.src = gomme(yer, H.clientWidth < 520);
+    f.addEventListener('load', () => { if (gorundu && basildi) { takildi(); return; } clearTimeout(saat); saat = setTimeout(goster, 1500); }); // sayfa yüklendikten sonra gemileri çizmesi bir iki saniye sürüyor
     H.append(f); saat = setTimeout(goster, 9000);
   }, 260);
 }
@@ -84,7 +93,7 @@ function acKapat(a) {
   acik = a; AC.hidden = a; KAPAT.hidden = !a; TAM.hidden = !a || !document.fullscreenEnabled; NOT.textContent = a ? 'Bir geminin üstüne gelin ya da tıklayın: adı, bayrağı, hızı ve varış yeri çıkar. Haritanın dili İngilizcedir.' : ILK_NOT;
   // MarineTraffic bazı bağlantılara (VPN gibi) önce insan doğrulaması sorar; o sayfa başka sitede açılmadığı için çerçeve boş kalır ve buradan anlaşılamaz
   DIS.textContent = a ? 'Harita açılmadıysa MarineTraffic’in sitesinde açın' : ILK_DIS;
-  if (a) getir(); else { clearTimeout(saat); H.querySelector('iframe')?.remove(); hal('kapali'); if (document.fullscreenElement) document.exitFullscreen(); }
+  if (a) getir(); else { clearTimeout(saat); kaldir(); hal('kapali'); if (document.fullscreenElement) document.exitFullscreen(); }
 }
 AC.addEventListener('click', () => { acKapat(true); KAPAT.focus({ preventScroll: true }); if (innerWidth < 832) H.scrollIntoView({ block: 'nearest', behavior: sakin ? 'auto' : 'smooth' }); });
 KAPAT.addEventListener('click', () => { acKapat(false); AC.focus({ preventScroll: true }); });

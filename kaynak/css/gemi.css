@@ -19,6 +19,9 @@
 .gh[data-hal=acik] iframe { opacity: 1; pointer-events: auto; }
 .gh-bekle { position: absolute; left: 1rem; bottom: .9rem; padding: .45rem .9rem; background: var(--murekkep); color: #fff; border-radius: var(--kose); font-weight: 650; }
 .gh-bekle:empty { display: none; }
+.gh-takil { position: absolute; inset: auto 1rem .9rem; max-width: 34rem; padding: 1rem 1.2rem 1.15rem; background: var(--murekkep); color: #fff; border-radius: var(--kose); line-height: 1.45; }
+.gh-takil div { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }
+.gh-takil .dugme { min-height: 2.75rem; padding: .4rem 1rem; }
 
 .gh-cubuk { grid-area: cubuk; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 2rem; align-items: center; padding: .95rem var(--kenar) .8rem 1.4rem; background: var(--zemin); }
 .gh-anlat h2 { font-size: calc(1.55rem * var(--bb, 1)); line-height: 1.15; }

@@ -78,7 +78,8 @@ ${s.govde}
 <p class="alt-ad" aria-hidden="true" data-sig>Emre İpekçi</p>
 <nav class="alt-baglar" aria-label="Site"><a href="./">Ana sayfa</a>${MENULER.map(([d, a]) => `<a href="${d}">${a}</a>`).join('')}</nav>
 <nav class="alt-baglar" aria-label="Profiller">${PROFILLER.filter(([k]) => v.hoca.profil[k]).map(([k, a]) => `<a ${v.git(v.hoca.profil[k])}>${a}</a>`).join('')}</nav>
-<p class="alt-not">${not}</p>
+<p class="alt-not">© 2026 emreipekci.com. Sitedeki bütün araçların hakları emreipekci.com’a aittir, izinsiz kopyalanamaz ve yayımlanamaz. Harita verileri ve açık kaynaklı parçalar kendi lisanslarıyla kullanılır.</p>
+<p class="alt-not ikinci">${not}</p>
 </div>
 </footer>
 <dialog class="cekmece" id="cekmece" aria-label="Menü"><button type="button" class="kapat" data-kapat>Kapat</button><nav><a href="./">Ana sayfa</a>${menu}</nav></dialog>

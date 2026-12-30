@@ -145,7 +145,9 @@ Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise
 - Teslim şekilleri: ICC Incoterms 2020 kurallarından sadeleştirildi
 - Harita sınırları: Natural Earth (kamu malı)
 
-## Lisanslar
+## Haklar ve lisanslar
+
+Sitedeki araçlar, çizimler ve sitenin kodu © 2026 emreipekci.com. Bütün hakları saklıdır; izinsiz kopyalanamaz, dağıtılamaz, başka sitede yayımlanamaz. Aşağıda sayılan parçalar bunun dışındadır, her biri kendi lisansıyla kullanılır.
 
 - Rota hesabının deniz ağı (`varlik/veri/rota/deniz.txt`, `acik.txt`), Eurostat [SeaRoute](https://github.com/eurostat/searoute) ağından değiştirilerek türetildi ve EUPL 1.2 ile verilir; metni `varlik/lisans/eupl-1.2.txt`. Yer adları [GeoNames](https://www.geonames.org/), CC BY 4.0. Limanlar NGA World Port Index, havalimanları OurAirports, kara ve demir yolları Natural Earth, kamu malı. Dosya dosya dökümü `varlik/veri/rota/LISANS.txt`
 - Özgün yazı tipleri [Anybody](https://github.com/Etcetera-Type-Co/Anybody) ve [Archivo](https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1; metinleri `varlik/yazi/` klasöründe
