@@ -113,6 +113,16 @@ html:not(.js) .metin { padding: 5rem var(--kenar) 0; }
 html:not(.js) :is(.takip, .pus, .sahne, [data-oynat], [data-ad-ac], [data-hatira], [data-bastan]) { display: none; }
 
 /* ---------- arama ---------- */
+/* canlı gemi haritası */
+.gemi-bolum { padding-bottom: clamp(3.5rem, 8vw, 6.5rem); }
+.gemi-kutu { position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: end; justify-items: start; gap: .7rem; min-height: clamp(20rem, 27vw, 24rem); padding: clamp(1.3rem, 3vw, 2.6rem); border-radius: var(--kose-b); background: var(--r); color: var(--ty-D, #fff); text-decoration: none; }
+.gemi-kutu > :is(img, canvas) { position: absolute; z-index: -1; right: 0; top: 0; width: 76%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 38%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%); mask-image: linear-gradient(90deg, transparent, #000 24%); }
+.gemi-kutu h2 { max-width: 9.4em; font-size: calc(clamp(1.9rem, 3.3vw, 2.9rem) * var(--bb, 1)); }
+.gemi-kutu p { max-width: 34ch; font-size: 1.15rem; line-height: 1.45; }
+.gemi-kutu .dugme { margin-top: .5rem; }
+.gemi-kutu:hover .dugme { transform: translateY(-2px); }
+@media (max-width: 62rem) { .gemi-kutu { min-height: 0; padding-top: min(52vw, 21rem); } .gemi-kutu > :is(img, canvas) { width: 100%; height: min(54vw, 22rem); object-position: 46% 40%; -webkit-mask-image: linear-gradient(#000 62%, transparent 96%); mask-image: linear-gradient(#000 62%, transparent 96%); } .gemi-kutu h2 { max-width: none; } }
+
 .merak { background: var(--petrol); color: var(--petrol-y); padding-block: clamp(3.5rem, 9vw, 7rem); }
 .merak h2 { font-size: calc(clamp(2.1rem, 6.4vw, 5.2rem) * var(--bb, 1)); font-stretch: var(--bs, 122%); font-weight: var(--bw, 850); }
 .buyuk-ara { display: flex; align-items: center; width: 100%; min-height: clamp(4rem, 7vw, 5.4rem); margin-block: clamp(1.4rem, 3vw, 2.4rem) 1.4rem; padding: 0 clamp(1rem, 2.4vw, 2rem); background: #fff; color: #40565e; border: 0; border-radius: var(--kose-b); font-size: clamp(1.1rem, 2.1vw, 1.6rem); text-align: left; }
@@ -132,23 +142,20 @@ html:not(.js) :is(.takip, .pus, .sahne, [data-oynat], [data-ad-ac], [data-hatira
 .tz-no { grid-column: span 5; background: var(--sari); color: var(--sari-y); }
 .tz-ucret { grid-column: span 5; background: var(--petrol); color: var(--petrol-y); }
 .tz-inco { grid-column: 1 / -1; background: var(--kirmizi); color: var(--kirmizi-y); }
-.tz-gemi { grid-column: 1 / -1; position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: end; gap: .4rem; min-height: 15.5rem; background: var(--r); color: var(--ty-D, #fff); }
-.tz-gemi :is(img, canvas) { position: absolute; z-index: -1; right: 0; top: 0; width: 76%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 38%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%); mask-image: linear-gradient(90deg, transparent, #000 24%); }
 .tezgah-ic > * { padding: clamp(1.2rem, 2.4vw, 2rem); border-radius: var(--kose-b); text-decoration: none; min-width: 0; }
 .tz-yukle { display: grid; grid-template-rows: 1fr auto auto; overflow: hidden; gap: .4rem; }
 .tz-yukle :is(img, canvas) { width: calc(100% + 2 * clamp(1.2rem, 2.4vw, 2rem)); max-width: none; margin: calc(-1 * clamp(1.2rem, 2.4vw, 2rem)); margin-bottom: 0; height: calc(100% + clamp(1.2rem, 2.4vw, 2rem)); min-height: 15rem; object-fit: cover; }
 .tz-ad, .tezgah h3 { font: var(--aw, 830) calc(clamp(1.4rem, 2.3vw, 1.9rem) * var(--ab, 1))/1.1 var(--ara); font-stretch: var(--as, 110%); font-style: var(--ae, normal); }
 .tz-ad { letter-spacing: var(--aa, inherit); text-transform: var(--at, none); color: var(--ac, currentColor); }
-.tz-kisa { max-width: 44ch; } .tz-gemi .tz-kisa { max-width: 30ch; }
+.tz-kisa { max-width: 44ch; }
 .tezgah h3 { margin-bottom: 1rem; }
 .tezgah h3 a { text-decoration: none; }
-:is(.tz-yukle, .tz-inco, .tz-gemi):hover .tz-ad, .tezgah h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.tz-yukle:hover .tz-ad, .tz-inco:hover .tz-ad, .tezgah h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
 .tz-inco { display: grid; grid-template-columns: auto 1fr; gap: .5rem 2rem; align-items: center; }
 .tz-inco .tz-kisa { grid-column: 1; }
 .tz-harf { grid-column: 2; grid-row: 1 / span 2; display: flex; gap: .35rem; justify-content: flex-end; align-items: flex-end; height: 8.4rem; }
 .tz-harf i { flex: 1 1 0; min-width: 0; max-width: 5rem; font: .8rem/1 Konteyner, var(--bas); display: grid; place-items: end center; padding-bottom: .5rem; height: calc(22% + var(--y) * 7.8%); background: linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .16) 0 63%, transparent 0) 0 0 / 9px 100%, color-mix(in srgb, currentColor 16%, transparent); }
 @media (max-width: 34rem) { .tz-harf i { font-size: .82rem !important; writing-mode: vertical-rl; rotate: 180deg; place-items: center start; padding: .5rem 0 0; } .tz-harf { height: 8rem !important; } .tz-harf i { height: calc(34% + var(--y) * 6.6%); } }
-@media (max-width: 62rem) { .tz-gemi { min-height: 0; padding-top: min(52vw, 21rem); } .tz-gemi :is(img, canvas) { width: 100%; height: min(54vw, 22rem); object-position: 46% 40%; -webkit-mask-image: linear-gradient(#000 62%, transparent 96%); mask-image: linear-gradient(#000 62%, transparent 96%); } .tz-gemi .tz-kisa { max-width: 44ch; } }
 @media (max-width: 62rem) { .tz-yukle, .tz-no, .tz-ucret { grid-column: 1 / -1; } .tz-yukle :is(img, canvas) { min-height: 13rem; height: 44vw; } .tz-inco { grid-template-columns: minmax(0, 1fr); } .tz-harf { grid-column: 1; grid-row: auto; height: 6.5rem; justify-content: flex-start; } .tz-harf i { font-size: clamp(.55rem, 2.2vw, .8rem); } }
 
 /* ---------- konteyner sahası ---------- */

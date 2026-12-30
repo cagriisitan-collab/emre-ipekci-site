@@ -8,7 +8,7 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 
 | Adres | İçerik |
 | --- | --- |
-| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, arama, araçlar, yazılar |
+| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, gemi haritası, arama, araçlar, yazılar |
 | `/yazilar/` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi. Her yazı eski sitedeki adresinde durur |
 | `/haberler/` | Haberler. Yayında haber yoksa menüde görünmez |
 | `/konteyner-yukleme/` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
@@ -50,10 +50,11 @@ PDF, Word, Excel ve PowerPoint dosyaları haberlere, yazılara, makalelere, tezl
 
 ## Gemi haritası
 
-Sayfa önce sitenin kendi dünya haritasını gösterir. “Canlı haritayı aç” düğmesine basılınca seçili yerin [MarineTraffic](https://www.marinetraffic.com/en/p/embed-map) haritası onun üstüne açılır; basılmadan MarineTraffic'e istek gitmez. “Bundan sonra kendiliğinden açılsın” seçimi yalnız ziyaretçinin tarayıcısında durur.
+Üst menüde ve ana sayfada kendi yeri vardır, araçlardan sayılmaz. Sayfa önce sitenin kendi dünya haritasını gösterir. “Canlı haritayı aç” düğmesine basılınca seçili yerin [MarineTraffic](https://www.marinetraffic.com/en/p/embed-map) haritası onun üstüne açılır; basılmadan MarineTraffic'e istek gitmez. “Bundan sonra kendiliğinden açılsın” seçimi yalnız ziyaretçinin tarayıcısında durur.
 
-- Yerler, koordinatları, anlatımları ve renklerin Türkçesi `kaynak/veri/gemi.mjs` dosyasındadır. Yeni yer eklendikten sonra `node kaynak/dunya.mjs` araç kutusundaki resmi yeniler.
+- Yerler, koordinatları, anlatımları ve renklerin Türkçesi `kaynak/veri/gemi.mjs` dosyasındadır. Yeni yer eklendikten sonra `node kaynak/dunya.mjs` ana sayfadaki resmi yeniler.
 - Bir yere doğrudan bağlantı verilebilir: `/gemi-haritasi/#suveys`, `/gemi-haritasi/#samsun`.
+- Haritanın altında sağlayıcının adı ve “eğitim içindir, ticari amaçla kullanılmaz” yazar, Türkçe ve İngilizce.
 - Sayfanın güvenlik kuralı MarineTraffic'e yalnız bu adreste izin verir (`kaynak/sunucu/site.mjs`).
 
 ## Klasörler

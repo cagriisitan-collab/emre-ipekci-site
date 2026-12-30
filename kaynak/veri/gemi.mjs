@@ -1,4 +1,4 @@
-// Gemi haritasındaki yerler ve MarineTraffic adresleri. Yer eklemek için listeye bir satır yazmak yeter; dünya haritası resmi `node kaynak/dunya.mjs` ile yenilenir.
+// Gemi haritasındaki yerler ve MarineTraffic adresleri. Yer eklemek için listeye bir satır yazmak yeter; ana sayfadaki resim `node kaynak/dunya.mjs` ile yenilenir.
 export const GRUPLAR = ['Karadeniz ve Boğazlar', 'Dünya geçitleri', 'Büyük limanlar'];
 // [kısa ad, ad, grup, enlem, boylam, yakınlık, adının noktaya göre yeri (s: sol, g: sağ, u: üst, a: alt), anlatım]
 export const YERLER = [

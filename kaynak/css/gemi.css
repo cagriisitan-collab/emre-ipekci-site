@@ -27,6 +27,7 @@
 .gh-dugme .dugme.cizgi { min-height: 2.75rem; padding-inline: 1rem; }
 .gh-not { font-size: .95rem; line-height: 1.45; color: var(--ikinci); }
 .gh-hep { min-height: 2.2rem; font-size: .95rem; justify-self: end; }
+.gh-saglayan { grid-column: 1 / -1; padding-top: .45rem; border-top: 1px solid var(--cizgi); font-size: .95rem; line-height: 1.45; color: var(--ikinci); }
 /* betik çalışmıyorsa yerler MarineTraffic'e giden bağlantılardır */
 html:not(.js) .gh { display: block; min-height: 0; }
 html:not(.js) :is(.gh-liste, .gh-harita, .gh-cubuk) { display: none; }

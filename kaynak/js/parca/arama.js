@@ -1,6 +1,6 @@
 // Site içi arama: araçlar, sözlük, yazılar
 import { KONULAR, tarih } from '../../veri/konu.mjs';
-import { ARACLAR, MENU } from '../../veri/site.mjs';
+import { ARACLAR, GEMI, MENU } from '../../veri/site.mjs';
 import { r, rr } from '../../veri/renk.mjs';
 import { puan, sozcukler, vurgula, sade, kacir } from './metin.js';
 import { veriAl, sayfa } from './veri.js';
@@ -12,7 +12,8 @@ const EK = { konsimento: 'deniz yolu belge', staj: '', tir: 'kara yolu', gemi: '
 function ara(soru) {
   const S = sozcukler(soru); if (!S.length) return null;
   const sec = (L, metin, n) => L.map((x) => [Math.max(puan(metin(x), S), S.length === 1 && EK[S[0]] ? puan(metin(x), sozcukler(EK[S[0]])) * 0.4 : 0), x]).filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, n).map((x) => x[1]);
-  return { S, arac: sec(ARACLAR, (a) => `${a.ad} ${a.kisa} ${a.ara}`, 3), terim: sec(V.sozluk, (t) => `${t[0]} ${t[1]}`, 5), haber: sec(V.haberler, (h) => h[0], 4), yazi: sec(V.yazilar, (y) => `${y[0]} ${[...y[2]].map((k) => KONULAR[k][0]).join(' ')}`, 12) };
+  const sozleri = (a) => `${a.ad} ${a.kisa} ${a.ara}`;
+  return { S, sayfa: sec([GEMI], sozleri, 1), arac: sec(ARACLAR, sozleri, 3), terim: sec(V.sozluk, (t) => `${t[0]} ${t[1]}`, 5), haber: sec(V.haberler, (h) => h[0], 4), yazi: sec(V.yazilar, (y) => `${y[0]} ${[...y[2]].map((k) => KONULAR[k][0]).join(' ')}`, 12) };
 }
 const dis = (u) => (u.startsWith('http') ? ' target="_blank" rel="noopener"' : '');
 const satir = (u, r, b, a) => `<a href="${kacir(u)}"${dis(u)} style="${r}"><b>${b}</b>${a ? `<span>${a}</span>` : ''}</a>`;
@@ -25,6 +26,7 @@ export function kur(pencere) {
     if (!bulunan) { o.innerHTML = `<h3>Araçlar</h3>${ARACLAR.map((a) => satir(sayfa(a.dosya), rr('sari'), a.ad, a.kisa)).join('')}<h3>Sayfalar</h3>${[...(V.haberler.length ? [['haberler.html', 'Haberler']] : []), ...MENU].map(([d, a]) => satir(sayfa(d), rr('petrol'), a)).join('')}`; return; }
     const { S } = bulunan;
     const p = [
+      bulunan.sayfa.length && `<h3>Sayfalar</h3>${bulunan.sayfa.map((a) => satir(sayfa(a.dosya), r('D'), vurgula(a.ad, S), a.kisa)).join('')}`,
       bulunan.arac.length && `<h3>Araçlar</h3>${bulunan.arac.map((a) => satir(sayfa(a.dosya), rr('sari'), vurgula(a.ad, S), a.kisa)).join('')}`,
       bulunan.terim.length && `<h3>Sözlük</h3>${bulunan.terim.map((t) => satir(terimAdres(t[0]), rr('kirmizi'), vurgula(t[0], S), kacir(t[2]))).join('')}`,
       bulunan.haber.length && `<h3>Haberler</h3>${bulunan.haber.map((h) => satir(h[1], rr('petrol'), vurgula(h[0], S), tarih(h[3]))).join('')}`,

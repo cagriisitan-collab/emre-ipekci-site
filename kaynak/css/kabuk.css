@@ -57,7 +57,8 @@ dialog::backdrop { background: rgb(5 25 30 / .62); }
 .cekmece { width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; background: var(--petrol); color: var(--petrol-y); padding: 0 var(--kenar) 2rem; }
 .cekmece .kapat { display: flex; align-items: center; margin-left: auto; min-height: var(--ust-boy); background: none; border: 0; font-weight: 700; color: inherit; }
 .cekmece nav { display: grid; }
-.cekmece nav a { font: var(--nw, 840) clamp(2rem, 10vw, 3.2rem)/1.1 var(--nf, var(--bas)); font-stretch: var(--bs, 116%); font-style: var(--ne, normal); letter-spacing: var(--na, inherit); text-transform: var(--nt, none); padding-block: .75rem; text-decoration: none; border-top: 1px solid color-mix(in srgb, var(--petrol-y) 25%, transparent); }
+.cekmece nav a { font: var(--nw, 840) clamp(1.75rem, 9.1vw, 3rem)/1.1 var(--nf, var(--bas)); font-stretch: var(--bs, 116%); font-style: var(--ne, normal); letter-spacing: var(--na, inherit); text-transform: var(--nt, none); padding-block: .75rem; text-decoration: none; border-top: 1px solid color-mix(in srgb, var(--petrol-y) 25%, transparent); }
+@media (max-height: 30rem) { .cekmece nav { grid-template-columns: 1fr 1fr; column-gap: 2rem; } .cekmece nav a { font-size: clamp(1.4rem, 4vw, 2rem); } } /* yan tutulan telefonda bütün menü ekrana sığar */
 .cekmece nav a[aria-current] { color: var(--petrol-v, var(--sari)); }
 
 .ara-kutu { width: min(100% - 1.5rem, 44rem); max-width: none; max-height: min(86dvh, 46rem); margin: 6dvh auto auto; border-radius: var(--kose-b); overflow: hidden; }

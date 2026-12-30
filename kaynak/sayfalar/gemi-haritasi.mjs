@@ -5,7 +5,7 @@ const yer = (y) => `<label class="gh-yer"><input type="radio" name="yer" value="
 const ok = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M22 2 14.5 22 11 13 2 9.5z"/></svg>';
 const tamEkran = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
 export default (v) => ({
-  dosya: 'gemi-haritasi.html', ust: 'araclar.html', baslik: 'Gemi haritası', sinif: 'genis', js: ['gemi-haritasi'], cerceve: KAYNAK,
+  dosya: 'gemi-haritasi.html', baslik: 'Gemi haritası', sinif: 'genis', js: ['gemi-haritasi'], cerceve: KAYNAK,
   aciklama: 'Karadeniz’den Süveyş’e, Samsun Limanı’ndan Şanghay’a gemilerin şu anki yerini canlı haritada izleyin; renklerin ve kısaltmaların anlamını öğrenin.',
   govde: `<section class="gh" id="gh" data-hal="kapali">
 <div class="gh-sol"><h1>Gemi haritası</h1>
@@ -15,8 +15,9 @@ export default (v) => ({
 <div class="gh-cubuk">
 <div class="gh-anlat" aria-live="polite"><h2 data-ad>${ilk.ad}</h2><p data-metin>${ilk.metin}</p></div>
 <div class="gh-dugme"><button type="button" class="dugme kirmizi" data-ac>Canlı haritayı aç</button><button type="button" class="dugme cizgi" data-tam hidden>${tamEkran}<span>Tam ekran</span></button><button type="button" class="dugme cizgi" data-kapat-harita hidden>Haritayı kapat</button></div>
-<p class="gh-not"><span data-not>Canlı harita MarineTraffic’ten gelir; açınca MarineTraffic IP adresinizi görür, çerez bırakabilir.</span> <a data-dis href="${disAdres(ilk)}" ${dis}>MarineTraffic’in sitesinde açın</a></p>
+<p class="gh-not"><span data-not>Canlı haritayı açınca MarineTraffic IP adresinizi görür, çerez bırakabilir.</span> <a data-dis href="${disAdres(ilk)}" ${dis}>MarineTraffic’in sitesinde açın</a></p>
 <label class="tik gh-hep"><input type="checkbox" data-hep> Bundan sonra kendiliğinden açılsın</label>
+<p class="gh-saglayan">Canlı haritayı <a href="${KAYNAK}/" ${dis}>MarineTraffic</a> sağlar. Eğitim içindir, ticari amaçla kullanılmaz. <span lang="en">Live map provided by MarineTraffic. For educational, non-commercial use only.</span></p>
 </div>
 </section>
 <section class="orta gh-oku" aria-labelledby="gh-oku-b">

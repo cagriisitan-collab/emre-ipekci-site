@@ -58,6 +58,13 @@ ${v.haberler.length > 3 ? '<p><a class="dugme petrol" href="haberler.html">Büt�
 
 ` : '');
 
+/** Canlı gemi haritasına götüren kutu */
+const gemi = (v) => `<section class="gemi-bolum" aria-labelledby="gemi-b"><div class="orta">
+<a class="gemi-kutu" href="gemi-haritasi.html" style="${r('D')}"><img data-canli src="varlik/gorsel/dunya.svg" alt="" width="1080" height="500" loading="lazy"><h2 id="gemi-b">${v.metin('gemib')}</h2><p>${v.metin('gemip')}</p><span class="dugme sari">Gemi haritasını açın</span></a>
+</div></section>
+
+`;
+
 export default (v) => ({
   dosya: 'index.html', baslik: 'Emre İpekçi | Lojistik ve tedarik zinciri', tema: '#0d3b45', sinif: 'ana', js: ['ana'],
   aciklama: `Bir çuval fındıkla Çarşamba Ovası’ndan Avrupa’ya üç boyutlu bir lojistik yolculuğu. 2010’dan bu yana ${v.n} yazı, hesaplama araçları ve sözlük.`,
@@ -95,7 +102,7 @@ ${tezgah()}
 </div>
 </section>
 
-<section class="saha-bolum" aria-labelledby="saha-b">
+${gemi(v)}<section class="saha-bolum" aria-labelledby="saha-b">
 <div class="orta">
 <header class="bolum-bas"><h2 id="saha-b">${v.metin('sahab')}</h2><p>${v.metin('sahap')}</p></header>
 ${saha(v)}

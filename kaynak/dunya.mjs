@@ -1,6 +1,6 @@
 // Dünya karalarını (Natural Earth, world-atlas) Mercator izdüşümüne çevirip sadeleştirir. Ülke sınırı çizilmez, yalnız kıyı vardır.
 //   kaynak/veri/dunya.mjs       gemi haritası sayfasında tuvale çizilen yol
-//   varlik/gorsel/dunya.svg     araç kutusundaki resim: Avrupa, Afrika ve Asya, üstünde sayfadaki yerler
+//   varlik/gorsel/dunya.svg     ana sayfadaki resim: Avrupa, Afrika ve Asya, üstünde sayfadaki yerler
 import { readFileSync, writeFileSync } from 'node:fs';
 import { feature } from 'topojson-client';
 import { YERLER, merkator } from './veri/gemi.mjs';
