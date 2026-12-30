@@ -88,7 +88,7 @@ function acKapat(a) {
 }
 AC.addEventListener('click', () => { acKapat(true); KAPAT.focus({ preventScroll: true }); if (innerWidth < 832) H.scrollIntoView({ block: 'nearest', behavior: sakin ? 'auto' : 'smooth' }); });
 KAPAT.addEventListener('click', () => { acKapat(false); AC.focus({ preventScroll: true }); });
-TAM.addEventListener('click', () => (document.fullscreenElement ? document.exitFullscreen() : K.requestFullscreen()));
+TAM.addEventListener('click', () => (document.fullscreenElement ? document.exitFullscreen() : K.requestFullscreen()).catch(() => {})); // tarayıcı izin vermezse sayfa olduğu gibi kalır
 document.addEventListener('fullscreenchange', () => { TAM.querySelector('span').textContent = document.fullscreenElement ? 'Tam ekrandan çık' : 'Tam ekran'; });
 HEPSI.checked = oku(); HEPSI.addEventListener('change', () => yaz(HEPSI.checked));
 
