@@ -1,0 +1,1656 @@
+lKobe Limanı|osaka|JP||3465|13518|y|JPUKB
+lOakland Limanı|san jose|US||3782|-12233|y|USOAK
+lOdessa Limanı|odesa|UA||4648|3073|y|UAODS
+lOsaka Limanı|osaka kobe|JP||3465|13543|y|JPOSA
+lOslo Limanı||NO||5990|1075|y|NOOSL
+lOlya Limanı|astrahan|RU||4578|4755|u|RUOYA
+sOsaka|osaka kobe|JP||3469|13550|u|
+lSalalah Limanı||OM||1695|5403|u|OMSLL
+lSohar Limanı||OM||2452|5663|u|OMSOH
+sOuagadougou||BF||1237|-153|t|
+sOrdos||CN||3961|10978|s|
+sOmdurman||SD||1564|3248|r|
+sOnitsha||NG||615|679|q|
+lOnomichi-Itozaki Limanı|hirosima|JP||3438|13317|q|JPONX
+lOran Limanı|wahran|DZ||3570|-63|q|DZORN
+lOulu Limanı||FI||6502|2540|q|FIOUL
+lWakayama-Shimotsu Limanı|wakayama shimotsu ko;osaka|JP||3420|13513|q|JPWAK
+lÇornomorsk Limanı|illichivsk;odessa|UA||4630|3065|q|UAILK
+sOmsk||RU||5499|7337|p|
+sOdessa|odesa|UA||4649|3074|o|
+sOslo||NO||5991|1075|o|
+sOttawa|ottawa gatineau|CA||4541|-7570|o|
+lAliveri Limanı|ormos aliveriou;atina|GR||3838|2405|m|GRLVR
+lDrammen Limanı|oslo|NO||5973|1025|m|NODRM
+lDuqm Limanı||OM||1967|5772|m|OMDQM
+lFukuyama Limanı|okayama|JP||3443|13343|m|JPFYM
+lHigashi-Harima Limanı|osaka|JP||3470|13483|m|JPHHR
+lHorten Limanı|oslo|NO||5942|1050|m|NOHOR
+lMizushima Limanı|mizushima ko;okayama|JP||3450|13375|m|JPMIZ
+sOkayama||JP||3465|13393|m|
+sOklahoma City||US||3547|-9752|m|
+sOran|wahran|DZ||3570|-64|m|
+sOsasco||BR||-2353|-4679|m|
+sOta||JP|Tokyo|3556|13972|m|
+lOtaru Limanı|otaru ko;sapporo|JP||4320|14102|m|JPOTR
+sOyo||NG||785|393|m|
+sOrumiyeh||IR||3755|4508|l|
+sOsogbo||NG||777|456|l|
+sOkara||PK||3081|7345|k|
+sOmaha||US||4126|-9594|k|
+sOrenburg||RU||5177|5510|k|
+sOwerri||NG||548|703|k|
+sUcda|oujda;taza|MA||3468|-191|k|
+sOakland||US|Kaliforniya|3780|-12227|j|
+sOgbomoso|ogbomosho|NG||813|424|j|
+sOita||JP||3323|13160|j|
+sOkene||NG||755|624|j|
+hAsturias Havalimanı|ranon|ES|Ranón|4356|-603|i|OVD
+hBeni Mellal Havalimanı|mellal;oulad yaich|MA|Oulad Yaich|3240|-632|i|BEM
+hBükreş Henri Coandă Havalimanı|henri;otopeni;coanda|RO|Otopeni|4457|2610|i|OTP
+hCaptain Renán Elías Olivera Havalimanı|elias;renan;pisco;olivera|PE|Pisco|-1374|-7622|i|PIO
+hChicago O'Hare Havalimanı|hare|US||4198|-8790|i|ORD
+hCorisco Havalimanı|corisco island|GQ|Corisco Island|91|933|i|OCS
+hCork Havalimanı||IE||5184|-849|i|ORK
+hDaniel Oduber Quirós Havalimanı|liberia;quiros;oduber|CR|Liberia|1059|-8554|i|LIR
+hEl Salvador Saint Óscar Arnulfo Romero y Galdámez Havalimanı|salvador;galdamez;romero;san salvador;arnulfo;oscar|SV|San Salvador|1344|-8906|i|SAL
+hEllison Onizuka Kona at Keāhole Havalimanı|keahole;onizuka;kailua kona;kona|US|Kailua-Kona|1974|-15605|i|KOA
+hEppley Havalimanı|omaha|US|Omaha|4130|-9589|i|OMA
+hFrancisco de Sá Carneiro Havalimanı|carneiro;porto|PT|Porto|4125|-868|i|OPO
+hGaziantep Oğuzeli Havalimanı|oguzeli|TR||3695|3748|i|GZT
+hGold Coast Havalimanı|coast|AU||-2817|15351|i|OOL
+hGovernador Jorge Teixeira de Oliveira Havalimanı|jorge;oliveira;porto velho;teixeira|BR|Porto Velho|-871|-6390|i|PVH
+lHasab Limanı|khawr khasab|OM||2622|5623|i|OMKHS
+hIbaraki Havalimanı|omitama|JP|Omitama|3618|14041|i|IBR
+hIl Caravaggio Havalimanı|caravaggio;orio al serio|IT|Orio al Serio|4567|971|i|BGY
+hJohn A. Osborne Havalimanı|gerald s park;osborne|MS|Gerald's Park|1679|-6219|i|MNI
+hJohn Wayne Orange County Havalimanı|county;santa ana;orange;wayne|US|Santa Ana|3368|-11787|i|SNA
+hJosé Joaquín de Olmedo Havalimanı|joaquin;guayaquil;olmedo|EC|Guayaquil|-216|-7988|i|GYE
+hJuan Mendoza Havalimanı|oruro;mendoza|BO|Oruro|-1796|-6708|i|ORU
+hKadena Havalimanı|okinawa|JP|Okinawa|2635|12777|i|DNA
+hKahului Havalimanı||US||2090|-15643|i|OGG
+hKansai Havalimanı|osaka|JP|Osaka|3443|13524|i|KIX
+hKosrae Havalimanı|okat|FM|Okat|536|16296|i|KSA
+hLeoš Janáček Ostrava Havalimanı|ostrava;mosnov;janacek|CZ|Mošnov|4970|1811|i|OSR
+hLouis Armstrong New Orleans Havalimanı|armstrong;orleans;new orleans|US||2999|-9026|i|MSY
+lMina el-Fahl Limanı|mina al fahl;al fahl|OM||2363|5852|i|OMMFH
+hMostar Havalimanı||BA||4328|1785|i|OMO
+hMusul Havalimanı|mosul|IQ||3631|4315|i|OSM
+hMünster Osnabrück Havalimanı|osnabruck;greven|DE|Greven|5213|769|i|FMO
+hNaha Havalimanı||JP||2619|12764|i|OKA
+hNorfolk Havalimanı||US||3690|-7620|i|ORF
+hNovosibirsk Tolmachevo Havalimanı|tolmachevo|RU||5502|8262|i|OVB
+hNuakşot–Oumtounsy Havalimanı|oumtounsy;nouakchott|MR||1831|-1597|i|NKC
+hO.R. Tambo Havalimanı|tambo;johannesburg|ZA|Johannesburg|-2614|2825|i|JNB
+hOKC Will Rogers World Havalimanı|oklahoma city;world;will;rogers|US|Oklahoma City|3539|-9760|i|OKC
+hOakland San Francisco Bay Havalimanı|francisco|US||3772|-12222|i|OAK
+sObalende||NG||645|342|i|
+lOban Limanı||GB||5642|-548|i|GBOBA
+hOdense Hans Christian Andersen Havalimanı|christian;andersen;hans|DK||5548|1033|i|ODE
+lOdense Limanı||DK||5542|1038|i|DKODE
+hOdessa Havalimanı|odesa|UA||4643|3067|i|ODS
+hOecusse Route of the Sandalwood Havalimanı|oecussi ambeno;sandalwood;route|TL|Oecussi-Ambeno|-920|12434|i|OEC
+lOfunato Limanı||JP||3905|14173|i|JPOFO
+sOjo de Agua||MX||1968|-9901|i|
+hOkayama Momotaro Havalimanı|momotaro|JP||3476|13385|i|OKJ
+sOkazaki||JP||3495|13717|i|
+hOlbia Costa Smeralda Havalimanı|costa;smeralda|IT||4090|952|i|OLB
+lOld Ferolle Limanı|old ferolle harbor|CA||5108|-5688|i|
+sOlinda||BR||-801|-3486|i|
+lOlympia Limanı||US||4705|-12290|i|USOLM
+lOmaezaki Limanı|omaezaki ko|JP||3460|13823|i|JPOMZ
+lOmišalj Limanı||HR||4522|1455|i|HROMI
+hOmsk Central Havalimanı|central|RU||5496|7331|i|OMS
+lOnahama Limanı|onahama ko|JP||3693|14090|i|JPONA
+sOndo|ondo city|NG||709|484|i|
+hOntario Havalimanı||US||3406|-11760|i|ONT
+lOostende Limanı||BE||5123|292|i|BEOST
+hOradea Havalimanı||RO||4703|2190|i|OMR
+hOran Es-Sénia Havalimanı|es senia;senia|DZ||3562|-62|i|ORN
+lOranjestad Limanı||BQ||1748|-6298|i|BQORA
+hOrdos Ejin Horo Havalimanı|horo;ejin|CN||3949|10986|i|DSN
+lOrdu Limanı||TR||4100|3788|i|TRORD
+lOristano Limanı|porto di oristano|IT||3987|855|i|ITQOS
+lOrkanger Limanı||NO||6332|985|i|
+hOrlando Havalimanı||US||2843|-8131|i|MCO
+hOrlando Sanford Havalimanı|sanford|US||2877|-8123|i|SFB
+lOrtona Limanı||IT||4235|1442|i|ITOTN
+hOsaka Itami Havalimanı|itami|JP||3478|13544|i|ITM
+hOsh Havalimanı||KG||4061|7279|i|OSS
+lOskarshamn Limanı||SE||5727|1645|i|SEOSK
+hOskemen Havalimanı|ust kamenogorsk|KZ||5004|8250|i|UKK
+hOslo Havalimanı||NO||6019|1110|i|OSL
+hOsmany Havalimanı|sylhet|BD|Sylhet|2496|9186|i|ZYL
+hOstend-Bruges Havalimanı|bruges;oostende|BE|Oostende|5120|287|i|OST
+lOstrovnoy Gremikha Limanı||RU||6806|3953|i|RUGRH
+hOsvaldo Vieira Havalimanı|vieira;bissau|GW|Bissau|1189|-1565|i|OXB
+lOtago Limanı|otago harbor|NZ||-4582|17063|i|NZORR
+sOtsu||JP||3500|13587|i|
+hOttawa Macdonald-Cartier Havalimanı|cartier;macdonald|CA||4532|-7567|i|YOW
+hOuagadougou Thomas Sankara Havalimanı|thomas;sankara|BF||1235|-151|i|OUA
+hOuarzazate Havalimanı||MA||3094|-691|i|OZZ
+hOulu Havalimanı|oulu oulunsalo|FI||6493|2535|i|OUL
+hOwen Roberts Havalimanı|roberts;george town|KY|George Town|1929|-8136|i|GCM
+lOxelösund Limanı||SE||5867|1712|i|SEOXE
+hParis-Orly Havalimanı|orly|FR||4873|236|i|ORY
+hPlaton Oyunsky Yakutsk Havalimanı|oyunsky;yakutsk|RU||6209|12977|i|YKS
+hQueen Beatrix Havalimanı|beatrix;oranjestad|AW|Oranjestad|1250|-7001|i|AUA
+hSubic Bay Havalimanı|olongapo|PH|Olongapo|1479|12027|i|SFS
+hUcda Angads Havalimanı|ahl angad;angads|MA|Ahl Angad|3479|-193|i|OUD
+hV. C. Bird Havalimanı|bird;osbourn|AG|Osbourn|1714|-6179|i|ANU
+hXoxocotlán Havalimanı|oaxaca|MX|Oaxaca|1700|-9673|i|OAX
+hZagora Havalimanı||MA||3027|-586|i|OZG
+lÖrnsköldsvik Limanı||SE||6328|1872|i|SEOER
+lØrsta Limanı|orstav|NO||6220|611|i|NOORS
+sOral|ural sk|KZ||5125|5143|h|
+sOrlando||US||2854|-8138|h|
+sOryol|orel|RU||5297|3608|h|
+sOş|osh|KG||4053|7280|h|
+sÖskemen|ust kamenogorsk|KZ||4997|8261|h|
+sOaxaca|oaxaca de juarez|MX||1706|-9673|g|
+sOrsk||RU||5123|5849|g|
+sOstrava||CZ||4983|1828|g|
+sOta||NG||669|323|g|
+sOwo||NG||720|559|g|
+sOakville||CA||4345|-7968|f|
+sOberhausen||DE||5148|686|f|
+sObolon||UA|Kiev|5051|3051|f|
+sOldham||GB||5354|-212|f|
+sOlongapo||PH||1483|12028|f|
+sOngole||IN||1550|8004|f|
+sOoty||IN||1141|7670|f|
+sOrdu||TR||4098|3789|f|
+sOrmoc||PH||1101|12461|f|
+sOruro||BO||-1797|-6709|f|
+sOsan||KR||3715|12707|f|
+sOsmaniye||TR||3707|3625|f|
+sOta||JP|Gunma|3630|13937|f|
+sOulu||FI||6501|2547|f|
+sOviedo||ES||4336|-584|f|
+sOxnard||US||3420|-11918|f|
+sObuase|obuasi|GH||620|-167|e|
+sOceanside||US|Kaliforniya|3320|-11738|e|
+sOdawara||JP||3526|13916|e|
+sOdense||DK||5540|1039|e|
+sOngata Rongai||KE||-140|3676|e|
+sOntario||US|Kaliforniya|3406|-11765|e|
+sOradea||RO||4705|2192|e|
+sOshawa||CA||4390|-7885|e|
+sOshodi||NG||656|334|e|
+sOverland Park||US||3898|-9467|e|
+sObihiro||JP||4292|14320|d|
+sOcumare del Tuy||VE||1012|-6678|d|
+sOgaki||JP||3535|13662|d|
+sOldenburg||DE||5314|821|d|
+sOlsztyn||PL||5378|2049|d|
+sOrai||IN||2599|7945|d|
+sOrekhovo-Borisovo||RU||5561|3773|d|
+sOsnabrück||DE||5227|805|d|
+sOuargla|ghardina|DZ||3195|533|d|
+sOxford||GB||5175|-126|d|
+sOyama||JP|Tochigi|3630|13980|d|
+sÖrebro||SE||5927|1521|d|
+sAlmalık|olmaliq|UZ||4084|6960|c|
+sO Mon||VN||1011|10562|c|
+sOdintsovo||RU||5567|3728|c|
+sOkinawa||JP||2634|12780|c|
+sOkrika||NG||474|708|c|
+sOlanchito||HN||1548|-8657|c|
+sOlathe||US||3888|-9482|c|
+sOme||JP||3578|13924|c|
+sOmuta||JP||3303|13045|c|
+sOndjiva|onjiva|AO||-1707|1573|c|
+sOnomichi||JP||3442|13320|c|
+sOpole||PL||5067|1793|c|
+sOrange||US|Kaliforniya|3379|-11785|c|
+sOrekhovo-Borisovo Severnoye||RU||5562|3768|c|
+sOrizaba||MX||1885|-9710|c|
+sOrléans||CA||4546|-7550|c|
+sOsaki||JP|Miyagi|3859|14097|c|
+sOsorno||CL||-4057|-7313|c|
+sOttawa South||CA||4539|-7569|c|
+sOuahigouya||BF||1358|-242|c|
+sObninsk||RU||5511|3661|b|
+sOcaña||CO||824|-7336|b|
+sOchakovo-Matveyevskoye||RU||5568|3745|b|
+sOdessa||US|Teksas|3185|-10237|b|
+sOffa||NG||815|472|b|
+sOffenbach||DE||5010|877|b|
+sOkigwe||NG||583|735|b|
+sOktyabrski|oktyabrsky|RU||5448|5347|b|
+sOnojo||JP||3354|13048|b|
+sOrehovo-Zuyevo|orekhovo zuyevo|RU||5581|3899|b|
+sOrihuela||ES||3808|-94|b|
+sOrkney||ZA||-2698|2667|b|
+sOrléans||FR||4790|190|b|
+sOrsha||BY||5451|3040|b|
+sOshu||JP||3914|14117|b|
+sOtaru||JP||4319|14100|b|
+sOttakring||AT||4822|1630|b|
+sOued Zem||MA||3286|-657|b|
+sOurense|orense|ES||4234|-786|b|
+sOurinhos||BR||-2298|-4987|b|
+sO'Fallon||US|Missouri|3881|-9070|a|
+sObruchevo||RU||5566|3752|a|
+sObu||JP||3502|13695|a|
+sOgden||US|Utah|4122|-11197|a|
+sOlavarría||AR||-3689|-6032|a|
+sOleksandrivskyi||UA||4797|3780|a|
+sOleksiyivka||UA||5005|3619|a|
+sOlomouc||CZ||4960|1725|a|
+sOlupona||NG||760|419|a|
+sOmura||JP||3292|12995|a|
+sOrang||KP||4145|12966|a|
+sOrem||US||4030|-11169|a|
+sOuislane||MA||3391|-549|a|
+sOulad Teima||MA||3039|-921|a|
+sOwendo||GA||29|950|a|
+sOzamiz|ozamiz city|PH||815|12384|a|
+sOzerki||RU||6004|3031|a|
+sAsaba|onitsha|NG||620|673|Z|
+sOchota||PL||5222|2099|Z|
+sOcotlán||MX||2035|-10277|Z|
+sOde||NG||779|571|Z|
+sOdendaalsrus||ZA||-2787|2669|Z|
+sOgaminana||NG||759|622|Z|
+sOhafia-Ifigh||NG||561|781|Z|
+sOke Mesi||NG||782|492|Z|
+sOkegawa||JP||3600|13956|Z|
+sOleksandriya||UA||4867|3312|Z|
+sOmihachiman||JP||3513|13610|Z|
+sOsijek||HR||4555|1869|Z|
+sOss||NL||5176|552|Z|
+sOstrowiec Świętokrzyski||PL||5093|2139|Z|
+sOstrów Wielkopolski||PL||5166|1781|Z|
+sOtawara||JP||3687|14003|Z|
+sOuarzazate||MA||3092|-689|Z|
+sOudtshoorn||ZA||-3360|2220|Z|
+sOuro Preto||BR||-2039|-4351|Z|
+sOvalle||CL||-3060|-7120|Z|
+sOwariasahi||JP||3521|13703|Z|
+sOyan||NG||805|477|Z|
+sOyem||GA||160|1158|Z|
+sOzersk||RU|Çelyabinsk Oblastı|5576|6070|Z|
+sOzubulu||NG||596|685|Z|
+sOas||PH||1326|12350|Y|
+sObonoma||NG||471|679|Y|
+sOdate||JP||4027|14056|Y|
+sOjima||JP||3569|13983|Y|
+sOkha||IN||2247|6907|Y|
+sOlbia||IT||4092|950|Y|
+sOmidiyeh||IR||3076|4970|Y|
+sOngjin||KP||3793|12536|Y|
+sOpava||CZ||4994|1790|Y|
+sOrion||PH||1462|12058|Y|
+sOrita-Eruwa||NG||756|344|Y|
+sOriximiná||BR||-177|-5587|Y|
+sOroqen Zizhiqi||CN||5057|12372|Y|
+sOroquieta||PH||849|12380|Y|
+sOshkosh||US||4402|-8854|Y|
+sOstend||BE||5122|293|Y|
+sOued Lill||TN||3683|1004|Y|
+sOuezzane|ouazzane|MA||3480|-558|Y|
+sOum el Bouaghi||DZ||3588|711|Y|
+sOuricuri||BR||-788|-4008|Y|
+sÖdemiş||TR|İzmir|3823|2797|Y|
+sOak Lawn||US||4171|-8776|X|
+sOak Park||US|Illinois|4189|-8778|X|
+sOami||JP||3552|14032|X|
+sObando||PH||1471|12094|X|
+sOberá||AR||-2749|-5512|X|
+sObra||IN|Uttar Pradeş|2442|8299|X|
+sOcala||US||2919|-8214|X|
+sOdienné||CI||951|-756|X|
+sOdivelas||PT||3879|-918|X|
+sOffenburg||DE||4847|794|X|
+sOgori||JP||3339|13055|X|
+sOi||JP||3585|13952|X|
+sOkaya||JP||3606|13805|X|
+sOkcheon||KR||3630|12757|X|
+sOltinko'l||UZ||4307|5890|X|
+sOlympia||US||4704|-12290|X|
+sOlímpia||BR||-2074|-4891|X|
+sOmoa||HN||1578|-8804|X|
+sOosterhout||NL||5164|486|X|
+sOrhangazi||TR|Bursa|4049|2931|X|
+sOrito||CO||67|-7687|X|
+sOrland Park||US||4163|-8785|X|
+sOshnaviyeh||IR||3704|4510|X|
+sOstankinskiy||RU||5583|3762|X|
+sOstrołęka||PL||5309|2158|X|
+sOstuncalco||GT||1487|-9162|X|
+sOttapalam||IN||1077|7638|X|
+sOued Rhiou||DZ||3596|92|X|
+sOuled Djellal||DZ||3443|506|X|
+sOumé||CI||638|-542|X|
+sOwensboro||US||3777|-8711|X|
+sOzar||IN||2009|7393|X|
+sOzone Park||US||4068|-7384|X|
+sÓbidos||BR||-192|-5552|X|
+hAin Beida Havalimanı|ouargla;beida|DZ|Ouargla|3192|541|W|OGX
+hAlbert J Ellis Havalimanı|richlands;ellis|US|Richlands|3483|-7761|W|OAJ
+hAmboseli Havalimanı|ol tukai|KE|Ol Tukai|-264|3725|W|ASV
+hBalimo Havalimanı||PG||-805|14293|W|OPU
+hBrigadier Mayor D Cesar Raul Ojeda Havalimanı|ojeda;cesar;mayor;san luis;raul|AR|San Luis|-3327|-6636|W|LUQ
+hCapitan Oriel Lea Plaza Havalimanı|oriel;tarija;plaza|BO|Tarija|-2156|-6470|W|TJA
+hCapitán Av. Salvador Ogaya G. airport Havalimanı|ogaya;puerto suarez;salvador|BO|Puerto Suárez|-1898|-5782|W|PSZ
+hCañal Bajo Carlos Hott Siebert Havalimanı|hott;bajo;carlos;siebert;osorno|CL|Osorno|-4061|-7306|W|ZOS
+hCheyenne Jerry Olson Field Havalimanı|olson;jerry;field|US||4116|-10481|W|CYS
+hCiudad Obregón Havalimanı|obregon|MX||2739|-10983|W|CEN
+hCooma Snowy Mountains Havalimanı|snowy;mountains|AU||-3630|14897|W|OOM
+hCórdoba Havalimanı||ES||3784|-485|W|ODB
+hDomine Eduard Osok Havalimanı|osok;eduard;sorong|ID|Sorong|-89|13129|W|SOQ
+hEastern Oregon at Pendleton Havalimanı|oregon;pendleton|US||4570|-11884|W|PDT
+hEnrique Adolfo Jimenez Havalimanı|adolfo;jimenez;colon|PA|Colón|936|-7987|W|ONX
+hEnrique Olaya Herrera Havalimanı|medellin;herrera;olaya|CO|Medellín|622|-7559|W|EOH
+hEugene F. Correia Havalimanı|ogle;correia|GY|Ogle|681|-5811|W|OGL
+hF. D. Roosevelt Havalimanı|roosevelt;oranjestad|BQ|Oranjestad|1750|-6298|W|EUX
+hFrancisco de Orellana Havalimanı|orellana;coca|EC|Coca|-46|-7699|W|OCC
+hGerman Olano Havalimanı|puerto carreno;olano|CO|Puerto Carreño|618|-6749|W|PCR
+hHao Havalimanı|otepa|PF|Otepa|-1807|-14095|W|HOI
+hHassi Messaoud-Oued Irara Krim Belkacem Havalimanı|irara;messaoud;oued;krim;belkacem|DZ||3167|614|W|HME
+hIan Fleming Havalimanı|fleming;boscobel|JM|Boscobel|1840|-7697|W|OCJ
+hIngeniero Alberto Acuña Ongay Havalimanı|acuna;alberto;campeche;ongay|MX|Campeche|1982|-9050|W|CPE
+hKurnool Havalimanı|orvakal|IN|Orvakal|1572|7817|W|KJB
+hL M Clayton Havalimanı|clayton;wolf point|US|Wolf Point|4809|-10557|W|OLF
+hLabo Havalimanı|ozamiz|PH|Ozamiz|818|12384|W|OZC
+hLanyu Havalimanı|orchid island|TW|Orchid Island|2203|12154|W|KYD
+hM'Vengue El Hadj Omar Bongo Ondimba Havalimanı|vengue;franceville;ondimba;omar;hadj;bongo|GA|Franceville|-166|1344|W|MVB
+hMelbourne Orlando Havalimanı|orlando|US||2810|-8064|W|MLB
+hMemanbetsu Havalimanı|ozora|JP|Ōzora|4388|14416|W|MMB
+hMiami-Opa Locka Executive Havalimanı|executive;locka|US||2591|-8028|W|OPF
+hMid Ohio Valley Havalimanı|parkersburg;valley;ohio|US|Parkersburg|3935|-8144|W|PKB
+hMohe Gulian Havalimanı|gulian|CN||5292|12242|W|OHE
+hNome Havalimanı||US||6451|-16545|W|OME
+hNorthway Havalimanı||US||6296|-14193|W|ORT
+hOakey Army Aviation Centre Havalimanı|centre;army;aviation|AU||-2741|15174|W|OKY
+sOakland Park||US||2617|-8013|W|
+sOamishirasato||JP||3551|14035|W|
+sObala||CM||417|1153|W|
+hObando Cesar Gaviria Trujillo Havalimanı|puerto inirida;trujillo;cesar;gaviria|CO|Puerto Inírida|385|-6791|W|PDA
+sOberursel||DE||5021|858|W|
+sObita||JP||3282|12988|W|
+sObukhovo||RU|Sankt Petersburg|5984|3045|W|
+hOcean City Havalimanı||US||3831|-7512|W|OCE
+sOcoee||US||2857|-8154|W|
+hOdate Noshiro Havalimanı|noshiro;kitaakita|JP|Kitaakita|4019|14037|W|ONJ
+sOgawa||JP|Aichi|3497|13697|W|
+hOgden Hinckley Havalimanı|hinckley|US||4120|-11201|W|OGD
+hOgdensburg Havalimanı||US||4468|-7547|W|OGS
+sOgi||JP|Saga|3328|13020|W|
+sOhligs||DE||5115|700|W|
+hOhrid St. Paul the Apostle Havalimanı|paul;apostle|MK||4118|2074|W|OHD
+hOita Havalimanı||JP||3348|13174|W|OIT
+hOkhotsk Havalimanı||RU||5941|14306|W|OHO
+sOkhtyrka||UA||5031|3489|W|
+hOki Global Geopark Havalimanı|okinoshima;geopark;global|JP|Okinoshima|3618|13332|W|OKI
+sOkino||JP||3287|13079|W|
+hOkinoerabu Havalimanı|wadomari|JP|Wadomari|2743|12871|W|OKE
+hOksibil Havalimanı||ID||-491|14063|W|OKL
+sOku||CM||625|1043|W|
+sOkubo-naka||JP||3440|13534|W|
+hOkushiri Havalimanı|okushiri island|JP|Okushiri Island|4207|13943|W|OIR
+sOl Kalou||KE||-27|3638|W|
+sOlavanna||IN||1122|7583|W|
+sOlival||PT|Lizbon|3877|-925|W|
+hOlsztyn-Mazury Havalimanı|mazury;szymany|PL|Szymany|5348|2094|W|SZY
+hOlympia Havalimanı||US||4697|-12290|W|OLM
+hOlyokminsk Havalimanı||RU||6040|12048|W|OLZ
+sOmitama||JP||3625|14038|W|
+hOndangwa Havalimanı||NA||-1788|1595|W|OND
+sOno||JP|Hyōgo ili|3485|13493|W|
+sOnoda||JP||3400|13118|W|
+hOrang Havalimanı|hoemun ri|KP|Hoemun-ri|4143|12965|W|RGO
+sOrani||PH||1480|12054|W|
+hOranjemund Havalimanı||NA||-2859|1645|W|OMD
+hOrcas Island Havalimanı|island;eastsound|US|Eastsound|4871|-12291|W|ESD
+hOrdu–Giresun Havalimanı|giresun|TR||4097|3809|W|OGU
+hOrenburg Central Havalimanı|central|RU||5179|5546|W|REN
+sOro Valley||US||3239|-11097|W|
+hOrsk Havalimanı||RU||5107|5860|W|OSW
+sOshakati||NA||-1779|1570|W|
+hOshima Havalimanı|izu oshima|JP|Izu Oshima|3478|13936|W|OIM
+hOsijek Havalimanı||HR||4546|1881|W|OSI
+sOsinniki||RU||5360|8733|W|
+sOsu||GH||556|-19|W|
+sOsório||BR||-2989|-5027|W|
+sOtofuke||JP||4299|14320|W|
+sOtradni|otradnyy;otradny|RU||5338|5135|W|
+hOttawa Havalimanı|gatineau|CA|Gatineau|4552|-7556|W|YND
+sOtwock||PL||5211|2126|W|
+sOuangolodougou||CI||997|-515|W|
+hOuani Havalimanı||KM||-1213|4443|W|AJN
+sOued Fodda||DZ||3619|153|W|
+sOuenza||DZ||3595|813|W|
+sOuidah||BJ||636|209|W|
+hOuvéa Havalimanı||NC||-2064|16657|W|UVE
+hOwensboro Daviess County Havalimanı|county;daviess|US||3774|-8717|W|OWB
+sOxford Circle||US||4005|-7507|W|
+hOyem Havalimanı||GA||154|1158|W|OYE
+hPiloto Osvaldo Marques Dias Havalimanı|alta floresta;osvaldo;dias;marques|BR|Alta Floresta|-987|-5611|W|AFL
+hPres. Gral. Óscar D. Gestido Binational Havalimanı|rivera;gestido;binational;rivera santana do livramento;gral;oscar|UY|Rivera|-3097|-5548|W|RVY
+hPresident Obiang Nguema Havalimanı|mengomeyen;nguema;obiang|GQ|Mengomeyén|168|1102|W|GEM
+hPrincess Olga Pskov Havalimanı|olga;pskov|RU||5778|2839|W|PKV
+hRahadi Osman Havalimanı|ketapang;osman|ID|Ketapang|-182|10996|W|KTG
+hRalph Wien Memorial Havalimanı|memorial;wien;kotzebue|US|Kotzebue|6688|-16260|W|OTZ
+hRhinelander Oneida County Havalimanı|county;oneida|US||4563|-8947|W|RHI
+hSalisbury Ocean City Wicomico Havalimanı|wicomico;ocean|US||3834|-7551|W|SBY
+hSam Mbakwe Cargo Havalimanı|owerri;mbakwe;cargo|NG|Owerri|543|721|W|QOW
+hSapporo Okadama Havalimanı|okadama|JP||4312|14138|W|OKD
+hSouthwest Oregon Havalimanı|oregon;north bend|US|North Bend|4342|-12425|W|OTH
+hSovetskiy Havalimanı||RU||6133|6360|W|OVS
+hSuhar Havalimanı||OM||2439|5663|W|OHS
+hTazadit Havalimanı|zouerate|MR|Zouérate|2276|-1248|W|OUZ
+hTokachi-Obihiro Havalimanı|obihiro|JP||4273|14322|W|OBO
+hTrombetas Havalimanı|oriximina|BR|Oriximiná|-149|-5640|W|TMT
+hUrmia Havalimanı||IR||3767|4507|W|OMH
+hVladikavkaz Beslan Havalimanı|beslan|RU||4321|4461|W|OGZ
+hWarri Havalimanı|okpe|NG|Okpe|560|582|W|QRW
+hWorcester Havalimanı||US||4227|-7188|W|ORH
+hYonaguni Havalimanı||JP||2447|12298|W|OGN
+hZomin Havalimanı||UZ||4001|6841|W|OMN
+hZonguldak Çaycuma Havalimanı|caycuma|TR||4151|3209|W|ONQ
+hÅre Östersund Havalimanı|ostersund|SE||6319|1450|W|OSD
+hÖlgii Mongolei Havalimanı|mongolei|MN||4899|8992|W|ULG
+hÖrebro Havalimanı||SE||5922|1504|W|ORB
+hÖrnsköldsvik Havalimanı||SE||6341|1899|W|OER
+sÖstersund||SE||6318|1464|W|
+hØrland Havalimanı||NO||6370|960|W|OLA
+hØrsta-Volda, Hovden Havalimanı|volda;hovden|NO||6218|607|W|HOV
+sO Cho Dua||VN||2102|10582|V|
+sOakley||US||3800|-12171|V|
+sOakville||US|Missouri|3847|-9030|V|
+sOc Eo||VN||1024|10516|V|
+sOcosingo||MX||1691|-9209|V|
+sOcozocoautla de Espinosa||MX||1676|-9337|V|
+sOdenton||US||3908|-7670|V|
+sOdorheiu Secuiesc||RO||4630|2530|V|
+sOeiras||BR||-703|-4213|V|
+sOgoja||NG||666|880|V|
+sOhangaron||UZ||4091|6964|V|
+sOhrid||MK||4112|2080|V|
+sOkanagan Mission||CA||4982|-11948|V|
+sOkawa||JP||3321|13038|V|
+sOke Kan||MM||1685|9607|V|
+sOld City||PS||3178|3523|V|
+sOleśnica||PL||5121|1739|V|
+sOlive Branch||US||3496|-8983|V|
+sOliveira||BR||-2070|-4483|V|
+sOlkusz||PL||5028|1957|V|
+sOlney||US|Pensilvanya|4004|-7512|V|
+sOmagari||JP||3945|14048|V|
+sOntinyent||ES||3882|-61|V|
+sOqtosh||UZ||3992|6593|V|
+sOr Yehuda||IL||3203|3486|V|
+sOrange||AU||-3328|14910|V|
+sOranienburg||DE||5275|1325|V|
+sOregon City||US||4536|-12261|V|
+sOrlândia||BR||-2072|-4789|V|
+sOrmond Beach||US||2929|-8106|V|
+sOsmancık||TR|Çorum|4098|3480|V|
+sOtan Ayegbaju||NG||795|479|V|
+sOthukkungal||IN||1103|7603|V|
+sOuesso||CG||161|1605|V|
+sOuled Moussa||DZ||3668|337|V|
+sOuro Branco||BR|Minas Gerais|-2052|-4369|V|
+sOviedo||US||2867|-8121|V|
+sOzu||JP|Ehime|3350|13255|V|
+sUmm Hajar|oum hadjer|TD||1330|1970|V|
+sÖstermalm||SE||5934|1808|V|
+sOadar Temsia||MA||3037|-941|U|
+sOak Creek||US|Wisconsin|4289|-8786|U|
+sOak Hill||US|Virjinya|3893|-7740|U|
+sOakton||US||3888|-7730|U|
+sObukhiv||UA||5012|3063|U|
+sOceanside||US|New York|4064|-7364|U|
+sOcotal||NI||1363|-8647|U|
+sOdacho-oda||JP||3519|13251|U|
+sOddanchathiram||IN||1048|7775|U|
+sOeiras||PT||3869|-931|U|
+sOeiras do Pará||BR||-200|-4985|U|
+sOer-Erkenschwick||DE||5164|726|U|
+sOf||TR|Trabzon|4094|4026|U|
+sOfaqim||IL||3131|3462|U|
+sOfunato||JP||3907|14172|U|
+sOharu||JP||3517|13682|U|
+sOildale||US||3542|-11902|U|
+sOiso||JP||3532|13932|U|
+sOizumi-gakuencho||JP||3577|13959|U|
+sOjiya||JP||3730|13880|U|
+sOke Ila||NG||795|498|U|
+sOkotoks||CA||5073|-11398|U|
+sOkunoya||JP||3628|14042|U|
+sOldenzaal||NL||5231|693|U|
+sOleiros||ES||4333|-832|U|
+sOleksandrivska Slobidka||UA||5042|3048|U|
+sOlivais||PT||3877|-911|U|
+sOliver-Valdefierro||ES||4164|-93|U|
+sOlney||US|Maryland|3915|-7707|U|
+sOlot||ES||4218|249|U|
+sOmaezaki||JP||3460|13822|U|
+sOno||JP|Fukui|3598|13649|U|
+sOpañel||ES||4039|-372|U|
+sOrange||FR||4414|481|U|
+sOrange||US|New Jersey|4077|-7423|U|
+sOrangevale||US||3868|-12123|U|
+sOrangeville||CA||4392|-8010|U|
+sOrillia||CA||4461|-7942|U|
+sOristano||IT||3990|859|U|
+sOrodara||BF||1098|-492|U|
+sOrosháza||HU||4657|2067|U|
+sOrtaköy||TR|Aksaray|3874|3404|U|
+sOspino||VE||930|-6945|U|
+sOsterholz-Scharmbeck||DE||5323|879|U|
+sOstfildern||DE||4873|925|U|
+sOstrogozhsk||RU||5087|3908|U|
+sOstróda||PL||5370|1996|U|
+sOsvaldo Cruz||BR||-2180|-5088|U|
+sOswego||US|Illinois|4168|-8835|U|
+sOtake||JP||3421|13222|U|
+sOtavalo||EC||23|-7826|U|
+sOtjiwarongo||NA||-2046|1665|U|
+sOttensen||DE||5356|992|U|
+sOudenaarde||BE||5085|361|U|
+sOued Sly||DZ||3610|120|U|
+sOurilândia do Norte||BR||-675|-5108|U|
+sOuro Fino||BR||-2228|-4637|U|
+sOuro Preto do Oeste||BR||-1075|-6222|U|
+sOverbrook||US||3999|-7524|U|
+sOwando||CG||-48|1590|U|
+sOwasso||US||3627|-9585|U|
+sOwings Mills||US||3942|-7678|U|
+sOxon Hill-Glassmanor||US||3880|-7697|U|
+sOyam||GA||-20|1068|U|
+sOyim||UZ||4082|7274|U|
+sOzu||JP|Kumamoto|3288|13087|U|
+sOława||PL||5095|1729|U|
+sOłbin||PL||5112|1705|U|
+sOświęcim||PL||5003|1921|U|
+sÓbuda||HU||4755|1903|U|
+sÓzd||HU||4822|2030|U|
+sÖrnsköldsvik||SE||6329|1872|U|
+sO'Fallon||US|Illinois|3859|-8991|T|
+sOak Forest||US||4160|-8774|T|
+sOak Park||US|Michigan|4246|-8318|T|
+sOak Ridge||US|Tennessee|3601|-8427|T|
+sOakdale||US|Minnesota|4496|-9296|T|
+sOba||TR|Antalya|3655|3206|T|
+sObama||JP||3550|13575|T|
+sObertshausen||DE||5007|885|T|
+sOchira||IN||913|7651|T|
+sOcho Rios||JM||1841|-7710|T|
+sOcoyoacac||MX||1927|-9946|T|
+sOelde||DE||5183|815|T|
+sOgawamachi||JP||3605|13927|T|
+sOgikubo||JP||3570|13962|T|
+sOgwashi-Uku||NG||618|652|T|
+sOha|okha|RU||5359|14295|T|
+sOiapoque||BR||384|-5184|T|
+sOisterwijk||NL||5158|519|T|
+sOjinaga||MX||2957|-10454|T|
+sOkahandja||NA||-2198|1690|T|
+sOktyabr'sk||RU||5317|4870|T|
+sOktyabrsk|kandyagash|KZ||4947|5742|T|
+sOkuta||NG||922|320|T|
+sOld Harbour||JM||1794|-7711|T|
+sOlgii||MN||4897|8996|T|
+sOlhão||PT||3703|-784|T|
+sOliva||ES||3892|-12|T|
+sOlpe||DE||5103|785|T|
+sOltiariq||UZ||4039|7147|T|
+sOmachi||JP|Nagano|3650|13787|T|
+sOmigawa||JP||3585|14062|T|
+sOmiya||JP|Ibaraki|3655|14042|T|
+sOmutninsk||RU||5867|5219|T|
+sOndangwa||NA||-1791|1598|T|
+sOngallur-II||IN||1079|7622|T|
+sOno-hara||JP||3428|13227|T|
+sOnyar||CN||4385|8178|T|
+sOpelika||US||3265|-8538|T|
+sOpportunity||US||4765|-11724|T|
+sOranjestad||AW||1252|-7003|T|
+sOrcutt||US||3487|-12044|T|
+sOrlová||CZ||4985|1843|T|
+sOrvault||FR||4727|-162|T|
+sOsdorf||DE||5358|986|T|
+sOsipovichi||BY||5331|2863|T|
+sOssining||US||4116|-7386|T|
+sOuda-yamaguchi||JP||3446|13595|T|
+sOued Zenati||DZ||3632|716|T|
+sOulad Ayad||MA||3220|-680|T|
+sOulad Barhil||MA||3064|-847|T|
+sOuled Haddaj||DZ||3671|334|T|
+sOuled Mimoun||DZ||3490|-103|T|
+sOuled Slama Fouaga||DZ||3655|311|T|
+sOullins||FR||4571|481|T|
+sOuro Sogui||SN||1561|-1332|T|
+sOverath||DE||5093|728|T|
+sOwa||JP||3620|13949|T|
+sOwatonna||US||4408|-9323|T|
+sOyabe||JP||3667|13685|T|
+sOyonnax||FR||4626|566|T|
+sOzery||RU||5486|3855|T|
+sÓhegy||HU||4748|1915|T|
+sOadby||GB||5261|-108|S|
+sOak Harbor||US||4829|-12264|S|
+sOak Ridge||US|Florida|2847|-8142|S|
+sOakdale||US|Kaliforniya|3777|-12085|S|
+sOberschöneweide||DE||5246|1352|S|
+sObi|ob|RU||5499|8271|S|
+sOcara||BR||-449|-3860|S|
+sOd||IN||2262|7312|S|
+sOga||JP||3987|13985|S|
+sOgori-shimogo||JP||3410|13140|S|
+sOgre||LV||5682|2461|S|
+sOguchi||JP||3534|13691|S|
+sOgura||JP||3646|13900|S|
+sOguta||NG||571|681|S|
+sOizumimachi||JP||3576|13960|S|
+sOji||JP|Tokyo|3576|13974|S|
+sOji||JP|Nara|3460|13570|S|
+sOkawara||JP||3805|14073|S|
+sOkemos||US||4272|-8443|S|
+sOkoa||CM||398|1160|S|
+sOkuchi-shinohara||JP||3207|13062|S|
+sOlching||DE||4820|1133|S|
+sOld Bridge||US||4041|-7437|S|
+sOld Shinyanga||TZ||-355|3340|S|
+sOld Trafford||GB||5346|-229|S|
+sOlenegorsk||RU||6814|3325|S|
+sOlesa de Montserrat||ES||4154|189|S|
+sOleshky||UA||4663|3272|S|
+sOlindina||BR||-1137|-3833|S|
+sOliveira do Douro||PT||4112|-858|S|
+sOlivet||FR||4786|190|S|
+sOltenița||RO||4408|2663|S|
+sOltu||TR|Erzurum|4054|4199|S|
+sOmamacho-omama||JP||3643|13928|S|
+sOmetepec||MX||1669|-9841|S|
+sOmmoord||NL||5196|455|S|
+sOnda||ES||3996|-26|S|
+sOnega||RU||6391|3810|S|
+sOngwediva||NA||-1777|1577|S|
+sOostkamp||BE||5115|323|S|
+sOpfikon||CH||4743|858|S|
+sOpit||UG||261|3248|S|
+sOpladen||DE||5107|700|S|
+sOpoczno||PL||5138|2028|S|
+sOrahovac||XK||4240|2065|S|
+sOrbassano||IT||4501|754|S|
+sOrcasitas||ES||4037|-371|S|
+sOrhei||MD||4739|2883|S|
+sOrleans||BR||-2836|-4929|S|
+sOrmskirk||GB||5357|-288|S|
+sOrobó||BR||-774|-3560|S|
+sOrta di Atella||IT||4096|1427|S|
+sOrtigueira||BR||-2421|-5095|S|
+sOsa||RU||5728|5546|S|
+sOsiedle Powstańców Śląskich||PL||5109|1702|S|
+sOssett||GB||5368|-158|S|
+sOstrov||RU||5734|2835|S|
+sOstrów Mazowiecka||PL||5280|2190|S|
+sOstuni||IT||4073|1758|S|
+sOtamanivka||UA||4835|3965|S|
+sOtara||NZ||-3695|17487|S|
+sOtradnaya||RU||4439|4152|S|
+sOtradnoye||RU|Leningrad eyaleti|5978|3082|S|
+sOtsuki||JP||3562|13897|S|
+sOttaviano||IT||4085|1448|S|
+sOttosdal||ZA||-2681|2601|S|
+sOttumwa||US||4102|-9241|S|
+sOtukpa||NG||710|766|S|
+sOud-Beijerland||NL||5182|441|S|
+sOued el Abtal||DZ||3546|69|S|
+sOuerdanine||TN||3569|1068|S|
+sOulunkylä||FI||6023|2496|S|
+sOupeye||BE||5071|565|S|
+sOupoyo||CI||556|-659|S|
+sOutremont||CA||4552|-7361|S|
+sOverijse||BE||5077|453|S|
+sOwen Sound||CA||4457|-8094|S|
+sOxford||US|Alabama|3361|-8583|S|
+sOxford||US|Mississippi|3437|-8952|S|
+sOxford||US|Ohio|3951|-8475|S|
+sOxkutzkab||MX||2031|-8942|S|
+sOyama||JP|Shizuoka|3460|13822|S|
+sOyanomachi-noboritate||JP||3260|13043|S|
+sOzoir-la-Ferrière||FR||4877|267|S|
+sUndurkhaan|ondorkhaan;ondorhaan|MN||4732|11066|S|
+sÖhringen||DE||4920|951|S|
+sO'Connor-Parkview||CA||4371|-7931|R|
+sOak Bay||CA||4845|-12330|R|
+sOakleaf Plantation||US||3017|-8184|R|
+sOakwood Village||CA||4368|-7944|R|
+sObanazawa||JP||3860|14040|R|
+sOberkirch||DE||4853|808|R|
+sOborniki||PL||5265|1681|R|
+sObudu||NG||667|916|R|
+sOchtrup||DE||5221|719|R|
+sOegstgeest||NL||5218|447|R|
+sOfficer||AU||-3806|14541|R|
+sOgembo||KE||-80|3473|R|
+sOghi||PK||3450|7301|R|
+sOgoudou||CI||590|-516|R|
+sOgushi||JP||3602|13947|R|
+sOhara||JP||3525|14039|R|
+sOjus||US||2595|-8015|R|
+sOld Jamestown||US||3883|-9029|R|
+sOlho d'Água das Cunhãs||BR||-414|-4512|R|
+sOlho d'Água das Flores||BR||-954|-3729|R|
+sOliveira dos Brejinhos||BR||-1232|-4290|R|
+sOlten||CH||4735|790|R|
+sOlympic||HK||2232|11416|R|
+sOmagh||GB||5460|-730|R|
+sOnalaska||US||4388|-9124|R|
+sOnsong||KP||4296|12999|R|
+sOr Akiva||IL||3251|3492|R|
+sOraiókastro||GR||4073|2292|R|
+sOrange||US|Teksas|3009|-9374|R|
+sOrchards||US||4567|-12256|R|
+sOregon||US|Ohio|4164|-8349|R|
+sOrinda||US||3788|-12218|R|
+sOrlovskiy||RU||4687|4205|R|
+sOrly||FR||4875|239|R|
+sOroszlány||HU||4749|1831|R|
+sOrtaca||TR|Muğla|3684|2876|R|
+sOrunia Górna-Gdańsk Południe||PL||5432|1862|R|
+sOrzesze||PL||5016|1878|R|
+sOrós||BR||-624|-3891|R|
+sOrăştie||RO||4583|2320|R|
+sOschersleben||DE||5203|1123|R|
+sOshima||JP|Ishikawa|3699|13677|R|
+sOsiedle Kosmonautów||PL||5113|1696|R|
+sOskarshamn||SE||5726|1645|R|
+sOsku||IR||3792|4612|R|
+sOstashkov||RU||5715|3311|R|
+sOswestry||GB||5286|-305|R|
+sOtegen Batyra||KZ||4342|7702|R|
+sOtradnoye||RU|Moskova|5587|3760|R|
+sOtsuka||JP||3572|13973|R|
+sOttawa||US|Illinois|4135|-8884|R|
+sOttobrunn bei München||DE||4806|1166|R|
+sOuardenine||TN||3571|1067|R|
+sOued el Alleug||DZ||3656|279|R|
+sOulmes||MA||3343|-600|R|
+sOurolândia||BR||-1097|-4108|R|
+sOutat Oulad Al Haj||MA||3334|-370|R|
+sOutram Park||SG||128|10384|R|
+sOvar||PT||4086|-863|R|
+sOyama||JP|Kanagawa ili|3536|13900|R|
+sOyo||CG||-116|1597|R|
+sOyrat||TM||4195|5991|R|
+sOytograk||CN||3683|8193|R|
+sOyugis||KE||-51|3473|R|
+sOzark||US|Missouri|3702|-9321|R|
+sOzorków||PL||5196|1929|R|
+sOak Grove||US|Oregon|4542|-12264|Q|
+sOarai||JP||3631|14058|Q|
+sOber-Ramstadt||DE||4983|875|Q|
+sOberasbach||DE||4942|1096|Q|
+sOberwinterthur (Kreis 2)||CH||4752|877|Q|
+sObispos||VE||861|-7010|Q|
+sObock||DJ||1197|4329|Q|
+sObrenovac||RS||4465|2020|Q|
+sOcean Acres||US||3974|-7428|Q|
+sOcean Springs||US||3041|-8883|Q|
+sOcher||RU||5788|5472|Q|
+sOcna Mureş||RO||4638|2385|Q|
+sOconomowoc||US||4311|-8850|Q|
+sOcteville||FR||4963|-164|Q|
+sOdenthal||DE||5103|712|Q|
+sOderzo||IT||4578|1249|Q|
+sOerlinghausen||DE||5195|866|Q|
+sOgawa||JP|Tochigi|3675|14013|Q|
+sOgi||JP|Tokyo|3577|13977|Q|
+sOi Man Estate||HK||2231|11418|Q|
+sOkolona||US||3814|-8569|Q|
+sOkpo||MM||1697|9609|Q|
+sOkromodou||CI||535|-568|Q|
+sOkrouyo||CI||576|-641|Q|
+sOkubo||JP||3570|13970|Q|
+sOlari||FI||6017|2473|Q|
+sOld Swan||GB||5341|-291|Q|
+sOlecko||PL||5403|2251|Q|
+sOlsberg||DE||5136|849|Q|
+sOmalur||IN||1174|7805|Q|
+sOnex||CH||4618|610|Q|
+sOngallur-I||IN||1080|7622|Q|
+sOno||JP|Iwate|4029|14163|Q|
+sOpa-locka||US||2590|-8025|Q|
+sOpelousas||US||3053|-9208|Q|
+sOra-dong||KR||3348|12651|Q|
+sOrange Walk|orange walk town|BZ||1808|-8856|Q|
+sOrestiáda||GR||4150|2653|Q|
+sOria||ES||4326|-202|Q|
+sOrient Heights||US||4239|-7100|Q|
+sOrimattila||FI||6080|2573|Q|
+sOrizona||BR||-1703|-4830|Q|
+sOroville||US||3951|-12156|Q|
+sOrpington||GB||5137|10|Q|
+sOrsay||FR||4870|219|Q|
+sOrta Nova||IT||4133|1571|Q|
+sOschatz||DE||5130|1311|Q|
+sOshmyany||BY||5442|2594|Q|
+sOsimo||IT||4349|1348|Q|
+sOsmaneli||TR|Bilecik|4036|3001|Q|
+sOsny||FR||4907|206|Q|
+sOsowa||PL||5443|1847|Q|
+sOstrov||CZ||5031|1294|Q|
+sOsuna||ES||3724|-510|Q|
+sOswego||US|New York|4346|-7651|Q|
+sOtacílio Costa||BR||-2748|-5012|Q|
+sOtahuhu||NZ||-3694|17484|Q|
+sOthmarschen||DE||5355|989|Q|
+sOtrokovice||CZ||4921|1754|Q|
+sOtsego||US||4527|-9359|Q|
+sOttakkadai||IN||996|7819|Q|
+sOu Bei Choan||KH||1377|10274|Q|
+sOuaké||BJ||966|138|Q|
+sOuessé||BJ||849|243|Q|
+sOuinhi||BJ||708|248|Q|
+sOulad Tayeb||MA||3395|-500|Q|
+sOurém||BR||-155|-4711|Q|
+sOutreau||FR||5071|159|Q|
+sOverland||US||3870|-9036|Q|
+sOvrin||IR||3555|5113|Q|
+sOvruch||UA||5133|2880|Q|
+sOwase||JP||3407|13620|Q|
+sOxon Hill||US||3880|-7699|Q|
+sOyamazaki||JP||3489|13568|Q|
+sOymak||CN||4788|8699|Q|
+sOyten||DE||5305|902|Q|
+sOzumba de Alzate||MX||1904|-9880|Q|
+sO Barco de Valdeorras||ES||4242|-699|P|
+sO Carballiño||ES||4243|-808|P|
+sOak Park||US|Kaliforniya|3418|-11876|P|
+sOakland||US|New Jersey|4101|-7426|P|
+sOakridge||CA|Ontario|4370|-7928|P|
+sOakridge||CA|Britanya Kolumbiyası|4923|-12312|P|
+sOakwood||GB|Derbyshire|5294|-143|P|
+sOamaru||NZ||-4510|17097|P|
+sOatfield||US||4541|-12260|P|
+sOberndorf||DE||4829|857|P|
+sObo||CF||540|2649|P|
+sOboyan||RU||5121|3628|P|
+sObra||IN|Bihar|2489|8437|P|
+sObubra||NG||608|833|P|
+sOcana||PH||1007|12362|P|
+sOcean Grove||AU||-3826|14452|P|
+sOchakiv||UA||4661|3155|P|
+sOcotlán de Morelos||MX||1679|-9668|P|
+sOdaipatti||IN||983|7744|P|
+sOdaiyakulam||IN||1057|7691|P|
+sOelsnitz||DE|Saksonya|5041|1217|P|
+sOgontz||US||4005|-7515|P|
+sOgíjares||ES||3712|-361|P|
+sOhlsdorf||DE||5363|1003|P|
+sOka||JP||3450|13655|P|
+sOkeho||NG||803|335|P|
+sOkondja||GA||-65|1368|P|
+sOkulovka||RU||5841|3329|P|
+sOkuno||JP||3412|13449|P|
+sOl Kalau South Settlement||KE||-27|3634|P|
+sOldsmar||US||2803|-8267|P|
+sOlean||US||4208|-7843|P|
+sOleggio||IT||4560|864|P|
+sOlhos de Água||PT||3709|-819|P|
+sOlinda Nova do Maranhão||BR||-300|-4500|P|
+sOliva||AR||-3204|-6357|P|
+sOlivehurst||US||3910|-12155|P|
+sOliwa||PL||5441|1855|P|
+sOllioules||FR||4314|585|P|
+sOlot Shahri||UZ||3942|6380|P|
+sOlpad||IN||2134|7275|P|
+sOluta||MX||1793|-9490|P|
+sOlympia Heights||US||2573|-8036|P|
+sOmegna||IT||4588|841|P|
+sOmu-Aran||NG||813|510|P|
+sOn Top of the World||US||2912|-8229|P|
+sOncativo||AR||-3191|-6368|P|
+sOnehunga||NZ||-3692|17478|P|
+sOneonta||US|New York|4245|-7506|P|
+sOng Yen||VN||948|10535|P|
+sOngkharak||TH||1412|10100|P|
+sOosterzele||BE||5095|380|P|
+sOpochka||RU||5671|2866|P|
+sOppum||DE||5132|662|P|
+sOrange||US|Connecticut|4128|-7303|P|
+sOrangeburg||US||3349|-8086|P|
+sOrcasur||ES||4037|-370|P|
+sOre||NG||675|488|P|
+sOria||IT||4050|1764|P|
+sOrikhiv||UA||4758|3578|P|
+sOrikkai||IN||1280|7971|P|
+sOrmara||PK||2521|6464|P|
+sOrmeau||AU||-2777|15324|P|
+sOrocó||BR||-862|-3960|P|
+sOrtona||IT||4235|1440|P|
+sOrumanayur||IN||1057|7603|P|
+sOrunia-Św. Wojciech-Lipce||PL||5431|1864|P|
+sOsaki||JP|Kagoşima ili|3142|13102|P|
+sOshima||JP|Yamaguchi Prefecture|3394|13219|P|
+sOspitaletto||IT||4555|1008|P|
+sOsterley||GB||5148|-35|P|
+sOstroh||UA||5033|2652|P|
+sOstrzeszów||PL||5143|1793|P|
+sOststadt||DE||5238|975|P|
+sOteapan||MX||1800|-9467|P|
+sOtley||GB||5391|-169|P|
+sOton||PH||1069|12247|P|
+sOttweiler||DE||4940|716|P|
+sOu Char||KH||1311|10319|P|
+sOu Ruessei||KH||1250|10604|P|
+sOuallam||NE||1432|209|P|
+sOuargaye||BF||1150|6|P|
+sOuattaradougou||CI||659|-720|P|
+sOudenbosch||NL||5159|453|P|
+sOulad Frej||MA||3296|-823|P|
+sOuragahio||CI||631|-593|P|
+sOurém||PT||3964|-859|P|
+sOuzera||DZ||3625|285|P|
+sOvejas||CO||953|-7523|P|
+sOverpelt||BE||5121|542|P|
+sOvidiu||RO||4426|2856|P|
+sOwosso||US||4300|-8418|P|
+sOxie||SE||5554|1310|P|
+sOxted||GB||5126|-1|P|
+sOyskhara||RU||4326|4625|P|
+sOzark||US|Alabama|3146|-8564|P|
+sOzurgeti||GE||4192|4201|P|
+sÖstringen||DE||4922|871|P|
+sÖzdere||TR|İzmir|3802|2713|P|
+sO Grove||ES||4249|-887|O|
+sO-zanuki||JP||3620|13952|O|
+sOak Hills||US|Oregon|4554|-12284|O|
+sOakham||GB||5267|-73|O|
+sOakley||ZA||-2493|3123|O|
+sOakwood||US|New York|4056|-7412|O|
+sObando||CO||458|-7597|O|
+sObata||JP||3623|13892|O|
+sOberhaching||DE||4802|1160|O|
+sObernai||FR||4846|748|O|
+sOberschleißheim||DE||4825|1157|O|
+sObiaruku||NG||585|615|O|
+sObiliq||XK||4269|2107|O|
+sObuse||JP||3670|13831|O|
+sOcean City||US|New Jersey|3928|-7457|O|
+sOcean Pines||US||3840|-7516|O|
+sOchsenfurt||DE||4966|1006|O|
+sOdder||DK||5597|1015|O|
+sOdlabari||IN||2684|8863|O|
+sOdžak||BA||4502|1832|O|
+sOelsnitz||DE|Saksonya|5073|1270|O|
+sOffumpo||CI||595|-446|O|
+sOgano||JP||3602|13900|O|
+sOgdensburg||US||4469|-7549|O|
+sOgose||JP||3596|13929|O|
+sOissel-sur-Seine||FR||4933|109|O|
+sOjuelos de Jalisco||MX||2186|-10159|O|
+sOkinawa Uno||BO||-1722|-6290|O|
+sOkmulgee||US||3562|-9596|O|
+sOkni||IN||2400|8535|O|
+sOktyabr'skiy||RU|Moskova Oblastı|5561|3798|O|
+sOlbernhau||DE||5066|1334|O|
+sOld Saybrook||US||4129|-7238|O|
+sOld Yundum||GM||1336|-1669|O|
+sOldbury||GB||5250|-202|O|
+sOlfen||DE||5171|738|O|
+sOlgiate Comasco||IT||4578|897|O|
+sOlgiate Olona||IT||4564|888|O|
+sOliveira de Azemeis||PT||4084|-848|O|
+sOlivenza||ES||3868|-710|O|
+sOlivença||BR||-952|-3719|O|
+sOlmué||CL||-3300|-7119|O|
+sOlonne-sur-Mer||FR||4654|-177|O|
+sOloron-Sainte-Marie||FR||4319|-61|O|
+sOmaruru||NA||-2142|1595|O|
+sOmmen||NL||5252|642|O|
+sOmoku||NG||534|666|O|
+sOmorinaka||JP||3557|13973|O|
+sOneida||US||4309|-7565|O|
+sOnna||JP||2650|12785|O|
+sOnsala||SE||5743|1203|O|
+sOntario||US|Oregon|4403|-11696|O|
+sOosterbeek||NL||5199|585|O|
+sOpera||IT||4537|921|O|
+sOpi||NG||678|743|O|
+sOpmeer||NL||5271|494|O|
+sOporapa||CO||202|-7600|O|
+sOpwijk||BE||5097|418|O|
+sOqqo'rg'on||UZ||4088|6905|O|
+sOquirrh||US||4063|-11203|O|
+sOrange City||US|Florida|2895|-8130|O|
+sOravița||RO||4503|2169|O|
+sOrchha||IN||2535|7864|O|
+sOrdes||ES||4308|-841|O|
+sOrdubad||AZ||3891|4602|O|
+sOrewa||NZ||-3658|17468|O|
+sOrszágút||HU||4751|1903|O|
+sOrthez||FR||4349|-77|O|
+sOrşova||RO||4472|2240|O|
+sOshie||CM||613|987|O|
+sOsio Sotto||IT||4562|959|O|
+sOskaloosa||US||4130|-9264|O|
+sOstbevern||DE||5204|784|O|
+sOsterhofen||DE||4870|1302|O|
+sOstheim||DE||5093|704|O|
+sOstrhauderfehn||DE||5314|762|O|
+sOstwald||FR||4854|771|O|
+sOtdam Souriya||KH||1106|10471|O|
+sOtsuchi||JP||3937|14190|O|
+sOttaikkalmantapam||IN||1088|7699|O|
+sOttawa||US|Kansas|3862|-9527|O|
+sOttersberg||DE||5311|915|O|
+sOualata||MR||1730|-702|O|
+sOuamélhoro||CI||1033|-562|O|
+sOud-Turnhout||BE||5132|498|O|
+sOued Amlil||MA||3420|-428|O|
+sOugrée||BE||5060|554|O|
+sOulad Embarek||MA||3227|-645|O|
+sOuro Branco||BR|Alagoas|-917|-3736|O|
+sOverlea||US||3936|-7652|O|
+sOvidiopol||UA||4625|3044|O|
+sOxapampa||PE||-1058|-7540|O|
+sOxelösund||SE||5867|1710|O|
+sOxenford||AU||-2789|15331|O|
+sOxford||US|Connecticut|4143|-7312|O|
+sOñati||ES||4303|-241|O|
+sOğuzeli||TR|Gaziantep|3697|3751|O|
+sOțelu Roşu||RO||4553|2237|O|
+sÓbidos||PT||3936|-916|O|
+sOak Creek||US|Kaliforniya|3367|-11777|N|
+sOak Grove||US|Güney Karolina|3398|-8114|N|
+sOakbrook||US||3900|-8469|N|
+sOakleigh South||AU||-3792|14509|N|
+sOakville||US|Connecticut|4159|-7309|N|
+sOakwood||GB|Enfield|5165|-13|N|
+sOakwood||US|Ohio|3973|-8417|N|
+sOatley||AU||-3398|15107|N|
+sOberderdingen||DE||4907|880|N|
+sOberhausen-Rheinhausen||DE||4927|847|N|
+sObernkirchen||DE||5227|913|N|
+sOberricklingen||DE||5234|971|N|
+sOberstdorf||DE||4741|1028|N|
+sOberwil||CH||4751|756|N|
+sOberzent||DE||4957|897|N|
+sOblivskaya||RU||4854|4250|N|
+sObuchi||JP||4097|14137|N|
+sObukhivka||UA||4855|3485|N|
+sObukhovo||RU|Moskova Oblastı|5583|3827|N|
+sOchsenhausen||DE||4807|995|N|
+sOcniţa||MD||4838|2744|N|
+sOdugattur||IN||1277|7888|N|
+sOftersheim||DE||4937|858|N|
+sOftringen||CH||4731|793|N|
+sOgurugu||NG||679|695|N|
+sOi Tung Estate||HK||2228|11423|N|
+sOignies||FR||5046|299|N|
+sOil City||US||4143|-7971|N|
+sOirschot||NL||5150|531|N|
+sOituz||RO||4620|2662|N|
+sOktyabr'skiy||RU|Arhangelsk Oblastı|6109|4317|N|
+sOktyabr'skiy||RU|Perm Krayı|5652|5720|N|
+sOlagadam||IN||1157|7764|N|
+sOlaine||LV||5680|2394|N|
+sOlaya Herrera||CO||125|-7749|N|
+sOld East York||CA||4370|-7934|N|
+sOld Jeswang||GM||1346|-1666|N|
+sOld Man Bay||KY||1934|-8118|N|
+sOldbawn||IE||5328|-637|N|
+sOldenburg in Holstein||DE||5429|1089|N|
+sOlds||CA||5178|-11410|N|
+sOlesno||PL||5088|1842|N|
+sOlevsk||UA||5122|2765|N|
+sOlmos||PE||-598|-7975|N|
+sOlney||US|Illinois|3873|-8809|N|
+sOloitokitok||KE||-293|3751|N|
+sOlonets||RU||6098|3297|N|
+sOlympic Village||CA||4927|-12311|N|
+sOmiya||JP|Tochigi|3673|13987|N|
+sOmkareshwar||IN||2224|7615|N|
+sOmurtag||BG||4310|2642|N|
+sOmutinskoye||RU||5647|6764|N|
+sOndarroa||ES||4332|-242|N|
+sOng Do||VN||882|10501|N|
+sOno-niimachi||JP||3729|14063|N|
+sOnokhoy||RU||5193|10806|N|
+sOodi||BW||-2457|2603|N|
+sOosterpark||NL||5322|659|N|
+sOosterwolde||NL||5299|629|N|
+sOpalenica||PL||5231|1641|N|
+sOpglabbeek||BE||5104|558|N|
+sOpopeo||MX||1941|-10161|N|
+sOprysheny||UA||4805|2603|N|
+sOpuwo||NA||-1806|1384|N|
+sOrange Cove||US||3662|-11931|N|
+sOrange Farm||ZA||-2648|2787|N|
+sOranit||PS||3213|3499|N|
+sOras||PH||1214|12544|N|
+sOrathanadu||IN||1062|7925|N|
+sOratorio||GT||1423|-9018|N|
+sOrchomenós||GR||3849|2298|N|
+sOrczynegyed||HU||4749|1909|N|
+sOrdynskoye||RU||5436|8189|N|
+sOregon||US|Wisconsin|4293|-8938|N|
+sOrhaneli||TR|Bursa|3990|2899|N|
+sOriental||MX||1938|-9762|N|
+sOrlu||NG||580|704|N|
+sOrmesson-sur-Marne||FR||4879|254|N|
+sOrneta||PL||5411|2013|N|
+sOrono||US|Maine|4488|-6867|N|
+sOrtenberg||DE||5036|906|N|
+sOrzinuovi||IT||4540|992|N|
+sOshiage||JP||3571|13982|N|
+sOshino||JP||3546|13886|N|
+sOssendorf||DE||5097|691|N|
+sOstercappeln||DE||5235|823|N|
+sOsternienburger Land||DE||5180|1202|N|
+sOtaki||JP||3529|14024|N|
+sOtis||US||4160|-8691|N|
+sOtllak||AL||4074|1994|N|
+sOtopeni||RO||4455|2607|N|
+sOttapparai||IN||1118|7758|N|
+sOttappatti||IN||990|7809|N|
+sOttawa||CI||572|-627|N|
+sOttendorf-Okrilla||DE||5118|1383|N|
+sOttignies||BE||5067|457|N|
+sOtumba||MX||1970|-9876|N|
+sOtuzco||PE||-790|-7858|N|
+sOu Smach||KH||1442|10370|N|
+sOuanaminthe||HT||1955|-7172|N|
+sOuani||KM||-1214|4442|N|
+sOuaninou||CI||824|-787|N|
+sOuaouizeght||MA||3216|-635|N|
+sOud-Heverlee||BE||5084|466|N|
+sOudewater||NL||5202|487|N|
+sOued Laou||MA||3545|-510|N|
+sOuistreham||FR||4928|-26|N|
+sOulad M'Rah||MA||3291|-726|N|
+sOulad Yaich||MA||3243|-632|N|
+sOulunsalo||FI||6493|2541|N|
+sOumache||DZ||3469|568|N|
+sOunianga Kebir||TD||1905|2049|N|
+sOuroeste||BR||-2000|-5037|N|
+sOusseltia||TN||3585|959|N|
+sOutjo||NA||-2011|1615|N|
+sOuyabli||CI||733|-721|N|
+sOvada||IT||4464|864|N|
+sOverbrook||CA||4543|-7565|N|
+sOwani||JP||4052|14057|N|
+sOwarino||JP||3701|13865|N|
+sOy-Tal|oytal|KZ||4291|7327|N|
+sOzato||JP||3497|13541|N|
+sOzerniy||RU||5787|3366|N|
+sOzherel'ye||RU||5479|3827|N|
+sOzimek||PL||5068|1821|N|
+sÓcsa||HU||4730|1923|N|
+sOak Brook||US||4183|-8793|M|
+sOak Grove||US|Kentucky|3734|-8675|M|
+sOak Grove||US|Missouri|3901|-9413|M|
+sOak Grove||US|Güney Karolina|3378|-8097|M|
+sOak Grove||US|Minnesota|4534|-9333|M|
+sOak Hill||US|Batı Virginia|3797|-8115|M|
+sOak Hills||US|Kaliforniya|3438|-11738|M|
+sOak Hills Place||US||3036|-9109|M|
+sOakdale||US|Louisiana|3082|-9266|M|
+sOakdale||US|New York|4225|-7378|M|
+sOakdale||US|New York|4074|-7314|M|
+sOakengates||GB||5270|-245|M|
+sOaklands||CA||4844|-12334|M|
+sOakleigh||AU||-3790|14509|M|
+sOban||GB||5642|-547|M|
+sOberentfelden||CH||4736|805|M|
+sOberkochen||DE||4878|1011|M|
+sOberlin||US||4129|-8222|M|
+sObernburg am Main||DE||4984|913|M|
+sOberriet||CH||4732|957|M|
+sObersiggenthal||CH||4749|830|M|
+sOberstenfeld||DE||4903|932|M|
+sObluch'ye||RU||4902|13105|M|
+sOborniki Śląskie||PL||5130|1691|M|
+sOcean Pointe||US||2131|-15804|M|
+sOcean Reef||AU||-3176|11574|M|
+sOchobo||NG||718|798|M|
+sOdai||JP||3440|13641|M|
+sOdobeşti||RO|Vrancea ili|4577|2705|M|
+sOdongk||KH||1182|10474|M|
+sOgden||CA||5099|-11401|M|
+sOggiono||IT||4579|935|M|
+sOjai||US||3445|-11924|M|
+sOkehampton||GB||5074|-400|M|
+sOkhansk||RU||5771|5539|M|
+sOktyabr'skiy||RU|Belgorod Oblastı|5045|3636|M|
+sOl'gino||RU||5984|2992|M|
+sOlamzé||CM||222|1108|M|
+sOld Forge||US||4137|-7573|M|
+sOld Harbour Bay||JM||1791|-7710|M|
+sOld Orchard Beach||US||4352|-7038|M|
+sOld Town||US||4493|-6865|M|
+sOleksandrivka||UA|Kirovograd Oblastı|4897|3224|M|
+sOleksandrivka||UA|Odessa Oblastı|4633|3064|M|
+sOleksiyevo-Druzhkivka||UA||4858|3761|M|
+sOlho d'Água do Casado||BR||-950|-3783|M|
+sOlingan||PH||854|12332|M|
+sOlivares||ES||3742|-616|M|
+sOlivette||US||3867|-9038|M|
+sOlmsted Falls||US||4138|-8191|M|
+sOlofström||SE||5628|1453|M|
+sOlombo||CG||-127|1590|M|
+sOlovyannaya||RU||5095|11558|M|
+sOlsztynek||PL||5358|2028|M|
+sOlvera||ES||3693|-527|M|
+sOlyokminsk||RU||6037|12042|M|
+sOmega Gardens||KY||1929|-8133|M|
+sOmer||IL||3126|3485|M|
+sOnnaing||FR||5039|360|M|
+sOostakker||BE||5110|377|M|
+sOostduinkerke||BE||5112|268|M|
+sOosteinde||NL||5228|480|M|
+sOpatoro||HN||1408|-8790|M|
+sOpicina||IT||4569|1379|M|
+sOpole Lubelskie||PL||5115|2197|M|
+sOradell||US||4096|-7404|M|
+sOrange Park||US||3017|-8171|M|
+sOranjemund||NA||-2855|1643|M|
+sOrapa||BW||-2131|2538|M|
+sOrbeasca de Sus||RO||4415|2532|M|
+sOrchies||FR||5047|323|M|
+sOrdnance Factory Itarsi||IN||2257|7787|M|
+sOress-Krobou||CI||573|-439|M|
+sOrichi||RU||5840|4906|M|
+sOrivesi||FI||6168|2436|M|
+sOrizânia||BR||-2051|-4221|M|
+sOrkanger||NO||6331|985|M|
+sOrland||US||3975|-12220|M|
+sOrlov||RU||5854|4889|M|
+sOrmond||AU||-3790|14503|M|
+sOrodo||NG||562|703|M|
+sOromocto||CA||4584|-6648|M|
+sOrono||US|Minnesota|4497|-9360|M|
+sOropesa del Mar||ES||4009|14|M|
+sOrosi||US||3654|-11929|M|
+sOroville East||US||3951|-12148|M|
+sOrrville||US||4084|-8176|M|
+sOrtuella||ES||4331|-306|M|
+sOsby||SE||5638|1399|M|
+sOsiek||PL||4995|1926|M|
+sOsinovo||RU||5588|4888|M|
+sOsthofen||DE||4970|832|M|
+sOststeinbek||DE||5354|1017|M|
+sOtaci||MD||4843|2780|M|
+sOthello||US||4683|-11918|M|
+sOtjimbingwe||NA||-2236|1613|M|
+sOtterburn Park||CA||4553|-7322|M|
+sOttobeuren||DE||4794|1030|M|
+sOtumoetai||NZ||-3767|17614|M|
+sOu Svay||KH||1433|10432|M|
+sOualidia||MA||3273|-903|M|
+sOud Metha||AE||2524|5531|M|
+sOude Pekela||NL||5310|701|M|
+sOudenburg||BE||5118|300|M|
+sOuderkerk aan de Amstel||NL||5230|491|M|
+sOuellé||CI|N'zi-Comoé|730|-401|M|
+sOuriçangas||BR||-1201|-3863|M|
+sOuro Verde||BR||-2149|-5170|M|
+sOutabgarh||IN||2880|7696|M|
+sOutapi||NA||-1750|1498|M|
+sOutes||ES||4285|-893|M|
+sOwode||NG||695|351|M|
+sOxford||US|Kuzey Karolina|3631|-7859|M|
+sOxley||AU||-2755|15298|M|
+sOyambarillo||EC||-20|-7833|M|
+sOzieri||IT||4059|900|M|
+sOzzano dell'Emilia||IT||4444|1148|M|
+sOżarów Mazowiecki||PL||5221|2080|M|
+sÖzalp||TR|Van|3865|4399|M|
+sInírida|obando puerto inirida|CO||387|-6792|L|
+sOak Flats||AU||-3456|15082|L|
+sOak Grove||US|Kentucky|3667|-8744|L|
+sOak Hill Park||US||4229|-7119|L|
+sOak Island||US||3392|-7816|L|
+sOak Ridge||US|Kuzey Karolina|3617|-7999|L|
+sOakhurst||AU||-3374|15084|L|
+sOakland||US|Tennessee|3523|-8952|L|
+sOakleigh East||AU||-3790|14512|L|
+sOakmont||US||4052|-7984|L|
+sOasis||US||3347|-11610|L|
+sOaxtepec||MX||1892|-9896|L|
+sOber-Saulheim||DE||4986|814|L|
+sObergünzburg||DE||4785|1042|L|
+sOberkassel||DE||5071|717|L|
+sOberlungwitz||DE||5078|1271|L|
+sObernbeck||DE||5220|870|L|
+sOberstaufen||DE||4756|1002|L|
+sOberthal||DE||4951|708|L|
+sObertraubling||DE||4897|1217|L|
+sOberwart||AT||4729|1621|L|
+sObigarm||TJ||3872|6971|L|
+sObligado||PY||-2706|-5563|L|
+sOcampo||MX|Guanajuato|2165|-10148|L|
+sOcaña||ES||3996|-350|L|
+sOcean City||US|Maryland|3834|-7508|L|
+sOceano||US||3510|-12061|L|
+sOdessa||US|Florida|2819|-8259|L|
+sOdolena Voda||CZ||5023|1441|L|
+sOdoyev||RU||5394|3669|L|
+sOdry||CZ||4966|1783|L|
+sOebisfelde||DE||5243|1099|L|
+sOedelem||BE||5117|334|L|
+sOederan||DE||5086|1317|L|
+sOgden||US|Kuzey Karolina|3427|-7782|L|
+sOgulin||HR||4527|1523|L|
+sOgunimachi||JP||3806|13975|L|
+sOgunja||KE||19|3430|L|
+sOguzhan||TM||3732|6109|L|
+sOinam||IN||2469|9381|L|
+sOishida||JP||3860|14037|L|
+sOiã||PT||4054|-854|L|
+sOjocaliente||MX||2188|-10268|L|
+sOkahao||NA||-1789|1507|L|
+sOla||RU||5958|15130|L|
+sOld Greenwich||US||4102|-7356|L|
+sOld Harlow||GB||5178|13|L|
+sOld Jefferson||US||3038|-9102|L|
+sOld Windsor||GB||5146|-59|L|
+sOleksandrivsk||UA||4859|3919|L|
+sOlevano sul Tusciano||IT||4066|1502|L|
+sOlginate||IT||4579|942|L|
+sOliena||IT||4028|940|L|
+sOllon||CH||4630|699|L|
+sOlney||GB||5215|-70|L|
+sOlocuilta||SV||1357|-8912|L|
+sOlutanga||PH||731|12285|L|
+sOmarska||BA||4489|1690|L|
+sOmuo-Ekiti||NG||776|572|L|
+sOnagawa Cho||JP||3845|14145|L|
+sOnekawa||NZ||-3951|17689|L|
+sOneonta||US|Alabama|3395|-8647|L|
+sOnerahi||NZ||-3577|17437|L|
+sOnil||ES||3863|-67|L|
+sOno Salci||CI||538|-357|L|
+sOostmalle||BE||5130|473|L|
+sOostrozebeke||BE||5092|334|L|
+sOpatów||PL||5080|2143|L|
+sOpp||US||3128|-8626|L|
+sOppenheim||DE||4985|836|L|
+sOr||SE||5937|1798|L|
+sOran||IN||2537|8074|L|
+sOrange Lake||US||4154|-7410|L|
+sOraşu Nou||RO||4783|2328|L|
+sOrchard Mesa||US||3905|-10853|L|
+sOrden||NL||5220|593|L|
+sOriggio||IT||4560|902|L|
+sOrland Hills||US||4159|-8784|L|
+sOrmond-by-the-Sea||US||2935|-8107|L|
+sOrong||PH||994|12283|L|
+sOroso||ES||4298|-843|L|
+sOrshanka||RU||5692|4790|L|
+sOrstad||NO||5879|570|L|
+sOrtaköy||TR|Mardin|3722|4078|L|
+sOrtega||CO||394|-7522|L|
+sOrtenburg||DE||4855|1322|L|
+sOrting||US||4710|-12220|L|
+sOrzu'iyeh||IR||2845|5636|L|
+sOsakarovka|osakarov|KZ||5056|7257|L|
+sOsceola||US||3571|-8997|L|
+sOshima||JP|Tokyo|3475|13936|L|
+sOsmania University||IN||1741|7853|L|
+sOsterburg||DE||5279|1175|L|
+sOsterburken||DE||4943|942|L|
+sOstrach||DE||4795|938|L|
+sOstseebad Kühlungsborn||DE||5415|1174|L|
+sOtanche||CO||566|-7418|L|
+sOtford||GB||5131|19|L|
+sOthaya||KE||-55|3693|L|
+sOthis||FR||4907|268|L|
+sOtoka||BA||4496|1618|L|
+sOtse||BW||-2502|2573|L|
+sOtterndorf||DE||5381|890|L|
+sOttersweier||DE||4867|811|L|
+sOu Krasar||KH||1056|10429|L|
+sOuandérama-Dioulasso||CI||865|-440|L|
+sOuangani||YT||-1285|4514|L|
+sOuellé||CI|Denguélé|1036|-681|L|
+sOulad El Rhadabne||MA||3318|-861|L|
+sOulainen||FI||6427|2480|L|
+sOuro||BR||-2734|-5162|L|
+sOuro Verde do Oeste||BR||-2477|-5390|L|
+sOutokumpu||FI||6273|2902|L|
+sOuvidor||BR||-1823|-4784|L|
+sOuzhou chengshi||CN||2256|11396|L|
+sOvacık||TR|Tunceli|3935|3921|L|
+sOverschie||NL||5194|443|L|
+sOvriá||GR||3819|2173|L|
+sOxchuc||MX||1679|-9234|L|
+sOyotún||PE||-684|-7930|L|
+sOyster Bay||US||4087|-7353|L|
+sOyyl||KZ||4907|5466|L|
+sOzora||JP||4391|14417|L|
+sOğuz||AZ||4107|4747|L|
+sOłtaszyn||PL||5106|1703|L|
+sÖmerli||TR|Mardin|3740|4095|L|
+sØrsta||NO||6220|613|L|
+sO Rosal||ES||4194|-884|K|
+sO'Connor||AU||-3526|14911|K|
+sOak Park||AU||-3772|14492|K|
+sOakglen||ZA||-3105|2443|K|
+sOakridge||CA|Alberta|5097|-11413|K|
+sOatlands||AU||-3380|15103|K|
+sObdam||NL||5268|491|K|
+sOber-Mörlen||DE||5037|869|K|
+sOberammergau||DE||4760|1107|K|
+sOberboihingen||DE||4865|937|K|
+sOberengstringen||CH||4741|847|K|
+sOberkotzau||DE||5026|1193|K|
+sOberndorf bei Salzburg||AT||4794|1295|K|
+sOberuzwil||CH||4743|913|K|
+sOberwinterthur (Kreis 2) / Guggenbühl||CH||4751|876|K|
+sOberwinterthur (Kreis 2) / Talacker||CH||4751|875|K|
+sObolo-Eke (1)||NG||688|763|K|
+sObong||PH||974|12351|K|
+sObsharovka||RU||5312|4885|K|
+sOcean City||US|Florida|3044|-8661|K|
+sOcean Shores||US||4697|-12416|K|
+sOceanport||US||4032|-7402|K|
+sOdagaon||IN||2002|8499|K|
+sOdemira||PT||3760|-864|K|
+sOdesskoye||RU||5422|7297|K|
+sOdia||CI||937|-617|K|
+sOdijk||NL||5205|524|K|
+sOdiongan||PH||1240|12199|K|
+sOdobéré||SN||1556|-1310|K|
+sOedheim||DE||4924|925|K|
+sOelwein||US||4267|-9191|K|
+sOerlenbach||DE||5015|1013|K|
+sOestrich||DE||5156|737|K|
+sOettingen in Bayern||DE||4895|1060|K|
+sOffa||CI||592|-435|K|
+sOffanengo||IT||4538|974|K|
+sOffenbach an der Queich||DE||4920|820|K|
+sOhain||BE||5070|447|K|
+sOhira||JP||3847|14087|K|
+sOkakarara||NA||-2059|1746|K|
+sOkeechobee||US||2724|-8083|K|
+sOkhotsk||RU||5936|14321|K|
+sOkola||CM||402|1138|K|
+sOkoneshnikovo||RU||5484|7508|K|
+sOktyabr'skiy||RU|Ryazan Oblastı|5423|3889|K|
+sOktyabr'skiy||RU|Habarovsk Krayı|4906|14025|K|
+sOkugano||JP||3442|13183|K|
+sOlbersdorf||DE||5087|1477|K|
+sOld Bethpage||US||4076|-7345|K|
+sOld City||US||3995|-7515|K|
+sOld Fig Garden||US||3680|-11981|K|
+sOld Tappan||US||4101|-7399|K|
+sOleiros||PT||3992|-791|K|
+sOleksandrivka||UA|Donetsk Oblastı|4871|3691|K|
+sOleksandrivka||UA|Donetsk Oblastı|4792|3758|K|
+sOlevano Romano||IT||4186|1304|K|
+sOlgiate Molgora||IT||4573|940|K|
+sOlho d'Água||BR||-723|-3775|K|
+sOlhos d'Água||BR||-1740|-4357|K|
+sOlinalá||MX||1778|-9874|K|
+sOliva de la Frontera||ES||3828|-692|K|
+sOlival||PT|Porto|4105|-854|K|
+sOlival Basto||PT||3879|-917|K|
+sOliveira||PT||4148|-847|K|
+sOliveira do Bairro||PT||4051|-849|K|
+sOlodio||CI||472|-747|K|
+sOlula del Río||ES||3735|-230|K|
+sOlulung'a||KE||-100|3566|K|
+sOlías del Rey||ES||3994|-399|K|
+sOmachi||JP|Saga|3322|13012|K|
+sOmiš||HR||4344|1669|K|
+sOmokoroa||NZ||-3765|17603|K|
+sOnda||IN||1556|7406|K|
+sOndangwa East||NA||-1793|1602|K|
+sOndara||ES||3883|2|K|
+sOndéfidouo||CI||904|-308|K|
+sOnguday||RU||5075|8613|K|
+sOntario||US|Ohio|4076|-8259|K|
+sOnze-Lieve-Vrouw-Waver||BE||5106|458|K|
+sOodweyne||SO||941|4506|K|
+sOostham||BE||5110|518|K|
+sOpatija||HR||4534|1431|K|
+sOpheusden||NL||5193|563|K|
+sOrahovica Donja||BA||4465|1837|K|
+sOrange Beach||US||3029|-8757|K|
+sOrange City||US|Iowa|4301|-9606|K|
+sOranjeville||ZA||-2699|2821|K|
+sOrbetello||IT||4244|1122|K|
+sOrbánhegy||HU||4750|1901|K|
+sOrcopampa||PE||-1527|-7234|K|
+sOreland||US||4012|-7518|K|
+sOrerokpe||NG||564|589|K|
+sOriente||BR||-2215|-5009|K|
+sOrindiúva||BR||-2018|-4935|K|
+sOrinoco A||ZA||-2476|3107|K|
+sOrla||IN||2372|8549|K|
+sOrlovista||US||2854|-8146|K|
+sOrmiston||AU||-2752|15325|K|
+sOrmsby Place||CA||5350|-11364|K|
+sOropolí||HN||1382|-8682|K|
+sOrosei||IT||4038|969|K|
+sOrotina||CR||991|-8452|K|
+sOrsa||SE||6112|1462|K|
+sOrta||TR|Çankırı|4062|3311|K|
+sOrvad||IN||2045|7292|K|
+sOrvieto||IT||4272|1211|K|
+sOrzu||TJ||3756|6882|K|
+sOrzysz||PL||5381|2195|K|
+sOshamambe||JP||4251|14038|K|
+sOshtorinan||IR||3402|4864|K|
+sOsica de Sus||RO||4425|2432|K|
+sOsiedle Henrykowskie||PL||5109|1705|K|
+sOsire||NA||-2107|1737|K|
+sOsoyoos||CA||4903|-11945|K|
+sOspedaletto Euganeo||IT||4522|1160|K|
+sOsprey||US||2720|-8249|K|
+sOssi||IT||4067|859|K|
+sOster||UA||5095|3088|K|
+sOstiglia||IT||4507|1113|K|
+sOstricourt||FR||5045|303|K|
+sOstrov||RO||4412|2737|K|
+sOstroveni||RO||4380|2390|K|
+sOstrožac||BA||4491|1594|K|
+sOstseebad Binz||DE||5440|1361|K|
+sOtaki||NZ||-4076|17515|K|
+sOtavi||NA||-1964|1734|K|
+sOteha Valley||NZ||-3672|17472|K|
+sOtis Orchards-East Farms||US||4771|-11708|K|
+sOtra Banda||DO||1865|-6866|K|
+sOttewell||CA||5353|-11343|K|
+sOtura||ES||3709|-363|K|
+sOtyniia||UA||4874|2486|K|
+sOuadda||CF||808|2240|K|
+sOuchi||JP||3788|14082|K|
+sOuddorp||NL||5181|393|K|
+sOuellah||KM||-1139|4333|K|
+sOundle||GB||5248|-47|K|
+sOuro Verde de Minas||BR||-1807|-4127|K|
+sOurouta||CI||714|-631|K|
+sOuréyo||CI||602|-660|K|
+sOvari Paravarnattam||IN||828|7789|K|
+sOvelgönne||DE||5334|842|K|
+sOwairaka||NZ||-3689|17471|K|
+sOxford||US|Pensilvanya|3979|-7598|K|
+sOxford||US|Massachusetts|4212|-7186|K|
+sOxford Heights||CA||4928|-12276|K|
+sOya||MY||287|11188|K|
+sOyama-higashicho||JP||3575|13971|K|
+sOyama-kanaicho||JP||3575|13970|K|
+sOyauchi||JP||3720|14098|K|
+sOye-Plage||FR||5098|204|K|
+sOyster Bay||AU||-3400|15108|K|
+sOyón||PE||-1067|-7677|K|
+sOzerne||UA|Jitomir Oblastı|5018|2873|K|
+sOzerne||UA|Odessa Oblastı|4541|2867|K|
+sOzernyy||RU||5558|3241|K|
+sOzersk||RU|Kaliningrad Oblastı|5441|2201|K|
+sOščadnica||SK||4944|1888|K|
+sÓrgiva||ES||3690|-342|K|
+sØlstykke||DK||5580|1216|K|
+sŐrbottyán||HU||4769|1928|K|
+sOak Park||US|Indiana|3831|-8570|J|
+sOberding||DE||4832|1185|J|
+sOberhaid||AT||4818|1401|J|
+sOberthulba||DE||5020|996|J|
+sOberviechtach||DE||4946|1242|J|
+sObolensk||RU||5498|3722|J|
+sObolon||UA|Poltava Oblastı|4960|3287|J|
+sObrigheim||DE||4935|909|J|
+sOcampo||MX|Tamaulipas|2285|-9934|J|
+sOcean Shores||AU||-2851|15354|J|
+sOchamchire||GE||4271|4147|J|
+sOchi||JP||3353|13325|J|
+sOchtendung||DE||5035|738|J|
+sOdessa||US|Missouri|3900|-9395|J|
+sOdobeşti||RO|Dâmbovița ili|4462|2557|J|
+sOdranci||SI||4659|1628|J|
+sOdăi||RO||4439|2604|J|
+sOhonua||TO||-2134|-17496|J|
+sOistins||BB||1307|-5955|J|
+sOkny||UA||4754|2946|J|
+sOl'ginskaya||RU||4719|3995|J|
+sOleksandrivka||UA|Mıkolayiv Oblastı|4769|3128|J|
+sOlenino||RU||5621|3349|J|
+sOleszyce||PL||5017|2303|J|
+sOliver||CA||4918|-11955|J|
+sOlonkinbyen||SJ||7092|-872|J|
+sOlyphant||US||4147|-7560|J|
+sOma||JP||4153|14091|J|
+sOmuthiya||NA||-1836|1658|J|
+sOnchan||IM||5417|-445|J|
+sOnverwacht||SR||559|-5519|J|
+sOpalikha||RU||5583|3725|J|
+sOpen Door||AR||-3449|-5908|J|
+sOpishnya||UA||4996|3461|J|
+sOplotnica||SI||4639|1545|J|
+sOranjestad||BQ||1748|-6299|J|
+sOrbe||CH||4673|653|J|
+sOrchard Homes||US||4686|-11405|J|
+sOrda||RU||5719|5690|J|
+sOrdino||AD||4256|153|J|
+sOrgeval||FR||4892|198|J|
+sOrmož||SI||4641|1615|J|
+sOrnontowice||PL||5019|1875|J|
+sOrocovis||PR||1823|-6639|J|
+sOryahovo||BG||4374|2396|J|
+sOshakan||AM||4026|4432|J|
+sOsilnica||SI||4553|1470|J|
+sOsterrönfeld||DE||5429|970|J|
+sOstrovskoye||RU||5781|4224|J|
+sOta||JP|Iwate|3943|14075|J|
+sOtmuchów||PL||5047|1717|J|
+sOtterberg||DE||4950|777|J|
+sOtterup||DK||5552|1040|J|
+sOuad Naga||MR||1797|-1552|J|
+sOud Gastel||NL||5159|446|J|
+sOula||CN||3408|10172|J|
+sOuld Yenje||MR||1554|-1171|J|
+sOuolo||CI||955|-542|J|
+sOuteiro de Rei||ES||4310|-761|J|
+sÖdåkra||SE||5610|1275|J|
+sÖmerli||TR|Balıkesir|4031|2805|J|
+sÖrkelljunga||SE||5628|1328|J|
+sÖrkény||HU||4713|1943|J|

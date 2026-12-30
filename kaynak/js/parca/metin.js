@@ -21,3 +21,8 @@ export function puan(metin, sozler) {
   for (const s of sozler) { let en = 0; W.forEach((w, i) => { const p = w === s ? 5 : w.startsWith(s) ? 3 : s.length > 4 && w.startsWith(s.slice(0, Math.max(4, s.length - 2))) ? 1.4 : 0; if (p) en = Math.max(en, p + (i === 0 ? 1 : 0)); }); if (!en) return 0; t += en; }
   return t;
 }
+/** Alana girilince içindeki yazı seçilir, yazılan onun yerine geçer; aynı tıklama seçimi kaldırırsa yeniden seçer */
+export function tumunuSec(g) {
+  let yeni = false; g.addEventListener('focus', () => { yeni = true; g.select(); }); g.addEventListener('blur', () => { yeni = false; });
+  g.addEventListener('click', () => { if (yeni && g.selectionStart === g.selectionEnd) g.select(); yeni = false; });
+}

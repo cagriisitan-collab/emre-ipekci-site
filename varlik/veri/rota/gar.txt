@@ -1,0 +1,2566 @@
+Şanghay|CN|17795|2|7969|1
+Pekin|CN|15772|0|7628|4
+Shenzhen|CN|16991|1|7858|3
+Guangzhou|CN|16975|2|7852|1
+Kinşasa|CD|19573|3|8412|4
+İstanbul|TR|8658|6|2937|0
+Lagos|NG|6356|0|2024|4
+Ho Chi Minh City|VN|18731|0|8166|7
+Chengdu|CN|16447|2|7782|4
+Lahor|PK|7581|4|2482|3
+Mumbai|IN|7028|1|2215|0
+São Paulo|BR|290|2|134|3
+Meksiko|MX|1154|3|446|3
+Karaçi|PK|7340|1|2254|4
+Tianjin|CN|15672|2|7595|1
+Delhi|IN|7622|2|2519|1
+Wuhan|CN|17414|2|7922|0
+Moskova|RU|13014|1|6074|2
+Dakka|BD|16596|0|7803|3
+Seul|KR|15224|2|7469|2
+Tokyo|JP|14718|0|7080|1
+Kahire|EG|9486|0|3115|1
+Xi'an|CN|16179|0|7738|1
+Johannesburg|ZA|19854|1|8526|0
+Nanjing|CN|17705|1|7966|2
+Hangzhou|CN|17856|3|7983|2
+Londra|GB|3520|3|1249|1
+New York|US|4327|1|1600|5
+Cakarta|ID|19290|3|8350|1
+Bengaluru|IN|6928|0|2120|2
+Hanoi|VN|18306|0|8087|1
+Taipei|TW|17125|3|7873|1
+Lima|PE|996|4|399|2
+Bogotá|CO|5800|0|1945|3
+Chongqing|CN|16388|2|7772|0
+Hong Kong|HK|18135|1|8062|2
+Bağdat|IQ|9230|0|3062|0
+Wuzhong|CN|16074|2|7722|3
+Qingdao|CN|15375|4|7516|6
+Tahran|IR|8057|0|2695|3
+Shenyang|CN|15855|1|7670|2
+Haydarabad|IN|7020|2|2202|3
+Rio de Janeiro|BR|484|0|245|2
+Suzhou|CN|17637|0|7958|3
+Ahmedabad|IN|7349|0|2262|0
+Abidjan|CI|6104|1|1986|3
+Singapur|SG|18828|1|8193|1
+Melbourne|AU|19084|0|8256|5
+Darüsselam|TZ|19430|1|8382|1
+St. Petersburg|RU|13418|2|6334|0
+İskenderiye|EG|9537|1|3143|2
+Harbin|CN|14547|2|6958|1
+Bangkok|TH|18496|2|8128|2
+Hefei|CN|17595|2|7952|0
+Dalian|CN|15264|1|7499|1
+Kano|NG|6450|0|2033|2
+Santiago|CL|77|2|28|4
+Cape Town|ZA|20015|2|8616|1
+Changchun|CN|14922|0|7283|1
+Chennai|IN|6946|2|2139|2
+Kalküta|IN|7471|4|2371|8
+Xiamen|CN|17054|5|7861|4
+Surat|IN|7041|0|2220|1
+Yangon|MM|18484|1|8123|3
+Nairobi|KE|19327|1|8362|1
+Wuxi|CN|17645|0|7960|2
+Jinan|CN|15625|2|7583|1
+Taiyuan|CN|15588|3|7576|0
+Zhengzhou|CN|15542|2|7552|0
+Bamako|ML|5955|1|1971|6
+Shijiazhuang|CN|15710|1|7602|1
+Chittagong|BD|18420|1|8113|1
+Addis Ababa|ET|6703|1|2058|1
+Kunming|CN|16689|1|7812|2
+Nanning|CN|16913|2|7845|2
+Los Angeles|US|2483|1|820|0
+Faysalabad|PK|7686|0|2582|0
+Yokohama|JP|14695|3|7071|5
+Fuzhou|CN|17157|0|7884|4
+Ningbo|CN|17823|2|7978|3
+Kazablanka|MA|4074|1|1560|1
+Ibadan|NG|6337|0|2021|5
+Ankara|TR|8713|3|2948|1
+Shiyan|CN|16221|2|7750|2
+Berlin|DE|11663|0|4638|0
+Tangshan|CN|15799|1|7644|1
+Rawalpindi|PK|7705|1|2594|2
+Durban|ZA|19782|0|8496|2
+Changzhou|CN|17661|2|7961|1
+Busan|KR|15163|2|7436|2
+Madrid|ES|3753|1|1404|1
+Pyongyang|KP|15248|0|7484|2
+Zibo|CN|15634|1|7586|1
+Pune|IN|7023|1|2208|1
+Changsha|CN|17304|1|7905|1
+Jaipur|IN|7399|1|2303|2
+Guiyang|CN|16758|0|7819|0
+Urumçi|CN|7805|0|2612|1
+Surabaya|ID|19186|3|8298|2
+İncheon|KR|15232|4|7473|3
+Lanzhou|CN|16043|2|7711|4
+Kiev|UA|12599|2|5793|4
+İzmir|TR|8838|0|2979|1
+Buenos Aires|AR|431|5|203|3
+Taichung|TW|17133|1|7877|1
+Kanpur|IN|7526|2|2439|1
+Toronto|CA|4500|5|1630|3
+Brisbane|AU|19131|4|8276|1
+Luanda|AO|19595|2|8422|4
+Osaka|JP|14636|3|7004|0
+Linyi|CN|15354|0|7514|3
+Baoding|CN|15685|0|7599|1
+Guayaquil|EC|1080|4|426|5
+Belo Horizonte|BR|520|3|286|1
+Salvador|BR|590|1|302|5
+Gazipur|BD|16589|6|7796|0
+Chicago|US|4673|1|1684|2
+Bekasi|ID|19233|7|8308|0
+Dakar|SN|5915|2|1965|1
+Haiphong|VN|18299|0|8083|1
+Yunfu|CN|16947|1|7851|2
+Bandung|ID|19241|9|8316|1
+Gujranwala|PK|7571|0|2473|1
+Medan|ID|18806|1|8184|3
+Lucknow|IN|7529|1|2449|2
+Ouagadougou|BF|5973|2|1973|1
+Nagpur|IN|6989|2|2176|0
+Fortaleza|BR|719|1|339|2
+Cali|CO|5772|0|1923|3
+Daegu|KR|15110|3|7411|1
+Cezayir|DZ|9719|1|3174|5
+Nanchang|CN|17324|1|7908|4
+Bakü|AZ|8169|0|2725|0
+Hohhot|CN|15933|1|7695|3
+Nagoya|JP|14754|1|7040|3
+Roma|IT|9885|13|3250|0
+Houston|US|1627|1|626|5
+Meşhed|IR|8005|0|2681|2
+Shaoxing|CN|17886|1|7987|2
+Baoshan|CN|17784|2|7968|3
+Gaziantep|TR|9080|1|3039|2
+Lubumbashi|CD|19690|2|8455|2
+Lusaka|ZM|19711|1|8470|1
+Brasília|BR|821|1|350|3
+Lomé|TG|6372|1|2027|1
+Multan|PK|7661|1|2555|2
+Havana|CU|5543|7|1837|6
+Baotou|CN|15944|2|7697|5
+Paris|FR|10966|4|3919|0
+Coimbatore|IN|6906|1|2091|3
+Port Harcourt|NG|6118|0|1993|1
+Pretoria|ZA|19925|0|8583|2
+Córdoba|AR|101|0|40|1
+Halep|SY|8951|0|3009|2
+Kunshan|CN|17640|0|7959|3
+Weifang|CN|15284|0|7507|2
+Zunyi|CN|16796|2|7829|5
+Basra|IQ|7201|0|2238|6
+La Paz|BO|1015|1|407|0
+Lianyungang|CN|15341|5|7512|7
+Medellín|CO|5724|1|1914|1
+Indore|IN|7440|0|2342|4
+Taşkent|UZ|7920|2|2645|1
+Hartum|SD|6546|1|2046|2
+Hamburg|DE|11299|2|4108|1
+Sapporo|JP|14839|3|7219|0
+Songjiang|CN|17807|1|7974|3
+Akra|GH|6115|0|1992|2
+Curitiba|BR|328|2|166|1
+Konakri|GN|6091|0|1984|1
+Tijuana|MX|1369|2|526|2
+Haydarabad|PK|7366|0|2275|1
+Beyrut|LB|8912|4|2999|3
+Jilin|CN|14925|1|7289|1
+Bükreş|RO|8430|0|2821|1
+Shangqiu|CN|15505|1|7545|3
+Datong|CN|15733|0|7611|3
+Kaduna|NG|6263|1|2011|1
+Diyarbakır|TR|9123|1|3046|0
+Santa Cruz de la Sierra|BO|976|1|397|1
+Vadodara|IN|6999|1|2183|6
+Adana|TR|9004|0|3023|3
+Nanyang|CN|17511|1|7936|3
+Bhopal|IN|7446|1|2343|2
+Fuyang|CN|17551|1|7944|4
+Montréal|CA|2939|1|957|4
+Bayan Nur|CN|15951|2|7699|1
+Minsk|BY|13264|10|6237|0
+Budapeşte|HU|12374|0|5560|1
+Tai'an|CN|15409|2|7523|0
+Rasapudipalem|IN|6963|1|2155|4
+Caloocan|PH|18081|3|8052|1
+Varşova|PL|11874|1|4854|0
+Soweto|ZA|19858|1|8530|3
+Semarang|ID|19230|1|8305|0
+Puebla|MX|1191|0|454|3
+Viyana|AT|12194|1|5398|1
+Barselona|ES|10363|2|3427|2
+Patna|IN|7487|2|2403|1
+Kampala|UG|6795|0|2065|2
+Xining|CN|16052|0|7713|0
+Huainan|CN|17578|0|7950|2
+Rabat|MA|3876|0|1471|0
+Recife|BR|637|0|315|3
+Suzhou|CN|17564|4|7945|1
+Ecatepec de Morelos|MX|1161|1|447|5
+Ludhiana|IN|7647|0|2542|1
+Novosibirsk|RU|14305|2|6878|0
+Erbil|IQ|9171|0|3051|2
+Fukuoka|JP|17958|2|8020|1
+Daqing|CN|14518|1|6945|1
+Wuhu|CN|17620|1|7957|7
+Santiago de Querétaro|MX|1288|2|501|1
+Dazhou|CN|16239|3|7755|1
+León de los Aldama|MX|1309|2|510|2
+Philadelphia|US|4356|1|1605|6
+Phnom Penh|KH|18528|0|8134|3
+Guilin|CN|16879|2|7837|3
+Şam|SY|9277|0|3073|0
+Ketta|PK|7307|3|2249|1
+Zhaoqing|CN|16942|1|7849|1
+Mianyang|CN|16470|2|7786|0
+Auckland|NZ|19023|2|8225|2
+Astana|KZ|14242|0|6846|0
+Harare|ZW|19670|1|8450|1
+Goiânia|BR|812|2|345|3
+San Antonio|US|1532|0|583|3
+Kobe|JP|14640|2|7009|0
+Stockholm|SE|13669|1|6514|0
+Ciudad Juárez|MX|1809|1|671|1
+Münih|DE|12156|1|5353|2
+Khulna|BD|7476|2|2373|0
+Yekaterinburg|RU|13987|0|6695|2
+Porto Alegre|BR|402|5|190|7
+Yinchuan|CN|16071|3|7720|1
+Asunción|PY|184|2|100|5
+Yiwu|CN|17905|3|7991|4
+Zapopan|MX|1323|0|512|7
+Adelaide|AU|19096|3|8262|1
+Madurai|IN|6899|1|2085|1
+Jinhua|CN|17901|1|7990|1
+Kyoto|JP|14651|3|7018|3
+Kuala Lumpur|MY|18856|1|8202|1
+Kayseri|TR|9035|0|3028|1
+Kaifeng|CN|15519|4|7547|1
+Anshan|CN|15843|2|7662|0
+Kerec|IR|8051|1|2693|5
+Daejeon|KR|15118|3|7416|3
+Baoji|CN|16171|1|7735|1
+Liuzhou|CN|16892|0|7841|0
+Tirunelveli|IN|6911|4|2100|2
+Konya|TR|8750|0|2953|0
+Agra|IN|7416|0|2320|2
+Tebriz|IR|8141|1|2711|6
+Harkov|UA|12855|3|5973|3
+Faridabad|IN|7626|2|2520|0
+Bozhou|CN|15501|0|7543|2
+Qujing|CN|16722|0|7817|3
+San Diego|US|1387|1|528|1
+Gwangju|KR|15174|2|7441|2
+Zhanjiang|CN|18159|2|8064|5
+Fushun|CN|14969|0|7302|1
+Rajkot|IN|7048|0|2227|3
+Luoyang|CN|16202|0|7747|3
+The Bronx|US|4282|1|1593|1
+Hue|VN|18658|0|8149|1
+Milano|IT|10580|1|3577|3
+Handan|CN|15607|1|7580|2
+Bannu|PK|7697|0|2589|3
+Yichang|CN|16275|1|7762|0
+Antananarivo|MG|19303|1|8358|1
+Heze|CN|15437|0|7526|1
+Jamshedpur|IN|7466|8|2364|5
+Douala|CM|6147|1|2001|0
+Dallas|US|1727|0|649|2
+Saitama|JP|14725|5|7099|1
+Liupanshui|CN|16767|1|7826|1
+Maoming|CN|18149|3|8063|1
+Calgary|CA|2640|1|849|1
+Yaoundé|CM|6196|1|2003|2
+Qinzhou|CN|18174|4|8067|7
+Luohe|CN|17522|1|7938|1
+Xiangyang|CN|16248|2|7757|1
+Da Nang|VN|18653|3|8145|1
+Amman|JO|9308|1|3079|2
+Belgrad|RS|10116|0|3320|2
+Bien Hoa|VN|18734|0|8167|1
+Montevideo|UY|420|2|197|2
+Xuchang|CN|15528|0|7549|3
+Kalyan|IN|7026|13|2211|0
+Zigong|CN|16416|1|7780|2
+Nijniy Novgorod|RU|13509|3|6405|3
+Xuzhou|CN|15491|3|7539|6
+Ad Dammam|SA|7129|3|2231|1
+Neijiang|CN|16375|0|7768|0
+Kananga|CD|19603|0|8427|1
+Kazan|RU|14100|2|6770|1
+Jining|CN|15442|1|7527|1
+Barquisimeto|VE|5676|3|1909|3
+Port-au-Prince|HT|5569|5|1855|0
+Suwon|KR|15229|0|7471|2
+Xinyang|CN|17486|1|7934|1
+Jinzhong|CN|15587|5|7574|1
+Meerut|IN|7615|0|2507|4
+Virar|IN|7025|9|2212|1
+Kerbela|IQ|9245|3|3067|1
+Changzhi|CN|15582|0|7570|2
+Tianshui|CN|16016|0|7704|1
+Mombasa|KE|19407|1|8377|2
+Mandalay|MM|18412|1|8109|1
+Çelyabinsk|RU|14053|2|6751|1
+Mérida|MX|5608|1|1892|0
+Hiroşima|JP|15080|2|7377|0
+Çimkent|KZ|7926|0|2652|1
+Weinan|CN|16159|0|7731|3
+Ghaziabad|IN|7620|1|2514|0
+Matola|MZ|19899|0|8562|7
+Dhanbad|IN|7461|0|2358|1
+Arequipa|PE|1004|0|401|2
+Fes|MA|4042|1|1545|2
+Jiaxing|CN|17846|1|7980|0
+Aurangabad|IN|7006|0|2189|5
+Zhongwei|CN|16083|0|7725|1
+Omsk|RU|14271|3|6861|6
+Panjin|CN|15839|1|7660|4
+Bandar Lampung|ID|19224|1|8304|3
+Prague|CZ|12109|1|5236|1
+Varanasi|IN|7520|2|2433|1
+Jiujiang|CN|17363|0|7915|3
+Samara|RU|14129|1|6786|2
+Aba|NG|6128|4|1994|0
+Amritsar|IN|7588|1|2491|3
+Birmingham|GB|3358|4|1156|1
+Kopenhag|DK|11747|4|4720|1
+Sofya|BG|8474|0|2859|1
+Anyang|CN|15570|0|7567|6
+Erivan|AM|8283|2|2772|2
+Vijayawada|IN|6955|1|2148|2
+Monterrey|MX|1510|0|573|0
+Rostov-na-Donu|RU|12770|2|5892|0
+Zhuzhou|CN|17296|1|7903|0
+Touba|SN|5886|0|1957|1
+Ufa|RU|14071|0|6755|1
+Shangrao|CN|17342|0|7912|1
+Huaibei|CN|15483|1|7538|0
+Maiduguri|NG|6497|0|2035|3
+Meishan|CN|16430|1|7781|5
+Mwanza|TZ|19537|1|8407|5
+Ulsan|KR|15156|0|7429|0
+Sendai|JP|14819|2|7192|1
+Krasnoyarsk|RU|14411|0|6919|2
+Guigang|CN|16925|2|7847|3
+Oslo|NO|13806|2|6614|4
+Jabalpur|IN|7449|0|2347|1
+Ilorin|NG|6398|2|2030|5
+Hengyang|CN|17245|1|7891|0
+Prayagraj|IN|7523|0|2437|0
+Yulin|CN|16932|1|7848|3
+Jodhpur|IN|7379|1|2289|0
+Gwalior|IN|7417|1|2323|2
+Gqeberha|ZA|20016|3|8619|0
+Tiflis|GE|8267|0|2766|1
+Voronej|RU|12886|1|5997|0
+Xinxiang|CN|15563|2|7564|3
+Yichun|CN|17278|1|7896|5
+Jos|NG|6255|0|2007|2
+Tanca|MA|3884|2|1477|3
+Xianyang|CN|16174|1|7737|0
+Mexicali|MX|1416|1|534|2
+Pointe-Noire|CG|19577|2|8415|0
+Maceió|BR|648|1|323|3
+Campinas|BR|305|3|149|0
+Sanya|CN|18212|0|8070|2
+Rangpur|BD|7494|1|2423|3
+Kerkük|IQ|9175|1|3052|2
+Aşkabat|TM|8024|1|2684|2
+Shaoguan|CN|17032|0|7859|1
+Raipur|IN|6984|0|2173|3
+Changwon|KR|15150|4|7425|1
+Longyan|CN|17049|2|7860|3
+Köln|DE|11520|1|4305|2
+Dublin|IE|3114|1|1016|2
+Tiruchirappalli|IN|6898|0|2084|1
+Yongzhou|CN|16847|1|7836|4
+Brüksel|BE|11112|6|3997|0
+Ottawa|CA|2927|2|956|1
+Huzhou|CN|17864|1|7985|1
+Volgograd|RU|12798|0|5904|0
+Edmonton|CA|2634|2|846|1
+Odessa|UA|12683|4|5848|1
+Wuwei|CN|16060|0|7715|5
+Jacksonville|US|5444|0|1819|0
+Fort Worth|US|1705|0|647|2
+Hanzhong|CN|16226|3|7752|1
+Kota|IN|7427|0|2332|4
+Dongying|CN|15271|0|7501|3
+San Jose|US|2521|1|823|2
+Sholapur|IN|7021|0|2207|2
+Marakeş|MA|4082|0|1563|2
+Guatemala|GT|1112|2|434|0
+Yueyang|CN|17309|5|7906|1
+Laiwu|CN|15406|1|7520|5
+Benxi|CN|14975|2|7668|0
+Esenyurt|TR|8647|2|2935|4
+Perm|RU|13971|1|6683|1
+Zaria|NG|6259|1|2008|1
+Chiba|JP|14701|1|7074|1
+Pingdingshan|CN|17514|1|7937|0
+Sargodha|PK|7690|3|2585|0
+Austin|US|1552|1|589|3
+Managua|NI|5653|0|1903|2
+Bengbu|CN|17573|1|7946|0
+Kudüs|IL|9314|0|3080|1
+Dnipro|UA|12839|1|5954|2
+Sanhe|CN|15791|1|7641|4
+Tiruppur|IN|6907|11|2092|2
+Guwahati|IN|16578|1|7791|0
+Xiangtan|CN|17294|1|7900|5
+Linfen|CN|16119|0|7727|1
+Zhenjiang|CN|17692|5|7962|3
+Enugu|NG|6303|1|2017|1
+Rosario|AR|109|7|56|2
+Huludao|CN|15809|0|7648|1
+Hubballi|IN|6916|1|2102|2
+Padang|ID|19296|1|8353|3
+Kitakyushu|JP|15094|6|7400|1
+Kingston|JM|5580|3|1858|6
+Chihuahua|MX|1831|0|682|4
+Eskişehir|TR|8611|0|2925|1
+Mysuru|IN|6936|3|2124|1
+Salem|IN|6939|0|2127|6
+São Luís|BR|726|1|342|1
+Columbus|US|4796|0|1709|0
+Sialkot|PK|7568|1|2467|3
+Charlotte|US|5075|1|1757|1
+Laibin|CN|16896|1|7842|0
+Napoli|IT|9909|1|3256|1
+Xiaogan|CN|17452|2|7932|4
+Campo Grande|BR|939|2|389|3
+Ziyang|CN|16369|1|7766|1
+Bobo-Dioulasso|BF|5993|1|1975|1
+Bahawalpur|PK|7672|2|2570|4
+Quzhou|CN|17915|1|7992|1
+Blantyre|MW|19720|2|8473|2
+Donetsk|UA|12827|1|5933|0
+Abu Ghurayb|IQ|9232|2|3064|4
+Kum|IR|8046|0|2691|2
+Zaozhuang|CN|15464|0|7533|1
+Krasnodar|RU|12719|1|5872|3
+Pingxiang|CN|17287|1|7899|1
+Indianapolis|US|4773|2|1700|1
+Gurugram|IN|7627|0|2521|4
+Bhubaneswar|IN|6974|1|2165|2
+Qiqihar|CN|14520|1|6952|3
+Marsilya|FR|10409|5|3443|3
+Teresina|BR|678|1|330|1
+Ankang|CN|16237|1|7753|5
+Jalandhar|IN|7589|0|2492|1
+Rotterdam|NL|11158|0|4022|1
+Langfang|CN|15783|1|7640|3
+Viana|AO|19596|2|8424|1
+Jiaozuo|CN|15560|1|7561|0
+Rohini|IN|7624|10|2518|6
+Johor Bahru|MY|18833|2|8194|1
+Cheongju|KR|15201|1|7456|0
+Kanayannur|IN|6903|2|2087|1
+Thanh Hoa|VN|18279|1|8079|1
+Torino|IT|10562|1|3566|1
+Saratov|RU|14150|3|6800|0
+Ulan Batur|MN|14437|1|6935|1
+Takeo|KH|18749|1|8168|4
+Nova Iguaçu|BR|492|4|253|2
+Ahvaz|IR|7235|0|2244|1
+Xinyu|CN|17273|2|7894|0
+Pietermaritzburg|ZA|19779|3|8495|2
+Yibin|CN|16410|4|7779|1
+Bouaké|CI|6031|0|1980|0
+Valensiya|ES|3719|0|1390|0
+Jinshan|CN|17837|2|7979|6
+Chenzhou|CN|17235|2|7889|0
+João Pessoa|BR|632|12|313|2
+Kraków|PL|11979|0|5008|1
+Hermosillo|MX|1841|0|686|4
+Bhayandar|IN|7027|5|2213|1
+Culiacán|MX|1428|0|537|3
+Oran|DZ|4015|0|1538|0
+San Pedro Sula|HN|5624|2|1894|1
+Xingtai|CN|15601|1|7578|1
+Niigata|JP|14798|1|7174|2
+Hamamatsu|JP|14676|1|7048|0
+Kolwezi|CD|19467|4|8395|1
+Vinh|VN|18229|1|8074|1
+Thiruvananthapuram|IN|6909|0|2094|1
+Chuzhou|CN|17719|1|7967|1
+Seattle|US|2712|0|867|2
+Port Said|EG|9559|1|3158|0
+Humus|SY|8930|2|3005|3
+Xuancheng|CN|17614|1|7954|3
+Tasikmalaya|ID|19260|2|8330|3
+Nampula|MZ|19729|2|8475|2
+Shangyu|CN|17892|1|7989|1
+Tümen|RU|13997|1|6713|0
+Erzurum|TR|8303|0|2775|1
+Anshun|CN|16764|0|7824|2
+Dodoma|TZ|19440|0|8384|1
+Sorocaba|BR|296|1|140|1
+Ipoh|MY|18789|2|8177|1
+Qinhuangdao|CN|15812|1|7651|1
+Aligarh|IN|7410|0|2311|2
+Shaoyang|CN|16835|0|7834|2
+Malatya|TR|9058|0|3032|2
+Winnipeg|CA|2859|2|919|1
+Andican|UZ|7877|1|2622|2
+Bareilly|IN|7534|0|2454|2
+Hegang|CN|14581|2|6971|3
+Morelia|MX|1277|0|493|1
+Riga|LV|13315|1|6279|0
+Amsterdam|NL|11168|2|4030|2
+Ma'anshan|CN|17700|1|7964|1
+Shah Alam|MY|18859|13|8203|5
+Shizuishan|CN|16069|5|7719|5
+Kumamoto|JP|17946|13|8004|1
+Torreón|MX|1450|1|551|2
+Deyang|CN|16464|2|7783|2
+Abeokuta|NG|6333|0|2022|3
+Yangquan|CN|15590|1|7577|1
+Denver|US|2264|4|778|1
+Osasco|BR|286|0|132|0
+São José dos Campos|BR|308|1|152|1
+Aihara|JP|14721|10|7088|2
+Evaton|ZA|19866|1|8539|4
+Okayama|JP|15037|1|7345|2
+San Luis Potosí|MX|1303|1|506|1
+Aguascalientes|MX|1307|0|509|1
+Zhumadian|CN|17547|2|7943|0
+Moradabad|IN|7544|1|2457|1
+Mississauga|CA|4501|1|1633|6
+Lviv|UA|12528|2|5739|2
+Zaporijya|UA|12843|0|5957|2
+Saltillo|MX|1518|2|576|0
+Lazkiye|SY|8972|1|3012|1
+Paranaque|PH|18075|3|8050|4
+Süveyş|EG|9502|1|3121|1
+Ribeirão Preto|BR|892|1|378|1
+Edogawe|JP|14710|0|7084|4
+Saraybosna|BA|10133|0|3325|1
+Bauchi|NG|6253|1|2006|2
+Shizuoka|JP|14684|5|7061|1
+Tunus|TN|9757|1|3194|1
+Zhangjiakou|CN|15731|1|7608|0
+Washington|US|5243|0|1772|4
+Nashville|US|4998|1|1742|5
+Fuxin|CN|15862|1|7676|3
+Huangshi|CN|17432|0|7925|7
+Liaoyang|CN|15848|1|7663|1
+Beira|MZ|19759|2|8484|1
+Zaragoza|ES|3697|1|1374|1
+Sevilla|ES|3924|0|1497|1
+Agege|NG|6352|9|2023|0
+Oklahoma City|US|1961|2|711|1
+Yuncheng|CN|16196|1|7743|0
+Duşanbe|TJ|7753|1|2606|0
+Cotonou|BJ|6367|1|2026|2
+Gorakhpur|IN|7519|4|2430|1
+Wrocław|PL|11935|0|4947|0
+Guntur|IN|6954|0|2144|1
+Sanmenxia|CN|16200|2|7745|2
+E'zhou|CN|17427|4|7924|4
+Kitwe|ZM|19698|1|8466|2
+Bulawayo|ZW|19656|2|8443|2
+Mudanjiang|CN|14911|4|7279|5
+Aracaju|BR|651|7|326|0
+Atina|GR|8859|3|2985|1
+Zagreb|HR|12327|1|5487|0
+Vancouver|CA|2759|1|883|6
+Rizhao|CN|15364|2|7515|5
+Helsinki|FI|13358|4|6300|0
+Cheonan|KR|15185|0|7449|1
+Puyang|CN|15568|1|7565|0
+Soacha|CO|5798|0|1944|0
+Boston|US|4169|0|1579|3
+Portland|US|2681|0|859|5
+Frankfurt|DE|10824|2|3813|3
+Palermo|IT|9874|0|3245|1
+İjevsk|RU|13961|2|6678|3
+Kolombo|LK|6882|0|2073|4
+Amravati|IN|7010|0|2192|2
+Detroit|US|4557|4|1651|0
+Osogbo|NG|6322|1|2019|2
+Bikaner|IN|7393|0|2298|0
+Jaboatão dos Guararapes|BR|638|5|320|0
+Las Vegas|US|2388|0|799|1
+New South Memphis|US|1990|0|716|0
+Łódź|PL|11919|1|4921|3
+Jeonju|KR|15138|3|7421|1
+Cuenca|EC|1085|0|427|2
+Kişinev|MD|12670|2|5844|1
+Likasi|CD|19466|2|8391|2
+Hebi|CN|15569|3|7566|5
+Comilla|BD|16600|0|7805|4
+Jingmen|CN|16260|0|7761|0
+Barnaul|RU|14300|2|6873|4
+Dandong|CN|14996|1|7305|0
+Bhilai|IN|6991|0|2178|2
+Ndola|ZM|19697|2|8464|2
+Ulyanovsk|RU|14121|1|6780|2
+Cibuti|DJ|6657|2|2054|1
+Glasgow|GB|3191|1|1041|2
+Louisville|US|4954|1|1737|0
+İrkutsk|RU|14419|3|6929|3
+Mansure|EG|9553|2|3155|1
+Jiaozhou|CN|15384|0|7518|0
+Düsseldorf|DE|11491|1|4277|1
+Suizhou|CN|17495|0|7935|2
+Habarovsk|RU|14622|1|6990|2
+Arusha|TZ|19377|1|8372|1
+Stuttgart|DE|10775|0|3762|2
+Cuttack|IN|6970|0|2164|2
+Yaroslavl|RU|13500|1|6392|1
+Göteborg|SE|13735|4|6575|5
+Jhang Sadr|PK|7683|1|2579|1
+Bhavnagar|IN|7042|1|2221|1
+Benoni|ZA|19921|3|8578|3
+Vladivostok|RU|14878|4|7257|1
+Jinzhou|CN|15834|1|7657|0
+Kryvyi Rih|UA|12644|1|5825|1
+Sanming|CN|17206|1|7887|2
+Jamnagar|IN|7050|1|2228|1
+Shuangyashan|CN|14571|1|6967|3
+Mahaçkale|RU|8201|1|2745|2
+Huambo|AO|19621|5|8434|4
+Semerkant|UZ|7977|2|2669|4
+Mar del Plata|AR|479|0|241|2
+Essen|DE|11486|1|4258|1
+Al Mahallah al Kubra|EG|9547|0|3150|1
+Málaga|ES|3950|3|1508|3
+Shekhupura|PK|7577|0|2478|1
+Yingkou|CN|15830|1|7655|2
+Zhangzhou|CN|17057|0|7862|1
+Reynosa|MX|1501|1|570|0
+Dortmund|DE|11448|2|4219|1
+Suginami|JP|14729|4|7101|0
+Baltimore|US|5267|1|1774|3
+Londrina|BR|245|3|113|1
+Bucaramanga|CO|5707|1|1912|2
+Cenova|IT|10281|5|3396|2
+Nha Trang|VN|18677|0|8154|1
+Kirman|IR|7295|1|2247|2
+Tanta|EG|9530|0|3137|1
+Calamba|PH|18050|0|8046|1
+Gujrat|PK|7567|1|2466|2
+Tomsk|RU|13924|0|6650|2
+Ümraniye|TR|8656|0|2936|8
+Shihezi|CN|7811|3|2613|5
+Nakuru|KE|19343|5|8367|6
+Hamilton|CA|4508|5|1636|0
+Manchester|GB|3286|1|1097|1
+Kota Bharu|MY|18700|1|8164|3
+Surrey|CA|2750|4|880|3
+Meknes|MA|4045|0|1546|2
+Nyala|SD|6513|1|2036|0
+Dresden|DE|11583|5|4450|1
+Orenburg|RU|14178|1|6811|0
+Albuquerque|US|1941|1|700|1
+Sukkur|PK|7375|0|2284|1
+Uberlândia|BR|847|0|352|6
+Milwaukee|US|4596|0|1657|0
+Gombe|NG|6249|0|2005|3
+Hamhung|KP|15010|1|7321|1
+Kemerovo|RU|14324|0|6901|2
+Nasiriye|IQ|7209|0|2241|7
+Bloemfontein|ZA|19827|1|8515|1
+Sheffield|GB|3394|8|1179|0
+Santiago de Cuba|CU|5593|4|1869|0
+Siping|CN|14929|0|7291|1
+Cuautitlán Izcalli|MX|1150|3|439|6
+Huaihua|CN|16820|1|7831|2
+Zahidan|IR|7290|0|2246|1
+Nanded|IN|7017|14|2198|0
+Kozhikode|IN|6908|0|2093|2
+Ulanqab|CN|15737|3|7613|5
+Priştine|XK|10078|1|3308|1
+Jiamusi|CN|14574|0|6969|1
+Korla|CN|7797|0|2609|1
+Kolhapur|IN|6920|0|2107|2
+San Miguel de Tucumán|AR|154|1|87|0
+Sivastopol|UA|8399|3|2799|2
+Nellore|IN|6949|2|2141|0
+Bremen|DE|11359|3|4167|1
+Xinzhou|CN|15714|2|7604|1
+Tucson|US|1848|2|688|2
+Vilnius|LT|13246|1|6226|3
+Ajmer|IN|7388|0|2294|1
+Fresno|US|2566|1|835|0
+Mbeya|TZ|19456|1|8387|4
+Juiz de Fora|BR|502|2|268|0
+Novokuznetsk|RU|14310|2|6888|3
+Ryazan|RU|12940|0|6023|1
+Ji'an|CN|17263|0|7892|0
+Sahiwal|PK|7655|3|2546|1
+Mersin|TR|8980|1|3016|0
+Leeds|GB|3291|2|1107|2
+Poznań|PL|11902|2|4898|1
+Tanggu|CN|15666|1|7591|1
+Astrahan|RU|14201|0|6821|2
+Okara|PK|7653|0|2545|1
+Rakka|SY|8942|1|3007|3
+Québec|CA|2978|1|967|4
+Himeji|JP|15043|3|7338|1
+Ibagué|CO|5783|2|1934|0
+Anvers|BE|11130|1|4005|2
+Asyut|EG|9435|1|3092|0
+Cangzhou|CN|15659|0|7589|3
+Surakarta|ID|19271|0|8339|0
+Van|TR|9145|0|3049|3
+Sacramento|US|2587|2|839|1
+Penza|RU|12913|1|6009|0
+Hengshui|CN|15648|3|7588|0
+Dehradun|IN|7594|0|2494|1
+Erode|IN|6940|0|2129|1
+Lyon|FR|10504|0|3527|0
+Salta|AR|166|1|93|1
+Feyyum|EG|9465|1|3104|0
+Durgapur|IN|7481|1|2382|3
+Utsunomiya|JP|14808|0|7106|2
+Victoria de Durango|MX|1454|1|555|2
+Lizbon|PT|3892|0|1482|1
+Guangyuan|CN|16491|1|7788|1
+Siliguri|IN|7498|1|2426|2
+Nürnberg|DE|10802|2|3793|1
+Ujjain|IN|7438|0|2340|1
+Hannover|DE|11346|0|4153|1
+Edinburgh|GB|3207|1|1055|2
+Xianning|CN|17439|1|7928|7
+Toulouse|FR|10393|4|3437|0
+Thembisa|ZA|19923|6|8582|2
+Matsuyama|JP|15069|1|7368|2
+Bilimora|IN|7033|10|2216|1
+Atlanta|US|5322|0|1784|0
+Heroica Matamoros|MX|1494|0|569|1
+Tonghua|CN|14966|0|7300|1
+Mianzhu, Deyang, Sichuan|CN|16466|0|7785|0
+Naberejnıye Çelnı|RU|14094|5|6766|7
+Lipetsk|RU|12929|0|6014|3
+Banan|CN|16393|2|7777|7
+Kirov|RU|13948|1|6668|3
+Zhoukou|CN|17534|2|7942|6
+Leipzig|DE|11574|4|4421|2
+Duisburg|DE|11488|1|4267|0
+Asansol|IN|7463|1|2361|1
+Erak|IR|8082|2|2704|2
+Gomel|BY|13150|2|6160|0
+Aktöbe|KZ|14214|1|6833|2
+Santa Marta|CO|5747|2|1916|0
+Hathazari|BD|18421|12|7808|1
+Karagandy|KZ|14237|1|6842|0
+Loudi|CN|16827|2|7833|0
+Liverpool|GB|3406|1|1190|0
+Çeboksarı|RU|14104|0|6773|3
+Pohang|KR|15107|0|7407|1
+Ruiru|KE|19326|0|8361|0
+Belagavi|IN|6919|1|2106|1
+Port Sudan|SD|6564|0|2049|1
+Toluca|MX|1148|0|438|3
+Gdańsk|PL|11802|0|4799|0
+Miami|US|5494|0|1825|5
+Omaha|US|2129|1|750|2
+Saharanpur|IN|7608|2|2504|2
+Vellore|IN|6941|4|2132|1
+Kurashiki|JP|15040|0|7347|2
+Campos dos Goytacazes|BR|544|1|291|0
+Angeles|PH|18019|2|8041|1
+Bhatpara|IN|7468|4|2366|3
+Tula|RU|13072|0|6113|3
+Raleigh|US|5183|2|1762|3
+Xichang|CN|16735|0|7818|5
+Uijeongbu|KR|15234|0|7475|1
+Bristol|GB|3470|4|1226|3
+East London|ZA|19801|1|8505|3
+Chengguan Qu|CN|16532|2|7790|4
+Yezd|IR|7256|2|2245|3
+Oita|JP|17972|0|8034|0
+Jincheng|CN|15558|1|7559|3
+Taoyuan|TW|17124|0|7871|0
+Eldoret|KE|6824|1|2071|1
+Kansas City|US|2076|1|737|2
+Kaliningrad|RU|11837|0|4826|1
+Üsküp|MK|10006|3|3290|1
+Vereeniging|ZA|19867|2|8541|0
+Lahey|NL|11166|4|4026|2
+Iloilo|PH|18903|0|8208|4
+Shouguang|CN|15274|1|7502|2
+Jingdezhen|CN|17355|2|7913|0
+Murcia|ES|3993|1|1533|3
+Halifax|CA|4108|4|1568|4
+Morogoro|TZ|19429|1|8380|2
+Kenitra|MA|3878|1|1474|0
+Mıkolayiv|UA|12653|0|5837|0
+Fukuyama|JP|15085|2|7383|0
+Nanping|CN|17150|6|7883|2
+Pereira|CO|5786|1|1937|2
+Kanazawa|JP|14772|2|7141|5
+Longshan|CN|14930|2|7292|2
+Esna|EG|9457|2|3101|3
+Joinville|BR|340|2|174|0
+Huangshan|CN|17874|1|7986|2
+Hama|SY|8935|0|3006|3
+Jalgaon|IN|7001|1|2185|3
+Kurnool|IN|6921|1|2111|2
+Tartus|SY|8905|0|2992|0
+Nazret|ET|6698|2|2056|1
+Colorado Springs|US|1902|2|693|1
+Hilla|IQ|9253|1|3071|5
+Malanje|AO|19592|1|8420|1
+Namp'o|KP|15251|3|7487|0
+Bacolod|PH|18904|0|8209|1
+Wafangdian|CN|15813|2|7653|1
+Hsinchu|TW|17120|5|7870|1
+Batman|TR|9121|1|3044|1
+Yongji|CN|16194|1|7742|1
+Eslamshahr|IR|8052|0|2694|3
+Bac Giang|VN|18338|0|8096|1
+Chengde|CN|15750|6|7617|1
+Kursk|RU|12864|1|5977|0
+Nam Dinh|VN|18295|0|8081|2
+Konstantin|DZ|9785|0|3204|0
+Patiala|IN|7598|1|2497|0
+Basuo|CN|18218|0|8072|2
+Elazığ|TR|9054|2|3030|1
+Jundiaí|BR|293|4|150|1
+Zhangjiajie|CN|16303|1|7764|5
+Fujisawa|JP|14691|2|7066|3
+Sunch'on|KP|15006|2|7315|1
+Davangere|IN|6913|1|2101|1
+Manizales|CO|5787|1|1939|2
+Stavropol|RU|12738|2|5881|3
+Shuozhou|CN|16104|0|7726|1
+Kashiwa|JP|14726|8|7078|0
+Tel Aviv|IL|9335|0|3081|2
+Zagazig|EG|9522|0|3127|1
+Vinnitsya|UA|12586|6|5773|2
+İsmailiye|EG|9512|1|3123|0
+Akola|IN|7009|0|2191|0
+Veracruz|MX|1208|0|466|2
+Bryansk|RU|12865|0|5980|6
+Sumgayıt|AZ|8174|4|2730|1
+Matadi|CD|19600|6|8425|5
+Minna|NG|6264|1|2013|3
+Xalapa de Enríquez|MX|1202|2|462|1
+Bratislava|SK|12037|1|5083|2
+Luksor|EG|9454|4|3100|1
+London|CA|4528|3|1642|1
+Chimoio|MZ|19665|0|8448|0
+Dingxi|CN|16023|1|7706|2
+Tver|RU|13462|0|6376|2
+Thai Nguyen|VN|18342|0|8099|3
+Oakland|US|2534|1|828|1
+Christchurch|NZ|19044|3|8233|1
+Takamatsu|JP|15057|1|7358|1
+Santos|BR|322|1|161|1
+Tiran|AL|9990|0|3286|2
+Tongchuan|CN|16163|2|7734|2
+Nuevo Laredo|MX|1521|1|579|1
+Toyama|JP|14779|1|7146|1
+Zürih|CH|10652|0|3616|3
+Viet Tri|VN|18327|2|8092|0
+Tampa|US|5534|1|1829|5
+Montes Claros|BR|564|2|297|0
+Magnitogorsk|RU|14036|2|6735|6
+Tulsa|US|1982|1|712|3
+Jhansi|IN|7425|0|2326|3
+Minneapolis|US|2217|1|771|3
+Ballari|IN|6923|0|2117|1
+Chaoyang|CN|15870|0|7681|2
+Maringá|BR|246|2|114|2
+Kom Ombo|EG|9459|2|3103|0
+Nagazaki|JP|17951|1|8009|1
+Panama|PA|5754|4|1918|6
+Piracicaba|BR|298|4|144|2
+İvanovo|RU|13502|0|6397|2
+Newcastle|ZA|19886|1|8557|1
+Gumi|KR|15109|1|7409|2
+Jixi|CN|14565|1|6966|0
+Gifu|JP|14758|1|7129|2
+Caruaru|BR|621|1|308|0
+Tongling|CN|17381|4|7917|4
+Tarlac|PH|18011|1|8039|0
+Kassala|SD|6626|2|2051|4
+Miyazaki|JP|17938|4|7997|3
+Antofagasta|CL|55|1|18|0
+Wah Cantt|PK|7733|0|2599|4
+Kisumu|KE|19351|0|8368|3
+Luhansk|UA|12813|0|5917|1
+Wichita|US|2105|2|746|2
+Szczecin|PL|11645|11|4626|1
+Bologna|IT|10243|0|3368|2
+Sejong|KR|15198|1|7455|1
+Samsun|TR|8381|0|2789|1
+Tallinn|EE|13350|0|6297|2
+Tanga|TZ|19403|2|8375|2
+El Ubeyd|SD|6537|0|2044|0
+Lobito|AO|19625|3|8436|3
+Gaomi|CN|15389|0|7519|1
+Santa Fe|AR|129|0|73|3
+Makurdi|NG|6282|2|2016|3
+Takoradi|GH|6108|3|1988|1
+Arlington|US|1703|3|646|0
+Ambato|EC|1064|1|422|1
+Petrolina|BR|661|2|328|2
+Windhoek|NA|19968|1|8599|1
+Chak Jhumra|PK|7582|1|2484|0
+Kahramanmaraş|TR|9073|1|3034|2
+Chongzuo|CN|18177|1|8068|2
+Grajaú|BR|279|8|129|5
+Xico|MX|1167|5|448|2
+Betim|BR|516|1|281|0
+Wellington|NZ|19041|1|8232|5
+Mazatlán|MX|1456|4|557|3
+Nijniy Tagil|RU|13990|0|6700|0
+Irapuato|MX|1336|0|515|2
+Asvan|EG|9458|1|3102|1
+Brno|CZ|12186|3|5390|1
+Bauru|BR|904|2|384|0
+Iaşi|RO|12476|1|5691|2
+Krugersdorp|ZA|19862|0|8534|3
+Toyohashi|JP|14677|4|7050|0
+Utrecht|NL|11174|0|4034|0
+Rajamahendravaram|IN|6967|0|2159|1
+Yogyakarta|ID|19262|2|8331|2
+Minato|JP|14633|3|6998|4
+Rohtak|IN|7633|0|2524|1
+Bakersfield|US|2460|2|813|1
+Xuanhua|CN|15729|0|7607|2
+Emalahleni|ZA|19928|1|8587|3
+Takasaki|JP|14736|1|7113|0
+Seremban|MY|18849|2|8197|2
+Nagano|JP|14805|1|7185|1
+Cardiff|GB|3437|8|1199|0
+Umuahia|NG|6131|3|1995|0
+Uşak|TR|8802|0|2962|0
+Itaquaquecetuba|BR|317|4|155|2
+Leicester|GB|3350|1|1153|2
+Nara|JP|14653|1|7025|1
+Floransa|IT|10260|0|3386|2
+Kollam|IN|6910|2|2095|1
+Bilaspur|IN|6981|0|2172|3
+Cleveland|US|4835|2|1716|0
+Pyeongtaek|KR|15193|0|7452|1
+Larkana|PK|7373|0|2281|0
+El Gadarif|SD|6631|0|2052|3
+Grodno|BY|13234|1|6217|1
+Nawabshah|PK|7369|0|2278|1
+New Orleans|US|1583|0|611|3
+Keelung|TW|17118|0|7867|1
+Malmö|SE|11750|7|4722|3
+Manukau City|NZ|19020|1|8224|2
+Burewala|PK|7668|2|2563|2
+Blumenau|BR|347|9|176|0
+Wuppertal|DE|11530|1|4317|1
+Ulan Ude|RU|14422|0|6933|1
+Huocheng|CN|7830|1|2615|5
+Maseru|LS|19830|2|8517|2
+Bhilwara|IN|7383|1|2293|1
+Vitebsk|BY|13116|2|6138|1
+Franca|BR|861|3|359|1
+Taraz|KZ|7929|2|2654|2
+Yangsan|KR|15160|3|7433|5
+Zencan|IR|8128|2|2709|3
+Neiva|CO|5803|1|1948|2
+Iwaki|JP|14815|0|7191|0
+Vladimir|RU|12973|3|6038|2
+Brahmapur|IN|6968|1|2162|2
+Cuíto|AO|19611|3|8429|7
+Kızılorda|KZ|7936|1|2655|1
+Takatsuki|JP|14646|2|7013|1
+Muzaffarpur|IN|7490|4|2408|0
+Tapachula|MX|1120|0|435|1
+Cariacica|BR|540|1|289|4
+Mogilyov|BY|13131|1|6145|1
+Pravyi Bereh|UA|12704|3|5865|0
+Anaheim|US|2416|1|807|7
+Tarsus|TR|8978|1|3013|1
+Al Mahmudiyah|IQ|9224|2|3061|1
+Quelimane|MZ|19746|1|8480|1
+Arhangelsk|RU|13542|0|6424|0
+Muzaffarnagar|IN|7613|0|2506|1
+Hulunbuir|CN|14474|1|6938|3
+Çita|RU|14609|2|6981|1
+Campina Grande|BR|630|0|310|1
+Alicante|ES|3988|4|1526|0
+Belfast|GB|3151|1|1031|1
+Camagüey|CU|5597|1|1880|1
+Daye|CN|17436|0|7927|1
+Bilbao|ES|3637|1|1340|1
+Brest|BY|13207|3|6200|1
+Chifeng|CN|15885|1|7686|1
+Central Coast|AU|19118|10|8274|3
+Corrientes|AR|193|0|105|2
+Avadi|IN|6944|8|2136|0
+Coventry|GB|3365|1|1158|2
+Belgorod|RU|12803|0|5909|0
+Toamasina|MG|19306|1|8360|2
+Kosti|SD|6528|0|2039|1
+Qitaihe|CN|14558|0|6964|5
+Kadapa|IN|6951|0|2142|2
+Cirebon|ID|19245|0|8317|2
+Pizhou|CN|15476|2|7535|0
+Dire Dawa|ET|6668|1|2055|3
+Annaba|DZ|9727|1|3183|1
+Nice|FR|10302|5|3405|2
+Laixi|CN|15302|6|7508|2
+Kaluga|RU|13076|1|6114|1
+Celaya|MX|1285|0|498|1
+Kaesong|KP|15181|1|7448|1
+Uberaba|BR|924|2|386|3
+Safi|MA|4078|1|1562|1
+Simferopol|UA|8398|0|2796|3
+Lublin|PL|13197|0|6192|2
+San José|CR|5757|1|1920|0
+Viña del Mar|CL|82|0|31|3
+Tieling|CN|14931|0|7293|0
+Kazvin|IR|8071|1|2702|3
+Asahikawa|JP|14831|3|7211|1
+Tepic|MX|1314|1|511|4
+Wonju|KR|15220|0|7465|1
+Vad Medeni|SD|6542|2|2045|0
+Ciudad Victoria|MX|1472|0|563|1
+Bielefeld|DE|11546|2|4340|1
+Blida|DZ|9697|0|3166|3
+Gence|AZ|8161|1|2718|1
+Khorramshahr|IR|7193|0|2237|3
+Bonn|DE|11523|1|4313|0
+Mathura|IN|7408|0|2308|1
+Hechi|CN|16887|0|7838|2
+Bydgoszcz|PL|11897|0|4884|2
+Smolensk|RU|13141|0|6150|4
+Oral|KZ|14165|1|6804|2
+Filibe|BG|8562|1|2906|2
+Ciudad Obregón|MX|1435|2|540|1
+Wonsan|KP|15239|1|7477|0
+Pavlodar|KZ|14278|1|6864|1
+Koriyama|JP|14790|2|7165|0
+Chongjin|KP|15019|0|7324|1
+Yanji|CN|14885|0|7264|1
+Mogi das Cruzes|BR|319|0|159|1
+Córdoba|ES|3960|1|1513|1
+Nantes|FR|3603|0|1312|0
+Pekalongan|ID|19251|1|8323|2
+Espoo|FI|13357|3|6298|2
+Kikuyu|KE|19328|4|8363|3
+Kluang|MY|18840|1|8195|1
+Nottingham|GB|3320|0|1137|3
+Voljskiy|RU|12794|2|5902|2
+Alwar|IN|7404|0|2307|0
+Taubaté|BR|312|1|154|2
+Oş|KG|7874|0|2621|1
+Pelotas|BR|404|1|191|0
+Shahjanpur|IN|7532|1|2450|1
+Lexington|US|4949|1|1736|8
+Anápolis|BR|817|2|348|1
+Kaech'on|KP|15004|1|7312|1
+Junagadh|IN|7036|0|2217|1
+Holguín|CU|5588|2|1862|0
+Öskemen|KZ|14334|2|6907|3
+Saransk|RU|14115|1|6777|1
+Divaniye|IQ|9258|1|3072|3
+Varna|BG|8509|0|2882|2
+Hafizabad|PK|7572|1|2474|1
+Marne La Vallée|FR|10974|0|3920|5
+Demenhur|EG|9542|0|3146|0
+Chiniot|PK|7688|1|2583|3
+Popayán|CO|5770|1|1922|3
+Reading|GB|3487|6|1241|2
+Köstence|RO|8406|0|2801|0
+Selanik|GR|8571|2|2910|0
+Thiès|SN|5912|0|1963|1
+Riverside|US|2405|1|802|0
+Baicheng|CN|14501|0|6941|2
+Bari|IT|9941|0|3268|1
+Corpus Christi|US|1486|0|566|5
+Thrissur|IN|6904|0|2088|1
+Çerepovets|RU|13527|3|6415|2
+Kingston upon Hull|GB|3305|0|1126|3
+Preston|GB|3272|2|1091|0
+Palmira|CO|5774|2|1925|1
+Vologda|RU|13517|1|6412|1
+Katanya|IT|9847|2|3232|0
+Cincinnati|US|4938|1|1732|1
+Percut|ID|18808|11|8186|0
+Coatzacoalcos|MX|1226|1|473|3
+Sariwon|KP|15261|2|7497|1
+Kurgan|RU|14002|0|6717|1
+Tampico|MX|1245|1|478|5
+Tabora|TZ|19488|1|8405|1
+An Nhon|VN|18662|0|8151|1
+Ciudad Benito Juárez|MX|1514|2|575|2
+Münster|DE|11463|1|4242|1
+Mannheim|DE|10846|4|3781|1
+Karawang|ID|19237|6|8310|1
+Akita|JP|14864|4|7248|2
+Tumkur|IN|6930|2|2121|2
+Chinju|KR|15145|2|7423|3
+Parbhani|IN|7016|1|2195|2
+Hisar|IN|7639|0|2527|2
+Iksan|KR|15129|1|7420|1
+Firozabad|IN|7413|1|2314|1
+Vladikavkaz|RU|8262|0|2765|0
+Dimyat|EG|9555|0|3156|0
+Posadas|AR|198|3|108|4
+Stockton|US|2547|2|830|1
+Yokkaichi|JP|14666|2|7033|2
+Kashan|IR|8044|1|2690|4
+Pittsburgh|US|4864|1|1721|2
+Armenia|CO|5780|3|1931|5
+Oryol|RU|12873|1|5988|0
+Akashi|JP|15046|4|7352|0
+Kurume|JP|17962|5|8025|2
+Graz|AT|12215|5|5421|2
+Karnal|IN|7606|0|2501|2
+Reşid|EG|9535|1|3141|1
+Barddhaman|IN|7480|1|2381|0
+Kediri|ID|19281|0|8349|0
+Augsburg|DE|10758|0|3738|1
+Valladolid|ES|3778|0|1413|2
+Xinyi|CN|15334|1|7511|2
+Mardan|PK|7735|1|2600|3
+Surgut|RU|13926|7|6653|0
+Swansea|GB|3440|10|1204|0
+San Pablo|PH|18064|1|8049|1
+Newcastle upon Tyne|GB|3235|0|1070|2
+Binan|PH|18053|1|8047|1
+Malir Cantonment|PK|7339|7|2253|1
+Uruapan|MX|1348|1|521|1
+Fergana|UZ|7882|0|2623|3
+Bahía Blanca|AR|470|0|232|0
+Kaolack|SN|5875|0|1952|0
+Jember|ID|19178|1|8291|1
+Aomori|JP|14857|2|7241|0
+Barasat|IN|7469|0|2367|0
+Tegal|ID|19249|1|8320|2
+Grozni|RU|8208|1|2749|0
+Pu'er|CN|16643|2|7810|3
+Rampur|IN|7537|3|2458|4
+Panipat|IN|7637|0|2526|1
+Białystok|PL|13225|0|6215|2
+Rufisque|SN|5914|1|1964|0
+Murmansk|RU|13919|1|6648|1
+Southend-on-Sea|GB|11061|1|3965|1
+Lincoln|US|2135|2|754|5
+Baiyin|CN|16034|2|7707|1
+Fukuşima|JP|14788|4|7161|0
+Bergen|NO|13867|1|6644|3
+Greater Noida|IN|7618|8|2512|3
+Tambov|RU|12920|1|6013|4
+Vigo|ES|3842|8|1450|2
+Hufuf|SA|7140|2|2232|5
+Semey|KZ|14336|1|6909|0
+Dindigul|IN|6900|0|2086|3
+Ponta Grossa|BR|259|0|118|2
+Kamoke|PK|7578|1|2479|2
+Limeira|BR|300|3|145|0
+Kariega|ZA|20017|0|8620|0
+Resistencia|AR|194|0|106|0
+Morioka|JP|14851|1|7233|0
+Atırav|KZ|14202|0|6823|3
+Batna|DZ|9789|0|3209|1
+Kaunas|LT|13305|1|6260|1
+Sonipat|IN|7635|3|2525|1
+Wiesbaden|DE|10839|5|3830|3
+Kabwe|ZM|19709|0|8469|0
+Katowice|PL|12076|0|5173|1
+Adapazarı|TR|8624|0|2929|0
+Cluj-Napoca|RO|12498|1|5707|1
+Tacna|PE|1023|0|409|4
+Bathinda|IN|7644|1|2537|0
+Jalna|IN|7007|0|2190|1
+Greensboro|US|5099|2|1759|2
+Hayfa|IL|9287|0|3076|1
+Aarhus|DK|11243|1|4072|1
+Dengzhou|CN|16213|1|7748|3
+Chuncheon|KR|15215|1|7464|0
+Brighton|GB|3545|5|1281|0
+Karlsruhe|DE|10727|2|3701|3
+El Minye|EG|9441|1|3094|1
+Plano|US|1736|1|654|1
+Satna|IN|7454|2|2351|1
+Geelong|AU|19078|0|8251|2
+Çernigiv|UA|13159|0|6164|3
+Gebze|TR|8650|0|2934|3
+Lichinga|MZ|19735|1|8478|2
+Safakes|TN|9807|2|3216|2
+Zumpango|MX|1268|7|488|9
+Madison|US|4605|2|1660|1
+Buhara|UZ|7968|4|2666|6
+Wollongong|AU|19061|3|8240|1
+Volta Redonda|BR|497|4|257|1
+Ostrava|CZ|12048|1|5108|1
+St. Louis|US|2054|0|732|0
+Poltava|UA|12848|1|5960|0
+Sumaré|BR|302|6|148|0
+Binjai|ID|18804|0|8185|6
+Petrozavodsk|RU|13534|2|6417|1
+Taganrog|RU|12711|1|5870|1
+Quang Ngai|VN|18648|2|8142|1
+Karşi|UZ|7985|1|2671|4
+Zoucheng|CN|15448|2|7528|1
+Kostroma|RU|13514|0|6408|0
+Suncheon|KR|15170|3|7439|1
+Fangchenggang|CN|18187|0|8069|6
+Komsomolsk-na-Amure|RU|14621|1|6989|1
+Kaili|CN|16786|1|7827|3
+Hakodate|JP|14860|1|7244|0
+Strazburg|FR|10734|0|3707|1
+Saugor|IN|7447|3|2345|1
+Tsu|JP|14663|0|7031|1
+Hmelnitski|UA|12546|1|5755|2
+Saddiqabad|PK|7675|8|2573|0
+Isfara|TJ|7888|1|2624|1
+Luena|AO|19608|0|8428|1
+Beni Süveyf|EG|9476|2|3109|1
+Guantánamo|CU|5595|8|1873|1
+Petrópolis|BR|488|5|247|9
+Ljubljana|SI|12317|1|5475|1
+Deyrizor|SY|9196|0|3054|2
+Gijón|ES|3862|0|1463|1
+Santa Maria|BR|384|2|184|0
+Mito|JP|14730|6|7104|3
+Derby|GB|3391|3|1174|1
+Çerkassi|UA|12618|1|5801|1
+Malolos|PH|18036|0|8043|1
+Southampton|GB|3535|6|1276|0
+Ghulja|CN|7828|1|2616|6
+Merlo|AR|429|2|208|1
+Yeosu|KR|15169|0|7437|0
+Durg|IN|6990|2|2179|0
+Mokpo|KR|15177|2|7443|2
+Yoşkar-Ola|RU|13954|0|6674|2
+Banda Aceh|ID|18814|3|8190|2
+Tokushima|JP|15049|0|7355|1
+Sterlitamak|RU|14076|0|6759|1
+Anantapur|IN|6927|0|2119|3
+Sevhac|EG|9445|0|3097|1
+Nagaoka|JP|14801|4|7179|1
+Bagerhat|BD|7475|2|2372|0
+Saskatoon|CA|2847|0|913|2
+Chengzhong|CN|17454|1|7931|2
+Djelfa|DZ|9683|0|3162|3
+Toledo|US|4829|0|1715|3
+Hulan Ergi|CN|14488|1|6939|0
+Bordeaux|FR|3627|7|1333|1
+Aachen|DE|11517|3|4301|1
+Gent|BE|11105|3|3988|2
+Ratlam|IN|7432|0|2336|0
+Nogales|MX|1852|0|690|1
+El Daein|SD|6520|0|2037|3
+Gunsan|KR|15125|2|7418|1
+Ranipet|IN|6942|1|2134|6
+Brahmanbaria|BD|16590|12|7799|0
+Çernivtsi|UA|12559|0|5763|0
+Reno|US|2362|0|797|2
+Riobamba|EC|1063|0|421|1
+Sivas|TR|8343|0|2783|1
+Wolverhampton|GB|3379|5|1163|1
+Fuchu|JP|14720|1|7090|3
+Maragheh|IR|8124|0|2707|0
+Fukui|JP|14769|6|7140|1
+Mönchengladbach|DE|11500|2|4283|0
+Jitomir|UA|12590|2|5784|2
+Arrah|IN|7486|2|2402|2
+Tongliao|CN|15905|1|7690|1
+Antsirabe|MG|19302|1|8356|0
+Tampere|FI|13375|0|6307|0
+Fort Wayne|US|4655|1|1667|7
+Plymouth|GB|3585|2|1302|0
+Nianbo|CN|16049|1|7712|1
+Kokand|UZ|7894|0|2631|1
+Changle|CN|15281|2|7506|1
+Stoke-on-Trent|GB|3385|0|1168|2
+Buffalo|US|4522|3|1641|6
+Verona|IT|10596|7|3594|1
+Da Lat|VN|18688|3|8156|5
+San Salvador de Jujuy|AR|168|2|95|1
+Etawah|IN|7528|1|2444|1
+Vitoria-Gasteiz|ES|3676|4|1360|1
+St. Petersburg|US|5510|1|1831|4
+Gdynia|PL|11799|3|4805|1
+Irvine|US|1398|0|530|5
+Kitchener|CA|4531|1|1645|3
+Los Mochis|MX|1438|6|544|6
+Pachuca de Soto|MX|1265|0|481|4
+Chingola|ZM|19692|2|8459|2
+Sumi|UA|12861|0|5974|1
+Milton Keynes|GB|3496|5|1245|2
+Parakou|BJ|6395|1|2029|2
+Sari|IR|8066|1|2700|1
+Oaxaca|MX|1221|0|471|1
+Mossamedes|AO|19617|1|8431|2
+Yanzhou|CN|15450|2|7532|1
+Hanam|KR|15222|2|7466|4
+Muridke|PK|7579|3|2480|1
+Saint-Louis|SN|5907|1|1961|3
+Braşov|RO|12446|0|5666|1
+Xuan Loc|VN|18694|1|8163|1
+Laohekou|CN|16216|2|7749|0
+Kina|EG|9448|2|3099|0
+Bharatpur|IN|7414|2|2319|2
+Porto|PT|3833|1|1436|1
+Kiel|DE|11269|0|4088|2
+Suihua|CN|14534|2|6954|1
+Santiago del Estero|AR|156|0|89|1
+Setif|DZ|9692|0|3164|2
+Begusarai|IN|7491|1|2410|1
+Qarchak|IR|8060|1|2697|1
+Afyonkarahisar|TR|8814|1|2968|1
+İskenderun|TR|8983|1|3017|2
+Menongue|AO|19613|1|8430|3
+Governador Valadares|BR|553|0|294|0
+Temeşvar|RO|12406|1|5621|0
+Santa Clara|CU|5600|4|1885|0
+A Coruña|ES|3872|0|1468|3
+Niş|RS|10083|1|3310|1
+Singa|SD|6632|1|2053|2
+San Bernardo|CL|76|0|27|0
+Lubbock|US|1790|1|668|3
+Yamagata|JP|14786|2|7156|5
+Tehuacán|MX|1178|0|450|0
+Montpellier|FR|10426|1|3456|1
+Częstochowa|PL|11950|1|4962|0
+Gandhidham|IN|7342|1|2255|2
+Beibei|CN|16383|0|7769|4
+Chemnitz|DE|11589|1|4470|0
+Paraná|AR|128|0|66|2
+Shijie|CN|16982|8|7857|6
+Orsk|RU|14028|1|6733|0
+Hami|CN|15968|2|7701|1
+Gaborone|BW|19965|1|8598|0
+Puerto Montt|CL|13|0|0|1
+Juliaca|PE|1010|1|402|2
+Fuji|JP|14679|2|7053|2
+Gyeongju|KR|15154|2|7428|1
+Syktyvkar|RU|13938|0|6664|2
+Gürgan|IR|8035|0|2688|3
+Nijnevartovsk|RU|13925|9|6651|6
+Groningen|NL|11387|2|4186|1
+Braunschweig|DE|11331|2|4139|2
+Sikar|IN|7395|0|2299|3
+Bago|MM|18432|0|8117|0
+Magdeburg|DE|11688|1|4668|0
+Magé|BR|489|2|251|1
+Tri-Cities|US|2698|3|866|4
+Jessore|BD|7478|3|2375|2
+Manisa|TR|8846|5|2981|2
+Rivne|UA|13186|2|5746|2
+Probolinggo|ID|19177|0|8290|1
+Arapiraca|BR|658|1|327|0
+Sasebo|JP|17953|2|8011|3
+Angarsk|RU|14421|2|6931|1
+Hapur|IN|7619|2|2513|1
+Huayin|CN|16193|0|7740|5
+Jiyuan|CN|15556|2|7555|0
+Novorossiysk|RU|8396|0|2795|1
+Arica|CL|1031|1|412|2
+Hai Duong|VN|18302|0|8084|1
+Matsumoto|JP|14739|2|7119|1
+Itapevi|BR|284|6|131|2
+Buenaventura|CO|5777|2|1928|1
+Itaboraí|BR|487|2|246|2
+Khimki|RU|13008|0|6066|1
+Horlivka|UA|12818|3|5920|2
+Nacala|MZ|19741|1|8479|3
+Nalçik|RU|8254|2|2762|2
+Hachinohe|JP|14855|2|7238|6
+Osan|KR|15189|1|7451|1
+Lille|FR|10894|1|3886|2
+Ngaoundéré|CM|6206|1|2004|2
+İvano-Frankivsk|UA|12514|0|5719|0
+Balıkesir|TR|8602|0|2919|0
+Temuco|CL|28|0|6|1
+Norfolk|US|5205|1|1766|2
+Krefeld|DE|11481|6|4288|2
+Halle (Saale)|DE|11573|6|4413|0
+Freiburg|DE|10745|0|3711|1
+Batangas|PH|18106|0|8058|1
+Paarl|ZA|19999|0|8609|0
+Podgorica|ME|10061|0|3301|0
+Qingzhou|CN|15280|0|7504|1
+Kajang|MY|18855|11|8200|0
+Eindhoven|NL|11143|2|4012|0
+Muzaffargarh|PK|7663|0|2556|3
+Uluberiya|IN|6975|1|2167|1
+Georgetown|GY|5849|1|1949|2
+Elche|ES|3989|2|1528|1
+Kindu|CD|19478|3|8401|2
+Maracanaú|BR|723|12|341|2
+Nijnekamsk|RU|14095|7|6767|2
+Karur|IN|6897|0|2082|0
+Lubuklinggau|ID|19221|1|8303|1
+Craiova|RO|8452|0|2842|1
+Granada|ES|3953|0|1509|0
+Saga|JP|17967|7|8028|3
+Dzerjinsk|RU|13507|6|6032|1
+Teluk Intan|MY|18794|3|8179|2
+Kigoma|TZ|19481|1|8402|1
+Fremont|US|2528|0|825|2
+Jiayuguan|CN|15975|2|7703|0
+Pho Yen|VN|18333|2|8094|1
+Divinópolis|BR|513|2|280|0
+Türkmenabat|TM|7989|3|2675|1
+Ninh Hoa|VN|18675|1|8153|0
+Purwokerto|ID|19256|1|8328|2
+José C. Paz|AR|428|2|207|2
+Pali|IN|7382|1|2291|4
+Halwan|EG|9478|2|3111|2
+Spokane|US|2793|1|898|1
+Tripoli|LB|8911|0|2996|2
+Lucena|PH|18100|1|8055|1
+Ipatinga|BR|556|1|295|2
+Vizianagaram|IN|6966|1|2158|0
+Jinchang|CN|16062|1|7717|0
+Phan Thiet|VN|18692|1|8161|1
+Bexley|GB|11054|2|3954|5
+Rennes|FR|3569|0|1293|1
+Mohammedia|MA|4073|0|1558|1
+Baton Rouge|US|1594|1|614|5
+Sete Lagoas|BR|559|1|296|4
+Türkistan|KZ|7923|0|2649|3
+Klerksdorp|ZA|19872|1|8545|2
+Starıy Oskol|RU|12889|1|6001|0
+Gusau|NG|6439|0|2031|2
+Kamyanske|UA|12840|3|5956|0
+Ashdod|IL|9339|3|3083|4
+Radom|PL|11966|0|4982|2
+Richmond|US|5220|2|1768|1
+Dien Ban|VN|18652|0|8144|7
+Regina|CA|2832|0|908|1
+Presidente Prudente|BR|931|6|388|3
+Luton|GB|3499|2|1246|1
+Ternopil|UA|12537|1|5744|0
+Juazeiro do Norte|BR|664|10|307|1
+Blagoveşçensk|RU|14583|0|6973|0
+Nadiad|IN|7347|1|2261|1
+Kumba|CM|6134|1|1997|2
+Košice|SK|12002|0|5026|1
+Kremençug|UA|12629|4|5807|2
+Sucre|BO|969|1|395|3
+Mutare|ZW|19668|1|8449|1
+Cork|IE|3100|0|1011|1
+Tongchuanshi|CN|16157|3|7729|2
+Concepción|CL|40|1|9|1
+Ramadi|IQ|9236|2|3066|1
+Tacoma|US|2733|0|872|1
+Veliki Novgorod|RU|13444|3|6362|4
+Xintai|CN|15401|0|7522|1
+Haeju|KP|15255|0|7495|1
+Formosa|AR|189|1|102|1
+Tilburg|NL|11146|1|4017|0
+Murwara|IN|7451|0|2348|1
+Moshi|TZ|19380|2|8374|1
+Susa|TN|9766|2|3197|3
+Tuluá|CO|5776|1|1927|1
+Kankan|GN|6071|0|1981|1
+Şahti|RU|12781|1|5897|1
+Banya Luka|BA|10150|0|3329|1
+Nişabur|IR|8015|1|2683|2
+Wuxue|CN|17368|1|7916|4
+Campeche|MX|1240|1|475|2
+Mirzapur|IN|7455|1|2352|1
+Oviedo|ES|3858|1|1460|1
+Kirovograd|UA|12638|1|5818|1
+Kharagpur|IN|6976|4|2169|1
+Jacobabad|PK|7676|0|2575|1
+Tunduma|TZ|19460|2|8388|1
+Santa Luzia|BR|523|8|282|5
+Prokopyevsk|RU|14313|2|6891|1
+Erfurt|DE|11559|1|4364|1
+Terrassa|ES|10374|4|3431|0
+Wuhai|CN|15956|1|7700|1
+Eluru|IN|6959|1|2150|1
+Galați|RO|12459|1|5678|2
+Taiping|MY|18786|1|8176|2
+Yamuna Nagar|IN|7603|0|2500|1
+Cabo de Santo Agostinho|BR|641|4|321|0
+Rıbinsk|RU|13477|0|6384|0
+Trondheim|NO|13885|2|6646|2
+San Bernardino|US|2403|1|801|2
+Ciudad Acuña|MX|1535|2|587|2
+Oulu|FI|13583|1|6468|3
+Lutsk|UA|13188|1|6184|2
+Zelenograd|RU|12992|4|6055|0
+Salt Lake City|US|2298|0|785|1
+Biysk|RU|14330|3|6906|0
+Novi Sad|RS|12426|1|5645|0
+Jinzhou|CN|15265|1|7500|0
+Monclova|MX|1445|0|549|1
+Huntsville|US|5022|1|1747|2
+Kulob|TJ|7746|1|2602|5
+Kure|JP|15074|0|7375|1
+Khouribga|MA|4065|0|1552|1
+Yingtan|CN|17336|1|7909|1
+Des Moines|US|2174|1|765|1
+Gojra|PK|7685|1|2581|2
+Cartagena|ES|3998|1|1532|0
+Pasuruan|ID|19183|0|8293|0
+Nazarabad|IR|8074|4|2703|4
+Jerez de la Frontera|ES|3942|0|1505|2
+Targu Mureş|RO|12495|0|5702|0
+Rancagua|CL|51|1|14|2
+Mellevi|EG|9442|0|3095|1
+Bukit Mertajam|MY|18782|2|8174|0
+Lipa|PH|18103|0|8057|1
+Lübeck|DE|11316|2|4117|1
+Luojiang|CN|16474|2|7787|2
+Isesaki|JP|14737|8|7114|0
+Panchkula|IN|7596|4|2495|0
+Modesto|US|2551|1|833|0
+Konibodom|TJ|7889|1|2625|4
+Kabankalan|PH|18914|2|8213|1
+Burhanpur|IN|6992|0|2180|5
+Burgaz|BG|8516|1|2889|0
+Pskov|RU|13450|0|6366|3
+Morvi|IN|7345|2|2258|2
+Sidi Belabbas|DZ|4018|0|1541|3
+Kostanay|KZ|14016|2|6722|3
+Rochester|US|4441|4|1620|2
+Kanggye|KP|14955|0|7299|1
+Chungju|KR|15196|1|7453|1
+Anand|IN|7346|3|2260|0
+São Leopoldo|BR|398|1|188|1
+Oruro|BO|980|2|398|2
+Hangu|CN|15669|2|7594|1
+Ongole|IN|6953|1|2143|2
+Pamplona|ES|3671|3|1358|2
+Gangneung|KR|15214|2|7463|3
+Portsmouth|GB|3539|0|1277|2
+Gunan|CN|16397|1|7778|0
+Phan Rang-Thap Cham|VN|18685|1|8155|6
+Bishoftu|ET|6700|2|2057|0
+Bila Tserkva|UA|12613|0|5800|0
+Turku|FI|13681|0|6517|1
+Worcester|US|4160|1|1577|0
+San Felipe|VE|5671|0|1907|5
+Dinajpur|BD|7493|0|2419|1
+Hosapete|IN|6925|1|2118|0
+Ifakara|TZ|19423|0|8379|7
+Latacunga|EC|1065|0|423|0
+Kishiwada|JP|14631|4|6995|3
+Jinghong|CN|18375|3|8104|4
+Bobruysk|BY|13168|1|6173|1
+São Carlos|BR|899|0|380|1
+Qa'em Shahr|IR|8067|0|2701|0
+Shikarpur|PK|7374|2|2282|0
+Linz|AT|12172|1|5369|1
+Córdoba|MX|1210|0|468|1
+Biskra|DZ|9798|1|3214|2
+Trieste|IT|12296|3|5466|1
+Mpanda|TZ|19449|2|8385|1
+Padua|IT|12283|2|5460|1
+Las Tunas|CU|5586|3|1861|1
+Matsue|JP|15023|6|7331|7
+Sobral|BR|700|2|337|1
+Chandpur|BD|16598|2|7804|2
+Atsiaman|GH|6017|5|1979|2
+Osmaniye|TR|8994|0|3021|2
+Little Rock|US|1999|1|723|0
+Çorlu|TR|8524|3|2892|3
+Madiun|ID|19273|1|8342|0
+Debrecen|HU|12398|0|5607|1
+Richmond Hill|CA|4497|5|1629|1
+Fayetteville|US|5122|1|1760|2
+Cenevre|CH|10542|1|3559|2
+Tallahassee|US|5428|0|1813|1
+Swindon|GB|3485|3|1236|0
+Rio Claro|BR|880|6|373|0
+Townsville|AU|18994|3|8217|4
+Daşoğuz|TM|7962|0|2662|2
+Dadu|PK|7371|1|2279|1
+Kızılyar|KZ|14260|1|6850|2
+Lhokseumawe|ID|18811|2|8188|1
+Khandwa|IN|6994|1|2182|0
+Aurora|US|4707|5|1688|1
+Morena|IN|7420|3|2324|0
+Brescia|IT|10600|2|3595|1
+Kamina|CD|19471|1|8397|2
+Charleroi|BE|10881|1|3874|0
+Lang Son|VN|18345|1|8100|0
+Talhar|PK|7359|2|2269|1
+Gyanpur|IN|7456|7|2353|9
+Qadirpur Ran|PK|7660|1|2554|6
+Iquique|CL|1038|1|416|2
+Balakovo|RU|14144|3|6795|5
+Armavir|RU|8241|6|2757|0
+Rawang|MY|18860|0|8205|2
+Yujno-Sahalinsk|RU|14625|1|6992|0
+Hagen|DE|11443|2|4224|1
+Valparaíso de Goiás|BR|818|1|349|1
+Gliwice|PL|12091|1|5185|0
+Amarillo|US|1920|1|697|1
+Aberdeen|GB|3061|0|998|0
+Taranto|IT|9962|5|3279|5
+Capiatá|PY|187|0|101|9
+Naivasha|KE|19346|2|8369|0
+Rzeszów|PL|11974|1|4990|0
+Rostock|DE|11710|2|4691|1
+Parma|IT|10252|5|3380|2
+Talca|CL|43|2|12|1
+Kassel|DE|11540|1|4329|1
+Toruń|PL|11895|1|4875|2
+Almería|ES|4011|5|1535|2
+Ahmadpur East|PK|7670|1|2568|2
+Higashihiroshima|JP|15077|2|7376|3
+İzmit|TR|8625|2|2930|1
+Reims|FR|10910|2|3897|0
+Birmingham|US|5353|1|1793|1
+Middelburg|ZA|19931|1|8588|0
+Ciudad Lázaro Cárdenas|MX|1358|2|525|1
+Mocuba|MZ|19724|1|8474|1
+Dıraç|AL|10019|1|3295|1
+La Plata|AR|438|0|214|1
+Montgomery|US|5343|1|1787|3
+Liège|BE|11123|4|3869|1
+Kumagaya|JP|14723|11|7093|0
+Grand Rapids|US|4624|1|1663|1
+Kayes|ML|5892|0|1958|0
+Tébessa|DZ|9794|0|3213|0
+Kuala Kubu Baharu|MY|18868|1|8206|6
+Karuri|KE|19340|1|8365|2
+Manéah|GN|6089|1|1983|2
+Severodvinsk|RU|13544|0|6427|3
+Yamaguchi|JP|15101|0|7403|1
+Alcalá de Henares|ES|3727|4|1391|1
+Braga|PT|3794|0|1441|1
+Luanshya|ZM|19695|11|8462|1
+Padalarang|ID|19239|1|8314|2
+Bago|PH|18911|1|8212|1
+Uji|JP|14647|3|7014|3
+Hyesan|KP|14953|0|7298|2
+Bayamo|CU|5591|5|1867|1
+Kielce|PL|11956|2|4968|2
+Hamilton|NZ|19013|3|8222|2
+Hat Yai|TH|18771|3|8173|0
+Barrancabermeja|CO|5722|0|1910|3
+Zlatoust|RU|14048|1|6745|3
+Mukono|UG|6799|1|2064|3
+Angren|UZ|7916|1|2641|1
+Khairpur Mir's|PK|7376|1|2286|2
+Kocand|TJ|7899|2|2632|1
+Ashaiman|GH|6015|3|1977|4
+Tanjungbalai|ID|18797|5|8181|0
+Providence|US|4214|1|1585|0
+Knoxville|US|5057|0|1754|0
+Fuenlabrada|ES|3747|1|1401|1
+Jhelum|PK|7564|1|2461|1
+Felluce|IQ|9233|0|3065|3
+Kofu|JP|14688|3|7064|1
+Numazu|JP|14678|1|7052|0
+Joetsu|JP|14802|1|7183|1
+Sızran|RU|14137|2|6792|2
+Mwene-Ditu|CD|19474|1|8400|0
+Odawara|JP|14690|1|7065|0
+Anjo|JP|14672|6|7043|0
+George|ZA|20008|0|8613|1
+Tottori|JP|15027|3|7335|2
+Sai Mai|TH|18504|4|8131|5
+Santa Bárbara d'Oeste|BR|301|3|146|0
+Sutton|GB|3525|6|1255|7
+Shreveport|US|1674|1|642|1
+Cachoeiro de Itapemirim|BR|534|0|287|1
+Kırıkkale|TR|8723|1|2950|2
+Batum|GE|8322|1|2779|2
+Burlington|CA|4503|0|1635|7
+Cienfuegos|CU|5604|5|1891|1
+Newport News|US|5212|1|1767|2
+Le Havre|FR|11016|3|3929|0
+San Sebastián|ES|3679|1|1364|0
+Bilbeis|EG|9524|0|3128|1
+Roxas|PH|18116|1|8060|0
+Kütahya|TR|8609|1|2922|0
+Potsdam|DE|11675|0|4653|1
+Modena|IT|10256|3|3381|1
+Kamışlı|SY|9115|1|3042|3
+Abakan|RU|14406|0|6916|0
+Pemalang|ID|19250|1|8322|2
+Breda|NL|11139|4|4010|0
+Langsa|ID|18810|2|8187|0
+Cergy-Pontoise|FR|10950|0|3915|1
+Mobile|US|5398|0|1809|1
+St Helens|GB|3401|5|1187|5
+Fort Lauderdale|US|5480|0|1824|1
+Oradea|RO|12401|0|5613|1
+Saarbrücken|DE|10858|1|3857|1
+Skikda|DZ|9725|1|3180|0
+Tirmiz|UZ|7997|0|2679|1
+Jaraguá do Sul|BR|339|4|172|1
+Kamensk-Uralski|RU|13994|0|6711|4
+Reggio Calabria|IT|9831|1|3225|1
+Santa Clarita|US|2474|3|818|1
+Carletonville|ZA|19864|13|8535|2
+Benha|EG|9525|0|3130|0
+Guarapuava|BR|223|3|112|1
+Chattanooga|US|5028|0|1750|1
+Odense|DK|11251|1|4080|1
+Ploieşti|RO|8439|1|2829|1
+Berazategui|AR|425|4|213|5
+Edirne|TR|8551|1|2902|1
+Yasenevo|RU|13000|1|6064|6
+Phuc Yen|VN|18330|2|8093|1
+Kasama|ZM|19464|1|8389|5
+Passo Fundo|BR|376|2|182|0
+Legaspi|PH|18114|1|8059|1
+Podolsk|RU|13031|0|6084|0
+Purwakarta|ID|19238|1|8313|2
+Cizzak|UZ|7906|0|2636|3
+Angra dos Reis|BR|495|4|260|3
+Hamm|DE|11437|6|4216|1
+La Rioja|AR|150|6|83|3
+Ipswich|GB|11205|3|4051|1
+Njeru|UG|6802|0|2066|1
+Chlef|DZ|9714|0|3173|2
+Livingstone|ZM|19674|0|8451|2
+Potchefstroom|ZA|19865|2|8536|3
+Basel|CH|10672|6|3635|0
+Meiktila|MM|18406|0|8106|0
+Nijmegen|NL|11476|1|4249|0
+Uppsala|SE|13661|1|6510|0
+Santa Ana|SV|5642|3|1900|0
+Eugene|US|2335|2|795|0
+Nador|MA|4033|0|1544|1
+Bielsko-Biala|PL|12055|1|5124|0
+Mersa Matruh|EG|9563|0|3160|1
+Burgos|ES|3661|0|1353|1
+Gijang|KR|15161|3|7434|1
+Saint-Étienne|FR|10520|1|3542|0
+Béjaia|DZ|9722|4|3179|1
+Oceanside|US|1407|1|531|1
+Karaman|TR|8757|1|2955|3
+Oshawa|CA|4493|2|1627|2
+Rancho Cucamonga|US|2411|5|804|6
+Khanaqin|IQ|8103|1|2706|1
+Naga|PH|18092|1|8054|1
+Tomakomai|JP|14843|2|7223|0
+San Miguel de Allende|MX|1291|0|502|3
+Hitachi|JP|14811|5|7189|1
+Tando Adam|PK|7365|1|2273|0
+Puerto Cabello|VE|5667|13|1905|1
+Latkrabang|TH|18498|5|8130|2
+Bayji|IQ|9209|1|3055|1
+Santander|ES|3647|4|1348|0
+Tilimsan|DZ|4052|1|1550|1
+Albacete|ES|3984|2|1523|2
+Chicoloapan|MX|1159|2|444|1
+Izumo|JP|15021|1|7329|1
+Isparta|TR|8767|2|2956|2
+Klaipėda|LT|11817|1|4810|1
+Herne|DE|11456|1|4236|1
+Reggio nell'Emilia|IT|10251|5|3375|1
+Castellón de la Plana|ES|3715|3|1387|1
+Prizren|XK|10072|0|3307|0
+Temirtav|KZ|14236|0|6841|1
+Springfield|US|2040|3|728|1
+Sunderland|GB|3251|7|1074|1
+Takaoka|JP|14775|0|7143|3
+Baranovichi|BY|13176|2|6177|0
+Guadalupe|MX|1463|0|561|2
+Araçatuba|BR|909|8|385|2
+San Luis|AR|92|0|38|2
+Olsztyn|PL|11854|0|4840|1
+Mufulira|ZM|19700|1|8467|3
+Jaffna|LK|6896|2|2081|2
+Arad|RO|12409|0|5624|2
+Hirosaki|JP|14862|2|7246|1
+Plzeň|CZ|12130|1|5322|2
+Poços de Caldas|BR|885|0|375|1
+Cuauhtémoc|MX|1834|1|683|0
+Araraquara|BR|897|3|379|2
+Moratuwa|LK|6883|3|2075|1
+Angers|FR|3612|2|1316|1
+Jamalpur|BD|7483|1|2391|1
+Kushiro|JP|14847|6|7229|2
+Berezniki|RU|13992|2|6709|2
+Volgodonsk|RU|12758|2|5885|1
+Oyama|JP|14732|2|7111|1
+Miass|RU|14050|1|6748|1
+Darmstadt|DE|10793|1|3784|2
+Mary|TM|8028|0|2686|1
+Novoçerkassk|RU|12773|0|5896|1
+Linköping|SE|13706|1|6535|1
+Obihiro|JP|14832|0|7213|0
+Osnabrück|DE|11434|0|4207|1
+Calama|CL|1043|0|418|1
+Nepalgunj|NP|7516|1|2428|5
+Greater Sudbury|CA|2893|0|938|1
+Tam Ky|VN|18660|1|8150|1
+Şahrud|IR|8041|1|2689|3
+Mthatha|ZA|19786|1|8498|0
+Slough|GB|3514|2|1253|1
+Lages|BR|355|3|179|3
+Zenica|BA|10138|1|3326|0
+Dong Ha|VN|18656|1|8147|0
+Corona|US|2414|0|806|1
+Nazran|RU|8258|3|2763|1
+Bournemouth|GB|3461|4|1217|1
+Sayda|LB|9284|0|3074|1
+Peterborough|GB|3332|1|1146|0
+Aydın|TR|8870|1|2991|0
+Mosteganim|DZ|9713|2|3172|2
+Bandar-e Mahshahr|IR|7191|2|2235|3
+Pandi|PH|18032|6|8042|8
+Capas|PH|18015|0|8040|1
+Haarlem|NL|11189|3|4029|1
+Arnhem|NL|11473|0|4245|1
+Nkongsamba|CM|6136|2|1998|2
+Kitale|KE|6819|0|2069|0
+Taza|MA|4046|1|1547|1
+Oxford|GB|3490|2|1243|1
+N'dalatando|AO|19589|1|8419|1
+Coquimbo|CL|72|7|24|3
+KwaDukuza|ZA|19768|0|8485|0
+Miyakonojo|JP|17936|2|7996|1
+Lancaster|US|2470|3|816|0
+Rubtsovsk|RU|14286|0|6866|1
+Kindia|GN|6078|1|1982|1
+Tauranga|NZ|19026|2|8226|2
+Kalemie|CD|19451|1|8386|4
+Sayama|JP|14722|8|7091|8
+'s-Hertogenbosch|NL|11149|0|4018|0
+Szeged|HU|12417|2|5632|2
+Salamanca|MX|1282|0|494|0
+Mytishchi|RU|13018|3|6077|2
+Delegación Cuajimalpa de Morelos|MX|1155|1|442|5
+Koudougou|BF|5975|1|1974|2
+Dijon|FR|10488|1|3512|2
+Salavat|RU|14171|1|6808|1
+Paech'on-up|KP|15253|1|7491|1
+Limuru|KE|19330|0|8364|0
+Oldenburg|DE|11370|0|4179|1
+Matsusaka|JP|14657|0|7028|1
+Catamarca|AR|151|2|84|3
+Bordj Bou Arreridj|DZ|9690|1|3163|2
+Grenoble|FR|10531|0|3549|1
+Samarra|IQ|9216|4|3058|4
+George Town|MY|18783|2|8175|7
+Gweru|ZW|19664|0|8447|0
+Panguíla|AO|19593|2|8421|1
+Itapetininga|BR|277|3|128|1
+Diourbel|SN|5879|0|1954|1
+Ueda|JP|14743|1|7121|2
+Salinas|US|2563|0|834|1
+Cuautla|MX|1169|0|449|0
+Salzburg|AT|12230|1|5432|2
+Ussuriysk|RU|14892|1|7271|2
+Livorno|IT|10320|2|3415|0
+Río Cuarto|AR|107|2|45|0
+Caxias|BR|680|0|332|5
+Enfield Town|GB|3504|4|1247|5
+Westonaria|ZA|19860|4|8531|1
+Escuintla|GT|1108|1|432|0
+Ereğli|TR|9013|1|3026|1
+Lampang|TH|18439|1|8120|5
+York|GB|3300|4|1125|0
+Örebro|SE|13758|3|6591|1
+Al Miqdadiyah|IQ|9220|0|3059|2
+Tuy Hoa|VN|18673|4|8152|3
+Duc Pho|VN|18647|0|8143|2
+Itajaí|BR|345|5|177|1
+Telford|GB|3381|1|1164|1
+Villa Canales|GT|1109|3|433|2
+Settat|MA|4067|2|1553|0
+Brăila|RO|12455|1|5674|1
+Lyubertsy|RU|13024|2|6079|1
+Miskolc|HU|12020|1|5055|1
+Abu Kabir|EG|9509|0|3122|1
+Kitengela|KE|19368|1|8370|2
+Springfield|US|4251|1|1588|1
+Gwangyang|KR|15172|6|7440|5
+Kovrov|RU|13505|1|6401|2
+Pasadena|US|1619|3|624|3
+Mit Ghamr|EG|9526|0|3132|0
+Jackson|US|1653|1|633|1
+Mogi Guaçu|BR|877|2|370|1
+Enschede|NL|11417|1|4198|0
+Souk Ahras|DZ|9779|1|3201|0
+Andong|KR|15104|1|7405|2
+Pomona|US|2412|2|805|0
+Cairns|AU|18985|8|8215|5
+Samava|IQ|7207|1|2240|3
+Sinp'o|KP|15017|0|7322|0
+Wazirabad|PK|7566|1|2464|0
+Bakuba|IQ|9223|0|3060|1
+Pouso Alegre|BR|873|4|366|1
+Stavanger|NO|13859|2|6643|2
+Araucária|BR|331|1|169|2
+Regensburg|DE|12141|0|5338|1
+Layyah|PK|7659|3|2577|0
+Circa|EG|9446|3|3098|1
+Logroño|ES|3669|0|1357|2
+Erzincan|TR|8307|0|2777|2
+Kökşetav|KZ|14248|0|6848|4
+Kukichuo|JP|14724|3|7096|0
+Badajoz|ES|3914|2|1493|2
+Chillán|CL|39|1|8|3
+Piedras Negras|MX|1525|2|581|4
+Vryheid|ZA|19890|1|8556|1
+Gimcheon|KR|15114|1|7413|1
+Split|HR|10175|2|3335|1
+Shunan|JP|15089|0|7391|5
+Burnley|GB|3267|2|1088|3
+Rehovot|IL|9343|0|3084|2
+Disuq|EG|9544|1|3149|0
+Cagliari|IT|9732|2|3184|2
+Berrechid|MA|4069|1|1555|0
+Tambacounda|SN|5865|3|1951|1
+Huddersfield|GB|3287|9|1104|1
+Kerç|UA|12695|1|5859|1
+Saguenay|CA|2916|2|950|2
+Jyväskylä|FI|13557|4|6448|1
+Yonago|JP|15025|2|7332|2
+Rimini|IT|10223|1|3359|0
+Coquitlam|CA|2746|9|885|3
+Nimes|FR|10429|3|3458|0
+Dundee|GB|3067|1|1001|2
+Botucatu|BR|273|5|125|1
+Ciudad Delicias|MX|1832|0|679|1
+Clermont-Ferrand|FR|10514|1|3535|1
+Joliet|US|4704|0|1686|1
+Savannah|US|5288|1|1779|2
+Paterson|US|4291|3|1595|2
+Kolomna|RU|13054|1|6096|1
+Mestre|IT|12273|2|5456|1
+Bridgeport|US|4309|0|1596|1
+Kragujevac|RS|10099|0|3314|2
+Aktav|KZ|8194|0|2743|4
+Kramatorsk|UA|12833|0|5940|1
+Colima|MX|1351|1|523|1
+Larissa|GR|9981|1|3284|1
+Nahodka|RU|14870|1|7252|0
+Aix-en-Provence|FR|10417|2|3445|1
+Cam Ranh|VN|18689|0|8160|2
+Matanzas|CU|5541|3|1834|2
+Saint-Quentin-en-Yvelines|FR|10954|2|3917|1
+Blackburn|GB|3269|3|1089|1
+Nouadhibou|MR|5917|2|1967|1
+Marabá|BR|751|2|344|8
+Cambridge|GB|11211|3|4054|2
+Médéa|DZ|9700|0|3168|1
+El Eulma|DZ|9787|1|3206|1
+Concordia|AR|122|1|63|0
+Spanish Town|JM|5578|3|1859|0
+Blackpool|GB|3171|1|1033|1
+Urgenç|UZ|7955|0|2658|1
+Brest|FR|3582|1|1300|1
+Basildon|GB|11059|0|3957|6
+Franco da Rocha|BR|283|13|137|0
+Salamanca|ES|3798|0|1419|1
+Mesquite|US|1741|2|656|2
+Ashikaga|JP|14734|0|7112|0
+León|NI|5648|2|1901|1
+Le Mans|FR|10996|2|3924|2
+Lodhran|PK|7673|0|2571|1
+Elektrostal|RU|12980|2|6048|0
+Huelva|ES|3929|4|1499|1
+Navoiy|UZ|7972|8|2667|1
+Syracuse|US|4449|1|1621|0
+Kusatsu|JP|14648|6|7019|0
+Guelph|CA|4534|1|1644|0
+Ladysmith|ZA|19773|1|8491|1
+Heidelberg|DE|10789|4|3774|2
+Touggourt|DZ|9667|1|3161|0
+Norwich|GB|11203|2|4049|5
+Amiens|FR|11033|0|3938|1
+Macaé|BR|546|0|292|1
+Aalborg|DK|13837|1|6631|1
+Pyatigorsk|RU|8228|0|2754|0
+Mbanza-Ngungu|CD|19572|0|8410|2
+Middlesbrough|GB|3247|0|1076|1
+Şehr-i-Sebz|UZ|7980|1|2670|3
+Ch'ongdan-up|KP|15179|0|7446|1
+Rybnik|PL|12066|1|5147|2
+Tuzla|BA|10124|1|3323|0
+Columbia|US|5144|1|1761|2
+Toowoomba|AU|19133|2|8277|2
+Paderborn|DE|11544|0|4338|1
+Kimberley|ZA|19835|1|8520|2
+Ciego de Ávila|CU|5598|3|1881|0
+Samalut|EG|9471|0|3108|1
+Maykop|RU|8247|1|2759|1
+Attock City|PK|7732|14|2598|1
+Kisaran|ID|18799|1|8183|1
+Mojokerto|ID|19276|1|8345|1
+Facatativá|CO|5797|1|1943|0
+Myingyan|MM|18415|0|8110|1
+Tours|FR|10464|1|3500|2
+Tarragona|ES|10359|6|3423|0
+Abbotsford|CA|2745|3|877|4
+Piteşti|RO|8441|0|2836|2
+Potosí|BO|972|1|396|2
+Limoges|FR|10457|1|3494|2
+Killeen|US|1754|3|663|1
+Lleida|ES|10385|0|3434|1
+Coimbra|PT|3823|2|1429|1
+Manjhand|PK|7363|0|2271|2
+Nigel|ZA|19918|2|8573|5
+Elmet|RU|14090|1|6764|2
+Ishinomaki|JP|14822|1|7198|2
+Mian Channun|PK|7657|2|2549|1
+Kabin Buri|TH|18569|0|8138|5
+Amersfoort|NL|11175|3|4038|0
+Jeongeup|KR|15141|4|7422|6
+Shinyanga|TZ|19493|0|8406|2
+Payakumbuh|ID|19298|3|8354|2
+Purwodadi|ID|19267|1|8336|1
+Sidoarjo|ID|19185|5|8296|1
+Lozan|CH|10688|5|3662|1
+Kolpino|RU|13400|0|6328|0
+San Juan del Río|MX|1270|2|492|0
+Bizerte|TN|9759|0|3186|3
+Ksar ek-Kebit|MA|3882|3|1476|0
+Parnaíba|BR|696|2|335|4
+Candelaria|PH|18102|0|8056|0
+Itu|BR|295|0|138|0
+Bhisho|ZA|19796|1|8502|2
+Odintsovo|RU|13006|0|6061|1
+Foggia|IT|9935|5|3264|1
+Funtua|NG|6441|0|2032|2
+St. Catharines|CA|4510|0|1637|4
+Apeldoorn|NL|11408|3|4195|1
+Phu Ly|VN|18293|1|8080|3
+Varginha|BR|872|2|363|1
+Kisarazu|JP|14699|3|7072|0
+Bacău|RO|12467|1|5688|2
+Sasolburg|ZA|19868|6|8543|7
+Osorno|CL|24|2|3|3
+Isahaya|JP|17948|1|8008|0
+Dayton|US|4792|0|1707|0
+Araras|BR|878|2|371|1
+Pyay|MM|18424|1|8114|1
+Kutaisi|GE|8251|1|2760|3
+Andimeshk|IR|7228|1|2242|0
+Cartago|CO|5784|0|1936|1
+Hinthada|MM|18427|0|8115|1
+Baturaja|ID|19218|0|8300|0
+Nevinnomıssk|RU|8239|2|2756|1
+Tahta|EG|9433|1|3091|0
+Sibiu|RO|12440|1|5661|0
+Olathe|US|2073|3|735|1
+Ikirun|NG|6321|1|2018|2
+San Nicolás de los Arroyos|AR|114|3|60|3
+Léogâne|HT|5565|12|1853|0
+Vitória de Santo Antão|BR|623|2|309|0
+Warren|US|4545|1|1649|2
+Ebetsu|JP|14840|0|7220|2
+Anyama|CI|6106|1|1987|1
+Würzburg|DE|10810|5|3800|0
+Borisov|BY|13125|2|6144|2
+Dong Hoi|VN|18235|1|8075|2
+Pervouralsk|RU|13984|1|6688|3
+Milagro|EC|1074|10|425|2
+Jaú|BR|901|1|382|0
+Valdivia|CL|23|2|2|2
+Carrollton|US|1732|1|652|1
+Narita|JP|14705|0|7076|1
+Franceville|GA|19585|1|8418|1
+Sandacho|JP|14644|2|7011|1
+Dunedin|NZ|20021|0|8624|0
+Kislovodsk|RU|8233|4|2755|1
+Midland|US|1819|4|676|2
+İnnsbruck|AT|12238|3|5434|0
+Kingston|CA|4475|9|1625|4
+Gloucester|GB|3480|0|1233|1
+Waco|US|1751|0|659|1
+Dimitrovgrad|RU|14122|3|6783|3
+Maijdi|BD|16602|2|7807|1
+Ferrara|IT|10249|7|3373|1
+Bhakkar|PK|7679|0|2578|2
+Onomichi|JP|15058|0|7359|1
+Itapipoca|BR|697|3|336|1
+Lashio|MM|16612|0|7809|0
+Novomoskovsk|RU|13064|5|6103|3
+Exeter|GB|3452|1|1209|1
+Lao Cai|VN|18353|1|8102|2
+Udon Thani|TH|18249|0|8078|2
+Cedar Rapids|US|2167|0|763|5
+New Haven|US|4202|0|1581|1
+Roseville|US|2584|2|837|0
+Kati|ML|5943|1|1969|0
+Colchester|GB|11072|4|3962|1
+Umeå|SE|13627|3|6490|1
+Chaman|PK|7304|2|2248|1
+Apucarana|BR|249|2|117|1
+Sennar|SD|6531|1|2041|0
+Caála|AO|19620|2|8432|1
+Zwolle|NL|11403|1|4191|1
+Mandi Bahauddin|PK|7565|12|2463|1
+Mianwali|PK|7698|1|2591|0
+Sherbrooke|CA|2960|1|964|2
+Győr|HU|12362|3|5539|0
+Copiapó|CL|63|0|23|1
+Tatuí|BR|274|11|127|0
+Iwakuni|JP|15070|0|7371|0
+Cadiz|PH|18906|1|8210|1
+Elizabeth|US|4336|0|1603|1
+Stamford|US|4313|0|1598|1
+Osaki|JP|14823|3|7200|3
+Magelang|ID|19263|1|8332|2
+Leiria|PT|3827|0|1431|2
+Puno|PE|1011|2|403|0
+Kamışin|RU|14188|2|6816|1
+Kafr ad Dawwar|EG|9536|1|3142|0
+Besançon|FR|10699|0|3669|0
+Lugazi|UG|6800|0|2063|2
+Serpuhov|RU|13042|1|6089|1
+Norman|US|1959|4|709|1
+Västerås|SE|13764|2|6596|2
+Seto|JP|14753|8|7126|6
+Opole|PL|11940|0|4948|1
+Worcester|ZA|20004|0|8612|0
+Elbląg|PL|11795|1|4803|1
+Płock|PL|11883|0|4861|0
+Wałbrzych|PL|11606|13|4522|1
+Yevlah|AZ|8157|1|2714|1
+Wau|SS|6734|1|2060|2
+Chiang Mai|TH|18441|1|8119|6
+Lafia|NG|6271|1|2014|2
+Cikampek|ID|19236|3|8312|0
+Kent|US|2720|1|869|2
+Murom|RU|12961|0|6033|0
+Sertãozinho|BR|891|3|377|1
+Klaten|ID|19270|2|8338|0
+Khasavyurt|RU|8198|0|2744|1
+Neftekamsk|RU|14065|1|6753|2
+Jombang|ID|19278|2|8346|2
+Nakhon Ratchasima|TH|18578|0|8139|0
+Chinandega|NI|5650|0|1902|1
+Iizuka|JP|17960|1|8022|0
+Hua Hin|TH|18521|0|8133|2
+Topeka|US|2086|0|742|3
+Paek'ak|KP|15000|1|7308|2
+Salerno|IT|9949|3|3272|1
+Watford|GB|3509|3|1252|0
+Kuopio|FI|13553|1|6444|0
+Mailsi|PK|7665|1|2561|0
+Karabük|TR|8687|0|2945|0
+Tsuruoka|JP|14781|1|7148|2
+Saint Peters|GB|11082|2|3966|1
+Barbacena|BR|508|2|271|0
+Abilene|US|1777|5|666|2
+Bălţi|MD|12483|1|5694|2
+Dokri|PK|7372|6|2280|5
+Bet Shemesh|IL|9347|3|3087|4
+Simnan|IR|8063|0|2699|2
+León|ES|3652|1|1350|1
+San Francisco de Macorís|DO|5558|1|1852|2
+Yuanlin|TW|17134|9|7878|4
+Ciudad Valles|MX|1298|0|505|1
+Kashihara|JP|14655|2|7027|0
+Leeuwarden|NL|11392|1|4189|0
+Chía|CO|5796|8|1941|4
+Marand|IR|8139|0|2710|1
+As Sinbillawayn|EG|9528|0|3135|0
+Crawley|GB|3526|4|1266|1
+Rudni|KZ|14017|2|6725|2
+Metz|FR|10716|1|3684|1
+Ise|JP|14659|2|7029|1
+Uruguaiana|BR|137|1|77|3
+Pinsk|BY|13182|2|6180|0
+Relizane|DZ|9711|1|3171|1
+Orizaba|MX|1183|0|452|2
+Toba Tek Singh|PK|7684|0|2580|0
+Honmachi|JP|17942|5|7999|3
+Wolfsburg|DE|11324|4|4131|1
+Niihama|JP|15062|4|7364|1
+Alagoinhas|BR|594|3|303|0
+Ubon Ratchathani|TH|18623|0|8141|5
+Brits|ZA|19847|1|8523|1
+Maastricht|NL|11512|2|4295|2
+Tekirdağ|TR|8531|1|2895|2
+Victorville|US|2437|1|810|1
+Göttingen|DE|11549|5|4352|1
+Kaya|BF|5968|1|1972|2
+Vallejo|US|2596|1|843|8
+Dorud|IR|7231|2|2243|0
+Bern|CH|10684|2|3652|1
+Lahti|FI|13387|1|6312|1
+Siraküza|IT|9841|2|3229|1
+Eski Zağra|BG|8490|1|2868|0
+Ekibastuz|KZ|14283|11|6865|3
+Algeciras|ES|4020|4|1542|1
+Lafayette|US|1580|0|608|2
+Bergamo|IT|10584|4|3580|2
+Rusçuk|BG|8420|0|2809|1
+Hartford|US|4243|0|1587|1
+Bukittinggi|ID|19299|3|8355|1
+Dolisie|CG|19579|1|8416|1
+West Palm Beach|US|5478|0|1823|1
+Heilbronn|DE|10770|4|3754|1
+Tuz Khurmatu|IQ|9214|1|3057|1
+Trento|IT|10602|0|3598|1
+Catchiungo|AO|19622|2|8435|0
+Ingolstadt|DE|12142|1|5341|2
+Ulm|DE|10762|1|3743|0
+Włocławek|PL|11913|1|4913|0
+Allentown|US|4388|2|1612|1
+Perugia|IT|10206|3|3349|2
+Guelma|DZ|9781|2|3202|0
+Orehovo-Zuyevo|RU|12975|2|6046|3
+Ghotki|PK|7378|2|2288|1
+Kwekwe|ZW|19659|0|8444|2
+Ban I Chang|TH|18490|1|8125|4
+Palm Bay|US|5464|1|1821|0
+Ajax|CA|4494|2|1628|1
+Bergedorf|DE|11304|2|4111|2
+Pescara|IT|10182|6|3339|0
+Nobeoka|JP|17978|3|8036|1
+Nazilli|TR|8793|1|2959|1
+Pforzheim|DE|10784|7|3768|2
+Salihli|TR|8795|1|2960|0
+Port Dickson|MY|18852|0|8199|0
+Battambang|KH|18564|1|8136|0
+Arapongas|BR|248|4|115|0
+Kitami|JP|14830|2|7209|0
+Piraquara|BR|327|8|165|2
+Bremerhaven|DE|11286|0|4100|2
+Queenstown|ZA|19791|1|8500|1
+Khlong Luang|TH|18506|5|8132|7
+Fargo|US|2865|2|928|1
+Brugge|BE|11097|1|3979|1
+Senador Canedo|BR|814|13|346|0
+Zielona Góra|PL|11615|3|4559|1
+Maghaghah|EG|9469|1|3106|0
+Setúbal|PT|3903|7|1486|1
+Aizu-Wakamatsu|JP|14795|4|7169|4
+Guaratinguetá|BR|309|3|153|1
+Nakhon Pathom|TH|18492|0|8126|1
+Manfalut|EG|9440|2|3093|0
+Kakegawa|JP|14681|1|7058|0
+Araguari|BR|849|2|354|1
+Tarnów|PL|11989|1|5013|1
+Nyíregyháza|HU|12012|1|5045|1
+Açinsk|RU|14613|1|6985|2
+Rouiba|DZ|9720|0|3176|2
+Banyuwangi|ID|19180|1|8292|1
+Tebingtinggi|ID|18803|0|8180|2
+Badin|PK|7358|1|2268|2
+Banfora|BF|5996|1|1976|1
+Kadoma|ZW|19662|1|8445|0
+Pyin Oo Lwin|MM|18408|2|8107|1
+Clearwater|US|5536|1|1832|2
+Heroica Guaymas|MX|1433|1|538|1
+Ilebo|CD|19564|1|8408|0
+Kristiansand|NO|13853|2|6640|1
+Kroonstad|ZA|19877|1|8549|0
+Billings|US|2810|0|902|1
+Cacak|RS|10091|2|3312|1
+Ann Arbor|US|4575|3|1655|2
+Cádiz|ES|3886|10|1479|1
+Hofu|JP|15091|3|7393|0
+Manp'o|KP|14982|1|7303|0
+El Monte|US|2433|3|809|0
+Forlì|IT|10219|0|3355|2
+Taldıkorgan|KZ|7831|3|6837|1
+Orléans|FR|10989|2|3922|2
+Rouen|FR|11021|2|3934|1
+Makumbako|TZ|19421|1|8378|4
+Ain Beida|DZ|9792|1|3211|3
+Alcobendas|ES|3736|2|1395|7
+Round Rock|US|1555|0|591|0
+Tandil|AR|475|1|237|2
+Nasushiobara|JP|14810|7|7187|0
+Beni Mazar|EG|9470|1|3107|0
+Yelets|RU|12880|1|5993|2
+My Hao|VN|18307|1|8090|6
+Ujgorod|UA|12006|3|5034|1
+Kasese|UG|6775|1|2061|0
+Otaru|JP|14837|1|7217|1
+Inkisi|CD|19571|1|8409|2
+Iriga|PH|18090|2|8053|0
+Beaumont|US|1608|1|622|0
+Avlonya|AL|9971|2|3282|1
+Provo|US|2293|0|784|1
+Ezeiza|AR|433|12|212|1
+Amasya|TR|8348|0|2784|2
+Mendoza|AR|88|4|36|2
+Phong Dien|VN|18657|2|8148|1
+Gorzów Wielkopolski|PL|11635|1|4598|0
+Ichinoseki|JP|14825|5|7202|0
+Khenchela|DZ|9791|1|3210|2
+Khon Kaen|TH|18590|1|8140|1
+Odessa|US|1821|0|677|3
+Tando Muhammad Khan|PK|7360|1|2270|0
+Springfield|US|4752|0|1699|0
+Guadalajara de Buga|CO|5775|3|1926|2
+Codó|BR|683|1|333|1
+Chililabombwe|ZM|19691|1|8457|1
+Worthing|GB|3543|2|1279|1
+Navojoa|MX|1437|1|541|1
+Tobolsk|RU|13928|4|6656|3
+Tokai|JP|14668|2|7035|4
+Pattoki|PK|7583|3|2485|0
+Hikone|JP|14763|9|7135|0
+Nagahama|JP|14761|6|7132|0
+Doncaster|GB|3293|2|1115|1
+Jaén|ES|3958|2|1512|1
+Louga|SN|5905|0|1959|1
+Hoang Mai|VN|18222|1|8073|0
+Yaritagua|VE|5673|1|1908|1
+Shahdadpur|PK|7364|2|2272|2
+Khwisero|KE|6804|13|2067|8
+Jauharabad|PK|7691|1|2587|3
+Chesterfield|GB|3313|9|1175|0
+Shchyolkovo|RU|12983|2|6052|1
+Al Fashn|EG|9468|1|3105|0
+Fairfield|US|2603|2|844|1
+Hammanskraal|ZA|19933|1|8591|3
+Oshu|JP|14826|6|7205|3
+Taourirt|MA|4048|0|1548|2
+Vihari|PK|7667|3|2562|1
+Youkaichi|JP|14652|6|7021|3
+Santa Lucía Cotzumalguapa|GT|1105|3|431|2
+Jönköping|SE|13710|3|6541|0
+Lansing|US|4631|0|1664|1
+Reutlingen|DE|10783|8|3725|1
+Bouskoura|MA|4071|11|1557|0
+Satu Mare|RO|12504|1|5714|3
+Chichawatni|PK|7656|1|2548|2
+Faridpur|BD|7479|2|2377|2
+Elgin|US|4715|3|1692|6
+Atbarah|SD|6557|2|2048|2
+Vicenza|IT|12277|1|5458|1
+Ciudad Guzmán|MX|1350|4|522|4
+Ballarat|AU|19082|1|8253|1
+West Jordan|US|2302|4|787|4
+Passos|BR|860|2|358|0
+Winterthur|CH|10659|3|3623|2
+Kandy|LK|6889|1|2077|1
+Araxá|BR|855|3|355|2
+Conselheiro Lafaiete|BR|509|3|276|2
+Resende|BR|496|4|262|1
+Chelmsford|GB|11070|4|3960|2
+Cileunyi|ID|19243|2|8315|4
+Mulhouse|FR|10668|2|3634|2
+Tuscaloosa|US|5358|4|1797|1
+Terni|IT|10199|3|3345|1
+Nguru|NG|6452|0|2034|1
+Namur|BE|10882|3|3878|0
+Turhal|TR|8351|1|2786|1
+Kurgantepe|TJ|7747|1|2605|1
+Perpignan|FR|10407|1|3441|2
+East Independence|US|2079|2|741|7
+Caen|FR|3559|2|1287|2
+Antioch|US|2591|0|840|2
+St. John's|CA|3045|2|993|2
+High Point|US|5091|4|1758|1
+Bender|MD|12669|0|5843|0
+Mbombela|ZA|19909|0|8566|1
+Gabes|TN|9811|0|3217|2
+Ressano Garcia|MZ|19903|3|8563|1
+Noyabrsk|RU|13932|6|6657|0
+Pisa|IT|10270|1|3389|1
+Kecskemét|HU|12385|1|5575|1
+Ciamis|ID|19258|1|8329|2
+Brovary|UA|12604|0|5794|1
+Richmond|US|2513|0|821|0
+Marugame|JP|15055|4|7356|1
+Habikino|JP|14634|1|7000|2
+Arzamas|RU|12956|3|6029|0
+Phalaborwa|ZA|19946|0|8595|1
+Pueblo|US|1906|0|695|1
+Sergiyev Posad|RU|13488|1|6387|2
+Leninsk-Kuznetski|RU|14315|3|6895|2
+Thunder Bay|CA|2899|4|945|1
+Greeley|US|2261|1|777|4
+Kalisz|PL|11925|0|4925|0
+Baia Mare|RO|12503|2|5713|1
+Mascara|DZ|9707|1|3169|2
+Komatsu|JP|14746|2|7123|0
+Enterprise|US|2394|1|800|2
+Trincomalee|LK|6894|1|2079|0
+North Charleston|US|5282|1|1777|6
+Oktyabrski|RU|14079|2|6760|2
+Santa Cruz|PH|18060|0|8048|0
+Everett|US|2742|1|874|0
+Rijeka|HR|12308|1|5472|0
+College Station|US|1562|3|596|1
+Basingstoke|GB|3530|2|1272|0
+Bandırma|TR|8593|1|2918|1
+Umm Qasr|IQ|7181|1|2233|2
+Koszalin|PL|11778|0|4754|0
+Bolzano|IT|12241|0|5437|2
+South Fulton|US|5327|10|1785|7
+Obninsk|RU|13038|2|6087|1
+Girardot City|CO|5782|2|1933|0
+Koblenz|DE|10834|6|3823|1
+Siegen|DE|11533|1|4319|1
+Norwalk|US|2426|2|808|4
+Mitrovicë|XK|10068|1|3303|1
+Evpatorya|UA|12693|0|5854|0
+Elista|RU|12746|0|5883|3
+Dera Murad Jamali|PK|7677|3|2574|1
+Taungoo|MM|18435|2|8118|2
+Bedford|GB|3336|1|1150|1
+Kangnyong|KP|15178|6|7445|8
+Daly City|US|2517|0|822|2
+Açailândia|BR|747|1|343|6
+Cikarang|ID|19234|6|8309|0
+Berdiansk|UA|12701|0|5864|1
+Mianeh|IR|8127|1|2708|4
+Paniqui|PH|18007|1|8038|1
+Alchevsk|UA|12816|3|5919|1
+Mingachevir|AZ|8159|1|2715|3
+Legnica|PL|11607|1|4534|1
+Drammen|NO|13814|1|6617|1
+Tokoza|ZA|19857|5|8528|2
+Derbent|RU|8167|2|2721|1
+Arjawinangun|ID|19247|6|8319|0
+Abu Tij|EG|9431|0|3089|1
+Coatepeque|GT|1104|5|430|1
+San Justo|AR|430|2|209|2
+Ourense|ES|3846|0|1451|0
+Mityana|UG|6790|1|2062|2
+Nikopol|UA|12696|1|5860|2
+Assis|BR|267|3|121|1
+Nancy|FR|10709|1|3678|0
+Kuala Krai|MY|18871|2|8207|1
+Hidalgo del Parral|MX|1441|0|546|3
+Lavras|BR|869|0|362|1
+Jena|DE|11562|9|4368|1
+Wichita Falls|US|1952|1|707|1
+Brantford|CA|4529|6|1643|4
+Gera|DE|11564|5|4379|0
+Kamloops|CA|2652|1|854|2
+Mazabuka|ZM|19685|0|8454|0
+Lakeland|US|5519|0|1828|1
+Jezkazgan|KZ|14225|2|6836|2
+Helsingborg|SE|11755|3|4733|2
+Kafue|ZM|19712|1|8471|1
+Oued Zem|MA|4064|0|1551|1
+Ourinhos|BR|270|2|122|1
+Woking|GB|3527|6|1269|2
+Edéa|CM|6143|0|1999|1
+Lincoln|GB|3310|1|1131|2
+Sangla Hill|PK|7575|13|2476|2
+Piacenza|IT|10587|1|3583|1
+Teziutlan|MX|1251|2|479|1
+San Mateo|US|2530|5|827|0
+Brandon|US|5527|0|1830|1
+Buzău|RO|12450|1|5670|1
+Prabumulih|ID|19219|0|8302|1
+Francistown|BW|19638|1|8438|1
+Isehara|JP|14692|4|7068|6
+Ubá|BR|504|4|270|1
+Turgutlu|TR|8829|0|2973|1
+Lida|BY|13252|1|6232|0
+Lethbridge|CA|2781|1|892|1
+Velikiye Luki|RU|13456|1|6371|1
+Hildesheim|DE|11334|0|4142|1
+Kharian|PK|7563|2|2460|3
+Rantauprapat|ID|18817|0|8191|3
+Nkayi|CG|19581|2|8417|1
+Liberec|CZ|11600|1|4511|2
+Santa Rosa|AR|465|2|228|3
+Palma Soriano|CU|5589|6|1865|2
+Pano Aqil|PK|7377|2|2287|1
+Erlangen|DE|10808|0|3798|1
+Tivaouane|SN|5882|0|1956|0
+Davenport|US|2159|1|759|2
+Dayrut|EG|9443|0|3096|1
+Edison|US|4345|3|1604|1
+Curicó|CL|52|0|15|0
+Kangson|KP|15249|4|7486|1
+La Vega|DO|5571|0|1856|1
+Tulancingo|MX|1252|1|480|0
+Apatzingán|MX|1347|0|519|3
+Artem|RU|14876|2|7255|0
+Tsuyama|JP|15034|1|7341|0
+Limerick|IE|3136|0|1021|2
+Uhta|RU|13936|3|6659|2
+Nakhon Si Thammarat|TH|18762|0|8171|1
+Japeri|BR|494|12|256|1
+Kani|JP|14751|4|7125|7
+Maldonado|UY|418|1|196|1
+Venlo|NL|11480|1|4253|1
+Novara|IT|10570|0|3572|0
+Musayyib|IQ|9246|1|3069|0
+Zonguldak|TR|8678|0|2940|2
+Eastbourne|GB|11042|5|3943|1
+Orsha|BY|13121|0|6141|1
+Worcester|GB|3377|1|1159|1
+Las Cruces|US|1806|4|669|1
+Székesfehérvár|HU|12365|4|5553|1
+Bath|GB|3473|0|1227|0
+Iida|JP|14748|3|7124|2
+South Bend|US|4666|6|1671|1
+Kansk|RU|14413|1|6922|1
+Pavlohrad|UA|12836|0|5950|3
+Orihuela|ES|3994|5|1530|1
+Sangju|KR|15115|0|7414|0
+Chakwal|PK|7701|2|2593|2
+Colatina|BR|550|1|293|0
+Gillingham|GB|11057|5|3955|3
+Tima|EG|9432|0|3090|1
+Donghae|KR|15210|2|7462|0
+Standerton|ZA|19881|0|8553|2
+Mokopane|ZA|19936|1|8592|0
+Dikirnis|EG|9551|0|3152|0
+Leuven|BE|11120|3|4002|2
+Mezhdurechensk|RU|14327|1|6905|1
+Elbasan|AL|9988|1|3285|1
+Red Deer|CA|2637|4|848|1
+Solikamsk|RU|13991|0|6708|1
+Chikusei|JP|14728|1|7102|2
+Arezzo|IT|10212|1|3351|1
+Glazov|RU|13967|0|6679|2
+Yen Bai|VN|18323|0|8091|2
+Puerto Barrios|GT|5626|3|1893|2
+Ermelo|ZA|19915|2|8568|2
+Klagenfurt|AT|12221|1|5424|0
+Sakata|JP|14783|1|7150|1
+Ust-İlimsk|RU|14610|2|6983|1
+Girona|ES|10380|4|3433|0
+Udine|IT|12258|1|5450|1
+Trier|DE|10855|1|3853|1
+Roanoke|US|4902|0|1724|1
+P'yongsong|KP|15244|0|7480|2
+Subotica|RS|12349|0|5517|1
+Soma|TR|8821|2|2969|2
+Ceyhan|TR|9000|1|3022|0
+Burdur|TR|8768|0|2957|2
+Polatlı|TR|8704|1|2947|0
+Kars|TR|8293|0|2773|1
+Niğde|TR|9011|0|3024|1
+Lüleburgaz|TR|8535|0|2896|7
+Çankırı|TR|8691|1|2946|1
+Ereğli|TR|8680|3|2942|1
+Akhisar|TR|8827|1|2971|1
+Çerkezköy|TR|8525|10|2893|2
+Muş|TR|9133|3|3048|4
+Nizip|TR|9078|4|3038|1
+Bilecik|TR|8617|0|2927|2
+Tatvan|TR|9147|2|3050|2
+Söke|TR|8868|1|2989|1
+Ödemiş|TR|8831|0|2974|1
+Akşehir|TR|8736|3|2952|2
+Kırklareli|TR|8519|1|2890|2
+Dörtyol|TR|8988|2|3019|4
+Zile|TR|8350|0|2785|5
+Bozüyük|TR|8613|1|2926|1
+Menemen|TR|8847|0|2982|0
+Ergani|TR|9126|2|3047|4
+Tavşanlı|TR|8607|1|2921|1
+Çarşamba|TR|8325|3|2781|1
+Torbalı|TR|8835|4|2977|1
+Alaşehir|TR|8798|2|2961|0
+Suluova|TR|8379|2|2788|1
+Tire|TR|8832|5|2975|2
+Çumra|TR|8754|11|2954|3
+Aliağa|TR|8825|1|2970|2
+Birecik|TR|9091|0|3037|3
+Sandıklı|TR|8810|1|2965|2
+Çatalca|TR|8664|1|2939|3
+Cimin|TR|8306|2|2776|6
+Uzunköprü|TR|8538|1|2900|4
+Dinar|TR|8805|0|2964|0
+Yerköy|TR|8358|0|2787|0
+Çay|TR|8734|1|2951|6
+Kurtalan|TR|9119|0|3043|1
+Akçakale|TR|9096|1|3040|0
+Ceylanpınar|TR|9100|2|3041|0

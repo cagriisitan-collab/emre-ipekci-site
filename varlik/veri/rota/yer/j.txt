@@ -1,0 +1,1464 @@
+sJohannesburg||ZA||-2620|2804|1|
+sCakarta|jakarta|ID||-621|10685|0|
+lCakarta Limanı|jakarta|ID||-610|10688|y|IDJKT
+lKobe Limanı|osaka|JP||3465|13518|y|JPUKB
+lNagoya Limanı||JP||3507|13687|y|JPNGO
+lOsaka Limanı|osaka kobe|JP||3465|13543|y|JPOSA
+lTokyo Limanı||JP||3567|13975|y|JPTYO
+lYokohama Limanı|tokyo|JP||3545|13958|y|JPYOK
+sCidde|jeddah;jiddah|SA||2149|3919|x|
+sJinan|jinan shandong|CN||3667|11700|w|
+lCidde Limanı|jiddah;jeddah|SA||2148|3918|u|SAJED
+lHakata Limanı|fukuoka|JP||3360|13040|u|JPHKT
+lJacksonville Limanı|jacksonville florida|US||3032|-8165|u|USJAX
+sJaipur||IN||2692|7579|u|
+lKingston Limanı||JM||1797|-7678|u|JMKIN
+lMundra Limanı|jamnagar|IN||2273|6971|u|INMUN
+sJiading||CN||3139|12124|r|
+sJiangmen||CN||2258|11308|r|
+sJiangyin||CN||3191|12026|r|
+sJieyang||CN||2354|11637|r|
+sJilin|jilin city|CN||4385|12656|r|
+lJamestown Limanı||SH||-1592|-572|q|SHSHN
+sJinhua||CN|Zhejiang|2911|11964|q|
+sJinjiang||CN|Fujian|2482|11857|q|
+lJohor Limanı|singapur|MY||143|10390|q|MYJHB
+lKawasaki Limanı|kawasaki ko;tokyo|JP||3550|13977|q|JPKWS
+lMikawa Limanı|hamamatsu|JP||3472|13730|q|JPMKW
+lNagazaki Limanı|nagasaki;kumamoto|JP||3272|12985|q|JPNGS
+lOnomichi-Itozaki Limanı|hirosima|JP||3438|13317|q|JPONX
+lWakayama-Shimotsu Limanı|wakayama shimotsu ko;osaka|JP||3420|13513|q|JPWAK
+sJamshedpur||IN||2280|8619|p|
+sJepara||ID||-659|11067|p|
+sJiaxing||CN||3075|12075|p|
+sJining|jining shandong|CN|Şantung|3540|11658|p|
+sJinzhong||CN||3768|11275|p|
+sJiujiang||CN||2970|11600|p|
+sJabalpur||IN||2317|7995|o|
+sJacksonville|jacksonville florida|US|Florida|3033|-8166|o|
+sJingzhou||CN||3035|11219|o|
+sJodhpur||IN|Racasthan|2627|7301|o|
+sJos||NG||993|889|o|
+sKudüs|jerusalem|IL||3177|3522|o|
+sJalandhar||IN||3133|7558|n|
+sJiaozuo||CN||3524|11324|n|
+sJing'an||CN|Şanghay|3122|12142|n|
+sJinshan||CN|Şanghay|3084|12129|n|
+sJohor Bahru|johor baharu johore bharu|MY||147|10376|n|
+sJoão Pessoa||BR||-712|-3486|n|
+lFukui Limanı|fukui ko;kanazawa|JP||3618|13610|m|JPFKJ
+lFukuyama Limanı|okayama|JP||3443|13343|m|JPFYM
+lHakodate Limanı|hakodate ko|JP||4178|14072|m|JPHKD
+lHigashi-Harima Limanı|osaka|JP||3470|13483|m|JPHHR
+lHiroşima Limanı|hiroshima|JP||3435|13247|m|JPHIJ
+lIshikari Limanı|ishikari bay new;ishikari bay new port;sapporo|JP||4322|14128|m|JPISI
+lIwakuni Limanı|iwakuni ko;hirosima|JP||3418|13225|m|JPIWK
+lKagoshima Limanı|kagoshima ko|JP||3158|13057|m|JPKOJ
+lKochi Limanı|kochi ko|JP||3350|13357|m|JPKCZ
+lKure Limanı|hirosima|JP||3423|13255|m|JPKRE
+lKushiro Limanı|kushiro ko|JP||4298|14437|m|JPKUH
+lMazatlán Limanı|juarez|MX||2320|-10642|m|MXMZT
+lMiyazu Limanı||JP||3553|13520|m|JPMIY
+lMizushima Limanı|mizushima ko;okayama|JP||3450|13375|m|JPMIZ
+lMuroran Limanı|muroran ko|JP||4235|14097|m|JPMUR
+lNiigata Limanı|niigata ko|JP||3792|13905|m|JPKIJ
+lOtaru Limanı|otaru ko;sapporo|JP||4320|14102|m|JPOTR
+lRuveys Limanı|jabal az zannah ruways|AE||2420|5270|m|AEJED
+lSasebo Limanı|fukuoka|JP||3317|12972|m|JPSSB
+lTagonoura Limanı|tagonoura ko;tokyo|JP||3513|13870|m|JPTGO
+lUbe Limanı|ube ko;fukuoka|JP||3393|13123|m|JPUBJ
+lYokkaichi Limanı|nagoya|JP||3497|13663|m|JPYKK
+lYokosuka Limanı|yokosuka ko;yokohama|JP||3528|13967|m|JPYOS
+sJaboatão dos Guararapes||BR||-811|-3501|l|
+sJajmau||IN||2643|8041|l|
+sJambi City|jambi|ID||-160|10362|l|
+sJammu||IN||3274|7486|l|
+sJamnagar||IN||2247|7007|l|
+sJeonju|chonju|KR||3582|12715|l|
+sJhang Sadr|jhang|PK||3127|7232|l|
+sJiaozhou||CN||3628|12000|l|
+sJingmen|jingmen city;tianmen|CN||3103|11220|l|
+sJinzhou||CN|Liaoning|4111|12114|l|
+sJalalpur Pirwala||PK||2951|7122|k|
+sJeju|jeju city;cheju|KR||3351|12652|k|
+sJi'an||CN|Jiangxi|2712|11498|k|
+sJiamusi||CN||4680|13031|k|
+sJianshui||CN||2428|10122|k|
+sJijiga||ET||935|4280|k|
+sJuiz de Fora||BR||-2176|-4335|k|
+sCuba|juba|SS||485|3158|j|
+sJalgaon||IN|Maharaştra|2100|7557|j|
+sJayapura||ID||-253|14072|j|
+sJhansi||IN||2546|7858|j|
+sJiaojiang||CN||2870|12147|j|
+sJincheng||CN||3550|11283|j|
+sJingdezhen||CN||2929|11721|j|
+sJiuquan||CN||3974|9852|j|
+sJoinville|norte nordeste catarinense|BR||-2630|-4885|j|
+sJundiaí||BR||-2319|-4688|j|
+sNingde|jiaocheng|CN||2666|11952|j|
+sXalapa de Enríquez|xalapa;xalapa enriquez;jalapa|MX||1953|-9692|j|
+hAbadan Ayatollah Jami Havalimanı|jami;ayatollah|IR||3037|4823|i|ABD
+lAbashiri Limanı|abashiri ko|JP||4402|14428|i|JPABA
+hAeroparque Jorge Newbery Havalimanı|jorge;newbery;buenos aires|AR|Buenos Aires|-3456|-5842|i|AEP
+hAl-Jawf Havalimanı|jawf|SA||2978|4010|i|AJF
+lAomori Limanı|aomori ko|JP||4083|14075|i|JPAOJ
+hCheddi Jagan Havalimanı|georgetown;jagan|GY|Georgetown|650|-5825|i|GEO
+lChiba Limanı|chiba ko|JP||3558|14007|i|JPCHB
+hChongqing Jiangbei Havalimanı|jiangbei|CN||2971|10665|i|CKG
+hCibuti-Ambouli Havalimanı|ambouli;djibouti city|DJ||1155|4316|i|JIB
+lCizan Limanı|jizan|SA||1690|4248|i|SAGIZ
+hCuba Havalimanı|juba|SS||487|3160|i|JUB
+lFushiki-Toyama Limanı||JP||3677|13713|i|JPFTX
+lGamagori Limanı|gamagori ko|JP||3482|13722|i|JPGAM
+hGeneral Heriberto Jara Havalimanı|veracruz;heriberto;jara|MX|Veracruz|1914|-9619|i|VER
+hGerad Wilwal Havalimanı|jijiga;wilwal|ET|Jijiga|933|4291|i|JIJ
+hGobernador Horacio Guzman Havalimanı|guzman;horacio;san salvador de jujuy|AR|San Salvador de Jujuy|-2439|-6510|i|JUJ
+hGovernador Jorge Teixeira de Oliveira Havalimanı|jorge;oliveira;porto velho;teixeira|BR|Porto Velho|-871|-6390|i|PVH
+lHachinohe Limanı|hachinohe ko|JP||4053|14155|i|JPHHE
+hHalim Perdanakusuma Havalimanı|jakarta;perdanakusuma;cakarta|ID|Cakarta|-627|10689|i|HLP
+lHannan Limanı|hannan ko|JP||3447|13535|i|JPHAN
+hHartsfield Jackson Atlanta Havalimanı|jackson;atlanta|US||3364|-8443|i|ATL
+hIlulissat Havalimanı||GL||6925|-5105|i|JAV
+lImabari Limanı|imabari ko|JP||3407|13302|i|JPIMB
+hInca Manco Capac Havalimanı|manco;capac;juliaca|PE|Juliaca|-1547|-7016|i|JUL
+hJacinto Lara Havalimanı|barquisimeto;lara|VE|Barquisimeto|1004|-6936|i|BRM
+hJacksonville Havalimanı||US||3049|-8169|i|JAX
+hJaffna Havalimanı||LK||979|8007|i|JAF
+hJaipur Havalimanı||IN||2682|7581|i|JAI
+lJayapura Limanı||ID||-253|14072|i|
+hJeju Havalimanı|jeju city|KR||3351|12649|i|CJU
+hJenderal Ahmad Yani Havalimanı|ahmad;yani;semarang|ID|Semarang|-697|11037|i|SRG
+hJezkazgan National Havalimanı|zhezkazgan;national|KZ||4771|6774|i|DZN
+lJiangyin Limanı||CN||3192|12023|i|CNJGY
+hJiayuguan Havalimanı||CN||3986|9834|i|JGN
+hJieyang Chaoshan Havalimanı|chaoshan|CN||2355|11650|i|SWA
+hJijel Ferhat Abbas Havalimanı|ferhat;abbas;tahir|DZ|Tahir|3679|587|i|GJL
+hJinan Yaoqiang Havalimanı|yaoqiang|CN||3686|11722|i|TNA
+hJinnah Havalimanı|karachi;karaci|PK|Karaçi|2491|6716|i|KHI
+sJixi|jixi heilongjiang|CN||4529|13096|i|
+sJizhou||CN||3755|11557|i|
+hJohan Adolf Pengel Havalimanı|paramaribo;adolf;pengel|SR|Paramaribo|545|-5519|i|PBM
+hJohn A. Osborne Havalimanı|gerald s park;osborne|MS|Gerald's Park|1679|-6219|i|MNI
+hJohn C. Munro Hamilton Havalimanı|hamilton;munro|CA||4317|-7993|i|YHM
+hJohn F. Kennedy Havalimanı|new york;kennedy|US|New York|4064|-7378|i|JFK
+hJohn Glenn Columbus Havalimanı|columbus;glenn|US||4000|-8289|i|CMH
+hJohn Wayne Orange County Havalimanı|county;santa ana;orange;wayne|US|Santa Ana|3368|-11787|i|SNA
+hJomo Kenyatta Havalimanı|nairobi;kenyatta|KE|Nairobi|-132|3693|i|NBO
+hJorge Chávez Havalimanı|chavez;lima|PE|Lima|-1202|-7711|i|LIM
+hJorge Wilsterman Havalimanı|cochabamba;wilsterman|BO|Cochabamba|-1742|-6618|i|CBB
+hJose Maria Córdova Havalimanı|maria;medellin;cordova|CO|Medellín|616|-7542|i|MDE
+hJosep Tarradellas Barcelona-El Prat Havalimanı|barcelona;tarradellas;barselona;prat|ES|Barselona|4130|208|i|BCN
+hJoshua Mqabuko Nkomo Havalimanı|bulawayo;nkomo;mqabuko|ZW|Bulawayo|-2002|2862|i|BUQ
+hJosé Joaquín de Olmedo Havalimanı|joaquin;guayaquil;olmedo|EC|Guayaquil|-216|-7988|i|GYE
+hJosé Martí Havalimanı|marti;havana|CU|Havana|2299|-8241|i|HAV
+hJoya Andina Havalimanı|quijarro;andina|BO|Quijarro|-2044|-6686|i|UYU
+hJoão Paulo II Havalimanı|paulo;ponta delgada|PT|Ponta Delgada|3774|-2570|i|PDL
+hJuan Gualberto Gomez Havalimanı|gualberto;matanzas;gomez|CU|Matanzas|2303|-8144|i|VRA
+hJuan Manuel Gálvez Havalimanı|manuel;coxen hole;galvez|HN|Coxen Hole|1632|-8652|i|RTB
+hJuan Mendoza Havalimanı|oruro;mendoza|BO|Oruro|-1796|-6708|i|ORU
+hJuan Santamaría Havalimanı|san jose;santamaria|CR|San José|999|-8421|i|SJO
+hJuanda Havalimanı|surabaya|ID|Surabaya|-738|11279|i|SUB
+hJulius Nyerere Havalimanı|dar es salaam;darusselam;nyerere|TZ|Darüsselam|-687|3921|i|DAR
+lJuneau Limanı||US||5830|-13442|i|USJNU
+lKamaishi Limanı|kamaishi ko|JP||3927|14190|i|JPKIS
+lKanazawa Limanı||JP||3662|13660|i|JPKNZ
+lKaratsu Limanı||JP||3348|12997|i|JPKAR
+lKashima Limanı|kashima ko|JP||3593|14070|i|JPKSM
+hKilimanjaro Havalimanı|arusha|TZ|Arusha|-343|3707|i|JRO
+hKing Abdulaziz Havalimanı|abdulaziz;jeddah;cidde|SA|Cidde|2168|3916|i|JED
+lKinuura Limanı|kinuura ko|JP||3485|13695|i|JPKNU
+lKomatsushima Limanı||JP||3402|13460|i|JPKOM
+lKudamatsu Limanı||JP||3400|13187|i|JPKUD
+hLanseria Havalimanı|johannesburg|ZA|Johannesburg|-2594|2793|i|HLA
+hLeoš Janáček Ostrava Havalimanı|ostrava;mosnov;janacek|CZ|Mošnov|4970|1811|i|OSR
+hLjubljana Jože Pučnik Havalimanı|joze;zgornji brnik;pucnik|SI|Zgornji Brnik|4622|1446|i|LJU
+lMaizuru Limanı|maizuru ko|JP||3552|13533|i|JPMAI
+lMatsusaka Limanı||JP||3460|13657|i|JPMSA
+lMatsuyama Limanı||JP||3385|13270|i|JPMYJ
+sMazatlán|juarez|MX|Sinaloa|2322|-10642|i|
+hMeksiko Benito Juárez Havalimanı|mexico city;juarez;benito|MX||1944|-9907|i|MEX
+lMiike Limanı|miike ko|JP||3300|13042|i|JPMII
+lMishima-Kawanoe Limanı|mishima kawanoe ko|JP||3400|13355|i|JPMKX
+lMisumi Limanı|misumi ko|JP||3260|13047|i|JPMIS
+lMiyako Limanı||JP||3963|14198|i|JPMYK
+lMontego Bay Limanı||JM||1847|-7793|i|JMMBJ
+lNaha Limanı|naha ko|JP||2622|12768|i|JPNAH
+lNakagusuku Limanı||JP||2627|12792|i|JPNAK
+lNanao Limanı|nanao ko|JP||3705|13698|i|JPNNO
+lNemuro Limanı|nemuro ko|JP||4333|14558|i|JPNEM
+lNiigata (Doğu) Limanı|eastern part of niigata ko|JP||3802|13923|i|JPNIH
+lNiihama Limanı||JP||3398|13328|i|JPIHA
+hO.R. Tambo Havalimanı|tambo;johannesburg|ZA|Johannesburg|-2614|2825|i|JNB
+lOfunato Limanı||JP||3905|14173|i|JPOFO
+lOmaezaki Limanı|omaezaki ko|JP||3460|13823|i|JPOMZ
+lOnahama Limanı|onahama ko|JP||3693|14090|i|JPONA
+lPort Antonio Limanı||JM||1818|-7645|i|JMPOT
+hPort Moresby Jacksons Havalimanı|jacksons;moresby|PG||-944|14722|i|POM
+hPortland Jetport Havalimanı|jetport|US||4365|-7031|i|PWM
+hPresidente Castro Pinto Havalimanı|joao pessoa;pinto;castro|BR|João Pessoa|-715|-3495|i|JPA
+hPresidente Juscelino Kubitschek Havalimanı|kubitschek;brasilia;juscelino|BR|Brasília|-1587|-4792|i|BSB
+hPrincess Juliana Havalimanı|juliana;sint maarten|SX|Sint Maarten|1804|-6311|i|SXM
+hPriştine Adem Jashari Havalimanı|prishtina;jashari;adem|XK|Prishtina|4257|2104|i|PRN
+hQingdao Jiaodong Havalimanı|jiaodong|CN||3636|12009|i|TAO
+hQuanzhou Jinjiang Havalimanı|jinjiang|CN||2480|11859|i|JJN
+hQuebec Jean Lesage Havalimanı|jean;lesage|CA||4679|-7139|i|YQB
+hRio de Janeiro Galeão – Tom Jobim Havalimanı|janeiro;jobim;galeao|BR||-2281|-4325|i|GIG
+hRzeszów-Jasionka Havalimanı|jasionka|PL||5011|2202|i|RZE
+lSaganoseki Limanı|saganoseki ko|JP||3325|13187|i|JPSAG
+lSaiki Limanı|saiki ko|JP||3297|13193|i|JPSAE
+lSaint Helier Limanı|saint helier harbour|JE||4918|-212|i|JESTH
+lSakai Limanı|sakai ko|JP||3555|13325|i|JPSAK
+lSakata Limanı|sakata ko|JP||3893|13982|i|JPSKT
+hSantorini Havalimanı|santorini island|GR|Santorini Island|3640|2548|i|JTR
+hSenai Havalimanı|johor bahru|MY|Johor Bahru|164|10367|i|JHB
+lSendai-Shiogama Limanı||JP||3832|14103|i|JPSGM
+lShibushi Limanı|shibushi wan|JP||3147|13110|i|JPSBS
+lShikama Limanı||JP||3477|13465|i|JPSKM
+lShimizu Limanı|shimizu ko|JP||3502|13850|i|JPSMZ
+lShimonoseki Limanı||JP||3393|13093|i|JPSHS
+lSirri Adası Limanı|jazireh ye sirri|IR||2590|5455|i|IRSXI
+hSoekarno-Hatta Havalimanı|jakarta;hatta;cakarta|ID|Cakarta|-613|10666|i|CGK
+hSplit Saint Jerome Havalimanı|jerome|HR||4354|1630|i|SPU
+lTakuma Limanı||JP||3422|13368|i|JPTKM
+lToba Limanı||JP||3448|13685|i|JPTOB
+lTomakomai Limanı|tomakomai ko|JP||4263|14163|i|JPTMK
+lTsuruga Limanı|tsuruga ko|JP||3565|13607|i|JPTRG
+lWakkanai Limanı||JP||4342|14168|i|JPWKJ
+hXishuangbanna Gasa Havalimanı|jinghong;gasa|CN|Jinghong|2197|10076|i|JHG
+lYahata Limanı||JP||3387|13082|i|JPYWT
+lYatsushiro Limanı|yatsushiro ko|JP||3250|13053|i|JPYAT
+hZhuhai Jinwan Havalimanı|jinwan|CN||2201|11338|i|ZUH
+hČeské Budějovice South Bohemian Havalimanı|budejovice;bohemian|CZ||4895|1443|i|JCL
+sJardim Angela||BR||-2372|-4677|h|
+sJember||ID||-817|11370|h|
+sJunagadh||IN||2152|7046|h|
+sLianshan|jinxi liaoning|CN||4076|12085|h|
+sCelalabad|jalalabad;jalabad|AF||3443|7045|g|
+sJalna||IN||1984|7589|g|
+sJardim Sao Luis||BR||-2368|-4674|g|
+sJersey City||US||4073|-7408|g|
+sJessore|jashore|BD||2317|8921|g|
+sJimeta||NG||928|1246|g|
+sJimma||ET||767|3683|g|
+sJining||CN|İç Moğolistan|4103|11311|g|
+sJitomir|zhytomyr;zhytomyra|UA||5026|2868|g|
+sJiyuan||CN||3509|11259|g|
+sJuliaca||PE||-1550|-7013|g|
+sJurong Town||SG||133|10372|g|
+sJurong West||SG||135|10372|g|
+sJabaquara||BR||-2365|-4665|f|
+sJacareí||BR||-2331|-4597|f|
+sJacobabad||PK||2828|6844|f|
+sJamaica||US||4069|-7381|f|
+sJaraguá||BR|São Paulo|-2344|-4674|f|
+sJebel Ali||AE||2500|5511|f|
+sJerez de la Frontera||ES||3669|-614|f|
+sJiayuguan|jiayuguan city|CN||3981|9829|f|
+sJinchang||CN||3850|10219|f|
+sJinghong||CN||2200|10077|f|
+sJingling||CN||3065|11310|f|
+sJinzhou||CN|Liaoning|3910|12172|f|
+sJiutepec||MX||1888|-9918|f|
+sJosé C. Paz||AR||-3452|-5877|f|
+sJuazeiro||BR||-941|-4050|f|
+sJuazeiro do Norte||BR||-721|-3932|f|
+sJubail|al jubayl;jubail governorate|SA||2702|4962|f|
+sZhubei|jhubei|TW||2484|12101|f|
+sCizzak|jizzax;jizzakh;dzhizak|UZ||4013|6783|e|
+sJanakpur||NP||2673|8593|e|
+sJaraguá do Sul||BR||-2649|-4907|e|
+sJhelum||PK||3293|7373|e|
+sJijiang||CN||2929|10625|e|
+sJing'an||CN|Guangdong|2221|11329|e|
+sJinshanlu|altay city|CN||4785|8813|e|
+sJiutai||CN||4415|12583|e|
+sJoetsu||JP||3715|13824|e|
+sJabalya||PS||3153|3448|d|
+sJackson||US|Mississippi|3230|-9018|d|
+sJaffna||LK||967|8001|d|
+sJaigaon||IN||2685|8938|d|
+sJalalpur Jattan||PK||3264|7421|d|
+sJalapa||GT||1464|-8999|d|
+sJamalpur||BD||2492|8995|d|
+sJampur||PK||2964|7060|d|
+sJamuria||IN||2370|8708|d|
+sJanzur||LY||3282|1302|d|
+sJaranwala||PK||3133|7342|d|
+sJaunpur||IN||2575|8269|d|
+sJind||IN||2932|7632|d|
+sJoliet||US||4153|-8808|d|
+sJomvu||KE||-399|3961|d|
+sJuja||KE||-110|3701|d|
+sJutiapa||GT||1428|-8989|d|
+sJyväskylä||FI||6224|2572|d|
+sCelal-Abad|manas;jalal abad|KG||4094|7299|c|
+sJacmel||HT||1824|-7254|c|
+sJagadhri||IN||3017|7730|c|
+sJagdalpur||IN||1908|8202|c|
+sJahrom||IR||2850|5356|c|
+sJardim Helena||BR||-2348|-4641|c|
+sJaú||BR||-2230|-4856|c|
+sJeongeup||KR||3560|12692|c|
+sJequié||BR||-1386|-4009|c|
+sJi Paraná||BR||-1089|-6195|c|
+sJiagedaqi||CN||5042|12412|c|
+sJiangyou||CN||3177|10472|c|
+sJiaohe||CN||4372|12733|c|
+sJiashan||CN||3085|12093|c|
+sJiawang||CN||3443|11744|c|
+sJiazi||CN||2288|11607|c|
+sJieshi||CN|Guangdong|2281|11583|c|
+sJieshou||CN||3326|11536|c|
+sJijel||DZ||3682|576|c|
+sJinfeng||CN|Jiangxi|2824|11660|c|
+sJingzhi||CN||3631|11939|c|
+sJiroft||IR||2868|5774|c|
+sJiupu||CN||4107|12295|c|
+sJombang||ID||-755|11223|c|
+sJorhat||IN||2676|9420|c|
+sJose Bonifacio||BR|São Paulo|-2357|-4643|c|
+sJagtial||IN||1879|7892|b|
+sJahanabad||IN|Bihar|2521|8499|b|
+sJalai Nur||CN||4945|11770|b|
+sJalingo||NG||889|1136|b|
+sJalpaiguri||IN||2652|8873|b|
+sJamalpur||IN||2531|8649|b|
+sJandira||BR||-2353|-4690|b|
+sJaperi||BR||-2264|-4365|b|
+sJataí||BR||-1788|-5172|b|
+sJauharabad||PK||3229|7228|b|
+sJaén||ES||3777|-379|b|
+sJena||DE||5093|1159|b|
+sJetpur||IN|Gucerat|2175|7062|b|
+sJezkazgan|zhezqazghan;zhezkazgan|KZ||4779|6771|b|
+sJhunjhunun||IN||2813|7540|b|
+sJianchang||CN||2756|11664|b|
+sJishou||CN||2832|10973|b|
+sJishu||CN||4432|12680|b|
+sJizan|jaizan|SA||1689|4255|b|
+sJönköping||SE||5778|1416|b|
+sHeroica Ciudad de Juchitán de Zaragoza|juchitan de zaragoza|MX||1643|-9502|a|
+sJaffa||IL||3205|3475|a|
+sJamui||IN||2493|8623|a|
+sJapekrom||GH||758|-279|a|
+sJaramana||SY||3349|3635|a|
+sJastrzębie Zdrój||PL||4996|1857|a|
+sJaworzno||PL||5021|1927|a|
+sJaçanã||BR|São Paulo|-2346|-4657|a|
+sJeleznogorsk|zheleznogorsk|RU||5234|3536|a|
+sJharia||IN||2374|8641|a|
+sJharsuguda||IN||2186|8401|a|
+sJhumri Telaiya||IN||2443|8553|a|
+sJiangshan||CN||3668|12053|a|
+sJiayue||CN||3602|11918|a|
+sJinja||UG||44|3320|a|
+sJinniu||CN||2580|10057|a|
+sJinsha||CN||3209|12107|a|
+sJirapa||GH||1054|-270|a|
+sJiudian||CN||3699|12020|a|
+sJolo||PH||605|12100|a|
+sJounieh||LB||3398|3562|a|
+sJuan Díaz||PA||904|-7944|a|
+sJunín||AR|Buenos Aires eyaleti|-3459|-6095|a|
+sJérémie||HT||1865|-7412|a|
+sJaboticabal||BR||-2125|-4832|Z|
+sJacobina||BR||-1118|-4051|Z|
+sJangipur||IN||2447|8808|Z|
+sJaora||IN||2364|7513|Z|
+sJardim Botânico||BR||-1587|-4781|Z|
+sJardim Paulista||BR||-2357|-4666|Z|
+sJatibarang||ID||-647|10832|Z|
+sJega||NG||1222|438|Z|
+sJelenia Góra||PL||5090|1573|Z|
+sJeypore||IN||1886|8257|Z|
+sJiangzhuang||CN|Şantung|3649|11979|Z|
+sJiexiu||CN||3702|11191|Z|
+sJinshi||CN||2960|11187|Z|
+sJinxiang||CN||2743|12061|Z|
+sJishui||CN||3373|11540|Z|
+sJoensuu||FI||6260|2976|Z|
+sJohns Creek||US||3403|-8420|Z|
+sJonesboro||US||3584|-9070|Z|
+sJoyo||JP||3484|13581|Z|
+sJoypur Hat||BD||2510|8903|Z|
+sJoão Monlevade||BR||-1981|-4317|Z|
+sJuegang||CN||3232|12119|Z|
+sJuhaynah||EG||2667|3150|Z|
+sJunlian||CN||2817|10451|Z|
+sJurong East||SG||133|10374|Z|
+sJózsefváros||HU||4749|1907|Z|
+sJablah||SY||3536|3593|Y|
+sJackson||US|Tennessee|3561|-8881|Y|
+sJackson Heights||US||4076|-7389|Y|
+sJacksonville||US|Kuzey Karolina|3475|-7743|Y|
+sJagraon||IN||3079|7547|Y|
+sJaisalmer||IN||2692|7090|Y|
+sJamkhandi||IN||1650|7529|Y|
+sJanaúba||BR||-1580|-4331|Y|
+sJanesville||US||4268|-8902|Y|
+sJanuária||BR||-1548|-4437|Y|
+sJatani||IN||2016|8571|Y|
+sJelutong||MY||539|10032|Y|
+sJesus Maria||PE||-1207|-7704|Y|
+sJhalawar||IN||2460|7616|Y|
+sJiang'an||CN||2873|10507|Y|
+sJiangbei||CN||2973|10664|Y|
+sJianguang|fengcheng|CN||2819|11578|Y|
+sJiangyan||CN||3251|12014|Y|
+sJidd Hafs||BH||2622|5055|Y|
+sJiehu||CN||3554|11846|Y|
+sJietou||CN||2543|9865|Y|
+sJimo||CN||3639|12046|Y|
+sJinggou||CN||3628|11955|Y|
+sJinjiang||CN|Hainan|1973|11001|Y|
+sJitra||MY||627|10042|Y|
+sJohnson City||US|Tennessee|3631|-8235|Y|
+sJohor Jaya||MY||154|10381|Y|
+sJoso||JP||3604|13996|Y|
+sJupiter||US||2693|-8009|Y|
+sCendube|jendouba|TN||3650|878|X|
+sJackson||US|New Jersey|3978|-7486|X|
+sJacona de Plancarte||MX||1996|-10231|X|
+sJacundá||BR||-445|-4912|X|
+sJafarabad||IN|Delhi|2868|7727|X|
+sJaggaiahpet||IN||1689|8010|X|
+sJaguare||BR|São Paulo|-2354|-4675|X|
+sJaguariúna||BR||-2271|-4699|X|
+sJagüey Grande||CU||2253|-8113|X|
+sJahangira||PK||3396|7222|X|
+sJahangirabad||IN||2841|7811|X|
+sJaitpur||IN||2851|7733|X|
+sJalaun||IN||2615|7934|X|
+sJalor||IN||2535|7262|X|
+sJamrud||PK||3400|7138|X|
+sJangaon||IN||1773|7915|X|
+sJardines de la Silla||MX||2563|-10019|X|
+sJaru||BR||-1044|-6247|X|
+sJatiwangi||ID||-673|10826|X|
+sJavanrud||IR||3481|4649|X|
+sJaén||PE||-571|-7881|X|
+sJelgava||LV||5665|2371|X|
+sJesús Menéndez||CU||2116|-7648|X|
+sJette||BE||5087|433|X|
+sJhargram||IN||2245|8699|X|
+sJian'ou||CN||2704|11832|X|
+sJiangkou||CN|Fujian|2549|11920|X|
+sJidong||CN||4526|13112|X|
+sJinding||CN||2644|9944|X|
+sJing'an||CN|Jiangsu|3450|11692|X|
+sJinhua||CN|Yünnan|2654|9992|X|
+sJinji||CN|Guangxi Zhuang Özerk Bölgesi|2323|11083|X|
+sJinka||ET||565|3665|X|
+sJinotega||NI||1309|-8600|X|
+sJitai||CN||3676|11874|X|
+sJixian||CN||4673|13113|X|
+sJonquière||CA||4842|-7125|X|
+sJoplin||US||3708|-9451|X|
+sJose Rizal||PH||888|11750|X|
+sJuan-les-Pins||FR||4357|711|X|
+sJuruti||BR||-215|-5609|X|
+sJuye||CN||3539|11607|X|
+sJūrmala||LV||5697|2377|X|
+hAasiaat Havalimanı||GL||6872|-5278|W|JEG
+hAdisutjipto Havalimanı|yogyakarta|ID|Yogyakarta|-779|11043|W|JOG
+hAltay Xuedu Havalimanı|jinshanlu;xuedu|CN|Jinshanlu|4775|8809|W|AAT
+hBahia - Jorge Amado Havalimanı|amado;jorge;ilheus|BR|Ilhéus|-1482|-3903|W|IOS
+hBauru Havalimanı||BR||-2216|-4907|W|JTC
+hCheyenne Jerry Olson Field Havalimanı|olson;jerry;field|US||4116|-10481|W|CYS
+hChios Island National Havalimanı|island;national|GR||3834|2614|W|JKH
+hComandante Ariston Pessoa Havalimanı|ariston;pessoa;cruz|BR|Cruz|-291|-4036|W|JJD
+hDaxing'anling Elunchun Havalimanı|elunchun;anling;jiagedaqi|CN|Jiagedaqi|5037|12412|W|JGD
+hDazhou Jinya Havalimanı|jinya|CN||3105|10744|W|DZH
+hDehradun Jolly Grant Havalimanı|jolly;grant|IN||3019|7818|W|DED
+hEnrique Adolfo Jimenez Havalimanı|adolfo;jimenez;colon|PA|Colón|936|-7987|W|ONX
+hF.G.L. Granada-Jaén Havalimanı|granada;jaen|ES||3719|-378|W|GRX
+hFAP Lieutenant Jaime Andres de Montreuil Morales Havalimanı|lieutenant;montreuil;jaime;morales;andres;chimbote|PE|Chimbote|-915|-7852|W|CHM
+hFrancisco Carle Havalimanı|carle;jauja|PE|Jauja|-1178|-7547|W|JAU
+hFrancisco de Assis Havalimanı|assis;juiz de fora|BR|Juiz de Fora|-2179|-4339|W|JDF
+hGeneral Francisco Javier Mina Havalimanı|javier;ciudad madero;francisco;tampico;mina|MX|Tampico|2229|-9787|W|TAM
+hGeneral Jorge Fernandez Maldon Havalimanı|ilo;jorge;fernandez;maldon|PE|Ilo|-1770|-7134|W|ILQ
+hGrand Junction Havalimanı|junction|US||3913|-10853|W|GJT
+hHechi Jinchengjiang Havalimanı|jinchengjiang|CN||2480|10771|W|HCJ
+hJ F Mitchell Havalimanı|mitchell;bequia|VC|Bequia|1299|-6126|W|BQU
+hJAGS McCartney Havalimanı|cockburn town;mccartney|TC|Cockburn Town|2144|-7114|W|GDT
+hJabalpur Havalimanı||IN||2318|8005|W|JLR
+sJablonec nad Nisou||CZ||5072|1517|W|
+hJack Brooks Havalimanı|brooks;beaumont;beaumont port arthur|US|Beaumont|2995|-9402|W|BPT
+hJack Mc Namara Field Havalimanı|namara;crescent city;field|US|Crescent City|4178|-12424|W|CEC
+hJack Northrop Field Hawthorne Havalimanı|northrop;field;hawthorne|US||3392|-11833|W|HHR
+hJackson Hole Havalimanı|hole|US||4361|-11074|W|JAC
+hJackson-Medgar Wiley Evers Havalimanı|wiley;medgar;evers|US||3231|-9008|W|JAN
+sJacobo Hunter||PE||-1644|-7155|W|
+sJaguaquara||BR||-1353|-3997|W|
+sJahanian||PK||3004|7182|W|
+hJaime Gonzalez Havalimanı|gonzalez;cienfuegos|CU|Cienfuegos|2215|-8041|W|CFG
+hJaisalmer Havalimanı||IN||2689|7086|W|JSA
+sJaisingpur||IN||1678|7455|W|
+hJalal Talabani Havalimanı|sulaymaniyah;talabani;suleymaniye|IQ|Süleymaniye|3556|4532|W|ISU
+sJalandhar Cantonment||IN||3129|7562|W|
+sJales||BR||-2027|-5055|W|
+sJambusar||IN||2205|7280|W|
+hJames M. Cox Dayton Havalimanı|dayton|US||3990|-8422|W|DAY
+hJamestown Havalimanı||US||4693|-9868|W|JMS
+sJamjamal||IQ||3553|4483|W|
+sJammalamadugu||IN||1485|7838|W|
+hJammu Havalimanı||IN||3269|7484|W|IXJ
+hJamnagar Havalimanı||IN||2247|7001|W|JGA
+sJamner||IN||2081|7578|W|
+sJamundí||CO||326|-7653|W|
+hJanakpur Havalimanı||NP||2671|8592|W|JKR
+sJaraguá||BR|Goiás|-1576|-4933|W|
+hJardines Del Rey Havalimanı|cayo coco|CU|Cayo Coco|2246|-7833|W|CCC
+sJardinópolis||BR||-2102|-4776|W|
+sJasdan||IN||2204|7121|W|
+sJaspur||IN||2928|7883|W|
+sJatiroto||ID||-788|11112|W|
+sJatoi Shimali||PK||2952|7084|W|
+sJawaharnagar||IN||1751|7857|W|
+sJawhar|jowhar|SO||278|4550|W|
+hJay Prakash Narayan Havalimanı|patna;narayan;prakash|IN|Patna|2559|8509|W|PAT
+sJedeida||TN||3683|992|W|
+sJefferson City||US|Missouri|3858|-9217|W|
+sJeffersonville||US||3828|-8574|W|
+sJerada||MA||3431|-216|W|
+hJerez Havalimanı|jerez de la frontera|ES|Jerez de la Frontera|3674|-606|W|XRY
+sJerez de García Salinas||MX||2265|-10299|W|
+hJersey Havalimanı|st peter|JE|St. Peter|4921|-220|W|JER
+hJessore Havalimanı|jashore|BD||2318|8916|W|JSR
+sJesús María||MX|Aguascalientes|2196|-10234|W|
+sJhajjar||IN||2861|7666|W|
+hJiamusi Songjiang Havalimanı|songjiang|CN||4684|13046|W|JMU
+sJiangping||CN||2160|10815|W|
+hJiansanjiang Shidi Havalimanı|shidi|CN||4711|13266|W|JSJ
+sJiawang Zhen||CN||3442|11747|W|
+hJiaxing Nanhu Havalimanı|nanhu;xiuzhou|CN|Xiuzhou|3070|12066|W|JNH
+sJielong||CN||2925|10678|W|
+sJieshi||CN|Çongçing|2939|10661|W|
+sJihlava||CZ||4940|1559|W|
+sJilib||SO||49|4279|W|
+hJimma Havalimanı||ET||767|3682|W|JIM
+hJinchang Jinchuan Havalimanı|jinchuan|CN||3854|10235|W|JIC
+hJingdezhen Luojia Havalimanı|luojia|CN||2934|11718|W|JDZ
+hJinggangshan Havalimanı|ji an|CN|Ji'an|2686|11474|W|JGS
+sJingguan||CN||2990|10656|W|
+hJingzhou Shashi Havalimanı|shashi|CN||3029|11245|W|SHS
+hJining Da'an Havalimanı||CN||3565|11674|W|JNG
+sJinjiang||CN|Jiangxi|2840|11690|W|
+hJinka Havalimanı||ET||575|3656|W|BCO
+sJintur||IN||1961|7669|W|
+hJinzhou Bay Havalimanı||CN||4094|12128|W|JNZ
+sJiushan||CN||3620|11846|W|
+hJiuzhai Huanglong Havalimanı|ngawa;huanglong|CN|Ngawa|3285|10368|W|JZH
+sJiwanpur||IN||2871|7728|W|
+hJixi Xingkaihu Havalimanı|xingkaihu|CN||4529|13119|W|JXA
+hJizan Havalimanı||SA||1690|4259|W|GIZ
+sJoal||SN||1417|-1685|W|
+sJobabo||CU|Las Tunas ili|2091|-7728|W|
+sJoda||IN||2202|8542|W|
+sJodhpur||IN|Gucerat|2190|7003|W|
+hJodhpur Havalimanı||IN||2625|7305|W|JDH
+hJoensuu Havalimanı||FI||6266|2962|W|JOE
+hJohn Greif II Havalimanı|san pedro;greif|BZ|San Pedro|1791|-8797|W|SPR
+hJohn Murtha Johnstown Cambria County Havalimanı|county;cambria;johnstown;murtha|US||4032|-7883|W|JST
+hJolo Havalimanı||PH||605|12101|W|JOL
+hJonesboro Havalimanı||US||3583|-9065|W|JBR
+hJoplin Havalimanı||US||3715|-9450|W|JLN
+hJorge E. Gonzalez Torres Havalimanı|gonzalez;san jose del guaviare;torres|CO|San José Del Guaviare|258|-7264|W|SJE
+hJorhat Havalimanı||IN||2673|9418|W|JRH
+hJosefa Camejo Havalimanı|camejo;paraguana|VE|Paraguaná|1178|-7015|W|LSP
+hJoslin Field Magic Valley Havalimanı|twin falls;valley;magic;field|US|Twin Falls|4248|-11449|W|TWF
+hJosé Aponte de la Torre Havalimanı|aponte;ceiba;torre|PR|Ceiba|1825|-6564|W|NRR
+hJosé Celestino Mutis Havalimanı|celestino;bahia solano;mutis|CO|Bahía Solano|620|-7739|W|BSC
+hJosé Leonardo Chirinos Havalimanı|chirinos;coro;leonardo|VE|Coro|1141|-6968|W|CZE
+hJosé Tadeo Monagas Havalimanı|maturin;monagas;tadeo|VE|Maturín|975|-6315|W|MUN
+sJosé de Freitas||BR||-476|-4258|W|
+sJovellanos||CU||2280|-8119|W|
+hJoão Correa da Rocha Havalimanı|correa;rocha;maraba|BR|Marabá|-537|-4914|W|MAB
+sJoão Pinheiro||BR||-1774|-4617|W|
+hJoão Simões Lopes Neto Havalimanı|neto;pelotas;lopes;simoes|BR|Pelotas|-3172|-5233|W|PET
+hJuan Pablo Pérez Alfonso Havalimanı|perez;pablo;el vigia;alfonso|VE|El Vigía|862|-7167|W|VIG
+hJuan Vicente Gómez Havalimanı|gomez;san antonio del tachira;vicente|VE|San Antonio del Táchira|784|-7244|W|SVZ
+hJuancho E. Yrausquin Havalimanı|zion s hill;yrausquin|BQ|Zion's Hill|1765|-6322|W|SAB
+sJuexi||CN||2892|10426|W|
+sJugsalai||IN||2278|8618|W|
+sJuigalpa||NI||1211|-8537|W|
+hJuneau Havalimanı||US||5835|-13457|W|JNU
+hJuwata Havalimanı|tarakan|ID|Tarakan|333|11756|W|TRK
+sJuína||BR||-1142|-5875|W|
+hJyväskylä Havalimanı|jyvaskylan maalaiskunta|FI|Jyväskylän Maalaiskunta|6240|2568|W|JYV
+sJärvenpää||FI||6047|2509|W|
+hJérémie Havalimanı|carrefour sanon|HT|Carrefour Sanon|1866|-7417|W|JEE
+hJönköping Havalimanı||SE||5776|1407|W|JKG
+hKapalua Havalimanı|lahaina|US|Lahaina|2096|-15667|W|JHM
+hLa Isabela Havalimanı|isabela|DO||1857|-6999|W|JBQ
+hLancang Jingmai Havalimanı|pu er;jingmai|CN|Pu'er|2242|9978|W|JMJ
+hLauro Carneiro de Loyola Havalimanı|carneiro;joinville;loyola|BR|Joinville|-2622|-4880|W|JOI
+hLieutenant Julio Gallardo Havalimanı|julio;puerto natales;gallardo|CL|Puerto Natales|-5167|-7253|W|PNT
+hMcKellar-Sipes Havalimanı|sipes;jackson|US|Jackson|3560|-8892|W|MKL
+hMont Joli Havalimanı|joli|CA||4861|-6821|W|YYY
+hMutiara - SIS Al-Jufrie Havalimanı|palu;jufrie|ID|Palu|-92|11991|W|PLW
+hMykonos Island National Havalimanı|island;national|GR||3744|2535|W|JMK
+hNorth Bay Jack Garland Havalimanı|jack;garland|CA||4636|-7942|W|YYB
+hParnaíba - Prefeito Doutor João Silva Filho Havalimanı|filho;doutor;joao;prefeito;silva|BR||-289|-4173|W|PHB
+hPerito Moreno Jalil Hamer Havalimanı|jalil;moreno;hamer|AR||-4654|-7098|W|PMQ
+hPetersburg James A Johnson Havalimanı|james;johnson|US||5680|-13295|W|PSG
+hPresidente Itamar Franco Havalimanı|franco;itamar;juiz de fora|BR|Juiz de Fora|-2151|-4317|W|IZA
+hPresidente João Suassuna Havalimanı|joao;campina grande;suassuna|BR|Campina Grande|-727|-3590|W|CPV
+hPuerto Jimenez Havalimanı|jimenez|CR||853|-8330|W|PJM
+hQaqortoq Havalimanı||GL||6076|-4607|W|JJU
+hQianjiang Wulingshan Havalimanı|wulingshan|CN||2951|10883|W|JIQ
+hQuzhou Havalimanı||CN||2897|11890|W|JUZ
+hRennes-Saint-Jacques Havalimanı|jacques;saint jacques de la lande|FR|Saint-Jacques-de-la-Lande|4807|-173|W|RNS
+hSaint Helena Havalimanı|helena;jamestown|SH|Jamestown|-1596|-565|W|HLE
+hSardar-e-Jangal Havalimanı|rest;jangal;rasht|IR|Reşt|3732|4962|W|RAS
+hShumba Havalimanı|jaen|PE|Jaén|-559|-7877|W|JAE
+hSisimiut Havalimanı||GL||6695|-5373|W|JHS
+hSitia Havalimanı|crete island|GR|Crete Island|3522|2610|W|JSH
+hSkiathos Island National Havalimanı|island;national|GR||3918|2350|W|JSI
+hSt. Jean Havalimanı|gustavia;jean|BL|Gustavia|1790|-6284|W|SBH
+hSão Jorge Havalimanı|jorge;velas|PT|Velas|3867|-2818|W|SJZ
+hTeniente Av. Jorge Henrich Arauz Havalimanı|jorge;arauz;henrich;trinidad|BO|Trinidad|-1482|-6492|W|TDD
+hTurfan Jiaohe Havalimanı|turpan;jiaohe|CN||4303|8910|W|TLQ
+hUlanqab Jining Havalimanı|jining|CN||4113|11311|W|UCB
+hYakubu Gowon Havalimanı|gowon;jos|NG|Jos|964|887|W|JOS
+hde Maringá - Sílvio Name Júnior Havalimanı|junior;maringa;silvio;name|BR||-2348|-5202|W|MGF
+sJacaltenango||GT||1567|-9171|V|
+sJacarezinho||BR||-2316|-4997|V|
+sJaen||PH||1533|12092|V|
+sJaggayyapeta||IN||1689|8010|V|
+sJaito||IN||3045|7489|V|
+sJajpur||IN||2085|8634|V|
+sJalalabad||IN|Pencap|3061|7426|V|
+sJalarpet||IN||1257|7857|V|
+sJalesar||IN||2747|7830|V|
+sJalilabad||AZ||3921|4849|V|
+sJamaame|jamame|SO||7|4274|V|
+sJamaica Plain||US||4231|-7112|V|
+sJangseong||KR||3530|12678|V|
+sJarinu||BR||-2310|-4673|V|
+sJasło||PL||4975|2147|V|
+sJawi||MY||522|10049|V|
+sJaxaay Parcelle Niakoul Rap||SN||1477|-1728|V|
+sJaíba||BR||-1534|-4367|V|
+sJekulo||ID||-681|11093|V|
+sJelilyuzi||CN||4397|8154|V|
+sJeremoabo||BR||-1008|-3835|V|
+sJesi||IT||4352|1324|V|
+sJesús María||AR||-3098|-6409|V|
+sJhabua||IN||2277|7459|V|
+sJhajha||IN||2477|8638|V|
+sJhalrapatan||IN||2454|7617|V|
+sJhingergacha||BD||2311|8909|V|
+sJiachuan||CN|Siçuan|3221|10621|V|
+sJiguaní||CU||2037|-7643|V|
+sJincheng||TW||2443|11832|V|
+sJinshan||CN|Kansu|3481|10543|V|
+sJinzhongzi||CN||3633|11926|V|
+sJipijapa||EC||-135|-8058|V|
+sJisr ash Shughur||SY||3581|3632|V|
+sJogbani||IN||2640|8727|V|
+sJoint Base Pearl Harbor Hickam||US||2135|-15795|V|
+sJora||IN||2634|7781|V|
+sJordan||HK||2231|11417|V|
+sJosé Bonifácio||BR|São Paulo|-2105|-4969|V|
+sJoué-lès-Tours||FR||4735|67|V|
+sJuan José Castelli||AR||-2595|-6062|V|
+sJuanjuí||PE||-718|-7673|V|
+sJuara||BR||-1126|-5752|V|
+sJumayra||AE||2521|5525|V|
+sJungpyong||KR||3678|12758|V|
+sJuventino Rosas||MX||2064|-10100|V|
+sJuwana||ID||-672|11115|V|
+sJa Ela||LK||707|7989|U|
+sJackson||US|Michigan|4225|-8440|U|
+sJagatsinghapur||IN||2026|8617|U|
+sJagdishpur||IN||2675|8055|U|
+sJagdispur||IN||2547|8442|U|
+sJagna||PH||965|12437|U|
+sJagodina||RS||4398|2126|U|
+sJaguarari||BR||-1026|-4020|U|
+sJaguariaíva||BR||-2424|-4971|U|
+sJaguaribe||BR||-589|-3862|U|
+sJaguaruana||BR||-483|-3778|U|
+sJakomini||AT||4705|1545|U|
+sJalajala||PH||1435|12132|U|
+sJalalabad||IN|Uttar Pradeş|2773|7966|U|
+sJalalpur||IN||2631|8274|U|
+sJam||IR||2783|5233|U|
+sJamadoba||IN||2372|8640|U|
+sJamestown||US|New York|4210|-7924|U|
+sJamkhed||IN||1874|7531|U|
+sJangheung||KR||3468|12691|U|
+sJanin||PS||3246|3530|U|
+sJanjgir||IN||2201|8258|U|
+sJaridih||IN||2377|8594|U|
+sJarkent|zharkent|KZ||4417|8001|U|
+sJarosław||PL||5002|2268|U|
+sJasim||SY||3299|3606|U|
+sJaten||ID||-758|11090|U|
+sJayamkondacholapuram||IN||1121|7936|U|
+sJayrud||SY||3381|3674|U|
+sJeffreys Bay||ZA||-3405|2492|U|
+sJerantut||MY||394|10236|U|
+sJetafe||PH||1015|12415|U|
+sJhanjharpur||IN||2626|8628|U|
+sJiangzhuang||CN|Jiangsu|3449|11740|U|
+sJinan|jinan gun|KR||3579|12743|U|
+sJinhu||TW||2444|11842|U|
+sJiulongshan||CN||3119|10825|U|
+sJiuxian||CN||2986|10620|U|
+sJoaçaba||BR||-2718|-5150|U|
+sJoliette||CA||4602|-7342|U|
+sJora Khurd||IN||2649|7798|U|
+sJosé Mariano Jiménez||MX||2713|-10492|U|
+sJoão Câmara||BR||-554|-3582|U|
+sJuatuba||BR||-1995|-4434|U|
+sJubayt||SD||1895|3683|U|
+sJujuvadi||IN||1277|7779|U|
+sJukui||CN||3064|10760|U|
+sJuneau||US||5830|-13442|U|
+sJustiniškės||LT||5472|2522|U|
+sJuticalpa||HN||1466|-8622|U|
+sJuybar||IR||3664|5291|U|
+sJáltipan de Morelos||MX||1797|-9471|U|
+sJülich||DE||5092|636|U|
+sJaciara||BR||-1597|-5497|T|
+sJacksonville||US|Arkansas|3487|-9211|T|
+sJacutinga||BR||-2229|-4661|T|
+sJafarabad||IN|Gucerat|2087|7137|T|
+sJaglot||PK||3569|7462|T|
+sJaguarão||BR||-3257|-5338|T|
+sJaguaré||BR|Espírito Santo|-1891|-4008|T|
+sJahanian Shah||PK||3181|7228|T|
+sJais||IN||2626|8155|T|
+sJalalabad||IN|Uttar Pradeş|2962|7744|T|
+sJaleshwar||IN||2180|8722|T|
+sJalgaon Jamod||IN||2105|7653|T|
+sJalpatagua||GT||1414|-9001|T|
+sJamjodhpur||IN||2190|7004|T|
+sJammu Cantonment||IN||3270|7486|T|
+sJamtara||IN||2396|8680|T|
+sJamul||IN||2125|8140|T|
+sJandiala||IN||3116|7562|T|
+sJandiala Guru||IN||3156|7503|T|
+sJarabacoa||DO||1912|-7064|T|
+sJarash||JO||3228|3590|T|
+sJardim||BR|Ceará|-758|-3928|T|
+sJarocin||PL||5197|1750|T|
+sJarrow||GB||5498|-148|T|
+sJashpur Nagar||IN||2289|8414|T|
+sJaswantnagar||IN||2688|7890|T|
+sJavea||ES||3878|17|T|
+sJaynagar Majilpur||IN||2218|8842|T|
+sJeffersontown||US||3819|-8556|T|
+sJelebu||SG||138|10376|T|
+sJeleznogorsk-İlimski|zheleznogorsk ilimskiy;zheleznogorsk ilimsky|RU||5658|10413|T|
+sJevargi||IN||1701|7677|T|
+sJewar||IN||2812|7756|T|
+sJhadeshwar||IN||2171|7303|T|
+sJhalod||IN||2310|7416|T|
+sJhawarian||PK||3236|7262|T|
+sJiangxi||CN||3400|10520|T|
+sJiasi||CN||2912|10645|T|
+sJijoca de Jericoacoara||BR||-290|-4045|T|
+sJiladiguda||IN||1733|7853|T|
+sJingui||CN||3850|10642|T|
+sJinotepe||NI||1185|-8620|T|
+sJinqiao||CN|Şanghay|3127|12159|T|
+sJiwani||PK||2505|6175|T|
+sJogonalan||ID||-770|11054|T|
+sJohnston||US|Rhode Island|4182|-7151|T|
+sJonava||LT||5508|2428|T|
+sJowai||IN||2544|9219|T|
+sJoão Alfredo||BR||-786|-3559|T|
+sJuan Griego||VE||1108|-6397|T|
+sJumilla||ES||3848|-132|T|
+sJunnar||IN||1921|7388|T|
+sJuquitiba||BR||-2393|-4707|T|
+sJászberény||HU||4750|1992|T|
+sJacareacanga||BR||-622|-5775|S|
+sJacksonville Beach||US||3029|-8139|S|
+sJafaro||MG||-2492|4552|S|
+sJaguara||BR||-2351|-4675|S|
+sJainagar||IN|Bihar|2659|8614|S|
+sJaitaran||IN||2620|7394|S|
+sJakobsberg||SE||5942|1784|S|
+sJalapa||NI||1392|-8612|S|
+sJaleshwar||NP||2665|8580|S|
+sJalolquduq||UZ||4069|7261|S|
+sJalostotitlán||MX||2117|-10246|S|
+sJamai||IN||2220|7859|S|
+sJandaia do Sul||BR||-2360|-5164|S|
+sJarabulus||SY||3682|3801|S|
+sJardim||BR|Mato Grosso do Sul|-2148|-5614|S|
+sJardín América||AR||-2704|-5523|S|
+sJawor||PL||5105|1619|S|
+sJebba||NG||912|482|S|
+sJenjarum||MY||287|10149|S|
+sJequitinhonha||BR||-1643|-4100|S|
+sJesús del Monte||MX||1938|-9929|S|
+sJharoda Mazra Burari||IN||2873|7721|S|
+sJhinjhak||IN||2656|7973|S|
+sJiagao||CN||3089|10918|S|
+sJiahanbage||CN||3720|7971|S|
+sJiangnan||CN||2979|10704|S|
+sJiaoshi||CN||2972|10760|S|
+sJindřichův Hradec||CZ||4914|1500|S|
+sJinlong||CN||2951|10606|S|
+sJiquilpan de Juárez||MX||1999|-10272|S|
+sJirapur||IN||2402|7638|S|
+sJiuhe||CN||2676|9999|S|
+sJosefstadt||AT||4821|1635|S|
+sJoão Dourado||BR||-1134|-4166|S|
+sJoão Lisboa||BR||-545|-4740|S|
+sJuan José Ríos||MX||2576|-10882|S|
+sJucás||BR||-653|-3953|S|
+sJudian||CN||2731|9965|S|
+sJudibana||VE||1176|-7018|S|
+sJuma Shahri||UZ||3972|6666|S|
+sJumet||BE||5044|444|S|
+sJunction City||US|Kansas|3903|-9683|S|
+sJunqueiro||BR||-993|-3648|S|
+sJurm||AF||3686|7083|S|
+sJurupa Valley||US||3399|-11752|S|
+sJüchen||DE||5110|650|S|
+sJaboticatubas||BR||-1951|-4374|R|
+sJacksonville||US|Illinois|3973|-9023|R|
+sJadcherla||IN||1677|7814|R|
+sJadugora||IN||2265|8636|R|
+sJaguaruna||BR||-2862|-4903|R|
+sJahazpur||IN||2562|7528|R|
+sJajarm||IR||3695|5638|R|
+sJakobstad||FI||6367|2270|R|
+sJalali||IN||2787|7825|R|
+sJalladiampet||IN||1292|8021|R|
+sJalochi||IN||1816|7461|R|
+sJalq||IR||2760|6271|R|
+sJambes||BE||5046|487|R|
+sJand||PK||3343|7202|R|
+sJansath||IN||2933|7785|R|
+sJanub as Surrah||KW||2927|4798|R|
+sJarajus||EG||2587|3276|R|
+sJaral del Progreso||MX||2037|-10106|R|
+sJaruco||CU||2304|-8201|R|
+sJasmine Estates||US||2829|-8269|R|
+sJatibonico||CU||2194|-7917|R|
+sJauja||PE||-1178|-7550|R|
+sJenks||US||3602|-9597|R|
+sJenzan||KR||3624|12830|R|
+sJericho||PS||3187|3545|R|
+sJhalida||IN||2337|8598|R|
+sJhalu||IN||2934|7823|R|
+sJharoda Kalan||IN||2865|7695|R|
+sJhinjhana||IN||2952|7722|R|
+sJhol||PK||2596|6889|R|
+sJi'an||CN|Çongçing|2916|10575|R|
+sJiangkou||CN|Çongçing|2924|10788|R|
+sJiangluo||CN||3390|10582|R|
+sJianlong||CN||2936|10619|R|
+sJiaogong||CN||3357|10465|R|
+sJiaping||CN||2899|10635|R|
+sJimaguayú||CU||2124|-7783|R|
+sJining||IN||2822|9485|R|
+sJirkov||CZ||5050|1345|R|
+sJiuchao||CN||2609|10877|R|
+sJoaquín V. González||AR||-2511|-6413|R|
+sJocotenango||GT||1458|-9074|R|
+sJocotepec||MX||2029|-10343|R|
+sJogipet||IN||1784|7807|R|
+sJohannisthal||DE||5245|1351|R|
+sJohnston||US|Iowa|4167|-9370|R|
+sJohnstown||US|Pensilvanya|4033|-7892|R|
+sJoinville-le-Pont||FR||4883|247|R|
+sJojutla||MX||1861|-9918|R|
+sJorat||AZ||4057|4971|R|
+sJose Panganiban||PH||1429|12269|R|
+sJosé Cardel||MX||1937|-9637|R|
+sJouy-le-Moutier||FR||4901|204|R|
+sJuan Aldama||MX|Chihuahua|2884|-10591|R|
+sJuan de Acosta||CO||1083|-7503|R|
+sJudeida Makr||IL||3293|3516|R|
+sJudita||JO||3241|3571|R|
+sJumunjin||KR||3789|12883|R|
+sJunagarh||IN||1986|8293|R|
+sJunqueirópolis||BR||-2151|-5143|R|
+sJussara||BR|Goiás|-1586|-5087|R|
+sJusticia||ES||4042|-370|R|
+sJwaneng||BW||-2460|2473|R|
+sJämsä||FI||6186|2519|R|
+sJózefów||PL||5214|2124|R|
+sJúlio de Castilhos||BR||-2923|-5368|R|
+sJēkabpils||LV||5650|2586|R|
+sJabal os Saraj||AF||3512|6924|Q|
+sJacupiranga||BR||-2469|-4800|Q|
+sJagalur||IN||1452|7634|Q|
+sJagiroad||IN||2612|9220|Q|
+sJaguapitã||BR||-2311|-5153|Q|
+sJaguaretama||BR||-561|-3877|Q|
+sJaguaripe||BR||-1311|-3890|Q|
+sJaicós||BR||-736|-4114|Q|
+sJalakandapuram||IN||1170|7787|Q|
+sJalalpore||IN||2095|7290|Q|
+sJalda||IN||2219|8484|Q|
+sJalpa de Méndez||MX||1818|-9306|Q|
+sJamay||MX||2029|-10271|Q|
+sJambai||IN||1147|7764|Q|
+sJamestown||US|Kuzey Dakota|4691|-9871|Q|
+sJanakkala||FI||6090|2460|Q|
+sJaneng||BW||-2542|2555|Q|
+sJaparatuba||BR||-1059|-3694|Q|
+sJarwal||IN||2716|8154|Q|
+sJasaan||PH||865|12476|Q|
+sJasidih||IN||2451|8665|Q|
+sJask||IR||2565|5778|Q|
+sJasper||US|Indiana|3839|-8693|Q|
+sJatara||IN||2501|7905|Q|
+sJataúba||BR||-799|-3650|Q|
+sJawad||IN||2460|7486|Q|
+sJebel||TM||3963|5423|Q|
+sJelcz||PL||5102|1732|Q|
+sJelcz Laskowice||PL||5102|1732|Q|
+sJenipapo dos Vieiras||BR||-537|-4564|Q|
+sJenison||US||4291|-8579|Q|
+sJhusi||IN||2544|8191|Q|
+sJiangjia||CN||2939|10682|Q|
+sJianshan||CN||3143|10890|Q|
+sJiayi||CN||3685|8164|Q|
+sJifeng||CN||3366|10566|Q|
+sJigani||IN||1279|7764|Q|
+sJiuchi||CN||3080|10837|Q|
+sJičín||CZ||5044|1535|Q|
+sJoaquim Gomes||BR||-913|-3575|Q|
+sJobabo||CU|Holguín ili|2097|-7630|Q|
+sJodiya Bandar||IN||2272|7028|Q|
+sJohi||PK||2669|6761|Q|
+sJohnstone||GB||5583|-452|Q|
+sJollyville||US||3044|-9778|Q|
+sJona||CH||4723|884|Q|
+sJuan Aldama||MX|Zacatecas|2429|-10339|Q|
+sJuchitepec||MX||1910|-9888|Q|
+sJucurutu||BR||-603|-3702|Q|
+sJugial||IN||3237|7568|Q|
+sJulau||MY||202|11192|Q|
+sJulianadorp||NL||5289|474|Q|
+sJuniata Park||US||4001|-7511|Q|
+sJunín||PE||-1116|-7599|Q|
+sJupi||BR||-871|-3642|Q|
+sJuquiá||BR||-2432|-4763|Q|
+sJussara||BR|Bahia|-1104|-4197|Q|
+sJutou||CN||3482|10503|Q|
+sJędrzejów||PL||5064|2030|Q|
+sJabbeke||BE||5118|309|P|
+sJaca||ES||4257|-55|P|
+sJacaraci||BR||-1485|-4243|P|
+sJacaraú||BR||-661|-3529|P|
+sJackson||US|Missouri|3738|-8967|P|
+sJacksonville||US|Teksas|3196|-9527|P|
+sJacqueville||CI||521|-441|P|
+sJahanabad||IN|Uttar Pradeş|2863|7972|P|
+sJalacingo||MX||1980|-9731|P|
+sJalpa||MX||2163|-10298|P|
+sJalu||LY||2903|2155|P|
+sJamaica||CU||2298|-8217|P|
+sJames Bay||CA||4842|-12338|P|
+sJan Kempdorp||ZA||-2792|2483|P|
+sJandli||IN||3036|7680|P|
+sJaniuay||PH||1095|12251|P|
+sJannat Shahr||IR||2865|5468|P|
+sJapoatã||BR||-1035|-3680|P|
+sJardim de Piranhas||BR||-638|-3735|P|
+sJardine's Lookout||HK||2227|11419|P|
+sJaroměř||CZ||5036|1592|P|
+sJasper||US|Alabama|3383|-8728|P|
+sJatobá||BR|Pernambuco|-918|-3827|P|
+sJawf al Maqbabah||YE||1384|4583|P|
+sJefferson Valley-Yorktown||US||4132|-7380|P|
+sJejuri||IN||1828|7416|P|
+sJennings||US|Missouri|3872|-9026|P|
+sJericho||US||4079|-7354|P|
+sJertih||MY||573|10249|P|
+sJesenice||SI||4643|1406|P|
+sJetalsar||IN||2171|7058|P|
+sJever||DE||5357|790|P|
+sJhinkpani||IN||2242|8575|P|
+sJibia||NG||1309|723|P|
+sJimboomba||AU||-2783|15303|P|
+sJindaoxia||CN||3001|10665|P|
+sJindayris||SY||3639|3669|P|
+sJinfeng||CN|Çongçing|3119|10856|P|
+sJinjang||MY||321|10166|P|
+sJinji||CN|Kansu|3465|10590|P|
+sJinqiao||CN|Çongçing|2905|10689|P|
+sJiquiriça||BR||-1326|-3957|P|
+sJisr ez Zarqa||IL||3254|3491|P|
+sJitaúna||BR||-1401|-3990|P|
+sJiujing||CN||2245|9998|P|
+sJoanópolis||BR||-2293|-4628|P|
+sJoaquim Nabuco||BR||-862|-3553|P|
+sJoaquim Pires||BR||-351|-4220|P|
+sJoaíma||BR||-1665|-4103|P|
+sJohnson City||US|New York|4212|-7596|P|
+sJohnstown||US|Colorado|4034|-10491|P|
+sJomboy Shahri||UZ||3970|6709|P|
+sJorf||MA||3149|-441|P|
+sJoselândia||BR||-499|-4470|P|
+sJoshimath||IN||3056|7956|P|
+sJoure||NL||5297|580|P|
+sJoyabaj||GT||1499|-9080|P|
+sJoão Neiva||BR||-1976|-4039|P|
+sJuan L. Lacaze||UY||-3442|-5745|P|
+sJuan Morales||MX||1881|-9892|P|
+sJuan Rodríguez Clara||MX||1799|-9540|P|
+sJulfa||AZ||3895|4563|P|
+sJunction Area||CA||4367|-7947|P|
+sJunqan||IR||3215|5069|P|
+sJurema||BR||-872|-3614|P|
+sJuriquilla||MX||2071|-10046|P|
+sJustice||US||4174|-8784|P|
+sJuvignac||FR||4361|381|P|
+sJätkäsaari||FI||6016|2492|P|
+sJüterbog||DE||5200|1308|P|
+sJıbek joly||KZ||4337|7662|P|
+sJabicunda||GW||1232|-1455|O|
+sJacinto||BR||-1614|-4029|O|
+sJacinto City||US||2977|-9523|O|
+sJacinto Machado||BR||-2900|-4976|O|
+sJacksonville||US|Alabama|3381|-8576|O|
+sJadu||LY||3196|1203|O|
+sJahri||AZ||3935|4542|O|
+sJainpur||IN||2615|8334|O|
+sJali||IN||1399|7453|O|
+sJalpan de Serra||MX||2122|-9947|O|
+sJaltenco||MX||1975|-9909|O|
+sJamaat Shaim||MA||3235|-884|O|
+sJamba||AO||-1750|2267|O|
+sJandiala Sher Khan||PK||3182|7392|O|
+sJanów Lubelski||PL||5071|2241|O|
+sJardim Alegre||BR||-2418|-5169|O|
+sJardim do Seridó||BR||-658|-3677|O|
+sJataizinho||BR||-2325|-5098|O|
+sJatt||IL||3240|3504|O|
+sJawa||JO||3185|3594|O|
+sJawhar||IN||1991|7323|O|
+sJefferson||US|Louisiana|2997|-9015|O|
+sJefferson Hills||US||4029|-7993|O|
+sJem'at Oulad Abbou||MA||3311|-793|O|
+sJemappes||BE||5045|389|O|
+sJemeppe-sur-Meuse||BE||5062|550|O|
+sJensen Beach||US||2725|-8023|O|
+sJequeri||BR||-2046|-4267|O|
+sJerome||US||4272|-11452|O|
+sJerônimo Monteiro||BR||-2079|-4140|O|
+sJessen||DE||5179|1296|O|
+sJessheim||NO||6014|1118|O|
+sJesús Gómez Portugal (Margaritas)||MX||2200|-10229|O|
+sJeumont||FR||5030|410|O|
+sJiangchi||CN||2991|10803|O|
+sJibou||RO||4726|2326|O|
+sJijia||CN||2963|10553|O|
+sJilava||RO||4433|2608|O|
+sJilotepec de Molina Enríquez||MX||1995|-9953|O|
+sJimbolia||RO||4579|2072|O|
+sJindai||CN||3060|10770|O|
+sJinshan||CN|Çongçing|2967|10588|O|
+sJiran||IN||2431|7489|O|
+sJoaquim Távora||BR||-2350|-4993|O|
+sJobat||IN||2242|7457|O|
+sJobner||IN||2697|7539|O|
+sJobstown||IE||5328|-641|O|
+sJodoigne||BE||5072|487|O|
+sJohin||CI||580|-678|O|
+sJohnsonville||NZ||-4122|17480|O|
+sJoigny||FR||4798|340|O|
+sJoint Base Lewis McChord||US||4711|-12258|O|
+sJona Pur||IN||2847|7715|O|
+sJoniškis||LT||5624|2362|O|
+sJoppatowne||US||3941|-7636|O|
+sJordbro||SE||5915|1812|O|
+sJork||DE||5353|968|O|
+sJosé María Morelos||MX||1975|-8871|O|
+sJucati||BR||-871|-3649|O|
+sJunín||CO||478|-7502|O|
+sJuru||MY||531|10044|O|
+sJuruaia||BR||-2125|-4658|O|
+sJuruá||BR||-348|-6607|O|
+sJuscimeira||BR||-1605|-5488|O|
+sJuvisy-sur-Orge||FR||4868|238|O|
+sJódar||ES||3784|-335|O|
+sJózsef Attila-lakótelep||HU||4746|1912|O|
+sJa'fariyeh||IR||3477|5052|N|
+sJaborandi||BR|Bahia|-1362|-4447|N|
+sJabrayil||AZ||3940|4703|N|
+sJackson||US|Wyoming|4348|-11076|N|
+sJaclupan||PH||1030|12382|N|
+sJacobsdal||ZA||-2913|2477|N|
+sJadder Cemetery||YE||1547|4418|N|
+sJagnair||IN||2686|7760|N|
+sJagodno||PL||5105|1706|N|
+sJaguari||BR||-2950|-5469|N|
+sJaguaribara||BR||-546|-3846|N|
+sJahangirpur||IN||2818|7771|N|
+sJaitwari||IN||2472|8086|N|
+sJajce||BA||4434|1727|N|
+sJalalaqsi||SO||338|4560|N|
+sJaljulya||IL||3215|3495|N|
+sJallaram||IN||1872|7957|N|
+sJalqani||SD||1245|3422|N|
+sJaltenango de la Paz||MX||1587|-9272|N|
+sJamisa||GM||1342|-1672|N|
+sJandaíra||BR|Bahia|-1156|-3778|N|
+sJanikowo||PL||5275|1811|N|
+sJanpur||IN||2530|8488|N|
+sJaparatinga||BR||-909|-3526|N|
+sJapurá||BR|Paraná|-2347|-5255|N|
+sJapurá||BR|Amazonas|-183|-6660|N|
+sJaqueira||BR||-873|-3579|N|
+sJarville-la-Malgrange||FR||4867|620|N|
+sJasrana||IN||2724|7865|N|
+sJat Min Chuen||HK||2238|11419|N|
+sJati||PK||2435|6827|N|
+sJeannette||US||4033|-7962|N|
+sJefferson||US|Georgia|3412|-8357|N|
+sJennings||US|Louisiana|3022|-9266|N|
+sJequiá da Praia||BR||-1001|-3603|N|
+sJerez de los Caballeros||ES||3832|-677|N|
+sJerissa||TN||3585|863|N|
+sJerrabomberra||AU||-3538|14920|N|
+sJesenice||CZ||4997|1451|N|
+sJeseník||CZ||5023|1720|N|
+sJesup||US||3161|-8189|N|
+sJesuítas||BR||-2438|-5339|N|
+sJeyranbatan||AZ||4054|4966|N|
+sJhundpura||IN||2635|7750|N|
+sJiachuan||CN|Kansu|3470|10593|N|
+sJiajinlong||CN||2255|11391|N|
+sJialing||CN||3370|10620|N|
+sJiangzi|gyantse|CN||2892|8960|N|
+sJianping||CN||3104|10992|N|
+sJinshan||CN|Çongçing|2893|10710|N|
+sJinxi||CN||2939|10869|N|
+sJiquilisco||SV||1332|-8858|N|
+sJiquipilas||MX||1667|-9365|N|
+sJiraun Kasba||IN||2512|7866|N|
+sJocón||HN||1528|-8697|N|
+sJoka||IN||2245|8830|N|
+sJoondalup||AU||-3174|11577|N|
+sJordânia||BR||-1590|-4018|N|
+sJordão||BR||-943|-7188|N|
+sJorethang||IN||2711|8832|N|
+sJorge Jiménez Cantú||MX||1931|-9885|N|
+sJoutseno||FI||6112|2851|N|
+sJuana Díaz||PR||1805|-6651|N|
+sJuanacatlán||MX||2051|-10317|N|
+sJuayúa||SV||1384|-8975|N|
+sJucuapa||SV||1352|-8838|N|
+sJucuruçu||BR||-1684|-4016|N|
+sJumla||NP||2927|8218|N|
+sJunín||AR|Mendoza eyaleti|-3315|-6849|N|
+sJunín||EC||-93|-8021|N|
+sJunín de los Andes||AR||-3995|-7108|N|
+sJupille-sur-Meuse||BE||5065|563|N|
+sJuraqan||IR||3488|4855|N|
+sJurbarkas||LT||5508|2276|N|
+sJurbise||BE||5053|391|N|
+sJuripiranga||BR||-737|-3524|N|
+sJuru||BR||-754|-3782|N|
+sJuruena||BR||-1032|-5836|N|
+sJusto Daract||AR||-3386|-6518|N|
+sJyllinge||DK||5575|1210|N|
+sJánoshalma||HU||4630|1933|N|
+sJászapáti||HU||4752|2015|N|
+sJõhvi||EE||5936|2742|N|
+sJaba||PS||3232|3522|M|
+sJacarandas||MX||1950|-9685|M|
+sJaci||BR||-2088|-4957|M|
+sJaffrabad||IN||1269|7861|M|
+sJaijepur||IN||2183|8282|M|
+sJaisinghnagar||IN||2369|8139|M|
+sJaithari||IN|Madhya Pradeş|2321|7861|M|
+sJaithari||IN|Madhya Pradeş|2304|8180|M|
+sJalapilla||MX||1883|-9709|M|
+sJalasjärvi||FI||6249|2276|M|
+sJalhay||BE||5056|597|M|
+sJalukie||IN||2565|9366|M|
+sJamkaran||IR||3459|5091|M|
+sJamwa Ramgarh||IN||2702|7601|M|
+sJangalpur||IN||2383|8658|M|
+sJaponvar||BR||-1599|-4427|M|
+sJaporã||BR||-2389|-5440|M|
+sJardín||CO||560|-7582|M|
+sJarny||FR||4916|588|M|
+sJaro||PH||1118|12478|M|
+sJasai||IN||1893|7302|M|
+sJasper||US|Teksas|3092|-9400|M|
+sJasrasar||IN||2771|7381|M|
+sJastrowie||PL||5342|1682|M|
+sJati||BR||-769|-3901|M|
+sJauru||BR||-1534|-5887|M|
+sJaçanã||BR|Paraíba|-643|-3620|M|
+sJefferson||US|Wisconsin|4301|-8881|M|
+sJefferson City||US|Tennessee|3612|-8349|M|
+sJeffries Point||US||4237|-7103|M|
+sJena||IN||2368|8602|M|
+sJericó||BR||-655|-3781|M|
+sJericó||CO||579|-7579|M|
+sJersey Village||US||2989|-9556|M|
+sJerseyville||US||3912|-9033|M|
+sJerécuaro||MX||2015|-10051|M|
+sJesús Gómez Portugal||MX||2200|-10229|M|
+sJesús María||MX|Jalisco|2061|-10222|M|
+sJetpur||IN|Gucerat|2234|7384|M|
+sJhagra Pt.III||IN||2604|8996|M|
+sJhagrakhand||IN||2319|8220|M|
+sJhakal Mandi||IN||2981|7582|M|
+sJhulasan||IN||2333|7247|M|
+sJiahe||CN||3409|10438|M|
+sJiangkou||CN|Kansu|3406|10510|M|
+sJieshoucun||TW||2615|11995|M|
+sJilong||CN||2972|10801|M|
+sJilotzingo||MX||1987|-9906|M|
+sJinonice||CZ||5005|1438|M|
+sJoane||PT||4144|-841|M|
+sJocotitlán||MX||1971|-9979|M|
+sJocotán||GT||1482|-8939|M|
+sJohnstown||US|New York|4301|-7437|M|
+sJoița||RO||4449|2585|M|
+sJonacatepec||MX||1868|-9880|M|
+sJordan||PH||1066|12260|M|
+sJouy-en-Josas||FR||4876|217|M|
+sJuarez Távora||BR||-717|-3558|M|
+sJudenburg||AT||4717|1467|M|
+sJulfa||IR||3894|4563|M|
+sJuli||PE||-1622|-6945|M|
+sJuncos||PR||1823|-6592|M|
+sJuprelle||BE||5071|553|M|
+sJuranda||BR||-2442|-5284|M|
+sJuyom||IR||2825|5398|M|
+sJászárokszállás||HU||4764|1998|M|
+sJa'farabad||IR||3943|4809|L|
+sJabera||IN||2356|7968|L|
+sJabłonna||PL||5238|2092|L|
+sJackson||US|Wisconsin|4332|-8817|L|
+sJacuí||BR||-2102|-4674|L|
+sJafarpur Kalan||IN||2859|7692|L|
+sJagannathpur||IN||2222|8564|L|
+sJagersfontein||ZA||-2976|2543|L|
+sJainur||IN||1937|7891|L|
+sJajang||IN||2194|8544|L|
+sJakhal||IN||2980|7582|L|
+sJalah||IN||2624|9172|L|
+sJaltepec||MX|Hidalgo|2012|-9842|L|
+sJam||IN||1919|7828|L|
+sJam Sahib||PK||2630|6863|L|
+sJambanjali||GM||1328|-1673|L|
+sJambeiro||BR||-2325|-4569|L|
+sJamunamukh||IN||2610|9274|L|
+sJandaíra||BR|Rio Grande do Norte|-536|-3613|L|
+sJangada||BR||-1524|-5649|L|
+sJansenville||ZA||-3294|2467|L|
+sJaraguari||BR||-2014|-5440|L|
+sJaraíz de la Vera||ES||4006|-575|L|
+sJardas al Abid||LY||3230|2099|L|
+sJardim||BR|Ceará|-346|-3906|L|
+sJarhi||IN||2336|8304|L|
+sJarod||IN||2244|7333|L|
+sJarovnice||SK||4906|2106|L|
+sJatobá||BR|Maranhão|-582|-4422|L|
+sJaworze||PL||4979|1895|L|
+sJean-Médecin||FR||4370|727|L|
+sJegunovce||MK||4207|2112|L|
+sJelin||IR||3685|5454|L|
+sJemna||TN||3358|901|L|
+sJenah||IR||2702|5428|L|
+sJenbach||AT||4739|1177|L|
+sJennings Lodge||US||4539|-12261|L|
+sJepelacio||PE||-612|-7695|L|
+sJequitaí||BR||-1724|-4445|L|
+sJerónimos||ES||4041|-369|L|
+sJessup||US||3915|-7678|L|
+sJesteburg||DE||5331|995|L|
+sJesús María Garza||MX||1640|-9329|L|
+sJesús de Otoro||HN||1449|-8798|L|
+sJettingen-Scheppach||DE||4839|1044|L|
+sJiangtai||CN||3409|10441|L|
+sJiazhou||CN||2257|11390|L|
+sJiegan||CN||3329|10510|L|
+sJikamshi||NG||1217|777|L|
+sJimaní||DO||1849|-7185|L|
+sJimena de la Frontera||ES||3644|-545|L|
+sJimenez||PH||834|12384|L|
+sJindabyne||AU||-3642|14862|L|
+sJindong||CN|Çongçing|2920|10885|L|
+sJinjing||CN||2458|11860|L|
+sJiribam||IN||2480|9312|L|
+sJiyugaoka||JP||3561|13967|L|
+sJoaquín Suárez||UY||-3474|-5603|L|
+sJockgrim||DE||4909|827|L|
+sJohnson Lane||US||3905|-11972|L|
+sJokela||FI||6055|2496|L|
+sJokiniemi||FI||6057|2646|L|
+sJolalpan||MX||1832|-9884|L|
+sJonuta||MX||1809|-9214|L|
+sJoshua Tree||US||3413|-11631|L|
+sJoubertina||ZA||-3383|2386|L|
+sJovim||PT||4111|-852|L|
+sJoviânia||BR||-1781|-4961|L|
+sJowzdan||IR||3256|5137|L|
+sJrvezh||AM||4019|4462|L|
+sJuigné||FR||4772|-39|L|
+sJujil||IR||3257|5149|L|
+sJulis||IL||3294|3518|L|
+sJumelles||FR||4744|-10|L|
+sJunco do Seridó||BR||-700|-3671|L|
+sJurançon||FR||4329|-39|L|
+sJussara||BR|Paraná|-2362|-5247|L|
+sJussiape||BR||-1352|-4159|L|
+sJustiniano Posse||AR||-3288|-6268|L|
+sJuti||BR||-2286|-5460|L|
+sJuárez||MX||1761|-9319|L|
+sJämsänkoski||FI||6192|2517|L|
+sJóia||BR||-2865|-5412|L|
+sJõgeva||EE||5875|2639|L|
+sJørpeland||NO||5902|604|L|
+sJœuf||FR||4923|602|L|
+sJablanica||BA||4366|1776|K|
+sJablunkov||CZ||4958|1876|K|
+sJaborandi||BR|São Paulo|-2069|-4841|K|
+sJaboti||BR||-2374|-5008|K|
+sJackson||US|Ohio|3905|-8264|K|
+sJacuípe||BR||-884|-3546|K|
+sJade||DE||5333|820|K|
+sJagadapatnam||IN||997|7919|K|
+sJahnsdorf||DE||5075|1285|K|
+sJainagar||IN|Jharkhand|2366|8532|K|
+sJakar||BT||2755|9075|K|
+sJakomäki||FI||6026|2508|K|
+sJala||MX||2110|-10444|K|
+sJalgaon||IN|Maharaştra|1774|7319|K|
+sJaltocan||MX||2113|-9854|K|
+sJames Calata||ZA||-3112|2681|K|
+sJames City||US||3509|-7703|K|
+sJames Island||US||3272|-7996|K|
+sJamesburg||US||4035|-7444|K|
+sJamestown||US|Rhode Island|4150|-7137|K|
+sJamisontown||AU||-3377|15068|K|
+sJamma'in||PS||3213|3520|K|
+sJamul||US||3272|-11688|K|
+sJan-Phyl Village||US||2801|-8177|K|
+sJandaia||BR||-1705|-5015|K|
+sJaniópolis||BR||-2414|-5278|K|
+sJanja||BA||4467|1925|K|
+sJannali||AU||-3402|15106|K|
+sJannat Makan||IR||3218|4882|K|
+sJannatah||PS||3167|3522|K|
+sJanzé||FR||4796|-150|K|
+sJarikaba||SR||581|-5533|K|
+sJarjapupeta||IN||1818|8344|K|
+sJassans-Riottier||FR||4598|476|K|
+sJastrebarsko||HR||4567|1565|K|
+sJaumave||MX||2341|-9938|K|
+sJaunay-Clan||FR||4669|37|K|
+sJavier Rojo Gómez||MX||2007|-9842|K|
+sJawala Mukhi||IN||3187|7632|K|
+sJayanca||PE||-639|-7982|K|
+sJean-Rabel||HT||1985|-7319|K|
+sJeanerette||US||2991|-9166|K|
+sJebilat||KE||-69|3507|K|
+sJeceaba||BR||-2053|-4399|K|
+sJedlicze||PL||4972|2165|K|
+sJemeppe-sur-Sambre||BE||5047|467|K|
+sJenipapo de Minas||BR||-1708|-4226|K|
+sJequitibá||BR||-1924|-4403|K|
+sJetibá||BR||-2002|-4068|K|
+sJeżowe||PL||5037|2213|K|
+sJhagarwas||IN||2691|7431|K|
+sJhompra||IN||2183|8557|K|
+sJianjiang||CN||2655|11976|K|
+sJijila||RO||4530|2815|K|
+sJilemnice||CZ||5061|1551|K|
+sJilikul||TJ||3749|6853|K|
+sJilma||TN||3527|942|K|
+sJima Abajo||DO||1913|-7038|K|
+sJindong||CN|Kansu|3391|10631|K|
+sJiushixia||CN||2252|11405|K|
+sJoca Marques||BR||-350|-4243|K|
+sJogindarnagar||IN||3199|7679|K|
+sJohanngeorgenstadt||DE||5043|1271|K|
+sJohnsburg||US||4238|-8824|K|
+sJonage||FR||4580|505|K|
+sJordan||US||4467|-9363|K|
+sJordanstown||GB||5468|-590|K|
+sJoseni||RO||4670|2550|K|
+sJoshua||US||3246|-9739|K|
+sJosé Boiteux||BR||-2696|-4963|K|
+sJosé da Penha||BR||-632|-3828|K|
+sJua||IN||1553|7395|K|
+sJuan Díaz Covarrubias||MX||1816|-9519|K|
+sJuan de Herrera||DO||1887|-7124|K|
+sJuankoski||FI||6306|2833|K|
+sJuchipila||MX||2141|-10312|K|
+sJudendorf||AT||4740|1510|K|
+sJujo-nakahara||JP||3577|13972|K|
+sJulayjilah||SA||2550|4960|K|
+sJunction City||US|Oregon|4422|-12321|K|
+sJussari||BR||-1519|-3950|K|
+sJusticia||ZA||-2488|3141|K|
+sJutaí||BR||-518|-6890|K|
+sJuva||FI||6190|2785|K|
+sJuvenília||BR||-1426|-4416|K|
+sJuá dos Vieiras||BR||-353|-4130|K|
+sJánossomorja||HU||4779|1714|K|
+sJászkisér||HU||4745|2022|K|
+sJászladány||HU||4737|2017|K|
+sJärna||SE||5909|1757|K|
+sJöhlingen||DE||4903|857|K|
+sJúlio Borges||BR||-1033|-4424|K|
+sJaba||SY||3316|3593|J|
+sJabat||MH||775|16898|J|
+sJabor||MH||592|16964|J|
+sJacaré dos Homens||BR||-964|-3720|J|
+sJacou||FR||4366|391|J|
+sJakiri||CM||610|1065|J|
+sJaltepec||MX|Meksika|1973|-9863|J|
+sJam Khaneh||IR||3659|5326|J|
+sJamestown||SH||-1592|-572|J|
+sJanagdong||PH||1390|12151|J|
+sJanjanbureh||GM||1354|-1476|J|
+sJanopol||PH||1409|12109|J|
+sJanowiec Wielkopolski||PL||5276|1749|J|
+sJapi||BR||-646|-3595|J|
+sJaramataia||BR||-966|-3700|J|
+sJardin Exotique||MC||4373|741|J|
+sJargalant||MN||4693|9109|J|
+sJaworzyna Śląska||PL||5091|1643|J|
+sJayuya||PR||1822|-6659|J|
+sJebel||RO||4556|2121|J|
+sJedlina-Zdrój||PL||5072|1635|J|
+sJelah||BA||4465|1796|J|
+sJestetten||DE||4765|857|J|
+sJesuânia||BR||-2200|-4529|J|
+sJiangpan||CN||3378|10436|J|
+sJicaltepec Autopan||MX||1937|-9964|J|
+sJindalee||AU||-2753|15294|J|
+sJiuxiangling||CN||2259|11395|J|
+sJones||PH||1656|12170|J|
+sJonesborough||US||3629|-8247|J|
+sJordan Springs||AU||-3372|15073|J|
+sJordanów||PL||4965|1983|J|
+sJosenii Bârgăului||RO||4722|2468|J|
+sJoshipur||IN||2196|8608|J|
+sJosé Pedro Varela||UY||-3345|-5454|J|
+sJouars-Pontchartrain||FR||4879|190|J|
+sJoão Teves||CV||1507|-2359|J|
+sJuazeiro do Piauí||BR||-517|-4171|J|
+sJubilee||CA||4843|-12333|J|
+sJunco do Maranhão||BR||-188|-4607|J|
+sJungapeo de Juárez||MX||1946|-10049|J|
+sJurby||IM||5436|-452|J|
+sJurilovca||RO||4477|2887|J|
+sJurovski Dol||SI||4661|1578|J|
+sJuršinci||SI||4649|1597|J|
+sJääli||FI||6509|2569|J|
+sJílové||CZ||5076|1410|J|
+sJílové u Prahy||CZ||4990|1449|J|

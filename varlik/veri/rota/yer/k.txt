@@ -1,0 +1,4832 @@
+sKinşasa|kinshasa|CD||-433|1531|4|
+sKaraçi|karachi|PK||2486|6701|2|
+sKahire|cairo;al qahirah|EG||3006|3125|1|
+lBusan Limanı|pusan|KR||3510|12903|y|KRPUS
+lKalküta Limanı||IN||2254|8830|y|INCCU
+lKaohsiung Limanı||TW||2262|12025|y|TWKHH
+lKazablanka Limanı|dar el beida;casablanca|MA||3360|-762|y|MACAS
+lKeelung Limanı|taipei|TW||2513|12177|y|TWKEL
+lKlang Limanı|kuala lumpur|MY||300|10140|y|MYPKG
+lKobe Limanı|osaka|JP||3465|13518|y|JPUKB
+lKopenhag Limanı|copenhagen|DK||5570|1262|y|DKCPH
+lKotka Limanı||FI||6047|2697|y|FIKTK
+lİncheon Limanı|inch on;seul|KR||3747|12662|y|KRINC
+sBangkok|krung thep|TH||1375|10050|x|
+sKalküta|kolkata|IN||2256|8836|x|
+sKano||NG||1200|852|x|
+sKabil|kabul|AF||3453|6917|w|
+sKunming||CN||2504|10272|w|
+sKazablanka|casablanca;dar el beida|MA||3359|-761|v|
+lAktau Limanı||KZ||4360|5120|u|KZAAU
+lAşdod Limanı|kudus|IL||3182|3465|u|ILASH
+lGwangyang Limanı|changwon|KR||3491|12775|u|KRKAN
+sKanpur||IN||2647|8035|u|
+sKaohsiung||TW||2262|12031|u|
+lKaraçi Limanı|karachi|PK||2478|6698|u|PKKHI
+sKiev|kyiv|UA||5045|3052|u|
+lKingston Limanı||JM||1797|-7678|u|JMKIN
+lKlaipėda Limanı||LT||5572|2112|u|LTKLJ
+lKocaeli Limanı|umraniye|TR||4076|2972|u|TRIZT
+lKochi (Cochin) Limanı|cochin;kanayannur|IN||997|7626|u|INCOK
+lKolombo Limanı|colombo|LK||695|7985|u|LKCMB
+lKoper Limanı||SI||4555|1373|u|SIKOP
+lKribi Limanı||CM||273|987|u|CMKBI
+lKurık Limanı||KZ||4318|5165|u|KZKUR
+lKöstence Limanı|constanta|RO||4417|2865|u|ROCND
+lMombasa Limanı||KE||-407|3967|u|KEMBA
+lPenang Limanı|kota kuala muda|MY||542|10035|u|MYPEN
+lPort Qasim Limanı|karaci|PK||2477|6735|u|PKBQM
+lSihanoukville Limanı||KH||1063|10350|u|KHKOS
+lŞuaybe Limanı|ahmedi|KW||2903|4817|u|KWSAA
+lŞuveyh Limanı|ahmedi|KW||2935|4792|u|KWSWK
+sKumasi||GH||669|-162|t|
+sHartum|khartoum;al khartum|SD||1555|3253|s|
+sKonakri|conakry|GN||954|-1368|s|
+sKowloon||HK||2232|11418|s|
+sKunshan||CN||3138|12095|s|
+sKaduna||NG||1053|744|r|
+sKakamega||KE||28|3475|r|
+sKallakurichi||IN||1173|7896|r|
+sKampala||UG||32|3258|r|
+sGwangju|kwangju|KR|Güney Jeolla|3515|12692|q|
+sHarkov|kharkiv|UA||4998|3625|q|
+sKaifeng||CN||3480|11431|q|
+sKatmandu|kathmandu|NP||2770|8532|q|
+sKawasaki||JP|Kanagawa ili|3552|13972|q|
+lKawasaki Limanı|kawasaki ko;tokyo|JP||3550|13977|q|JPKWS
+sKayseri||TR||3873|3549|q|
+sKerec|karaj|IR||3583|5099|q|
+sKetta|quetta|PK||3018|6700|q|
+sKhulna||BD||2281|8956|q|
+lKiel Limanı||DE||5432|1013|q|DEKEL
+sKobe||JP||3469|13518|q|
+lKokkola Limanı||FI||6385|2302|q|FIKOK
+sKonya||TR||3787|3248|q|
+sKuala Lumpur||MY||314|10169|q|
+sKyoto||JP||3502|13575|q|
+sMakassar|kota makassar ujung pandang|ID||-515|11943|q|
+lMalmö Limanı|kopenhag|SE||5562|1298|q|SEMMA
+lNagazaki Limanı|nagasaki;kumamoto|JP||3272|12985|q|JPNGS
+lSiraküza Limanı|syracuse;siracusa;katanya|IT||3705|1528|q|ITSIR
+sKalyan||IN||1924|7314|p|
+sKananga||CD||-590|2242|p|
+sKazan||RU||5579|4912|p|
+sKerbela|karbala|IQ||3262|4402|p|
+sKisangani||CD||52|2519|p|
+sKopenhag|copenhagen|DK||5568|1257|p|
+sSamara|kuybyskev|RU||5321|5014|p|
+sGoyang|goyang si;koyang|KR||3766|12684|o|
+sKennedy||CO||462|-7415|o|
+sKerkük|kirkuk|IQ||3547|4439|o|
+sKhartoum North||SD||1565|3253|o|
+sKigali||RW||-195|3006|o|
+sKota||IN|Racasthan|2518|7584|o|
+sKrasnoyarsk||RU||5604|9293|o|
+sKudüs|jerusalem|IL||3177|3522|o|
+sKöln|cologne|DE||5093|695|o|
+sKampung Baru Subang||MY||315|10153|n|
+sKanayannur||IN||997|7627|n|
+sKingston||JM||1800|-7679|n|
+sKitakyushu||JP||3385|13085|n|
+sKraków||PL||5006|1994|n|
+sKrasnodar||RU||4505|3898|n|
+sKum|qom|IR||3464|5088|n|
+lAugusta Limanı|katanya|IT||3722|1523|m|ITAUG
+lConakry Limanı|konakri|GN||952|-1372|m|GNCKY
+lFukui Limanı|fukui ko;kanazawa|JP||3618|13610|m|JPFKJ
+lGrimsby Limanı|kingston upon hull|GB||5358|-7|m|GBGSY
+lHelsingborg Limanı|kopenhag|SE||5604|1269|m|SEHEL
+lHull Limanı|kingston upon hull;kingston upon hull|GB||5375|-28|m|GBHUL
+lHürremşehr Limanı|khorramshahr;basra|IR||3043|4818|m|IRKHO
+lKagoshima Limanı|kagoshima ko|JP||3158|13057|m|JPKOJ
+lKaliningrad Limanı||RU||5470|2048|m|RUKGD
+lKandiye Limanı|heraklion;iraklion;irakleion|GR||3535|2515|m|GRHER
+lKarlsborg Limanı||SE||6580|2328|m|SEKXV
+lKarlshamn Limanı||SE||5615|1487|m|SEKAN
+lKaskinen Limanı||FI||6238|2123|m|FIKAS
+lKatanya Limanı|catania|IT||3750|1510|m|ITCTA
+sKikolo||AO||-878|1333|m|
+lKochi Limanı|kochi ko|JP||3350|13357|m|JPKCZ
+sKolwezi||CD||-1071|2547|m|
+lKorfu Limanı|kerkira|GR||3962|1993|m|GRCFU
+lKota Kinabalu Limanı||MY||598|11607|m|MYBKI
+lKristinestad Limanı||FI||6228|2140|m|FIKRS
+sKumamoto||JP||3281|13069|m|
+lKure Limanı|hirosima|JP||3423|13255|m|JPKRE
+lKushiro Limanı|kushiro ko|JP||4298|14437|m|JPKUH
+lKårstø Limanı||NO||5927|552|m|NOKAR
+sKüçükçekmece||TR|İstanbul|4099|2877|m|
+lMakassar Limanı|ujung pandang;kota makassar ujung pandang|ID||-513|11940|m|IDUPG
+lMasan Limanı|busan|KR||3518|12857|m|KRMAS
+lMokpo Limanı|gwangju|KR||3478|12638|m|KRMOK
+lPyeongtaek Limanı|pyeongtaek hang;suwon|KR||3700|12680|m|KRPTK
+lUlsan Limanı|busan|KR||3545|12940|m|KRUSN
+sHabarovsk|khabarovsk|RU||4846|13510|l|
+sKagoshima||JP||3157|13055|l|
+sKatsina||NG||1299|760|l|
+sKawaguchi||JP|Saitama ili|3581|13971|l|
+sKirman|kerman|IR||3028|5708|l|
+sKirmanşah|kermanshah|IR||3431|4706|l|
+sKitwe||ZM||-1280|2821|l|
+sKişinev|chisinau|MD||4701|2886|l|
+sKochi||IN||994|7626|l|
+sKolombo|colombo|LK||694|7985|l|
+sKryvyi Rih|kryvyy rih|UA||4791|3339|l|
+sKalaburagi|gulbarga|IN||1734|7684|k|
+sKalininskiy||RU||6000|3039|k|
+sKampung Larkin Lama||MY||150|10374|k|
+sKandehar|kandahar|AF||3161|6571|k|
+sKaragandy||KZ||4980|7310|k|
+sKarol Bagh||IN||2865|7719|k|
+sKasur||PK||3112|7445|k|
+sKaşgar|kashgar;kashgar city|CN||3947|7599|k|
+sKemerovo||RU||5535|8610|k|
+sKikwit||CD||-504|1882|k|
+sKimhae||KR||3523|12888|k|
+sKirov|vyatka|RU|Kirov Oblastı|5860|4966|k|
+sKolhapur||IN||1670|7423|k|
+sKorla||CN||4176|8615|k|
+sKota Bharu||MY||612|10224|k|
+sKota Damansara||MY||315|10158|k|
+sKota Kinabalu||MY||597|11607|k|
+sKota Kuala Muda||MY||559|10037|k|
+sKoto||JP||3278|13075|k|
+sKozhikode||IN||1125|7578|k|
+sKuantan||MY||381|10333|k|
+sKurashiki||JP||3458|13377|k|
+sBryansk|klintsy|RU||5327|3432|j|
+sKahama||TZ||-383|3260|j|
+sKaliningrad||RU||5471|2051|j|
+sKampung Kangkar Teberau||MY||153|10375|j|
+sKanazawa||JP||3660|13662|j|
+sKansas City||US|Missouri|3910|-9458|j|
+sKarabağlar||TR|İzmir|3838|2713|j|
+sKashiwa||JP||3586|13998|j|
+sKatsushika||JP||3573|13985|j|
+sKenitra||MA||3426|-658|j|
+sKima Kieza||AO||-883|1330|j|
+sKira||UG||40|3263|j|
+sKom Ombo||EG||2448|3295|j|
+sKonstantin|constantine|DZ||3636|661|j|
+sKorba||IN||2235|8270|j|
+sKorhogo||CI||946|-563|j|
+sKoumassi||CI||530|-397|j|
+sKowloon City||HK||2233|11419|j|
+sKuala Terengganu||MY||533|10314|j|
+sKupang||ID||-1017|12361|j|
+sKurnool||IN||1583|7804|j|
+sKursk||RU||5173|3618|j|
+hAbeid Amani Karume Havalimanı|zengibar;zanzibar;amani;karume|TZ|Zengibar|-622|3922|i|ZNZ
+hAhmad Shah Baba Havalimanı|kandahar;shah;baba;kandehar|AF|Kandehar|3151|6585|i|KDH
+hAhmed Sékou Touré Havalimanı|toure;konakri;sekou;conakry|GN|Konakri|958|-1361|i|CKY
+hAkhmat Kadyrov Grozny Havalimanı|grozni;kadyrov;grozny|RU|Grozni|4339|4570|i|GRV
+hAlexander Kartveli Batumi Havalimanı|batum;batumi;kartveli|GE||4161|4160|i|BUS
+hAlexei Leonov Kemerovo Havalimanı|kemerovo;leonov|RU||5527|8611|i|KEJ
+hArgyle Havalimanı|kingstown|VC|Kingstown|1316|-6115|i|SVD
+hAstrahan Narimanovo Boris M. Kustodiev Havalimanı|boris;kustodiev;narimanovo;astrakhan|RU||4628|4801|i|ASF
+hAyatollah Hashemi Rafsanjani Havalimanı|kirman;kerman;rafsanjani;hashemi|IR|Kirman|3027|5695|i|KER
+hBacha Khan Havalimanı|peshawar;pesaver;khan|PK|Peşaver|3399|7151|i|PEW
+hBaikonur Krayniy Havalimanı|krayniy|KZ||4562|6321|i|BXY
+hBalıkesir Koca Seyit Havalimanı|seyit;koca;edremit|TR|Edremit|3955|2701|i|EDO
+hBandaranaike Colombo Havalimanı|kolombo;colombo|LK|Kolombo|718|7988|i|CMB
+hBangoka Havalimanı|kisangani|CD|Kisangani|48|2534|i|FKI
+hBari Karol Wojtyła Havalimanı|karol;wojtyla|IT||4114|1676|i|BRI
+hBiskra - Mohamed Khider Havalimanı|mohamed;khider|DZ||3479|574|i|BSK
+hBoryspil Havalimanı||UA||5035|3089|i|KBP
+hCassidy Havalimanı|kiritimati|KI|Kiritimati|199|-15735|i|CXI
+lChongjin Limanı|ch ongjin|KP||4177|12982|i|KPCHO
+hCincinnati Northern Kentucky Havalimanı|kentucky;northern;cincinnati covington|US||3905|-8467|i|CVG
+hCochin Havalimanı|kochi|IN|Kochi|1015|7640|i|COK
+hCorfu Ioannis Kapodistrias Havalimanı|ioannis;kerkyra;kapodistrias|GR|Kerkyra|3960|1991|i|CFU
+sCuíto|kuito|AO||-1238|1693|i|
+hDavid the Builder Kutaisi Havalimanı|kopitnari;builder;kutaisi|GE|Kopitnari|4218|4249|i|KUT
+hDenpasar I Gusti Ngurah Rai Havalimanı|ngurah;kuta;gusti|ID|Kuta|-875|11517|i|DPS
+hEllison Onizuka Kona at Keāhole Havalimanı|keahole;onizuka;kailua kona;kona|US|Kailua-Kona|1974|-15605|i|KOA
+hFlamingo Havalimanı|kralendijk|BQ|Kralendijk|1213|-6827|i|BON
+hGuilin Liangjiang Havalimanı|liangjiang|CN||2522|11004|i|KWL
+hGuiyang Longdongbao Havalimanı|longdongbao|CN||2654|10680|i|KWE
+lHaeju Limanı|haeju hang|KP||3800|12570|i|KPHAE
+hHartum Havalimanı|khartoum|SD||1559|3255|i|KRT
+lHasab Limanı|khawr khasab|OM||2622|5623|i|OMKHS
+hHerat - Khwaja Abdullah Ansari Havalimanı|khwaja;abdullah;ansari;guzara|AF|Guzara|3421|6223|i|HEA
+lHerson Limanı|kherson|UA||4662|3260|i|UAKHE
+lHolmsk Limanı|kholmsk|RU||4705|14205|i|RUKHO
+hHong Kong Havalimanı|kong|HK||2231|11391|i|HKG
+hHosea Kutako Havalimanı|kutako;windhoek|NA|Windhoek|-2248|1747|i|WDH
+lHungnam Limanı||KP||3983|12762|i|KPHGM
+hImam Khomeini Havalimanı|tehran;tahran;khomeini|IR|Tahran|3542|5115|i|IKA
+hIreland West Knock Havalimanı|knock;charlestown|IE|Charlestown|5391|-882|i|NOC
+hJinnah Havalimanı|karachi;karaci|PK|Karaçi|2491|6716|i|KHI
+hJohn F. Kennedy Havalimanı|new york;kennedy|US|New York|4064|-7378|i|JFK
+hJomo Kenyatta Havalimanı|nairobi;kenyatta|KE|Nairobi|-132|3693|i|NBO
+hKabil Havalimanı|kabul|AF||3457|6921|i|KBL
+sKadapa||IN||1448|7882|i|
+hKadena Havalimanı|okinawa|JP|Okinawa|2635|12777|i|DNA
+hKaduna Havalimanı||NG||1070|732|i|KAD
+hKagoshima Havalimanı||JP||3180|13072|i|KOJ
+hKahire Havalimanı|cairo|EG||3011|3140|i|CAI
+sKahramanmaraş||TR||3758|3693|i|
+hKahului Havalimanı||US||2090|-15643|i|OGG
+sKakinada||IN||1696|8224|i|
+lKalamata Limanı||GR||3702|2212|i|GRKLX
+sKalemyo||MM||2319|9406|i|
+hKalibo Havalimanı|kalibo poblacion|PH|Kalibo (poblacion)|1168|12238|i|KLO
+sKaluga||RU||5453|3627|i|
+lKalundborg Limanı||DK||5568|1110|i|DKKAL
+lKamaishi Limanı|kamaishi ko|JP||3927|14190|i|JPKIS
+lKamarajar Port Limanı|kamarajar|IN||1326|8034|i|INENR
+hKamuzu Havalimanı|lumbadzi|MW|Lumbadzi|-1379|3378|i|LLW
+lKanazawa Limanı||JP||3662|13660|i|JPKNZ
+hKandiye Nikos Kazantzakis Havalimanı|heraklion;nikos;kazantzakis|GR||3534|2518|i|HER
+lKandla Limanı||IN||2303|7022|i|INIXY
+hKannur Havalimanı||IN||1192|7554|i|CNN
+hKansai Havalimanı|osaka|JP|Osaka|3443|13524|i|KIX
+hKansas City Havalimanı||US||3930|-9471|i|MCI
+hKaohsiung Havalimanı||TW||2258|12035|i|KHH
+lKarabiga Limanı||TR||4041|2731|i|TRKBG
+lKaradeniz Ereğli Limanı||TR||4130|3141|i|TRERE
+lKarasu Limanı||TR||4112|3069|i|TRKRS
+lKaratsu Limanı||JP||3348|12997|i|JPKAR
+lKarlovasi Limanı|neon karlovas|GR||3780|2668|i|GRKAR
+hKarlsruhe Baden-Baden Havalimanı|rheinmunster;baden|DE|Rheinmünster|4878|808|i|FKB
+hKasane Havalimanı||BW||-1783|2517|i|BBK
+lKashima Limanı|kashima ko|JP||3593|14070|i|JPKSM
+sKassala||SD||1545|3640|i|
+hKassel Havalimanı|calden|DE|Calden|5142|939|i|KSF
+hKatanya-Fontanarossa Havalimanı|catania;fontanarossa|IT||3747|1507|i|CTA
+hKatowice Wojciech Korfanty Havalimanı|korfanty;wojciech|PL||5048|1908|i|KTW
+hKaunas Havalimanı||LT||5496|2409|i|KUN
+hKavala Alexander the Great Havalimanı|great;alexander|GR||4091|2462|i|KVA
+lKavala Limanı||GR||4093|2440|i|GRKVA
+lKavieng Limanı|kavieng harbor|PG||-258|15080|i|PGKVG
+sKawagoe||JP||3591|13949|i|
+lKawaihae Limanı||US||2003|-15583|i|USKWH
+hKayseri Erkilet Havalimanı|erkilet|TR||3877|3550|i|ASR
+hKazan Havalimanı||RU||5561|4928|i|KZN
+hKaşgar Laining Havalimanı|laining;kashgar|CN||3954|7602|i|KHG
+sKeelung||TW||2513|12174|i|
+hKefalonia "Anna Pollatou" Havalimanı|pollatou;anna;kefallinia island|GR|Kefallinia Island|3812|2050|i|EFL
+lKefe Limanı|feodosiya|UA||4502|3543|i|UAFEO
+hKeflavik Havalimanı|reykjavik|IS|Reykjavík|6399|-2261|i|KEF
+hKelowna Havalimanı||CA||4996|-11938|i|YLW
+lKemi Limanı||FI||6573|2457|i|FIKEM
+hKempegowda Bengaluru Havalimanı|bengaluru|IN||1320|7771|i|BLR
+sKendari||ID||-398|12252|i|
+lKenitra Limanı||MA||3430|-660|i|MANNA
+hKenneth Kaunda Havalimanı|kaunda;lusaka|ZM|Lusaka|-1533|2845|i|LUN
+hKerkük Havalimanı|kirkuk|IQ||3547|4435|i|KIK
+lKerç Limanı|kerch|UA||4535|3648|i|UAKEH
+lKetchikan Limanı||US||5533|-13165|i|USKTN
+hKetta Havalimanı|quetta|PK||3025|6694|i|UET
+lKey West Limanı||US||2455|-8182|i|USEYW
+sKhamis Mushait||SA||1830|4273|i|
+hKhrabrovo Havalimanı|kaliningrad|RU|Kaliningrad|5489|2060|i|KGD
+lKieta Limanı||PG||-622|15563|i|PGKIE
+hKigali Havalimanı||RW||-197|3014|i|KGL
+hKilimanjaro Havalimanı|arusha|TZ|Arusha|-343|3707|i|JRO
+lKilroot Limanı||GB||5473|-572|i|GBKLR
+hKimberley Havalimanı||ZA||-2881|2476|i|KIM
+hKing Abdulaziz Havalimanı|dhahran;zahran;abdulaziz|SA|Zahran|2627|5015|i|DHA
+hKing Abdulaziz Havalimanı|abdulaziz;jeddah;cidde|SA|Cidde|2168|3916|i|JED
+hKing Fahd Havalimanı|fahd;ad dammam|SA|Ad Dammam|2647|4980|i|DMM
+hKing Hussein Havalimanı|hussein;aqaba;akabe|JO|Akabe|2961|3502|i|AQJ
+hKing Khalid Havalimanı|khalid;riyadh;riyad|SA|Riyad|2496|4670|i|RUH
+hKing Mswati III Havalimanı|mswati;mpaka|SZ|Mpaka|-2636|3172|i|SHO
+hKing Phalo Havalimanı|phalo;east london|ZA|East London|-3304|2783|i|ELS
+hKing Shaka Havalimanı|shaka;durban|ZA|Durban|-2961|3112|i|DUR
+lKing's Lynn Limanı||GB||5275|40|i|GBKLN
+lKingstown Limanı||VC||1315|-6123|i|VCKTN
+lKinuura Limanı|kinuura ko|JP||3485|13695|i|JPKNU
+lKirkenes Limanı||NO||6973|3007|i|NOKKN
+hKiruna Havalimanı||SE||6782|2034|i|KRN
+hKish Havalimanı|kish island|IR|Kish Island|2653|5398|i|KIH
+sKisumu||KE||-10|3476|i|
+hKisumu Havalimanı||KE||-9|3473|i|KIS
+hKitakyushu Havalimanı||JP||3385|13104|i|KKJ
+hKittilä Havalimanı||FI||6770|2485|i|KTT
+hKişinev Havalimanı|chisinau|MD||4693|2893|i|RMO
+hKlagenfurt Havalimanı|klagenfurt am worthersee|AT||4664|1434|i|KLU
+hKobe Havalimanı||JP||3463|13522|i|UKB
+hKocand Havalimanı|khujand|TJ||4022|6969|i|LBD
+hKochi Ryoma Havalimanı|nankoku;ryoma|JP|Nankoku|3355|13367|i|KCZ
+lKodiak Limanı||US||5778|-15240|i|USADQ
+lKolding Limanı||DK||5548|950|i|DKKOL
+sKollam||IN||888|7658|i|
+hKolombo Ratmalana Havalimanı|ratmalana;colombo|LK||682|7989|i|RML
+hKoltsovo Havalimanı|yekaterinburg|RU|Yekaterinburg|5674|6080|i|SVX
+hKomatsu Havalimanı|kanazawa|JP|Kanazawa|3639|13641|i|KMQ
+lKomatsushima Limanı||JP||3402|13460|i|JPKOM
+hKonya Havalimanı||TR||3798|3256|i|KYA
+hKopenhag Kastrup Havalimanı|copenhagen;kastrup|DK||5562|1266|i|CPH
+hKorkyt Ata Havalimanı|kyzylorda;kizilorda|KZ|Kızılorda|4471|6559|i|KZO
+lKorsakov Limanı||RU||4662|14277|i|RUKOR
+lKorsør Limanı||DK||5533|1113|i|DKKRR
+hKos "Ippokratis" Havalimanı|ippokratis;kos island|GR|Kos Island|3679|2709|i|KGS
+sKoshigaya||JP||3589|13979|i|
+hKosrae Havalimanı|okat|FM|Okat|536|16296|i|KSA
+hKostanay Havalimanı||KZ||5321|6355|i|KSN
+sKosti||SD||1316|3266|i|
+hKota Kinabalu Havalimanı|kinabalu|MY||593|11605|i|BKI
+hKotoka Havalimanı|accra;akra|GH|Akra|561|-17|i|ACC
+hKrabi Havalimanı||TH||810|9899|i|KBV
+hKraków John Paul II Havalimanı|paul;balice|PL|Balice|5008|1978|i|KRK
+hKrasnodar Pashkovsky Havalimanı|pashkovsky|RU||4503|3917|i|KRR
+hKrasnoyarsk Havalimanı||RU||5618|9249|i|KJA
+hKristiansand Havalimanı||NO||5820|809|i|KRS
+lKristiansand Limanı||NO||5814|801|i|NOKRS
+lKristiansund Limanı||NO||6311|774|i|NOKSU
+lKronştadt Limanı|kronshtadt|RU||5998|2978|i|RUKDT
+hKruger Mpumalanga Havalimanı|mpumalanga;mbombela|ZA|Mbombela|-2538|3111|i|MQP
+sKrugersdorp||ZA||-2609|2778|i|
+hKuala Lumpur Havalimanı|sepang;lumpur|MY|Sepang|275|10171|i|KUL
+hKualanamu Havalimanı|beringin|ID|Beringin|364|9887|i|KNO
+lKuantan Limanı|kuantan new;kuantan new port|MY||397|10343|i|MYKUA
+sKuching||MY||155|11033|i|
+hKuching Havalimanı||MY||149|11035|i|KCH
+lKuching Limanı||MY||157|11035|i|MYKCH
+lKudamatsu Limanı||JP||3400|13187|i|JPKUD
+sKukatpally||IN||1748|7841|i|
+hKulob Havalimanı||TJ||3799|6981|i|TJU
+hKumamoto Havalimanı||JP||3284|13085|i|KMJ
+hKunming Changshui Havalimanı|changshui|CN||2511|10294|i|KMG
+lKunsan Limanı||KR||3598|12662|i|KRKUV
+hKuopio Havalimanı|kuopio siilinjarvi|FI||6301|2780|i|KUO
+lKupang Limanı||ID||-1017|12358|i|IDKOE
+hKurchatov Chelyabinsk Havalimanı|chelyabinsk;celyabinsk|RU|Çelyabinsk|5530|6150|i|CEK
+hKurgantepe Havalimanı|bokhtar|TJ||3787|6886|i|KQT
+hKurumoch Havalimanı|samara|RU|Samara|5350|5016|i|KUF
+lKusanartoq Limanı||GL||6177|-4222|i|
+hKuwait Havalimanı|kuwait city;kuveyt|KW|Kuveyt|2922|4797|i|KWI
+lKuşadası Limanı||TR||3786|2725|i|TRKUS
+hKyushu Saga Havalimanı|saga|JP||3315|13030|i|HSG
+hKökşetav Havalimanı|kokshetau|KZ||5333|6959|i|KOV
+hKöln Bonn Havalimanı|bonn|DE||5087|714|i|CGN
+sKızılorda|kyzylorda;qyzlorda kyzylorda|KZ||4485|6551|i|
+hKızılyar Havalimanı|petropavl|KZ||5478|6919|i|PPK
+lLamu Limanı||KE||-227|4090|i|KELAU
+lMalindi Limanı||KE||-322|4013|i|KEMYD
+hMallam Aminu Kano Havalimanı|aminu;kano|NG||1205|852|i|KAN
+hMcGhee Tyson Havalimanı|knoxville maryville;tyson;knoxville|US|Knoxville|3581|-8399|i|TYS
+hMihail Kogălniceanu Havalimanı|kostence;kogalniceanu;constanta|RO|Köstence|4436|2849|i|CND
+hMinistro Victor Konder Havalimanı|navegantes;victor;konder|BR|Navegantes|-2688|-4865|i|NVT
+hMiyazaki Havalimanı||JP||3188|13145|i|KMI
+hModibo Keita Havalimanı|keita;bamako|ML|Bamako|1253|-795|i|BKO
+hMohamed Boudiaf Havalimanı|konstantin;constantine;boudiaf|DZ|Konstantin|3628|662|i|CZL
+hMohammed V Havalimanı|kazablanka;casablanca|MA|Kazablanka|3337|-759|i|CMN
+lNajin Limanı||KP||4223|13030|i|KPRJN
+lNampo Limanı||KP||3872|12540|i|KPNAM
+hNanchang Changbei Havalimanı|changbei|CN||2886|11590|i|KHN
+hNdjili Havalimanı|kinsasa;kinshasa|CD|Kinşasa|-439|1544|i|FIH
+hNetaji Subhash Chandra Bose Havalimanı|chandra;bose;subhash;kolkata;kalkuta|IN|Kalküta|2265|8845|i|CCU
+hNevşehir Kapadokya Havalimanı|kapadokya|TR||3877|3453|i|NAV
+hNiigata Havalimanı||JP||3795|13911|i|KIJ
+hNorman Manley Havalimanı|kingston;manley|JM|Kingston|1794|-7679|i|KIN
+hPayam Havalimanı|kerec;karaj|IR|Kerec|3578|5083|i|PYK
+lPohang Limanı||KR||3605|12938|i|KRKPO
+hPrempeh I Havalimanı|kumasi|GH|Kumasi|671|-159|i|KMS
+hPresidente Juscelino Kubitschek Havalimanı|kubitschek;brasilia;juscelino|BR|Brasília|-1587|-4792|i|BSB
+hSary-Arka Havalimanı|karaganda;arka|KZ|Karaganda|4967|7333|i|KGF
+hShirdi Havalimanı|kakadi|IN|Kakadi|1969|7437|i|SAG
+hSidney Kingsford Smith Havalimanı|kingsford;sydney;smith|AU||-3395|15118|i|SYD
+hSihanouk Havalimanı|preah sihanouk|KH|Preah Sihanouk|1057|10363|i|KOS
+hSimon Mwansa Kapwepwe Havalimanı|kapwepwe;mwansa;ndola|ZM|Ndola|-1297|2852|i|NLA
+hSir Seretse Khama Havalimanı|seretse;gaborone;khama|BW|Gaborone|-2456|2592|i|GBE
+hSkardu Havalimanı||PK||3534|7554|i|KDU
+hTecho Havalimanı|phnom penh|KH|Phnom Penh|1136|10492|i|KTI
+hTomsk Kamov Havalimanı|kamov|RU||5638|8521|i|TOF
+hTribhuvan Havalimanı|katmandu;kathmandu|NP|Katmandu|2770|8536|i|KTM
+hUlan Batur Chinggis Khaan Havalimanı|chinggis;batur;khaan;ulaanbaatar|MN||4765|10682|i|UBN
+lWonsan Limanı||KP||3917|12745|i|KPWON
+sYogyakarta|yogyakarta city;kota yogyakarta|ID||-780|11036|i|
+hÇita-Kadala Havalimanı|kadala;chita|RU||5203|11331|i|HTA
+sHürremabad|khorramabad|IR||3349|4836|h|
+sKabwe||ZM||-1445|2845|h|
+sKaech'on||KP||3970|12589|h|
+sKaesong||KP||3797|12655|h|
+sKafrul||BD||2379|9037|h|
+sKamarhati||IN||2267|8837|h|
+sKamoke||PK||3198|7422|h|
+sKaolack||SN||1415|-1607|h|
+sKarawang||ID||-631|10732|h|
+sKariega|uitenhage|ZA||-3376|2540|h|
+sKarimnagar||IN||1844|7913|h|
+sKarnal||IN||2969|7698|h|
+sKarşıyaka||TR|İzmir|3846|2711|h|
+sKashan||IR|İsfahan Eyaleti|3398|5143|h|
+sKashan||IR|İsfahan Eyaleti|3400|5144|h|
+sKasugai||JP||3525|13697|h|
+sKatanya|catania|IT||3749|1507|h|
+sKatowice||PL||5026|1902|h|
+sKaunas||LT||5490|2391|h|
+sKazvin|qazvin|IR||3627|5000|h|
+sKediri||ID||-782|11202|h|
+sKhorramshahr||IR||3044|4818|h|
+sKikuyu||KE||-125|3666|h|
+sKingston upon Hull||GB||5374|-34|h|
+sKita||JP||3575|13973|h|
+sKluang||MY||203|10332|h|
+sKochi||JP|Kōchi|3355|13353|h|
+sKonak||TR|İzmir|3840|2710|h|
+sKoriyama||JP||3740|14038|h|
+sKrasnogvargeisky||RU||5997|3048|h|
+sKulti||IN||2373|8684|h|
+sKurgan||RU||5545|6534|h|
+sKurume||JP||3332|13052|h|
+sKut|al kut|IQ||3251|4582|h|
+sKwai Chung||HK||2237|11414|h|
+sKöstence|constanta|RO||4418|2863|h|
+sHmelnitski|khmelnytskyi;khmel nyts kyz|UA||4942|2698|g|
+sHumeynişehr|khomeyni shahr|IR||3269|5154|g|
+sKaili||CN||2659|10798|g|
+sKakogawacho-honmachi||JP||3477|13483|g|
+sKapar||MY||313|10138|g|
+sKaramay||CN||4558|8489|g|
+sKarlsruhe||DE||4901|840|g|
+sKarşi|qarshi;karshi|UZ||3886|6579|g|
+sKatihar||IN||2554|8757|g|
+sKelar||IQ||3463|4532|g|
+sKenema||SL||788|-1119|g|
+sKibaha||TZ||-677|3892|g|
+sKiel||DE||5432|1013|g|
+sKina|qina;qena|EG||2616|3273|g|
+sKirari Sulemannagar||IN||2870|7706|g|
+sKitchener||CA||4343|-8051|g|
+sKokand|qo qon|UZ||4053|7094|g|
+sKomsomolsk-na-Amure|komsomolsk on amur|RU||5055|13701|g|
+sKostroma||RU||5777|4093|g|
+sKushinagar||IN||2674|8389|g|
+sKyengera||UG||30|3250|g|
+sKabankalan||PH||998|12281|f|
+sKabinda||CD||-614|2448|f|
+sKajang||MY||299|10179|f|
+sKampong Baharu Cheras Batu Sebelas||MY||305|10177|f|
+sKamyanske||UA||4852|3461|f|
+sKanchipuram||IN||1284|7970|f|
+sKanggye||KP||4097|12659|f|
+sKankan||GN||1039|-931|f|
+sKarawalnagar||IN||2873|7727|f|
+sKarnaphuli||BD||2269|9223|f|
+sKarur||IN||1096|7808|f|
+sKasangati||UG||44|3260|f|
+sKasukabe||JP||3598|13975|f|
+sKasulu||TZ||-458|3010|f|
+sKharagpur||IN|Batı Bengal|2234|8733|f|
+sKhimki||RU||5590|3743|f|
+sKhouribga||MA||3288|-691|f|
+sKhuzdar||PK||2781|6661|f|
+sKigoma||TZ||-488|2963|f|
+sKilamba||AO||-885|1328|f|
+sKindu||CD||-294|2592|f|
+sKirovograd|kropyvnytskyi|UA||4851|3227|f|
+sKishiwada||JP||3447|13537|f|
+sKismayo||SO||-36|4255|f|
+sKlang||MY||304|10144|f|
+sKlerksdorp||ZA||-2685|2667|f|
+sKlungkung||ID||-853|11540|f|
+sKon Tum||VN||1435|10801|f|
+sKonibodom||TJ||4029|7043|f|
+sKostanay||KZ||5321|6362|f|
+sKoutiala||ML||1239|-547|f|
+sKošice||SK||4871|2126|f|
+sKrefeld||DE||5134|655|f|
+sKremençug|kremenchuk|UA||4906|3340|f|
+sKulob||TJ||3791|6978|f|
+sKumba||CM||464|945|f|
+sKunri||PK||2518|6957|f|
+sKure||JP||3423|13257|f|
+sLutsk|kovel|UA||5076|2535|f|
+sHoy|khuy;khoy|IR||3855|4495|e|
+sKafrü'ş-Şeyh|kafr ash shaykh;kafr el sheikh|EG||3111|3094|e|
+sKaiyuan||CN|Yünnan|2370|10330|e|
+sKamakura||JP||3531|13955|e|
+sKamensk-Uralski|kamensk ural skiy;kamensk uralsky|RU||5641|6193|e|
+sKamina||CD||-874|2500|e|
+sKamirenjaku||JP||3569|13955|e|
+sKamışlı|al qamishli;qamishli|SY||3705|4123|e|
+sKaraikkudi||IN||1007|7877|e|
+sKaraman||TR||3718|3322|e|
+sKaruri||KE|Central|-118|3676|e|
+sKaruri||KE|Central|-70|3718|e|
+sKasama||ZM||-1021|3118|e|
+sKassel||DE||5132|950|e|
+sKayes||ML||1445|-1144|e|
+sKeng Tung||MM||2163|9993|e|
+sKhairpur Mir's||PK||2753|6876|e|
+sKhammam||IN||1725|8014|e|
+sKhan Yunis||PS||3134|3431|e|
+sKhanaqin||IQ||3435|4539|e|
+sKhandwa||IN||2182|7635|e|
+sKhirdalan||AZ||4045|4976|e|
+sKhoms|al khums|LY||3265|1426|e|
+sKhuraybat as Suq||JO||3188|3592|e|
+sKielce||PL||5087|2063|e|
+sKlaipėda||LT||5571|2114|e|
+sKnoxville||US|Tennessee|3596|-8392|e|
+sKocand|khujand|TJ||4028|6962|e|
+sKodaira||JP||3573|13949|e|
+sKofu||JP||3567|13857|e|
+sKoronadal||PH||650|12485|e|
+sKowloon City Centre||HK||2233|11419|e|
+sKuala Kubu Baharu||MY||356|10166|e|
+sKulim||MY||536|10056|e|
+sKumagaya||JP||3613|13939|e|
+sKumarapalayam||IN||1144|7771|e|
+sKyaukpyu||MM||1943|9355|e|
+sKütahya||TR||3942|2998|e|
+sKırıkkale||TR||3985|3351|e|
+sKızılyar|petropavl|KZ||5487|6915|e|
+sİzmit|kocaeli|TR|Kocaeli|4076|2993|e|
+sKaithal||IN||2980|7640|d|
+sKakamigahara||JP||3542|13687|d|
+sKalaban Koro||ML||1257|-803|d|
+sKalemie||CD||-595|2919|d|
+sKamalia||PK||3073|7265|d|
+sKampong Pasir Ris||SG||138|10393|d|
+sKampung Pasir Gudang Baru||MY||147|10388|d|
+sKampung Sungai Glugur||MY||537|10031|d|
+sKansas City||US|Kansas|3911|-9463|d|
+sKariya||JP|Aichi|3498|13698|d|
+sKatabi||UG||8|3247|d|
+sKatsuta||JP||3638|14053|d|
+sKawanishi||JP||3482|13542|d|
+sKelowna||CA||4988|-11949|d|
+sKerç|kerch|UA||4536|3648|d|
+sKhasnahzan||IQ||3620|4414|d|
+sKhemisset||MA||3382|-607|d|
+sKhlong Sam Wa||TH||1387|10074|d|
+sKhobar||SA||2628|5021|d|
+sKhoroshevo-Mnevniki||RU||5578|3747|d|
+sKiambu||KE||-117|3684|d|
+sKindia||GN||1006|-1287|d|
+sKipushi||CD||-1176|2725|d|
+sKishangarh||IN|Racasthan|2659|7485|d|
+sKisi||NG||908|385|d|
+sKitale||KE||102|3501|d|
+sKitengela||KE||-148|3696|d|
+sKoforidua||GH||609|-26|d|
+sKohat||PK||3358|7145|d|
+sKolomna||RU||5507|3878|d|
+sKomaki||JP||3528|13692|d|
+sKoudougou||BF||1225|-237|d|
+sKovrov||RU||5636|4132|d|
+sKragujevac||RS||4402|2092|d|
+sKramatorsk||UA||4873|3757|d|
+sKreuzberg||DE||5250|1340|d|
+sKrishnanagar||IN||2341|8849|d|
+sKukichuo||JP||3607|13967|d|
+sKumbakonam||IN||1096|7939|d|
+sKunduz|konduz|AF||3673|6886|d|
+sKuntsevo||RU||5574|3740|d|
+sKusatsu||JP|Shiga|3502|13597|d|
+sKushiro||JP||4298|14437|d|
+sKuz'minki||RU||5570|3780|d|
+sKwaDukuza||ZA||-2933|3129|d|
+sKy Anh||VN||1806|10630|d|
+sKökşetav|kokshetau|KZ||5328|6939|d|
+sKırşehir||TR||3915|3416|d|
+sKızıltepe||TR|Mardin|3719|4058|d|
+sSampit|kota sampit|ID||-253|11295|d|
+sKabin Buri||TH||1395|10172|c|
+sKadoma||JP||3474|13557|c|
+sKafr ad Dawwar||EG||3113|3013|c|
+sKajansi||UG||22|3253|c|
+sKalol||IN|Gucerat|2325|7250|c|
+sKamalshahr||IR||3586|5087|c|
+sKampung Sungai Ara||MY||533|10027|c|
+sKamışin|kamyshin|RU||5009|4541|c|
+sKanchrapara||IN||2296|8843|c|
+sKandiye|irakleion;heraklion;iraklion|GR||3533|2514|c|
+sKanhangad||IN||1231|7511|c|
+sKarabük||TR||4120|3263|c|
+sKashihara|kashihara shi|JP|Nara|3451|13579|c|
+sKashiwara||JP||3445|13577|c|
+sKastamonu||TR||4138|3378|c|
+sKati||ML||1274|-807|c|
+sKaya||BF||1309|-108|c|
+sKayravan|kairouan|TN||3568|1010|c|
+sKaşmer|kashmar|IR||3524|5847|c|
+sKembangan||SG||132|10391|c|
+sKent||US|Vaşington|4738|-12223|c|
+sKentron||AM||4018|4451|c|
+sKhanna||IN||3071|7622|c|
+sKhanpur||PK||2865|7066|c|
+sKhardah||IN||2272|8838|c|
+sKhasavyurt||RU||4325|4659|c|
+sKhenifra||MA||3293|-566|c|
+sKilleen||US||3112|-9773|c|
+sKimberley||ZA||-2873|2476|c|
+sKingston||CA||4423|-7648|c|
+sKirdasah||EG||3003|3111|c|
+sKirishima||JP||3174|13076|c|
+sKisaran||ID||298|9962|c|
+sKisarazu||JP||3538|13993|c|
+sKislovodsk||RU||4391|4272|c|
+sKlaten||ID||-771|11061|c|
+sKoga||JP|Ibaraki|3618|13972|c|
+sKoganei||JP||3570|13951|c|
+sKoidu||SL||864|-1097|c|
+sKokubunji||JP||3570|13948|c|
+sKolar||IN|Karnataka|1314|7813|c|
+sKolpino||RU||5975|3059|c|
+sKombolcha||ET||1108|3974|c|
+sKoreatown||US||3406|-11830|c|
+sKorolev||RU||5591|3783|c|
+sKotamobagu||ID||74|12431|c|
+sKousséri||CM||1208|1503|c|
+sKovpakivskyi||UA||5093|3479|c|
+sKsar ek-Kebit|ksar el kebir|MA||3500|-590|c|
+sKumbo||CM||620|1067|c|
+sKuopio||FI||6289|2768|c|
+sKurichchi||IN||1096|7697|c|
+sKushtia||BD||2390|8912|c|
+sKutaisi||GE||4227|4269|c|
+sKuwana||JP||3505|13667|c|
+sKyauktan||MM|Yangon Bölgesi|1664|9633|c|
+sKyivskyi||UA|Donetsk Oblastı|4805|3778|c|
+sHantı-Mansiysk|khanty mansiysk|RU||6100|6903|b|
+sHive|xiva;khiva|UZ||4139|6036|b|
+sKadoma||ZW||-1833|2992|b|
+sKafue||ZM||-1577|2818|b|
+sKaiyuan||CN|Liaoning|4253|12404|b|
+sKakegawa||JP||3477|13802|b|
+sKalisz||PL||5176|1809|b|
+sKallang||SG||133|10387|b|
+sKalmiuskyi||UA||4711|3754|b|
+sKalulushi||ZM||-1284|2809|b|
+sKalynivskyi||UA||4801|3785|b|
+sKamagaya||JP||3577|14000|b|
+sKamloops||CA||5067|-12032|b|
+sKamsar||GN||1065|-1462|b|
+sKandy||LK||729|8063|b|
+sKangnyong||KP||3791|12551|b|
+sKangson||KP||3894|12558|b|
+sKani||JP||3540|13706|b|
+sKanoya||JP||3138|13085|b|
+sKanpur Cantonment||IN||2646|8038|b|
+sKansk||RU||5620|9572|b|
+sKara||TG||955|119|b|
+sKaratsu||JP||3344|12997|b|
+sKasese||UG||18|3008|b|
+sKashipur||IN||2921|7896|b|
+sKasuga||JP||3353|13046|b|
+sKatumba||TZ||-923|3362|b|
+sKawachi-Nagano||JP||3444|13558|b|
+sKazerun||IR||2962|5165|b|
+sKazo||JP||3612|13960|b|
+sKecskemét||HU||4691|1969|b|
+sKedungwuni||ID||-697|10965|b|
+sKfar Saba||IL||3217|3491|b|
+sKhargone||IN||2182|7561|b|
+sKharian||PK||3282|7389|b|
+sKhenchela||DZ||3544|714|b|
+sKhlong Luang||TH||1406|10065|b|
+sKhlong Toei||TH||1371|10058|b|
+sKhon Kaen||TH||1645|10283|b|
+sKhurja||IN||2825|7786|b|
+sKhushab||PK||3230|7235|b|
+sKhwisero||KE||17|3459|b|
+sKien An||VN|Hải Phòng|2081|10663|b|
+sKilis||TR||3672|3712|b|
+sKindrativskyi||UA||4830|3805|b|
+sKiryu||JP||3640|13933|b|
+sKiselyovsk|kiselevsk|RU||5399|8666|b|
+sKishanganj||IN||2610|8796|b|
+sKisii||KE||-68|3477|b|
+sKissidougou||GN||918|-1010|b|
+sKitami||JP||4380|14389|b|
+sKoblenz||DE||5035|758|b|
+sKolda||SN||1289|-1494|b|
+sKomatsu||JP|Ishikawa|3640|13645|b|
+sKonosu||JP||3607|13952|b|
+sKorolyov||UA||5024|2870|b|
+sKoszalin||PL||5419|1617|b|
+sKot Addu||PK||3047|7097|b|
+sKot Radha Kishan||PK||3117|7410|b|
+sKotri||PK||2537|6831|b|
+sKresek||ID||-613|10638|b|
+sKristiansand||NO||5815|800|b|
+sKroonstad||ZA||-2765|2723|b|
+sKuala Krai||MY||553|10220|b|
+sKufa||IQ||3205|4444|b|
+sKuningan||ID||-698|10848|b|
+sKurgantepe|bokhtar|TJ||3784|6878|b|
+sKwekwe||ZW||-1893|2981|b|
+sKyimyindine||MM||1681|9612|b|
+sKyivskyi||UA|Poltava Oblastı|4961|3453|b|
+sKızıl|kyzyl|RU||5171|9444|b|
+sXincheng|kuqa county|CN|Sincan Uygur Özerk Bölgesi|4171|8293|b|
+sKabirwala||PK||3040|7186|a|
+sKadayanallur||IN||907|7734|a|
+sKadiri||IN||1411|7816|a|
+sKadugli|kaduqli|SD||1101|2972|a|
+sKafsa|gafsa|TN||3442|878|a|
+sKaiserslautern||DE||4944|777|a|
+sKaizuka||JP||3445|13535|a|
+sKalamariá||GR||4058|2295|a|
+sKalaw||MM||2063|9656|a|
+sKalibo (poblacion)||PH||1171|12236|a|
+sKallithéa||GR||3795|2370|a|
+sKalmunai||LK||741|8183|a|
+sKalyani||IN||2298|8843|a|
+sKambove||CD||-1087|2660|a|
+sKameoka||JP||3500|13558|a|
+sKamisu||JP||3590|14067|a|
+sKampung Manjoi||MY||462|10107|a|
+sKamthi||IN||2122|7920|a|
+sKamyanets-Podilski|kamyanets podilskyi;kamianets podilskyi|UA||4868|2659|a|
+sKanata||CA||4530|-7592|a|
+sKandhkot||PK||2825|6918|a|
+sKangding||CN||3000|10196|a|
+sKanuma||JP||3655|13973|a|
+sKapurthala Town||IN||3138|7538|a|
+sKaraikal||IN||1092|7983|a|
+sKars||TR||4060|4309|a|
+sKartasura||ID||-755|11074|a|
+sKasganj||IN||2781|7865|a|
+sKashiwazaki||JP||3737|13855|a|
+sKasihan||ID||-783|11033|a|
+sKasoa||GH||553|-42|a|
+sKatif|al qatif;qatif governorate|SA||2657|5001|a|
+sKattakurgan|kattaqo rg on shahri;katta kurgan|UZ||3991|6627|a|
+sKatwa||CD||9|2931|a|
+sKavali||IN||1492|7999|a|
+sKeffi||NG||885|787|a|
+sKenosha||US||4258|-8782|a|
+sKepong||MY||321|10164|a|
+sKhalifah A|khalifah a city|AE||2443|5460|a|
+sKhambhat||IN||2232|7262|a|
+sKhamgaon||IN||2071|7657|a|
+sKhan Na Yao||TH||1383|10068|a|
+sKharkivskyi Masyv||UA||5041|3066|a|
+sKhost||AF||3334|6992|a|
+sKhurarianwala||PK||3150|7327|a|
+sKilosa||TZ||-683|3698|a|
+sKineşma|kineshma|RU||5744|4213|a|
+sKirkland||US||4768|-12221|a|
+sKirovo-Çepetsk|kirovo chepetsk|RU||5855|5003|a|
+sKishorganj||BD||2444|9078|a|
+sKitakami||JP||3928|14112|a|
+sKitanagoya||JP||3525|13688|a|
+sKlagenfurt|klagenfurt am worthersee|AT||4662|1431|a|
+sKlangenan||ID||-671|10844|a|
+sKohima||IN||2567|9411|a|
+sKoka||JP||3498|13616|a|
+sKolar||IN|Madhya Pradeş|2316|7742|a|
+sKonan||JP|Aichi|3533|13687|a|
+sKongolo||CD||-539|2700|a|
+sKontagora||NG||1040|547|a|
+sKot Kapura||IN||3058|7483|a|
+sKovilpatti||IN||917|7787|a|
+sKozan||TR|Adana|3746|3582|a|
+sKrasnaya Glinka||RU||5374|5294|a|
+sKrasnogorsk||RU||5582|3733|a|
+sKribi||CM||294|991|a|
+sKuala Nerus||MY||537|10302|a|
+sKudus||ID||-680|11084|a|
+sKuhdasht||IR||3353|4761|a|
+sKuje||NG||888|723|a|
+sKuniyamuttur||IN||1096|7695|a|
+sKunjah||PK||3253|7397|a|
+sKutloanong||ZA||-2783|2675|a|
+sKuznetsk||RU||5312|4660|a|
+sKwail-up||KP||3845|12502|a|
+sKwangyang||KR||3498|12759|a|
+sKâhta||TR|Adıyaman|3779|3862|a|
+sKörfez||TR|Kocaeli|4077|2978|a|
+sK'olito||ET||732|3808|Z|
+sKaambooni||SO||-164|4159|Z|
+sKabalo||CD||-605|2691|Z|
+sKabanjahe||ID||310|9849|Z|
+sKadi||IN||2330|7233|Z|
+sKadiyivka||UA||4857|3864|Z|
+sKafanchan||NG||958|829|Z|
+sKafr az Zayyat||EG||3082|3082|Z|
+sKageleke||CN||3730|7960|Z|
+sKagoro||NG||961|839|Z|
+sKahna Nau||PK||3137|7437|Z|
+sKai||JP||3568|13851|Z|
+sKairana||IN||2940|7721|Z|
+sKalamazoo||US||4229|-8559|Z|
+sKalima||CD||-549|2822|Z|
+sKamareddi||IN||1832|7834|Z|
+sKambar||PK||2759|6800|Z|
+sKamensk-Şahtinski|kamensk shakhtinsky|RU||4832|4026|Z|
+sKamigyo-ku||JP||3503|13576|Z|
+sKampong Chhnang|kampong chnang|KH||1225|10467|Z|
+sKampung Sungai Kajang||MY||342|10117|Z|
+sKanaker-Zeytun||AM||4022|4454|Z|
+sKanasín||MX||2093|-8956|Z|
+sKanjia||CN||3637|11958|Z|
+sKannauj||IN||2706|7992|Z|
+sKanyama||CD||-752|2417|Z|
+sKapas Herd||IN||2853|7708|Z|
+sKapiri Mposhi||ZM||-1397|2867|Z|
+sKarakol||KG||4249|7839|Z|
+sKarangsembung||ID||-685|10864|Z|
+sKarauli||IN||2650|7703|Z|
+sKarwar||IN||1481|7413|Z|
+sKasama||JP||3638|14027|Z|
+sKashiba||JP||3453|13571|Z|
+sKashihara||JP|Osaka ili|3458|13562|Z|
+sKasipalaiyam||IN|Tamil Nadu|1132|7771|Z|
+sKasongo||CD||-443|2667|Z|
+sKaspiysk||RU||4288|4764|Z|
+sKassarin|kasserine|TN||3517|884|Z|
+sKatano||JP||3479|13569|Z|
+sKatori|katori shi|JP||3590|14050|Z|
+sKatoro||TZ|Geita Bölgesi|-300|3193|Z|
+sKatoya||IN||2365|8813|Z|
+sKatunayaka||LK||717|7989|Z|
+sKawit||PH||1444|12090|Z|
+sKebomas||ID||-717|11263|Z|
+sKedungwaru||ID||-807|11192|Z|
+sKelo||TD||931|1581|Z|
+sKendall||US||2568|-8032|Z|
+sKeningau||MY||534|11616|Z|
+sKennewick||US||4621|-11914|Z|
+sKeratsíni||GR||3796|2362|Z|
+sKeren||ER||1578|3845|Z|
+sKeshod||IN||2130|7025|Z|
+sKeur Médoune||SN||1476|-1590|Z|
+sKhadki||IN||1856|7385|Z|
+sKhajoori Khas||IN||2871|7726|Z|
+sKhalándrion||GR||3802|2380|Z|
+sKhanabad||AF||3668|6911|Z|
+sKharakvasla||IN||1844|7378|Z|
+sKharar||IN|Pencap|3075|7665|Z|
+sKharghar||IN||1905|7307|Z|
+sKhemis Miliana||DZ||3626|222|Z|
+sKhewra||PK||3265|7301|Z|
+sKhlong Chan||TH||1378|10065|Z|
+sKhlong San||TH||1373|10051|Z|
+sKhomeyn||IR||3364|5008|Z|
+sKhrustalnyi||UA||4814|3892|Z|
+sKidapawan||PH||701|12509|Z|
+sKilifi||KE||-363|3985|Z|
+sKimitsu||JP||3535|13987|Z|
+sKimpese||CD||-556|1443|Z|
+sKings Bridge||US||4088|-7391|Z|
+sKiserian||KE||-143|3669|Z|
+sKisilevsk||RU||5400|8665|Z|
+sKita||ML||1304|-949|Z|
+sKiyose||JP||3578|13953|Z|
+sKizugawa||JP||3474|13584|Z|
+sKlin||RU||5633|3673|Z|
+sKoch Bihar||IN||2633|8945|Z|
+sKoch'ang||KR||3543|12670|Z|
+sKomae||JP||3563|13958|Z|
+sKomendantsky aerodrom||RU||6000|3028|Z|
+sKondoa||TZ||-490|3578|Z|
+sKonin||PL||5222|1825|Z|
+sKonnagar||IN||2271|8834|Z|
+sKonotop||UA||5123|3320|Z|
+sKonstanz||DE||4766|918|Z|
+sKonurat|qunghirot;qo ng irot|UZ||4304|5884|Z|
+sKortrijk||BE||5083|326|Z|
+sKotari||JP||3492|13571|Z|
+sKotido||UG||298|3413|Z|
+sKotkapura||IN||3058|7483|Z|
+sKottagudem||IN||1755|8062|Z|
+sKouvola||FI||6087|2670|Z|
+sKowloon West End||HK||2233|11419|Z|
+sKoyilandy||IN||1144|7569|Z|
+sKpalimé||TG||690|63|Z|
+sKraljevo||RS||4373|2069|Z|
+sKrathum Baen||TH||1365|10026|Z|
+sKropotkin||RU||4544|4057|Z|
+sKrusevac||RS||4358|2133|Z|
+sKryukiv||UA||4903|3344|Z|
+sKuacjok||SS||830|2798|Z|
+sKumanovo||MK||4213|2172|Z|
+sKundla||IN||2134|7131|Z|
+sKunitachi||JP||3568|13944|Z|
+sKyosai||KR||3485|12859|Z|
+sKyotanabe||JP||3480|13577|Z|
+sKőbánya||HU||4748|1914|Z|
+sHasköy|haskovo;kurdzhali|BG||4193|2556|Y|
+sHerson|kherson|UA||4664|3261|Y|
+sKadirli||TR|Osmaniye|3737|3610|Y|
+sKaga||JP||3630|13633|Y|
+sKahror Pakka||PK||2962|7191|Y|
+sKaihua|wenshan city|CN||2337|10428|Y|
+sKaitong||CN||4481|12308|Y|
+sKalamassery||IN||1006|7633|Y|
+sKalkandelen|tetovo|MK||4201|2097|Y|
+sKalush||UA||4902|2437|Y|
+sKampong Cham||KH||1199|10546|Y|
+sKampong Sidam||MY||553|10057|Y|
+sKampung Baru Balakong||MY||303|10175|Y|
+sKamuli||UG||95|3312|Y|
+sKanchanaburi||TH||1400|9955|Y|
+sKangar||MY||644|10020|Y|
+sKannur||IN||1187|7536|Y|
+sKaposvár||HU||4637|1780|Y|
+sKaranja||IN||2048|7749|Y|
+sKarlskrona||SE||5616|1559|Y|
+sKarlstad||SE||5938|1350|Y|
+sKaronga||MW||-993|3393|Y|
+sKashima|kashima shi|JP|Ibaraki|3597|14064|Y|
+sKasungu||MW||-1303|3348|Y|
+sKaura Namoda||NG||1259|659|Y|
+sKayamkulam||IN||918|7650|Y|
+sKağan|kogon shahri|UZ||3973|6455|Y|
+sKelaa Kebira||TN||3587|1054|Y|
+sKelibia||TN||3685|1109|Y|
+sKempas||MY||155|10370|Y|
+sKempten (Allgäu)||DE||4773|1031|Y|
+sKenge||CD||-577|1366|Y|
+sKenner||US||2999|-9024|Y|
+sKeonjhargarh||IN||2163|8560|Y|
+sKerpen||DE||5087|670|Y|
+sKertosono||ID||-758|11210|Y|
+sKesennuma||JP||3890|14158|Y|
+sKesklinn||EE||5944|2476|Y|
+sKhalis||IQ||3381|4453|Y|
+sKhash||IR||2822|6122|Y|
+sKhatauli||IN||2928|7773|Y|
+sKhlong Kum||TH||1379|10068|Y|
+sKhopoli||IN||1879|7335|Y|
+sKhulm||AF||3670|6770|Y|
+sKiffa||MR||1662|-1140|Y|
+sKilju|kilju county|KP||4096|12933|Y|
+sKing Faisal Military City||SA||2845|4597|Y|
+sKinokawa||JP||3427|13541|Y|
+sKiratpur||IN||2951|7821|Y|
+sKiryat Gat||IL||3161|3476|Y|
+sKispest||HU||4745|1914|Y|
+sKissimmee||US||2830|-8142|Y|
+sKitamoto||JP||3603|13954|Y|
+sKituku||CD||-758|3021|Y|
+sKiyosu||JP||3522|13683|Y|
+sKladno||CZ||5015|1410|Y|
+sKlintsı|klintsy|RU||5276|3224|Y|
+sKnysna||ZA||-3404|2305|Y|
+sKoboko||UG||341|3096|Y|
+sKodar||IN||1700|7997|Y|
+sKodungallur||IN||1023|7620|Y|
+sKokstad||ZA||-3055|2942|Y|
+sKolding||DK||5549|947|Y|
+sKolea||DZ||3664|277|Y|
+sKolomyia||UA||4852|2504|Y|
+sKolonnawa||LK||693|7988|Y|
+sKopargaon||IN||1988|7448|Y|
+sKopeysk||RU||5512|6162|Y|
+sKoppal||IN||1535|7615|Y|
+sKoratla||IN||1882|7871|Y|
+sKorba||TN||3658|1086|Y|
+sKorogwe||TZ||-515|3848|Y|
+sKorosten||UA||5095|2864|Y|
+sKorydallós||GR||3798|2365|Y|
+sKoshi||JP|Kumamoto|3289|13078|Y|
+sKoson||UZ||3904|6558|Y|
+sKosong||KR||3838|12847|Y|
+sKostyantynivka||UA|Donetsk Oblastı|4853|3771|Y|
+sKot Malik Barkhurdar||PK||3020|6699|Y|
+sKotikawatta||LK||693|7991|Y|
+sKotlovka||RU||5566|3760|Y|
+sKoulikoro||ML||1286|-756|Y|
+sKovel||UA||5122|2470|Y|
+sKrasnoturinsk|krasnoturyinsk|RU||5977|6021|Y|
+sKrishnagiri||IN||1252|7821|Y|
+sKstovo||RU||5615|4420|Y|
+sKuandian||CN||4073|12478|Y|
+sKuchaman||IN||2715|7486|Y|
+sKulai||MY||166|10360|Y|
+sKumertau||RU||5276|5579|Y|
+sKungsholmen||SE||5933|1804|Y|
+sKungur||RU||5741|5697|Y|
+sKunnamkulam||IN||1065|7607|Y|
+sKunyang||CN||2767|12057|Y|
+sKurihara||JP||3875|14100|Y|
+sKuroiso||JP||3697|14005|Y|
+sKurortnyy||RU||6017|2991|Y|
+sKuşadası||TR|Aydın|3786|2726|Y|
+sKöpenick||DE||5245|1357|Y|
+sKędzierzyn-Koźle||PL||5035|1823|Y|
+sKırıkhan||TR|Hatay|3650|3636|Y|
+sAkçahisar|kruje|AL||4151|1979|X|
+sDongola|karma|SD||1918|3048|X|
+sGörice|korce|AL||4062|2078|X|
+sKabale||UG||-125|2999|X|
+sKabbasin||SY||3643|3757|X|
+sKaedi||MR||1615|-1351|X|
+sKaffrine||SN||1411|-1555|X|
+sKaga-Bandoro||CF||699|1919|X|
+sKagaznagar||IN||1933|7947|X|
+sKahnuj||IR||2794|5770|X|
+sKakata||LR||653|-1035|X|
+sKalamansig||PH||655|12405|X|
+sKalamata||GR||3704|2211|X|
+sKalasin||TH||1643|10351|X|
+sKaliyaganj||IN||2563|8833|X|
+sKalna||IN||2322|8836|X|
+sKamifukuoka||JP||3587|13951|X|
+sKamphaeng Phet||TH||1648|9952|X|
+sKampong Dungun||MY||322|10132|X|
+sKampung Bukit Baharu||MY||222|10229|X|
+sKamyaran||IR||3480|4694|X|
+sKan'onjicho||JP||3413|13365|X|
+sKanakapura||IN||1255|7742|X|
+sKanbe||MM||1671|9600|X|
+sKandi||BJ||1113|294|X|
+sKandi||IN||2396|8804|X|
+sKandukur||IN||1522|7990|X|
+sKangavar||IR||3450|4797|X|
+sKapchorwa||UG||140|3445|X|
+sKapenguria||KE||124|3511|X|
+sKarad||IN||1729|7418|X|
+sKarimganj||IN||2487|9236|X|
+sKariya||JP|Hyōgo ili|3475|13439|X|
+sKas||SD||1251|2429|X|
+sKasaragod||IN||1250|7499|X|
+sKasba Tadla||MA||3260|-627|X|
+sKasibugga||IN||1876|8442|X|
+sKaterin|katerini|GR||4027|2251|X|
+sKathua||IN||3237|7553|X|
+sKatiola||CI||814|-510|X|
+sKatras||IN||2380|8630|X|
+sKavala||GR||4094|2441|X|
+sKavanur||IN||1300|8008|X|
+sKawalu||ID||-738|10821|X|
+sKawm Hamadah||EG||3076|3070|X|
+sKawthoung||MM||998|9855|X|
+sKayes||CG||-420|1329|X|
+sKayna||CD||-61|2917|X|
+sKelenföld||HU||4747|1903|X|
+sKendale Lakes||US||2571|-8041|X|
+sKentau||KZ||4352|6850|X|
+sKentwood||US||4287|-8564|X|
+sKepanjen||ID||-813|11257|X|
+sKericho||KE||-37|3528|X|
+sKettering||GB||5240|-73|X|
+sKettering||US|Ohio|3969|-8417|X|
+sKhagaul||IN||2558|8505|X|
+sKhalkhal||IR||3762|4853|X|
+sKhanapuram Haveli||IN||1726|8017|X|
+sKhanzhonkivskyi||UA||4810|3804|X|
+sKhartsyzk||UA||4804|3814|X|
+sKhurai||IN||2404|7833|X|
+sKidderminster||GB||5239|-225|X|
+sKimilili||KE||79|3472|X|
+sKimrı|kimry|RU||5687|3736|X|
+sKingisepp||RU||5938|2861|X|
+sKingsport||US||3655|-8256|X|
+sKintampo||GH||806|-173|X|
+sKirishi||RU||5947|3204|X|
+sKirumba||CD||-109|2929|X|
+sKisela Voda||MK||4195|2150|X|
+sKitahiroshima||JP||4298|14157|X|
+sKitgum||UG||328|3289|X|
+sKizlyar||RU|Dağıstan|4385|4671|X|
+sKlaeng||TH||1278|10165|X|
+sKlimovsk||RU||5536|3753|X|
+sKlinteby Frihed||DK||5520|1160|X|
+sKobo||ET||1003|3985|X|
+sKobryn||BY||5221|2436|X|
+sKoga||JP|Fukuoka|3373|13047|X|
+sKogalym||RU||6227|7448|X|
+sKokomo||US||4049|-8613|X|
+sKokubu-matsuki||JP||3173|13077|X|
+sKolaboui||GN||1080|-1440|X|
+sKollegal||IN||1215|7711|X|
+sKonan||JP|Shiga|3500|13610|X|
+sKonch||IN||2599|7915|X|
+sKongoussi||BF||1333|-153|X|
+sKosai||JP||3470|13752|X|
+sKosi||IN||2779|7744|X|
+sKosonsoy||UZ||4125|7155|X|
+sKot Mumin||PK||3219|7303|X|
+sKota Sambas||ID||136|10930|X|
+sKota Tinggi||MY||174|10390|X|
+sKotharia||IN||2223|7082|X|
+sKotlas||RU||6126|4665|X|
+sKottayam||IN|Kerala|959|7652|X|
+sKoumra||TD||892|1755|X|
+sKraaifontein||ZA||-3385|1872|X|
+sKrasnokamensk||RU||5009|11803|X|
+sKrasnokamsk||RU||5808|5576|X|
+sKrymsk||RU||4493|3799|X|
+sKsar||MR||1810|-1596|X|
+sKsar Chellala||DZ||3521|232|X|
+sKsar Hellal||TN||3565|1089|X|
+sKsar el Boukhari||DZ||3589|275|X|
+sKuala Selangor||MY||335|10125|X|
+sKudamatsu||JP||3401|13187|X|
+sKulsary|qulsary|KZ||4695|5402|X|
+sKupchino||RU||5986|3039|X|
+sKurihama||JP||3523|13970|X|
+sKut-e Abdollah||IR||3124|4866|X|
+sKutu||CD||-272|1815|X|
+sKuveyt|kuwait city;al kuwayt kuwait|KW||2937|4797|X|
+sKwaggafontein||ZA||-2533|2894|X|
+sKyaiklat||MM||1645|9572|X|
+sKyotango||JP||3561|13504|X|
+sKérou||BJ||1083|210|X|
+sKırklareli||TR||4174|2723|X|
+hAlas Leuser Havalimanı|kutacane;leuser|ID|Kutacane|339|9786|W|LSR
+sAmahai|kota masohi|ID||-334|12892|W|
+hBob Baker Memorial Havalimanı|memorial;baker;kiana|US|Kiana|6698|-16044|W|IAN
+hBucholz Army Havalimanı|kwajalein;army|MH|Kwajalein|872|16773|W|KWA
+hBurqin Kanas Havalimanı|kanas|CN||4822|8700|W|KJI
+hChabahar Konarak Havalimanı|konarak|IR||2544|6038|W|ZBR
+hCharles Kirkconnell Havalimanı|kirkconnell;west end|KY|West End|1969|-7988|W|CYB
+hChimbu Havalimanı|kundiawa|PG|Kundiawa|-602|14497|W|CMU
+hChippewa County Havalimanı|kincheloe;county|US|Kincheloe|4624|-8446|W|CIU
+hCut Nyak Dhien Havalimanı|nyak;dhien;kuala pesisir|ID|Kuala Pesisir|404|9625|W|MEQ
+hDera Ghazi Khan Havalimanı|khan;ghazi|PK||2996|7049|W|DEA
+hDhoho Havalimanı|kediri|ID|Kediri|-775|11195|W|DHX
+hEast Kimberley Havalimanı|kununurra;kimberley|AU|Kununurra|-1578|12871|W|KNX
+hEduard Alexander Gummels Havalimanı|gummels;kwatta;alexander|SR|Kwatta|586|-5519|W|EAX
+hEl Tari Havalimanı|tari;kupang|ID|Kupang|-1017|12367|W|KOE
+hEugene F. Kranz Toledo Express Havalimanı|express;toledo;kranz|US||4159|-8381|W|TOL
+hFord Havalimanı|kingsford|US|Kingsford|4582|-8811|W|IMT
+hFrans Kaisiepo Havalimanı|biak;kaisiepo|ID|Biak|-119|13611|W|BIK
+hFuyun Koktokay Havalimanı|koktokay|CN||4680|8951|W|FYN
+hGlacier Park Havalimanı|park;kalispell|US|Kalispell|4831|-11426|W|FCA
+hGunsan Havalimanı||KR||3590|12662|W|KUV
+hGwangju Havalimanı||KR||3512|12681|W|KWJ
+sGümülcine|komotini|GR||4112|2541|W|
+hHabarovsk Novy Havalimanı|khabarovsk;novy|RU||4853|13519|W|KHV
+hHantı-Mansiysk Havalimanı|mansiysk;khanty mansiysk|RU||6103|6909|W|HMA
+hHassi Messaoud-Oued Irara Krim Belkacem Havalimanı|irara;messaoud;oued;krim;belkacem|DZ||3167|614|W|HME
+hHaugesund, Karmøy Havalimanı|karmoy|NO||5935|521|W|HAU
+hHoskins Havalimanı|kimbe|PG|Kimbe|-546|15041|W|HKN
+hIwakuni Kintaikyo Havalimanı|kintaikyo|JP||3415|13225|W|IWK
+hK. D. Matanzima Havalimanı|matanzima;mthatha|ZA|Mthatha|-3155|2867|W|UTT
+hKaadedhdhoo Havalimanı|huvadhu atoll|MV|Huvadhu Atoll|49|7300|W|KDM
+sKabba||NG||783|608|W|
+sKabeya-Kamwanga||CD||-600|2325|W|
+sKachkanar||RU||5870|5948|W|
+hKadapa Havalimanı||IN||1451|7877|W|CDP
+hKadhdhoo Havalimanı||MV||186|7352|W|KDO
+sKafr Saqr||EG||3079|3163|W|
+sKafr al Battikh||EG||3140|3174|W|
+sKafr al Kurdi||EG||3117|3177|W|
+sKafranbel||SY||3561|3656|W|
+hKahramanmaraş Havalimanı||TR||3754|3695|W|KCM
+sKai Tak||HK||2232|11420|W|
+hKaieteur Havalimanı|kaieteur falls|GY|Kaieteur Falls|518|-5949|W|KAI
+hKaili Huangping Havalimanı|huangping|CN||2697|10799|W|KJH
+sKainan||JP||3415|13521|W|
+hKaitaia Havalimanı|awanui|NZ|Awanui|-3507|17329|W|KAT
+hKajaani Havalimanı||FI||6429|2769|W|KAJ
+sKakkodi||IN||1132|7580|W|
+sKalaa Srira||TN||3582|1056|W|
+hKalamata Havalimanı||GR||3707|2203|W|KLX
+hKalamazoo Havalimanı||US||4223|-8555|W|AZO
+hKalemie Havalimanı||CD||-588|2925|W|FMI
+hKalgoorlie Boulder Havalimanı|broadwood;boulder|AU|Broadwood|-3079|12146|W|KGI
+sKaliganj||BD||2341|8914|W|
+sKalihi-Palama||US||2133|-15788|W|
+hKalimarau Havalimanı|tanjung redeb borneo island|ID|Tanjung Redeb - Borneo Island|215|11743|W|BEJ
+sKalimpong||IN||2703|8863|W|
+hKalmar Havalimanı||SE||5669|1629|W|KLR
+sKalpi||IN||2612|7973|W|
+sKamaishi||JP||3928|14187|W|
+sKamal Pur Majra Burari||IN||2875|7719|W|
+hKamembe Havalimanı||RW||-246|2891|W|KME
+sKamen||DE||5159|766|W|
+sKamen-na-Obi||RU||5379|8133|W|
+sKameyama||JP||3485|13645|W|
+hKamloops John Moose Fulton Field Havalimanı|field;moose;fulton|CA||5070|-12045|W|YKA
+sKampen||NL||5256|591|W|
+sKampung Perak||MY||387|10259|W|
+sKamra||PK|Pencap Eyaleti|3375|7351|W|
+sKamra||PK|Pencap Eyaleti|3385|7239|W|
+hKamışlı Havalimanı|qamishli|SY||3702|4119|W|KAC
+hKananga Havalimanı||CD||-590|2247|W|KGA
+sKanaş|kanash|RU||5551|4749|W|
+sKandhla||IN||2932|7727|W|
+sKandiaro||PK||2706|6821|W|
+hKandla Havalimanı||IN||2311|7010|W|IXY
+sKanevskaya||RU||4610|3898|W|
+sKanganpur||PK||3076|7412|W|
+hKangding Havalimanı|garze|CN|Garzê|3014|10174|W|KGT
+hKangerlussuaq Havalimanı||GL||6701|-5072|W|SFJ
+hKangra Havalimanı||IN||3216|7626|W|DHM
+sKannapolis||US||3549|-8062|W|
+hKanpur Havalimanı||IN||2640|8041|W|KNU
+sKanuru||IN|Andhra Pradeş|1629|8125|W|
+sKanuru||IN|Andhra Pradeş|1650|8069|W|
+sKanye||BW||-2497|2533|W|
+sKanyobagonga||CD||-70|2917|W|
+sKapadvanj||IN||2302|7307|W|
+hKapalua Havalimanı|lahaina|US|Lahaina|2096|-15667|W|JHM
+sKara-Balta||KG||4281|7385|W|
+sKaracabey||TR|Bursa|4021|2836|W|
+hKarakol Havalimanı||KG||4251|7841|W|IKG
+sKaranganom||ID||-765|11062|W|
+sKarapınar||TR|Konya|3772|3355|W|
+sKardzhali||BG||4165|2537|W|
+hKarel Sadsuitubun Havalimanı|sadsuitubun;langgur|ID|Langgur|-576|13276|W|LUV
+hKariba Havalimanı||ZW||-1652|2888|W|KAB
+sKarlovy Vary||CZ||5023|1287|W|
+hKarlovy Vary Havalimanı|vary|CZ||5020|1292|W|KLV
+hKarlstad Havalimanı||SE||5944|1334|W|KSD
+sKarmi'el||IL||3291|3530|W|
+hKarpathos Havalimanı|karpathos island|GR|Karpathos Island|3542|2715|W|AOK
+hKarratha Havalimanı||AU||-2071|11677|W|KTA
+hKars Havalimanı||TR||4056|4312|W|KSY
+sKarviná||CZ||4985|1854|W|
+hKarşi Havalimanı|karshi|UZ||3880|6577|W|KSQ
+hKasabonika Havalimanı||CA||5352|-8864|W|XKS
+sKasai||JP||3493|13485|W|
+sKasangulu||CD||-458|1517|W|
+sKasaoka||JP||3451|13350|W|
+hKashan Havalimanı||IR||3390|5158|W|KKS
+hKassala Havalimanı||SD||1539|3633|W|KSL
+hKastamonu Havalimanı||TR||4131|3380|W|KFS
+sKatanawa||JP||3352|13042|W|
+sKatete||ZM||-1405|3208|W|
+hKatima Mulilo Havalimanı|mulilo;mpacha|NA|Mpacha|-1763|2418|W|MPA
+sKatol||IN||2127|7859|W|
+sKaufbeuren||DE||4788|1062|W|
+hKaukura Havalimanı|raitahiti|PF|Raitahiti|-1566|-14688|W|KKR
+sKavaklı||TR|İstanbul|4109|2833|W|
+hKavieng Havalimanı||PG||-258|15081|W|KVG
+sKawardha||IN||2201|8123|W|
+sKawkareik||MM||1656|9824|W|
+hKawthoung Havalimanı||MM||1005|9854|W|KAW
+hKayes Dag Dag Havalimanı||ML||1448|-1140|W|KYS
+sKazanlak||BG||4262|2540|W|
+hKazi Nazrul Islam Havalimanı|durgapur;islam;nazrul|IN|Durgapur|2362|8724|W|RDP
+hKearney Havalimanı||US||4073|-9901|W|EAR
+sKebri Dahar||ET||674|4428|W|
+hKebri Dahar Havalimanı|dahar|ET||673|4424|W|ABK
+sKefamenanu||ID||-945|12448|W|
+sKeighley||GB||5387|-191|W|
+sKeller||US||3293|-9725|W|
+hKemi-Tornio Havalimanı|tornio|FI||6578|2458|W|KEM
+sKemise||ET||1072|3987|W|
+hKenai Havalimanı||US||6057|-15125|W|ENA
+sKencong||ID||-828|11337|W|
+sKendraparha||IN||2050|8642|W|
+hKengtung Havalimanı||MM||2130|9964|W|KET
+sKenol||KE||-94|3712|W|
+hKenora Havalimanı||CA||4979|-9436|W|YQK
+sKensington-Cedar Cottage||CA||4925|-12307|W|
+hKeperveem Havalimanı||RU||6785|16614|W|KPW
+hKerema Havalimanı||PG||-796|14577|W|KMA
+hKerikeri Havalimanı||NZ||-3526|17391|W|KKE
+sKerkrade||NL||5087|606|W|
+hKerry Havalimanı|farranfore|IE|Farranfore|5218|-952|W|KIR
+hKertajati Havalimanı||ID||-665|10817|W|KJT
+hKeshod Havalimanı||IN||2132|7027|W|IXK
+sKeskin||TR|Kırıkkale|3967|3361|W|
+sKetanggungan||ID||-694|10889|W|
+hKetchikan Havalimanı||US||5536|-13171|W|KTN
+hKey Field Havalimanı|field;meridian|US|Meridian|3233|-8875|W|MEI
+hKey West Havalimanı||US||2456|-8176|W|EYW
+sKeşan||TR|Edirne|4086|2663|W|
+sKhagaria||IN||2550|8647|W|
+sKhagrachhari||BD||2311|9197|W|
+hKhajuraho Havalimanı||IN||2482|7992|W|HJR
+sKhalilabad||IN||2677|8307|W|
+sKhan Shaykhun||SY||3544|3665|W|
+hKhark Havalimanı||IR||2926|5032|W|KHK
+hKhasab Havalimanı||OM||2617|5624|W|KHS
+sKhashm al Qirbah||SD||1497|3592|W|
+hKhatanga Havalimanı||RU||7198|10249|W|HTG
+sKhemis el Khechna||DZ||3665|333|W|
+hKhon Kaen Havalimanı|kaen|TH||1647|10278|W|KKC
+hKhoram Abad Havalimanı|abad|IR||3344|4828|W|KHD
+sKhordha||IN||2018|8562|W|
+sKhorramdarreh||IR||3621|4920|W|
+hKhost Havalimanı||AF||3328|6981|W|KHT
+hKhovd Havalimanı||MN||4795|9163|W|HVD
+sKibaigwa||TZ||-608|3665|W|
+sKibre Mengist||ET||588|3898|W|
+sKibungo||RW||-216|3054|W|
+sKibuye||RW||-206|2935|W|
+sKifisiá||GR||3807|2381|W|
+hKikai Havalimanı||JP||2832|12993|W|KKX
+sKikuchi||JP||3298|13082|W|
+sKikugawa||JP||3470|13812|W|
+hKikwit Havalimanı||CD||-504|1879|W|KKW
+hKilleen Havalimanı|fort cavazos|US|Fort Cavazos|3107|-9783|W|GRK
+sKilmarnock||GB||5561|-450|W|
+sKimje||KR||3580|12689|W|
+hKindu Havalimanı||CD||-292|2592|W|KND
+hKing County - Boeing Field Havalimanı|seattle;county;boeing;field|US|Seattle|4753|-12230|W|BFI
+hKing Island Havalimanı|island|AU||-3988|14388|W|KNS
+hKing Khaled Military City Havalimanı|khaled;military|SA||2790|4553|W|KMC
+hKing Salmon Havalimanı|salmon|US||5868|-15665|W|AKN
+hKing Saud Bin Abdulaziz Havalimanı|saud;abdulaziz;al baha|SA|Al-Baha|2030|4164|W|ABT
+sKing's Lynn||GB||5275|40|W|
+hKingscote Havalimanı||AU||-3571|13752|W|KGC
+hKinmen Havalimanı|shang i|TW|Shang-I|2443|11836|W|KNH
+sKinoi||KE||-166|3737|W|
+sKipamba||CD||-821|2642|W|
+sKireçocağı||TR|Adana|3705|3523|W|
+sKirkby||GB||5348|-289|W|
+sKirkcaldy||GB||5612|-316|W|
+hKirkenes, Høybuktmoen Havalimanı|hoybuktmoen|NO||6973|2989|W|KKN
+hKirksville Havalimanı||US||4009|-9254|W|IRK
+hKirkwall Havalimanı||GB||5896|-291|W|KOI
+sKirtipur|lalitpur|NP||2768|8528|W|
+hKishangarh Ajmer Havalimanı|ajmer|IN||2659|7481|W|KQH
+hKitadaito Havalimanı|kitadaitojima|JP|Kitadaitōjima|2594|13133|W|KTD
+sKitakata||JP|Fukuşima Prefektörlüğü|3765|13987|W|
+sKitsilano||CA||4927|-12317|W|
+sKizhake Chalakudi||IN||1030|7634|W|
+hKlawock Havalimanı||US||5558|-13308|W|KLW
+sKleve||DE||5179|614|W|
+hKnox County Havalimanı|rockland;county|US|Rockland|4406|-6910|W|RKD
+sKo Samui||TH||954|9994|W|
+sKobayashi||JP||3198|13098|W|
+hKodiak Havalimanı||US||5775|-15249|W|ADQ
+sKodur||IN||1102|7607|W|
+sKoesan||KR||3681|12779|W|
+hKogalym Havalimanı||RU||6219|7453|W|KGP
+hKoggala Havalimanı|galle|LK|Galle|599|8032|W|KCT
+sKokkola||FI||6384|2313|W|
+hKokkola-Pietarsaari Havalimanı|kokkola kruunupyy;pietarsaari|FI|Kokkola / Kruunupyy|6372|2314|W|KOK
+sKol'chugino||RU||5630|3938|W|
+hKolhapur Havalimanı||IN||1666|7429|W|KLH
+sKolokani||ML||1357|-803|W|
+hKolwezi Havalimanı||CD||-1077|2551|W|KWZ
+sKomalapuram||IN||954|7634|W|
+sKomoro||JP||3632|13843|W|
+hKomsomolsk-na-Amure Havalimanı|amure;komsomolsk on amur|RU||5041|13693|W|KXK
+sKonarak||IR||2536|6040|W|
+sKongtan||CN||2914|10467|W|
+sKonongo||GH||662|-122|W|
+hKonotori Tajima Havalimanı|tajima;toyooka|JP|Toyooka|3551|13479|W|TJH
+hKoné Havalimanı||NC||-2105|16484|W|KNQ
+sKopali||IN||2284|8619|W|
+hKopenhag Roskilde Havalimanı|roskilde|DK||5559|1213|W|RKE
+sKoraput||IN||1881|8271|W|
+hKorhogo Havalimanı||CI||939|-556|W|HGO
+hKorla Licheng Havalimanı|licheng|CN||4161|8614|W|KRL
+sKoryazhma||RU||6131|4715|W|
+hKostroma Sokerkino Havalimanı|sokerkino|RU||5780|4102|W|KMW
+sKotka||FI||6047|2695|W|
+hKotlas Havalimanı||RU||6124|4670|W|KSZ
+sKotli||PK||3352|7390|W|
+sKotputli||IN||2770|7620|W|
+sKottakkal||IN||1100|7601|W|
+sKottangara||IN||892|7665|W|
+sKottuvalli||IN||1011|7625|W|
+sKoumbia||GN||1180|-1350|W|
+sKoupéla||BF||1218|-35|W|
+hKowanyama Havalimanı||AU||-1549|14175|W|KWM
+sKoysinceq||IQ||3608|4463|W|
+hKozani National Filippos Havalimanı|national;filippos|GR||4029|2184|W|KZI
+sKozeyevo||RU||5587|3762|W|
+sKozhukhovo||RU||5571|3768|W|
+sKołobrzeg||PL||5418|1558|W|
+hKošice Havalimanı||SK||4866|2124|W|KSC
+hKramfors-Sollefteå Höga Kusten Havalimanı|kusten;nyland;solleftea;hoga|SE|Nyland|6305|1777|W|KRF
+sKrasnoufimsk||RU||5661|5777|W|
+hKrasnoyarsk Cheremshanka Havalimanı|cheremshanka|RU||5618|9255|W|KCY
+sKrasnoye Selo||RU||5974|3009|W|
+sKrasnyy Sulin||RU||4789|4007|W|
+hKristiansund, Kvernberget Havalimanı|kvernberget|NO||6311|782|W|KSU
+sKronstadt||RU||5999|2978|W|
+sKrosno||PL||4969|2177|W|
+sKrálovské Vinohrady||CZ||5007|1444|W|
+hKuantan Havalimanı||MY||378|10321|W|KUA
+sKuchai Lama||MY||308|10169|W|
+hKufra Havalimanı||LY||2418|2331|W|AKF
+sKuils River||ZA||-3394|1871|W|
+sKuiya||CN||3730|7964|W|
+hKullu Manali Havalimanı|bhuntar;manali|IN|Bhuntar|3188|7715|W|KUU
+sKulu||TR|Konya|3910|3308|W|
+hKulusuk Havalimanı||GL||6557|-3712|W|KUS
+hKumejima Havalimanı||JP||2636|12671|W|UEO
+sKumi|kumi town|UG||146|3394|W|
+sKundian||PK||3246|7148|W|
+sKunnamangalam||IN||1130|7588|W|
+sKurayoshi||JP||3543|13382|W|
+sKurchatov||RU||5165|3569|W|
+hKuressaare Havalimanı||EE||5823|2251|W|URE
+hKurgan Havalimanı||RU||5548|6542|W|KRO
+sKurganinsk||RU||4488|4059|W|
+hKurnool Havalimanı|orvakal|IN|Orvakal|1572|7817|W|KJB
+sKurseong||IN||2688|8828|W|
+hKushiro Havalimanı||JP||4304|14419|W|KUH
+sKutlu Viçe|montana|BG||4341|2322|W|
+sKutno||PL||5223|1936|W|
+hKuujjuaq Havalimanı||CA||5810|-6843|W|YVP
+hKuujjuarapik Havalimanı||CA||5528|-7777|W|YGW
+hKuusamo Havalimanı||FI||6599|2924|W|KAO
+sKuybyshev||RU||5545|7832|W|
+sKyaikkami||MM||1608|9756|W|
+sKyaikto||MM||1731|9701|W|
+sKyaukpadaung||MM||2084|9513|W|
+hKyaukpyu Havalimanı||MM||1943|9353|W|KYP
+sKyaukse||MM||2161|9614|W|
+sKyauktan||MM|Sagaing Bölgesi|2428|9589|W|
+sKyela||TZ||-958|3385|W|
+hKärdla Havalimanı||EE||5899|2283|W|KDL
+sKöstendil|kyustendil|BG||4228|2269|W|
+hKızıl Havalimanı|kyzyl|RU||5167|9440|W|KYZ
+hLanyu Havalimanı|orchid island|TW|Orchid Island|2203|12154|W|KYD
+hLauro Kurtz Havalimanı|passo fundo;kurtz|BR|Passo Fundo|-2824|-5233|W|PFB
+hLeh Kushok Bakula Rimpochee Havalimanı|rimpochee;kushok;bakula|IN||3414|7755|W|IXL
+hLien Khuong Havalimanı|da lat;khuong|VN|Da Lat|1175|10837|W|DLI
+hMbanza Kongo Havalimanı|mbanza congo;kongo|AO||-627|1425|W|SSY
+hMidtjyllands Havalimanı|karup|DK|Karup|5630|910|W|KRP
+hMolokai Havalimanı|kaunakakai|US|Kaunakakai|2115|-15710|W|MKK
+hMoma Havalimanı|khonuu|RU|Khonuu|6645|14326|W|MQJ
+hMorava Havalimanı|kraljevo|RS|Kraljevo|4382|2059|W|KVO
+hMosjøen, Kjærstad Havalimanı|kjaerstad|NO||6578|1321|W|MJF
+hMount Hagen Kagamuga Havalimanı|kagamuga;hagen|PG||-583|14430|W|HGU
+hMozes Kilangin Havalimanı|timika;kilangin|ID|Timika|-453|13689|W|TIM
+hMurod Kond Havalimanı|kond;latur|IN|Latur|1841|7646|W|LTU
+hNakhon Phanom Havalimanı|phanom|TH||1738|10464|W|KOP
+hNepalgunj Havalimanı||NP||2810|8167|W|KEP
+hNorthwest Terrace-Kitimat Havalimanı|terrace;kitimat|CA||5447|-12858|W|YXT
+hOdate Noshiro Havalimanı|noshiro;kitaakita|JP|Kitaakita|4019|14037|W|ONJ
+hPersian Gulf Havalimanı|gulf;khiyaroo|IR|Khiyaroo|2738|5274|W|PGU
+hPinang Kampai Havalimanı|dumai;kampai|ID|Dumai|161|10143|W|DUM
+hPobedilovo Havalimanı|kirov|RU|Kirov|5850|4935|W|KVX
+hPohang (G-815 Havalimanı||KR||3599|12942|W|KPO
+hRahadi Osman Havalimanı|ketapang;osman|ID|Ketapang|-182|10996|W|KTG
+hRalph Wien Memorial Havalimanı|memorial;wien;kotzebue|US|Kotzebue|6688|-16260|W|OTZ
+hSangia Nibandera Havalimanı|kolaka;nibandera|ID|Kolaka|-434|12152|W|KXB
+hSavannah Airstrip Havalimanı|kihihi;airstrip|UG|Kihihi|-72|2970|W|KHX
+hShahid Ashrafi Esfahani Havalimanı|kermanshah;kirmansah;ashrafi;esfahani|IR|Kirmanşah|3435|4716|W|KSH
+hSultan Ismail Petra Havalimanı|kota baharu;ismail;petra|MY|Kota Baharu|617|10229|W|KBR
+hSultan Mahmud Havalimanı|kuala terengganu;mahmud|MY|Kuala Terengganu|538|10310|W|TGG
+hSultan Syarif Kasim II Havalimanı|syarif;kasim;pekanbaru|ID|Pekanbaru|46|10144|W|PKU
+hTinson Pen Havalimanı||JM||1799|-7682|W|KTP
+hTokua Havalimanı|kokopo|PG|Kokopo|-434|15238|W|RAB
+hToyama Kitokito Havalimanı|kitokito|JP||3665|13719|W|TOY
+hTürkmenbaşı Havalimanı|turkmenbasy|TM||4006|5301|W|KRW
+hUmaru Musa Yar'adua Havalimanı|musa;katsina;adua|NG|Katsina|1301|766|W|DKA
+hUtarom Havalimanı|kaimana|ID|Kaimana|-364|13370|W|KNG
+hVäxjö Kronoberg Havalimanı|kronoberg|SE||5693|1473|W|VXO
+hWaimea Kohala Havalimanı|kohala|US||2000|-15567|W|MUE
+hWonsan Kalma Havalimanı|kalma|KP||3917|12749|W|WOS
+hYakushima Havalimanı||JP||3039|13066|W|KUM
+hYonago Kitaro Havalimanı|kitaro|JP||3549|13324|W|YGJ
+hZafer Havalimanı|altintas|TR|Altıntaş|3911|3013|W|KZR
+hZhalantun Genghis Khan Havalimanı|genghis;khan|CN||4787|12277|W|NZL
+sCorfu|kerkya|GR||3962|1992|V|
+sKa'ersai||CN||3748|7960|V|
+sKaarina||FI||6041|2237|V|
+sKaarst||DE||5123|662|V|
+sKabare||CD||-250|2879|V|
+sKabkabiyah||SD||1365|2408|V|
+sKabnur||IN||1670|7444|V|
+sKadiolo||ML||1055|-577|V|
+sKadungalur||IN||1009|7632|V|
+sKagano||RW||-234|2909|V|
+sKahrizak||IR|Simnan Eyaleti|3535|5184|V|
+sKahrizak||IR|Tahran Eyaleti|3552|5136|V|
+sKailua||US||2140|-15774|V|
+sKajaani||FI||6423|2773|V|
+sKakhovka||UA||4682|3348|V|
+sKaki Bukit Estate||SG||134|10391|V|
+sKakira||UG||51|3329|V|
+sKalappatti||IN||1108|7704|V|
+sKalba||AE||2505|5635|V|
+sKalia||BD||2304|8963|V|
+sKalinkovichi||BY||5213|2933|V|
+sKallakkurichchi||IN||1174|7896|V|
+sKalliyoor||IN||843|7701|V|
+sKalmar||SE||5666|1636|V|
+sKalutara||LK||658|7996|V|
+sKaman||IN||2766|7727|V|
+sKamar Mushani||PK||3284|7136|V|
+sKamiiso||JP||4182|14064|V|
+sKamikoizumi||JP||3626|13943|V|
+sKamizawa||JP||3510|13895|V|
+sKamp-Lintfort||DE||5150|655|V|
+sKampene||CD||-360|2667|V|
+sKampli||IN||1541|7660|V|
+sKampong Pangkal Kalong||MY||592|10222|V|
+sKampung Alor Mengkudu||MY||609|10039|V|
+sKampung Ayer Keroh||MY||227|10228|V|
+sKampung Baharu Nilai||MY||280|10180|V|
+sKampung Setia||MY||324|10153|V|
+sKamunting||MY||488|10073|V|
+sKamyanobridskyi||UA||4859|3928|V|
+sKanda||JP||3378|13098|V|
+sKandalakşa|kandalaksha|RU||6715|3241|V|
+sKanegusuku||JP||2620|12773|V|
+sKanekomachi||JP||3641|13900|V|
+sKanie||JP||3513|13680|V|
+sKanigiri U||IN||1541|7951|V|
+sKanker||IN||2027|8149|V|
+sKannabecho-yahiro||JP||3456|13342|V|
+sKannad||IN||2026|7514|V|
+sKannamangalam||IN|Kerala|1108|7599|V|
+sKansanshi||ZM||-1210|2643|V|
+sKantharalak||TH||1464|10465|V|
+sKapsabet||KE||20|3510|V|
+sKapshagay|konayev;kapchagay|KZ||4387|7706|V|
+sKarachi University Employees Co-operative Housing Society||PK||2496|6712|V|
+sKarakkad||IN||1059|7604|V|
+sKarangnongko||ID||-780|11059|V|
+sKarasu Mahallesi||TR|Sakarya|4107|3079|V|
+sKaratau||KZ||4318|7046|V|
+sKarlovac||HR||4549|1555|V|
+sKaro||IN||2379|8598|V|
+sKaroi||ZW||-1681|2969|V|
+sKasanje||UG||15|3240|V|
+sKaseda-shirakame||JP||3142|13032|V|
+sKashira||RU||5485|3818|V|
+sKasumigaura||JP||3615|14025|V|
+sKatanda||CD||-83|2936|V|
+sKato||JP||3492|13503|V|
+sKatpadi||IN||1297|7915|V|
+sKatsina-Ala||NG||717|928|V|
+sKatsuragi||JP||3449|13570|V|
+sKattipparutti||IN||1087|7605|V|
+sKattivakkam||IN||1322|8032|V|
+sKavadarci||MK||4143|2201|V|
+sKawanoecho||JP||3402|13358|V|
+sKayalpattinam||IN||857|7812|V|
+sKayan||MM||1691|9656|V|
+sKearny||US||4077|-7415|V|
+sKeat Hong Village||SG||138|10374|V|
+sKehl||DE||4857|782|V|
+sKeizer||US||4499|-12303|V|
+sKekri||IN||2597|7515|V|
+sKendall West||US||2571|-8044|V|
+sKennedy Town||HK||2228|11413|V|
+sKenscoff||HT||1845|-7228|V|
+sKensington||US|New York|4065|-7397|V|
+sKep||KH||1048|10432|V|
+sKerava||FI||6040|2510|V|
+sKeru||IN||2619|7304|V|
+sKestel||TR|Bursa|4020|2921|V|
+sKew Gardens Hills||US||4073|-7382|V|
+sKhairabad||IN|Uttar Pradeş|2753|8075|V|
+sKhairpur||PK||2806|6970|V|
+sKhairtal||IN||2780|7664|V|
+sKhalabat||PK||3406|7289|V|
+sKhambhaliya||IN||2221|6965|V|
+sKhanzhonkove||UA||4809|3808|V|
+sKhao Saming||TH||1235|10243|V|
+sKhawr Fakkan||AE||2533|5634|V|
+sKhekra||IN||2887|7728|V|
+sKhetsamsenok||TH||1379|10058|V|
+sKhlong Yai||TH||1178|10289|V|
+sKhunti||IN||2308|8528|V|
+sKhurmuj||IR||2865|5138|V|
+sKhwaeng Bang Khae||TH||1369|10040|V|
+sKidal||ML||1844|141|V|
+sKidatu||TZ||-770|3696|V|
+sKidodi||TZ||-760|3700|V|
+sKikinda||RS||4583|2047|V|
+sKilakarai||IN||923|7879|V|
+sKingswood||GB|Güney Gloucestershire|5145|-251|V|
+sKirambo||RW||-232|2914|V|
+sKirchheim unter Teck||DE||4865|945|V|
+sKirkkonummi||FI||6012|2444|V|
+sKirov||RU|Kaluga Oblastı|5407|3430|V|
+sKiryat Ono||IL||3206|3486|V|
+sKish||IR||2656|5402|V|
+sKitaibaraki||JP||3679|14075|V|
+sKitob||UZ||3912|6689|V|
+sKlebang Besar||MY||222|10220|V|
+sKnurów||PL||5022|1865|V|
+sKodaikanal||IN||1024|7749|V|
+sKodinar||IN||2079|7070|V|
+sKollancode||IN||829|7711|V|
+sKolomyagi||RU||6002|3028|V|
+sKomatsushimacho||JP||3400|13458|V|
+sKomono||JP||3500|13652|V|
+sKonakovo||RU||5670|3677|V|
+sKondapalle||IN||1662|8054|V|
+sKondli||IN||2861|7733|V|
+sKord Kuy||IR||3679|5411|V|
+sKorenovsk||RU||4547|3945|V|
+sKorkino||RU||5489|6139|V|
+sKota||JP||3487|13717|V|
+sKotabumi||ID||-483|10488|V|
+sKotamangalam||IN||1006|7663|V|
+sKouango||CF||499|1996|V|
+sKouroussa||GN||1065|-988|V|
+sKovvur||IN||1702|8173|V|
+sKozáni||GR||4030|2179|V|
+sKranj||SI||4624|1436|V|
+sKraśnik||PL||5092|2223|V|
+sKrian||ID||-741|11258|V|
+sKrishnarajasagara||IN||1244|7638|V|
+sKristianstad||SE||5603|1415|V|
+sKsour Essaf||TN||3542|1099|V|
+sKuala Kangsar||MY||477|10093|V|
+sKudappanakkunnu||IN||855|7696|V|
+sKukës||AL||4208|2042|V|
+sKulathummal||IN||851|7708|V|
+sKulebaki||RU||5541|4253|V|
+sKumbalangy||IN||988|7628|V|
+sKumhari||IN||2127|8152|V|
+sKumta||IN||1443|7442|V|
+sKuneytire|al qunaytirah;quneitra|SY||3313|3582|V|
+sKurinjippadi||IN||1155|7959|V|
+sKurobe|kurobe shi|JP||3690|13745|V|
+sKuroishi||JP||4065|14058|V|
+sKwidzyn||PL||5372|1893|V|
+sKyathampalle||IN||1967|7853|V|
+sKyaukme||MM||2254|9703|V|
+sKáto Lakatámeia||CY||3512|3333|V|
+sKétou||BJ||736|260|V|
+sKópavogur||IS||6411|-2191|V|
+sKöhne Ürgenç|koneurgenc;konye urgench|TM||4233|5915|V|
+sKönigswinter||DE||5068|719|V|
+sKöniz||CH||4692|741|V|
+sKøge||DK||5546|1218|V|
+sKıştım|kyshtym|RU||5572|6055|V|
+sWaingapu|kota waingapu|ID||-966|12026|V|
+sAtamurat|kerki|TM||3784|6521|U|
+sHolmsk|kholmsk|RU||4705|14205|U|
+sHorog|khorugh|TJ||3749|7155|U|
+sKabacan||PH||711|12483|U|
+sKachia||NG||987|795|U|
+sKade||GH||609|-84|U|
+sKadur||IN||1355|7601|U|
+sKaeng Khoi||TH||1459|10100|U|
+sKafr Shukr||EG||3055|3124|U|
+sKagal||IN||1658|7432|U|
+sKahin||CI||691|-763|U|
+sKahoku||JP||3676|13671|U|
+sKaij||IN||1871|7607|U|
+sKaimganj||IN||2755|7934|U|
+sKaipamangalam||IN||1033|7614|U|
+sKais||DZ||3549|692|U|
+sKaizu||JP||3520|13664|U|
+sKaka||TM||3735|5961|U|
+sKakching||IN||2450|9398|U|
+sKakkalapalle||IN||1464|7757|U|
+sKakrala||IN||2789|7919|U|
+sKakuda||JP||3797|14077|U|
+sKalakkadu||IN||851|7755|U|
+sKalaleh||IR||3738|5549|U|
+sKalalé||BJ||1029|338|U|
+sKalka||IN||3084|7694|U|
+sKallamchavadi||IN||1295|8013|U|
+sKalliyassheri||IN||1198|7536|U|
+sKalomo||ZM||-1703|2648|U|
+sKalpatta||IN||1161|7608|U|
+sKalyandurg||IN||1455|7711|U|
+sKameda-honcho||JP||3787|13911|U|
+sKamenka||RU|Penza Oblastı|5318|4405|U|
+sKami||JP||3353|13076|U|
+sKaminokawa||JP||3643|13992|U|
+sKaminoyama||JP||3815|14027|U|
+sKamogawa||JP||3510|14010|U|
+sKampong Speu|kam|KH||1145|10452|U|
+sKampung Kerubong||MY||230|10225|U|
+sKandana||LK||705|7989|U|
+sKandoeng||KH||1129|10484|U|
+sKaneohe||US||2140|-15780|U|
+sKangasala||FI||6146|2408|U|
+sKangayam||IN||1101|7756|U|
+sKangkar||SG||138|10390|U|
+sKangle||CN||3111|10943|U|
+sKannanendal||IN||996|7814|U|
+sKanzakimachi-kanzaki||JP||3331|13037|U|
+sKaoma||ZM||-1478|2480|U|
+sKapan||AM||3921|4641|U|
+sKapit||MY||200|11293|U|
+sKaputa||ZM||-847|2966|U|
+sKarabulak||RU||4331|4490|U|
+sKarala||IN||2874|7704|U|
+sKaramadai||IN||1124|7696|U|
+sKaramsad||IN||2254|7290|U|
+sKaramürsel||TR|Kocaeli|4069|2962|U|
+sKarangampel||ID||-646|10845|U|
+sKarasu||TR|Sakarya|4110|3070|U|
+sKaravayevi Dachi||UA||5043|3044|U|
+sKardítsa||GR||3936|2192|U|
+sKarengera||RW||-252|2903|U|
+sKarjan||IN||2205|7312|U|
+sKarjat||IN||1891|7332|U|
+sKarlova Ves||SK||4815|1706|U|
+sKarlovo||BG||4263|2480|U|
+sKaroliniškės||LT||5469|2522|U|
+sKarpinsk||RU||5977|6001|U|
+sKarumattampatti||IN||1111|7718|U|
+sKarłowice-Różanka||PL||5114|1704|U|
+sKasba||IN||2586|8754|U|
+sKashima||JP|Saga|3311|13009|U|
+sKashmor||PK||2843|6958|U|
+sKasimov||RU||5494|4140|U|
+sKatagami||JP||3988|14000|U|
+sKathu||TH||792|9833|U|
+sKatima Mulilo||NA||-1750|2428|U|
+sKatirur||IN||1178|7553|U|
+sKatobu||ID||-483|12273|U|
+sKatsuren-haebaru||JP||2633|12787|U|
+sKavar||IR||2921|5269|U|
+sKawambwa||ZM||-979|2908|U|
+sKawasan Penempatan Ulu Benut Lima||MY||174|10332|U|
+sKawasan Penempatan Ulu Benut Tiga||MY||175|10328|U|
+sKawasan Penempatan Ulu Sungai Benut||MY||175|10328|U|
+sKayanza||BI||-292|2963|U|
+sKaysville||US||4104|-11194|U|
+sKazincbarcika||HU||4825|2063|U|
+sKaélé||CM||1011|1445|U|
+sKearney||US|Nebraska|4070|-9908|U|
+sKearns||US||4066|-11200|U|
+sKemalpaşa||TR|İzmir|3843|2742|U|
+sKempen||DE||5136|642|U|
+sKen Caryl||US||3958|-10511|U|
+sKennesaw||US||3402|-8462|U|
+sKesabpur||BD||2291|8922|U|
+sKessel-Lo||BE||5089|474|U|
+sKhachrod||IN||2342|7528|U|
+sKhair||IN||2794|7784|U|
+sKhaira||IN|Maharaştra|1979|7276|U|
+sKhairpur Nathan Shah||PK||2709|6773|U|
+sKhairpur Tamewah||PK||2958|7224|U|
+sKhangah Dogran||PK||3183|7362|U|
+sKharagpur||IN|Bihar|2512|8656|U|
+sKharan||PK||2858|6542|U|
+sKhvaf||IR||3458|6014|U|
+sKibiti||TZ||-772|3894|U|
+sKicevo||MK||4151|2096|U|
+sKichha||IN||2891|7952|U|
+sKifri||IQ||3469|4496|U|
+sKimovsk||RU||5397|3854|U|
+sKinel||RU||5323|5063|U|
+sKirando||TZ||-742|3060|U|
+sKiryas Joel||US||4134|-7417|U|
+sKirzhach||RU||5615|3886|U|
+sKiskunfélegyháza||HU||4671|1984|U|
+sKita-Akita||JP||4020|14039|U|
+sKizhuvalam-Koonthalloor||IN||866|7681|U|
+sKizilyurt||RU||4320|4687|U|
+sKnokke-Heist||BE||5135|327|U|
+sKochani||MK||4192|2241|U|
+sKoh Kong|krong kaoh kong|KH||1162|10298|U|
+sKohtla-Järve||EE||5940|2727|U|
+sKokrajhar||IN||2640|9027|U|
+sKolenté||GN||1029|-1244|U|
+sKolín||CZ||5003|1520|U|
+sKomagane||JP||3572|13794|U|
+sKomárno||SK|Nitra Bölgesi|4812|1832|U|
+sKomárno||SK|Nitra Bölgesi|4776|1812|U|
+sKondagaon||IN||1959|8166|U|
+sKondopoga||RU||6220|3427|U|
+sKonéfla||CI||665|-561|U|
+sKop'ung||KP||4060|12595|U|
+sKopaganj||IN||2602|8357|U|
+sKorem||ET||1251|3952|U|
+sKornwestheim||DE||4886|919|U|
+sKorsakov||RU||4663|14278|U|
+sKorschenbroich||DE||5119|651|U|
+sKosamba||IN||2146|7296|U|
+sKoshu||JP||3572|13877|U|
+sKostomuksha||RU||6457|3058|U|
+sKostopil||UA||5088|2645|U|
+sKotma||IN||2320|8198|U|
+sKotovsk||RU||5259|4150|U|
+sKottaikuppam||IN||1196|7984|U|
+sKoulamoutou|kaulomoutou|GA||-114|1246|U|
+sKoungheul||SN||1398|-1480|U|
+sKovur||IN||1450|7999|U|
+sKrabi||TH||807|9891|U|
+sKrasnoznamensk||RU||5560|3705|U|
+sKreuztal||DE||5097|799|U|
+sKristiine||EE||5942|2471|U|
+sKuah||MY||633|9984|U|
+sKuala Belait||BN||458|11423|U|
+sKuala Kurau||MY||502|10043|U|
+sKuala Tungkal||ID||-82|10346|U|
+sKualakapuas|kuala kapuas|ID||-301|11439|U|
+sKudat||MY||689|11682|U|
+sKudımkar|kudymkar|RU||5902|5465|U|
+sKuji||JP||4019|14177|U|
+sKula||TR|Manisa|3855|2865|U|
+sKumo||NG||1005|1121|U|
+sKumru||TR|Ordu|4087|3726|U|
+sKundapura||IN||1363|7469|U|
+sKunigal||IN||1302|7703|U|
+sKunwi||KR||3623|12857|U|
+sKurali||IN||3083|7658|U|
+sKuroda||JP||3535|13678|U|
+sKurtalan||TR|Siirt|3793|4168|U|
+sKurumbapet||IN||1194|7977|U|
+sKuruvattur||IN||1134|7584|U|
+sKushva||RU||5829|5975|U|
+sKusong|kusong si|KP||3998|12525|U|
+sKutoarjo||ID||-772|10991|U|
+sKutum||SD||1420|2467|U|
+sKuçovë||AL||4080|1992|U|
+sKwinana|kwinana beach|AU||-3223|11578|U|
+sKyauktaga||MM||1749|9698|U|
+sKyle||US||2999|-9788|U|
+sKyongsong||KP||4159|12961|U|
+sKyzyl-Kyya||KG||4026|7213|U|
+sKédougou||SN||1256|-1218|U|
+sKórinthos||GR||3794|2295|U|
+sKönigs Wusterhausen||DE||5230|1363|U|
+sKözépső-Ferencváros||HU||4747|1908|U|
+sGirne|kyrenia|XN||3534|3332|T|
+sK'ola Diba||ET||1242|3733|T|
+sKaarela||FI||6025|2488|T|
+sKabaty||PL||5213|2108|T|
+sKabili|kebili|TN||3370|897|T|
+sKachidoki||JP||3566|13977|T|
+sKadakkavoor||IN||868|7677|T|
+sKadodara||IN||2116|7296|T|
+sKaeng Khro||TH||1611|10226|T|
+sKagadi||UG||94|3081|T|
+sKahone||SN||1416|-1604|T|
+sKahului||US||2089|-15647|T|
+sKailaras||IN||2630|7762|T|
+sKaisarianí||GR||3796|2377|T|
+sKaitaichi||JP||3437|13253|T|
+sKakiri||UG||42|3239|T|
+sKakkanad||IN||1002|7634|T|
+sKalach-na-Donu||RU||4869|4353|T|
+sKaladi||IN||1082|7601|T|
+sKalamb||IN||1904|7396|T|
+sKalanwali||IN||2984|7497|T|
+sKalat||PK||2903|6659|T|
+sKalavad||IN||2221|7038|T|
+sKalavoor||IN||957|7633|T|
+sKalgoorlie||AU||-3075|12147|T|
+sKallam||IN||1858|7602|T|
+sKallidaikurichi||IN||869|7747|T|
+sKallio||FI||6018|2495|T|
+sKalol||IN|Gucerat|2261|7346|T|
+sKaltan||RU||5353|8728|T|
+sKalur Kot||PK||3216|7127|T|
+sKalwakurti||IN||1666|7849|T|
+sKamalapuram||IN|Karnataka|1530|7648|T|
+sKaman||TR|Kırşehir|3936|3372|T|
+sKamaqhekeza||ZA||-2567|3186|T|
+sKamaterón||GR||3806|2371|T|
+sKamba||NG||1185|365|T|
+sKamimaruko||JP||3632|13827|T|
+sKamo||JP||3766|13904|T|
+sKampong Masjid Tanah||MY||235|10212|T|
+sKamyshlov||RU||5685|6271|T|
+sKandla||IN||2303|7022|T|
+sKangdong-up||KP||3914|12610|T|
+sKankakee||US||4112|-8786|T|
+sKansad||IN||2107|7288|T|
+sKaouara||CI||1009|-519|T|
+sKapellen||BE||5131|444|T|
+sKapotnya||RU||5564|3779|T|
+sKara Suu||KG||4070|7287|T|
+sKara-Kul||KG||4163|7267|T|
+sKarahrud||IR||3406|4964|T|
+sKaraippudur||IN||1106|7731|T|
+sKarakoçan||TR|Elâzığ|3895|4003|T|
+sKarambi||RW||-232|2924|T|
+sKarasuk||RU||5374|7804|T|
+sKareli||IN||2292|7906|T|
+sKarera||IN||2546|7814|T|
+sKarhal||IN||2700|7894|T|
+sKariba||ZW||-1652|2880|T|
+sKarkala||IN||1321|7499|T|
+sKarlshorst||DE||5248|1353|T|
+sKarlskoga||SE||5933|1452|T|
+sKaror||PK||3122|7095|T|
+sKartalı|kartaly|RU||5306|6064|T|
+sKartarpur||IN||3144|7550|T|
+sKarumalur||IN||1013|7628|T|
+sKarungappalli||IN||910|7654|T|
+sKaruva||IN||895|7660|T|
+sKasaali||UG||-62|3155|T|
+sKasamwa||TZ||-285|3243|T|
+sKasempa||ZM||-1346|2583|T|
+sKatha||MM||2418|9634|T|
+sKatsuyama||JP||3606|13650|T|
+sKattumannarkoil||IN||1128|7956|T|
+sKavajë||AL||4119|1956|T|
+sKawasi||ID||-159|12741|T|
+sKayonza||RW||-195|3052|T|
+sKayunga||UG||70|3289|T|
+sKayyerkan||RU||6938|8774|T|
+sKekem||CM||516|1002|T|
+sKelaniya||LK||696|7992|T|
+sKelishad va Sudarjan||IR||3255|5153|T|
+sKelkheim||DE||5014|845|T|
+sKellyville||AU||-3371|15095|T|
+sKemri||IN||2881|7920|T|
+sKendal||GB||5433|-275|T|
+sKent||US|Ohio|4115|-8136|T|
+sKerkera||DZ||3693|659|T|
+sKerugoya||KE||-50|3728|T|
+sKevelaer||DE||5158|625|T|
+sKey West||US||2456|-8178|T|
+sKeysborough||AU||-3799|14517|T|
+sKhajuraho Group of Monuments||IN||2485|7993|T|
+sKhan Neshin||AF||3055|6379|T|
+sKhandela||IN||2760|7550|T|
+sKhanh Hoa||VN||1068|10517|T|
+sKhategaon||IN||2260|7691|T|
+sKheda||IN||2275|7269|T|
+sKhedbrahma||IN||2403|7305|T|
+sKheri||IN||2790|8080|T|
+sKhmilnyk||UA||4956|2796|T|
+sKhoni||IN||1932|7306|T|
+sKhovd|hovd|MN||4801|9164|T|
+sKhowrzuq||IR||3278|5165|T|
+sKhrestivka||UA||4815|3836|T|
+sKhust||UA||4817|2330|T|
+sKibondo||TZ||-359|3072|T|
+sKidarakulam||IN||857|7699|T|
+sKidsgrove||GB||5309|-224|T|
+sKien An||VN|An Giang|1057|10537|T|
+sKilburn||GB|Camden|5155|-19|T|
+sKillarney||CA||4923|-12304|T|
+sKimokawa||JP||3488|13537|T|
+sKinana||SD||1404|3317|T|
+sKing Khalid Military City||SA||2791|4555|T|
+sKingman||US||3519|-11405|T|
+sKingsville||US||2752|-9786|T|
+sKintinian||GN||1160|-938|T|
+sKinwat||IN||1963|7820|T|
+sKireyevsk||RU||5393|3792|T|
+sKirimbi||RW||-226|2920|T|
+sKirkby in Ashfield||GB||5310|-124|T|
+sKirkwood||US||3858|-9041|T|
+sKirovsk||RU|Murmansk Oblastı|6761|3367|T|
+sKisesa||TZ|Mwanza Bölgesi|-255|3303|T|
+sKisesa||TZ|Simiyu|-308|3415|T|
+sKiskunhalas||HU||4643|1948|T|
+sKitsuki||JP||3342|13162|T|
+sKitui||KE||-137|3801|T|
+sKluczbork||PL||5097|1822|T|
+sKobylisy||CZ||5012|1445|T|
+sKochubeyevskoye||RU||4464|4185|T|
+sKodoli||IN|Maharaştra|1767|7403|T|
+sKoelwar||IN||2558|8480|T|
+sKofele||ET||707|3878|T|
+sKokhma||RU||5693|4109|T|
+sKokologo||BF||1219|-188|T|
+sKokopo||PG||-434|15227|T|
+sKolomenskoye||RU||5567|3768|T|
+sKolpaşevo|kolpashevo|RU||5832|8290|T|
+sKombissiri||BF||1207|-134|T|
+sKomló||HU||4619|1826|T|
+sKomtikas||ET||696|3556|T|
+sKondotty||IN||1114|7597|T|
+sKoothanallur||IN||1072|7952|T|
+sKoovappady||IN||1016|7649|T|
+sKopargo||BJ||984|154|T|
+sKoper||SI||4555|1373|T|
+sKoregaon||IN|Maharaştra|1865|7406|T|
+sKot Diji||PK||2734|6871|T|
+sKotagiri||IN||1142|7686|T|
+sKotdwara||IN||2975|7852|T|
+sKotelniç|kotel nich;kotelnich|RU||5830|4834|T|
+sKotovo||RU||5032|4481|T|
+sKottaikadu||IN||1226|7998|T|
+sKottarakara||IN||900|7677|T|
+sKottur||IN||1054|7698|T|
+sKotturu||IN||1482|7622|T|
+sKouandé||BJ||640|207|T|
+sKoynanagar||IN||1740|7377|T|
+sKozluk||TR|Batman|3819|4148|T|
+sKpandu||GH||700|29|T|
+sKpozoun||BJ||723|221|T|
+sKraksaan||ID||-776|11340|T|
+sKrasnoarmeysk||RU|Moskova Oblastı|5610|3813|T|
+sKrasnoarmeysk||RU|Saratov Oblastı|5102|4570|T|
+sKrasnoarmeyskaya||RU||4537|3821|T|
+sKrasnoural'sk||RU||5836|6004|T|
+sKrimpen aan den IJssel||NL||5192|460|T|
+sKrishnapuram||IN||915|7652|T|
+sKrishnarajpet||IN||1267|7649|T|
+sKroměříž||CZ||4930|1739|T|
+sKrotoszyn||PL||5170|1744|T|
+sKrč||CZ||5004|1445|T|
+sKuanchuan||CN||3417|10554|T|
+sKuangshi||CN||3807|11405|T|
+sKubang Semang||MY||540|10046|T|
+sKubinka||RU||5558|3670|T|
+sKudligi||IN||1490|7639|T|
+sKudlu||IN||1253|7498|T|
+sKudrovo||RU||5990|3051|T|
+sKukshi||IN||2221|7476|T|
+sKulasekarapuram||IN||909|7653|T|
+sKulittalai||IN||1093|7841|T|
+sKullattur||IN||1294|8019|T|
+sKulmbach||DE||5010|1145|T|
+sKulp||TR|Diyarbakır|3850|4101|T|
+sKumarapuram||IN|Kerala|927|7643|T|
+sKumbalam||IN||991|7631|T|
+sKundarkhi||IN||2868|7879|T|
+sKungyangon||MM||1644|9602|T|
+sKunisaki||JP||3355|13173|T|
+sKuoyiqi||CN||3735|7972|T|
+sKupyansk|kupiansk|UA||4971|3762|T|
+sKur'yanovo||RU||5566|3770|T|
+sKurihashi||JP||3613|13970|T|
+sKurunegala||LK||748|8037|T|
+sKurye||KR||3521|12746|T|
+sKushchyovskaya||RU||4656|3963|T|
+sKushikino||JP||3172|13027|T|
+sKuskovo||RU||5574|3780|T|
+sKuta|denpasar|ID||-872|11517|T|
+sKuttampuzha||IN||1015|7674|T|
+sKuttikkattur||IN||1126|7588|T|
+sKuttippuram||IN||1084|7603|T|
+sKuttuparamba||IN||1183|7557|T|
+sKuvandyk||RU||5148|5736|T|
+sKyaka II Refugee Camp||UG||37|3111|T|
+sKyegegwa||UG||50|3104|T|
+sKyenjojo||UG||63|3062|T|
+sKérouané||GN||927|-902|T|
+sKönigsbrunn||DE||4828|1089|T|
+sKöthen||DE||5175|1197|T|
+sKętrzyn||PL||5408|2138|T|
+sKłodzko||PL||5043|1666|T|
+sOktyabrsk|kandyagash|KZ||4947|5742|T|
+sEl Karak|karak city;al karak|JO||3116|3576|S|
+sKabala||ML||1253|-804|S|
+sKabanovo||RU||5575|3894|S|
+sKabarnet||KE||49|3574|S|
+sKabrai||IN||2540|8000|S|
+sKachisi||ET||960|3783|S|
+sKadayal||IN||841|7727|S|
+sKadiganpalli||IN||1252|7821|S|
+sKadima Zoran||IL||3228|3492|S|
+sKafr Kanna||IL||3275|3534|S|
+sKafr Laha||SY||3489|3650|S|
+sKafr Qasim||IL||3211|3498|S|
+sKafr Takharim||SY||3612|3652|S|
+sKafr Zayta||SY||3537|3660|S|
+sKahuta||PK||3359|7339|S|
+sKaiama||NG||961|394|S|
+sKaikalapettai||IN||1302|8012|S|
+sKailashahar||IN||2433|9200|S|
+sKaithoon||IN||2512|7597|S|
+sKajiado||KE||-185|3678|S|
+sKajiki||JP||3173|13067|S|
+sKakonko||TZ||-328|3096|S|
+sKakuma||KE||371|3486|S|
+sKalamnuri||IN||1967|7731|S|
+sKalanaur||IN|Haryana|2883|7640|S|
+sKalaçinsk|kalachinsk|RU||5505|7458|S|
+sKalbatau||KZ||4933|8157|S|
+sKalianget||ID||-705|11394|S|
+sKalispell||US||4820|-11431|S|
+sKalk||DE||5094|701|S|
+sKalleribhagam||IN||905|7656|S|
+sKallur Vadakummuri||IN||1025|7633|S|
+sKam Tin||HK||2244|11406|S|
+sKamal||ID||-717|11272|S|
+sKamalasai||TH||1634|10358|S|
+sKamaruddinnagar||IN||2868|7705|S|
+sKamata||JP||3556|13972|S|
+sKamienna Góra||PL||5078|1603|S|
+sKaminoma||JP||3481|13686|S|
+sKamojimacho-jogejima||JP||3407|13435|S|
+sKampot||KH||1061|10418|S|
+sKampung Batu Empat||MY||178|10387|S|
+sKampung Jelutong Tengah||MY||147|10357|S|
+sKampung Sedenak||MY||171|10353|S|
+sKampung Tanjung Minyak||MY||227|10220|S|
+sKampung Teluk Kumbar||MY||529|10025|S|
+sKamwenge||UG||19|3045|S|
+sKanbalu||MM||2320|9552|S|
+sKandahar||IN||1887|7719|S|
+sKanhan||IN||2123|7924|S|
+sKanigiri||IN||1541|7951|S|
+sKaniv||UA||4975|3147|S|
+sKanmaki||JP||3456|13571|S|
+sKanniyakumari||IN||809|7754|S|
+sKanowit||MY||210|11215|S|
+sKant||IN||2781|7979|S|
+sKant||KG||4289|7485|S|
+sKantabanji||IN||2047|8292|S|
+sKantai||IN||2621|8530|S|
+sKanth||IN||2906|7863|S|
+sKapellen||DE||5157|637|S|
+sKarakul||UZ||3953|6383|S|
+sKaranjia||IN||2176|8597|S|
+sKaranpur||IN||2984|7346|S|
+sKaratina||KE||-48|3713|S|
+sKarben||DE||5023|877|S|
+sKarcag||HU||4732|2093|S|
+sKarhula||FI||6052|2693|S|
+sKarmala||IN||1841|7519|S|
+sKarumandi Chellipalaiyam||IN||1130|7759|S|
+sKaruvanthuruthy||IN||1117|7582|S|
+sKasamatsucho||JP||3537|13677|S|
+sKasozi||UG||2|3050|S|
+sKasrawad||IN||2213|7561|S|
+sKatesh||TZ||-452|3538|S|
+sKatghora||IN||2250|8254|S|
+sKatheru||IN||1704|8178|S|
+sKathhara||IN||2376|8588|S|
+sKathlal||IN||2290|7299|S|
+sKatrineholm||SE||5900|1621|S|
+sKax||CN||4364|8187|S|
+sKayar||SN||1492|-1712|S|
+sKazan||TR|Ankara|4023|3268|S|
+sKağızman||TR|Kars|4016|4313|S|
+sKebonarun||ID||-770|11056|S|
+sKeene||US|New Hampshire|4293|-7228|S|
+sKeetmanshoop||NA||-2658|1813|S|
+sKeirao Bitra||IN||2471|9397|S|
+sKele||ET||608|3803|S|
+sKelkit||TR|Gümüşhane|4013|3943|S|
+sKenilworth||GB||5235|-158|S|
+sKenmore||US|Vaşington|4776|-12224|S|
+sKerkandi||IN||1137|7675|S|
+sKernersville||US||3612|-8007|S|
+sKerrville||US||3005|-9914|S|
+sKertih||MY||451|10345|S|
+sKeshorai Patan||IN||2529|7594|S|
+sKew||AU||-3781|14503|S|
+sKeystone||US||2816|-8262|S|
+sKfar Yona||IL||3232|3494|S|
+sKhadbari||NP||2738|8721|S|
+sKhadyzhensk||RU||4443|3954|S|
+sKhairagarh||IN|Chhattisgarh|2142|8098|S|
+sKhanpur Mahar||PK||2784|6941|S|
+sKhansar||IR||3322|5031|S|
+sKhanu Woralaksaburi||TH||1606|9986|S|
+sKharkhauda||IN|Haryana|2888|7691|S|
+sKhashuri||GE||4200|4360|S|
+sKheralu||IN||2389|7262|S|
+sKhirkiya||IN||2217|7686|S|
+sKhosrowshahr||IR||3795|4605|S|
+sKhromtau||KZ||5025|5844|S|
+sKhwaeng Bang Plat||TH||1379|10049|S|
+sKiboga||UG||92|3177|S|
+sKien Hai||VN||997|10485|S|
+sKigonsera||TZ||-1080|3505|S|
+sKigumba||UG||181|3201|S|
+sKihancha||KE||-119|3462|S|
+sKihihi||UG||-75|2970|S|
+sKil Bhuvanagiri||IN||1144|7965|S|
+sKilapavoor||IN||891|7743|S|
+sKilindoni||TZ||-791|3966|S|
+sKilkenny||IE||5265|-725|S|
+sKilkís||GR||4099|2287|S|
+sKilwa Masoko||TZ||-893|3951|S|
+sKim Lien||VN||1888|10532|S|
+sKingori||TZ||-328|3698|S|
+sKingston||US|New York|4193|-7400|S|
+sKingstown||VC||1316|-6123|S|
+sKingsview Village-The Westway||CA||4370|-7955|S|
+sKingsville||CA||4210|-8273|S|
+sKinoshita||JP||3590|13799|S|
+sKinston||US||3526|-7758|S|
+sKinzan||KR||3610|12749|S|
+sKiomboi||TZ||-427|3437|S|
+sKirovgrad||RU||5743|6006|S|
+sKirovsk||RU|Leningrad eyaleti|5988|3100|S|
+sKitahama||JP||3517|13592|S|
+sKithor||IN||2887|7794|S|
+sKitzingen||DE||4974|1015|S|
+sKiwira||TZ||-917|3354|S|
+sKizel||RU||5905|5765|S|
+sKizhuparamba||IN||1125|7602|S|
+sKiziba||UG||51|3235|S|
+sKlamath Falls||US||4222|-12178|S|
+sKlatovy||CZ||4940|1330|S|
+sKlouékanmè||BJ||698|184|S|
+sKnjazevac||RS||4357|2226|S|
+sKodamacho-kodamaminami||JP||3618|13913|S|
+sKodamthuruth||IN||980|7630|S|
+sKodarma||IN||2447|8559|S|
+sKoekelberg||BE||5086|433|S|
+sKogota-ekimae||JP||3853|14107|S|
+sKoksijde||BE||5112|264|S|
+sKolasib||IN||2422|9268|S|
+sKollivayal||IN||1150|7648|S|
+sKondasamudram||IN||1295|7888|S|
+sKone Ta La Paung||MM||1701|9615|S|
+sKopawor||IN||3453|7426|S|
+sKoprivnica||HR||4616|1683|S|
+sKopřivnice||CZ||4960|1814|S|
+sKorbach||DE||5128|887|S|
+sKoregaon||IN|Maharaştra|1770|7416|S|
+sKoro||ML||1406|-308|S|
+sKorostyshiv||UA||5032|2906|S|
+sKosan||KP||3886|12742|S|
+sKoster||ZA||-2586|2690|S|
+sKot Samaba||PK||2855|7047|S|
+sKotli Loharan||PK||3259|7449|S|
+sKoundara||GN||1248|-1330|S|
+sKouri||ML||1218|-480|S|
+sKourou||GF||516|-5264|S|
+sKovancılar||TR|Elâzığ|3872|3986|S|
+sKovylkino||RU||5404|4392|S|
+sKowon-up||KP||3944|12724|S|
+sKoz'modem'yansk||RU||5633|4656|S|
+sKozakai-cho||JP||3480|13736|S|
+sKozyatyn||UA||4972|2884|S|
+sKoło||PL||5220|1864|S|
+sKościan||PL||5209|1665|S|
+sKościerzyna||PL||5412|1798|S|
+sKreuzlingen||CH||4765|918|S|
+sKriens||CH||4703|829|S|
+sKristiansund||NO||6311|773|S|
+sKrnov||CZ||5009|1770|S|
+sKrolevets||UA||5155|3338|S|
+sKroya||ID||-763|10925|S|
+sKrychaw||BY||5372|3171|S|
+sKrálovo Pole||CZ||4923|1659|S|
+sKuala Penyu||MY||557|11560|S|
+sKuchera||IN||2699|7397|S|
+sKudachi||IN||1663|7485|S|
+sKuju||IN||2373|8551|S|
+sKulachi||PK||3193|7046|S|
+sKulgam||IN||3364|7502|S|
+sKumano||JP|Hiroşima|3433|13257|S|
+sKumher||IN||2732|7737|S|
+sKunda||IN||2572|8151|S|
+sKundli||IN||2887|7712|S|
+sKungälv||SE||5787|1198|S|
+sKunnatnad||IN||1004|7642|S|
+sKuppam||IN||1275|7834|S|
+sKurandvad||IN||1668|7459|S|
+sKurduvadi||IN||1809|7542|S|
+sKurenivka||UA||5049|3047|S|
+sKuri Dulal||PK||3338|7326|S|
+sKurikuppi||IN||1522|7665|S|
+sKurono||JP||3547|13663|S|
+sKushima||JP||3149|13124|S|
+sKushtagi||IN||1576|7619|S|
+sKut Chap||TH||1743|10257|S|
+sKutiatodu||IN||980|7633|S|
+sKutkai||MM||2346|9794|S|
+sKutná Hora||CZ||4995|1527|S|
+sKuzhithurai||IN||832|7719|S|
+sKyabe||TD||945|1894|S|
+sKyangwali Refugee Camp||UG||119|3078|S|
+sKyeintali||MM||1801|9449|S|
+sKyonpyaw||MM||1730|9520|S|
+sKáto Polemídia||CY||3470|3299|S|
+sKüçükçiğli||TR|İzmir|3851|2706|S|
+sKėdainiai||LT||5529|2397|S|
+sKırkağaç||TR|Manisa|3911|2767|S|
+sKabala||SL||959|-1155|R|
+sKabanga||TZ||-264|3047|R|
+sKabudarahang||IR||3521|4872|R|
+sKadachira||IN||1184|7545|R|
+sKadaň||CZ||5038|1327|R|
+sKadikkad||IN||1067|7598|R|
+sKadipur||IN|Delhi|2877|7716|R|
+sKafr Manda||IL||3281|3526|R|
+sKafr Qari||IL||3251|3505|R|
+sKafr Sa'd||EG||3136|3168|R|
+sKahandhale||ET||575|4565|R|
+sKaikalur||IN||1655|8121|R|
+sKaimori||IN||2338|7974|R|
+sKaimukī||US||2128|-15780|R|
+sKaimur||IN||2405|8061|R|
+sKaitang||CN||2672|10813|R|
+sKajiya||JP||3507|13492|R|
+sKakdwip||IN||2188|8819|R|
+sKakori||IN||2687|8079|R|
+sKalabahi||ID||-822|12455|R|
+sKalabo||ZM||-1499|2268|R|
+sKalach||RU||5042|4102|R|
+sKalayat||IN||2968|7626|R|
+sKalihi Valley||US||2136|-15784|R|
+sKalininsk||RU||5150|4448|R|
+sKalinjur||IN||1295|7913|R|
+sKaliro||UG||89|3350|R|
+sKallangur||AU||-2725|15299|R|
+sKallukuttam||IN||819|7729|R|
+sKalmeshwar||IN||2123|7892|R|
+sKalocsa||HU||4653|1897|R|
+sKaltenkirchen||DE||5383|996|R|
+sKalynivka||UA||4946|2852|R|
+sKamiichi||JP||3670|13737|R|
+sKammivapettai||IN||1175|7975|R|
+sKamogatacho-kamogata||JP||3454|13359|R|
+sKampar||MY||430|10115|R|
+sKampong Kadok||MY||600|10225|R|
+sKampong Thom||KH||1271|10489|R|
+sKampung Baru Ulu Melaka||MY||635|9979|R|
+sKampung Cheng||MY||226|10222|R|
+sKampung Hutan Arau||MY||643|10028|R|
+sKampung Kupang||MY||564|10085|R|
+sKampung Minyak Beku||MY||180|10290|R|
+sKampung Selang||MY||235|10288|R|
+sKampung Teluk Air Tawar||MY||548|10038|R|
+sKanaishima||JP||3534|13912|R|
+sKanamachi||JP||3577|13987|R|
+sKanaya||JP||3482|13813|R|
+sKandalloor||IN||918|7647|R|
+sKanjari||IN||2261|7292|R|
+sKanjiramkulam||IN||836|7705|R|
+sKannankurichchi||IN||1170|7818|R|
+sKannapuram||IN||1198|7530|R|
+sKansapur||IN||3015|7727|R|
+sKapasan||IN||2489|7432|R|
+sKapren||IN||2541|7607|R|
+sKapsan-up||KP||4109|12829|R|
+sKaqun||CN||3798|7687|R|
+sKarachayevsk||RU||4377|4191|R|
+sKarachev||RU||5312|3498|R|
+sKarasuyama||JP||3665|14015|R|
+sKaraçoban||TR|Erzurum|3934|4210|R|
+sKardhan||IN||3032|7687|R|
+sKari||NG||1125|1056|R|
+sKaria Ba Mohamed||MA||3437|-521|R|
+sKariapatti||IN||968|7810|R|
+sKarlsfeld||DE||4823|1148|R|
+sKarlshamn||SE||5617|1486|R|
+sKarnobat||BG||4265|2698|R|
+sKarow||DE||5261|1348|R|
+sKarthikappally||IN||926|7645|R|
+sKaruizawa||JP||3635|13863|R|
+sKaset Wisai||TH||1566|10358|R|
+sKasli||RU||5589|6075|R|
+sKasongo-Lunda||CD||-648|1682|R|
+sKastanayevo||RU||5572|3750|R|
+sKataiya||IN||2657|8408|R|
+sKatalem va Sadat Shahr||IR||3689|5070|R|
+sKatangi||IN|Madhya Pradeş|2344|7980|R|
+sKataragama||LK||641|8133|R|
+sKatav-Ivanovsk||RU||5475|5820|R|
+sKaterero||TZ||-140|3173|R|
+sKatoke||UG||76|3068|R|
+sKattanam||IN||918|7656|R|
+sKattur||IN||1037|7617|R|
+sKatutura||NA||-2252|1706|R|
+sKatwijk aan Zee||NL||5220|440|R|
+sKaulsdorf||DE||5252|1359|R|
+sKawage||JP||3480|13655|R|
+sKawasan Perindustrian Cheng||MY||226|10223|R|
+sKaynaşlı||TR|Düzce|4077|3132|R|
+sKeevallur||IN||1190|7553|R|
+sKegalle||LK||725|8034|R|
+sKelaat Mgouna||MA||3125|-613|R|
+sKemi||FI||6574|2456|R|
+sKempston||GB||5212|-50|R|
+sKempston Hardwick||GB||5209|-50|R|
+sKeng Hau||HK||2237|11417|R|
+sKensington-Chinatown||CA||4365|-7940|R|
+sKercha||ET||578|3841|R|
+sKerur||IN||1601|7555|R|
+sKesariya||IN||2635|8487|R|
+sKesinga||IN||2019|8322|R|
+sKeswick||CA||4425|-7947|R|
+sKeszthely||HU||4677|1724|R|
+sKeta||GH||592|99|R|
+sKew Gardens||US||4071|-7383|R|
+sKeynsham||GB||5141|-250|R|
+sKhai Gala||PK||3385|7383|R|
+sKhairagarh||IN|Uttar Pradeş|2694|7782|R|
+sKhalari||IN||2365|8501|R|
+sKhali Kachigam||IN||2038|7287|R|
+sKhalifan||IQ||3661|4440|R|
+sKhanapur||IN||1564|7451|R|
+sKhangarh||PK||2991|7116|R|
+sKhao Yoi||TH||1324|9982|R|
+sKharabali||RU||4741|4725|R|
+sKhariar Road||IN||2090|8251|R|
+sKharsia||IN||2199|8310|R|
+sKharupatia||IN||2652|9215|R|
+sKhasab||OM||2618|5625|R|
+sKheri Nangal||IN||2935|7698|R|
+sKhetri||IN||2800|7579|R|
+sKhilchipur||IN||2404|7658|R|
+sKhomam||IR||3739|4966|R|
+sKhombole||SN||1476|-1669|R|
+sKhon Buri||TH||1453|10225|R|
+sKhonj||IR||2789|5343|R|
+sKhosta||RU||4351|3987|R|
+sKhot'kovo||RU||5626|3800|R|
+sKhowai||IN||2408|9160|R|
+sKhulays||SA||2216|3932|R|
+sKibakwe||TZ||-672|3637|R|
+sKierspe||DE||5113|759|R|
+sKihangara||TZ||-258|3335|R|
+sKikube||UG||136|3122|R|
+sKiliya||UA||4544|2926|R|
+sKillannur||IN||1060|7622|R|
+sKim||IN||2140|7293|R|
+sKimbe||PG||-555|15014|R|
+sKinel-Cherkassy||RU||5347|5149|R|
+sKing of Prussia||US||4009|-7540|R|
+sKingsessing||US||3994|-7523|R|
+sKingswinford||GB||5250|-217|R|
+sKinoni||UG||-70|3049|R|
+sKinross||ZA||-2642|2909|R|
+sKirandul||IN||1864|8126|R|
+sKiraoli||IN||2714|7779|R|
+sKiratu||TZ||-333|3567|R|
+sKireka||UG||35|3265|R|
+sKirguli||UZ||4044|7177|R|
+sKirkdale||GB||5343|-298|R|
+sKirkintilloch||GB||5594|-415|R|
+sKirkland||CA||4545|-7387|R|
+sKirsanov||RU||5265|4273|R|
+sKirwan||AU||-1930|14673|R|
+sKisai||JP||3610|13958|R|
+sKishaba||JP||2630|12779|R|
+sKishtwar||IN||3331|7577|R|
+sKisinga||UG||8|2987|R|
+sKisvárda||HU||4822|2208|R|
+sKitagata||JP||3543|13668|R|
+sKivsharivka||UA||4963|3768|R|
+sKlaukkala||FI||6038|2475|R|
+sKleinmachnow||DE||5241|1323|R|
+sKlotzsche||DE||5111|1377|R|
+sKlov||UA||5043|3054|R|
+sKoath||IN||2533|8426|R|
+sKoduvayur||IN||1069|7666|R|
+sKoersel||BE||5106|527|R|
+sKoga||JP|Fukuoka|3386|13069|R|
+sKogota||JP||3855|14105|R|
+sKoipadi||IN||1259|7496|R|
+sKokyar||CN||3682|8163|R|
+sKola'a||SB||-944|15997|R|
+sKolaras||IN||2522|7761|R|
+sKolavallur||IN||1175|7562|R|
+sKolbermoor||DE||4785|1207|R|
+sKolkhozobod||TJ||3759|6866|R|
+sKollo||NE||1330|234|R|
+sKomatipoort||ZA||-2543|3195|R|
+sKomárom||HU||4774|1812|R|
+sKonaklı||TR|Antalya|3659|3190|R|
+sKondalampatti||IN||1163|7812|R|
+sKonnur||IN||1620|7475|R|
+sKonstantinovsk||RU||4758|4109|R|
+sKonstantynów Łódzki||PL||5175|1933|R|
+sKontich||BE||5113|445|R|
+sKonz||DE||4970|658|R|
+sKorkuteli||TR|Antalya|3706|3020|R|
+sKorntal||DE||4883|912|R|
+sKorochi||IN||1672|7445|R|
+sKoropí||GR||3790|2387|R|
+sKorsimoro||BF||1283|-107|R|
+sKot Ghulam Muhammad||PK||3233|7455|R|
+sKota||IN|Chhattisgarh|2230|8202|R|
+sKotel'niki||RU||5565|3786|R|
+sKotel'nikovo||RU||4763|4314|R|
+sKothakota||IN||1638|7794|R|
+sKotivakkam||IN||1297|8026|R|
+sKottappally||IN||1161|7566|R|
+sKottayam||IN|Kerala|1183|7555|R|
+sKotu||GM||1346|-1671|R|
+sKoungneul Sossé||SN||1397|-1482|R|
+sKoungou||YT||-1273|4520|R|
+sKovdor||RU||6757|3048|R|
+sKowloon Tong||HK||2233|11418|R|
+sKozel'sk||RU||5404|3577|R|
+sKońskie||PL||5119|2041|R|
+sKrapkowice||PL||5048|1797|R|
+sKrasnovishersk||RU||6041|5708|R|
+sKrasnystaw||PL||5098|2317|R|
+sKrasyliv||UA||4965|2697|R|
+sKratie||KH||1249|10602|R|
+sKremenets||UA||5010|2573|R|
+sKreminna||UA||4905|3822|R|
+sKrestovskiy ostrov||RU||5997|3026|R|
+sKriel||ZA||-2625|2926|R|
+sKristinehamn||SE||5931|1411|R|
+sKriva Palanka||MK||4220|2233|R|
+sKronach||DE||5024|1133|R|
+sKruisfontein||ZA||-3400|2473|R|
+sKrzyki-Partynice||PL||5106|1700|R|
+sKröpeliner-Tor-Vorstadt||DE||5409|1212|R|
+sKuala Kedah||MY||610|10030|R|
+sKuala Ketil||MY||560|10065|R|
+sKuala Pilah||MY||274|10225|R|
+sKuang||MY||326|10155|R|
+sKuchinarai||TH||1654|10405|R|
+sKui Buri||TH||1208|9985|R|
+sKujang-up||KP||3987|12603|R|
+sKulpahar||IN||2532|7964|R|
+sKulu||IN||3196|7711|R|
+sKumakura||JP||3715|14017|R|
+sKumbhraj||IN||2437|7705|R|
+sKundgol||IN||1526|7525|R|
+sKungsbacka||SE||5749|1208|R|
+sKunkujang||GM||1339|-1667|R|
+sKunnimangalam||IN||1207|7524|R|
+sKunnummal||IN||1168|7571|R|
+sKurakhove||UA||4798|3728|R|
+sKuraymah||SD||1855|3185|R|
+sKurchaloy||RU||4320|4609|R|
+sKurikka||FI||6262|2242|R|
+sKurovskoye||RU||5558|3892|R|
+sKurtamış|kurtamysh|RU||5491|6443|R|
+sKurumathur||IN||1204|7541|R|
+sKusa||RU||5535|5944|R|
+sKuseifa||IL||3125|3509|R|
+sKuyera||ET||730|3865|R|
+sKwale||NG||571|643|R|
+sKyahta|kyakhta|RU||5035|10645|R|
+sKyauktaw||MM||2084|9298|R|
+sKyurdarmir||AZ||4034|4816|R|
+sKébémer||SN||1536|-1643|R|
+sKöping||SE||5951|1599|R|
+sKürten||DE||5105|727|R|
+sKęty||PL||4988|1922|R|
+sKīhei||US||2076|-15645|R|
+sKızılcahamam||TR|Ankara|4047|3265|R|
+skoppana Agrahara||IN||1286|7767|R|
+sİstanköy|kos|GR||3689|2729|R|
+sKabilpor||IN||2095|7296|Q|
+sKabo||CF||770|1863|Q|
+sKabompo||ZM||-1359|2420|Q|
+sKachhwa||IN||2521|8271|Q|
+sKadamakudi||IN||1006|7625|Q|
+sKadod||IN||2122|7322|Q|
+sKadogawa||JP||3247|13165|Q|
+sKadoorie||HK||2232|11418|Q|
+sKadınhanı||TR|Konya|3824|3221|Q|
+sKafia Kingi||SS||927|2442|Q|
+sKakumiro||UG||78|3132|Q|
+sKalabagh||PK||3296|7155|Q|
+sKaleke Mandi||PK||3198|7360|Q|
+sKalghatgi||IN||1518|7497|Q|
+sKalher||IN||1925|7302|Q|
+sKalisizo||UG||-54|3162|Q|
+sKallar Kahar||PK||3278|7270|Q|
+sKallur Tekkumuri||IN||1024|7632|Q|
+sKalmthout||BE||5138|448|Q|
+sKalodzishchy||BY||5394|2778|Q|
+sKalugumalai||IN||915|7771|Q|
+sKalundborg||DK||5568|1109|Q|
+sKam Ying||HK||2242|11424|Q|
+sKamabi||GN||1240|-1342|Q|
+sKamachumu||TZ||-162|3162|Q|
+sKamakhyanagar||IN||2093|8554|Q|
+sKamalganj||IN||2726|7963|Q|
+sKamatgi||IN||1608|7581|Q|
+sKamayakkavundanpatti||IN||974|7732|Q|
+sKamenjane||MK||4195|2093|Q|
+sKamenz||DE||5127|1409|Q|
+sKamigori||JP||3487|13436|Q|
+sKamigoto||JP||3298|12908|Q|
+sKamiigusa||JP||3572|13961|Q|
+sKamioi||JP||3532|13916|Q|
+sKamiya||JP||3577|13973|Q|
+sKampong Loyang||SG||138|10396|Q|
+sKampung Ayer Molek||MY||221|10233|Q|
+sKampung Bertam Ulu||MY||229|10219|Q|
+sKampung Jeli||MY||570|10183|Q|
+sKampung Machap Baru||MY||238|10233|Q|
+sKampung Simpang Renggam||MY||183|10330|Q|
+sKampung Tanjung Karang||MY||342|10118|Q|
+sKampung Teluk Kemang||MY||246|10186|Q|
+sKamuhanda / Ruyenzi||RW||-197|2998|Q|
+sKamyzyak||RU||4611|4808|Q|
+sKan Nar Middle||MM||1688|9610|Q|
+sKanchanpur||IN||2404|9220|Q|
+sKandamkunnu||IN||1187|7558|Q|
+sKandari||IN||2106|7581|Q|
+sKandıra||TR|Kocaeli|4107|3015|Q|
+sKanegasaki||JP||3920|14112|Q|
+sKanel||SN||1549|-1318|Q|
+sKangaba||ML||1193|-842|Q|
+sKangeyanallur||IN||1295|7915|Q|
+sKanhirode||IN||1192|7546|Q|
+sKanifing||GM||1345|-1667|Q|
+sKankauli||IN||1627|7371|Q|
+sKanke||IN||2343|8532|Q|
+sKannampalaiyam||IN||1100|7710|Q|
+sKannod||IN||2267|7674|Q|
+sKano||JP||3449|13564|Q|
+sKantyshevo||RU||4323|4463|Q|
+sKanungu||UG||-96|2979|Q|
+sKaouéni||YT||-1277|4522|Q|
+sKapolei||US||2134|-15806|Q|
+sKapolei Villages||US||2134|-15807|Q|
+sKappiyara||IN||825|7726|Q|
+sKara-Kulja||KG||4063|7359|Q|
+sKarabanovo||RU||5631|3870|Q|
+sKarabash||RU|Çelyabinsk Oblastı|5549|6021|Q|
+sKaramuck||IN||1048|7610|Q|
+sKarankasso||BF||1122|-464|Q|
+sKargil||IN||3456|7613|Q|
+sKarimabad||PK||3633|7466|Q|
+sKaringal||IN||824|7724|Q|
+sKarlstadt||DE||4996|977|Q|
+sKarokh|karukh|AF||3448|6259|Q|
+sKarori||NZ||-4128|17474|Q|
+sKarratha||AU||-2074|11685|Q|
+sKarusi|karuzi|BI||-310|3016|Q|
+sKasambya||UG||43|3123|Q|
+sKasanda||UG||56|3180|Q|
+sKasara||IN||1965|7347|Q|
+sKaset Sombun||TH||1628|10195|Q|
+sKashin||RU||5736|3761|Q|
+sKasterlee||BE||5124|497|Q|
+sKasumi||JP||3563|13463|Q|
+sKatangi||IN|Madhya Pradeş|2177|7981|Q|
+sKataysk||RU||5629|6258|Q|
+sKaterynivka||UA||4856|3918|Q|
+sKathor||IN||2129|7294|Q|
+sKatsuura||JP|Chiba ili|3515|14032|Q|
+sKattatturai||IN||828|7728|Q|
+sKaty||US||2979|-9582|Q|
+sKauhava||FI||6310|2307|Q|
+sKaukauna||US||4428|-8827|Q|
+sKavalerovo||RU||4427|13505|Q|
+sKavisuryanagar||IN||1958|8476|Q|
+sKawaminami||JP||3218|13152|Q|
+sKawasaki||JP|Fukuoka|3360|13081|Q|
+sKazo||UG||-7|3079|Q|
+sKbombole||SN||1477|-1670|Q|
+sKe-Macina||ML||1396|-536|Q|
+sKedia||IN||2379|8559|Q|
+sKedrovka||RU||5552|8610|Q|
+sKeezhkulam||IN||823|7719|Q|
+sKeflavík||IS||6400|-2256|Q|
+sKeilor East||AU||-3773|14487|Q|
+sKelheim||DE||4892|1189|Q|
+sKellabine||TN||3471|1121|Q|
+sKemer||TR|Antalya|3660|3056|Q|
+sKenda||IN||2320|8651|Q|
+sKenmore||US|New York|4297|-7887|Q|
+sKennedy Park||CA||4372|-7926|Q|
+sKennedy Street||US||3896|-7702|Q|
+sKenora||CA||4977|-9449|Q|
+sKensington||GB||5341|-295|Q|
+sKenwood||US|Illinois|4181|-8760|Q|
+sKepala Batas||MY|Penang|552|10043|Q|
+sKestel||TR|Antalya|3651|3208|Q|
+sKežmarok||SK||4914|2043|Q|
+sKhabarabad||IR||3554|5115|Q|
+sKhada||IN||2718|8388|Q|
+sKhanh Hai||VN||1159|10904|Q|
+sKhaniadhana||IN||2503|7813|Q|
+sKhao Wong||TH||1670|10409|Q|
+sKhapa||IN||2142|7898|Q|
+sKhapat||IN||2165|6961|Q|
+sKharhial||IN||2029|8276|Q|
+sKhash||AF||3153|6279|Q|
+sKhatima||IN||2892|7997|Q|
+sKhatra||IN||2298|8685|Q|
+sKhed||IN|Maharaştra|1772|7340|Q|
+sKherli||IN||2727|7699|Q|
+sKhetia||IN||2167|7459|Q|
+sKholmskiy||RU||4485|3838|Q|
+sKhongapani||IN||2319|8216|Q|
+sKhowa||ZA||-3133|2785|Q|
+sKhuldabad||IN||2001|7519|Q|
+sKhusropur||IN||2548|8538|Q|
+sKhutar||IN||2820|8027|Q|
+sKibara||TZ||-215|3345|Q|
+sKilattingal||IN||869|7679|Q|
+sKillarney||BS||2505|-7742|Q|
+sKillingly Center||US||4184|-7187|Q|
+sKilwinning||GB||5565|-471|Q|
+sKiminini||KE||89|3492|Q|
+sKinarut||MY||582|11605|Q|
+sKindi||BF||1244|-203|Q|
+sKings Park||US||4089|-7326|Q|
+sKingsford||AU||-3392|15123|Q|
+sKingsland||US|Georgia|3080|-8169|Q|
+sKiphire||IN||2587|9479|Q|
+sKippax||GB||5377|-137|Q|
+sKirchhain||DE||5083|893|Q|
+sKirchlengern||DE||5220|863|Q|
+sKirksville||US||4019|-9258|Q|
+sKiruna||SE||6786|2023|Q|
+sKirundo||BI||-258|3010|Q|
+sKiryandongo Refugee Camp||UG||194|3217|Q|
+sKishapu||TZ||-362|3387|Q|
+sKiskőrös||HU||4662|1929|Q|
+sKisoro||UG||-129|2968|Q|
+sKitama||TZ||-1072|3973|Q|
+sKiyawa||NG||1178|961|Q|
+sKizhariyur||IN||1150|7568|Q|
+sKladow||DE||5245|1314|Q|
+sKlingenstein||DE||4842|991|Q|
+sKlosterneuburg||AT||4831|1633|Q|
+sKloten||CH||4745|858|Q|
+sKnyahynyn||UA||4894|2471|Q|
+sKobuleti||GE||4183|4178|Q|
+sKobyłka||PL||5234|2120|Q|
+sKocaali||TR|Sakarya|4105|3085|Q|
+sKochenevo||RU||5501|8221|Q|
+sKochkor-Ata||KG||4104|7248|Q|
+sKodinsk||RU||5861|9917|Q|
+sKodoli||IN|Maharaştra|1688|7419|Q|
+sKogarah||AU||-3397|15114|Q|
+sKoge||JP||3541|13425|Q|
+sKokotamangalam South||IN||968|7636|Q|
+sKolaccheri||IN||1198|7542|Q|
+sKolia||CI||977|-646|Q|
+sKomagome||JP||3574|13974|Q|
+sKombai||IN||985|7730|Q|
+sKommunar||RU||5962|3039|Q|
+sKompalli||IN||1754|7849|Q|
+sKonarka||IN||1989|8610|Q|
+sKong||CI|Savanes|915|-461|Q|
+sKongsberg||NO||5967|965|Q|
+sKonjic||BA||4365|1796|Q|
+sKonstancin-Jeziorna||PL||5209|2112|Q|
+sKontiolahti||FI||6276|2985|Q|
+sKoolauloa||US||2161|-15793|Q|
+sKoothappar||IN||1080|7879|Q|
+sKoppies||ZA||-2724|2757|Q|
+sKora||RW||-161|2944|Q|
+sKoratagere||IN||1352|7724|Q|
+sKoratti||IN||1027|7635|Q|
+sKorgan||TR|Ordu|4082|3735|Q|
+sKorrewegwijk||NL||5323|657|Q|
+sKorsholm||FI||6311|2168|Q|
+sKorsun-Shevchenkivskyi||UA||4942|3125|Q|
+sKortenberg||BE||5089|454|Q|
+sKorwai||IN||2412|7804|Q|
+sKosaya Gora||RU||5412|3754|Q|
+sKosigi||IN||1586|7724|Q|
+sKosovo Polje||XK||4266|2110|Q|
+sKostrzyn nad Odrą||PL||5259|1465|Q|
+sKotaparh||IN||1914|8233|Q|
+sKotekara||IN||1279|7487|Q|
+sKothanallur||IN||828|7731|Q|
+sKotsyubynske||UA||5049|3033|Q|
+sKouibly||CI||726|-724|Q|
+sKouka||BF||1343|-161|Q|
+sKoumpentoum||SN||1398|-1457|Q|
+sKozan||JP||3458|13305|Q|
+sKozanów||PL||5114|1697|Q|
+sKozienice||PL||5158|2155|Q|
+sKošíře||CZ||5007|1436|Q|
+sKralupy nad Vltavou||CZ||5024|1431|Q|
+sKranzadougou||CI||648|-720|Q|
+sKrasnogvardeyskoye||RU|Stavropol Krayı|4584|4152|Q|
+sKrasnoobsk||RU||5492|8299|Q|
+sKretinga||LT||5589|2124|Q|
+sKronberg||DE||5018|851|Q|
+sKronberg Tal||DE||5018|850|Q|
+sKuala Lipis||MY||418|10205|Q|
+sKuchinda||IN||2174|8435|Q|
+sKuda||IN||2589|9374|Q|
+sKudal||IN||1601|7369|Q|
+sKudali||IN||1192|7547|Q|
+sKudepsta||RU||4350|3989|Q|
+sKukawa||NG||1292|1357|Q|
+sKukmor||RU||5619|5089|Q|
+sKulasegaram||IN||836|7730|Q|
+sKulattuppalaiyam||IN||1076|7758|Q|
+sKuliouou - Kalani Iki||US||2130|-15774|Q|
+sKulunda||RU||5256|7894|Q|
+sKumagunnam||NG||1315|1063|Q|
+sKumano||JP|Mie ili|3390|13612|Q|
+sKumarapalaiyam||IN||1150|7726|Q|
+sKumla||SE||5913|1514|Q|
+sKuna||US||4349|-11642|Q|
+sKunda dya Baze||AO||-891|1705|Q|
+sKuoshi'airike||CN||3862|7728|Q|
+sKupino||RU||5437|7731|Q|
+sKurayyimah||JO||3228|3560|Q|
+sKurwai||IN||2412|7804|Q|
+sKushalnagar||IN||1246|7596|Q|
+sKushimoto||JP||3347|13578|Q|
+sKushk||AF||3330|6195|Q|
+sKusum Pur||IN||2855|7716|Q|
+sKutchan||JP||4290|14074|Q|
+sKuthalam||IN||1107|7956|Q|
+sKutiyana||IN||2162|6998|Q|
+sKwun Tong||HK||2231|11422|Q|
+sKyamahungu||UG||-45|3011|Q|
+sKyarusozi||UG||78|3053|Q|
+sKyazanga||UG||-38|3135|Q|
+sKybalchych||UA||5049|3060|Q|
+sKyo Kone East||MM||1689|9611|Q|
+sKyzyl-Suu||KG||4234|7801|Q|
+sKönigslutter am Elm||DE||5225|1082|Q|
+sKönigstein im Taunus||DE||5018|847|Q|
+sKünzell||DE||5054|972|Q|
+sKünzelsau||DE||4928|968|Q|
+sKabul||IL||3287|3521|P|
+sKadaiya||IN||2046|7285|P|
+sKadaura||IN||2599|7984|P|
+sKadena||JP||2637|12776|P|
+sKagio||KE||-62|3726|P|
+sKaharlyk||UA||4986|3082|P|
+sKaiapoi||NZ||-4338|17264|P|
+sKailahun||SL||828|-1057|P|
+sKajikazawa||JP||3555|13845|P|
+sKajuru||NG||1032|768|P|
+sKakalur||IN||1314|7993|P|
+sKakti||IN||1593|7453|P|
+sKakunodatemachi||JP||3959|14057|P|
+sKalagarh Project Colony||IN||2948|7878|P|
+sKalagyisu||MM||1688|9603|P|
+sKalanaur||IN|Pencap|3201|7515|P|
+sKalardasht||IR||3651|5117|P|
+sKalas||IN||1817|7479|P|
+sKalasu||CN||3831|7751|P|
+sKalecik||TR|Ankara|4010|3341|P|
+sKalilangan||PH||775|12475|P|
+sKalininskaya||RU||4548|3866|P|
+sKalkar||DE||5174|629|P|
+sKalyazin||RU||5724|3783|P|
+sKalývia Thorikoú||GR||3784|2393|P|
+sKamalapuram||IN|Andhra Pradeş|1460|7867|P|
+sKambah||AU||-3539|14906|P|
+sKameshkovo||RU||5635|4100|P|
+sKamnik||SI||4623|1461|P|
+sKampong Datuk Keramat||MY||317|10173|P|
+sKampong Merbok||MY||572|10042|P|
+sKampung Chuping||MY||650|10026|P|
+sKampung Kunak||MY||469|11825|P|
+sKampung Titi Tinggi||MY||664|10026|P|
+sKamskiye Polyany||RU||5543|5142|P|
+sKamuthi||IN||941|7837|P|
+sKanakir||SY||3327|3610|P|
+sKanakono||CI||1035|-624|P|
+sKanata-Lakes||CA||4532|-7592|P|
+sKanbara||JP||3512|13861|P|
+sKandanissheri||IN||1060|7608|P|
+sKandé||TG||996|104|P|
+sKanina Khas||IN||2833|7631|P|
+sKaniyarakod-Kizhakumuri||IN||1074|7643|P|
+sKankipadu||IN||1644|8077|P|
+sKannadiparamba||IN||1194|7540|P|
+sKannelmäki||FI||6024|2489|P|
+sKanor||IN||2443|7427|P|
+sKansipati||PH||600|12123|P|
+sKantang||TH||741|9952|P|
+sKantemirovka||RU||4970|3986|P|
+sKarabudakhkent||RU||4271|4756|P|
+sKarak||PK||3312|7109|P|
+sKaraki||CN||3698|8123|P|
+sKarambakkudi||IN||1046|7914|P|
+sKarang Poste||SN||1361|-1642|P|
+sKarari||IN||2545|8143|P|
+sKarikad||IN||1070|7607|P|
+sKarimangalam||IN||1231|7820|P|
+sKarivali||IN||1929|7304|P|
+sKarlivka||UA||4946|3513|P|
+sKarmeta||IN||2321|7990|P|
+sKartuzy||PL||5433|1820|P|
+sKaruppur||IN||1172|7809|P|
+sKaruvellur||IN||1218|7519|P|
+sKarłowice||PL||5114|1705|P|
+sKasdol||IN||2162|8242|P|
+sKasin||MM||1689|9608|P|
+sKastel||DE||5001|828|P|
+sKastoria||GR||4052|2126|P|
+sKataba||ZM||-1188|2978|P|
+sKatakai||JP||3553|14045|P|
+sKatavallur||IN||1072|7607|P|
+sKatsuura||JP|Wakayama|3363|13594|P|
+sKau Wa Keng||HK||2235|11414|P|
+sKaufungen||DE||5128|962|P|
+sKaukajärvi||FI||6147|2388|P|
+sKaveripak||IN||1291|7946|P|
+sKaveripatnam||IN||1242|7822|P|
+sKavieng||PG||-257|15080|P|
+sKawaida||KE||-115|3676|P|
+sKawatana||JP||3307|12987|P|
+sKazaure||NG||1265|841|P|
+sKazygurt||KZ||4176|6938|P|
+sKebisoni||UG||-92|3004|P|
+sKeita||NE||1476|577|P|
+sKelamangalam||IN||1260|7785|P|
+sKelapa Sawit||MY||167|10353|P|
+sKelsterbach||DE||5006|853|P|
+sKem||RU||6496|3459|P|
+sKempele||FI||6491|2550|P|
+sKenley||GB||5133|-10|P|
+sKensal Green||GB||5153|-23|P|
+sKensington||AU|Yeni Güney Galler|-3392|15122|P|
+sKenton||ZA||-3367|2665|P|
+sKentville||CA||4508|-6450|P|
+sKeratéa||GR||3781|2398|P|
+sKerben||KG||4149|7176|P|
+sKerman||US||3672|-12006|P|
+sKerrisdale||CA||4923|-12316|P|
+sKeruh||MY||572|10100|P|
+sKesrisinghpur||IN||2995|7362|P|
+sKessenich||DE||5071|711|P|
+sKetsch||DE||4937|853|P|
+sKettering||US|Maryland|3888|-7681|P|
+sKey Biscayne||US||2569|-8016|P|
+sKhadkale||IN||1876|7356|P|
+sKhaga||IN||2577|8110|P|
+sKhailar||IN||2534|7853|P|
+sKhalilabad||IR|Razavi Horasan Eyaleti|3525|5829|P|
+sKhallikot||IN||1961|8509|P|
+sKhamaria||IN|Madhya Pradeş|2323|7988|P|
+sKhanpur||IN|Uttar Pradeş|2853|7807|P|
+sKhanpur||IN|Racasthan|2473|7640|P|
+sKharela||IN||2554|7981|P|
+sKhargapur||IN||2482|7914|P|
+sKharkhauda||IN|Uttar Pradeş|2884|7774|P|
+sKhavar Shahr||IR||3556|5156|P|
+sKhe Sanh||VN||1663|10674|P|
+sKhem Karan||IN||3114|7456|P|
+sKhlung||TH||1245|10222|P|
+sKhoyniki||BY||5191|2998|P|
+sKhreshchatyi Yar||UA||5045|3053|P|
+sKhudaganj||IN||2815|7971|P|
+sKhunays||TN||3572|1082|P|
+sKhvalynsk||RU||5249|4811|P|
+sKian||IR||3228|5089|P|
+sKiashahr||IR||3742|4995|P|
+sKibiito||UG||48|3019|P|
+sKidbrooke||GB||5147|3|P|
+sKidira||SN||1446|-1222|P|
+sKidlington||GB||5182|-129|P|
+sKihara||JP||3602|14030|P|
+sKihoku||JP||3421|13633|P|
+sKikuna||JP||3550|13963|P|
+sKilgore||US||3239|-9488|P|
+sKilinochchi||LK||940|8040|P|
+sKillai||IN||1145|7977|P|
+sKillarney||IE||5206|-951|P|
+sKilquade||IE||5310|-608|P|
+sKing City||US||3621|-12113|P|
+sKing's Cross||GB||5153|-12|P|
+sKingersheim||FR||4779|733|P|
+sKings Park West||US||3881|-7730|P|
+sKingsgate||US||4773|-12218|P|
+sKingsley||AU||-3181|11580|P|
+sKingston||US|Pensilvanya|4126|-7590|P|
+sKinigi||RW||-144|2959|P|
+sKinna||SE||5751|1269|P|
+sKirakat||IN||2564|8292|P|
+sKirchhundem||DE||5109|809|P|
+sKirensk||RU||5778|10812|P|
+sKirk Sandall||GB||5356|-107|P|
+sKirodimalnagar||IN||2193|8333|P|
+sKiruhura||UG||-20|3084|P|
+sKistarcsa||HU||4755|1926|P|
+sKisújszállás||HU||4722|2077|P|
+sKivertsi||UA||5084|2546|P|
+sKleefeld||DE||5237|979|P|
+sKleinblittersdorf||DE||4916|704|P|
+sKletnya||RU||5339|3322|P|
+sKlimovichi||BY||5360|3196|P|
+sKlimovo||RU||5238|3220|P|
+sKlášterec nad Ohří||CZ||5039|1318|P|
+sKnaresborough||GB||5401|-147|P|
+sKnightdale||US||3579|-7848|P|
+sKnik-Fairview||US||6151|-14960|P|
+sKnocklyon||IE||5328|-633|P|
+sKnokke||BE||5135|329|P|
+sKnottingley||GB||5371|-126|P|
+sKnotty Ash||GB||5342|-290|P|
+sKnowledge Village||AE||2510|5516|P|
+sKnutsford||GB||5330|-237|P|
+sKobakma||ID||-366|13906|P|
+sKodala||IN||1962|8494|P|
+sKodavasal||IN||1086|7948|P|
+sKodikkulam||IN||965|7759|P|
+sKodumudi||IN||1108|7788|P|
+sKokofata||ML||1288|-995|P|
+sKoksan-up||KP||3878|12667|P|
+sKoluszki||PL||5174|1982|P|
+sKomatsu||JP|Yamagata|3800|14004|P|
+sKompienga||BF||1108|72|P|
+sKondalwadi||IN||1881|7777|P|
+sKondrovo||RU||5481|3593|P|
+sKonduga||NG||1165|1342|P|
+sKontula||FI||6024|2508|P|
+sKonédougou||CI||604|-667|P|
+sKopoky||MG||-2520|4520|P|
+sKopong||BW||-2448|2588|P|
+sKorablino||RU||5393|4002|P|
+sKorneuburg||AT||4835|1633|P|
+sKornhill||HK||2228|11422|P|
+sKoror||PW||734|13447|P|
+sKoror Town||PW||734|13448|P|
+sKorsør||DK||5533|1114|P|
+sKoryukivka||UA||5177|3225|P|
+sKostyukovichi||BY||5335|3205|P|
+sKot Isa Khan||IN||3095|7514|P|
+sKota||IN|Uttar Pradeş|2445|8313|P|
+sKota Batu||BN||488|11495|P|
+sKota Belud||MY||635|11643|P|
+sKota Samarahan||MY||146|11049|P|
+sKottaiyur||IN||1011|7880|P|
+sKottapeta||IN||1731|7849|P|
+sKottavalasa||IN||1789|8319|P|
+sKotwa||IN||2503|8132|P|
+sKouto||CI||989|-641|P|
+sKovin||RS||4475|2098|P|
+sKowloon Bay||HK||2233|11421|P|
+sKozhukkallur||IN||1151|7571|P|
+sKoźle||PL||5034|1814|P|
+sKraainem||BE||5086|447|P|
+sKraichtal||DE||4915|873|P|
+sKralapur||IN||3400|7481|P|
+sKranuan||TH||1671|10308|P|
+sKrasnogorskiy||RU|Çelyabinsk Oblastı|5460|6123|P|
+sKrasnohorivka||UA||4800|3751|P|
+sKrasnokumskoye||RU||4418|4350|P|
+sKrasnoslobodsk||RU|Volgograd Oblastı|4871|4458|P|
+sKrasnyy Kut||RU||5095|4697|P|
+sKrems an der Donau||AT||4841|1561|P|
+sKrishnasamudram||IN||1079|7880|P|
+sKruibeke||BE||5117|431|P|
+sKrumbach||DE||4824|1036|P|
+sKrupka||CZ||5068|1386|P|
+sKrylovskaya||RU|Krasnodar Krayı|4632|3997|P|
+sKrzyki||PL||5107|1699|P|
+sKsibet el Mediouni||TN||3569|1084|P|
+sKuala Perlis||MY||640|10013|P|
+sKujama||NG||1046|764|P|
+sKulattur||IN|Tamil Nadu|1185|7775|P|
+sKuleshovka||RU||4708|3956|P|
+sKumagawa||JP||3544|13590|P|
+sKumaragiri||IN||875|7805|P|
+sKumaralingam||IN||1049|7735|P|
+sKumarapuram||IN|Tamil Nadu|829|7732|P|
+sKumarghat||IN||2416|9203|P|
+sKunjanpalaiyam||IN||1159|7780|P|
+sKunjatturu||IN||1275|7489|P|
+sKunkuri||IN||2274|8395|P|
+sKunnumma||IN||936|7641|P|
+sKupwara||IN||3403|7426|P|
+sKuragino||RU||5389|9268|P|
+sKurara||IN||2598|7999|P|
+sKureekkad||IN||993|7637|P|
+sKuressaare||EE||5825|2249|P|
+sKurud||IN||2083|8172|P|
+sKurumpilavu||IN||1041|7617|P|
+sKushk||IR||3264|5150|P|
+sKuttyattur||IN||1197|7549|P|
+sKuurne||BE||5085|328|P|
+sKuusamo||FI||6596|2919|P|
+sKuz'molovskiy||RU||6011|3049|P|
+sKyaka||TZ||-125|3142|P|
+sKyelang||IN||3257|7702|P|
+sKyotamba||JP||3516|13542|P|
+sKysucké Nové Mesto||SK||4930|1878|P|
+sKyzyl-Adyr||KG||4262|7159|P|
+sKüssnacht||CH||4709|844|P|
+sKępno||PL||5128|1799|P|
+sKłobuck||PL||5090|1894|P|
+sQarazhal|karazhal|KZ||4801|7080|P|
+sQulan|kulan|KZ||4291|7272|P|
+sHilok|khilok|RU||5136|11046|O|
+sKa-Mhinga||ZA||-2276|3090|O|
+sKac||RS||4530|1994|O|
+sKadambuttur||IN||1310|7986|O|
+sKadattur||IN||1209|7829|O|
+sKadiyampatti||IN||1187|7810|O|
+sKaduy||RU||5920|3715|O|
+sKafarati||NG||1038|1110|O|
+sKafin Hausa||NG||1224|991|O|
+sKafr Buhum||SY||3506|3670|O|
+sKafr Shams||SY||3312|3611|O|
+sKagbé||CI||617|-535|O|
+sKai Ching Estate||HK||2233|11420|O|
+sKailua-Kona||US||1964|-15600|O|
+sKaka'ako||US||2130|-15786|O|
+sKakanj||BA||4413|1812|O|
+sKakching Khunou||IN||2440|9390|O|
+sKaki||IR||2834|5152|O|
+sKal'mius'ke||UA||4766|3808|O|
+sKala Chay||IR||3708|5040|O|
+sKalajoki||FI||6425|2395|O|
+sKalappanayakkanpatti||IN||1133|7824|O|
+sKalaswala||PK||3220|7465|O|
+sKalat|qalat|AF||3211|6691|O|
+sKalayagaqi||CN||4406|8148|O|
+sKalinagar||IN||2862|8008|O|
+sKaliua||TZ||-506|3179|O|
+sKall||DE||5054|656|O|
+sKallakkudi||IN||1098|7895|O|
+sKallupatti||IN||972|7787|O|
+sKaltungo||NG||982|1131|O|
+sKamala||CI||843|-272|O|
+sKamalapuram||IN|Telangana|1827|8049|O|
+sKamalpur||IN||2420|9183|O|
+sKambainallur||IN||1221|7832|O|
+sKambarka||RU||5627|5421|O|
+sKambia||SL||913|-1292|O|
+sKamen-Rybolov||RU||4474|13204|O|
+sKamenolomni||RU||4767|4020|O|
+sKamikatagiri||JP||3562|13790|O|
+sKamikawa||JP|Hyōgo ili|3508|13474|O|
+sKamin-Kashyrskyi||UA||5163|2496|O|
+sKampong Bakai||MY||553|10073|O|
+sKampong Potong Pasir||SG||133|10387|O|
+sKampong Ubi||SG||132|10390|O|
+sKampong Ulu Pandan||SG||135|10374|O|
+sKamppi||FI||6017|2493|O|
+sKampung Bukit Tinggi, Bentong||MY||335|10183|O|
+sKampung Jerlun||MY||621|10027|O|
+sKampung Kundassang||MY||598|11657|O|
+sKampung Tanah Jambu||BN||499|11500|O|
+sKamyanka||UA|Çerkası Oblastı|4904|3210|O|
+sKamyanka-Dniprovska||UA||4750|3441|O|
+sKamëz||AL||4138|1976|O|
+sKandri||IN|Maharaştra|2124|7924|O|
+sKandry||RU||5457|5412|O|
+sKangal||TR|Sivas|3923|3739|O|
+sKangiwa||NG||1255|382|O|
+sKani||CI||848|-661|O|
+sKaniyur||IN||1109|7716|O|
+sKanjikkovil||IN||1137|7760|O|
+sKankaanpää||FI||6180|2242|O|
+sKankon||IN||1503|7405|O|
+sKanodar||IN||2409|7239|O|
+sKanota||IN||2687|7595|O|
+sKapa'a||US||2208|-15932|O|
+sKapuvár||HU||4759|1703|O|
+sKarapınar||TR|Adıyaman|3776|3826|O|
+sKarema||TZ||-682|3044|O|
+sKargal||IN||1419|7481|O|
+sKargat||RU||5519|8028|O|
+sKargopol||RU||6150|3895|O|
+sKarlín||CZ||5009|1445|O|
+sKarnawad||IN||2274|7624|O|
+sKarrapur||IN||2395|7887|O|
+sKarukkalvadi||IN||1167|7801|O|
+sKarumbakkam||IN||1270|8009|O|
+sKarunguli||IN||1253|7990|O|
+sKarymskoye||RU||5163|11434|O|
+sKasaishi||JP||3724|14034|O|
+sKashaf||IR||3637|5958|O|
+sKaspi||GE||4193|4442|O|
+sKasumkent||RU||4168|4815|O|
+sKathanian||IN||3164|7476|O|
+sKati||IN||1796|7589|O|
+sKatipunan||PH||758|12283|O|
+sKatoro||TZ|Kagera Bölgesi|-140|3150|O|
+sKatsumada||JP||3503|13412|O|
+sKattakampala||IN||1069|7603|O|
+sKattupputtur||IN||1099|7822|O|
+sKauhajoki||FI||6243|2218|O|
+sKavaratti||IN||1057|7264|O|
+sKavarna||BG||4344|2834|O|
+sKavkazskaya||RU||4544|4067|O|
+sKawake||CN||3766|8008|O|
+sKawara||JP||3367|13084|O|
+sKayakent||RU||4239|4790|O|
+sKazanskaya||RU||4541|4044|O|
+sKazarman||KG||4140|7403|O|
+sKazungula||ZM||-1779|2527|O|
+sKebele|qabala|AZ||4098|4785|O|
+sKeelesdale-Eglinton West||CA||4369|-7947|O|
+sKegeyli Shahar||UZ||4278|5961|O|
+sKelso||US||4615|-12291|O|
+sKelwa||IN||2515|7384|O|
+sKemigawa||JP||3565|14007|O|
+sKemp Mill||US||3904|-7702|O|
+sKempanayakkanpalaiyam||IN||1153|7730|O|
+sKempsey||AU||-3108|15283|O|
+sKennett||US||3624|-9006|O|
+sKenzhe||RU||4350|4355|O|
+sKep||VN||2140|10627|O|
+sKepala Batas||MY|Kedah|620|10041|O|
+sKeroka||KE||-78|3495|O|
+sKerr Serign||GM||1343|-1672|O|
+sKesabpur||IN||2297|8826|O|
+sKesgrave||GB||5206|124|O|
+sKeskal||IN||2008|8159|O|
+sKete Krachi||GH||779|-5|O|
+sKew||GB||5148|-29|O|
+sKewanee||US||4125|-8992|O|
+sKez||RU||5790|5371|O|
+sKezilexilike||CN||4618|8993|O|
+sKeçiborlu||TR|Isparta|3794|3030|O|
+sKgwaripe||ZA||-2837|3235|O|
+sKhadki Buzurg||IN||2067|7702|O|
+sKhairabad||IN|Racasthan|2466|7593|O|
+sKhalil Shahr||IR||3670|5364|O|
+sKham Sakae Saeng||TH||1533|10217|O|
+sKhan Bebin||IR||3701|5499|O|
+sKhanr||IN||2418|8129|O|
+sKhanskaya||RU||4468|3996|O|
+sKharaghoda||IN||2319|7173|O|
+sKharar||IN|Batı Bengal|2272|8768|O|
+sKharovsk||RU||5996|4019|O|
+sKhawzawl||IN||2352|9319|O|
+sKhenichet-sur Ouerrha||MA||3444|-568|O|
+sKherdi||IN||1752|7356|O|
+sKheri Sampla||IN||2878|7678|O|
+sKhiri Mat||TH||1683|9980|O|
+sKhor||RU||4788|13496|O|
+sKhorixas||NA||-2038|1496|O|
+sKhorol||RU||4443|13208|O|
+sKhorol||UA||4978|3327|O|
+sKhorramabad||IR||3678|5087|O|
+sKhujner||IN||2379|7662|O|
+sKiamba||PH||599|12462|O|
+sKiba||JP||3567|13981|O|
+sKichijoji-honcho||JP||3571|13958|O|
+sKihoku-cho||JP||3326|13268|O|
+sKiiminki||FI||6513|2580|O|
+sKiklah||LY||3208|1270|O|
+sKilgoris||KE||-101|3488|O|
+sKilsyth||AU||-3780|14532|O|
+sKimamba||TZ||-678|3713|O|
+sKimberley||GB||5298|-127|O|
+sKin||JP||2645|12792|O|
+sKings Mountain||US||3525|-8134|O|
+sKings Point||US|Florida|2645|-8014|O|
+sKingsburg||US||3651|-11955|O|
+sKingsgrove||AU||-3394|15110|O|
+sKingsteignton||GB||5055|-358|O|
+sKingston||US|Massachusetts|4199|-7072|O|
+sKingswood Park||AU||-3377|15071|O|
+sKinkala||CG||-436|1476|O|
+sKinna||KE||32|3820|O|
+sKinrooi||BE||5115|574|O|
+sKiranur||IN|Tamil Nadu|1057|7879|O|
+sKiraz||TR|İzmir|3823|2820|O|
+sKirchberg||LU||4962|615|O|
+sKirchheim bei München||DE||4818|1176|O|
+sKirchlinde||DE||5153|737|O|
+sKirchrode||DE||5236|983|O|
+sKirs||RU||5934|5224|O|
+sKisanga||TZ||-744|3770|O|
+sKisarawe||TZ||-690|3907|O|
+sKishimoto||JP||3538|13342|O|
+sKiskunmajsa||HU||4649|1974|O|
+sKissing||DE||4830|1097|O|
+sKitangari||TZ||-1065|3933|O|
+sKiunga||PG||-612|14129|O|
+sKivistö||FI||6033|2484|O|
+sKizhakkumbagam||IN||1013|7644|O|
+sKlahanie||US||4757|-12201|O|
+sKlarenthal||DE||5009|820|O|
+sKlazienaveen||NL||5272|699|O|
+sKleinzschocher||DE||5132|1232|O|
+sKletsk||BY||5306|2664|O|
+sKnightsbridge and Belgravia||GB||5150|-17|O|
+sKnittelfeld||AT||4722|1482|O|
+sKnowle||GB||5238|-173|O|
+sKo Chang||TH||1205|10230|O|
+sKo Pha Ngan||TH||976|10003|O|
+sKobang||MY||444|11869|O|
+sKoffiefontein||ZA||-2941|2500|O|
+sKohlu||PK||2990|6923|O|
+sKohoutovice||CZ||4919|1654|O|
+sKolazhi||IN||1057|7622|O|
+sKolno||PL||5341|2193|O|
+sKolyvan||RU||5531|8274|O|
+sKomsomol'skiy||RU|Mordovya|5445|4583|O|
+sKomusan Il-tong||KP||4211|12970|O|
+sKonaje||IN||1280|7551|O|
+sKondovo||MK||4201|2131|O|
+sKondur||IN||1175|7970|O|
+sKongsvinger||NO||6019|1200|O|
+sKongwa||TZ||-620|3642|O|
+sKonosha||RU||6097|4026|O|
+sKoori||JP||3783|14052|O|
+sKopervik||NO||5928|531|O|
+sKorokaha||CI||990|-563|O|
+sKoronowo||PL||5331|1794|O|
+sKortemark||BE||5103|304|O|
+sKorvel||NL||5155|507|O|
+sKoseda||JP||3039|13065|O|
+sKoshi||JP|Toyama|3691|13757|O|
+sKoshksaray||IR||3846|4557|O|
+sKostinbrod||BG||4282|2322|O|
+sKostyantynivka||UA|Zaporijya Oblastı|4682|3542|O|
+sKosuge||JP||3575|13982|O|
+sKosum Phisai||TH||1625|10307|O|
+sKotelva||UA||5007|3475|O|
+sKoton-Karfe||NG||809|680|O|
+sKottaram||IN||812|7752|O|
+sKouaméfra||CI||659|-542|O|
+sKounkané||SN||1293|-1408|O|
+sKouétinfla||CI||661|-606|O|
+sKovilpalaiyampudur||IN||1151|7736|O|
+sKowary||PL||5079|1584|O|
+sKozhancheri||IN||935|7670|O|
+sKozloduy||BG||4378|2373|O|
+sKozlovka||RU||5584|4825|O|
+sKozy||PL||4985|1915|O|
+sKranichstein||DE||4990|868|O|
+sKraskovo||RU||5566|3798|O|
+sKrasnobrodskiy||RU||5416|8645|O|
+sKrasnoslobodsk||RU|Mordovya|5443|4379|O|
+sKrasnozavodsk||RU||5645|3822|O|
+sKrasnyy Yar||RU|Astrahan Oblastı|4653|4834|O|
+sKremenki||RU||5489|3712|O|
+sKriftel||DE||5008|847|O|
+sKrim Krim||TD||897|1580|O|
+sKrishnarayapuram||IN||1096|7828|O|
+sKronshagen||DE||5434|1008|O|
+sKrosno Odrzańskie||PL||5205|1510|O|
+sKrynica-Zdrój||PL||4942|2096|O|
+sKsiba||TN||3577|1063|O|
+sKuala Pahang||MY||353|10346|O|
+sKuala Sungai Baru||MY||236|10204|O|
+sKudwa||IN||2148|8019|O|
+sKugesi||RU||5603|4729|O|
+sKuhalur||IN||1143|7750|O|
+sKuhbanan||IR||3141|5628|O|
+sKuhsan||AF||3465|6120|O|
+sKuhsar||IR||3596|5079|O|
+sKukdeshwar||IN||2448|7527|O|
+sKulattur||IN|Tamil Nadu|1071|7855|O|
+sKulattur||IN|Tamil Nadu|900|7819|O|
+sKumburgaz||TR|İstanbul|4103|2845|O|
+sKupavna||RU||5575|3813|O|
+sKurattissery||IN||932|7653|O|
+sKurchatov||KZ||5076|7854|O|
+sKuringen||BE||5094|530|O|
+sKuriyama||JP||4306|14178|O|
+sKurman||UA||4550|3430|O|
+sKursavka||RU||4446|4250|O|
+sKurskaya||RU||4404|4445|O|
+sKurumbalur||IN||1124|7880|O|
+sKurunjang||AU||-3768|14460|O|
+sKuryk||KZ||4318|5168|O|
+sKurşunlu||TR|Çankırı|4084|3326|O|
+sKuršėnai||LT||5600|2294|O|
+sKushalgarh||IN||2320|7445|O|
+sKushnarenkovo||RU||5510|5535|O|
+sKutina||HR||4548|1678|O|
+sKuttali||IN||1159|7577|O|
+sKuttur||IN||1056|7620|O|
+sKuvshinovo||RU||5703|3418|O|
+sKuřim||CZ||4930|1653|O|
+sKwong Yuen||HK||2238|11421|O|
+sKyar Inn West||MM||1717|9614|O|
+sKyjov||CZ||4901|1712|O|
+sKyo Kone West||MM||1687|9611|O|
+sKálymnos||GR||3695|2698|O|
+sKétésso||CI||588|-317|O|
+sKörmend||HU||4701|1661|O|
+sKüsnacht||CH||4732|858|O|
+sKınık||TR|İzmir|3909|2738|O|
+sKőszeg||HU||4739|1654|O|
+sKa'erdun||CN||4391|8134|N|
+sKa'erqin||CN||3461|10335|N|
+sKaa-Khem||RU||5169|9457|N|
+sKab||IN||2539|8479|N|
+sKabala||TR|Mardin|3735|4080|N|
+sKabataş||TR|Ordu|4075|3745|N|
+sKacoukro||CI||530|-338|N|
+sKadannappalli||IN||1210|7528|N|
+sKadaparai||IN||1100|7808|N|
+sKadriye||TR|Antalya|3689|3101|N|
+sKahi Kuchi||IN||2610|9160|N|
+sKailasagiri||IN||1284|7871|N|
+sKaimbujae NDing||GM||1328|-1662|N|
+sKaindy||KG||4282|7368|N|
+sKainuk||KE||177|3551|N|
+sKaišiadorys||LT||5487|2447|N|
+sKakamas||ZA||-2877|2061|N|
+sKakosi||IN||2400|7230|N|
+sKalanchak||UA||4625|3329|N|
+sKalaoa||US||1973|-15598|N|
+sKalavai||IN||1277|7942|N|
+sKalawa||DE||5174|1395|N|
+sKaldenkirchen||DE||5132|620|N|
+sKale-i Nev|qala i naw;qal eh ye now|AF||3499|6313|N|
+sKalkandere||TR|Rize|4092|4044|N|
+sKalombe||IN||1666|7421|N|
+sKamalabaria N.C.||IN||2677|9419|N|
+sKamalnagar||IN||1823|7718|N|
+sKamenica||XK||4258|2158|N|
+sKamenka||RU|Voronej Oblastı|5132|4277|N|
+sKami||CI||688|-528|N|
+sKami-furano||JP||4346|14247|N|
+sKamień Pomorski||PL||5397|1477|N|
+sKampil||IN||2761|7928|N|
+sKampong Ayer||BN||488|11494|N|
+sKampong Java Teban||SG||133|10373|N|
+sKampong Meragang||BN||493|11492|N|
+sKampong Tajar||MY||610|10042|N|
+sKampung Kuala Balah||MY||542|10192|N|
+sKampung Panaga||BN||461|11430|N|
+sKampung Siong||MY||579|10091|N|
+sKampung Tanjung Keling||MY||223|10217|N|
+sKampung Umbai||MY||216|10235|N|
+sKampur Town||IN||2616|9266|N|
+sKamyanka-Buzka||UA||5011|2434|N|
+sKan Nar West||MM||1688|9609|N|
+sKanakpur Part-II||IN||2480|9280|N|
+sKanar||IN||2367|7617|N|
+sKanaungto||MM||1676|9610|N|
+sKandete||TZ||-915|3380|N|
+sKangarali-budrukh||IN||1591|7451|N|
+sKangaroo Flat||AU||-3680|14425|N|
+sKangra||IN||3209|7626|N|
+sKangundo||KE||-130|3735|N|
+sKaniyambadi||IN||1281|7913|N|
+sKanjhawala||IN||2874|7701|N|
+sKanjiza||RS||4607|2005|N|
+sKankara||NG||1193|741|N|
+sKannivadi||IN||1038|7783|N|
+sKansbahal||IN||2222|8466|N|
+sKantagi||KZ||4353|6858|N|
+sKantaphor||IN||2258|7656|N|
+sKantilo||IN||2036|8519|N|
+sKanébly||CI||748|-703|N|
+sKapatagan||PH||790|12377|N|
+sKappeln||DE||5466|993|N|
+sKapsowar||KE||98|3556|N|
+sKaracaören||TR|Gaziantep|3748|3768|N|
+sKarak||MY||340|10203|N|
+sKarataş||TR|Adana|3658|3537|N|
+sKarayılan||TR|Hatay|3671|3620|N|
+sKarczew||PL||5208|2125|N|
+sKargahia Purab||IN||2679|8453|N|
+sKari||IN||2484|7887|N|
+sKarimpur||IN||2398|8862|N|
+sKarlsdorf-Neuthard||DE||4913|853|N|
+sKarrinyup||AU||-3187|11578|N|
+sKasane||BW||-1780|2516|N|
+sKasinagar||IN||1886|8388|N|
+sKasipalaiyam||IN|Tamil Nadu|1146|7733|N|
+sKasséré||CI||983|-622|N|
+sKastav||HR||4538|1435|N|
+sKastsyukowka||BY||5254|3092|N|
+sKatagum||NG||1229|1035|N|
+sKathu||ZA||-2770|2305|N|
+sKatiali||CI||982|-593|N|
+sKatra||IN|Cemmu ve Keşmir|3299|7493|N|
+sKatyr-Yurt||RU||4317|4537|N|
+sKaufering||DE||4809|1088|N|
+sKauniainen||FI||6021|2473|N|
+sKavak||TR|Samsun|4108|3604|N|
+sKavani||YT||-1278|4522|N|
+sKavundanpalaiyam||IN||1116|7726|N|
+sKawai||IN||2476|7673|N|
+sKawant||IN||2209|7405|N|
+sKayattar||IN||895|7777|N|
+sKays Qal'ah||IQ||3663|4330|N|
+sKačanik||XK||4223|2126|N|
+sKeansburg||US||4044|-7413|N|
+sKearney||US|Missouri|3937|-9436|N|
+sKearsley||GB||5353|-238|N|
+sKecel||HU||4653|1925|N|
+sKeda||CN||2903|10924|N|
+sKedron||AU||-2740|15303|N|
+sKeeramangalam||IN||1029|7910|N|
+sKeerikkad||IN||918|7649|N|
+sKegen||KZ||4301|7923|N|
+sKeila||EE||5930|2441|N|
+sKeilor Downs||AU||-3772|14481|N|
+sKellyville Ridge||AU||-3370|15092|N|
+sKellé||CG||-7|1450|N|
+sKelmscott||AU||-3212|11603|N|
+sKelso||AU|Queensland|-1939|14672|N|
+sKemasik||MY||443|10345|N|
+sKemin||KG||4279|7569|N|
+sKendall Park||US||4042|-7456|N|
+sKendall Square||US||4236|-7109|N|
+sKendallville||US||4144|-8526|N|
+sKenduadih||IN||2374|8637|N|
+sKensington||AU|Victoria|-3779|14493|N|
+sKenzingen||DE||4820|777|N|
+sKeokuk||US||4040|-9138|N|
+sKeolari||IN||2237|7991|N|
+sKerepes||HU||4756|1928|N|
+sKestell||ZA||-2831|2870|N|
+sKetengah Jaya||MY||457|10332|N|
+sKeur Madiabel||SN||1385|-1606|N|
+sKeuruu||FI||6227|2470|N|
+sKey Largo||US||2509|-8045|N|
+sKeşap||TR|Giresun|4091|3850|N|
+sKfar Yasif||IL||3295|3516|N|
+sKhadro||PK||2615|6872|N|
+sKhaira Bari||IN||2651|9097|N|
+sKhalilabad||IR|Gilan Eyaleti|3681|4941|N|
+sKhamanon Kalan||IN||3082|7635|N|
+sKhamaria||IN|Madhya Pradeş|2321|8003|N|
+sKhandpara||IN||2026|8518|N|
+sKhanh Vinh Yen||VN||1846|10571|N|
+sKhar||PK||3474|7153|N|
+sKhargupur||IN||2738|8199|N|
+sKharkhorin||MN||4719|10281|N|
+sKharod||IN||2174|8258|N|
+sKharora||IN||2140|8193|N|
+sKhasht||IR||2723|5344|N|
+sKhera Khurd||IN||2878|7710|N|
+sKhnach Romeas||KH||1326|10295|N|
+sKhodoriv||UA||4941|2431|N|
+sKhodzha-Maston||TJ||3874|6863|N|
+sKhokhamoya||ZA||-2495|3132|N|
+sKhonsa||IN||2702|9557|N|
+sKhotyn||UA||4851|2649|N|
+sKhreuh||IN||3402|7500|N|
+sKhrystynivka||UA||4881|2997|N|
+sKhuza'ah||PS||3131|3436|N|
+sKibi||GH||616|-55|N|
+sKievskiy||RU||5543|3687|N|
+sKikana||IN||1238|7506|N|
+sKillamarsh||GB||5332|-132|N|
+sKillara||AU||-3377|15116|N|
+sKilo||FI||6022|2478|N|
+sKilsyth||GB||5598|-406|N|
+sKimana||KE||-280|3754|N|
+sKimbo||GN||1040|-1355|N|
+sKinabatangan||MY||559|11785|N|
+sKing Abdullah City||SA||2245|3912|N|
+sKingaroy||AU||-2654|15184|N|
+sKings Langley||AU||-3375|15094|N|
+sKingston||AU|Tasmanya|-4298|14730|N|
+sKingston||AU|Queensland|-2767|15312|N|
+sKingston upon Thames||GB||5141|-30|N|
+sKingsway South||CA||4365|-7951|N|
+sKinnelon||US||4100|-7437|N|
+sKinoenishi||JP||3222|13082|N|
+sKippa-Ring||AU||-2723|15308|N|
+sKirby Muxloe||GB||5263|-123|N|
+sKirchberg||DE||5062|1252|N|
+sKirchen||DE||5081|789|N|
+sKirchlinteln||DE||5294|932|N|
+sKirchseeon||DE||4807|1189|N|
+sKirchwerder||DE||5342|1020|N|
+sKirchzarten||DE||4797|795|N|
+sKirdimi||TD||1815|1854|N|
+sKiri Buru||IN||2208|8535|N|
+sKirippatti||IN||1154|7849|N|
+sKirkel||DE||4928|723|N|
+sKirkwood||ZA||-3340|2544|N|
+sKirovskiy||RU||4509|13350|N|
+sKirrawee||AU||-3404|15107|N|
+sKisasa||TZ||-618|3579|N|
+sKishangarh||IN|Racasthan|2782|7673|N|
+sKishni||IN||2702|7926|N|
+sKiskunlacháza||HU||4719|1901|N|
+sKiso||JP||3584|13769|N|
+sKista||SE||5940|1794|N|
+sKitee||FI||6210|3015|N|
+sKitimat||CA||5405|-12865|N|
+sKizner||RU||5627|5151|N|
+sKiáto||GR||3801|2275|N|
+sKlapmuts||ZA||-3381|1886|N|
+sKleppe||NO||5877|563|N|
+sKlingenthal||DE||5036|1246|N|
+sKlyuchi||RU|Altay Cumhuriyeti|5225|7917|N|
+sKlyuchi||RU|Kamçatka Krayı|5632|16085|N|
+sKnyaze-Volkonskoye||RU||4847|13545|N|
+sKobelyaky||UA||4915|3420|N|
+sKobenni||MR||1582|-937|N|
+sKodivalasa||IN||1325|7942|N|
+sKohourou||CI||548|-333|N|
+sKokoshkino||RU||5560|3717|N|
+sKokoszki||PL||5436|1849|N|
+sKokoumbo||CI||654|-526|N|
+sKol'tsovo||RU||5494|8319|N|
+sKola||RU||6888|3302|N|
+sKolappalur||IN||1138|7743|N|
+sKolayat||IN||2784|7296|N|
+sKolbuszowa||PL||5024|2178|N|
+sKolkwitz||DE||5175|1425|N|
+sKollankoil||IN||1113|7774|N|
+sKolondieba||ML||1109|-689|N|
+sKoltushi||RU||5993|3064|N|
+sKolárovo||SK||4792|1798|N|
+sKomga||ZA||-3258|2789|N|
+sKomono||CG||-328|1323|N|
+sKomsomol'sk||RU||5703|4038|N|
+sKomsomolets|qarabalyq|KZ||5375|6206|N|
+sKomyshova Bukhta||UA||4458|3344|N|
+sKonanur||IN||1263|7605|N|
+sKondamallapally||IN||1672|7900|N|
+sKonde||TZ||-495|3975|N|
+sKondhi||IN||2001|7929|N|
+sKondichettippatti||IN||1120|7816|N|
+sKonganapuram||IN||1157|7790|N|
+sKongens Lyngby||DK||5577|1250|N|
+sKonobeyevo||RU||5541|3866|N|
+sKoptevo||RU||5583|3752|N|
+sKopyl||BY||5315|2709|N|
+sKorb||DE||4884|936|N|
+sKorday||KZ||4304|7471|N|
+sKormilovka||RU||5500|7410|N|
+sKorolevo||UA||4816|2314|N|
+sKosmi||IN||2180|8021|N|
+sKosterevo||RU||5593|3961|N|
+sKostrzyn||PL||5240|1723|N|
+sKot Sultan||PK||3077|7093|N|
+sKoteshwar||IN||1359|7470|N|
+sKothri Kalan||IN||2307|7683|N|
+sKottapalli||IN||1850|7909|N|
+sKotur||IN||1715|7829|N|
+sKouassi-Kouassikro||CI||734|-468|N|
+sKoubia||GN||1159|-1189|N|
+sKoun Sat||KH||1060|10428|N|
+sKouta||CI||549|-523|N|
+sKozarska Dubica||BA||4518|1681|N|
+sKozhukkully||IN||1052|7628|N|
+sKozova||UA||4943|2515|N|
+sKożuchów||PL||5175|1559|N|
+sKpotè||CI||487|-653|N|
+sKralendijk||BQ||1215|-6827|N|
+sKrasnaya Gorbatka||RU||5588|4176|N|
+sKrasnogvardeyskoye||RU|Adıge Cumhuriyeti|4513|3957|N|
+sKrasnoyilsk||UA||4802|2556|N|
+sKrasnozerskoye||RU||5399|7924|N|
+sKrasnyy Oktyabr||RU||5612|3888|N|
+sKratovo||MK||4208|2218|N|
+sKresttsy||RU||5825|3252|N|
+sKrivodanovka||RU||5509|8266|N|
+sKrivyanskaya||RU||4740|4017|N|
+sKriževci||HR||4602|1654|N|
+sKrushnanandapur||IN||2036|8626|N|
+sKruszwica||PL||5268|1833|N|
+sKrzeszowice||PL||5014|1963|N|
+sKuala Rompin||MY||282|10348|N|
+sKuanda||RU||5633|11609|N|
+sKubrat||BG||4380|2650|N|
+sKuchesfahan||IR||3728|4977|N|
+sKudelstaart||NL||5223|475|N|
+sKudowa-Zdrój||PL||5044|1624|N|
+sKufstein||AT||4758|1217|N|
+sKuldīga||LV||5697|2196|N|
+sKulhudhuffushi||MV||662|7307|N|
+sKumarmunda||IN||2230|8478|N|
+sKumbalgod||IN||1288|7745|N|
+sKumbi||IN||2443|9381|N|
+sKundiawa||PG||-602|14497|N|
+sKungsängen||SE||5948|1775|N|
+sKunratice||CZ||5001|1448|N|
+sKunszentmiklós||HU||4703|1913|N|
+sKunszentmárton||HU||4684|2029|N|
+sKur||AZ||4091|4619|N|
+sKura||NG||1177|843|N|
+sKurino||JP||3195|13072|N|
+sKurmuk||SD||1056|3429|N|
+sKurthaur||IN||2556|8512|N|
+sKurti||CN||4720|8931|N|
+sKuruman||ZA||-2746|2344|N|
+sKusavampatti||IN||1122|7818|N|
+sKutalli||AL||4078|1979|N|
+sKutus||KE||-58|3733|N|
+sKuybyshevskiy|abdurahmoni jomi;kuybyshevsk|TJ||3795|6881|N|
+sKuyeda||RU||5643|5559|N|
+sKuytun||RU||5434|10151|N|
+sKvareli||GE||4195|4582|N|
+sKwaksan||KP||3969|12508|N|
+sKwale||KE||-417|3945|N|
+sKwatarkwashi||NG||1214|682|N|
+sKyan Khin Su||MM||1690|9614|N|
+sKyje||CZ||5010|1455|N|
+sKyomendao||JP||3488|13243|N|
+sKyritz||DE||5294|1240|N|
+sKyun Ka Lay||MM||1709|9620|N|
+sKävlinge||SE||5579|1311|N|
+sKétro||CI||718|-664|N|
+sKöngen||DE||4868|937|N|
+sKönigsbach-Stein||DE||4897|861|N|
+sKönigstädten||DE||4996|845|N|
+sKöseköy||TR|Kocaeli|4074|3001|N|
+sKöşk||TR|Aydın|3785|2805|N|
+sKümmersbruck||DE||4942|1189|N|
+skankrabari Dovan||NP||2763|8546|N|
+sKaadé||CI||657|-771|M|
+sKabaw||LY||3185|1133|M|
+sKachiry|terengkol;kashyr|KZ||5307|7610|M|
+sKadetskyi Hay||UA||5044|3045|M|
+sKadipikonda||IN||1796|7951|M|
+sKadéko||CI||610|-558|M|
+sKafr Asad||JO||3260|3571|M|
+sKahf Nssar||MA||3291|-596|M|
+sKahnawake||CA||4541|-7368|M|
+sKainantu||PG||-629|14587|M|
+sKaiping||CN||2257|11389|M|
+sKaiti||NZ||-3867|17803|M|
+sKakarati||IN||2456|8027|M|
+sKako||CI||478|-702|M|
+sKalaat es Senam||TN||3577|834|M|
+sKalampáka||GR||3970|2163|M|
+sKalawit||PH||807|12252|M|
+sKalbajar||AZ||4011|4604|M|
+sKalengwa||ZM||-1347|2500|M|
+sKalety||PL||5056|1889|M|
+sKalewa||MM||2320|9430|M|
+sKalifornsky||US||6042|-15129|M|
+sKalinovskaya||RU||4357|4552|M|
+sKalleh Bast||IR||3664|5263|M|
+sKalloní||GR||3923|2621|M|
+sKalundri||IN||1898|7313|M|
+sKamakwie||SL||950|-1224|M|
+sKamalamule||ZA||-2488|3131|M|
+sKambileyevskoye||RU||4308|4475|M|
+sKamenets||BY||5240|2381|M|
+sKamenka||RU|Leningrad eyaleti|6045|2908|M|
+sKamenka||RU|Voronej Oblastı|5071|3942|M|
+sKamennomostskiy||RU||4429|4019|M|
+sKamhlushwa||ZA||-2566|3168|M|
+sKamiitoda||JP||3366|13078|M|
+sKamitakeda||JP||3618|13787|M|
+sKamiyubetsu Tonden Shigaichi||JP||4414|14357|M|
+sKampong Trabaek||KH||1114|10548|M|
+sKampung Bagan||MY||185|10286|M|
+sKampung Pondok Upih||MY||534|10023|M|
+sKampung Simpang Pulai||MY||571|10100|M|
+sKampung Sok||MY||577|10073|M|
+sKampung Tawar Besar||MY||556|10081|M|
+sKampung Teh||MY||396|10235|M|
+sKananya||PH||1119|12456|M|
+sKandanur||IN||1010|7883|M|
+sKandel||DE||4908|820|M|
+sKandern||DE||4771|766|M|
+sKandra||IN||2285|8605|M|
+sKandri||IN|Maharaştra|2142|7928|M|
+sKangarali-khurd||IN||1590|7450|M|
+sKangaroo Point||AU||-2748|15304|M|
+sKangping||CN||3098|10924|M|
+sKankossa||MR||1594|-1153|M|
+sKannanur||IN||828|7729|M|
+sKannavam||IN||1184|7566|M|
+sKanoroba||CI||911|-612|M|
+sKanwat||IN||2759|7570|M|
+sKapelle||NL||5149|396|M|
+sKapelle-op-den-Bos||BE||5101|436|M|
+sKaplice||CZ||4874|1449|M|
+sKapuskasing||CA||4942|-8243|M|
+sKarabar||AU||-3538|14923|M|
+sKarakeçili||TR|Kırıkkale|3959|3338|M|
+sKaraton||KZ||4644|5349|M|
+sKaratuzskoye||RU||5360|9287|M|
+sKaraundi||PK||2690|6841|M|
+sKardinya||AU||-3207|11581|M|
+sKardonikskaya||RU||4387|4171|M|
+sKargapol'ye||RU||5595|6443|M|
+sKargasok||RU||5906|8086|M|
+sKaris||FI||6007|2366|M|
+sKarkaj||IR||3804|4643|M|
+sKarkaralı|qarqaraly;karkaraly|KZ||4941|7547|M|
+sKarkkila||FI||6053|2421|M|
+sKarlıova||TR|Bingöl|3929|4101|M|
+sKarmaskaly||RU||5437|5617|M|
+sKarnplay||LR||727|-850|M|
+sKarpackie||PL||4980|1903|M|
+sKarpathos||GR||3551|2721|M|
+sKarsun||RU||5420|4698|M|
+sKarumai||JP||4032|14146|M|
+sKarzin||IR||2841|5311|M|
+sKasbate El Djena||DZ||2702|105|M|
+sKashiwabara||JP||3680|13819|M|
+sKatang Ailieke||CN||3815|8552|M|
+sKatangawan||PH||617|12522|M|
+sKatlenburg-Lindau||DE||5168|1010|M|
+sKatoomba||AU||-3372|15031|M|
+sKatpur||IN||2106|7179|M|
+sKattimancode||IN||819|7735|M|
+sKattrivedu||IN||1314|8020|M|
+sKaure Shah Zerin||PK||3084|7311|M|
+sKavundaneri||IN||1157|7798|M|
+sKawasaki||JP|Miyagi|3817|14064|M|
+sKawerau||NZ||-3810|17670|M|
+sKawnpur||IN||2405|9268|M|
+sKazalı|kazalinsk;kazaly|KZ||4576|6210|M|
+sKaş||TR|Antalya|3620|2964|M|
+sKearneys Spring||AU||-2760|15194|M|
+sKeji yuan||CN||2254|11395|M|
+sKelhauri||IN||2319|8163|M|
+sKelkheim-Mitte||DE||5014|845|M|
+sKellinghusen||DE||5395|972|M|
+sKelmė||LT||5563|2293|M|
+sKelso||AU|Yeni Güney Galler|-3342|14960|M|
+sKelvin Grove||AU||-2745|15301|M|
+sKelvin Grove||NZ||-4033|17565|M|
+sKeminmaa||FI||6580|2454|M|
+sKenai||US||6055|-15126|M|
+sKenilworth||US|Washington|3891|-7694|M|
+sKenilworth||US|New Jersey|4068|-7429|M|
+sKenmore||AU||-2751|15294|M|
+sKennedale||US||3265|-9723|M|
+sKennedy Township||US||4048|-8010|M|
+sKensington||US|Connecticut|4164|-7277|M|
+sKenton||US|Ohio|4065|-8361|M|
+sKepi||ID||-652|13932|M|
+sKeppapularu||LK||928|8076|M|
+sKeriam||BN||482|11469|M|
+sKerikeri||NZ||-3523|17395|M|
+sKessel||BE||5114|463|M|
+sKetchikan||US||5534|-13165|M|
+sKhandallah||NZ||-4124|17479|M|
+sKhankala||RU||4330|4576|M|
+sKhark||IR||2926|5033|M|
+sKhera Kalan||IN||2877|7712|M|
+sKherwara||IN||2399|7359|M|
+sKhledia||TN||3665|1019|M|
+sKhokhol'skiy||RU||5157|3877|M|
+sKhondab||IR||3439|4918|M|
+sKhoni||GE||4233|4242|M|
+sKhorinsk||RU||5216|10978|M|
+sKhuiratta||PK||3336|7403|M|
+sKhum Angkor Ban||KH||1196|10521|M|
+sKhum Ansaong||KH||1113|10554|M|
+sKia Kola||IR|Mazenderan Eyaleti|3669|5131|M|
+sKia Kola||IR|Mazenderan Eyaleti|3658|5281|M|
+sKibiya||NG||1153|866|M|
+sKibungan||PH||1670|12066|M|
+sKibwezi||KE||-241|3797|M|
+sKideksha||RU||5642|4052|M|
+sKihurio||TZ||-447|3807|M|
+sKil||SE||5950|1331|M|
+sKilbirnie||GB||5575|-469|M|
+sKildare||IE||5316|-691|M|
+sKilembe||UG||20|3001|M|
+sKilkunda||IN||1126|7665|M|
+sKilmore||AU||-3730|14495|M|
+sKilvelur||IN||1077|7974|M|
+sKim Song Truong||VN||1846|10569|M|
+sKinango||KE||-414|3932|M|
+sKinattukkadavu||IN||1082|7702|M|
+sKindamba||CG||-373|1452|M|
+sKindirip||TR|Mardin|3745|4122|M|
+sKing City||CA||4393|-7953|M|
+sKings Grant||US||3426|-7786|M|
+sKings Park||AU||-3773|14478|M|
+sKingscliff||AU||-2826|15358|M|
+sKintinku||TZ||-588|3523|M|
+sKirby||US||2946|-9839|M|
+sKirchberg||CH|St. Gallen|4741|904|M|
+sKirchheimbolanden||DE||4966|802|M|
+sKirgiz-Miyaki||RU||5363|5480|M|
+sKirkham||GB||5378|-287|M|
+sKirkland Lake||CA||4814|-8004|M|
+sKirn||DE||4979|746|M|
+sKirov||TJ||3782|6886|M|
+sKirovsk||BY||5327|2947|M|
+sKirtland||US|New Mexico|3673|-10836|M|
+sKiseljak||BA||4394|1808|M|
+sKisolon||PH||833|12498|M|
+sKisra - Sume'a||IL||3297|3530|M|
+sKitzbühel||AT||4745|1239|M|
+sKivenlahti||FI||6015|2463|M|
+sKiveton Park||GB||5334|-125|M|
+sKizlyar||RU|Kuzey Osetya-Alanya|4370|4459|M|
+sKißlegg||DE||4779|988|M|
+sKleinmond||ZA||-3434|1903|M|
+sKleinostheim||DE||5000|907|M|
+sKlina||XK||4262|2058|M|
+sKlippan||SE||5614|1313|M|
+sKlos||AL||4151|2009|M|
+sKnaphill||GB||5132|-62|M|
+sKnesselare||BE||5114|341|M|
+sKnin||HR||4404|1620|M|
+sKnivsta||SE||5973|1779|M|
+sKnoxfield||AU||-3789|14525|M|
+sKobatake||JP||3471|13325|M|
+sKochendorf||DE||4922|922|M|
+sKochpara||IN||2609|9153|M|
+sKodannur||IN||1047|7618|M|
+sKodaya||CI||600|-697|M|
+sKodioussou||CI||577|-376|M|
+sKodok||SS||989|3211|M|
+sKodyma||UA||4810|2913|M|
+sKoekelare||BE||5109|298|M|
+sKokdala||CN||4378|9094|M|
+sKokhav Ya'aqov||PS||3188|3524|M|
+sKokhav Ya'ir||IL||3223|3500|M|
+sKoksovyy||RU||4820|4064|M|
+sKokuy||RU||5221|11755|M|
+sKolaksar||IR||3650|5234|M|
+sKolki||IN||1798|7445|M|
+sKololi||GM||1345|-1672|M|
+sKolvi||IN||2394|7560|M|
+sKolyshley||RU||5270|4454|M|
+sKomorowice Krakowskie||PL||4987|1905|M|
+sKong||CI|Agneby|611|-365|M|
+sKoni-Djodjo||KM||-1223|4448|M|
+sKonkwesso||NG||1085|410|M|
+sKonra||IN||2431|8542|M|
+sKontcha||CM||797|1223|M|
+sKonuklu||TR|Şanlıurfa|3713|3885|M|
+sKoolimuttam||IN||1029|7614|M|
+sKoonimedu||IN||1209|7989|M|
+sKoora||IN||2143|8167|M|
+sKorchuvate||UA||5036|3056|M|
+sKorgun||TR|Çankırı|4073|3352|M|
+sKorkut||TR|Muş|3873|4178|M|
+sKornharpen||DE||5149|726|M|
+sKortessem||BE||5086|539|M|
+sKorukollu||IN||1650|8125|M|
+sKosciuszko National Park||AU||-3626|14848|M|
+sKoshki||RU||5421|5047|M|
+sKosiv||UA||4832|2509|M|
+sKotar||IN||2470|8098|M|
+sKothi||IN||2475|8078|M|
+sKotkavuori||FI||6016|2488|M|
+sKotobi||CI||670|-413|M|
+sKotohira||JP||3418|13382|M|
+sKotra||IN||2581|7931|M|
+sKottaikavundanpatti||IN||1172|7807|M|
+sKouassi-Datékro||CI||782|-353|M|
+sKoufália||GR||4078|2257|M|
+sKoulaéoué||CI||704|-789|M|
+sKoulouan||CI||695|-770|M|
+sKoytendag||TM||3752|6601|M|
+sKozelets||UA||5091|3112|M|
+sKozhevnikovo||RU||5626|8397|M|
+sKoziayo II||CI||592|-634|M|
+sKozu||JP||3528|13921|M|
+sKoçarlı||TR|Aydın|3776|2771|M|
+sKočevje||SI||4564|1486|M|
+sKpada||CI||578|-649|M|
+sKpandae||GH||847|-1|M|
+sKrailling||DE||4810|1140|M|
+sKrapivinskiy||RU||5500|8680|M|
+sKrasavino||RU||6096|4648|M|
+sKrasnaya Polyana||RU||5624|5114|M|
+sKrasnaya Yaruga||RU||5080|3566|M|
+sKrasnokholmskiy||RU||5599|5505|M|
+sKrasnokutsk||UA||5007|3516|M|
+sKrasnopillya||UA||5077|3526|M|
+sKrasnoye-na-Volge||RU||5751|4124|M|
+sKrasnyy Yar||RU|Samara Oblastı|5350|5039|M|
+sKrasnyy Yar||RU|Volgograd Oblastı|5070|4473|M|
+sKregbé||CI||697|-398|M|
+sKremmen||DE||5276|1303|M|
+sKressbronn am Bodensee||DE||4760|960|M|
+sKrichim||BG||4205|2447|M|
+sKrinjabo||CI||540|-321|M|
+sKrompachy||SK||4891|2088|M|
+sKronenwetter||US||4482|-8959|M|
+sKruishoutem||BE||5090|353|M|
+sKrupina||SK||4836|1906|M|
+sKrupki||BY||5432|2914|M|
+sKrutinka||RU||5601|7151|M|
+sKryve Ozero||UA||4795|3035|M|
+sKryzhopil||UA||4838|2887|M|
+sKsar el Ababsa||TN||3315|1037|M|
+sKuala Nerang||MY||626|10061|M|
+sKuhnani||IR||3340|4733|M|
+sKukuna||SL||940|-1266|M|
+sKulappuram||IN||832|7715|M|
+sKullar||TR|Kocaeli|4072|2999|M|
+sKulpsville||US||4024|-7534|M|
+sKuluncak||TR|Malatya|3888|3766|M|
+sKulundu||KG||4011|6964|M|
+sKumar Kaibarta Gaon||IN||2675|9424|M|
+sKumaranellur||IN||1067|7625|M|
+sKumeu||NZ||-3677|17457|M|
+sKumylzhenskaya||RU||4988|4259|M|
+sKunhegyes||HU||4737|2063|M|
+sKunnattur||IN|Tamil Nadu|1127|7741|M|
+sKupiansk-Vuzlovyi||UA||4967|3764|M|
+sKupiskis||LT||5584|2498|M|
+sKuppenheim||DE||4883|825|M|
+sKuraby||AU||-2761|15309|M|
+sKurchum||KZ||4857|8366|M|
+sKurgunta||IN||1719|7736|M|
+sKurmur||IN||1875|8294|M|
+sKurpania||IN||2379|8593|M|
+sKushuhum||UA||4771|3522|M|
+sKusterdingen||DE||4852|912|M|
+sKuta||NG||987|671|M|
+sKuzovatovo||RU||5355|4769|M|
+sKvasyliv||UA||5056|2626|M|
+sKvissleby||SE||6229|1738|M|
+sKwakoa||TZ||-377|3772|M|
+sKwakta||IN||2445|9373|M|
+sKwamhlanga||ZA||-2543|2871|M|
+sKwolla||NG||890|929|M|
+sKyotera||UG||-62|3152|M|
+sKäpylä||FI||6021|2495|M|
+sKéibly||CI||600|-747|M|
+sKöse||TR|Gümüşhane|4021|3965|M|
+sKüps||DE||5019|1128|M|
+sKızılcaşar||TR|Ankara|3982|3273|M|
+sKa Wai Chuen||HK||2231|11419|L|
+sKaakkuri||FI||6496|2553|L|
+sKaba||HU||4735|2128|L|
+sKabardinka||RU||4465|3794|L|
+sKabri||IN||2943|7694|L|
+sKachug||RU||5396|10589|L|
+sKadakola||IN||1219|7667|L|
+sKadhan||PK||2448|6899|L|
+sKadiganahalli||IN||1317|7763|L|
+sKadingilan||PH||760|12491|L|
+sKadipur||IN|Uttar Pradeş|2617|8237|L|
+sKadma||IN||2399|8535|L|
+sKafr Abil||JO||3242|3566|L|
+sKafr Ra'i||PS||3237|3515|L|
+sKafr Sawm||JO||3269|3580|L|
+sKagal'nitskaya||RU||4688|4015|L|
+sKagnénako||CI||581|-635|L|
+sKahl am Main||DE||5007|901|L|
+sKahla||DE||5081|1159|L|
+sKahriz||IR||3438|4706|L|
+sKaigan||JP||3565|13976|L|
+sKain||BE||5064|340|L|
+sKainoor||IN||1050|7628|L|
+sKaiparamba||IN||1061|7614|L|
+sKaitaa||FI||6015|2469|L|
+sKajaran||AM||3915|4616|L|
+sKak||KH||1120|10454|L|
+sKakhun||RU||4354|4388|L|
+sKaladhungi||IN||2928|7935|L|
+sKalamunda||AU||-3197|11606|L|
+sKalayaan||PH||1435|12157|L|
+sKale||TR|Denizli|3744|2885|L|
+sKaleen||AU||-3522|14911|L|
+sKalefeld||DE||5180|1003|L|
+sKalix||SE||6585|2316|L|
+sKallahti||FI||6019|2514|L|
+sKallettumkara||IN||1034|7627|L|
+sKalnibolotskaya||RU||4601|4046|L|
+sKaloleni||KE||-381|3963|L|
+sKambe||IN||1931|7304|L|
+sKambut||LY||3190|2448|L|
+sKami-yuge||JP||3427|13322|L|
+sKamienica||PL||4980|1902|L|
+sKamihonbetsu||JP||4314|14361|L|
+sKaminakazato||JP||3575|13975|L|
+sKamitosa||JP||3445|13580|L|
+sKampong Damrei||KH||1211|10608|L|
+sKampong Lambak A||BN||497|11494|L|
+sKampung Batu Lima||MY||579|10069|L|
+sKampung Beribi||BN||488|11489|L|
+sKampung Cangkat Jering||MY||478|10072|L|
+sKampung Mata-Mata||BN||490|11490|L|
+sKampung Pering||MY||638|10034|L|
+sKamyanka||UA|Çernovtsi Oblastı|4803|2590|L|
+sKandanvilai||IN||821|7733|L|
+sKandasar||IN||2084|8514|L|
+sKandiari||PK||2692|6852|L|
+sKang||BW||-2368|2279|L|
+sKangagui||CI||572|-681|L|
+sKangema||KE||-69|3696|L|
+sKangpokpi||IN||2515|9397|L|
+sKanisail Pt I||IN||2486|9237|L|
+sKannamangalam||IN|Tamil Nadu|1275|7915|L|
+sKantabamsuguda||IN||1832|8288|L|
+sKantunilkín||MX||2110|-8749|L|
+sKanyosha||BI||-341|2941|L|
+sKanzra||CI||732|-622|L|
+sKapoeta||SS||477|3359|L|
+sKapsokwony||KE||85|3470|L|
+sKapustin Yar||RU||4858|4574|L|
+sKara K'ore||ET||1042|3994|L|
+sKarachiya||IN||2238|7313|L|
+sKaradipatti||IN||992|7802|L|
+sKaragay||RU||5827|5493|L|
+sKaraisalı||TR|Adana|3726|3506|L|
+sKarayazı||TR|Erzurum|3970|4214|L|
+sKareli||GE||4202|4390|L|
+sKaribib||NA||-2194|1586|L|
+sKariyannur||IN||1068|7616|L|
+sKarié||CI||544|-734|L|
+sKarkevand||IR||3234|5145|L|
+sKarmatanr||IN||2382|8652|L|
+sKarnaukhivka||UA||4848|3474|L|
+sKarosta||LV||5655|2101|L|
+sKarpenísi||GR||3891|2180|L|
+sKarstädt||DE||5316|1174|L|
+sKarubaga||ID||-370|13846|L|
+sKarugampattur||IN||1293|7911|L|
+sKarungdong||PH||588|12126|L|
+sKasakh||AM||4024|4445|L|
+sKatangi||IN|Maharaştra|2148|8020|L|
+sKathleen||US||2812|-8202|L|
+sKatra||IN|Uttar Pradeş|2751|8203|L|
+sKatran||KG||3984|7001|L|
+sKatzrin||IL||3299|3569|L|
+sKaufman||US||3259|-9631|L|
+sKauswagan||PH||819|12408|L|
+sKawaguchi||JP|Tokushima|3380|13447|L|
+sKawahara||JP||3281|13090|L|
+sKawasugaya||JP||3537|14034|L|
+sKawazu-ikadaba||JP||3477|13897|L|
+sKazanka||UA||4783|3283|L|
+sKazéribéri||CI||564|-561|L|
+sKaštel Novi||HR||4355|1634|L|
+sKaštel Stari||HR||4355|1635|L|
+sKaštel Sućurac||HR||4355|1643|L|
+sKbely||CZ||5013|1455|L|
+sKegaon||IN||1890|7291|L|
+sKelmentsi||UA||4847|2683|L|
+sKelso||GB||5560|-243|L|
+sKelty||GB||5613|-339|L|
+sKembé||CF||462|2189|L|
+sKemijärvi||FI||6671|2743|L|
+sKemsing||GB||5131|23|L|
+sKende||NG||1152|426|L|
+sKentfield||US||3795|-12256|L|
+sKenton||US|Oregon|4558|-12268|L|
+sKenwood||US|Ohio|3921|-8437|L|
+sKenyam||ID||-460|13838|L|
+sKeperra||AU||-2741|15295|L|
+sKerkdriel||NL||5177|533|L|
+sKerker||TN||3548|1064|L|
+sKermit||US||3186|-10309|L|
+sKetovo||RU||5535|6533|L|
+sKetzin||DE||5248|1285|L|
+sKevadiya||IN||2189|7370|L|
+sKew East||AU||-3780|14505|L|
+sKewdale||AU||-3198|11595|L|
+sKeyport||US||4043|-7420|L|
+sKeyworth||GB||5287|-109|L|
+sKfar Habad||IL||3199|3485|L|
+sKhadan Khak||PK||3075|6771|L|
+sKhaira||IN|Delhi|2859|7697|L|
+sKhairi||IN||2260|8039|L|
+sKhaliapali||IN||2136|8362|L|
+sKhamari||IN||2143|8023|L|
+sKhamharia||IN||2098|8225|L|
+sKhan Laq||IR||3743|5794|L|
+sKhan Pur Dhani||IN||2871|7728|L|
+sKhandbara||IN||2131|7404|L|
+sKhandyga||RU||6265|13557|L|
+sKhapar||IN||2153|7393|L|
+sKharas||PS||3161|3504|L|
+sKharp||RU||6680|6581|L|
+sKharsawan||IN||2279|8583|L|
+sKhatiguda||IN||1924|8279|L|
+sKhaur||IN||3260|7481|L|
+sKhed||IN|Maharaştra|1834|7385|L|
+sKhemis Sahel||MA||3525|-608|L|
+sKherliganj||IN||2488|7667|L|
+sKhoramdasht||IR||3593|4952|L|
+sKhore||IN||3282|7451|L|
+sKhoroshiv||UA||5059|2844|L|
+sKhorostkiv||UA||4921|2592|L|
+sKhoshk Bijar||IR||3737|4976|L|
+sKhubash||SA||1756|4475|L|
+sKhuda Alisher||IN||3077|7681|L|
+sKhur||IR|İsfahan Eyaleti|3378|5508|L|
+sKhur||IR|Fars Eyaleti|2765|5434|L|
+sKhurin||IR||3540|5164|L|
+sKhvoynaya||RU||5890|3451|L|
+sKiadgira||IN||1725|7743|L|
+sKialla||AU||-3645|14541|L|
+sKiama||AU||-3467|15085|L|
+sKibangay||PH||805|12489|L|
+sKichmengskiy Gorodok||RU||5998|4579|L|
+sKiefersfelden||DE||4761|1219|L|
+sKikusuicho||JP||4355|14188|L|
+sKilampadi||IN||1120|7784|L|
+sKilchberg||CH||4732|855|L|
+sKilkeel||GB||5406|-600|L|
+sKill Devil Hills||US||3603|-7568|L|
+sKillarney Vale||AU||-3336|15146|L|
+sKilpuduppakkam||IN||1268|7955|L|
+sKimberley||CA||4967|-11598|L|
+sKimberly||US||4427|-8834|L|
+sKimbimbi||KE||-62|3736|L|
+sKincardine||CA||4418|-8163|L|
+sKincora||CA||5116|-11413|L|
+sKing||CA||4397|-7959|L|
+sKing||US||3628|-8036|L|
+sKings Langley||GB||5171|-45|L|
+sKingston||US|Rhode Island|4148|-7152|L|
+sKingsway-Beresford||CA||4922|-12296|L|
+sKingswood||GB|Surrey|5129|-21|L|
+sKiniski Gardens||CA||5348|-11340|L|
+sKinross||AU||-3172|11574|L|
+sKipekyuzi||CN||4395|8139|L|
+sKiranur||IN|Tamil Nadu|1059|7750|L|
+sKirillov||RU||5986|3838|L|
+sKirkleatham||GB||5459|-108|L|
+sKirkwall||GB||5898|-296|L|
+sKirtland||US|Ohio|4163|-8136|L|
+sKishkenekol||KZ||5364|7234|L|
+sKisiwani||TZ||-413|3795|L|
+sKismatpur||IN||1733|7839|L|
+sKistelek||HU||4647|1998|L|
+sKitasugama||JP||3722|14045|L|
+sKitcharao||PH||946|12557|L|
+sKittilä||FI||6766|2489|L|
+sKiuruvesi||FI||6365|2662|L|
+sKizhinga||RU||5185|10991|L|
+sKladanj||BA||4423|1869|L|
+sKlawer||ZA||-3178|1862|L|
+sKleczków||PL||5113|1703|L|
+sKlein Schwülper||DE||5234|1043|L|
+sKlemskerke||BE||5124|302|L|
+sKlicau||BY||5349|2934|L|
+sKljuč||BA||4453|1678|L|
+sKlyavlino||RU||5426|5203|L|
+sKnetzgau||DE||4998|1055|L|
+sKnezha||BG||4350|2408|L|
+sKneževo||BA||4449|1738|L|
+sKnittlingen||DE||4902|876|L|
+sKnoxville||US|Iowa|4132|-9311|L|
+sKnyaginino||RU||5582|4503|L|
+sKocakaymaz||TR|Kocaeli|4095|3010|L|
+sKocaköy||TR|Diyarbakır|3829|4050|L|
+sKochi||JP|Shizuoka|3470|13894|L|
+sKochubey||RU||4439|4658|L|
+sKodiyal||IN||1452|7579|L|
+sKodiébouman||CI||622|-454|L|
+sKodjina||CI||674|-360|L|
+sKoina||GM||1348|-1387|L|
+sKoira||IN||2190|8524|L|
+sKojetín||CZ||4935|1730|L|
+sKokemäki||FI||6126|2236|L|
+sKokernag||IN||3358|7532|L|
+sKolossi||CY||3467|3293|L|
+sKolpna||RU||5222|3703|L|
+sKolvanaq||IR||3810|4699|L|
+sKomarichi||RU||5242|3480|L|
+sKomijan||IR||3472|4933|L|
+sKomyshany||UA||4664|3250|L|
+sKomín||CZ||4922|1655|L|
+sKonala||FI||6024|2484|L|
+sKondamanayakkanpatti||IN||1171|7818|L|
+sKondor||IR||3521|5815|L|
+sKoni||IN||2212|8213|L|
+sKoniecpol||PL||5077|1969|L|
+sKonokovo||RU||4486|4133|L|
+sKonstantinovskaya||RU||4405|4316|L|
+sKonta||IN||1780|8139|L|
+sKooringal||AU||-3514|14738|L|
+sKopychyntsi||UA||4910|2591|L|
+sKora||JP||3520|13626|L|
+sKoradacheri||IN||1077|7949|L|
+sKoradi||IN||2125|7911|L|
+sKorets||UA||5062|2716|L|
+sKorkmaskala||RU||4302|4729|L|
+sKorotchaevo||RU||6591|7821|L|
+sKorso||FI||6035|2508|L|
+sKortenaken||BE||5091|506|L|
+sKoréguhé||CI||619|-666|L|
+sKosciusko||US||3306|-8959|L|
+sKoshekhabl||RU||4490|4050|L|
+sKosso||CI||505|-578|L|
+sKossonoukro||CI||601|-339|L|
+sKot Fatah||IN||3011|7509|L|
+sKotake||JP||3369|13071|L|
+sKotba||IN||2244|8374|L|
+sKotel||BG||4288|2645|L|
+sKotla Mahigiran||IN||2854|7728|L|
+sKottapuram||IN||1068|7619|L|
+sKottingbrunn||AT||4795|1623|L|
+sKouan Houlé||CI||739|-826|L|
+sKoudougou||CI||694|-567|L|
+sKoujiang||CN||2604|10886|L|
+sKoun-Fao||CI||749|-325|L|
+sKounahiri||CI||779|-583|L|
+sKoutouba||CN||3294|10494|L|
+sKovacica||RS||4511|2062|L|
+sKovači||BA||4445|1821|L|
+sKovernino||RU||5713|4381|L|
+sKoyékro||CI||615|-475|L|
+sKoźmin Wielkopolski||PL||5183|1745|L|
+sKpouébo||CI||633|-486|L|
+sKramfors||SE||6293|1778|L|
+sKranshoek||ZA||-3409|2328|L|
+sKraslice||CZ||5032|1252|L|
+sKrasnaya Gora||RU||5300|3160|L|
+sKrasnogorskiy||RU|Mari El|5615|4833|L|
+sKrasnogorskoye||RU||5230|8620|L|
+sKrasnopavlivka||UA||4914|3632|L|
+sKrasnosel'skiy||BY||5326|2442|L|
+sKrasnosel'skiy||RU||4539|4061|L|
+sKrasnozatonskiy||RU||6168|5098|L|
+sKrasnye Baki||RU||5713|4516|L|
+sKrasnyy Chikoy||RU||5036|10876|L|
+sKratovo||RU||5560|3818|L|
+sKravaře||CZ||4993|1800|L|
+sKreiensen||DE||5185|996|L|
+sKremsmünster||AT||4805|1413|L|
+sKripenskyi||UA||4808|3906|L|
+sKrishnapur||IN||2267|8827|L|
+sKromy||RU||5269|3577|L|
+sKronoby||FI||6373|2303|L|
+sKropp||DE||5441|951|L|
+sKrugloye||BY||5425|2980|L|
+sKrustpils||LV||5651|2586|L|
+sKrutaya Gorka||RU||5536|7322|L|
+sKruununhaka||FI||6017|2496|L|
+sKrylovskaya||RU|Krasnodar Krayı|4611|3930|L|
+sKrásno nad Kysucou||SK||4940|1883|L|
+sKráľovský Chlmec||SK||4842|2198|L|
+sKrýa Vrýsi||GR||4069|2231|L|
+sKrāslava||LV||5590|2717|L|
+sKrško||SI||4596|1549|L|
+sKshenskiy||RU||5184|3771|L|
+sKsięże||PL||5108|1709|L|
+sKuala Cenaku||ID||-47|10268|L|
+sKubey||UA||4579|2874|L|
+sKudus||IN||1953|7310|L|
+sKuhmo||FI||6413|2952|L|
+sKujjanur||IN||987|7737|L|
+sKukkudakhandi||IN||1939|8476|L|
+sKula||US||2079|-15633|L|
+sKulari||GM||1340|-1408|L|
+sKulase||PH||591|12096|L|
+sKuliyapitiya||LK||747|8004|L|
+sKuloy||RU||6103|4249|L|
+sKuma||JP||3366|13290|L|
+sKumakwane||BW||-2466|2570|L|
+sKumalarang||PH||775|12314|L|
+sKumarpur||IN||2468|8784|L|
+sKumbhkot||IN||2462|7600|L|
+sKumejima||JP||2634|12681|L|
+sKumeleh||IR||3715|5017|L|
+sKumsi||IN||1405|7540|L|
+sKunnattur||IN|Tamil Nadu|1235|7851|L|
+sKuramae||JP||3570|13979|L|
+sKurgahalli||IN||1235|7658|L|
+sKuriyazawa||JP||3890|14025|L|
+sKurkhera||IN||2062|8021|L|
+sKurl-Husen||DE||5156|759|L|
+sKurlovo||RU||5543|4049|L|
+sKurttepe||TR|Adana|3705|3528|L|
+sKurumoch||RU||5349|5004|L|
+sKuruppanayakkanpalaiyam||IN||1146|7769|L|
+sKusheriki||NG||1054|644|L|
+sKusma||NP||2822|8368|L|
+sKusmi||IN||2328|8391|L|
+sKuttasat||KH||1359|10276|L|
+sKuusalu||EE||5944|2544|L|
+sKuvettu||IN||1298|7525|L|
+sKuwarbav||IN||1699|7336|L|
+sKuyucak||TR|Aydın|3791|2846|L|
+sKwaThandeka||ZA||-2665|3068|L|
+sKyabram||AU||-3631|14505|L|
+sKyaung Kone||MM||1700|9608|L|
+sKyneton||AU||-3724|14445|L|
+sKypuche||UA||4844|3873|L|
+sKyurdakhany||AZ||4055|4992|L|
+sKyzyl-Bel||KG||4010|7074|L|
+sKyzyl-Jol||KG||4004|7081|L|
+sKållered||SE||5761|1205|L|
+sKórnik||PL||5225|1709|L|
+sKönigsbronn||DE||4874|1011|L|
+sKönigsee||DE||5066|1110|L|
+sKötzting||DE||4918|1286|L|
+sKými||GR||3863|2410|L|
+sKłodawa||PL||5225|1891|L|
+sKa'abiyya-Tabbash-Hajajra||IL||3275|3518|K|
+sKabansk||RU||5205|10665|K|
+sKachrauli||IN||2946|7695|K|
+sKadaiyam||IN||882|7737|K|
+sKadioha||CI||897|-588|K|
+sKadmat||IN||1122|7277|K|
+sKadnikov||RU||5950|4034|K|
+sKadom||RU||5456|4247|K|
+sKadışehri||TR|Yozgat|4000|3579|K|
+sKairangala||IN||1280|7495|K|
+sKaivoksela||FI||6027|2487|K|
+sKajatian||PH||603|12099|K|
+sKakaya||IN||2636|9134|K|
+sKalasatama||FI||6019|2498|K|
+sKalevala||RU||6520|3119|K|
+sKalkaman||KZ||5195|7603|K|
+sKalken||BE||5104|392|K|
+sKalyny||UA||4814|2387|K|
+sKamennogorsk||RU||6095|2913|K|
+sKamennomostskoye||RU||4374|4305|K|
+sKamensk||RU||5198|10658|K|
+sKampokpok||PH||1130|12440|K|
+sKampong Gunong||MY||572|10175|K|
+sKampong Mulaut||BN||487|11483|K|
+sKampong Sijangkang||MY||294|10146|K|
+sKampong Tanjong Chat||MY||615|10225|K|
+sKampong Thkov||KH||1360|10342|K|
+sKampung Ayer Puteh||MY||518|10060|K|
+sKampung Lugu||BN||487|11480|K|
+sKampung Naga Lilit||MY||548|10055|K|
+sKampung Olak Lempit||MY||284|10159|K|
+sKampung Pulai||MY||566|10089|K|
+sKampung Wakaf Stan||MY||608|10229|K|
+sKan Beit||MM||1672|9599|K|
+sKanahooka||AU||-3449|15081|K|
+sKanakpur I||IN||2480|9281|K|
+sKanangonon||CI||830|-506|K|
+sKanapaka||IN||1811|8337|K|
+sKandragadia||IN||2101|8574|K|
+sKangkong||MY||600|10034|K|
+sKango||GA||17|1011|K|
+sKanhchor||KH||1231|10604|K|
+sKanita||JP||4104|14064|K|
+sKanouan||CI||742|-545|K|
+sKantueu Pir||KH||1293|10314|K|
+sKappelrodeck||DE||4859|812|K|
+sKaprijke||BE||5122|362|K|
+sKarabekaul||TM||3848|6415|K|
+sKaracasu||TR|Aydın|3773|2861|K|
+sKaragach||RU||4381|4378|K|
+sKaraivalimadappur||IN||1107|7716|K|
+sKarakallio||FI||6023|2476|K|
+sKarakise||TR|Hatay|3685|3622|K|
+sKarasburg||NA||-2802|1875|K|
+sKareedouw||ZA||-3395|2429|K|
+sKargalinskaya||RU||4374|4648|K|
+sKargıcak||TR|Antalya|3648|3211|K|
+sKariat Arkmane||MA||3511|-275|K|
+sKario Ghanwar||PK||2481|6860|K|
+sKariong||AU||-3344|15129|K|
+sKarlino||PL||5404|1588|K|
+sKarma||IN||2445|8555|K|
+sKarma Tanr||IN||2392|8672|K|
+sKartal||HU||4767|1954|K|
+sKarvad||IN||2036|7295|K|
+sKashary||RU||4904|4100|K|
+sKashitashi||CN||3630|7991|K|
+sKashkhatau||RU||4332|4361|K|
+sKasson||US||4403|-9275|K|
+sKastal||TR|Hatay|3625|3624|K|
+sKaterynopil||UA||4895|3097|K|
+sKatherine||AU||-1447|13226|K|
+sKatikati||NZ||-3755|17592|K|
+sKatirail T.E.||IN||2491|9258|K|
+sKatoro||CI||1015|-613|K|
+sKatwijk aan den Rijn||NL||5219|442|K|
+sKauit||PH||1119|12395|K|
+sKauklahti||FI||6019|2460|K|
+sKauranwali||IN||3038|7406|K|
+sKavaklıdere||TR|Ankara|3991|3286|K|
+sKawahigashi||JP||3137|13101|K|
+sKawlet||IN||1452|7577|K|
+sKayabağlar||TR|Siirt|3799|4167|K|
+sKaynarca||TR|Kocaeli|4103|3031|K|
+sKayo||CI||581|-648|K|
+sKayogoro||BI||-423|2977|K|
+sKazanskoye||RU||5565|6923|K|
+sKazimierza Wielka||PL||5027|2049|K|
+sKazlų Rūda||LT||5475|2349|K|
+sKazreti||GE||4138|4442|K|
+sKdol||KH||1224|10428|K|
+sKeban||TR|Elâzığ|3879|3874|K|
+sKeene||US|Teksas|3240|-9732|K|
+sKehychivka||UA||4929|3576|K|
+sKeilor||AU||-3772|14483|K|
+sKekaha-Waimea||US||2197|-15969|K|
+sKelarabad||IR||3670|5126|K|
+sKello||FI||6513|2536|K|
+sKelston||NZ||-3690|17466|K|
+sKelvedon||GB||5184|71|K|
+sKemajuan Tanah Bukit Goh||MY||391|10326|K|
+sKemajuan Tanah Lok Heng Barat||MY||172|10409|K|
+sKemayan||MY||314|10236|K|
+sKemerağzı||TR|Antalya|3711|3040|K|
+sKemnath||DE||4987|1189|K|
+sKendu Bay||KE||-36|3465|K|
+sKenjaru||IN||1296|7486|K|
+sKennett Square||US||3985|-7571|K|
+sKennington||AU||-3677|14430|K|
+sKenosha Streetcar||US||4259|-8781|K|
+sKensington||CA||5213|-10676|K|
+sKensington||US|Pensilvanya|3999|-7513|K|
+sKenwick||AU||-3203|11597|K|
+sKeolu Hills||US||2138|-15773|K|
+sKepsut||TR|Balıkesir|3969|2815|K|
+sKerekegyháza||HU||4694|1948|K|
+sKerema||PG||-796|14577|K|
+sKerewan||GM||1349|-1609|K|
+sKerimäki||FI||6191|2928|K|
+sKerkelanden||NL||5222|514|K|
+sKerteminde||DK||5545|1066|K|
+sKewarra Beach||AU||-1678|14568|K|
+sKeyes||US||3756|-12092|K|
+sKfar Kila||LB||3328|3555|K|
+sKfar Vradim||IL||3299|3528|K|
+sKhabary||RU||5363|7954|K|
+sKhabez||RU||4404|4177|K|
+sKhadzhalmakhi||RU||4242|4718|K|
+sKhalmion||KG||4021|7163|K|
+sKhambra on Nakodar Road||IN||3127|7556|K|
+sKhandud||AF||3695|7232|K|
+sKharach||IN||2145|7292|K|
+sKhardi||IN||1959|7338|K|
+sKharijapikon||IN||2603|9067|K|
+sKharja||JO||3266|3589|K|
+sKharkhari||IN||2378|8624|K|
+sKhatunabad||IR||3001|5542|K|
+sKhaya Mnandi||ZA||-3383|2545|K|
+sKhet Rop Mueang||TH||1406|10136|K|
+sKhlevnoye||RU||5219|3909|K|
+sKhojaly||AZ||3991|4679|K|
+sKhor||IN||2459|7481|K|
+sKhori Kalan||IN||2822|7688|K|
+sKhpob Ateav||KH||1106|10519|K|
+sKhrenovoye||RU||5112|4029|K|
+sKhumeh Zar||IR||3001|5158|K|
+sKhurba||RU||5041|13688|K|
+sKhusf||IR||3278|5889|K|
+sKibworth Harcourt||GB||5254|-99|K|
+sKietrz||PL||5008|1800|K|
+sKigorobya||UG||162|3131|K|
+sKil'mez||RU||5694|5106|K|
+sKila Ambur||IN||876|7740|K|
+sKilbride||CA||4751|-5276|K|
+sKilburn||AU||-3486|13859|K|
+sKilburn||GB|Derbyshire|5301|-144|K|
+sKilcock||IE||5340|-667|K|
+sKilimatinde||TZ||-585|3495|K|
+sKilkenny||CA||5361|-11345|K|
+sKillingworth||US||4136|-7256|K|
+sKilvayattanankuppam||IN||1296|7899|K|
+sKilómetro 30||MX||1700|-9978|K|
+sKinablangan||PH||769|12655|K|
+sKinchil||MX||2091|-8995|K|
+sKing Edward||CA||4988|-9721|K|
+sKingsbridge||GB||5028|-378|K|
+sKingsford Terrace||HK||2234|11421|K|
+sKingsland||US|Teksas|3066|-9844|K|
+sKingston||US|Tennessee|3588|-8451|K|
+sKingston||US|New Hampshire|4294|-7105|K|
+sKingston Estates||US||3992|-7499|K|
+sKinmparana||ML||1284|-492|K|
+sKinsealy-Drinan||IE||5344|-620|K|
+sKinshi||JP||3570|13981|K|
+sKirchardt||DE||4920|899|K|
+sKirchberg||CH|Bern|4709|758|K|
+sKirchbichl||AT||4752|1210|K|
+sKirchdorf am Inn||DE||4825|1298|K|
+sKirchentellinsfurt||DE||4853|915|K|
+sKirchenviertel||AT||4713|1535|K|
+sKirnapur||IN||2163|8033|K|
+sKirovskaya||RU||4697|4004|K|
+sKirriemuir||GB||5667|-300|K|
+sKisbér||HU||4750|1804|K|
+sKishanpur||IN||2564|8102|K|
+sKislyakovskaya||RU||4644|3967|K|
+sKitakata||JP|Fukuşima Prefektörlüğü|3719|14058|K|
+sKitsman||UA||4844|2576|K|
+sKitzscher||DE||5116|1255|K|
+sKiyamgei||IN||2474|9394|K|
+sKlausdorf||DE||5431|1021|K|
+sKleinschwabhausen||DE||4840|1136|K|
+sKleinwallstadt||DE||4987|917|K|
+sKlemzig||AU||-3488|13864|K|
+sKletskaya||RU||4931|4306|K|
+sKlingenberg am Main||DE||4979|918|K|
+sKlipphausen||DE||5107|1351|K|
+sKlishkivtsi||UA||4842|2625|K|
+sKlucze||PL||5034|1956|K|
+sKlundert||NL||5166|453|K|
+sKlötze||DE||5263|1117|K|
+sKløfta||NO||6007|1114|K|
+sKnarvik||NO||6055|528|K|
+sKnottsville||US||3777|-8690|K|
+sKo Lanta||TH||753|9909|K|
+sKocahasanlı||TR|Mersin|3658|3427|K|
+sKodiak||US||5779|-15241|K|
+sKodigenahalli||IN||1372|7739|K|
+sKoivukylä||FI||6032|2506|K|
+sKokoda||PG||-888|14774|K|
+sKokolopozo||CI||514|-608|K|
+sKolambe||IN||1296|7491|K|
+sKolitzheim||DE||4992|1023|K|
+sKolkhoz Imeni Kirova||KG||4184|7290|K|
+sKollum||NL||5328|615|K|
+sKolodeznyy||RU||5133|3918|K|
+sKolonia||FM||696|15821|K|
+sKolonia Town||FM||696|15821|K|
+sKolosovka||RU||5647|7362|K|
+sKomaba||JP||3543|13773|K|
+sKomborodougou||CI||933|-543|K|
+sKomádi||HU||4700|2150|K|
+sKonacık||TR|Muğla|3704|2741|K|
+sKondoros||HU||4677|2080|K|
+sKondratovo||RU||5798|5611|K|
+sKongaso||CI||782|-608|K|
+sKonradshöhe||DE||5259|1323|K|
+sKonsoy||TJ||4049|6970|K|
+sKonstantinovka||RU||4962|12799|K|
+sKonstantinovskiy||RU||5783|3959|K|
+sKonstantinovskoye||RU||4530|4264|K|
+sKoolbaai||SX||1804|-6308|K|
+sKorczyna||PL||4972|2181|K|
+sKorelichi||BY||5356|2614|K|
+sKorenevo||RU|Moskova Oblastı|5567|3801|K|
+sKorenevo||RU|Kursk Oblastı|5141|3490|K|
+sKoreyiz||UA||4443|3408|K|
+sKorfovskiy||RU||4822|13507|K|
+sKornhill Garden||HK||2229|11422|K|
+sKoro||CI||856|-746|K|
+sKorocha||RU||5081|3720|K|
+sKortenhoef||NL||5224|511|K|
+sKoréagui||CI||554|-660|K|
+sKosh-Agach||RU||4999|8868|K|
+sKosikha||RU||5336|8458|K|
+sKosmach||UA||4833|2481|K|
+sKossandji||CI||582|-362|K|
+sKostelec nad Orlicí||CZ||5012|1621|K|
+sKot||IN||3240|7572|K|
+sKotor||ME||4242|1877|K|
+sKotouagnoa||CI||522|-289|K|
+sKouk Trab||KH||1140|10485|K|
+sKoumoudji||CI||664|-564|K|
+sKouniohou||TG||767|80|K|
+sKovalam||IN||837|7700|K|
+sKoyulhisar||TR|Sivas|4030|3782|K|
+sKozaki||JP||3590|14040|K|
+sKozarë||AL||4083|1990|K|
+sKozawa||JP||4297|14068|K|
+sKozul'ka||RU||5616|9139|K|
+sKpangban||CI||558|-675|K|
+sKrasnapollye||BY||5334|3140|K|
+sKrasne||UA||4991|2461|K|
+sKrasnoarmeyskoye||RU||5272|5003|K|
+sKrasnohirka||UA||4871|3756|K|
+sKrasnokholm||RU||5160|5416|K|
+sKrasnomayskiy||RU||5762|3441|K|
+sKrasnorichenske||UA||4922|3821|K|
+sKrasnoshchekovo||RU||5167|8273|K|
+sKrasnoturansk||RU||5432|9157|K|
+sKrasnyy Kholm||RU||5806|3712|K|
+sKrasnyy Yar||RU|Omsk Oblastı|5524|7293|K|
+sKrasnyye Barrikady||RU||4620|4785|K|
+sKreuzokoué||CI||607|-544|K|
+sKristinestad||FI||6227|2138|K|
+sKrivogashtani||MK||4134|2133|K|
+sKrivosheino||RU||5734|8392|K|
+sKrokroum||CI||521|-541|K|
+sKronau||DE||4922|863|K|
+sKrotovka||RU||5329|5117|K|
+sKryonéri||GR||3814|2383|K|
+sKrzyż Wielkopolski||PL||5288|1601|K|
+sKrálův Dvůr||CZ||4995|1403|K|
+sKsawerów||PL||5168|1940|K|
+sKsięże Małe-Księże Wielkie||PL||5107|1709|K|
+sKuchen||DE||4864|980|K|
+sKuhpayeh||IR||3272|5244|K|
+sKujuvar||IR||3806|4614|K|
+sKulbakyne||UA||4691|3208|K|
+sKuli'ou'ou||US||2129|-15774|K|
+sKullada||IN||1997|8463|K|
+sKullursandai||IN||954|7798|K|
+sKulykove||UA||5049|3062|K|
+sKunashak||RU||5570|6155|K|
+sKungsör||SE||5942|1610|K|
+sKunmadaras||HU||4743|2080|K|
+sKunovice||CZ||4904|1747|K|
+sKupferzell||DE||4923|969|K|
+sKurkino||RU||5343|3866|K|
+sKurri Kurri||AU||-3282|15148|K|
+sKurumkan||RU||5432|11031|K|
+sKusatsu||JP|Gunma|3662|13860|K|
+sKut-e Navaser||IR||3122|4866|K|
+sKutulik||RU||5335|10279|K|
+sKuybyshevo||RU||4781|3891|K|
+sKuzhener||RU||5681|4892|K|
+sKuzumaki||JP||4004|14144|K|
+sKuźnia Raciborska||PL||5020|1831|K|
+sKuźniki||PL||5112|1695|K|
+sKvinesdal||NO||5831|696|K|
+sKwaadmechelen||BE||5110|514|K|
+sKwali||NG||888|702|K|
+sKwun Lung Lau||HK||2228|11413|K|
+sKyaik Tha Le||MM||1667|9601|K|
+sKyakhulay||RU||4297|4748|K|
+sKybartai||LT||5464|2276|K|
+sKyren||RU||5168|10214|K|
+sKyshtovka||RU||5656|7663|K|
+sKyzburun Pervyy||RU||4365|4340|K|
+sKáto Achaḯa||GR||3815|2155|K|
+sKéiténably||CI||726|-734|K|
+sKélégbala||CI||1003|-676|K|
+sKétasso||CI||576|-503|K|
+sKölleda||DE||5119|1124|K|
+sKönigsbau||DE||4768|919|K|
+sKönigsfeld im Schwarzwald||DE||4814|842|K|
+sKönnern||DE||5167|1177|K|
+sKöprübaşı||TR|Trabzon|4081|4011|K|
+sKülsheim||DE||4967|952|K|
+sKąty Wrocławskie||PL||5103|1677|K|
+sĶekava||LV||5683|2423|K|
+sKa Lok||MM||1667|9592|J|
+sKalabulegen||CN||4641|8868|J|
+sKalaigaon||IN||2657|9198|J|
+sKalashnikovo||RU||5728|3523|J|
+sKalaxilike||CN||4773|8746|J|
+sKale||TR|Malatya|3903|3800|J|
+sKaleva||FI||6150|2381|J|
+sKaliapani||IN||2105|8578|J|
+sKalkara||MT||3589|1453|J|
+sKallaroo||AU||-3179|11575|J|
+sKalparapatti||IN||1158|7803|J|
+sKalsdorf bei Graz||AT||4697|1548|J|
+sKamikawa||JP|Hokkaidō|4384|14277|J|
+sKaminokuni||JP||4180|14011|J|
+sKampung Oran||MY||647|10025|J|
+sKampung Padang Lalang||MY||616|10031|J|
+sKampung Rimba||BN||494|11491|J|
+sKamyshevatskaya||RU||4641|3796|J|
+sKanadukattan||IN||1017|7878|J|
+sKanal||SI||4609|1363|J|
+sKananwolo||CI||878|-531|J|
+sKaneyama||JP||3888|14034|J|
+sKangasniemi||FI||6199|2665|J|
+sKani-Kéli||YT||-1295|4510|J|
+sKannus||FI||6390|2390|J|
+sKanwala||IN||3035|7679|J|
+sKaraaul||KZ||4895|7926|J|
+sKarabash||RU|Tataristan|5469|5258|J|
+sKaraidel||RU||5584|5690|J|
+sKarakoyunlu||TR|Iğdır|3987|4363|J|
+sKarakulino||RU||5601|5371|J|
+sKaramokola||CI||810|-618|J|
+sKaranlukh||AM||4010|4529|J|
+sKarbinci||MK||4182|2223|J|
+sKarlshuld||DE||4868|1129|J|
+sKarslı||TR|Adana|3706|3530|J|
+sKartung||GM||1309|-1676|J|
+sKaryes||GR||4026|2424|J|
+sKasauli||IN||3090|7697|J|
+sKaser||US||4112|-7407|J|
+sKasipet||IN||1903|7944|J|
+sKassiri||SL||894|-1312|J|
+sKastellaun||DE||5007|744|J|
+sKathwana||KE||-33|3787|J|
+sKatito||KE||-27|3497|J|
+sKatsikás||GR||3962|2089|J|
+sKauran||PH||679|12447|J|
+sKayangel||PW||808|13472|J|
+sKayapınar||TR|Mardin|3756|4116|J|
+sKayenta||US||3673|-11025|J|
+sKačuni||BA||4406|1794|J|
+sKaštel Kambelovac||HR||4355|1638|J|
+sKaštel Lukšić||HR||4356|1637|J|
+sKedrovyy||RU||5628|9154|J|
+sKemajuan Tanah Rentam||MY||327|10262|J|
+sKemecse||HU||4808|2181|J|
+sKenderes||HU||4725|2068|J|
+sKennebunk||US||4338|-7054|J|
+sKenneth City||US||2782|-8272|J|
+sKensington||US|Kaliforniya|3791|-12228|J|
+sKerns||CH||4690|828|J|
+sKerċem||MT||3604|1423|J|
+sKeyser||US||3944|-7897|J|
+sKgapamadi||ZA||-2461|3102|J|
+sKhajeh Nafas||IR||3699|5410|J|
+sKharbatha al Misbah||PS||3189|3507|J|
+sKharbav||IN||1930|7300|J|
+sKhizi||AZ||4091|4907|J|
+sKhojasan||AZ||4041|4977|J|
+sKhojavend||AZ||3979|4711|J|
+sKhoshkrud||IR||3540|5033|J|
+sKhotran||IN||3120|7580|J|
+sKhutir-Mykhaylivskyi||UA||5205|3395|J|
+sKibale|kibaale|UG||80|3107|J|
+sKibawe||PH||757|12499|J|
+sKibaya||TZ||-530|3657|J|
+sKidričevo||SI||4640|1580|J|
+sKiknur||RU||5730|4720|J|
+sKili||MH||564|16912|J|
+sKillester||IE||5337|-620|J|
+sKindberg||AT||4750|1545|J|
+sKings Point||US|New York|4082|-7374|J|
+sKingsford||US||4579|-8807|J|
+sKingston||NF||-2905|16797|J|
+sKinsale||IE||5171|-853|J|
+sKipalbig||PH||641|12493|J|
+sKippenheim||DE||4830|783|J|
+sKirakira||SB||-1045|16192|J|
+sKiramissé||CI||822|-345|J|
+sKirchberg in Tirol||AT||4745|1232|J|
+sKirchheim am Neckar||DE||4904|914|J|
+sKirk Braddan||IM||5417|-452|J|
+sKirkmichael||IM||5429|-459|J|
+sKirkop||MT||3584|1449|J|
+sKitim||JO||3244|3590|J|
+sKiudang||BN||475|11473|J|
+sKivikko||FI||6023|2506|J|
+sKizhuppillikkara||IN||1040|7614|J|
+sKiémou||CI||906|-555|J|
+sKlaksvík||FO||6223|-659|J|
+sKloulklubed||PW||704|13426|J|
+sKnyazhichi||UA||5046|3078|J|
+sKoani||TZ||-613|3928|J|
+sKobarid||SI||4625|1358|J|
+sKobilje||SI||4669|1639|J|
+sKokpekty||KZ||4875|8240|J|
+sKoktokay||CN||4722|8982|J|
+sKolašin||ME||4282|1952|J|
+sKolinkivtsy||UA||4841|2612|J|
+sKolo||LS||-2969|2769|J|
+sKolt||DK||5611|1007|J|
+sKomen||SI||4582|1375|J|
+sKomenda||SI||4620|1454|J|
+sKomeshcheh||IR||3291|5181|J|
+sKomorniki||PL||5234|1681|J|
+sKomorów||PL||5215|2082|J|
+sKomsomol'skiy||RU|Kalmukya|4533|4604|J|
+sKomyshuvakha||UA||4771|3552|J|
+sKonce||MK||4150|2239|J|
+sKonoha||JP||3292|13063|J|
+sKoné||NC||-2106|16487|J|
+sKoppa||IN||1353|7536|J|
+sKorop||UA||5157|3295|J|
+sKorpilahti||FI||6202|2555|J|
+sKoshimizu||JP||4386|14447|J|
+sKostanjevica na Krki||SI||4585|1542|J|
+sKostel||SI||4551|1491|J|
+sKotor Varoš||BA||4462|1737|J|
+sKoukoguhé||CI||691|-657|J|
+sKouénoufla Don||CI||735|-675|J|
+sKovilj||RS||4523|2002|J|
+sKovilpalaiyam||IN||1074|7703|J|
+sKozje||SI||4607|1556|J|
+sKragerø||NO||5887|941|J|
+sKrakeel||NL||5272|651|J|
+sKranenburg||DE||5178|602|J|
+sKranjska Gora||SI||4646|1378|J|
+sKrapina||HR||4616|1587|J|
+sKrasnolesnyy||RU||5188|3958|J|
+sKrasnosilka||UA||4662|3077|J|
+sKrasnoyarskaya||RU||4765|4204|J|
+sKrauchenwies||DE||4802|925|J|
+sKreuzau||DE||5075|649|J|
+sKriževci pri Ljutomeru||SI||4657|1614|J|
+sKrokek||SE||5867|1637|J|
+sKropachevo||RU||5501|5799|J|
+sKrumovgrad||BG||4147|2565|J|
+sKrusevo||MK||4137|2125|J|
+sKudahuvadhoo||MV||267|7289|J|
+sKulia Village||TV||-611|17733|J|
+sKumana||ZA||-2475|3122|J|
+sKumeny||RU||5811|4991|J|
+sKumçatı||TR|Şırnak|3747|4232|J|
+sKurukkuppatti||IN||1169|7798|J|
+sKurumul||PG||-586|14463|J|
+sKusel||DE||4954|740|J|
+sKuttankuli||IN||822|7778|J|
+sKutztown||US||4052|-7578|J|
+sKuzma||SI||4684|1608|J|
+sKylemore||ZA||-3392|1895|J|
+sKyparissía||GR||3725|2167|J|
+sKyzyl-Mazhalyk||RU||5115|9058|J|
+sKárystos||GR||3801|2442|J|
+sKärdla||EE||5900|2275|J|
+sKíti||CY||3485|3358|J|
+sKörösladány||HU||4697|2108|J|
+sKüttigen||CH||4741|805|J|
+sKārsava||LV||5678|2769|J|

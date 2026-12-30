@@ -1,0 +1,310 @@
+sXi'an|xi an shaanxi|CN||3426|10893|1|
+sXiamen||CN||2448|11808|x|
+lXiamen Limanı||CN||2445|11807|u|CNXMG
+sXining||CN||3663|10176|r|
+lGazimağusa Limanı||XN||3512|3394|q|XNGMA
+lGirne Limanı||XN||3534|3334|q|XNGIR
+sXiangyang|xiangfan|CN||3204|11214|p|
+sXinyang||CN||3212|11407|p|
+sXuchang||CN||3403|11386|p|
+sXuzhou||CN||3420|11728|p|
+sXianyang||CN||3434|10870|o|
+sXinxiang||CN|Henan|3519|11380|o|
+sXuhui||CN||3120|12145|o|
+sXiangtan||CN||2785|11290|n|
+sXiaogan||CN||3093|11392|n|
+sXinyu||CN||2780|11493|n|
+sXingtai||CN||3706|11449|m|
+sXuancheng||CN||3095|11876|m|
+sXianning||CN||2984|11432|k|
+sXichang||CN|Siçuan|2790|10226|k|
+sXinzhou||CN|Şansi|3841|11273|k|
+sXalapa de Enríquez|xalapa;xalapa enriquez;jalapa|MX||1953|-9692|j|
+sXochimilco||MX||1925|-9910|j|
+hBircend Havalimanı|birjand|IR||3290|5928|i|XBJ
+hHangzhou Xiaoshan Havalimanı|xiaoshan|CN||3024|12043|i|HGH
+hHefei Xinqiao Havalimanı|xinqiao|CN||3199|11698|i|HFE
+hNorth Pole Santa Havalimanı|pole;santa|GL||9000|0|i|XXX
+hPalmerola Havalimanı||HN||1438|-8762|i|XPL
+hRikaze Peace Havalimanı|peace;xigaze|CN||2935|8930|i|RKZ
+hXi'an Xianyang Havalimanı|xianyang|CN||3444|10876|i|XIY
+hXiamen Gaoqi Havalimanı|gaoqi|CN||2454|11813|i|XMN
+sXico||MX|Meksika|1927|-9895|i|
+sXilinhot||CN||4394|11607|i|
+hXining Caojiabao Havalimanı|caojiabao;haidong|CN|Haidong|3653|10204|i|XNN
+hXishuangbanna Gasa Havalimanı|jinghong;gasa|CN|Jinghong|2197|10076|i|JHG
+hXoxocotlán Havalimanı|oaxaca|MX|Oaxaca|1700|-9673|i|OAX
+sXuanhua||CN||4061|11506|i|
+hZhengzhou Xinzheng Havalimanı|xinzheng|CN||3453|11385|i|CGO
+sTongshan|xuzhou|CN||3418|11716|h|
+sXingyi|xingyi guizhou|CN|Guizhou|2510|10491|h|
+sXinyi||CN|Jiangsu|3438|11835|h|
+sXiuying||CN||2000|11029|h|
+sXingning||CN||2415|11572|g|
+sXinyuan||CN||4343|8325|g|
+sXuan Loc||VN|Đông Nam Bộ|1093|10723|g|
+sXiantao|xiantao city|CN||3037|11344|f|
+sXintai||CN||3590|11775|f|
+sXizhi||TW||2507|12166|f|
+sXindi||CN||2982|11347|e|
+sXai-Xai||MZ||-2505|3364|d|
+sXinji||CN||3793|11522|d|
+sXinqiao||CN||3106|12131|d|
+sXiangcheng||CN|Yünnan|2547|10056|c|
+sXiayang||CN||3115|12112|c|
+sXiazhen||CN||3480|11711|c|
+sXilin Hot|xilinhot|CN||4397|11603|c|
+sXiulin|shishou|CN||2972|11240|c|
+sHive|xiva;khiva|UZ||4139|6036|b|
+sXigang||CN||3855|10635|b|
+sXincheng|kuqa county|CN|Sincan Uygur Özerk Bölgesi|4171|8293|b|
+sXinghua||CN|Jiangsu|3294|11983|b|
+sXunchang||CN||2845|10471|b|
+sXuyong||CN||2817|10543|b|
+sXiangxiang||CN||2773|11253|a|
+sXiaoshan||CN||3017|12026|a|
+sXiazhuang||CN|Şantung|3645|11984|a|
+sXihe||CN|Hubei|3169|11347|a|
+sXimeicun||CN||2499|11839|a|
+sXingcheng||CN||4062|12072|a|
+sXingguo||CN||3486|10567|a|
+sXingren||CN||2543|10523|a|
+sXinle||CN||3835|11469|a|
+sXinshi||CN|Hubei|3105|11314|a|
+sXinxing||CN|Kansu|3478|10532|a|
+sXinyi||CN|Guangdong|2237|11095|a|
+sXinzhai||CN|Şantung|3640|11862|a|
+sXishan||CN||2767|11350|a|
+sXixiang||CN|Şensi|3299|10776|a|
+sXujiang||CN||2684|11632|a|
+sRikaze|xigaze|CN||2925|8888|Z|
+sXiannu||CN||3243|11956|Z|
+sXianshuigu||CN||3898|11738|Z|
+sXichang||CN|Guangxi Zhuang Özerk Bölgesi|2163|10895|Z|
+sXindian||CN|Şantung|3680|11829|Z|
+sXinmin||CN|Liaoning|4199|12283|Z|
+sXinying||TW||2331|12031|Z|
+sXinzhi||CN||3650|11170|Z|
+sXinzhou||CN|Hubei|3087|11480|Z|
+sXiongzhou||CN||2512|11430|Z|
+sXiugu||CN||2791|11678|Z|
+sXiuyan||CN||4029|12327|Z|
+sXixiang||CN|Guangdong|2259|11389|Z|
+sXucheng||CN||2033|11017|Z|
+sXaçmaz||AZ||4146|4881|Y|
+sXiangcheng||CN|Henan|3385|11349|Y|
+sXiangzhou||CN||3616|11942|Y|
+sXianju||CN||2885|12073|Y|
+sXiaolingwei||CN||3203|11885|Y|
+sXiaoshi||CN||4130|12412|Y|
+sXiazhuang||CN|Şantung|3492|11864|Y|
+sXiema||CN||2977|10637|Y|
+sXifeng||CN||4274|12472|Y|
+sXincheng||CN|Henan|3363|11518|Y|
+sXinhe||CN|Şantung|3692|11959|Y|
+sXininglu||CN||4434|8490|Y|
+sXinye||CN||3253|11237|Y|
+sXinzhou||CN|Hainan|1971|10931|Y|
+sXixiang||CN|Henan|3516|11286|Y|
+sXo‘jayli|xo jayli shahri|UZ||4241|5945|Y|
+sXuantan||CN||2921|10557|Y|
+sXunyang||CN||3282|10937|Y|
+sXam Nua|xam neua|LA||2042|10404|X|
+sXanxerê||BR||-2688|-5240|X|
+sXiaoweizhai||CN||2619|10751|X|
+sXiazhuang||CN|Yünnan|2540|10083|X|
+sXihu||TW||2396|12048|X|
+sXinglongshan||CN||4396|12547|X|
+sXingqiao||CN||3040|12025|X|
+sXinguara||BR||-710|-4994|X|
+sXinqing||CN||4829|12952|X|
+sXom Cai Nuoc||VN||980|10510|X|
+sXuzhuang||CN||3430|11746|X|
+hAltay Xuedu Havalimanı|jinshanlu;xuedu|CN|Jinshanlu|4775|8809|W|AAT
+hChalons Vatry airport Havalimanı|chalons en champagne;vatry|FR|Chalons en Champagne|4877|421|W|XCR
+hChongqing Xiannüshan Havalimanı|xiannushan;wulong|CN|Wulong|2947|10769|W|CQW
+hChristmas Island Havalimanı|island;flying fish cove|CX|Flying Fish Cove|-1045|10569|W|XCH
+hCommander in Chief of FALINTIL, Kay Rala Xanana Gusmão, Havalimanı|gusmao;xanana;falintil;chief;rala;suai|TL|Suai|-930|12529|W|UAI
+hCoronel E Carvajal Havalimanı|macas;carvajal|EC|Macas|-230|-7812|W|XMS
+hEnshi Xujiaping Havalimanı|xujiaping|CN||3032|10949|W|ENH
+hFuyang Xiguan Havalimanı|xiguan;yingzhou|CN|Yingzhou|3288|11573|W|FUG
+hGannan Xiahe Havalimanı|xiahe|CN||3482|10262|W|GXH
+hJerez Havalimanı|jerez de la frontera|ES|Jerez de la Frontera|3674|-606|W|XRY
+hJiaxing Nanhu Havalimanı|nanhu;xiuzhou|CN|Xiuzhou|3070|12066|W|JNH
+hJixi Xingkaihu Havalimanı|xingkaihu|CN||4529|13119|W|JXA
+hKasabonika Havalimanı||CA||5352|-8864|W|XKS
+hManihi Havalimanı||PF||-1444|-14607|W|XMH
+hManzhouli Xijiao Havalimanı|xijiao|CN||4957|11733|W|NZH
+hNantong Xingdong Havalimanı|xingdong|CN||3207|12098|W|NTG
+hNorthwest Arkansas National Havalimanı|fayetteville;fayetteville springdale rogers;arkansas;national|US|Fayetteville|3628|-9431|W|XNA
+hQingyang Xifeng Havalimanı|xifeng|CN||3580|10760|W|IQN
+hQualicum Beach Havalimanı|beach|CA||4934|-12439|W|XQU
+hQuepos Managua Havalimanı|managua|CR||944|-8413|W|XQP
+hSeletar Havalimanı||SG||142|10387|W|XSP
+hSerafin Enoss Bertaso Havalimanı|chapeco;enoss;bertaso|BR|Chapecó|-2713|-5266|W|XAP
+hShigatse Tingri Havalimanı|tingri;xigaze|CN|Xigazê|2860|8680|W|DDR
+hSouth Caicos Havalimanı|caicos|TC||2152|-7153|W|XSC
+hThargomindah Havalimanı||AU||-2799|14381|W|XTG
+hTongshan Guanyin Havalimanı|guanyin;xuzhou|CN|Xuzhou|3406|11756|W|XUZ
+hWilliston Basin Havalimanı|basin|US||4826|-10375|W|XWA
+hWuhu Xuanzhou Havalimanı|xuanzhou|CN||3110|11867|W|WHA
+hWuzhou Xijiang Havalimanı|xijiang;tangbu|CN|Tangbu|2340|11109|W|WUZ
+sXianfeng||CN||2921|10630|W|
+hXiangyang Liuji Havalimanı|liuji|CN||3215|11229|W|XFN
+hXichang Qingshan Havalimanı|qingshan;liangshan|CN|Liangshan|2799|10218|W|XIC
+hXilin Hot Havalimanı|xilinhot|CN|Xilinhot|4392|11596|W|XIL
+sXindian||CN|Jiangsu|3414|11834|W|
+sXinglou||CN||3457|11783|W|
+hXingyi Wanfenglin Havalimanı|wanfenglin|CN||2508|10496|W|ACX
+sXinhe||CN|Jiangsu|3419|11799|W|
+hXinyang Minggang Havalimanı|minggang|CN||3254|11408|W|XAI
+hXinyuan Nalati Havalimanı|nalati|CN||4343|8338|W|NLT
+sXique-Xique||BR||-1082|-4273|W|
+sXonobod||UZ||4080|7297|W|
+hZunyi Xinzhou Havalimanı|xinzhou|CN||2781|10725|W|ZYI
+sİskeçe|xanthi|GR||4113|2489|W|
+sXianlong||CN||2915|10578|V|
+sXicotepec de Juárez||MX||2028|-9796|V|
+sXihu||CN|Çongçing|2910|10640|V|
+sXili||CN||2259|11395|V|
+sXilinji||CN||5299|12324|V|
+sXiluo||TW||2380|12046|V|
+sXinglong||CN|Çongçing|3066|10945|V|
+sXinxing||CN|Şantung|3605|11954|V|
+sXunsi||CN||2810|10456|V|
+sXa Long Hai||VN||1039|10724|U|
+sXalisco||MX||2144|-10490|U|
+sXangongo||AO||-1674|1497|U|
+sXaxim||BR||-2696|-5253|U|
+sXiagezhuang||CN||3669|12043|U|
+sXiasi||CN|Siçuan|3229|10551|U|
+sXingang||TW||2356|12035|U|
+sXingyi||CN|Çongçing|2996|10782|U|
+sXinmiao||CN||2966|10705|U|
+sXintian||CN|Çongçing|3070|10840|U|
+sXiongjia||CN||3090|10843|U|
+sXom My Xuan||VN||1062|10707|U|
+sXenia||US||3968|-8393|T|
+sXialu||CN||2994|10808|T|
+sXiaodu||CN||2996|10589|T|
+sXiaomian||CN||3012|10653|T|
+sXiasi||CN|Guizhou|2652|10778|T|
+sXichuan||CN||3503|10606|T|
+sXihu||CN|Şantung|3545|11924|T|
+sXindian||CN|Yünnan|2528|10156|T|
+sXinmin||CN|Çongçing|3040|10739|T|
+sXinsheng||CN|Çongçing|3084|10772|T|
+sXirivella||ES||3947|-43|T|
+sXituo||CN||3041|10822|T|
+sXizhou||TW||2428|12069|T|
+sXàtiva||ES||3899|-52|T|
+sXanten||DE||5166|645|S|
+sXianglong||CN||3026|10658|S|
+sXiaying||CN||3704|11948|S|
+sXiejiawan||CN||3481|10517|S|
+sXilembene||MZ||-2469|3326|S|
+sXingdaohu||CN||2171|10913|S|
+sXingfeng||CN||3486|10584|S|
+sXinlin||CN||5167|12440|S|
+sXinmin||CN|Çongçing|3090|10947|S|
+sXinshi||CN|Çongçing|2996|10710|S|
+sXiyu||CN||3405|10530|S|
+sXuan Mai||VN||2090|10558|S|
+sXambabazar||CN||3689|8151|R|
+sXapuri||BR||-1065|-6850|R|
+sXiaochuan||CN||3368|10556|R|
+sXico||MX|Veracruz|1942|-9701|R|
+sXincheng||CN|Kansu|3467|10359|R|
+sXinglong||CN|Çongçing|2989|10671|R|
+sXinglong||CN|Kansu|3404|10534|R|
+sXinglong||CN|Çongçing|2917|10701|R|
+sXintian||CN|Çongçing|2920|10827|R|
+sXinyingpan||CN||2717|10092|R|
+sXitole||GW||1173|-1482|R|
+sXo'jaobod||UZ||4067|7256|R|
+sXochitepec||MX||1878|-9923|R|
+sXonacatlán||MX||1941|-9953|R|
+sXoxocotla||MX||1868|-9925|R|
+sXalatlaco||MX||1918|-9942|Q|
+sXangri-lá||BR||-2980|-5004|Q|
+sXiaba||CN||2912|10651|Q|
+sXiangshui||CN||3066|10819|Q|
+sXiaochangshan||CN||3924|12272|Q|
+sXiaojia||CN||3029|10647|Q|
+sXigaoshan||CN||3373|10539|Q|
+sXinhua||CN|Yünnan|2475|9848|Q|
+sXinsheng||CN|Çongçing|2996|10575|Q|
+sXiping||CN||3461|10512|Q|
+sXiulin||TW||2412|12163|Q|
+sXiabao||CN||3157|10952|P|
+sXiannushan||CN||2942|10776|P|
+sXihai||CN||3688|10096|P|
+sXikhusese||ZA||-2460|3113|P|
+sXikou||CN|Çongçing|2860|10892|P|
+sXinsheng||CN|Çongçing|2910|10663|P|
+sXiuqi||CN||3188|10878|P|
+sXudat||AZ||4163|4868|P|
+sXuelin||CN||2302|9956|P|
+sXujia||CN||3164|10967|P|
+sXambioá||BR||-641|-4854|O|
+sXexéu||BR||-880|-3563|O|
+sXhafzotaj||AL||4134|1955|O|
+sXiaohe||CN||2866|10864|O|
+sXicohtzinco||MX||1917|-9823|O|
+sXihe||CN|Çongçing|2957|10592|O|
+sXinavane||MZ||-2516|3280|O|
+sXinglong||CN|Çongçing|2926|10904|O|
+sXinzhai||CN|Kansu|3364|10468|O|
+sXuan Trung||VN||2106|10528|O|
+sXuddur||SO||412|4389|O|
+sXumingsi||CN||3016|10758|O|
+sXa Binh Gia||VN||1065|10727|N|
+sXaloztoc||MX||1941|-9805|N|
+sXiaoxi||CN||2838|10891|N|
+sXiaozhou||CN||3091|10851|N|
+sXicoténcatl||MX||2300|-9894|N|
+sXincheng||CN|Kansu|3486|10622|N|
+sXinghua||CN|Kansu|3408|10458|N|
+sXinzo de Limia||ES||4206|-772|N|
+sXuyen Moc||VN||1057|10742|N|
+sXaltepec||MX||1888|-9761|M|
+sXiabaishi||CN||2682|11968|M|
+sXindian||CN|Fujian|2461|11824|M|
+sXaltianguis||MX||1710|-9972|L|
+sXeldem||IN||1525|7408|L|
+sXianyi||CN||3169|10865|L|
+sXiaochang||CN||2934|10851|L|
+sXiaoliang||CN||3376|10509|L|
+sXiaolin||CN||2979|10585|L|
+sXiaonanhai||CN||2966|10876|L|
+sXihai Town||CN||3695|10090|L|
+sXilitla||MX||2139|-9899|L|
+sXinchengzi||CN||3402|10444|L|
+sXinhua||CN|Çongçing|2932|10860|L|
+sXinwucun||CN||2257|11397|L|
+sXinxiang||CN|Çongçing|3050|10827|L|
+sXixona||ES||3854|-50|L|
+sXocotla||MX||1901|-9710|L|
+sXuan Loc||VN|Hà Tĩnh|1842|10576|L|
+sXa An Ngai||VN||1048|10723|K|
+sXambrê||BR||-2374|-5349|K|
+sXiasha||CN||2265|11382|K|
+sXiditou||CN||3925|11735|K|
+sXikou||CN|Çongçing|3061|10834|K|
+sXitangtuo||CN||3932|11749|K|
+sXuan Son||VN||1762|10632|K|
+sXylofágou||CY||3498|3385|K|
+sXylókastro||GR||3808|2263|K|
+sX-Cán||MX||2086|-8767|J|
+sXagħra||MT||3605|1426|J|
+sXewkija||MT||3603|1426|J|
+sXgħajra||MT||3589|1455|J|
+sXiahu||CN||2661|11995|J|
+sXiaodian||CN||3925|11723|J|
+sXibing||CN||2698|11972|J|
+sXinzhuang||CN||3902|11734|J|
+sXipo||CN||3385|10643|J|
+sXochimanca||MX||1949|-9882|J|
+sXochitlan Todos Santos||MX||1870|-9778|J|
+sXocotlán||MX||1952|-9885|J|
+sXom Ben Cui||VN||1127|10635|J|

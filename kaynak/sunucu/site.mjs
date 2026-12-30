@@ -9,7 +9,7 @@ import { govdeHtml, govdeYazilari, ozetCikar, ilkGorsel, ilkResim, duz } from '.
 import { metinRengi } from '../gorunum.mjs';
 import { VARSAYILAN } from '../baglam.mjs';
 import { vt } from './db.mjs';
-import { BELGE } from './belgeler.mjs';
+import { BELGE, belgeAc } from './belgeler.mjs';
 import { SAYFA, ESKI_SAYFA } from './adresler.mjs';
 import { govdeOku, mime, RESIM } from './icerik.mjs';
 import { BELGE_TUR } from '../dosya.mjs';
@@ -44,7 +44,7 @@ async function icerikAl(db, hemen) {
   ]);
   const metinden = new Map(H.results.map((r) => { const g = JSON.parse(r.govde); return [r.kisa, { ozet: ozetCikar(g), resim: ilkResim(g) }]; })), olcu = new Map(M.results.map((r) => [r.kisa, r])); // özeti ya da kapağı seçilmemiş haberler
   const haber = ({ kisa, baslik, ozet, tarih, gorsel }) => { const m = metinden.get(kisa), o = gorsel ? olcu.get(kisa) : m?.resim; return { kisa, baslik, ozet: ozet || m?.ozet || '', tarih, gorsel: gorsel || m?.resim?.src || '', en: o?.en || 0, boy: o?.boy || 0 }; };
-  const belge = Object.fromEntries(Object.entries(BELGE).map(([k, b]) => [k, b.varsayilan])); for (const b of B.results) if (belge[b.ad]) belge[b.ad] = JSON.parse(b.deger);
+  const belge = Object.fromEntries(Object.entries(BELGE).map(([k, b]) => [k, b.varsayilan])); for (const b of B.results) if (belge[b.ad]) belge[b.ad] = belgeAc(b.ad, b.deger);
   bellek = { surum: s, zaman: Date.now(), v: {
     yazilar: L.results.filter((r) => r.tur === 'yazi').map((r) => [r.baslik, r.kisa, r.konu || 'G', r.tarih, !!r.metin]),
     haberler: L.results.filter((r) => r.tur === 'haber').map(haber),

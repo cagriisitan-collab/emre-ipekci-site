@@ -1,0 +1,1884 @@
+lBarselona Limanı||ES||4135|217|y|ESBCN
+lCezayir Limanı|algiers;el djazacr|DZ||3677|307|y|DZALG
+lDimyat Limanı|damietta;port said|EG||3148|3175|y|EGDAM
+lPort Said Limanı||EG||3127|3230|y|EGPSD
+lTallinn Limanı||EE||5945|2477|y|EETLL
+lİskenderiye Limanı|alexandria;al iskandariyah|EG||3117|2983|y|EGALY
+sGize|giza;el giza|EG||3001|3121|w|
+lAlgeciras Limanı|tanca|ES||3613|-543|u|ESALG
+lAyn Suhna Limanı|suveys|EG||2965|3236|u|EGSOK
+lBilbao Limanı||ES||4335|-305|u|ESBIO
+lEmirabad Limanı||IR||3686|5337|u|IRAMD
+lGuayaquil Limanı||EC||-220|-7988|u|ECGYE
+lValensiya Limanı|valencia|ES||3945|-32|u|ESVLC
+sCezayir|algiers;el djazacr|DZ||3673|309|t|
+sEcatepec de Morelos||MX||1960|-9906|r|
+lDundee Limanı|edinburgh|GB||5647|-295|q|GBDUN
+sErbil|arbil erbil|IQ||3619|4401|q|
+lLas Palmas Limanı|las palmas de gran canaria|ES||2815|-1542|q|ESLPA
+lMuuga Limanı|muuga port of tallin;tallinn|EE||5950|2497|q|EEMUG
+lPaldiski Limanı|paldiski south harbor;paldiski south;tallinn|EE||5933|2408|q|EEPLS
+lSillamäe Limanı||EE||5943|2774|q|EESLM
+lSüveyş Limanı|suez;as suways|EG||2997|3255|q|EGSUZ
+lTarragona Limanı||ES||4110|123|q|ESTAR
+sİsfahan|esfahan|IR||3265|5167|q|
+sErivan|yerevan|AM||4018|4451|p|
+sEdmonton||CA||5355|-11347|o|
+sEsenyurt||TR|İstanbul|4103|2868|o|
+sEnugu||NG||644|750|n|
+sEskişehir||TR||3978|3052|n|
+lAlicante Limanı|murcia|ES||3833|-48|m|ESALC
+lAriş Limanı|al arish;gazze|EG||3115|3383|m|EGAAC
+lCeuta Limanı|tanca|ES||3590|-532|m|ESCEU
+lCádiz Limanı||ES||3653|-630|m|ESCAD
+sEdogawe||JP||3569|13987|m|
+sEl Hudeyde|al hudaydah|YE||1480|4295|m|
+lEmden Limanı||DE||5333|718|m|DEEME
+lEmpire Limanı||US||4340|-12428|m|
+lEnsenada Honda Limanı|san juan|PR||1823|-6563|m|
+lEnsenada Limanı||MX||3187|-11663|m|MXESE
+sErzurum||TR||3991|4128|m|
+sEvaton||ZA||-2653|2785|m|
+lFerrol Limanı||ES||4348|-823|m|ESFRO
+lHuelva Limanı||ES||3725|-695|m|ESHUV
+lMálaga Limanı||ES||3672|-442|m|ESAGP
+lPalma de Mallorca Limanı|palma|ES||3957|263|m|ESPMI
+lPasajes Limanı|puerto de pasajes|ES||4333|-193|m|ESPAS
+lRas Şukeyr Limanı|ras shukhier|EG||2813|3328|m|EGRSH
+lSanta Cruz de Tenerife Limanı||ES||2847|-1623|m|ESSCT
+lSantander Limanı||ES||4347|-378|m|ESSDR
+lSevilla Limanı|seville|ES||3737|-600|m|ESSVQ
+lVigo Limanı||ES||4223|-872|m|ESVGO
+sBenoni|ekurhuleni east rand|ZA||-2619|2832|l|
+sE'zhou||CN||3040|11489|l|
+sEl Paso||US||3176|-10649|l|
+sEl-Mukelle|mukalla|YE||1454|4912|l|
+sEssen||DE|Kuzey Ren-Vestfalya|5146|701|l|
+sEbute Ikorodu||NG||660|349|k|
+sEdinburgh||GB||5595|-320|k|
+sErak|arak|IR||3409|4970|k|
+sErode||IN||1134|7773|k|
+sEsenler||TR|İstanbul|4104|2888|k|
+sEast Jerusalem||PS||3178|3523|j|
+sEast London||ZA||-3302|2791|j|
+sEl-Harc|al kharj;al kharj governorate|SA||2416|4733|j|
+sElazığ||TR|Elâzığ|3867|3922|j|
+sEldoret||KE||52|3527|j|
+sEnsenada||MX||3187|-11660|j|
+sErdebil|ardabil|IR||3825|4829|j|
+sEslamshahr||IR||3555|5124|j|
+sEsna||EG||2529|3255|j|
+lA Coruña Limanı|la coruna|ES||4337|-840|i|ESLCG
+lAdabiye Limanı|el adabiya|EG||2987|3247|i|EGADA
+hAkanu Ibiam Havalimanı|enegu;ibiam|NG|Enegu|647|756|i|ENU
+hAl Bateen Executive Havalimanı|bateen;abu dabi;abu dhabi;executive|AE|Abu Dabi|2443|5446|i|AZI
+hAlicante-Elche Miguel Hernández Havalimanı|elche;miguel;hernandez|ES||3828|-56|i|ALC
+lAlmería Limanı||ES||3683|-247|i|ESLEI
+hAmílcar Cabral Havalimanı|cabral;espargos|CV|Espargos|1674|-2295|i|SID
+lAssab Limanı||ER||1300|4275|i|ERASA
+hAtina Eleftherios Venizelos Havalimanı|eleftherios;venizelos;spata artemida|GR|Spata-Artemida|3794|2394|i|ATH
+lAvilés Limanı||ES||4360|-593|i|ESAVS
+hBacău George Enescu Havalimanı|enescu;george|RO||4652|2691|i|BCM
+hBalıkesir Koca Seyit Havalimanı|seyit;koca;edremit|TR|Edremit|3955|2701|i|EDO
+hCagliari Elmas Havalimanı|elmas|IT||3925|905|i|CAG
+hCaptain Renán Elías Olivera Havalimanı|elias;renan;pisco;olivera|PE|Pisco|-1374|-7622|i|PIO
+lCarboneras Limanı|puerto de carboneras|ES||3698|-190|i|ESCRS
+hCarlos Concha Torres Havalimanı|torres;tachina;concha|EC|Tachina|98|-7963|i|ESM
+lCartagena Limanı||ES||3758|-98|i|ESCAR
+hCayenne – Félix Eboué Havalimanı|felix;eboue;matoury|GF|Matoury|482|-5236|i|CAY
+hCesaria Evora Havalimanı|sao pedro;evora|CV|São Pedro|1683|-2506|i|VXE
+hDeputado Luiz Eduardo Magalhães Havalimanı|salvador;eduardo;luiz;magalhaes|BR|Salvador|-1291|-3832|i|SSA
+hDortheys Hiyo Eluay Havalimanı|hiyo;eluay;sentani|ID|Sentani|-258|14052|i|DJJ
+lEast London Limanı||ZA||-3303|2792|i|ZAELS
+hEast Midlands Havalimanı|nottingham;midlands|GB|Nottingham|5283|-133|i|EMA
+lEckernförde Limanı||DE||5448|983|i|DEECK
+hEdinburgh Havalimanı|ingliston|GB|Ingliston|5595|-337|i|EDI
+hEdmonton Havalimanı||CA||5331|-11358|i|YEG
+hEduardo Gomes Havalimanı|manaus;gomes|BR|Manaus|-304|-6005|i|MAO
+lEemshaven Limanı||NL||5345|683|i|NLEEM
+hEgal Havalimanı|hargeisa;hargeysa|SO|Hargeysa|951|4408|i|HGA
+hEindhoven Havalimanı||NL||5145|537|i|EIN
+lEkenäs Limanı||FI||5998|2343|i|FITAI
+hEl Alamein Havalimanı|alamein|EG||3092|2846|i|DBB
+hEl Alto Havalimanı|alto;la paz el alto|BO|La Paz / El Alto|-1651|-6819|i|LPB
+hEl Ariş Havalimanı|el arish;aris|EG||3106|3383|i|AAC
+lEl Cezire Limanı|al jazeera port;al jazeera|AE||2572|5578|i|AEJAZ
+hEl Dorado Havalimanı|dorado;bogota|CO|Bogotá|470|-7415|i|BOG
+sEl Gadarif|al qadarif|SD||1403|3538|i|
+lEl Jorf Lasfar Limanı||MA||3312|-862|i|MAJFL
+hEl Paso Havalimanı|paso|US||3181|-10638|i|ELP
+hEl Salvador Saint Óscar Arnulfo Romero y Galdámez Havalimanı|salvador;galdamez;romero;san salvador;arnulfo;oscar|SV|San Salvador|1344|-8906|i|SAL
+hEl Tepual Havalimanı|tepual;puerto montt|CL|Puerto Montt|-4144|-7309|i|PMC
+sEl Ubeyd|el obeid;al ubayyid|SD||1318|3022|i|
+lEl-Mukelle Limanı|al mukalla;mukalla|YE||1452|4912|i|YEZAM
+hEldoret Havalimanı||KE||40|3524|i|EDL
+hEllison Onizuka Kona at Keāhole Havalimanı|keahole;onizuka;kailua kona;kona|US|Kailua-Kona|1974|-15605|i|KOA
+sEmalahleni||ZA||-2587|2923|i|
+hEmperor Nicholas II Murmansk Havalimanı|murmansk;nicholas|RU||6878|3275|i|MMK
+hEntebbe Havalimanı||UG||4|3244|i|EBB
+hEppley Havalimanı|omaha|US|Omaha|4130|-9589|i|OMA
+hErbil Havalimanı|arbil|IQ||3624|4395|i|EBL
+hErcan Havalimanı|tymbou|XN|Tymbou|3515|3351|i|ECN
+lErdek Limanı||TR||4039|2780|i|TRERK
+hErfurt-Weimar Havalimanı|weimar|DE||5098|1096|i|ERF
+hErnesto Cortissoz Havalimanı|cortissoz;barranquilla|CO|Barranquilla|1089|-7478|i|BAQ
+lEsbjerg Limanı||DK||5547|845|i|DKEBJ
+hEsenboğa Havalimanı|ankara|TR|Ankara|4013|3300|i|ESB
+sEtobicoke||CA||4364|-7957|i|
+lEureka Limanı||US||4080|-12418|i|USEKA
+hEurico de Aguiar Salles Havalimanı|vitoria;aguiar;salles|BR|Vitória|-2026|-4028|i|VIX
+hEuroAirport Basel–Mulhouse–Freiburg Havalimanı|freiburg;mulhouse;basel;bale mulhouse|FR|Bâle / Mulhouse|4760|752|i|BSL
+lEverett Limanı||US||4800|-12222|i|USPAE
+lEylat Limanı|elat|IL||2955|3495|i|ILETH
+hEzeiza - Ministro Pistarini Havalimanı|pistarini;buenos aires;ministro|AR|Buenos Aires|-3482|-5854|i|EZE
+hEzhou Huahu Havalimanı|huahu|CN||3034|11504|i|EHU
+hFuerteventura Havalimanı|el matorral|ES|El Matorral|2845|-1386|i|FUE
+hGeneral Enrique Mosconi Havalimanı|enrique;mosconi;comodoro rivadavia|AR|Comodoro Rivadavia|-4579|-6746|i|CRD
+lGijón Limanı||ES||4355|-567|i|ESGIJ
+hGroningen Eelde Havalimanı|eelde|NL||5312|658|i|GRQ
+hHarstad Havalimanı|evenes|NO|Evenes|6849|1668|i|EVE
+hHasan Polatkan Havalimanı|polatkan;eskisehir|TR|Eskişehir|3981|3052|i|AOE
+hKayseri Erkilet Havalimanı|erkilet|TR||3877|3550|i|ASR
+hKefalonia "Anna Pollatou" Havalimanı|pollatou;anna;kefallinia island|GR|Kefallinia Island|3812|2050|i|EFL
+hKing Phalo Havalimanı|phalo;east london|ZA|East London|-3304|2783|i|ELS
+hLaayoune Hassan I Havalimanı|hassan;el aaiun|EH|El Aaiún|2714|-1322|i|EUN
+hLamezia Terme Sant'Eufemia Havalimanı|sant;eufemia;terme|IT||3891|1625|i|SUF
+hLyon Saint-Exupéry Havalimanı|exupery;colombier saugnieu|FR|Colombier-Saugnieu|4573|509|i|LYS
+lMarin Limanı||ES||4240|-870|i|ESMPG
+lMassava Limanı|mitsiwa;mitsiwa harbor|ER||1562|3947|i|ERMSW
+hNewark Liberty Havalimanı|liberty|US||4069|-7417|i|EWR
+lNiigata (Doğu) Limanı|eastern part of niigata ko|JP||3802|13923|i|JPNIH
+hOran Es-Sénia Havalimanı|es senia;senia|DZ||3562|-62|i|ORN
+hOrdos Ejin Horo Havalimanı|horo;ejin|CN||3949|10986|i|DSN
+lPalamos Limanı||ES||4183|312|i|ESPAL
+hPrince Naif bin Abdulaziz Havalimanı|abdulaziz;naif;qassim|SA|Qassim|2630|4377|i|ELQ
+lPärnu Limanı||EE||5838|2448|i|EEPRN
+hRamon Havalimanı|eilat|IL|Eilat|2973|3501|i|ETM
+lRas Abu Zanimah Limanı||EG||2903|3312|i|EGAZA
+hRiyan Havalimanı|mukalla;el mukelle|YE|El-Mukelle|1466|4938|i|RIY
+lSafaga Limanı|safaja|EG||2673|3395|i|EGSGA
+lSidi Kerir Limanı|sidi kerir kurayr|EG||3106|2967|i|EGSKT
+hTeniente Ramon A. Ayub Gonzalez Havalimanı|ramon;gonzalez;ayub;encarnacion|PY|Encarnación|-2723|-5584|i|ENO
+hTerrance B. Lettsome Havalimanı|lettsome;beef island|VG|Beef Island|1845|-6454|i|EIS
+lWadi Feiran Limanı||EG||2875|3320|i|EGWAF
+hZvartnots Havalimanı|erivan;yerevan|AM|Erivan|4015|4440|i|EVN
+lİsmailiye Limanı|ismailia;el ismailiya|EG||3058|3228|i|EGISM
+sEloy Alfaro||EC||-217|-7984|h|
+sEspoo||FI||6021|2465|h|
+sAl-Fashir|el fasher|SD||1363|2535|g|
+sEfon-Alaaye||NG||766|492|g|
+sEimsbüttel||DE||5357|996|g|
+sEixample||ES||4139|216|g|
+sEl Daein||SD||1146|2613|g|
+sEl Minye|minya|EG||2809|3076|g|
+sEmbu das Artes||BR||-2365|-4685|g|
+sEnshi||CN||3030|10948|g|
+sEtawah||IN||2678|7902|g|
+sEindhoven||NL||5144|548|f|
+sEl Jadida||MA||3326|-851|f|
+sEl Tigre||VE||889|-6425|f|
+sElche||ES||3826|-70|f|
+sEluru||IN||1671|8110|f|
+sEpworth||ZW||-1789|3115|f|
+sErfurt||DE||5098|1104|f|
+sEsmeraldas||EC||96|-7965|f|
+sEast Flatbush||US||4065|-7393|e|
+sEast Helsinki||FI||6021|2508|e|
+sEast New York||US||4067|-7388|e|
+sEdirne||TR||4168|2656|e|
+sEl Ariş|arish;el arish|EG||3113|3380|e|
+sEl Dibir||SO||1177|5122|e|
+sEl Oued||DZ||3336|686|e|
+sEngels||RU||5148|4611|e|
+sEugene||US||4405|-12309|e|
+sEzhou||CN||3040|11483|e|
+sEast Chattanooga||US||3507|-8525|d|
+sEast Hampton||US||3704|-7633|d|
+sEde||NG||774|444|d|
+sEl Achir||DZ||3606|463|d|
+sEl Cuneyna|al junaynah;geneina|SD||1345|2245|d|
+sEl Eulma||DZ||3615|569|d|
+sEl Halil|hebron|PS||3153|3509|d|
+sEl Limón||VE||1031|-6763|d|
+sEl Vigía||VE||861|-7166|d|
+sElektrostal||RU||5579|3846|d|
+sElk Grove||US||3841|-12137|d|
+sEminabad||PK||3204|7426|d|
+sEnfield Town||GB||5165|-8|d|
+sEnschede||NL||5222|690|d|
+sEnvigado||CO||618|-7559|d|
+sEreğli||TR|Konya|3751|3405|d|
+sErzincan||TR||3974|3949|d|
+sEscondido||US||3312|-11709|d|
+sEscuintla||GT||1430|-9079|d|
+sEtwatwa||ZA||-2613|2845|d|
+sEast Los Angeles||US||3402|-11817|c|
+sEbetsu||JP||4311|14155|c|
+sEbina||JP||3538|13940|c|
+sEcdebiye|ajdabiya|LY||3076|2023|c|
+sEjido||VE||855|-7124|c|
+sEjigbo||NG||790|431|c|
+sEkibastuz||KZ||5172|7532|c|
+sEl Geneina Fort||SD||1347|2246|c|
+sEl Manaqil|al manaqil|SD||1425|3299|c|
+sEl Mourouj||TN||3671|1021|c|
+sElbląg||PL||5415|1941|c|
+sElizabeth||US||4066|-7421|c|
+sElmet|al met yevsk;almetyevsk|RU||5490|5232|c|
+sErebuni||AM||4013|4453|c|
+sEski Zağra|stara zagora|BG||4243|2564|c|
+sEtah||IN||2756|7866|c|
+sExeter||GB||5072|-353|c|
+sEz-Zubeyr|az zubayr|IQ||3039|4770|c|
+seMbalenhle||ZA||-2653|2907|c|
+sEast Harlem||US||4079|-7394|b|
+sEast Independence||US||3910|-9436|b|
+sEastbourne||GB||5077|28|b|
+sEd Damir|ad damir;eddamer|SD||1760|3397|b|
+sEdison||US||4052|-7441|b|
+sEdéa||CM||380|1013|b|
+sEl Cajon||US||3279|-11696|b|
+sEl Kelaa des Srarhna||MA||3205|-741|b|
+sEl Monte||US||3407|-11803|b|
+sElgin||US|Illinois|4204|-8828|b|
+sElista||RU||4631|4426|b|
+sElmhurst||US|New York|4074|-7388|b|
+sEn Nahud|an nuhud|SD||1270|2843|b|
+sEncheng||CN||2219|11230|b|
+sEntebbe||UG||6|3248|b|
+sEnterprise||US|Nevada|3603|-11524|b|
+sErlangen||DE||4959|1101|b|
+sErmelino Matarazzo||BR||-2349|-4647|b|
+sEs-Salt|as salt;salt|JO||3204|3573|b|
+sEsuk Oron||NG||480|825|b|
+sEunápolis||BR||-1638|-3958|b|
+sEvansville||US|Indiana|3797|-8756|b|
+sEverett||US|Vaşington|4798|-12220|b|
+sEvpatorya|yevpatoriya;yevpatoria|UA||4520|3337|b|
+sEzeiza||AR||-3485|-5852|b|
+sÉbolowa||CM||290|1115|b|
+sEd Dueim|ad douiem|SD||1400|3231|a|
+sEdmond||US||3565|-9748|a|
+sEffium||NG||663|806|a|
+sEl Bayadh||DZ||3368|102|a|
+sEl Khroub||DZ||3626|669|a|
+sEl Progreso||HN||1540|-8780|a|
+sEl Puerto de Santa María||ES||3659|-623|a|
+sEl Shorouk||EG||3014|3162|a|
+sElbasan||AL||4111|2008|a|
+sEmmiganur||IN||1577|7748|a|
+sEmure-Ekiti||NG||744|546|a|
+sEnchanted Hills||US||3534|-10659|a|
+sEnde||ID||-884|12166|a|
+sEr Rachidia|errachidia|MA||3193|-443|a|
+sErciş||TR|Van|3903|4336|a|
+sErdenet||MN||4903|10408|a|
+sErechim||BR||-2763|-5228|a|
+sEreğli||TR|Zonguldak|4128|3142|a|
+sErie||US|Pensilvanya|4213|-8009|a|
+sErmelo||ZA||-2653|2998|a|
+sEscalante||PH||1084|12350|a|
+sEslamabad-e Gharb||IR||3411|4653|a|
+sEsmeraldas||BR||-1976|-4431|a|
+sEssaouira||MA||3151|-977|a|
+sEsslingen||DE||4874|930|a|
+sEstelí||NI||1309|-8636|a|
+sEast Hastings||CA||4927|-12306|Z|
+sEast Kilbride||GB||5576|-418|Z|
+sEast Norwalk||US||4111|-7340|Z|
+sEchizen||JP||3589|13617|Z|
+sEcunna||AO||-1268|1551|Z|
+sEdattala||IN||1006|7638|Z|
+sEdfu||EG||2498|3288|Z|
+sEdinburg||US||2630|-9816|Z|
+sEdmonton||GB||5163|-6|Z|
+sEkpé||BJ||639|254|Z|
+sEl Cafetal||VE||1047|-6683|Z|
+sEl Ejido||ES||3678|-281|Z|
+sEl Tocuyo||VE||979|-6979|Z|
+sElbistan||TR|Kahramanmaraş|3821|3720|Z|
+sElectronic City Phase I||IN||1285|7766|Z|
+sEncarnación||PY||-2733|-5587|Z|
+sEpe||NG||658|398|Z|
+sEsbjerg||DK||5547|845|Z|
+sEsteio||BR||-2986|-5118|Z|
+sEttadhamen||TN||3683|1011|Z|
+sEusébio||BR||-389|-3845|Z|
+sEvanston||US|Illinois|4204|-8769|Z|
+sÉvosmos||GR||4067|2291|Z|
+sEagan||US||4480|-9317|Y|
+sEast Orange||US||4077|-7420|Y|
+sEast Village||US||4073|-7399|Y|
+sEau Claire||US||4481|-9150|Y|
+sEch Chettia||DZ||3620|126|Y|
+sEde||NL||5203|566|Y|
+sEden Prairie||US||4485|-9347|Y|
+sEha Amufu||NG||666|776|Y|
+sEjura||GH||739|-136|Y|
+sEl Mgarsa||TN||3382|1099|Y|
+sEl Prat de Llobregat||ES||4133|209|Y|
+sEl Pueblito||MX|Querétaro|2054|-10044|Y|
+sEl Wak||KE||281|4093|Y|
+sEllesmere Port Town||GB||5328|-290|Y|
+sEllicott City||US||3927|-7680|Y|
+sEmbu||KE||-54|3746|Y|
+sEmbu-Guaçu||BR||-2383|-4681|Y|
+sEncinitas||US||3304|-11729|Y|
+sEniwa||JP||4289|14158|Y|
+sEnrique B. Magalona||PH||1088|12298|Y|
+sEnsenada||AR||-3486|-5791|Y|
+sEnugu-Ukwu||NG||617|701|Y|
+sErdaojiang||CN||4178|12603|Y|
+sErzsébetváros||HU||4750|1907|Y|
+sEscada||BR||-836|-3522|Y|
+sEskilstuna||SE||5937|1651|Y|
+sEstepona||ES||3643|-515|Y|
+sEstância||BR||-1127|-3744|Y|
+sEuclides da Cunha||BR||-1051|-3902|Y|
+sExtremoz||BR||-571|-3531|Y|
+sEzza-Ohu||NG||644|808|Y|
+sÉrd||HU||4739|1891|Y|
+sEast Hartford||US||4178|-7261|X|
+sEast Pensacola Heights||US||3043|-8718|X|
+sEastleigh||GB||5097|-135|X|
+sEastvale||US||3396|-11756|X|
+sEbu Kemal|albu kamal;abu kamal|SY||3445|4092|X|
+sEdgewater||US|Illinois|4198|-8766|X|
+sEger||HU||4790|2037|X|
+sEilat||IL||2956|3495|X|
+sEisen||KR||3597|12893|X|
+sEisenzicken||AT||4728|1626|X|
+sEkangala||ZA||-2567|2873|X|
+sEkpoma||NG||674|614|X|
+sEl Bagre||CO||760|-7481|X|
+sEl Banco||CO||900|-7398|X|
+sEl Goléa|el menia|DZ||3058|288|X|
+sEl Hatillo||VE||1042|-6683|X|
+sEl Kaf|el kef;le kef|TN||3617|870|X|
+sEl Negrito||HN||1532|-8770|X|
+sEl Nido||PH||1119|11940|X|
+sEl Palomar||AR||-3462|-5860|X|
+sEl Viejo||NI||1266|-8717|X|
+sElda||ES||3848|-79|X|
+sEldorado||AR||-2640|-5462|X|
+sElkhart||US||4168|-8598|X|
+sElyria||US||4137|-8211|X|
+sEmden||DE||5337|721|X|
+sEmin||CN||4653|8363|X|
+sEminönü||TR|İstanbul|4102|2897|X|
+sEmmen||NL||5278|691|X|
+sEn Nedjma||DZ||3565|-57|X|
+sEncanto||US||3348|-11208|X|
+sEnerhodar||UA||4749|3466|X|
+sEnid||US||3640|-9788|X|
+sEqbaliyeh||IR|Kazvin Eyaleti|3623|4992|X|
+sEr Roseires||SD||1187|3439|X|
+sErbaa||TR|Tokat|4067|3657|X|
+sErcolano||IT||4081|1435|X|
+sErftstadt||DE||5081|679|X|
+sErgani||TR|Diyarbakır|3827|3975|X|
+sEschweiler||DE||5082|627|X|
+sEsfarayen||IR||3708|5751|X|
+sEsher||GB||5137|-37|X|
+sEspinal||CO||415|-7488|X|
+sEstancia||PH||1146|12315|X|
+sEtawa||IN||2418|7820|X|
+sEuless||US||3284|-9708|X|
+sEuskirchen||DE||5066|679|X|
+sExtrema||BR|Minas Gerais|-2285|-4632|X|
+sEzhva||RU||6181|5073|X|
+sEłk||PL||5383|2236|X|
+sÉvora||PT||3857|-790|X|
+sÉvreux||FR||4902|115|X|
+sÉvry||FR||4863|244|X|
+hAl Wajh Havalimanı|wajh|SA||2620|3648|W|EJH
+hAl-Fashir Havalimanı|fashir;el fasher|SD||1361|2532|W|ELF
+hAlbert J Ellis Havalimanı|richlands;ellis|US|Richlands|3483|-7761|W|OAJ
+hAlbury Havalimanı|east albury|AU|East Albury|-3607|14696|W|ABX
+hArxan Yi'ershi Havalimanı|ershi|CN||4731|11991|W|YIE
+hAtqasuk Edward Burnell Sr Memorial Havalimanı|memorial;burnell;edward|US||7047|-15744|W|ATK
+hBarra Havalimanı|eoligarry|GB|Eoligarry|5702|-744|W|BRR
+hBazhong Enyang Havalimanı|enyang|CN||3174|10664|W|BZX
+hBeloyarskiy Havalimanı||RU||6369|6670|W|EYK
+hBergerac Dordogne-Périgord airport Havalimanı|perigord;dordogne|FR||4483|52|W|EGC
+hChippewa Valley Havalimanı|eau claire;valley|US|Eau Claire|4487|-9148|W|EAU
+hCoastal Carolina Havalimanı|new bern;carolina|US|New Bern|3507|-7704|W|EWN
+hComandante Espora Havalimanı|bahia blanca;espora|AR|Bahía Blanca|-3872|-6217|W|BHI
+hDaxing'anling Elunchun Havalimanı|elunchun;anling;jiagedaqi|CN|Jiagedaqi|5037|12412|W|JGD
+hDelta County Havalimanı|county;escanaba|US|Escanaba|4572|-8709|W|ESC
+hDestin Executive Havalimanı|executive|US||3040|-8647|W|DSI
+hDomine Eduard Osok Havalimanı|osok;eduard;sorong|ID|Sorong|-89|13129|W|SOQ
+hEagle County Havalimanı|county|US||3964|-10692|W|EGE
+sEast Boston||US||4238|-7104|W|
+sEast Brunswick||US||4043|-7442|W|
+sEast Concord||US||4324|-7154|W|
+sEast Honolulu||US||2129|-15772|W|
+hEast Kimberley Havalimanı|kununurra;kimberley|AU|Kununurra|-1578|12871|W|KNX
+sEast Lansing||US||4274|-8448|W|
+sEast Providence|providence|US||4181|-7137|W|
+hEast Texas Havalimanı|longview;texas|US|Longview|3238|-9471|W|GGG
+hEastern Oregon at Pendleton Havalimanı|oregon;pendleton|US||4570|-11884|W|PDT
+hEastern Sierra Havalimanı|bishop;sierra|US|Bishop|3737|-11836|W|BIH
+hEasterwood Field Havalimanı|field;college station|US|College Station|3059|-9636|W|CLL
+hEastgate Havalimanı|hoedspruit|ZA|Hoedspruit|-2436|3105|W|HDS
+sEcho Park||US||3408|-11826|W|
+hEday Havalimanı||GB||5919|-277|W|EOI
+sEdenvale||ZA||-2614|2815|W|
+sEdina||US||4489|-9335|W|
+hEduard Alexander Gummels Havalimanı|gummels;kwatta;alexander|SR|Kwatta|586|-5519|W|EAX
+hEduardo Falla Solano Havalimanı|solano;falla;san vicente del caguan|CO|San Vicente Del Caguán|215|-7477|W|SVI
+hEdward G. Pitka Sr Havalimanı|galena;pitka|US|Galena|6474|-15694|W|GAL
+hEgegik Havalimanı||US||5818|-15737|W|EGX
+hEgilsstaðir Havalimanı||IS||6528|-1440|W|EGS
+sEl Ain||TN||3480|1078|W|
+sEl Aioun||MA||3458|-251|W|
+hEl Alcaravan - Yopal Havalimanı|alcaravan;yopal|CO||532|-7238|W|EYP
+hEl Calafate - Commander Armando Tola Havalimanı|tola;armando;calafate;commander|AR||-5028|-7205|W|FTE
+hEl Caraño Havalimanı|carano;quibdo|CO|Quibdó|569|-7664|W|UIB
+sEl Carmen de Bolívar||CO||972|-7512|W|
+sEl Centro||US||3279|-11556|W|
+hEl Eden Havalimanı|eden;armenia|CO|Armenia|445|-7577|W|AXM
+hEl Embrujo Havalimanı|embrujo;providencia|CO|Providencia|1336|-8136|W|PVA
+sEl Empalme||EC||-104|-7964|W|
+hEl Golea Havalimanı|el menia;golea|DZ|El Menia|3058|286|W|ELG
+sEl Hamma||TN||3389|980|W|
+hEl Hierro Havalimanı|el hierro island;hierro|ES|El Hierro Island|2781|-1789|W|VDE
+hEl Loa Havalimanı|calama|CL|Calama|-2250|-6890|W|CJC
+sEl Milia||DZ||3675|627|W|
+hEl Tajín National Havalimanı|national;tajin;poza rica de hidalgo;poza rica|MX|Poza Rica de Hidalgo|2060|-9746|W|PAZ
+hEl Tari Havalimanı|tari;kupang|ID|Kupang|-1017|12367|W|KOE
+hEl Tehuelche Havalimanı|tehuelche;puerto madryn|AR|Puerto Madryn|-4276|-6510|W|PMY
+hEl Trompillo Havalimanı|trompillo;santa cruz de la sierra;santa cruz|BO|Santa Cruz de la Sierra|-1781|-6317|W|SRZ
+hEl Ubeyd Havalimanı|el obeid;ubeyd|SD||1315|3023|W|EBD
+sEl'ad||IL||3205|3495|W|
+hElazığ Havalimanı||TR||3860|3928|W|EZS
+hElcho Island Havalimanı|island|AU||-1202|13557|W|ELC
+hElista Havalimanı||RU||4637|4433|W|ESL
+hElko Havalimanı||US||4082|-11579|W|EKO
+sElmhurst||US|Illinois|4190|-8794|W|
+sElmina||MY||319|10152|W|
+hElmira Corning Havalimanı|corning|US||4216|-7689|W|ELM
+sElmshorn||DE||5375|966|W|
+hEloy Alfaro Havalimanı|manta;alfaro|EC|Manta|-95|-8068|W|MEC
+sEltham||GB||5145|5|W|
+sEmbajadores||ES||4041|-370|W|
+hEmerald Havalimanı||AU||-2357|14818|W|EMD
+sEmiliano Zapata||MX|Morelos|1884|-9918|W|
+sEmmeloord||NL||5271|575|W|
+hEmmonak Havalimanı||US||6279|-16449|W|EMK
+sEmpalme||MX||2796|-11081|W|
+sEna||JP||3545|13738|W|
+sEncino||US||3416|-11850|W|
+hEnfidha - Hammamet Havalimanı|hammamet|TN||3608|1044|W|NBE
+sEnfield||US||4198|-7259|W|
+hEnontekio Havalimanı||FI||6836|2342|W|ENF
+hEnrique Adolfo Jimenez Havalimanı|adolfo;jimenez;colon|PA|Colón|936|-7987|W|ONX
+hEnrique Malek Havalimanı|malek;david|PA|David|839|-8244|W|DAV
+hEnrique Olaya Herrera Havalimanı|medellin;herrera;olaya|CO|Medellín|622|-7559|W|EOH
+hEnshi Xujiaping Havalimanı|xujiaping|CN||3032|10949|W|ENH
+sEqlid||IR||3090|5270|W|
+hErdebil Havalimanı|ardabil|IR||3833|4842|W|ADU
+sErdemli||TR|Mersin|3660|3431|W|
+hErenhot Saiwusu Havalimanı|saiwusu|CN||4342|11209|W|ERL
+hErie Tom Ridge Field Havalimanı|ridge;field|US||4208|-8017|W|ERI
+sErkelenz||DE||5108|632|W|
+sErkrath||DE||5122|691|W|
+sErlin||TW||2390|12037|W|
+hEros Havalimanı|windhoek|NA|Windhoek|-2260|1708|W|ERS
+hErzincan Havalimanı||TR||3971|3953|W|ERC
+hErzurum Havalimanı||TR||3996|4117|W|ERZ
+hEsbjerg Havalimanı||DK||5553|855|W|EBJ
+hEsperance Havalimanı||AU||-3368|12182|W|EPR
+sEsplugues de Llobregat||ES||4138|209|W|
+hEsquel Brigadier Antonio Parodi Havalimanı|antonio;parodi;brigadier|AR||-4291|-7114|W|EQS
+hEssaouira-Mogador Havalimanı|mogador|MA||3140|-968|W|ESU
+sEstância Velha||BR||-2965|-5117|W|
+sEt Taiyiba||IL||3227|3501|W|
+sEtterbeek||BE||5083|439|W|
+sEuclid||US||4159|-8153|W|
+hEugene F. Correia Havalimanı|ogle;correia|GY|Ogle|681|-5811|W|OGL
+hEugene F. Kranz Toledo Express Havalimanı|express;toledo;kranz|US||4159|-8381|W|TOL
+hEugene Havalimanı||US||4412|-12321|W|EUG
+hEugenio Maria De Hostos Havalimanı|mayaguez;maria;hostos|PR|Mayagüez|1826|-6715|W|MAZ
+hEvansville Havalimanı||US||3804|-8753|W|EVV
+sEverett||US|Massachusetts|4241|-7105|W|
+hExeter Havalimanı||GB||5073|-341|W|EXT
+hExuma Havalimanı|moss town|BS|Moss Town|2356|-7588|W|GGT
+hF. D. Roosevelt Havalimanı|roosevelt;oranjestad|BQ|Oranjestad|1750|-6298|W|EUX
+hGrand Case-l'Espérance Havalimanı|esperance;case|MF||1810|-6305|W|SFG
+hGroote Eylandt Havalimanı|eylandt|AU||-1397|13646|W|GTE
+hGuemar - مطار قمار بالوادي Havalimanı||DZ||3351|678|W|ELU
+hIzumo Enmusubi Havalimanı|enmusubi|JP||3541|13289|W|IZO
+hJackson-Medgar Wiley Evers Havalimanı|wiley;medgar;evers|US||3231|-9008|W|JAN
+hJuan Pablo Pérez Alfonso Havalimanı|perez;pablo;el vigia;alfonso|VE|El Vigía|862|-7167|W|VIG
+hKearney Havalimanı||US||4073|-9901|W|EAR
+hKenai Havalimanı||US||6057|-15125|W|ENA
+hKey West Havalimanı||US||2456|-8176|W|EYW
+hLearmonth Havalimanı|exmouth|AU|Exmouth|-2224|11409|W|LEA
+hMalatya Erhaç Havalimanı|erhac|TR||3844|3809|W|MLX
+hMargaret Ekpo Havalimanı|calabar;ekpo|NG|Calabar|498|835|W|CBQ
+hMaribor Edvard Rusjan Havalimanı|rusjan;edvard|SI||4648|1569|W|MBX
+hMarina di Campo Havalimanı|campo;campo nell elba|IT|Campo nell'Elba|4276|1024|W|EBA
+hMelbourne Essendon Havalimanı|essendon;essendon fields|AU|Essendon Fields|-3773|14490|W|MEB
+hMetz-Nancy-Lorraine Havalimanı|lorraine;goin;nancy|FR|Goin|4898|625|W|ETZ
+hMiami-Opa Locka Executive Havalimanı|executive;locka|US||2591|-8028|W|OPF
+hMoises R. Espinosa Havalimanı|masbate;espinosa|PH|Masbate|1237|12363|W|MBT
+hMoulay Ali Cherif Havalimanı|errachidia;cherif;er rachidia|MA|Er Rachidia|3195|-440|W|ERH
+hNecran Havalimanı|najran|SA||1761|4442|W|EAM
+hNew Bedford Havalimanı|bedford|US||4168|-7096|W|EWB
+hNorth Eleuthera Havalimanı|eleuthera|BS||2548|-7668|W|ELH
+hNorthwest Florida Beaches Havalimanı|panama city beach;florida;beaches|US|Panama City Beach|3036|-8580|W|ECP
+hNoumérat - Moufdi Zakaria Havalimanı|zakaria;moufdi;el atteuf|DZ|El Atteuf|3238|379|W|GHA
+hOrcas Island Havalimanı|island;eastsound|US|Eastsound|4871|-12291|W|ESD
+hPangborn Memorial Havalimanı|wenatchee;memorial|US|Wenatchee|4740|-12021|W|EAT
+hPellston of Emmet County Havalimanı|emmet;county|US||4557|-8480|W|PLN
+hPrescott - Ernest A. Love Field Havalimanı|field;love;ernest|US||3465|-11242|W|PRC
+hProf. Eribelto Manoel Reino State Havalimanı|manoel;sao jose do rio preto;reino;state;eribelto|BR|São José do Rio Preto|-2082|-4941|W|SJP
+hProfessor Urbano Ernesto Stumpf Havalimanı|ernesto;urbano;sao jose dos campos;stumpf|BR|São José dos Campos|-2323|-4586|W|SJK
+hPuerto Escondido Havalimanı|escondido|MX||1588|-9709|W|PXM
+hPärnu Havalimanı||EE||5842|2447|W|EPU
+hRicardo García Posada Havalimanı|el salvador;posada;garcia|CL|El Salvador|-2631|-6977|W|ESR
+hSan Sebastián Havalimanı|hondarribia;sebastian|ES|Hondarribia|4336|-179|W|EAS
+hSan Tomé Havalimanı|tome;el tigre|VE|El Tigre|895|-6415|W|SOM
+hSanta Elena de Uairén Havalimanı|elena;uairen|VE||455|-6115|W|SNV
+hSanta Rosa - Artillery Colonel Victor Larrea Havalimanı|victor;larrea;colonel;artillery;rosa|EC||-344|-8000|W|ETR
+hSeattle Paine Field Havalimanı|everett;field;paine|US|Everett|4791|-12228|W|PAE
+hSerafin Enoss Bertaso Havalimanı|chapeco;enoss;bertaso|BR|Chapecó|-2713|-5266|W|XAP
+hSeymour Galapagos Ecological Havalimanı|isla baltra;ecological;galapagos|EC|Isla Baltra|-45|-9027|W|GPS
+hShahid Ashrafi Esfahani Havalimanı|kermanshah;kirmansah;ashrafi;esfahani|IR|Kirmanşah|3435|4716|W|KSH
+hSouth Arkansas at Goodwin Field Havalimanı|field;el dorado;arkansas;goodwin|US|El Dorado|3322|-9281|W|ELD
+hThe Eastern Iowa Havalimanı|iowa;cedar rapids;eastern|US|Cedar Rapids|4188|-9171|W|CID
+hTrenton Mercer Havalimanı|mercer;ewing township|US|Ewing Township|4028|-7481|W|TTN
+hWichita Dwight D. Eisenhower National Havalimanı|national;dwight;eisenhower|US||3765|-9743|W|ICT
+hYan'an Nanniwan Havalimanı|nanniwan|CN||3648|10946|W|ENY
+hYariguíes Havalimanı|barrancabermeja|CO|Barrancabermeja|702|-7381|W|EJA
+hYeniseysk Havalimanı||RU||5847|9211|W|EIE
+seSikhaleni||ZA||-2887|3190|W|
+sel Raval||ES||4138|217|W|
+sÉpinay-sur-Seine||FR||4895|232|W|
+hŞırnak Şerafettin Elçi Havalimanı|serafettin;elci|TR||3736|4206|W|NKT
+sE'erguna||CN||5022|12017|V|
+sEast Meadow||US||4071|-7356|V|
+sEberswalde||DE||5283|1382|V|
+sEccles||GB||5348|-233|V|
+sEdmonds||US||4781|-12238|V|
+sEdremit||TR|Balıkesir|3960|2702|V|
+sEiguliai||LT||5493|2393|V|
+sEisenach||DE||5098|1032|V|
+sEl Abiodh Sidi Cheikh||DZ||3289|55|V|
+sEl Cerrito||CO||369|-7631|V|
+sEl Dorado Hills||US||3869|-12108|V|
+sEl Hadjira||DZ||3261|551|V|
+sEl Hajeb||MA||3369|-537|V|
+sEl Meghaier||DZ||3395|592|V|
+sEl Vendrell||ES||4122|153|V|
+sEldorado do Sul||BR||-3008|-5162|V|
+sElixku||CN||3871|7737|V|
+sEllenabad||IN||2945|7466|V|
+sEntre Rios||BR||-1194|-3808|V|
+sEqbaliyeh||IR|Tahran Eyaleti|3530|5154|V|
+sErmesinde||PT||4122|-855|V|
+sErrenteria||ES||4331|-190|V|
+sEs Senia||DZ||3565|-62|V|
+sEsch-sur-Alzette||LU||4950|598|V|
+sEsperantina||BR|Piauí|-390|-4223|V|
+sEsperanza||AR||-3145|-6093|V|
+sEsperanza||DO||1958|-7098|V|
+sEsperanza||MX|Sonora|2758|-10993|V|
+sEspírito Santo do Pinhal||BR||-2220|-4675|V|
+sEssex||US||3931|-7647|V|
+sEstahban||IR||2913|5404|V|
+sEttlingen||DE||4894|841|V|
+sEttumanur||IN||967|7656|V|
+sEvere||BE||5087|440|V|
+sEwa Gentry-West Loch||US||2135|-15803|V|
+sEwell||GB||5135|-25|V|
+sEwing||US||4027|-7480|V|
+sExmouth||GB||5062|-340|V|
+sTur|el tor|EG||2824|3362|V|
+sel Camp de l'Arpa del Clot||ES||4141|218|V|
+sel Guinardó||ES||4142|217|V|
+sÉcija||ES||3754|-508|V|
+sÉpinal||FR||4818|645|V|
+sCeerigaabo|erigavo|SO||1062|4737|U|
+sEast Florence||US||3481|-8765|U|
+sEast Lake||US||2811|-8269|U|
+sEast Point||US||3368|-8444|U|
+sEastpointe||US||4247|-8296|U|
+sEbbw Vale||GB||5178|-321|U|
+sEdappal||IN||1078|7601|U|
+sEffiduase||GH||685|-140|U|
+sEgra||IN||2190|8754|U|
+sEgypt Lake-Leto||US||2802|-8251|U|
+sEidelstedt||DE||5361|991|U|
+sEirunepé||BR||-666|-6987|U|
+sEisenhüttenstadt||DE||5215|1465|U|
+sEl Affroun||DZ||3647|263|U|
+sEl Aouinet||DZ||3587|789|U|
+sEl Arrouch||DZ||3665|684|U|
+sEl Attaf||DZ||3622|167|U|
+sEl Carmel||ES||4142|216|U|
+sEl Kala||DZ||3690|844|U|
+sEl Ksar||TN||3440|880|U|
+sEl Mirage||US||3361|-11232|U|
+sEl Sombrero||VE||939|-6706|U|
+sEl Triunfo||EC||-193|-7997|U|
+sElampalloor||IN||896|7667|U|
+sElayavur||IN||1189|7541|U|
+sEldersburg||US||3940|-7695|U|
+sElk Grove Village||US||4200|-8797|U|
+sElmina||GH||508|-135|U|
+sElmont||US||4070|-7371|U|
+sElur||IN||1007|7628|U|
+sEmmen||CH||4708|827|U|
+sEmmerich||DE||5184|625|U|
+sEmpangeni||ZA||-2876|3189|U|
+sEmpoli||IT||4372|1095|U|
+sEmsdetten||DE||5217|753|U|
+sEnglewood||US|Colorado|3965|-10499|U|
+sEnnepetal||DE||5130|736|U|
+sEntrevías||ES||4038|-367|U|
+sEpe||NL||5235|598|U|
+sEpping||AU|Victoria|-3765|14503|U|
+sEpsom||GB||5133|-27|U|
+sEramala||IN||1169|7559|U|
+sErandol||IN||2092|7533|U|
+sErattupetta||IN||969|7678|U|
+sErding||DE||4831|1191|U|
+sErraguntla||IN||1464|7854|U|
+sEruwa||NG||754|342|U|
+sEscuinapa de Hidalgo||MX||2283|-10578|U|
+sEsim||GH||487|-224|U|
+sEsperança||BR||-703|-3586|U|
+sEspinho||PT||4101|-864|U|
+sEspinosa||BR||-1493|-4282|U|
+sEsplanada||BR||-1180|-3794|U|
+sEsposende||PT||4154|-878|U|
+sEstero||US||2644|-8181|U|
+sEstreito||BR|Maranhão|-656|-4744|U|
+sEstrela||BR|Rio Grande do Sul|-2950|-5197|U|
+sEtlik||TR|Ankara|3998|3282|U|
+sEunos||SG||132|10390|U|
+sEvergem||BE||5111|371|U|
+sExu||BR||-751|-3972|U|
+sEyvan||IR||3383|4631|U|
+sEz Zahra||TN||3675|1031|U|
+sIsık|esik|KZ||4336|7745|U|
+sel Camp d'en Grassot i Gràcia Nova||ES||4141|217|U|
+sel Poblenou||ES||4140|220|U|
+sel hed||DZ||3665|477|U|
+sÉchirolles||FR||4515|571|U|
+sÉlancourt||FR||4878|196|U|
+sEagle Mountain||US|Utah|4031|-11201|T|
+sEagle Pass||US||2871|-10050|T|
+sEast Chicago||US||4164|-8745|T|
+sEast Grinstead||GB||5112|-1|T|
+sEast Haven||US||4128|-7287|T|
+sEast Hill-Meridian||US||4741|-12217|T|
+sEast Palo Alto||US||3747|-12214|T|
+sEast Saint Louis||US||3862|-9015|T|
+sEaston||US|Pensilvanya|4069|-7522|T|
+sEboli||IT||4062|1506|T|
+sEchemmaia Est||MA||3208|-862|T|
+sEdaccheri||IN||1168|7562|T|
+sEdaicode||IN||838|7720|T|
+sEdavai||IN||876|7669|T|
+sEdgewood||US|Maryland|3942|-7629|T|
+sEgham||GB||5143|-55|T|
+sEhingen||DE||4828|973|T|
+sEibar||ES||4318|-247|T|
+sEinbeck||DE||5182|987|T|
+sEkazhevo||RU||4321|4482|T|
+sEket||NG||464|792|T|
+sEl Abadia||DZ||3627|169|T|
+sEl Amria||DZ||3552|-102|T|
+sEl Campello||ES||3843|-40|T|
+sEl Charco||CO||248|-7811|T|
+sEl Copey||CO||1015|-7396|T|
+sEl Dabaa||EG||3103|2844|T|
+sEl Hadjar||DZ||3680|774|T|
+sEl Idrissia||DZ||3445|253|T|
+sEl Kseur||DZ||3668|486|T|
+sEl Marsa||EH||2710|-1342|T|
+sEl Monte||CL||-3368|-7098|T|
+sEl Rosario||HN||1458|-8773|T|
+sEl Vecih|al wajh;al wajh governorate|SA||2623|3646|T|
+sEl Viso||ES||4045|-368|T|
+sEl Zulia||CO||793|-7260|T|
+sElamanchili||IN||1755|8286|T|
+sElamkunnapuzha||IN||1003|7622|T|
+sElburgon||KE||-30|3581|T|
+sEldorado dos Carajás||BR||-610|-4936|T|
+sElefthério - Kordelió||GR||4066|2290|T|
+sElizabethtown||US|Kentucky|3769|-8586|T|
+sEllendale||US||3523|-8983|T|
+sElmadağ||TR|Ankara|3992|3323|T|
+sElmira||US||4209|-7681|T|
+sElorza||VE||706|-6950|T|
+sElói Mendes||BR||-2161|-4557|T|
+sEmiliano Zapata||MX|Meksika|1934|-9897|T|
+sEmmendingen||DE||4812|785|T|
+sEncontrados||VE||906|-7223|T|
+sEncrucijada||CU||2262|-7986|T|
+sEnglewood||US|Illinois|4178|-8765|T|
+sEnglewood||US|New Jersey|4089|-7397|T|
+sEnnis||IE||5284|-899|T|
+sEnterprise||US|Alabama|3132|-8586|T|
+sErannoli||IN||1177|7552|T|
+sErmont||FR||4899|226|T|
+sErzin||TR|Hatay|3695|3620|T|
+sEscárcega||MX||1861|-9075|T|
+sEshtehard||IR||3573|5037|T|
+sEspelkamp||DE||5238|862|T|
+sEspigão dOeste||BR||-1152|-6101|T|
+sEsquel||AR||-4291|-7132|T|
+sEsquina||AR||-3001|-5953|T|
+sEstcourt||ZA||-2901|2987|T|
+sEsztergom||HU||4779|1874|T|
+sEséka||CM||365|1077|T|
+sEt Tira||IL||3223|3495|T|
+sEttumanoor||IN||967|7657|T|
+sEureka||US|Kaliforniya|4080|-12416|T|
+sEvans||US|Georgia|3353|-8213|T|
+sEvesham||GB||5209|-195|T|
+sEzhupunna||IN||982|7630|T|
+sel Baix Guinardó||ES||4141|217|T|
+sel Clot||ES||4141|219|T|
+sel Putxet i el Farró||ES||4141|214|T|
+sÉpernay||FR||4904|396|T|
+sEagle||US|Idaho|4370|-11635|S|
+sEagle River||US||6132|-14957|S|
+sEast Amherst||US||4302|-7870|S|
+sEast Elmhurst||US||4076|-7387|S|
+sEast End-Danforth||CA||4368|-7930|S|
+sEast Gwillimbury||CA||4410|-7944|S|
+sEast Lake-Orient Park||US||2798|-8238|S|
+sEast Moline||US||4150|-9044|S|
+sEast Naples||US||2614|-8177|S|
+sEast Patchogue||US||4077|-7300|S|
+sEast Peoria||US||4067|-8958|S|
+sEast Tremont||US||4085|-7389|S|
+sEaston||US|Massachusetts|4202|-7113|S|
+sEaubonne||FR||4900|228|S|
+sEbebiyin||GQ||215|1133|S|
+sEckernförde||DE||5447|984|S|
+sEcopark||VN||2096|10593|S|
+sEcoporanga||BR||-1837|-4083|S|
+sEdegem||BE||5116|445|S|
+sEdgewater||US|Florida|2899|-8090|S|
+sEdineţ||MD||4817|2730|S|
+sEdmonds||CA||4921|-12294|S|
+sEdwardsville||US||3881|-8995|S|
+sEglinton East||CA||4374|-7925|S|
+sEilbek||DE||5357|1005|S|
+sEisleben Lutherstadt||DE||5153|1155|S|
+sEislingen||DE||4870|971|S|
+sEißendorf||DE||5345|995|S|
+sEkeren||BE||5128|442|S|
+sEkondo Titi||CM||460|904|S|
+sEl Ayoun||MR||1556|-1118|S|
+sEl Bahay||ET||635|4548|S|
+sEl Bolsón||AR||-4196|-7153|S|
+sEl Calafate||AR||-5034|-7228|S|
+sEl Cehre|al jahra;al jahrah|KW||2934|4766|S|
+sEl Cerrito||US||3792|-12231|S|
+sEl Fahs||TN||3637|991|S|
+sEl Gara||MA||3328|-723|S|
+sEl Hermel||LB||3439|3638|S|
+sEl Jem||TN||3530|1072|S|
+sEl Karak|karak city;al karak|JO||3116|3576|S|
+sEl Ksiba||MA||3257|-602|S|
+sEl Mansouria||MA||3375|-730|S|
+sEl Masnou||ES||4148|232|S|
+sEl Salto||MX|Durango|2378|-10536|S|
+sEl Salto||MX|Jalisco|2052|-10318|S|
+sEl Salto||MX|Jalisco|2033|-10450|S|
+sElburg||NL||5245|584|S|
+sEldama Ravine||KE||5|3573|S|
+sElefsína||GR||3804|2354|S|
+sElgin||GB||5765|-332|S|
+sElk River||US||4530|-9357|S|
+sEllenbrook||AU||-3177|11597|S|
+sEllwangen||DE||4896|1013|S|
+sElmwood Park||US|Illinois|4192|-8781|S|
+sEloise||US||2799|-8174|S|
+sElsdorf||DE||5094|657|S|
+sElubo||GH||529|-277|S|
+sEmbarcación||AR||-2321|-6410|S|
+sEmet||TR|Kütahya|3934|2926|S|
+sEmporia||US|Kansas|3840|-9618|S|
+sEn Naqoura||LB||3312|3514|S|
+sEncantado||BR||-2924|-5187|S|
+sEncarnación de Díaz||MX||2153|-10224|S|
+sEncruzilhada do Sul||BR||-3054|-5252|S|
+sEndeavour Hills||AU||-3798|14526|S|
+sEnglemount-Lawrence||CA||4372|-7944|S|
+sEnköping||SE||5964|1708|S|
+sEnna||IT||3757|1427|S|
+sEnzan||JP||3570|13873|S|
+sEppendorf||DE||5359|999|S|
+sEpping||AU|Yeni Güney Galler|-3377|15108|S|
+sErandio||ES||4330|-297|S|
+sEravur Town||LK||778|8160|S|
+sErdek||TR|Balıkesir|4040|2779|S|
+sErgiri|gjirokaster|AL||4008|2014|S|
+sErie||US|Colorado|4005|-10505|S|
+sErlun||TW||2377|12041|S|
+sEs Suleyil|as sulayyil;as sulayyil governorate|SA||2046|4558|S|
+sEschborn||DE||5014|857|S|
+sEspargos||CV||1676|-2294|S|
+sEsparreguera||ES||4154|187|S|
+sEspera Feliz||BR||-2065|-4191|S|
+sEsquilino||IT||4190|1251|S|
+sEstoril||PT||3871|-940|S|
+sEstrela||BR|Rio Grande do Sul|-2806|-5094|S|
+sEstrella||ES||4041|-367|S|
+sEstácio||BR||-2292|-4320|S|
+sEtajima||JP||3424|13248|S|
+sEtmadpur||IN||2724|7820|S|
+sEvans||US|Colorado|4038|-10469|S|
+sEving||DE||5155|748|S|
+sEwa Gentry||US||2134|-15803|S|
+sEysines||FR||4488|-65|S|
+sEzhudesam||IN||827|7714|S|
+sel Besòs i el Maresme||ES||4141|222|S|
+sÉbano||MX||2222|-9838|S|
+sÉtampes||FR||4844|216|S|
+sEa Drang||VN||1320|10821|R|
+sEarl Shilton||GB||5258|-132|R|
+sEasley||US||3483|-8260|R|
+sEast Barnet||GB||5165|-16|R|
+sEast Dereham||GB||5268|93|R|
+sEast Garfield Park||US||4188|-8770|R|
+sEast Massapequa||US||4067|-7344|R|
+sEast Millcreek||US||4070|-11181|R|
+sEast Molesey||GB||5140|-35|R|
+sEast Mount Airy||US||4006|-7519|R|
+sEast Northport||US||4088|-7332|R|
+sEast Ridge||US||3501|-8525|R|
+sEastchester||US||4096|-7381|R|
+sEastlake||US||4165|-8145|R|
+sEastmont||US||4790|-12218|R|
+sEastwood||GB||5300|-130|R|
+sEbara||JP||3561|13970|R|
+sEbilassokro||CI||638|-335|R|
+sEchigawa||JP||3517|13620|R|
+sEdavilangu||IN||1024|7617|R|
+sEdewecht||DE||5313|798|R|
+sEdosaki||JP||3595|14032|R|
+sEeklo||BE||5119|356|R|
+sEersel||NL||5136|532|R|
+sEggenberg||AT||4707|1540|R|
+sEitorf||DE||5077|745|R|
+sEl Alia||TN||3717|1003|R|
+sEl Arahal||ES||3726|-555|R|
+sEl Astillero||ES||4340|-382|R|
+sEl Bauga||SD||1826|3391|R|
+sEl Chorrillo||PA||895|-7955|R|
+sEl Dividive||VE||948|-7073|R|
+sEl Dorado||US|Arkansas|3321|-9267|R|
+sEl Estor||GT||1553|-8933|R|
+sEl Goloso||ES||4055|-370|R|
+sEl Grullo||MX||1981|-10422|R|
+sEl Malah||DZ||3539|-109|R|
+sEl Pao||VE||964|-6813|R|
+sEl Paraíso||HN||1387|-8655|R|
+sEl Pedregal||PE||-1636|-7219|R|
+sEl Reno||US||3553|-9796|R|
+sEl Retén||CO||1061|-7427|R|
+sEl Soberbio||AR||-2730|-5420|R|
+sEl Viso del Alcor||ES||3739|-572|R|
+sElektrogorsk||RU||5588|3879|R|
+sElektrougli||RU||5572|3821|R|
+sElele||NG||510|681|R|
+sElizabeth City||US||3629|-7625|R|
+sElko||US||4083|-11576|R|
+sEllensburg||US||4700|-12055|R|
+sElmwood Park||US|New Jersey|4090|-7412|R|
+sElst||NL||5192|584|R|
+sEltham||AU||-3773|14515|R|
+sEly||GB||5240|26|R|
+sEmali||KE||-208|3747|R|
+sEmbi||KZ||4883|5815|R|
+sEmiliano Zapata||MX|Tabasco|1774|-9177|R|
+sEmirdağ||TR|Afyonkarahisar|3902|3115|R|
+sEmsworth||GB||5085|-94|R|
+sEncruzilhada||BR||-1553|-4091|R|
+sEngaru||JP||4405|14355|R|
+sEngelskirchen||DE||5099|741|R|
+sEngenheiro Coelho||BR||-2249|-4721|R|
+sEnger||DE||5214|856|R|
+sEnnigerloh||DE||5184|803|R|
+sEnnis||US||3233|-9663|R|
+sEnsley||US||3052|-8727|R|
+sEntroncamento||PT||3947|-847|R|
+sEnugu-Ezike||NG||698|746|R|
+sEpitaciolândia||BR||-1103|-6874|R|
+sEppelborn||DE||4940|697|R|
+sEppingen||DE||4914|891|R|
+sEpsom||NZ||-3689|17477|R|
+sEringate-Centennial-West Deane||CA||4366|-7958|R|
+sErlanger||US||3902|-8460|R|
+sErong||CN||2857|10929|R|
+sEruvadi||IN||844|7760|R|
+sErvália||BR||-2084|-4266|R|
+sErémankono||CI||593|-502|R|
+sEschwege||DE||5118|1005|R|
+sEscuque||VE||930|-7067|R|
+sEselsberg||DE||4841|995|R|
+sEslam Qaleh||AF||3467|6107|R|
+sEslöv||SE||5584|1330|R|
+sEsmeralda||CU||2185|-7812|R|
+sEsperantinópolis||BR||-488|-4488|R|
+sEsquipulas||GT||1457|-8935|R|
+sEsquías||HN||1474|-8737|R|
+sEssendon||AU||-3775|14491|R|
+sEssling||AT||4821|1652|R|
+sEupen||BE||5063|604|R|
+sEustis||US||2885|-8169|R|
+sEvanston||CA||5116|-11412|R|
+sEvaz||IR||2776|5400|R|
+sEvergreen||CA|Alberta|5093|-11410|R|
+sEvergreen Park||US||4172|-8770|R|
+sEvka-Üç||TR|İzmir|3847|2725|R|
+sEwa Beach-Iroquois Point||US||2132|-15799|R|
+sEyl||SO||798|4982|R|
+sEzhome||IN||1203|7528|R|
+seMkhomazi||ZA||-3021|3080|R|
+seMuziwezinto||ZA||-3031|3066|R|
+sÉcully||FR||4577|478|R|
+sÉdessa||GR||4080|2205|R|
+sÉgkomi||XN||3516|3388|R|
+sÉqueurdreville-Hainneville||FR||4965|-165|R|
+sEa T'ling||VN||1259|10790|Q|
+sEaling Common||GB||5151|-30|Q|
+sEarlsfield||GB||5144|-19|Q|
+sEarlwood||AU||-3392|15113|Q|
+sEast Brainerd||US||3500|-8515|Q|
+sEast Cleveland||US||4153|-8158|Q|
+sEast Hemet||US||3374|-11694|Q|
+sEast Longmeadow||US||4206|-7251|Q|
+sEast Rancho Dominguez||US||3390|-11820|Q|
+sEast Riverdale||US||3896|-7691|Q|
+sEast Setauket||US||4094|-7311|Q|
+sEasthampton||US||4227|-7267|Q|
+sEaston||US|Maryland|3877|-7608|Q|
+sEastwood||AU||-3379|15108|Q|
+sEberbach||DE||4947|899|Q|
+sEbersbach an der Fils||DE||4872|952|Q|
+sEbino||JP||3205|13084|Q|
+sEbisu||JP||3565|13972|Q|
+sEchuca||AU||-3614|14475|Q|
+sEdakkazhiyur||IN||1062|7600|Q|
+sEden||US||3649|-7977|Q|
+sEdenbridge-Humber Valley||CA||4367|-7952|Q|
+sEdgemont||CA||5113|-11415|Q|
+sEdmundston||CA||4737|-6833|Q|
+sEfkarpía||GR||4069|2295|Q|
+sEgbe||NG||822|551|Q|
+sEggenstein-Leopoldshafen||DE||4909|840|Q|
+sEhen Hudag||CN||3921|10167|Q|
+sEibergen||NL||5210|665|Q|
+sEifuku||JP||3568|13964|Q|
+sEight Mile Plains||AU||-2758|15310|Q|
+sEilenburg||DE||5146|1263|Q|
+sEinsiedeln||CH||4713|875|Q|
+sEiras||PT||4025|-842|Q|
+sEjea de los Caballeros||ES||4213|-114|Q|
+sEl Asintal||GT||1460|-9173|Q|
+sEl Camino Real||US||3370|-11778|Q|
+sEl Carmen de Chucurí||CO||670|-7351|Q|
+sEl Crucero||NI||1199|-8631|Q|
+sEl Doncello||CO||168|-7528|Q|
+sEl Dorado||VE||672|-6164|Q|
+sEl Escorial||ES||4058|-413|Q|
+sEl Grao||ES||3997|1|Q|
+sEl Harhoura||MA||3394|-693|Q|
+sEl Palmar||GT||1465|-9158|Q|
+sEl Quisco||CL||-3340|-7169|Q|
+sEl Rosario||MX|Sinaloa|2299|-10585|Q|
+sEl Segundo||US||3392|-11842|Q|
+sEl Tejar||GT||1465|-9079|Q|
+sEl Torno||BO||-1800|-6339|Q|
+sElandakuttai||IN||1141|7778|Q|
+sElbeuf||FR||4929|100|Q|
+sElghabra||MR||1665|-1267|Q|
+sElias Fausto||BR||-2304|-4737|Q|
+sElkridge||US||3921|-7671|Q|
+sElkton||US||3961|-7583|Q|
+sEllakkudi||IN||1081|7875|Q|
+sElland||GB||5369|-184|Q|
+sEllinikó||GR||3789|2374|Q|
+sElmalı||TR|Antalya|3674|2992|Q|
+sElmschenhagen||DE||5429|1019|Q|
+sElmwood||US||3992|-7523|Q|
+sEloy||US||3276|-11155|Q|
+sEltville||DE||5003|812|Q|
+sElumalai||IN||987|7770|Q|
+sElwood||AU||-3788|14498|Q|
+sEman||CN||1986|10926|Q|
+sEmbalse||AR||-3221|-6440|Q|
+sEmerson Hill||US||4061|-7410|Q|
+sEnem||RU||4493|3891|Q|
+sEnfield Lock||GB||5167|-3|Q|
+sEngadine||AU||-3407|15101|Q|
+sEngkilili||MY||114|11167|Q|
+sEnkhuizen||NL||5270|529|Q|
+sEppan||IT||4646|1126|Q|
+sErandique||HN||1424|-8846|Q|
+sEravattur||IN||1158|7574|Q|
+sErawan||TH||1730|10195|Q|
+sErba||IT||4581|923|Q|
+sErenhot||CN||4365|11198|Q|
+sErlang||CN||3036|10599|Q|
+sErmenek||TR|Karaman|3664|3289|Q|
+sErmitagaña||ES||4281|-166|Q|
+sErmua||ES||4319|-250|Q|
+sErsheng||CN||2947|10677|Q|
+sErskine||GB||5590|-445|Q|
+sEruvatti||IN||1181|7553|Q|
+sErwitte||DE||5161|834|Q|
+sEshowe||ZA||-2889|3147|Q|
+sEsparza||CR||999|-8467|Q|
+sEsperanza||PH|Masbate|1174|12404|Q|
+sEspiye||TR|Giresun|4095|3870|Q|
+sEspoonlahti||FI||6015|2465|Q|
+sEspumoso||BR||-2872|-5285|Q|
+sEsquimalt||CA||4844|-12341|Q|
+sEste||IT||4522|1166|Q|
+sEstelle||US||2985|-9011|Q|
+sEstreito||BR|Maranhão|-578|-4325|Q|
+sEstrela de Alagoas||BR||-939|-3676|Q|
+sEutin||DE||5414|1061|Q|
+sEvington||GB||5260|-107|Q|
+sEwa Beach||US||2132|-15801|Q|
+sEyn-e Do||IR||3135|4860|Q|
+sEzine||TR|Çanakkale|3979|2634|Q|
+sEzzouhour||TN||3579|1058|Q|
+sEğirdir||TR|Isparta|3787|3085|Q|
+sel Turó de la Peira||ES||4143|217|Q|
+sÉragny||FR||4902|210|Q|
+sƏhmədbəyli||AZ||3988|4839|Q|
+sEa Na||VN||1254|10799|P|
+sEagleby||AU||-2768|15322|P|
+sEast Bridgewater||US||4203|-7096|P|
+sEast Cambridge||US||4237|-7108|P|
+sEast Clayton||CA||4912|-12270|P|
+sEast Greenwich||US||4166|-7146|P|
+sEast Highland Park||US||3758|-7741|P|
+sEast Islip||US||4073|-7319|P|
+sEast Norriton||US||4015|-7534|P|
+sEast San Gabriel||US||3409|-11809|P|
+sEast Wenatchee||US||4742|-12029|P|
+sEbaye||MH||877|16774|P|
+sEching||DE||4830|1162|P|
+sEdakkode||IN||868|7685|P|
+sEdattirutti||IN||1036|7617|P|
+sEdingen-Neckarhausen||DE||4946|861|P|
+sEggenfelden||DE||4841|1276|P|
+sEggertsville||US||4296|-7880|P|
+sEichstätt||DE||4889|1120|P|
+sEin Mahil||IL||3272|3535|P|
+sEkenäs||FI||5997|2343|P|
+sEkuvukeni||ZA||-2847|3016|P|
+sEl Carril||AR||-2507|-6549|P|
+sEl Colorado||AR||-2631|-5937|P|
+sEl Dorado||US|Kansas|3782|-9686|P|
+sEl Gouna||EG||2739|3368|P|
+sEl Guerdane||MA||3038|-902|P|
+sEl Guetar||TN||3434|895|P|
+sEl Llano||MX||2007|-9932|P|
+sEl Maknassi||TN||3460|961|P|
+sEl Menzel||MA||3384|-454|P|
+sEl Playón||CO||747|-7320|P|
+sEl Rosario||MX|Sinaloa|2426|-10718|P|
+sEl Sobrante||US||3798|-12230|P|
+sEl Tarf||DZ||3677|831|P|
+sElavalli||IN||1057|7609|P|
+sEldorado||BR|São Paulo|-2452|-4811|P|
+sEldorado||MX||2432|-10737|P|
+sElektrėnai||LT||5479|2466|P|
+sElesbão Veloso||BR||-620|-4214|P|
+sElfers||US||2822|-8272|P|
+sElizabethton||US||3635|-8221|P|
+sElk City||US||3541|-9940|P|
+sElk Plain||US||4705|-12240|P|
+sEllington||US||4190|-7247|P|
+sEmerald||AU|Queensland|-2352|14816|P|
+sEmpalme Escobedo||MX||2067|-10075|P|
+sEmpuluzu||ZA||-2630|3077|P|
+sEndasak||TZ||-442|3552|P|
+sEndenich||DE||5072|707|P|
+sEndicott||US||4210|-7605|P|
+sEngenheiro Caldas||BR||-1920|-4205|P|
+sEngenheiro Paulo de Frontin||BR||-2255|-4368|P|
+sEnglewood||US|Florida|2696|-8235|P|
+sEnglewood||US|Ohio|3988|-8430|P|
+sEnglish Bay||CA||4928|-12314|P|
+sEnniskillen||GB||5435|-764|P|
+sEntre Rios de Minas||BR||-2067|-4407|P|
+sEphrata||US|Pensilvanya|4018|-7618|P|
+sEppelheim||DE||4940|864|P|
+sEppstein||DE||5014|839|P|
+sErbach||DE|Hessen|4966|899|P|
+sErbach||DE|Baden-Württemberg|4833|989|P|
+sErlensee||DE||5016|898|P|
+sErriadh||TN||3382|1085|P|
+sErshui||TW||2381|12062|P|
+sErymentau|yereymentau;ereymentau|KZ||5162|7310|P|
+sEsenguly||TM||3747|5398|P|
+sEsgueira||PT||4065|-863|P|
+sEsil||KZ||5195|6641|P|
+sEsneux||BE||5054|557|P|
+sEspartinas||ES||3738|-613|P|
+sEsperance||AU||-3386|12189|P|
+sEstella-Lizarra||ES||4267|-203|P|
+sEten||PE||-691|-7986|P|
+sEttaiyapuram||IN||914|7799|P|
+sEtu-Töölö||FI||6017|2493|P|
+sEtzatlán||MX||2077|-10408|P|
+sEustaquio Lopez||PH||1082|12304|P|
+sEven Yehuda||IL||3227|3489|P|
+sEvka-Beş||TR|İzmir|3852|2705|P|
+sEwarton||JM||1818|-7709|P|
+sEynesil||TR|Giresun|4106|3914|P|
+sEzequiel Montes||MX||2067|-9990|P|
+seManzimtoti||ZA||-3005|3089|P|
+sel Bon Pastor||ES||4144|220|P|
+sel Congrés i els Indians||ES||4142|218|P|
+sel Parc i la Llacuna del Poblenou||ES||4140|219|P|
+sÉghezée||BE||5059|491|P|
+sÉpinay-sous-Sénart||FR||4869|251|P|
+sEa H'Leo||VN||1320|10819|O|
+sEa Hiao||VN||1321|10832|O|
+sEa Kar||VN||1281|10845|O|
+sEa Po||VN||1270|10788|O|
+sEagle Ridge||CA||4929|-12282|O|
+sEast Bethel||US||4532|-9320|O|
+sEast Cambie||CA||4918|-12309|O|
+sEast Dulwich||GB||5145|-7|O|
+sEast Grand Rapids||US||4294|-8561|O|
+sEast Hanover||US||4082|-7436|O|
+sEast Liverpool||US||4062|-8058|O|
+sEast Maitland||AU||-3275|15158|O|
+sEast Milton||US||3062|-8702|O|
+sEast Perth||AU||-3196|11587|O|
+sEast Renton Highlands||US||4748|-12211|O|
+sEastern Passage||CA||4462|-6348|O|
+sEatontown||US||4030|-7405|O|
+sEbersberg||DE||4808|1197|O|
+sEbie||JP||3470|13547|O|
+sEbikon||CH||4708|834|O|
+sEchelon||US||3985|-7500|O|
+sEdd||ER||1393|4169|O|
+sEdelény||HU||4830|2073|O|
+sEdgewater||US|New Jersey|4083|-7398|O|
+sEdgwarebury||GB||5163|-27|O|
+sEdmonton||AU||-1702|14574|O|
+sEdéia||BR||-1734|-4993|O|
+sEffingham||US||3912|-8854|O|
+sEgarkunr||IN||2375|8677|O|
+sEgersund||NO||5845|600|O|
+sEgota||JP||3573|13967|O|
+sEichenau||DE||4817|1132|O|
+sEichenzell||DE||5050|970|O|
+sEijsden||NL||5078|572|O|
+sEisenberg||DE|Türingiya|5097|1190|O|
+sEkerö||SE||5929|1781|O|
+sEl Arenal||MX||2078|-10369|O|
+sEl Baúl||VE||896|-6830|O|
+sEl Bordo||CO||212|-7698|O|
+sEl Campo||US||2920|-9627|O|
+sEl Carmen||CL|Ñuble|-3690|-7203|O|
+sEl Carmen||CL|Ñuble|-3629|-7204|O|
+sEl Carmen||CO||851|-7345|O|
+sEl Coco||PA||888|-7981|O|
+sEl Empalme||PA||941|-8252|O|
+sEl Fuerte||MX||2642|-10862|O|
+sEl Matama||SD||1671|3336|O|
+sEl Parral||MX||1637|-9300|O|
+sEl Quetzal||GT||1477|-9182|O|
+sEl Retorno||CO||233|-7263|O|
+sEl Rosario||MX|Oaxaca|1704|-9669|O|
+sEl Sauce||NI||1289|-8654|O|
+sEl Tambo||CO|Nariño|141|-7739|O|
+sEl Tejar||MX||1907|-9616|O|
+sEl Trébol||AR||-3220|-6170|O|
+sElandacheri||IN||1319|8027|O|
+sElanora||AU||-2814|15345|O|
+sEldas||KE||249|3957|O|
+sEldorado||BR|Mato Grosso do Sul|-2379|-5428|O|
+sElgoibar||ES||4322|-241|O|
+sElizabethtown||US|Pensilvanya|4015|-7660|O|
+sElliot Lake||CA||4638|-8263|O|
+sElm Park||GB||5154|19|O|
+sElmira||CA||4360|-8055|O|
+sElsternwick||AU||-3789|14500|O|
+sElverum||NO||6088|1156|O|
+sElwood||US|New York|4085|-7334|O|
+sEmbhojeni||ZA||-2572|3148|O|
+sEmerson Park||GB||5158|23|O|
+sEmeryville||US||3783|-12229|O|
+sEmmaus||US||4054|-7550|O|
+sEmstek||DE||5283|816|O|
+sEmtfuntini||ZA||-2568|3164|O|
+sEncamp||AD||4253|158|O|
+sEndwell||US||4211|-7602|O|
+sEnfidha||TN||3614|1038|O|
+sEngenheiro Beltrão||BR||-2380|-5227|O|
+sEnghien||BE||5069|404|O|
+sEnghien-les-Bains||FR||4897|232|O|
+sEningen unter Achalm||DE||4849|926|O|
+sEnumclaw||US||4720|-12199|O|
+sEpping||GB||5170|11|O|
+sEr Regueb||TN||3486|979|O|
+sErembodegem||BE||5092|405|O|
+sErgolding||DE||4858|1217|O|
+sErin||CA||4377|-8006|O|
+sErkner||DE||5242|1375|O|
+sErtil||RU||5184|4080|O|
+sErtvelde||BE||5118|375|O|
+sErumaippatti||IN||1115|7829|O|
+sEscanaba||US||4575|-8706|O|
+sEscazú||CR||992|-8414|O|
+sEsmoriz||PT||4096|-863|O|
+sEspergærde||DK||5599|1255|O|
+sEspita||MX||2101|-8831|O|
+sEsquipulas del Norte||HN||1530|-8653|O|
+sEssau||GM||1348|-1653|O|
+sEssenbach||DE||4861|1222|O|
+sEstación Manuel||MX||2273|-9832|O|
+sEstepa||ES||3729|-488|O|
+sEstevan||CA||4913|-10298|O|
+sEstiva||BR||-2246|-4602|O|
+sEstiva Gerbi||BR||-2227|-4694|O|
+sEtelä-Haaga||FI||6021|2490|O|
+sEtikoppaka||IN||1750|8273|O|
+sEtiler||TR|İstanbul|4108|2904|O|
+sEtobicoke West Mall||CA||4365|-7957|O|
+sEtoumbi||CG||3|1491|O|
+sEtrek||TM||3766|5477|O|
+sEtropole||BG||4283|2400|O|
+sEttapur||IN||1166|7848|O|
+sEttenheim||DE||4826|781|O|
+sEufaula||US||3189|-8515|O|
+sEugenópolis||BR||-2110|-4219|O|
+sEura||FI||6113|2213|O|
+sEvander||ZA||-2647|2911|O|
+sEvanston||US|Wyoming|4127|-11096|O|
+sEwo||CG||-87|1482|O|
+sExcelsior Springs||US||3934|-9423|O|
+sEşme||TR|Uşak|3840|2897|O|
+sHermupolis|ermoupolis|GR||3744|2494|O|
+seNduli||ZA||-3336|1934|O|
+sÉtaples||FR||5052|163|O|
+sEarls Court||GB||5149|-20|N|
+sEast Falls||US||4001|-7519|N|
+sEast Haddam||US||4145|-7246|N|
+sEast La Mirada||US||3392|-11799|N|
+sEast Oak Lane||US||4005|-7513|N|
+sEast Rockaway||US||4064|-7367|N|
+sEast Rutherford||US||4083|-7410|N|
+sEast Sheen||GB||5146|-27|N|
+sEast Stroudsburg||US||4100|-7518|N|
+sEast Victoria Park||AU||-3199|11590|N|
+sEbersbach||DE|Saksonya|5101|1459|N|
+sEbo||AO||-1105|1472|N|
+sEbéjico||CO||633|-7577|N|
+sEconomy||US||4060|-8022|N|
+sEcorse||US||4224|-8315|N|
+sEcublens||CH||4653|656|N|
+sEdensor Park||AU||-3388|15088|N|
+sEdgemere||US|New York|4060|-7377|N|
+sEdgewater||US|Maryland|3894|-7656|N|
+sEdgewood||US|Vaşington|4725|-12229|N|
+sEdgware||GB||5161|-28|N|
+sEduardo Castex||AR||-3592|-6430|N|
+sEdwards||US||3964|-10659|N|
+sEerbeek||NL||5210|606|N|
+sEffretikon||CH||4743|869|N|
+sEforie Sud||RO||4402|2865|N|
+sEfrata||PS||3165|3515|N|
+sEgelsbach||DE||4997|866|N|
+sEhrang||DE||4982|670|N|
+sEhringshausen||DE||5060|838|N|
+sEidson Road||US||2868|-10049|N|
+sEisden||BE||5098|571|N|
+sEisenberg||DE|Renanya-Palatina|4956|807|N|
+sEisenstadt||AT||4785|1652|N|
+sEjirin||NG||661|390|N|
+sEkhtiarabad||IR||3033|5692|N|
+sEklahare||IN||1998|7388|N|
+sEksjö||SE||5767|1497|N|
+sEl Alto||PE||-427|-8122|N|
+sEl Casar||ES||3853|-593|N|
+sEl Colomo||MX||1906|-10426|N|
+sEl Haouaria||TN||3705|1101|N|
+sEl Naranjo||MX||2253|-9933|N|
+sEl Niño||MX||3251|-11679|N|
+sEl Ouatia||MA||2850|-1133|N|
+sEl Quebrachal||AR||-2528|-6407|N|
+sEl Tabo||CL||-3346|-7167|N|
+sEl Tránsito||SV||1335|-8835|N|
+sEl Álamo||ES||4023|-399|N|
+sEl'ban||RU||5010|13650|N|
+sEleşkirt||TR|Ağrı|3980|4268|N|
+sElgin||US|Teksas|3035|-9737|N|
+sElhovo||BG||4217|2657|N|
+sElivala||IN||1236|7654|N|
+sElkhorn||US|Wisconsin|4267|-8854|N|
+sEllerslie||NZ||-3690|17481|N|
+sEllisville||US||3859|-9059|N|
+sEllon||GB||5736|-207|N|
+sElms-Old Rexdale||CA||4372|-7955|N|
+sElon||US||3610|-7951|N|
+sElsfleth||DE||5324|846|N|
+sElsterwerda||DE||5146|1352|N|
+sEltingville||US||4055|-7417|N|
+sElvas||PT||3888|-716|N|
+sElze||DE||5212|974|N|
+sEmsbüren||DE||5240|730|N|
+sEndingen||DE||4814|770|N|
+sEnergetik||RU||5174|5879|N|
+sEngen||DE||4786|877|N|
+sEnkakad||IN||1066|7626|N|
+sEnniscorthy||IE||5250|-656|N|
+sEnns||AT||4821|1448|N|
+sEnrile||PH||1756|12170|N|
+sEnsjø||NO||5991|1079|N|
+sEntre-Ijuís||BR||-2836|-5427|N|
+sEnvira||BR||-744|-7002|N|
+sEpanomí||GR||4043|2293|N|
+sEral||IN||863|7802|N|
+sEraniel||IN||821|7732|N|
+sErith||GB||5148|17|N|
+sErlenbach am Main||DE||4980|916|N|
+sErmelo||NL||5230|562|N|
+sErmington||AU||-3381|15105|N|
+sErquelinnes||BE||5031|411|N|
+sErstein||FR||4842|766|N|
+sErtis|irtyshsk|KZ||5333|7546|N|
+sErumapalaiyam||IN||1163|7817|N|
+sEscaudain||FR||5033|334|N|
+sEschenbach||CH||4724|892|N|
+sEscuintla||MX||1532|-9266|N|
+sEshkanan||IR||2723|5361|N|
+sEslamabad||IR|Tahran Eyaleti|3556|5152|N|
+sEslohe||DE||5125|817|N|
+sEspañola||US||3599|-10608|N|
+sEsperanza||CU||2245|-8010|N|
+sEspírito Santo||BR||-633|-3531|N|
+sEssen||BE||5147|447|N|
+sEssex Junction||US||4449|-7311|N|
+sEstaimpuis||BE||5070|327|N|
+sEstanzuela||GT||1500|-8957|N|
+sEstreito de Câmara de Lobos||PT||3266|-1700|N|
+sEstrela d'Oeste||BR||-2029|-5040|N|
+sEstremoz||PT||3884|-759|N|
+sEtchojoa||MX||2691|-10963|N|
+sEte||NG||709|745|N|
+sEtelä-Hervanta||FI||6144|2386|N|
+sEtinan||NG||484|785|N|
+sEttimadai||IN||1089|7691|N|
+sEunice||US||3049|-9242|N|
+sEurajoki||FI||6120|2173|N|
+sEureka||US|Missouri|3850|-9063|N|
+sEvergreen||CA|Saskatchewan|5217|-10657|N|
+sEvergreen||US|Colorado|3963|-10532|N|
+sEverswinkel||DE||5193|785|N|
+sEx-hacienda de Xalpa||MX||1982|-9918|N|
+sExeter||US|New Hampshire|4298|-7095|N|
+sExeter||US|Kaliforniya|3630|-11914|N|
+sEybens||FR||4515|575|N|
+sÉcaussinnes-d'Enghien||BE||5057|417|N|
+sÉpinay-sur-Orge||FR||4867|231|N|
+sÉrico Cardoso||BR||-1342|-4214|N|
+sÉzanville||FR||4903|237|N|
+sEagle Point||US||4247|-12280|M|
+sEaglescliffe||GB||5453|-135|M|
+sEarlimart||US||3588|-11927|M|
+sEast Cowes||GB||5076|-129|M|
+sEast Foothills||US||3738|-12182|M|
+sEast Franklin||US||4049|-7447|M|
+sEast Gore||NZ||-4609|16895|M|
+sEast Grand Forks||US||4793|-9702|M|
+sEast Newton South||CA||4913|-12281|M|
+sEast Somerville||US||4239|-7108|M|
+sEast Wenatchee Bench||US||4743|-12028|M|
+sEast York||US||3997|-7669|M|
+sEaston||GB||5053|-245|M|
+sEaston||US|Connecticut|4125|-7330|M|
+sEaton||AU||-3332|11571|M|
+sEaton||US||3974|-8464|M|
+sEatons Hill||AU||-2734|15296|M|
+sEbenthal||AT||4661|1436|M|
+sEchague||PH||1671|12168|M|
+sEchi||CN||2914|10859|M|
+sEcht||NL||5111|587|M|
+sEdakkalathur||IN||1059|7612|M|
+sEdenbridge||GB||5119|7|M|
+sEdenburg||ZA||-2974|2594|M|
+sEdenville||ZA||-2755|2768|M|
+sEdgemere||US|Maryland|3924|-7645|M|
+sEdgewood||US|Kentucky|3902|-8458|M|
+sEdson||CA||5358|-11644|M|
+sEfringen-Kirchen||DE||4765|757|M|
+sEgekent||TR|İzmir|3851|2706|M|
+sEgestorf||DE||5229|952|M|
+sEgg||CH||4730|869|M|
+sEhningen||DE||4866|894|M|
+sEichlinghofen||DE||5148|741|M|
+sEil||DE||5089|708|M|
+sEiterfeld||DE||5077|980|M|
+sEjido San Lorenzo Cuauhtenco||MX||1930|-9975|M|
+sEklahra||IN||2220|7869|M|
+sEl Cerrillo Vista Hermosa||MX||1932|-9954|M|
+sEl Congo||SV||1391|-8950|M|
+sEl Cuervo||ES||3685|-604|M|
+sEl Dovio||CO||451|-7624|M|
+sEl Espinal||MX|Oaxaca|1649|-9504|M|
+sEl Espinal||MX|Oaxaca|1637|-9410|M|
+sEl Galpón||AR||-2538|-6465|M|
+sEl Golaa||TN||3348|901|M|
+sEl Higo||MX||2177|-9845|M|
+sEl Maamoura||TN||3646|1081|M|
+sEl Molar||ES||4073|-358|M|
+sEl Naranjito||MX||1800|-9461|M|
+sEl Paso||ES||2865|-1788|M|
+sEl Paujíl||CO||157|-7533|M|
+sEl Pino||MX||1935|-9895|M|
+sEl Pueblito||MX|Veracruz|1889|-9697|M|
+sEl Quebachal||AR||-2533|-6402|M|
+sEl Sauzal de Rodríguez||MX||3189|-11669|M|
+sEl Tumbador||GT||1486|-9193|M|
+sElandskraal||ZA||-2472|2941|M|
+sElattur||IN||1139|7731|M|
+sEleftherés||GR||4085|2425|M|
+sElhayi||IR||3165|4860|M|
+sElimäki||FI||6072|2647|M|
+sElkhorn||US|Nebraska|4134|-9626|M|
+sEllibou||CI||569|-451|M|
+sEllsworth||US||4454|-6842|M|
+sEllsworth Air Force Base||US||4414|-10308|M|
+sEllwood City||US||4086|-8029|M|
+sElmas||IT||3927|905|M|
+sElora||CA||4368|-8043|M|
+sElsenfeld||DE||4984|916|M|
+sElsmere||US|Kentucky|3901|-8460|M|
+sElwood||US|Indiana|4028|-8584|M|
+sElz||DE||5042|803|M|
+sElísio Medrado||BR||-1295|-3952|M|
+sEmbrun||CA||4528|-7527|M|
+sEmerson||US||4098|-7403|M|
+sEmiliano Zapata||MX|Hidalgo|1965|-9854|M|
+sEmirgazi||TR|Konya|3790|3384|M|
+sEmmer-Compascuum||NL||5281|705|M|
+sEmpuriabrava||ES||4225|312|M|
+sEmu Plains||AU||-3375|15067|M|
+sEnderby||GB||5259|-121|M|
+sEnsanche Luperón||DO||1850|-6990|M|
+sEnter||NL||5229|658|M|
+sEntrerríos||CO||657|-7552|M|
+sEnyellé||CG||281|1801|M|
+sEpalinges||CH||4655|667|M|
+sEphrata||US|Vaşington|4732|-11955|M|
+sEranapuram||IN||1156|7799|M|
+sErchie||IT||4044|1774|M|
+sErcilla||CL||-3806|-7237|M|
+sErcsi||HU||4725|1890|M|
+sErei||IN||2109|8653|M|
+sEriceira||PT||3896|-942|M|
+sEriyodu||IN||1052|7806|M|
+sErndtebrück||DE||5099|825|M|
+sErping||CN||2990|10616|M|
+sErseka|erseke|AL||4034|2068|M|
+sErskineville||AU||-3390|15119|M|
+sEruh||TR|Siirt|3774|4217|M|
+sEs Molinar||ES||3956|268|M|
+sEsashi||JP||4494|14258|M|
+sEscalon||US||3780|-12100|M|
+sEskiarab||UZ||4037|7142|M|
+sEsperanza||MX|Puebla|1886|-9738|M|
+sEssen||DE|Aşağı Saksonya|5272|794|M|
+sEssex||CA||4218|-8282|M|
+sEssey-lès-Nancy||FR||4870|623|M|
+sEstinnes-au-Val||BE||5041|410|M|
+sEstói||PT||3710|-789|M|
+sEstômbar||PT||3715|-849|M|
+sEu||FR||5005|142|M|
+sEuclides da Cunha Paulista||BR||-2256|-5259|M|
+sEusebio Ayala||PY||-2538|-5696|M|
+sEuxton||GB||5367|-268|M|
+sEvergreen||US|Montana|4823|-11428|M|
+sEverton Park||AU||-2741|15299|M|
+sEvinayong||GQ||144|1055|M|
+sEx-Rancho San Dimas||MX||1917|-9957|M|
+sExcelsior||ZA||-2894|2706|M|
+seManzana||ZA||-2595|3056|M|
+seMvelo||ZA||-2662|3066|M|
+sÉcouen||FR||4902|238|M|
+sÉvian-les-Bains||FR||4640|659|M|
+sÉvron||FR||4816|-40|M|
+sEa Sup||VN||1307|10789|L|
+sEagle||US|Colorado|3966|-10683|L|
+sEagle Mountain||US|Teksas|3289|-9744|L|
+sEasington||GB||5479|-136|L|
+sEast End||US||3455|-9234|L|
+sEast Farmingdale||US||4073|-7342|L|
+sEast Fremantle||AU||-3204|11577|L|
+sEast Glenville||US||4289|-7393|L|
+sEast Hespeler||CA||4343|-8030|L|
+sEast Hills||US||4079|-7363|L|
+sEast Leake||GB||5283|-118|L|
+sEast Newton North||CA||4914|-12281|L|
+sEast Perrine||US||2561|-8034|L|
+sEast Porterville||US||3606|-11898|L|
+sEast Rochester||US||4311|-7749|L|
+sEast Shoreham||US||4094|-7288|L|
+sEastbridge||CA||4351|-8051|L|
+sEastern Charlotte||CA||4510|-6679|L|
+sEastlakes||AU||-3393|15121|L|
+sEastleigh||ZA||-2613|2816|L|
+sEastwood||US||4230|-8555|L|
+sEatonton||US||3333|-8339|L|
+sEbeltoft||DK||5619|1068|L|
+sEberdingen||DE||4888|897|L|
+sEbermannstadt||DE||4978|1118|L|
+sEbersdorf||DE||5033|1115|L|
+sEbikro-Ndakro||CI||572|-311|L|
+sEcatzingo de Hidalgo||MX||1896|-9875|L|
+sEdam||NL||5251|505|L|
+sEden Glen||ZA||-2613|2817|L|
+sEden Isle||US||3023|-8980|L|
+sEdenderry||IE||5334|-705|L|
+sEdenkoben||DE||4928|813|L|
+sEdgewater Park||US||4007|-7490|L|
+sEdinboro||US||4187|-8013|L|
+sEdinburgh A||ZA||-2469|3118|L|
+sEdremit||TR|Van|3842|4326|L|
+sEelde||NL||5314|656|L|
+sEenhana||NA||-1749|1633|L|
+sEernegem||BE||5113|303|L|
+sEglin Village||US||3046|-8654|L|
+sEibenstock||DE||5049|1260|L|
+sEichendorf||DE||4863|1286|L|
+sEkangar Sarai||IN||2522|8523|L|
+sEl Alameyn|al alamayn;el alamein|EG||3083|2896|L|
+sEl Bahira||TN||3533|1100|L|
+sEl Battan||TN||3680|984|L|
+sEl Bordo||AR||-2466|-6510|L|
+sEl Campanario y Oradel||MX||2747|-9962|L|
+sEl Coacoyul||MX||1764|-10148|L|
+sEl Diez||MX||2472|-10745|L|
+sEl Factor||DO||1932|-6989|L|
+sEl Ghayra||MR||1720|-1224|L|
+sEl Ocotito||MX||1725|-9952|L|
+sEl Paso||CO||966|-7375|L|
+sEl Peñón||CO||899|-7395|L|
+sEl Piñón||CO||1040|-7482|L|
+sEl Plan||ES||3765|-102|L|
+sEl Progreso||GT||1436|-8985|L|
+sEl Rio||US||3424|-11916|L|
+sEl Rosario||CO||174|-7733|L|
+sEl Salvador||PH||856|12452|L|
+sEl Sauz||MX||2048|-10012|L|
+sEl Súchil||MX||1723|-10064|L|
+sEl Tambo||CO|Cauca|245|-7681|L|
+sEl Triunfo||HN||1312|-8700|L|
+sEl Triunfo ( El Cruce)||PE||-1649|-7185|L|
+sEl Águila||CO||491|-7604|L|
+sEl-Hamma-Djerid||TN||3401|815|L|
+sElassóna||GR||3989|2219|L|
+sElavagnon||TG||728|72|L|
+sElayirampannai||IN||927|7782|L|
+sEldivan||TR|Çankırı|4053|3350|L|
+sElin Pelin||BG||4267|2360|L|
+sElin-Yurt||RU||4367|4496|L|
+sEliot||US||4315|-7080|L|
+sElkins||US||3893|-7985|L|
+sElkins Park||US||4008|-7513|L|
+sEllettsville||US||3923|-8662|L|
+sEllrich||DE||5159|1066|L|
+sElmendorf Air Force Base||US||6126|-14963|L|
+sElne||FR||4260|297|L|
+sElorrio||ES||4313|-254|L|
+sElsa||US||2629|-9799|L|
+sElsloo||NL||5095|577|L|
+sEltham North||AU||-3770|14515|L|
+sElzach||DE||4817|807|L|
+sEmbrach||CH||4751|859|L|
+sEmbrun||FR||4456|650|L|
+sEmgwenya||ZA||-2564|3032|L|
+sEmiliano Zapata (Santo Domingo)||MX||1958|-9979|L|
+sEmlichheim||DE||5261|685|L|
+sEmmerhout||NL||5279|694|L|
+sEmmett||US||4387|-11650|L|
+sEncs||HU||4833|2113|L|
+sEndirey||RU||4316|4665|L|
+sEnfield||CA||4494|-6354|L|
+sEngenheiro Navarro||BR||-1728|-4395|L|
+sEnkenbach-Alsenborn||DE||4948|790|L|
+sEno||FI||6281|3015|L|
+sEnsdorf||DE||4930|678|L|
+sEnsisheim||FR||4787|735|L|
+sEntraigues-sur-la-Sorgue||FR||4400|493|L|
+sEntre-Deux||RE||-2123|5547|L|
+sEnying||HU||4693|1824|L|
+sEphraim||US||3936|-11159|L|
+sEpuni||NZ||-4120|17493|L|
+sEreré||BR||-603|-3835|L|
+sErgoldsbach||DE||4869|1220|L|
+sErgué-Gabéric||FR||4800|-402|L|
+sErin Woods||CA||5102|-11397|L|
+sErskine Park||AU||-3381|15080|L|
+sErval Seco||BR||-2755|-5350|L|
+sErzhausen||DE||4996|865|L|
+sEs Castell||ES||3988|429|L|
+sEs Somaa||TN||3654|1078|L|
+sEsens||DE||5365|761|L|
+sEslamiyeh||IR||3405|5822|L|
+sEsparragal||ES||3803|-108|L|
+sEsperantina||BR|Tocantins|-534|-4851|L|
+sEspírito Santo do Dourado||BR||-2205|-4595|L|
+sEsqueda||MX||3073|-10959|L|
+sEssingen||DE||4881|1003|L|
+sEstación Bamoa||MX||2571|-10831|L|
+sEstación Santa Engracia||MX||2402|-9920|L|
+sEston||GB||5456|-114|L|
+sEstrela do Sul||BR||-1875|-4769|L|
+sEtchujima||JP||3567|13979|L|
+sEtowah||US||3532|-8259|L|
+sEttelbruck||LU||4985|610|L|
+sEttrick||US||3724|-7743|L|
+sEudora||US||3894|-9510|L|
+sEverman||US||3263|-9729|L|
+sEwa Villages-Honouliuli||US||2135|-15805|L|
+sExeter||US|Rhode Island|4158|-7154|L|
+sEyguières||FR||4369|503|L|
+sEyyal||IN||1066|7612|L|
+sel Coll||ES||4142|215|L|
+sÉguilles||FR||4357|536|L|
+sÉmerainville||FR||4881|262|L|
+sÉpône||FR||4895|182|L|
+sÉtréchy||FR||4849|219|L|
+sEadestown||IE||5320|-658|K|
+sEagle Vale||AU||-3404|15081|K|
+sEaglehawk||AU||-3672|14425|K|
+sEarls Barton||GB||5227|-75|K|
+sEast Albury||AU||-3608|14693|K|
+sEast Alton||US||3888|-9011|K|
+sEast Aurora||US||4277|-7861|K|
+sEast Ballina||AU||-2886|15359|K|
+sEast Brisbane||AU||-2748|15304|K|
+sEast Cannington||AU||-3201|11596|K|
+sEast Falmouth||US||4158|-7056|K|
+sEast Garden City||US||4073|-7360|K|
+sEast Horsley||GB||5127|-43|K|
+sEast Melbourne||AU||-3782|14499|K|
+sEast Pasadena||US||3414|-11807|K|
+sEast Port Orchard||US||4752|-12262|K|
+sEast Tilbury||GB||5148|42|K|
+sEast Toowoomba||AU||-2757|15197|K|
+sEast Wittering||GB||5077|-87|K|
+sEastham||US||4183|-6997|K|
+sEastwick||US||3989|-7524|K|
+sEaton Socon||GB||5222|-29|K|
+sEbensfeld||DE||5007|1096|K|
+sEbstorf||DE||5303|1042|K|
+sEchallens||CH||4664|663|K|
+sEchaporã||BR||-2243|-5020|K|
+sEchzell||DE||5039|889|K|
+sEckbolsheim||FR||4858|769|K|
+sEco Sanctuary||MY||294|10154|K|
+sEcroignard||MU||-2023|5774|K|
+sEden Glen Ext 60||ZA||-2613|2816|K|
+sEdertal||DE||5117|908|K|
+sEdgemoor||US||3975|-7550|K|
+sEdgerton||US||4284|-8907|K|
+sEdgeworth||AU||-3293|15162|K|
+sEdissiya||RU||4405|4454|K|
+sEdithvale||AU||-3804|14511|K|
+sEdna||US||2898|-9665|K|
+sEfpálio||GR||3842|2193|K|
+sEggesin||DE||5368|1409|K|
+sEggolsheim||DE||4977|1106|K|
+sEgremont||GB||5448|-353|K|
+sEgyek||HU||4763|2090|K|
+sEhrenfriedersdorf||DE||5065|1297|K|
+sEhuasso||CI||633|-344|K|
+sEichwalde||DE||5237|1362|K|
+sEilabun||IL||3284|3540|K|
+sEinfeld||DE||5412|999|K|
+sEinhausen||DE||4968|855|K|
+sEirol||PT||4061|-854|K|
+sEisfeld||DE||5043|1091|K|
+sEixo||PT||4063|-857|K|
+sEjido Benito Juárez||MX||3015|-10688|K|
+sEkinözü||TR|Kahramanmaraş|3806|3719|K|
+sEksaarde||BE||5115|397|K|
+sEksel||BE||5115|539|K|
+sEkulindeni||ZA||-2605|3102|K|
+sEkáli||GR||3811|2384|K|
+sEl Altet||ES||3827|-54|K|
+sEl Cóporo||MX||1928|-9984|K|
+sEl Granada||US||3750|-12247|K|
+sEl Ksour||TN||3590|888|K|
+sEl Oro de Hidalgo||MX||1980|-10013|K|
+sEl Porvenir||MX||2075|-10524|K|
+sEl Realejo||NI||1254|-8717|K|
+sEl Refugio||MX||2067|-10374|K|
+sEl Rincón Citlaltépetl||MX||1916|-9789|K|
+sEl Rosal||CO||485|-7426|K|
+sEl Rosario||SV||1350|-8903|K|
+sEl Triunfo||MX|Tabasco|1792|-9117|K|
+sEl Triunfo||MX|Chiapas|1620|-9186|K|
+sEl Valle||DO||1898|-6938|K|
+sElburn||US||4189|-8847|K|
+sElderslie||GB||5583|-449|K|
+sEldorado at Santa Fe||US||3553|-10593|K|
+sEldridge||US||4166|-9058|K|
+sEleebana||AU||-3299|15164|K|
+sElek||HU||4653|2125|K|
+sElelim||ID||-376|13971|K|
+sElena||BG||4293|2588|K|
+sElermore Vale||AU||-3292|15168|K|
+sElexalde||ES||4341|-294|K|
+sEllerau||DE||5376|993|K|
+sEllerslie||CA||5343|-11346|K|
+sEllezelles||BE||5074|368|K|
+sElm Grove||US||4304|-8808|K|
+sElsmere||US|Delaware|3974|-7560|K|
+sEltmann||DE||4997|1067|K|
+sElva||EE||5822|2642|K|
+sElverta||US||3871|-12146|K|
+sEmam Shahr||IR||2845|5315|K|
+sEmamzadeh Abdollah||IR||3641|5231|K|
+sEmba||CY||3481|3242|K|
+sEmboscada||PY||-2512|-5735|K|
+sEmbourg||BE||5059|561|K|
+sEmei||TW||2469|12102|K|
+sEmerald||AU|Victoria|-3793|14544|K|
+sEmiliano Zapata||MX|Nuevo León|2591|-10028|K|
+sEmiliano Zapata||MX|Aşağı Kaliforniya|3075|-11600|K|
+sEmmering||DE||4818|1128|K|
+sEmmermeer||NL||5280|689|K|
+sEmporia||US|Virjinya|3669|-7754|K|
+sEmskirchen||DE||4955|1071|K|
+sEmőd||HU||4793|2082|K|
+sEncanto||BR||-611|-3831|K|
+sEngel-Yurt||RU||4333|4636|K|
+sEngineer||KE||-61|3658|K|
+sEngis||BE||5058|540|K|
+sEnglewood Cliffs||US||4089|-7395|K|
+sEnguera||ES||3898|-69|K|
+sEnoch||US||3777|-11302|K|
+sEnola||US||4029|-7693|K|
+sEnrique Villanueva||PH||928|12365|K|
+sEnriquillo||DO||1790|-7123|K|
+sEnéas Marques||BR||-2594|-5316|K|
+sEppertshausen||DE||4995|885|K|
+sEquador||BR||-694|-3672|K|
+sErbendorf||DE||4984|1205|K|
+sErbiceni||RO||4727|2723|K|
+sErdweg||DE||4833|1130|K|
+sErdőkertes||HU||4767|1931|K|
+sErnée||FR||4830|-93|K|
+sErps-Kwerps||BE||5090|456|K|
+sErtingen||DE||4810|947|K|
+sErwin||US||3615|-8242|K|
+sEsbly||FR||4891|281|K|
+sEscalquens||FR||4352|156|K|
+sEsentepe||TR|İzmir|3851|2706|K|
+sEskhar||UA||4980|3659|K|
+sEslamabad||IR|Hürmüzgan Eyaleti|2738|5716|K|
+sEsperalvillo||DO||1882|-7004|K|
+sEsperanza||PH|Agusan del Sur|868|12565|K|
+sEsperanza||PH|Sultan Kudarat|672|12452|K|
+sEspoonlahden keskus||FI||6015|2466|K|
+sEstación Huehuetán||MX||1501|-9241|K|
+sEstación Naranjo||MX||2581|-10848|K|
+sEstaires||FR||5065|273|K|
+sEstancias de Florida||PR||1837|-6657|K|
+sEstação||BR||-2791|-5226|K|
+sEstebanía||DO||1846|-7064|K|
+sEstes Park||US||4038|-10552|K|
+sEstherville||US||4340|-9483|K|
+sEucalyptus Hills||US||3288|-11695|K|
+sEureka||US|Illinois|4072|-8927|K|
+sEutingen an der Enz||DE||4891|875|K|
+sEvansdale||CA||5361|-11348|K|
+sEverton Hills||AU||-2739|15297|K|
+sEwa Villages||US||2134|-15804|K|
+sExaplátanos||GR||4098|2213|K|
+sExeter||US|Pensilvanya|4132|-7582|K|
+sExtrema||BR|Rondônia|-977|-6636|K|
+seMakhazeni B||ZA||-2495|3137|K|
+sÉgletons||FR||4541|205|K|
+sEagleton Village||US||3580|-8393|J|
+sEarlswood||GB||5123|-18|J|
+sEast Boldon||GB||5494|-143|J|
+sEast End||KY||1930|-8112|J|
+sEast End Village||AI||1823|-6300|J|
+sEast Kapolei||US||2136|-15805|J|
+sEast Lismore||AU||-2883|15329|J|
+sEast Moriches||US||4081|-7276|J|
+sEast Tamworth||AU||-3109|15094|J|
+sEastman||US||3220|-8318|J|
+sEaton Rapids||US||4251|-8466|J|
+sEbersbach||DE|Saksonya|5123|1365|J|
+sEbimpe||CI||550|-408|J|
+sEbon||MH||458|16870|J|
+sEboué||CI||534|-313|J|
+sEbreichsdorf||AT||4796|1641|J|
+sEceabat||TR|Çanakkale|4018|2636|J|
+sEcka||RS||4532|2044|J|
+sEckersdorf||DE||5003|1140|J|
+sEdens Landing||AU||-2770|15317|J|
+sEdgewater||US|Colorado|3975|-10506|J|
+sEdinburgh of the Seven Seas||SH||-3707|-1231|J|
+sEdwinstowe||GB||5319|-106|J|
+sEgilsstaðir||IS||6527|-1439|J|
+sEgling||DE||4792|1151|J|
+sEibau||DE||5098|1466|J|
+sEjido Hermosillo||MX||3251|-11492|J|
+sEke||BE||5096|364|J|
+sEl Aargub||EH||2361|-1587|J|
+sEl Bosque||MX||1706|-9272|J|
+sEl Burgo de Osma||ES||4159|-307|J|
+sEl Castillo||MX||1955|-9687|J|
+sEl Cerrito Corona||US||3384|-11752|J|
+sEl Coronil||ES||3708|-563|J|
+sEl Molino||CO||1065|-7292|J|
+sEl Porvenir||PA||955|-7895|J|
+sEleanor Roosevelt||PR||1842|-6606|J|
+sElenzué||CI||681|-410|J|
+sElewijt||BE||5096|450|J|
+sElizabeth Bay||AU||-3387|15123|J|
+sElizabeth Downs||AU||-3470|13869|J|
+sElmpt||DE||5121|615|J|
+sElsterberg||DE||5061|1217|J|
+sEmpire Park||CA||5348|-11350|J|
+sEnchanted Lake||US||2138|-15774|J|
+sEnewetak||MH||1135|16234|J|
+sEnfield||AU||-3485|13860|J|
+sEnoggera||AU||-2743|15297|J|
+sEntablado||PH||1529|12086|J|
+sEntre Folhas||BR||-1963|-4223|J|
+sEraan||PH||906|11770|J|
+sEremo||IT||4513|1074|J|
+sErmineskin||CA||5346|-11350|J|
+sErnei||RO||4661|2464|J|
+sErpe||BE||5094|397|J|
+sEschen||LI||4721|952|J|
+sEsperanza||PH|Leyte|1070|12431|J|
+sEstación Camet||AR||-3789|-5761|J|
+sEstavayer-le-Lac||CH||4685|685|J|
+sEsterwegen||DE||5299|763|J|
+sEvansville||US|Wisconsin|4278|-8930|J|
+sEvatt||AU||-3521|14907|J|
+sEx-Hacienda Santa Inés||MX||1971|-9907|J|
+sEydhafushi||MV||510|7307|J|
+seMkhuze||ZA||-2762|3203|J|
+sÉgly||FR||4858|222|J|
+sÉpernon||FR||4861|167|J|
+sÉtalle||BE||4967|560|J|

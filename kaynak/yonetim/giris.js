@@ -1,19 +1,39 @@
-// Giriş, ilk kurulum, davet ve şifre yenileme ekranları. Arka plan bir konteynerin arka kapağıdır; giriş yapılınca açılır.
+// Giriş, ilk kurulum, davet ve şifre yenileme ekranları. Arka plan mühürlü bir konteynerin arka kapağıdır; giriş yapılınca mühür kopar, kapılar açılır, içeri girilir.
 import { h, iste, kapi, sifreOzeti, pencere, formPenceresi, alan, haber, indir } from './arac.js';
 
-/* ---------- kapak ---------- */
+/* ---------- mühürlü kapak ---------- */
 const kanat = (yan, ic) => h('div', { class: `kanat ${yan}` }, h('i', { class: 'cubuk' }), h('i', { class: 'cubuk' }), ic);
-/** Konteyner kapağının önünde duran kâğıt. ac(): kapıları açar, arkadaki panel görünür. */
+const sv = (ad, oz, ...ic) => { const e = document.createElementNS('http://www.w3.org/2000/svg', ad); for (const [k, v] of Object.entries(oz)) e.setAttribute(k, v); e.append(...ic); return e; };
+/** Cıvatalı mühür: iki kapağı tutan demirden geçer, kâğıt da ona asılıdır */
+const muhur = () => {
+  const d = (x, y, w, b, fill, ek = {}) => sv('rect', { x, y, width: w, height: b, fill, ...ek }), yazi = (m, y, boy) => { const t = sv('text', { x: 60, y, 'text-anchor': 'middle', 'font-size': boy, fill: '#10242b' }); t.textContent = m; return t; };
+  return sv('svg', { class: 'muhur', viewBox: '0 0 120 128', 'aria-hidden': 'true' },
+    sv('g', { class: 'mh-demir' }, d(6, 26, 108, 24, '#7d9096', { rx: 3 }), d(6, 26, 108, 9, '#c9d5d7', { rx: 3 }), ...[17, 103].map((x) => sv('circle', { cx: x, cy: 38, r: 4.5, fill: '#4f6168' })), d(48, 20, 24, 36, '#aebdc1', { rx: 4 }), d(54, 27, 12, 22, '#20272a', { rx: 2 })),
+    sv('g', { class: 'mh-alt' }, d(57, 38, 6, 32, '#e6eeee'), d(57, 38, 2, 32, '#aebdc1'), d(41, 66, 38, 54, '#efb32a', { rx: 6 }), d(41, 66, 7, 54, 'rgba(255,255,255,.4)', { rx: 3 }), d(41, 72, 38, 2.5, 'rgba(0,0,0,.25)'), d(41, 111, 38, 2.5, 'rgba(0,0,0,.25)'), yazi('EMRU', 90, 8.6), yazi('2612', 103, 10.4)),
+    sv('g', { class: 'mh-ust' }, d(57, 14, 6, 24, '#e6eeee'), d(57, 14, 2, 24, '#aebdc1'), d(44, 4, 32, 14, '#efb32a', { rx: 5 }), d(44, 4, 32, 5, 'rgba(255,255,255,.45)', { rx: 3 })),
+    sv('g', { class: 'mh-catlak', stroke: '#fff', 'stroke-width': 4, 'stroke-linecap': 'round' }, ...[[42, 38, 26, 38], [47, 28, 36, 17], [47, 48, 36, 59], [78, 38, 94, 38], [73, 28, 84, 17], [73, 48, 84, 59]].map(([x1, y1, x2, y2]) => sv('line', { x1, y1, x2, y2 }))));
+};
+const GOZ = 1200, BOY = 1150; // bakış uzaklığı ve konteynerin derinliği, piksel (panel.css'teki .ic ile aynı)
+/** Kapağa mühürle asılı kâğıt. ac(): mühür kopar, kapılar açılır, arkadaki panele konteynerin içinden girilir. sars(): giriş olmadı, mühür yerinde */
 export function kapak(ic) {
-  const kagit = h('main', { class: 'kagit' }, ic);
+  const kagit = h('main', { class: 'kagit' }, ic), asili = h('div', { class: 'asili' }, muhur(), kagit), sahne = h('div', { class: 'ic-sahne' }, ['sol', 'sag', 'taban', 'tavan'].map((y) => h('i', { class: `duvar ${y}` })));
   const d = h('div', { class: 'kapak' },
+    h('div', { class: 'ic', 'aria-hidden': 'true' }, sahne),
     h('div', { class: 'kapilar', 'aria-hidden': 'true' }, kanat('sol', h('p', { class: 'kanat-ad' }, 'Emre İpekçi')), kanat('sag', h('p', { class: 'kanat-no' }, 'EMRU 202612 4', h('br'), '45G1'))),
-    h('div', { class: 'kagit-yer' }, kagit));
-  return { d, kagit, ac: () => new Promise((ok) => {
-    const bitir = () => { d.remove(); ok(); };
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return bitir();
-    d.inert = true; d.classList.add('aciliyor'); setTimeout(bitir, 1250);
-  }) };
+    h('div', { class: 'kagit-yer' }, asili));
+  const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  return { d, kagit,
+    sars() { if (sakin) return; asili.classList.remove('sarsil'); void asili.offsetWidth; asili.classList.add('sarsil'); },
+    ac: () => new Promise((ok) => {
+      const panel = document.querySelector('.panel'); let A = [], bitti = false; const OLAY = ['pointerdown', 'click', 'keydown'];
+      const bitir = () => { if (bitti) return; bitti = true; for (const a of A) a.cancel(); panel?.classList.remove('iceride'); d.remove(); setTimeout(() => OLAY.forEach((o) => removeEventListener(o, atla, true)), 350); ok(); };
+      const atla = (e) => { e.preventDefault(); e.stopPropagation(); bitir(); }; // dokunan ya da bir tuşa basan beklemez
+      if (sakin) return bitir(); OLAY.forEach((o) => addEventListener(o, atla, true)); d.inert = true; d.classList.add('aciliyor'); panel?.classList.add('iceride');
+      // içeri giriş: duvarlar bakana doğru gelir, arka duvar yerine duran panel aynı perspektifle büyür
+      const E = Array.from({ length: 41 }, (_, i) => { const t = i / 40; return t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2; }), Z = { duration: 1150, delay: 1000, fill: 'both' };
+      A = [sahne.animate(E.map((e) => ({ transform: `translateZ(${(BOY * e).toFixed(1)}px)` })), Z), panel?.animate(E.map((e) => ({ transform: `scale(${(GOZ / (GOZ + BOY * (1 - e))).toFixed(4)})` })), Z)].filter(Boolean);
+      A[0].finished.then(bitir, () => {}); setTimeout(bitir, 2700);
+    }) };
 }
 
 /* ---------- ortak parçalar ---------- */
@@ -32,7 +52,7 @@ function form(ic, dugme, gonder, alt) {
   const hata = h('p', { class: 'hata', role: 'alert' }), d = h('button', { type: 'submit', class: 'dugme petrol' }, dugme);
   const f = h('form', { novalidate: true, onsubmit: async (e) => {
     e.preventDefault(); if (d.disabled) return; d.disabled = true; d.textContent = 'Bekleyin…'; hata.textContent = '';
-    try { await gonder(); } catch (x) { if (!x?.vazgecildi) hata.textContent = x.message; } d.disabled = false; d.textContent = dugme;
+    try { await gonder(); } catch (x) { if (!x?.vazgecildi) { hata.textContent = x.message; f.dispatchEvent(new Event('olmadi', { bubbles: true })); } } d.disabled = false; d.textContent = dugme;
   } }, ic, hata, h('div', { class: 'dugmeler' }, d, alt));
   f.gonder = () => f.requestSubmit(); return f;
 }
@@ -124,7 +144,7 @@ function girisFormu(bitti, { baslik = 'Yönetim', kullanici = '' } = {}) {
 
 /** Tam sayfa giriş. Giriş yapılınca hazirla(hesap) paneli arkaya kurar, sonra kapılar açılır. */
 export function girisEkrani(kok, hazirla) {
-  const k = kapak(null); k.kagit.append(girisFormu(async (hesap) => { await hazirla(hesap); await k.ac(); })); kok.append(k.d); k.d.querySelector('input')?.focus();
+  const k = kapak(null); k.d.addEventListener('olmadi', k.sars); k.kagit.append(girisFormu(async (hesap) => { await hazirla(hesap); await k.ac(); })); kok.append(k.d); k.d.querySelector('input')?.focus();
 }
 
 /** Çalışırken oturum kapandı ya da şifre yeniden soruluyor: yazılanlar kaybolmadan pencere içinde giriş */

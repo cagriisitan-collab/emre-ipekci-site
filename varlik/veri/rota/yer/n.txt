@@ -1,0 +1,3170 @@
+sNanjing|nanjing jiangsu|CN||3206|11878|1|
+sNew York|new york city;new york newark|US||4071|-7401|0|
+lAuckland Limanı||NZ||-3684|17477|y|NZAKL
+lLagos Limanı||NG||640|340|y|NGLOS
+lNagoya Limanı||JP||3507|13687|y|JPNGO
+lNapoli Limanı|naples|IT||4083|1428|y|ITNAP
+lNew Orleans Limanı||US||2995|-9005|y|USMSY
+lNew York Limanı||US||4067|-7414|y|USNYC
+lNorfolk Limanı|virginia beach|US||3685|-7630|y|USORF
+lNovorossiysk Limanı||RU||4472|3778|y|RUNVS
+lOslo Limanı||NO||5990|1075|y|NOOSL
+lRotterdam Limanı||NL||5195|405|y|NLRTM
+sNairobi||KE||-128|3682|w|
+sNew Taipei|new taipei city|TW||2506|12146|w|
+sNew Territories||HK||2242|11411|w|
+sNanning||CN||2282|10832|v|
+sNingbo||CN||2988|12155|v|
+lLekki Limanı|lagos|NG||642|401|u|NGLKK
+lLyttelton Limanı|christchurch|NZ||-4361|17272|u|NZLYT
+lNhava Sheva Limanı|mumbai|IN||1895|7295|u|INNSA
+lNingbo Limanı||CN||2994|12185|u|CNNGB
+lTauranga Limanı||NZ||-3763|17617|u|NZTRG
+lWalvis Bay Limanı||NA||-2295|1450|u|NAWVB
+sNagoya||JP||3518|13691|t|
+sNagpur||IN||2115|7908|t|
+sNanchang||CN||2868|11585|t|
+sNavi Mumbai||IN||1904|7302|t|
+sNantong||CN|Jiangsu|3203|12087|s|
+sNanchong||CN||3080|10608|r|
+sNanyang|nanyang henan|CN|Henan|3301|11255|r|
+sAstana|nur sultan|KZ||5118|7145|q|
+lNagazaki Limanı|nagasaki;kumamoto|JP||3272|12985|q|JPNGS
+sNajafgarh||IN||2861|7698|q|
+sNashik||IN||2000|7379|q|
+lNewcastle Limanı||AU||-3292|15178|q|AUNTL
+sNovosibirsk||RU||5502|8293|q|
+lNuevitas Bay Limanı||CU||2155|-7727|q|CUNVT
+lTeesport Limanı|newcastle upon tyne|GB||5465|-113|q|GBTEE
+lWellington Limanı||NZ||-4128|17478|q|NZWLG
+sN'Djamena|n djamnna|TD||1211|1504|p|
+sNeijiang||CN||2958|10506|p|
+sNiamey||NE||1351|211|p|
+sNijniy Novgorod|nizhniy novgorod;nizhny novgorod;gor kiy nizhniy novgorod novgorod|RU||5633|4400|p|
+sNowrangapur||IN||1923|8255|p|
+sNuakşot|nouakchott|MR||1809|-1598|p|
+sCiudad Nezahualcoyotl|nezahualcoyotl|MX||1940|-9901|o|
+sNapoli|naples|IT||4085|1427|n|
+sNatal||BR||-580|-3521|n|
+sNaucalpan de Juárez||MX||1948|-9924|n|
+sNay Pyi Taw|naypyidaw|MM||1974|9613|n|
+sNova Iguaçu||BR||-2276|-4345|n|
+lBergen Limanı||NO||6040|530|m|NOBGO
+lBlyth Limanı|newcastle upon tyne|GB||5512|-150|m|GBBLY
+lBonny Limanı|port harcourt|NG||445|717|m|NGBON
+lDordrecht Limanı|rotterdam|NL||5182|465|m|NLDOR
+lDrammen Limanı|oslo|NO||5973|1025|m|NODRM
+lHammerfest Limanı||NO||7067|2367|m|NOHFT
+lHarstad Limanı||NO||6880|1655|m|NOHRD
+lHorten Limanı|oslo|NO||5942|1050|m|NOHOR
+lKårstø Limanı||NO||5927|552|m|NOKAR
+lMongstad Limanı||NO||6083|504|m|NOMON
+sNamangan||UZ||4100|7167|m|
+sNampula||MZ||-1512|3927|m|
+lNantes Limanı||FR||4720|-157|m|FRNTE
+sNarela||IN||2885|7709|m|
+sNashville|nashville davidson|US|Tennessee|3617|-8678|m|
+lNassau Limanı||BS||2508|-7735|m|BSNAS
+lNew Mangalore Limanı|mangaluru|IN||1292|7482|m|INNML
+lNew Westminster Limanı|vancouver|CA||4920|-12292|m|CANWE
+lNewport Limanı|bristol|GB||5155|-298|m|GBNPT
+lNewport News Limanı|virginia beach|US||3697|-7643|m|USNNS
+sNiigata||JP||3792|13904|m|
+lNiigata Limanı|niigata ko|JP||3792|13905|m|JPKIJ
+lNorrköping Limanı||SE||5858|1620|m|SENRK
+lNouadhibou Limanı||MR||2092|-1705|m|MRNDB
+lSaint-Nazaire Limanı|st nazaire;nantes|FR||4728|-220|m|FRSNR
+lStavanger Limanı||NO||5897|575|m|NOSVG
+lTerneuzen Limanı|bruksel|NL||5135|382|m|NLTNZ
+lTromsø Limanı||NO||6965|1897|m|NOTOS
+lTynemouth Limanı|newcastle upon tyne|GB||5500|-140|m|GBTYM
+lVlissingen Limanı|anvers|NL||5145|360|m|NLVLI
+lYokkaichi Limanı|nagoya|JP||3497|13663|m|JPYKK
+sNdola||ZM||-1296|2864|l|
+sNew Kingston||JM||1801|-7678|l|
+sNew South Memphis||US||3509|-9006|l|
+sNha Trang||VN||1225|10919|l|
+sNaberejnıye Çelnı|naberezhnyye chelny;naberezhnye chelny|RU||5574|5242|k|
+sNakuru||KE||-31|3607|k|
+sNanded||IN||1916|7731|k|
+sNansana||UG||36|3253|k|
+sNasiriye|nasiriyah;nasiriya;an nasiriyah|IQ||3106|4626|k|
+sNecef|najaf;an najaf|IQ||3203|4435|k|
+sNecran|najran|SA||1749|4413|k|
+sNellore||IN||1445|7999|k|
+sNewcastle||AU||-3293|15178|k|
+sNilüfer||TR|Bursa|4021|2892|k|
+sNishinomiya||JP||3472|13533|k|
+sNovokuznetsk||RU||5376|8714|k|
+sNyala|niyala|SD||1205|2488|k|
+sNürnberg|nuremberg|DE||4945|1108|k|
+sJoinville|norte nordeste catarinense|BR||-2630|-4885|j|
+sNagazaki|nagasaki|JP|Nagasaki|3275|12988|j|
+sNam Dinh||VN||2043|10618|j|
+sNamp'o|nampho;n ampo|KP||3874|12541|j|
+sNanping||CN|Fujian|2664|11817|j|
+sNazret|adama|ET||855|3927|j|
+sNewcastle||ZA||-2776|2993|j|
+sNingde|jiaocheng|CN||2666|11952|j|
+sNiterói||BR||-2288|-4310|j|
+sNova Vida||AO||-891|1322|j|
+sNuevo Laredo||MX||2748|-9952|j|
+hAeroparque Jorge Newbery Havalimanı|jorge;newbery;buenos aires|AR|Buenos Aires|-3456|-5842|i|AEP
+hAl Najaf Havalimanı|necef;najaf|IQ|Necef|3199|4441|i|NJF
+hAlykel Havalimanı|norilsk|RU|Norilsk|6931|8733|i|NSK
+hAntonio Agostinho-Neto Havalimanı|neto;pointe noire;agostinho|CG|Pointe-Noire|-482|1189|i|PNR
+lArendal Limanı||NO||5845|878|i|NOARE
+hAstrahan Narimanovo Boris M. Kustodiev Havalimanı|boris;kustodiev;narimanovo;astrakhan|RU||4628|4801|i|ASF
+hBelgrad Nikola Tesla Havalimanı|nikola;belgrade;tesla|RS||4482|2031|i|BEG
+lBluff Limanı|bluff harbor|NZ||-4660|16833|i|NZBLU
+lBrevik Limanı||NO||5907|970|i|NOBVK
+hBuffalo Niagara Havalimanı|niagara|US||4294|-7873|i|BUF
+hBujumbura Melchior Ndadaye Havalimanı|melchior;ndadaye|BI||-332|2932|i|BJM
+lBåtsfjord Limanı||NO||7063|2974|i|NOBJF
+hCam Ranh Havalimanı|ranh;nha trang nha trang aiurportcam ranh|VN|Nha Trang/nha Trang aiurportCam Ranh|1200|10922|i|CXR
+hChubu Centrair Havalimanı|centrair;tokoname|JP|Tokoname|3486|13680|i|NGO
+hCincinnati Northern Kentucky Havalimanı|kentucky;northern;cincinnati covington|US||3905|-8467|i|CVG
+hCongonhas–Deputado Freitas Nobre Havalimanı|sao paulo;nobre;freitas;deputado|BR|São Paulo|-2363|-4665|i|CGH
+lCorinto Limanı||NI||1248|-8717|i|NICIO
+hDa Nang Havalimanı|nang|VN||1604|10820|i|DAD
+lDelfzijl Limanı||NL||5333|693|i|NLDZL
+lDen Helder Limanı||NL||5297|478|i|NLDHR
+hDenpasar I Gusti Ngurah Rai Havalimanı|ngurah;kuta;gusti|ID|Kuta|-875|11517|i|DPS
+hDiori Hamani Havalimanı|niamey;hamani|NE|Niamey|1348|218|i|NIM
+hDr. Antonio Agostinho Neto Havalimanı|neto;luanda;antonio;agostinho|AO|Luanda|-905|1350|i|NBJ
+hDr. Babasaheb Ambedkar Havalimanı|nagpur;ambedkar;babasaheb|IN|Nagpur|2109|7905|i|NAG
+hEast Midlands Havalimanı|nottingham;midlands|GB|Nottingham|5283|-133|i|EMA
+lEemshaven Limanı||NL||5345|683|i|NLEEM
+hEmperor Nicholas II Murmansk Havalimanı|murmansk;nicholas|RU||6878|3275|i|MMK
+lFagerstrand Limanı||NO||5973|1058|i|NOFAX
+hFelipe Ángeles Havalimanı|meksiko;mexico city;angeles|MX|Meksiko|1974|-9902|i|NLU
+lFlekkefjord Limanı|flekkefjorden|NO||5826|666|i|NOFFD
+lFredrikstad Limanı||NO||5918|1095|i|NOFRK
+hFua'amotu Havalimanı|nuku alofa;amotu|TO|Nuku'alofa|-2124|-17515|i|TBU
+lGisborne Limanı||NZ||-3867|17803|i|NZGIS
+lHalden Limanı||NO||5912|1138|i|NOHAL
+hHang Nadim Havalimanı|nadim;batam|ID|Batam|112|10412|i|BTH
+hHarry Mwanga Nkumbula Havalimanı|mwanga;livingstone;nkumbula|ZM|Livingstone|-1782|2582|i|LVI
+lHarøysund Limanı||NO||6289|696|i|NOHRS
+lHaugesund Limanı||NO||5941|525|i|NOHAU
+lHonningsvåg Limanı||NO||7098|2595|i|NOHVG
+lIJmuiden Limanı||NL||5247|458|i|NLIJM
+hIndira Gandhi Havalimanı|gandhi;new delhi;yeni delhi|IN|Yeni Delhi|2856|7710|i|DEL
+hIreland West Knock Havalimanı|knock;charlestown|IE|Charlestown|5391|-882|i|NOC
+hJezkazgan National Havalimanı|zhezkazgan;national|KZ||4771|6774|i|DZN
+hJohn F. Kennedy Havalimanı|new york;kennedy|US|New York|4064|-7378|i|JFK
+hJomo Kenyatta Havalimanı|nairobi;kenyatta|KE|Nairobi|-132|3693|i|NBO
+hJoshua Mqabuko Nkomo Havalimanı|bulawayo;nkomo;mqabuko|ZW|Bulawayo|-2002|2862|i|BUQ
+hJulius Nyerere Havalimanı|dar es salaam;darusselam;nyerere|TZ|Darüsselam|-687|3921|i|DAR
+hKandiye Nikos Kazantzakis Havalimanı|heraklion;nikos;kazantzakis|GR||3534|2518|i|HER
+lKarlovasi Limanı|neon karlovas|GR||3780|2668|i|GRKAR
+lKirkenes Limanı||NO||6973|3007|i|NOKKN
+hKochi Ryoma Havalimanı|nankoku;ryoma|JP|Nankoku|3355|13367|i|KCZ
+lKristiansand Limanı||NO||5814|801|i|NOKRS
+lKristiansund Limanı||NO||6311|774|i|NOKSU
+hLa Tontouta Havalimanı|noumea;tontouta|NC|Nouméa|-2201|16621|i|NOU
+hLaGuardia Havalimanı|new york|US|New York|4078|-7387|i|LGA
+lLakselv Limanı||NO||6736|1559|i|NOLVG
+lLarvik Limanı||NO||5904|1003|i|NOLAR
+hLouis Armstrong New Orleans Havalimanı|armstrong;orleans;new orleans|US||2999|-9026|i|MSY
+lLuderitz Bay Limanı||NA||-2665|1515|i|NALUD
+hLynden Pindling Havalimanı|pindling;nassau|BS|Nassau|2504|-7747|i|NAS
+hMacau Havalimanı|nossa senhora do carmo|MO|Nossa Senhora do Carmo|2215|11359|i|MFM
+sMaradi|niamey|NE||1350|710|i|
+hMinistro Victor Konder Havalimanı|navegantes;victor;konder|BR|Navegantes|-2688|-4865|i|NVT
+hMinsk National Havalimanı|national|BY||5389|2804|i|MSQ
+lMolde Limanı||NO||6273|717|i|NOMOL
+lMossamedes Limanı|mocamedes;namibe|AO||-1520|1215|i|AOMSZ
+lMåløy Limanı||NO||6193|512|i|NOMAY
+hN'Djamena Havalimanı|djamena|TD||1213|1503|i|NDJ
+hNadi Havalimanı||FJ||-1776|17744|i|NAN
+hNador Al Aaroui Havalimanı|al aaroui;aaroui|MA||3499|-303|i|NDR
+hNadzab Tomodachi Havalimanı|lae;tomodachi|PG|Lae|-657|14673|i|LAE
+sNagano||JP||3665|13818|i|
+lNagappattinam Limanı||IN||1077|7985|i|INNPT
+hNagazaki Havalimanı|nagasaki|JP||3292|12991|i|NGS
+hNaha Havalimanı||JP||2619|12764|i|OKA
+lNaha Limanı|naha ko|JP||2622|12768|i|JPNAH
+lNahodka Limanı|nakhodka|RU||4280|13288|i|RUNJK
+hNahçıvan Havalimanı|nakhchivan|AZ||3919|4546|i|NAJ
+lNajin Limanı||KP||4223|13030|i|KPRJN
+lNakagusuku Limanı||JP||2627|12792|i|JPNAK
+sNakano||JP|Tokyo|3570|13967|i|
+lNakskov Limanı||DK||5483|1113|i|DKNAK
+lNampo Limanı||KP||3872|12540|i|KPNAM
+hNampula Havalimanı||MZ||-1511|3928|i|APL
+lNamsos Limanı||NO||6446|1151|i|NOOSY
+lNanaimo Limanı||CA||4917|-12393|i|CANNO
+lNanao Limanı|nanao ko|JP||3705|13698|i|JPNNO
+hNanchang Changbei Havalimanı|changbei|CN||2886|11590|i|KHN
+hNanjing Lukou Havalimanı|lukou|CN||3174|11887|i|NKG
+hNanning Wuxu Havalimanı|wuxu|CN||2260|10818|i|NNG
+sNanqiao||CN||3092|12145|i|
+hNantes Atlantique Havalimanı|atlantique|FR||4715|-161|i|NTE
+lNantong Limanı||CN||3200|12080|i|CNNTG
+lNapier Limanı||NZ||-3948|17692|i|NZNPE
+hNapoli Havalimanı||IT||4089|1429|i|NAP
+sNara|nara shi|JP||3469|13580|i|
+hNarita Havalimanı||JP||3577|14039|i|NRT
+hNashik Havalimanı||IN||2012|7391|i|ISK
+hNashville Havalimanı||US||3612|-8668|i|BNA
+lNatal Limanı||BR||-578|-3520|i|BRNAT
+sNatore||BD||2441|8899|i|
+hNausori Havalimanı||FJ||-1804|17856|i|SUV
+hNavi Mumbai Havalimanı|mumbai|IN||1898|7307|i|NMI
+sNawabshah||PK||2624|6840|i|
+lNawiliwili Bay Limanı||US||2195|-15935|i|USNIJ
+hNay Pyi Taw Havalimanı|naypyitaw|MM|Naypyitaw|1962|9620|i|NYT
+hNdjili Havalimanı|kinsasa;kinshasa|CD|Kinşasa|-439|1544|i|FIH
+sNeiva||CO||293|-7528|i|
+lNelson Limanı||NZ||-4127|17327|i|NZNSN
+hNelson Mandela Havalimanı|mandela;praia|CV|Praia|1494|-2348|i|RAI
+lNemuro Limanı|nemuro ko|JP||4333|14558|i|JPNEM
+hNeom Bay Havalimanı|sharma|SA|Sharma|2792|3529|i|NUM
+hNetaji Subhash Chandra Bose Havalimanı|chandra;bose;subhash;kolkata;kalkuta|IN|Kalküta|2265|8845|i|CCU
+lNeum Limanı||BA||4292|1760|i|BANEM
+hNevşehir Kapadokya Havalimanı|kapadokya|TR||3877|3453|i|NAV
+lNew Bedford Limanı||US||4163|-7092|i|USNBD
+hNew Chitose Havalimanı|sapporo;chitose|JP|Sapporo|4277|14169|i|CTS
+hNew Gwadar Havalimanı|gwadar;gurandani|PK|Gurandani|2530|6250|i|GWD
+lNew Haven Limanı||US||4123|-7292|i|USHVN
+lNew London Limanı||US||4135|-7208|i|USNLO
+sNew Orleans||US||2995|-9008|i|
+lNew Plymouth Limanı||NZ||-3907|17403|i|NZNPL
+lNew Ross Limanı||IE||5238|-695|i|IENRS
+hNew York Stewart Havalimanı|newburgh;stewart;york|US|Newburgh|4150|-7411|i|SWF
+hNewark Liberty Havalimanı|liberty|US||4069|-7417|i|EWR
+hNewcastle Havalimanı|newcastle upon tyne|GB|Newcastle upon Tyne|5504|-169|i|NCL
+hNewcastle Havalimanı|williamtown|AU|Williamtown|-3280|15184|i|NTL
+lNewport Limanı||US||4150|-7133|i|USNPT
+lNghe Tinh Limanı||VN||1877|10577|i|VNNGT
+lNha Trang Limanı||VN||1225|10923|i|VNNHA
+hNiamtougou Havalimanı||TG||977|109|i|LRL
+sNice|nice cannes|FR||4370|727|i|
+lNice Limanı|nice cannes|FR||4370|728|i|FRNCE
+hNice-Côte d'Azur Havalimanı|cote;azur|FR||4366|722|i|NCE
+lNiigata (Doğu) Limanı|eastern part of niigata ko|JP||3802|13923|i|JPNIH
+hNiigata Havalimanı||JP||3795|13911|i|KIJ
+lNiihama Limanı||JP||3398|13328|i|JPIHA
+hNijnevartovsk Havalimanı|nizhnevartovsk|RU||6095|7648|i|NJC
+hNijniy Novgorod Havalimanı|novgorod;nizhny novgorod|RU||5623|4379|i|GOJ
+sNijniy Tagil|nizhny tagil|RU||5792|5996|i|
+hNingbo Lishe Havalimanı|lishe|CN||2983|12146|i|NGB
+hNinoy Aquino Havalimanı|aquino;manila|PH|Manila|1451|12102|i|MNL
+hNiš Constantine the Great Havalimanı|constantine;great|RS||4334|2186|i|INI
+hNnamdi Azikiwe Havalimanı|azikiwe;abuja|NG|Abuja|901|726|i|ABV
+lNogaro Limanı||IT||4576|1317|i|ITPNG
+hNoi Bai Havalimanı|hanoi|VN|Hanoi|2122|10581|i|HAN
+hNoida Havalimanı|gautam buddha nagar|IN|Gautam Buddha Nagar|2818|7761|i|DXN
+lNome Limanı||US||6450|-16542|i|USOME
+hNorfolk Havalimanı||US||3690|-7620|i|ORF
+hNorman Manley Havalimanı|kingston;manley|JM|Kingston|1794|-7679|i|KIN
+hNorth Pole Santa Havalimanı|pole;santa|GL||9000|0|i|XXX
+lNorth Sydney Limanı||CA||4622|-6025|i|CANSY
+hNosy Be Havalimanı||MG||-1331|4831|i|NOS
+hNouadhibou Havalimanı||MR||2093|-1703|i|NDB
+lNouméa Limanı||NC||-2228|16643|i|NCNOU
+hNovosibirsk Tolmachevo Havalimanı|tolmachevo|RU||5502|8262|i|OVB
+lNuakşot Limanı|nouakchott|MR||1803|-1603|i|MRNKC
+hNuakşot–Oumtounsy Havalimanı|oumtounsy;nouakchott|MR||1831|-1597|i|NKC
+hNukus Havalimanı||UZ||4249|5962|i|NCU
+hNursultan Nazarbayev Havalimanı|nazarbayev;astana|KZ|Astana|5103|7147|i|NQZ
+hNuuk Havalimanı||GL||6419|-5168|i|GOH
+lNuuk Limanı||GL||6418|-5175|i|GLGOH
+lNyborg Limanı||DK||5532|1080|i|DKNBG
+lNykøbing Limanı||DK||5477|1187|i|DKNYF
+lNynäshamn Limanı||SE||5890|1797|i|SENYN
+lNæstved Limanı||DK||5523|1175|i|DKNVD
+hNürnberg Havalimanı|nuremberg|DE||4950|1108|i|NUE
+lOtago Limanı|otago harbor|NZ||-4582|17063|i|NZORR
+lPicton Limanı||NZ||-4128|17402|i|NZPCN
+hPiloto Norberto Fernández Havalimanı|fernandez;norberto;rio gallegos|AR|Río Gallegos|-5161|-6931|i|RGL
+hPresidente Nicolau Lobato Havalimanı|lobato;dili;nicolau|TL|Dili|-855|12552|i|DIL
+hPresidente Perón Havalimanı|peron;neuquen|AR|Neuquén|-3895|-6816|i|NQN
+hPrince Naif bin Abdulaziz Havalimanı|abdulaziz;naif;qassim|SA|Qassim|2630|4377|i|ELQ
+hQiqihar Sanjiazi Havalimanı|sanjiazi|CN||4723|12391|i|NDG
+hRafael Nuñez Havalimanı|nunez;cartagena|CO|Cartagena|1044|-7551|i|CTG
+hRio Grande do Norte Havalimanı|grande;natal;norte|BR|Natal|-577|-3537|i|NAT
+hRonald Reagan Washington National Havalimanı|reagan;national;washington|US||3885|-7704|i|DCA
+lSalsbruket Limanı||NO||6480|1186|i|NOSBU
+hSamui Havalimanı|na thon|TH|Na Thon|955|10006|i|USM
+lSandefjord Limanı|sandefjorden|NO||5910|1023|i|NOSAD
+hSendai Havalimanı|natori|JP|Natori|3814|14092|i|SDJ
+hSimon Mwansa Kapwepwe Havalimanı|kapwepwe;mwansa;ndola|ZM|Ndola|-1297|2852|i|NLA
+lSkien Limanı||NO||5920|960|i|NOSKE
+hStockholm Skavsta Havalimanı|nykoping;skavsta|SE|Nyköping|5879|1691|i|NYO
+lSvolvær Limanı||NO||6823|1458|i|NOSVJ
+hSyamsudin Noor Havalimanı|noor;banjarbaru|ID|Banjarbaru|-344|11476|i|BDJ
+hTan Son Nhat Havalimanı|nhat;ho chi minh city|VN|Ho Chi Minh City|1082|10665|i|SGN
+hTancredo Neves Havalimanı|neves;belo horizonte|BR|Belo Horizonte|-1964|-4397|i|CNF
+hTenerife Norte-Ciudad de La Laguna Havalimanı|ciudad;laguna;norte|ES||2848|-1634|i|TFN
+lTimaru Limanı||NZ||-4440|17125|i|NZTIU
+lTvedestrand Limanı||NO||5861|894|i|NOTVE
+lVadsø Limanı||NO||7007|2974|i|NOVDS
+lVaksdal Limanı||NO||6048|573|i|NOVAK
+lVardø Limanı||NO||7038|3111|i|NOVAO
+hVarşova Modlin Havalimanı|modlin;nowy dwor mazowiecki|PL|Nowy Dwór Mazowiecki|5245|2065|i|WMI
+hWeeze Havalimanı||DE||5160|614|i|NRN
+lWhangarei Limanı||NZ||-3580|17443|i|NZWRE
+hYancheng Nanyang Havalimanı|nanyang|CN||3343|12021|i|YNZ
+hYaoundé Nsimalen Havalimanı|nsimalen|CM||372|1155|i|NSI
+lZaandam Limanı||NL||5243|483|i|NLZAA
+lÅlesund Limanı||NO||6247|617|i|NOAES
+lØrsta Limanı|orstav|NO||6220|611|i|NOORS
+sNaha||JP||2621|12768|h|
+sNantes||FR||4722|-155|h|
+sNew Cairo||EG||3003|3147|h|
+sNewcastle upon Tyne||GB||5497|-161|h|
+sNghi Son||VN||1933|10582|h|
+sNizamabad||IN|Telangana|1867|7810|h|
+sNoida||IN||2858|7733|h|
+sNottingham||GB||5295|-115|h|
+sNukus||UZ||4246|5961|h|
+sYeni Delhi|new delhi|IN||2862|7721|h|
+sMossamedes|mocamedes;namibe|AO||-1520|1215|g|
+sMueang Nonthaburi|nonthaburi|TH||1386|10051|g|
+sNada||CN||1952|10958|g|
+sNagaoka||JP||3745|13885|g|
+sNagar Naluakot||BD||2416|9077|g|
+sNaihati||IN||2289|8842|g|
+sNarsingdi||BD||2392|9072|g|
+sNavotas||PH||1467|12095|g|
+sNeihu||TW||2508|12159|g|
+sNewark||US|New Jersey|4074|-7417|g|
+sNianbo||CN||3648|10242|g|
+sNicolás Romero||MX||1964|-9931|g|
+sNijnevartovsk|nizhnevartovsk|RU||6093|7655|g|
+sNiş||RS||4332|2190|g|
+sNogales||MX|Sonora|3131|-11094|g|
+sNorth Shore|takapuna|NZ||-3680|17475|g|
+sNorthampton||GB||5225|-88|g|
+sNovo Hamburgo||BR||-2968|-5113|g|
+sNovorossiysk||RU||4473|3776|g|
+sÑuñoa||CL||-3345|-7058|g|
+sNIA Valencia||PH||791|12509|f|
+sNacala||MZ||-1456|4069|f|
+sNadiad||IN||2269|7286|f|
+sNagarpur||BD||2406|8988|f|
+sNagercoil||IN||818|7743|f|
+sNajafabad||IR||3263|5137|f|
+sNalçik|nalchik;naltchik|RU||4350|4362|f|
+sNanchuan||CN||2915|10710|f|
+sNandyal||IN||1548|7848|f|
+sNangloi Jat||IN||2868|7707|f|
+sNarayanganj||BD||2361|9050|f|
+sNassau||BS||2506|-7734|f|
+sNavegantes||AO||-1259|1339|f|
+sNazarabad||IR||3595|5061|f|
+sNetanya||IL||3233|3486|f|
+sNeue Neustadt||DE||5215|1163|f|
+sNeuquén||AR||-3895|-6806|f|
+sNeyagawa||JP||3477|13563|f|
+sNgaoundéré||CM||733|1358|f|
+sNijnekamsk|nizhnekamsk|RU||5564|5182|f|
+sNinh Hoa||VN||1249|10912|f|
+sNishi-Tokyo|nishi tokyo shi|JP||3573|13954|f|
+sNişabur|neyshabur;nishapur|IR||3621|5880|f|
+sNorfolk||US|Virjinya|3685|-7629|f|
+sNorth Las Vegas||US||3620|-11512|f|
+sNovi Sad||RS||4525|1984|f|
+sNzérékoré||GN||776|-882|f|
+sSumbe|ngunza|AO||-1121|1384|f|
+sVeliki Novgorod|velikiy novgorod;veliky novgorod;novgorod nizhniy novgorod|RU||5852|3127|f|
+sLefkoşa|nicosia|XN||3517|3335|e|
+sNador||MA||3517|-293|e|
+sNaga||PH||1362|12318|e|
+sNagareyama||JP||3586|13990|e|
+sNaivasha||KE||-71|3643|e|
+sNarashino||JP||3568|14004|e|
+sNasim Shahr||IR||3557|5116|e|
+sNasimshahr||IR||3557|5116|e|
+sNavsari||IN||2094|7292|e|
+sNepean||CA||4534|-7572|e|
+sNewport News||US||3698|-7643|e|
+sNeyveli||IN||1161|7950|e|
+sNijmegen||NL||5184|585|e|
+sNishio||JP||3487|13705|e|
+sNjeru||UG||44|3318|e|
+sNnewi||NG||602|692|e|
+sNossa Senhora do Socorro||BR||-1086|-3713|e|
+sNova Friburgo||BR||-2228|-4253|e|
+sNovozavodskyi||UA||5149|3126|e|
+sNumazu||JP||3510|13887|e|
+sNyingchi||CN||2965|9436|e|
+sN'dalatando||AO||-930|1491|d|
+sNahodka|nakhodka|RU||4284|13292|d|
+sNalgonda||IN||1705|7927|d|
+sNanjin||CN||2998|10627|d|
+sNanpiao||CN||4110|12075|d|
+sNaperville||US||4179|-8815|d|
+sNavoiy||UZ||4008|6538|d|
+sNazran||RU|İnguşetya|4323|4477|d|
+sNek'emte||ET||908|3655|d|
+sNepalgunj||NP||2805|8162|d|
+sNeukölln||DE||5248|1343|d|
+sNeuss||DE||5120|669|d|
+sNewport||GB||5159|-300|d|
+sNewton||CA||4913|-12285|d|
+sNiiza||JP||3582|13956|d|
+sNilópolis||BR||-2281|-4341|d|
+sNimes||FR||4384|436|d|
+sNing'er||CN||2304|10104|d|
+sNkongsamba||CM||495|994|d|
+sNoda||JP||3595|13987|d|
+sNong Chok||TH||1386|10086|d|
+sNong Khaem||TH||1371|10035|d|
+sNorwich||GB||5263|130|d|
+sNou Barris||ES||4144|218|d|
+sNouadhibou||MR||2094|-1704|d|
+sNovoçerkassk|novocherkassk|RU||4742|4009|d|
+sNovyye Kuz'minki||RU||5570|3775|d|
+sNyzhnodniprovsk||UA||4848|3512|d|
+sLianhe|nancha|CN|Heilongjiang|4713|12927|c|
+sMbanza-Ngungu|nkamba|CD||-526|1486|c|
+sNablus||PS||3222|3525|c|
+sNaga||PH|Cebu|1021|12376|c|
+sNagaon||IN||2635|9267|c|
+sNakhon Ratchasima||TH||1497|10210|c|
+sNancun||CN||3653|12013|c|
+sNankana Sahib||PK||3145|7371|c|
+sNantou||CN|Guangdong|2272|11329|c|
+sNarita||JP||3578|14032|c|
+sNarowal||PK||3210|7487|c|
+sNawabganj||BD||2459|8827|c|
+sNeftekamsk||RU||5609|5426|c|
+sNegombo||LK||721|7984|c|
+sNevinnomıssk|nevinnomyssk|RU||4463|4194|c|
+sNew Haven||US|Connecticut|4131|-7293|c|
+sNew Mirpur City||PK||3315|7375|c|
+sNewcastle under Lyme||GB||5300|-223|c|
+sNigel||ZA||-2643|2848|c|
+sNiihama||JP||3396|13331|c|
+sNimach||IN||2446|7487|c|
+sNor Nork||AM||4020|4457|c|
+sNorilsk||RU||6935|8820|c|
+sNorman||US||3522|-9744|c|
+sNorth Stamford||US||4114|-7354|c|
+sNorzagaray||PH||1491|12105|c|
+sNossa Senhora de Fatima||CN||2221|11355|c|
+sNovocheboksarsk||RU||5611|4748|c|
+sNovomoskovsk||RU||5401|3829|c|
+sNtuzuma||ZA||-2974|3095|c|
+sNzega||TZ||-422|3318|c|
+sNagahama||JP||3538|13627|b|
+sNagapattinam||IN||1076|7984|b|
+sNagaur||IN||2720|7373|b|
+sNagda||IN||2346|7542|b|
+sNakhon Pathom||TH||1382|10004|b|
+sNakhon Si Thammarat||TH||843|9997|b|
+sNamur|namen|BE||5047|487|b|
+sNanbin||CN||3000|10811|b|
+sNancy||FR||4868|618|b|
+sNandurbar||IN||2137|7424|b|
+sNantou|nantou city|TW||2392|12066|b|
+sNarasaraopet||IN||1623|8005|b|
+sNarmadapuram||IN||2275|7773|b|
+sNasushiobara||JP||3698|14007|b|
+sNavadwip||IN||2341|8837|b|
+sNavojoa||MX||2707|-10944|b|
+sNazilli||TR|Aydın|3792|2832|b|
+sNebatiye|nabatiye et tahta;nabatieh|LB||3338|3548|b|
+sNefteyugansk||RU||6110|7260|b|
+sNehe||CN||4848|12487|b|
+sNeili||TW||2497|12126|b|
+sNew Bedford||US||4164|-7093|b|
+sNga Bay||VN||981|10582|b|
+sNghi Xuan||VN||1866|10575|b|
+sNgong||KE||-135|3667|b|
+sNguru||NG||1288|1046|b|
+sNikopol||UA||4757|3439|b|
+sNippes||DE||5097|695|b|
+sNkayi||CG||-418|1329|b|
+sNkpor||NG||615|683|b|
+sNobeoka||JP||3258|13167|b|
+sNoginsk||RU||5586|3845|b|
+sNorth Charleston||US||3285|-7997|b|
+sNorth Peoria||US||4072|-8958|b|
+sNorwalk||US|Kaliforniya|3390|-11808|b|
+sNova Lima||BR||-1999|-4385|b|
+sNova Serrana||BR||-1988|-4498|b|
+sNovara||IT||4545|862|b|
+sNovo Gama||BR||-1606|-4804|b|
+sNovo-Peredelkino||RU||5565|3734|b|
+sNovokuybışevsk|novokuybyshevsk|RU||5310|4994|b|
+sNovotroytsk|novotroitsk|RU||5120|5831|b|
+sNoyabrsk||RU||6319|7544|b|
+sNsukka||NG||686|740|b|
+sNyíregyháza||HU||4796|2172|b|
+sNabire||ID||-336|13550|a|
+sNahiyat al Iskandariyah||IQ||3289|4435|a|
+sNahçıvan|naxcivan;nakhchivan;naxcivian|AZ||3921|4541|a|
+sNakonde||ZM||-934|3274|a|
+sNamalombwe||ZM||-1539|2819|a|
+sNampa||US||4354|-11656|a|
+sNamyangju||KR||3764|12721|a|
+sNanaimo||CA||4917|-12394|a|
+sNandajie||CN||2934|10589|a|
+sNanding||CN||3675|11806|a|
+sNanfeng||CN|Guangdong|2373|11180|a|
+sNanterre||FR||4889|221|a|
+sNanxi||CN||2884|10498|a|
+sNashua||US||4277|-7147|a|
+sNasinu||FJ||-1807|17851|a|
+sNavegantes||BR||-2690|-4865|a|
+sNawada||IN||2489|8554|a|
+sNear North Side||US||4190|-8763|a|
+sNegage||AO||-776|1527|a|
+sNegara||ID||-836|11462|a|
+sNemby||PY||-2539|-5754|a|
+sNenjiang||CN||4917|12522|a|
+sNew Plymouth||NZ||-3907|17408|a|
+sNewmarket||CA||4405|-7947|a|
+sNewport Beach||US||3362|-11793|a|
+sNewton||US|Massachusetts|4234|-7121|a|
+sNeyyattinkara||IN||840|7709|a|
+sNghia Do||VN||2105|10580|a|
+sNiagara Falls||CA||4310|-7907|a|
+sNirmal||IN||1910|7834|a|
+sNisshin||JP||3514|13705|a|
+sNitra||SK||4831|1808|a|
+sNiğde||TR||3797|3468|a|
+sNjombe|njombe mjini|TZ||-935|3477|a|
+sNorrköping||SE||5859|1618|a|
+sNorth Vancouver||CA||4932|-12307|a|
+sNorton||ZW||-1788|3070|a|
+sNorwalk||US|Connecticut|4112|-7341|a|
+sNouméa||NC||-2227|16645|a|
+sNovi Pazar||RS||4314|2051|a|
+sNovi Urengoy|novyy urengoy;novy urengoy|RU||6608|7663|a|
+sNovogireyevo||RU||5575|3782|a|
+sNovopolotsk||BY||5553|2859|a|
+sNovoural'sk||RU||5725|6009|a|
+sNovoşahtinsk|novoshakhtinsk|RU||4776|3993|a|
+sNovyye Cheremushki||RU||5570|3758|a|
+sNowshera Kalan||PK||3402|7197|a|
+sNuneaton||GB||5252|-147|a|
+sNusaybin||TR|Mardin|3707|4121|a|
+sNyagatare||RW||-130|3032|a|
+sNyaunglebin||MM||1795|9672|a|
+sNíkaia||GR||3797|2365|a|
+sNabari||JP||3462|13608|Z|
+sNaeso||KR||3525|12852|Z|
+sNagina||IN|Uttar Pradeş|2944|7844|Z|
+sNagornyy||RU|Moskova|5565|3762|Z|
+sNahavand||IR||3419|4837|Z|
+sNajibabad||IN||2961|7834|Z|
+sNakatsu||JP||3360|13119|Z|
+sNakatsugawa||JP||3548|13750|Z|
+sNakhon Sawan||TH||1570|10014|Z|
+sNam Cheong||HK||2233|11415|Z|
+sNangen||KR||3541|12739|Z|
+sNangong||CN||3735|11539|Z|
+sNanma||CN||3618|11815|Z|
+sNanyuki||KE||1|3707|Z|
+sNanzhang Chengguanzhen||CN||3178|11183|Z|
+sNapa||US||3830|-12229|Z|
+sNaqadeh||IR||3696|4539|Z|
+sNarnaul||IN||2804|7611|Z|
+sNaro-Fominsk||RU||5539|3673|Z|
+sNasıra|nazareth|IL||3270|3530|Z|
+sNatori|natori shi|JP||3817|14088|Z|
+sNawabganj||IN|Uttar Pradeş|2693|8120|Z|
+sNchelenge||ZM||-935|2873|Z|
+sNecochea||AR||-3855|-5874|Z|
+sNeelankarai||IN||1295|8026|Z|
+sNegele||ET||532|3958|Z|
+sNetrakona||BD||2488|9073|Z|
+sNeumünster||DE||5407|998|Z|
+sNevşehir||TR||3862|3471|Z|
+sNew Britain||US||4166|-7278|Z|
+sNew Rochelle||US||4091|-7378|Z|
+sNew Westminster||CA||4921|-12291|Z|
+sNianzhuang||CN||3430|11777|Z|
+sNikko||JP||3675|13962|Z|
+sNingyang||CN||3576|11679|Z|
+sNizip||TR|Gaziantep|3701|3779|Z|
+sNizve|nizwa|OM||2293|5753|Z|
+sNorderstedt||DE||5370|999|Z|
+sNowy Sącz||PL||4962|2070|Z|
+sNuman||NG||946|1203|Z|
+sNutana Sector||CA||5210|-10664|Z|
+sNyeri||KE||-42|3695|Z|
+sNyvky||UA||5046|3041|Z|
+sNéa Smýrni||GR||3795|2371|Z|
+sBalahna|novaya balakhna;balakhna|RU||5649|4360|Y|
+sNabha||IN||3038|7615|Y|
+sNabil|nabeul|TN||3646|1074|Y|
+sNagakute||JP||3517|13706|Y|
+sNagari||IN||1332|7959|Y|
+sNago||JP||2662|12799|Y|
+sNakivale Refugee Camp||UG||-74|3100|Y|
+sNallur||IN|Tamil Nadu|1110|7739|Y|
+sNamyang-nodongjagu||KP||4295|12986|Y|
+sNandu||CN||2285|11082|Y|
+sNanhu||CN||3549|11935|Y|
+sNani Daman||IN||2041|7283|Y|
+sNanlong||CN||3135|10606|Y|
+sNapier||NZ||-3949|17691|Y|
+sNarok||KE||-108|3587|Y|
+sNarutocho-mitsuishi||JP||3420|13461|Y|
+sNarwana||IN||2960|7612|Y|
+sNasugbu||PH||1407|12063|Y|
+sNational City||US||3268|-11710|Y|
+sNawalgarh||IN||2785|7527|Y|
+sNedumangad||IN||860|7700|Y|
+sNeka||IR||3665|5330|Y|
+sNeryungri||RU||5666|12472|Y|
+sNeubrandenburg||DE||5356|1326|Y|
+sNeuilly-sur-Seine||FR||4888|227|Y|
+sNeuwied||DE||5043|747|Y|
+sNew Braunfels||US||2970|-9812|Y|
+sNew Halfa||SD||1533|3560|Y|
+sNewtownabbey||GB||5466|-591|Y|
+sNganjuk||ID||-761|11190|Y|
+sNghia Lo||VN||2160|10452|Y|
+sNgozi||BI||-291|2983|Y|
+sNianzishan||CN||4751|12289|Y|
+sNieuwegein||NL||5203|508|Y|
+sNiitsu-honcho||JP||3780|13912|Y|
+sNikki||BJ||994|321|Y|
+sNimbahera||IN||2462|7468|Y|
+sNinghai||CN|Zhejiang|2929|12142|Y|
+sNioki||CD||-272|1769|Y|
+sNioko I||BF||1240|-144|Y|
+sNipani||IN||1640|7438|Y|
+sNizhyn||UA||5105|3189|Y|
+sNkwerre||NG||576|710|Y|
+sNoisy-le-Grand||FR||4885|256|Y|
+sNokha||IN|Racasthan|2756|7347|Y|
+sNong Khai||TH||1788|10274|Y|
+sNorfolk County||CA||4283|-8038|Y|
+sNorth Bergen||US||4080|-7401|Y|
+sNorth Delta||CA||4917|-12292|Y|
+sNorth Hollywood||US||3417|-11838|Y|
+sNorth Little Rock||US||3477|-9227|Y|
+sNorth Miami||US||2589|-8019|Y|
+sNorth Port||US||2704|-8224|Y|
+sNorth Richland Hills||US||3283|-9723|Y|
+sNorthridge||US|Kaliforniya|3423|-11854|Y|
+sNotre-Dame-de-Grâce||CA||4548|-7361|Y|
+sNova Mutum||BR||-1383|-5608|Y|
+sNova Odessa||BR||-2278|-4730|Y|
+sNovo Repartimento||BR||-433|-4980|Y|
+sNovoaltaysk||RU||5341|8394|Y|
+sNtoum||GA||39|976|Y|
+sNui Thanh||VN||1543|10866|Y|
+sNungua||GH||560|-8|Y|
+sNunukan||ID||414|11765|Y|
+sNurabad||IR|Luristan Eyaleti|3407|4797|Y|
+sNyunzu||CD||-596|2802|Y|
+sNéa Ionía||GR|Attika|3804|2376|Y|
+sNa Di||TH||1412|10178|X|
+sNabaruh||EG||3110|3130|X|
+sNag Hammadi||EG||2605|3224|X|
+sNahariyya||IL||3301|3510|X|
+sNaic||PH||1432|12077|X|
+sNaka||JP||3605|14017|X|
+sNaksalbari||IN||2668|8822|X|
+sNamakkal||IN||1122|7817|X|
+sNametil||MZ||-1572|3934|X|
+sNanjangud||IN||1212|7668|X|
+sNantai||CN||4092|12280|X|
+sNanzhou||CN||2936|11241|X|
+sNarail||BD||2316|8950|X|
+sNarasapur||IN||1643|8170|X|
+sNarbonne||FR||4318|300|X|
+sNarsimhapur||IN||2295|7918|X|
+sNarva||EE||5938|2819|X|
+sNasirabad||IN||2630|7473|X|
+sNatitingou||BJ||1030|138|X|
+sNaya Gaon||IN||3078|7679|X|
+sNayf||AE||2527|5530|X|
+sNazarovo||RU||5601|9042|X|
+sNelson||NZ||-4127|17328|X|
+sNema||MR||1662|-726|X|
+sNerkunram||IN||1306|8021|X|
+sNerupperichchal||IN||1116|7737|X|
+sNeu-Hohenschönhausen||DE||5257|1351|X|
+sNeu-Ulm||DE||4839|1001|X|
+sNeubrück||DE||5113|664|X|
+sNeustadt an der Weinstraße||DE||4935|814|X|
+sNew Brunswick||US||4049|-7445|X|
+sNga Nam||VN||957|10560|X|
+sNichinan||JP||3160|13137|X|
+sNihommatsu||JP||3758|14043|X|
+sNikšić||ME||4277|1894|X|
+sNinghai||CN|Şantung|3738|12161|X|
+sNiono||ML||1425|-599|X|
+sNioro|nioro du sahel|ML||1523|-959|X|
+sNiort||FR||4632|-46|X|
+sNirgua||VE||1015|-6856|X|
+sNkowakowa||ZA||-2389|3029|X|
+sNoblesville||US||4005|-8601|X|
+sNogata||JP||3374|13072|X|
+sNonoichi||JP||3653|13662|X|
+sNordhorn||DE||5243|707|X|
+sNormal||US||4051|-8899|X|
+sNorth Chicopee||US||4218|-7260|X|
+sNorth Hills||US|Kaliforniya|3424|-11848|X|
+sNorth Lakhimpur||IN||2724|9410|X|
+sNoshiro||JP||4021|14003|X|
+sNovato||US||3811|-12257|X|
+sNovena||SG||132|10384|X|
+sNovi||US||4248|-8348|X|
+sNueva Guinea||NI||1169|-8446|X|
+sNuevitas||CU||2154|-7726|X|
+sNuevo Casas Grandes||MX||3042|-10791|X|
+sNurabad||IR|Fars Eyaleti|3011|5152|X|
+sNuzvid||IN||1679|8085|X|
+sNyagan||RU||6214|6539|X|
+sNzagi||AO||-839|1530|X|
+hAjaccio Napoléon Bonaparte airport Havalimanı|bonaparte;napoleon|FR||4192|880|W|AJA
+hAktion National Havalimanı|national;preveza|GR|Preveza|3893|2077|W|PVK
+hAlbano Machado Havalimanı|huambo;machado|AO|Huambo|-1281|1576|W|NOV
+hAmado Nervo National Havalimanı|national;tepic;nervo|MX|Tepic|2142|-10484|W|TPQ
+hAnnecy Meythet airport Havalimanı|meythet|FR||4593|610|W|NCY
+hAntonio Nariño Havalimanı|narino;chachagui|CO|Chachagüí|140|-7729|W|PSO
+hBegishevo Havalimanı|nizhnekamsk;nijnekamsk|RU|Nijnekamsk|5556|5209|W|NBC
+hBegum Nusrat Bhutto Sukkur Havalimanı|bhutto;sukkur;nusrat|PK||2772|6879|W|SKZ
+hBenito Salas Havalimanı|salas;neiva|CO|Neiva|295|-7529|W|NVA
+hBenjamin Rivera Noriega Havalimanı|rivera;culebra;noriega|PR|Culebra|1831|-6530|W|CPX
+hBill & Hillary Clinton National Havalimanı|hillary;little rock;clinton;national|US|Little Rock|3473|-9222|W|LIT
+hBurton-Nibbs Havalimanı|codrington;nibbs|AG|Codrington|1762|-6180|W|BBQ
+hCapital Havalimanı|new cairo|EG|New Cairo|3006|3184|W|CCE
+hCasper-Natrona County Havalimanı|natrona;county|US||4291|-10646|W|CPR
+hCatarman National Havalimanı|national|PH||1250|12464|W|CRM
+hCentral Illinois at Bloomington-Normal Havalimanı|bloomington;bloomington normal;normal;illinois|US||4048|-8892|W|BMI
+hCentral Nebraska Havalimanı|nebraska;grand island|US|Grand Island|4097|-9831|W|GRI
+hChangbaishan Havalimanı|baishan|CN||4207|12760|W|NBS
+hChanguinola Captain Manuel Niño Havalimanı|captain;manuel;nino|PA||946|-8252|W|CHX
+hChios Island National Havalimanı|island;national|GR||3834|2614|W|JKH
+hChulman Havalimanı|neryungri|RU|Neryungri|5691|12491|W|NER
+hCoastal Carolina Havalimanı|new bern;carolina|US|New Bern|3507|-7704|W|EWN
+hCornwall Newquay Havalimanı|newquay|GB||5044|-500|W|NQY
+hCut Nyak Dhien Havalimanı|nyak;dhien;kuala pesisir|ID|Kuala Pesisir|404|9625|W|MEQ
+hDeauville Normandie airport Havalimanı|normandie|FR||4937|15|W|DOL
+hDr. Antonio Nicolás Briceño Havalimanı|nicolas;briceno;valera;antonio|VE|Valera|934|-7058|W|VLV
+hEl Tajín National Havalimanı|national;tajin;poza rica de hidalgo;poza rica|MX|Poza Rica de Hidalgo|2060|-9746|W|PAZ
+hEnfidha - Hammamet Havalimanı|hammamet|TN||3608|1044|W|NBE
+hFernando de Noronha Havalimanı|noronha|BR||-385|-3242|W|FEN
+hFormosa National Havalimanı|national|AR||-2621|-5823|W|FMA
+hFort Nelson Havalimanı|nelson|CA||5884|-12260|W|YYE
+hGeneral Antonio Cárdenas Rodríguez National Havalimanı|rodriguez;cardenas;antonio;national;ixtepec|MX|Ixtepec|1645|-9509|W|IZT
+hGobernador Ramón Trejo Noel Havalimanı|ramon;trejo;rio grande;noel|AR|Rio Grande|-5378|-6775|W|RGA
+hGove Havalimanı|nhulunbuy|AU|Nhulunbuy|-1227|13682|W|GOV
+hGrand Canyon National Park Havalimanı|park;national;canyon;grand canyon tusayan|US|Grand Canyon - Tusayan|3595|-11215|W|GCN
+hHabarovsk Novy Havalimanı|khabarovsk;novy|RU||4853|13519|W|KHV
+hHawke's Bay Havalimanı|napier|NZ|Napier|-3947|17687|W|NPE
+hHengyang Nanyue Havalimanı|nanyue|CN||2672|11262|W|HNY
+hJack Mc Namara Field Havalimanı|namara;crescent city;field|US|Crescent City|4178|-12424|W|CEC
+hJack Northrop Field Hawthorne Havalimanı|northrop;field;hawthorne|US||3392|-11833|W|HHR
+hJay Prakash Narayan Havalimanı|patna;narayan;prakash|IN|Patna|2559|8509|W|PAT
+hJiaxing Nanhu Havalimanı|nanhu;xiuzhou|CN|Xiuzhou|3070|12066|W|JNH
+hJiuzhai Huanglong Havalimanı|ngawa;huanglong|CN|Ngawa|3285|10368|W|JZH
+hJosé Aponte de la Torre Havalimanı|aponte;ceiba;torre|PR|Ceiba|1825|-6564|W|NRR
+hJoão Simões Lopes Neto Havalimanı|neto;pelotas;lopes;simoes|BR|Pelotas|-3172|-5233|W|PET
+hKazi Nazrul Islam Havalimanı|durgapur;islam;nazrul|IN|Durgapur|2362|8724|W|RDP
+hKozani National Filippos Havalimanı|national;filippos|GR||4029|2184|W|KZI
+hKramfors-Sollefteå Höga Kusten Havalimanı|kusten;nyland;solleftea;hoga|SE|Nyland|6305|1777|W|KRF
+hLa Nubia Havalimanı|nubia;manizales|CO|Manizales|503|-7546|W|MZL
+hLangzhong Gucheng Havalimanı|nanchong;gucheng|CN|Nanchong|3150|10603|W|LZG
+hMaafaru Havalimanı|noonu atoll|MV|Noonu Atoll|582|7347|W|NMF
+hManzhouli Xijiao Havalimanı|xijiao|CN||4957|11733|W|NZH
+hMaria Reiche Neuman Havalimanı|nazca;reiche;neuman|PE|Nazca|-1485|-7496|W|NZC
+hMatsu Nangan Havalimanı|nangan|TW||2616|11996|W|LZN
+hMcCook Ben Nelson Havalimanı|nelson|US||4021|-10059|W|MCK
+hMekele Alula Aba Nega Havalimanı|nega;alula|ET||1347|3953|W|MQX
+hMetz-Nancy-Lorraine Havalimanı|lorraine;goin;nancy|FR|Goin|4898|625|W|ETZ
+hMianyang Nanjiao Havalimanı|nanjiao|CN||3143|10474|W|MIG
+hMykonos Island National Havalimanı|island;national|GR||3744|2535|W|JMK
+hN'Gaoundéré Havalimanı|gaoundere|CM||736|1356|W|NGE
+hNacala Havalimanı||MZ||-1449|4071|W|MNC
+hNadym Havalimanı||RU||6548|7270|W|NYM
+sNadım|nadym|RU||6553|7252|W|
+hNaga Havalimanı||PH||1358|12327|W|WNP
+sNageswari||BD||2597|8969|W|
+hNagoya Havalimanı||JP||3526|13692|W|NKM
+sNagykanizsa||HU||4645|1699|W|
+hNaha Havalimanı|tabukan utara|ID|Tabukan Utara|368|12553|W|NAH
+hNairobi Wilson Havalimanı|wilson|KE||-132|3681|W|WIL
+sNakama||JP||3382|13071|W|
+sNakano||JP|Nagano|3675|13837|W|
+hNakashibetsu Havalimanı||JP||4358|14496|W|SHB
+sNakatogari||JP||3514|13890|W|
+hNakhon Phanom Havalimanı|phanom|TH||1738|10464|W|KOP
+hNakhon Si Thammarat Havalimanı|thammarat|TH||854|9994|W|NST
+hNakina Havalimanı||CA||5018|-8670|W|YQN
+hNalçik Havalimanı|nalchik|RU||4351|4364|W|NAL
+hNamangan Havalimanı||UZ||4098|7156|W|NMA
+hNamniwel Havalimanı||ID||-314|12698|W|NAM
+hNan Havalimanı||TH||1881|10078|W|NNT
+hNanaimo Havalimanı||CA||4905|-12387|W|YCD
+sNanao||JP||3705|13697|W|
+hNanded Havalimanı||IN||1918|7732|W|NDC
+sNandikotkur||IN||1586|7827|W|
+sNandura||IN||2083|7646|W|
+hNanga Pinoh Havalimanı|pinoh;nanga pinoh borneo island|ID|Nanga Pinoh-Borneo Island|-35|11175|W|NPO
+sNangal||IN||3139|7638|W|
+sNanjian||CN||2504|10051|W|
+sNanjo||JP||2614|12777|W|
+hNanki Shirahama Havalimanı|shirahama|JP||3366|13536|W|SHM
+sNankoku||JP||3357|13365|W|
+sNanpara||IN||2786|8150|W|
+sNanpeng||CN||2933|10665|W|
+hNanping Wuyishan Havalimanı|wuyishan|CN||2770|11800|W|WUS
+sNansio||TZ||-213|3305|W|
+sNanto|nanto shi|JP|Toyama|3657|13691|W|
+sNanto||JP|Toyama|3651|13689|W|
+sNantong||CN|Çongçing|2894|10688|W|
+hNantong Xingdong Havalimanı|xingdong|CN||3207|12098|W|NTG
+hNantucket Memorial Havalimanı|memorial|US||4125|-7006|W|ACK
+hNanyuki Havalimanı|gathiuru|KE|Gathiuru|-6|3704|W|NYK
+hNaples Havalimanı||US||2615|-8178|W|APF
+sNarathiwat||TH||643|10182|W|
+hNarathiwat Havalimanı||TH||652|10174|W|NAW
+sNarkatiaganj||IN||2710|8446|W|
+hNarrabri Havalimanı||AU||-3032|14983|W|NAA
+hNarrandera Havalimanı||AU||-3470|14651|W|NRA
+hNaryan Mar Havalimanı||RU||6764|5312|W|NNM
+sNatanz||IR||3351|5192|W|
+hNatashquan Havalimanı||CA||5019|-6179|W|YNA
+sNaugachhia||IN||2539|8710|W|
+hNauru Havalimanı|yaren|NR|Yaren|-55|16692|W|INU
+sNaviraí||BR||-2306|-5419|W|
+hNavoi Havalimanı||UZ||4012|6517|W|NVI
+sNawa||SY||3289|3604|W|
+sNawanshahr||IN|Pencap|3112|7612|W|
+sNaxi||CN||2877|10536|W|
+sNayudupet||IN||1391|7989|W|
+sNazerat Illit||IL||3271|3532|W|
+hNea Anchialos National Havalimanı|national;anchialos|GR||3922|2279|W|VOL
+sNeath||GB||5166|-380|W|
+hNecochea Havalimanı||AR||-3849|-5882|W|NEC
+hNecran Havalimanı|najran|SA||1761|4442|W|EAM
+hNeerlerit Inaat Havalimanı|inaat|GL||7074|-2265|W|CNP
+sNefas Mewch'a||ET||1173|3847|W|
+hNegage Havalimanı||AO||-775|1529|W|GXG
+sNellikkuppam||IN||1178|7967|W|
+hNelson Havalimanı||NZ||-4130|17322|W|NSN
+hNepalgunj Havalimanı||NP||2810|8167|W|KEP
+sNess Ziona||IL||3193|3480|W|
+sNetivot||IL||3142|3459|W|
+sNettuno||IT||4146|1266|W|
+sNeunkirchen||DE|Saarland|4934|718|W|
+sNeustadt am Rübenberge||DE||5250|946|W|
+sNevers||FR||4699|316|W|
+hNew Bedford Havalimanı|bedford|US||4168|-7096|W|EWB
+hNew Bight Havalimanı|bight;cat island|BS|Cat Island|2432|-7545|W|TBI
+hNew Ishigaki Havalimanı|ishigaki|JP||2440|12424|W|ISG
+hNew Plymouth Havalimanı|plymouth|NZ||-3901|17418|W|NPL
+hNew Tanegashima Havalimanı|tanegashima|JP||3061|13099|W|TNE
+sNewark||US|Ohio|4006|-8240|W|
+sNewark||US|Kaliforniya|3753|-12204|W|
+sNewark on Trent||GB||5307|-82|W|
+hNewman Havalimanı||AU||-2342|11980|W|ZNE
+hNewport News Williamsburg Havalimanı|williamsburg;news|US||3713|-7649|W|PHF
+hNewport State Havalimanı|state|US||4153|-7128|W|NPT
+sNeyriz||IR||2920|5433|W|
+sNga Son||VN||2001|10597|W|
+hNgari Gunsa Havalimanı|shiquanhe;gunsa|CN|Shiquanhe|3210|8005|W|NGQ
+hNgjiva Pereira Havalimanı|ngiva;pereira|AO|Ngiva|-1704|1568|W|VPE
+sNguékhokh||SN||1451|-1700|W|
+hNiagara District Havalimanı|district;niagara on the lake|CA|Niagara-on-the-Lake|4319|-7917|W|YCM
+sNiagara Falls||US||4309|-7906|W|
+hNiagara Falls Havalimanı|falls|US||4311|-7895|W|IAG
+sNiah||MY||386|11372|W|
+sNichelino||IT||4500|765|W|
+sNidadavole||IN||1691|8167|W|
+sNihammatsu||JP||3537|13939|W|
+sNihtaur||IN||2932|7839|W|
+sNikol'skoye||RU|Moskova|5568|3748|W|
+hNikolayevsk-na-Amure Havalimanı|amure;nikolayevsk na amure airport|RU|Nikolayevsk-na-Amure Airport|5315|14065|W|NLI
+sNiksar||TR|Tokat|4059|3695|W|
+sNilambur||IN|Kerala|1127|7623|W|
+sNilithi||IN||2865|7706|W|
+sNingdong||CN||3816|10659|W|
+hNinglang Luguhu Havalimanı|luguhu|CN||2754|10076|W|NLH
+sNishifukuma||JP||3377|13047|W|
+sNithari||IN||2870|7705|W|
+hNiue Havalimanı|alofi|NU|Alofi|-1908|-16992|W|IUE
+sNkawkaw||GH||655|-76|W|
+sNoboribetsu||JP||4245|14118|W|
+sNocera Inferiore||IT||4075|1465|W|
+sNogoyá||AR||-3239|-5979|W|
+sNohar||IN||2918|7477|W|
+hNome Havalimanı||US||6451|-16545|W|OME
+sNomimachi||JP||3641|13648|W|
+sNongzhang||CN||2462|9788|W|
+sNonsan||KR||3620|12708|W|
+sNorala||PH||652|12466|W|
+sNordhausen||DE||5150|1080|W|
+hNorfolk Island Havalimanı|island;burnt pine|NF|Burnt Pine|-2904|16794|W|NLK
+hNorman Wells Havalimanı|wells|CA||6528|-12680|W|YVQ
+hNormanton Havalimanı||AU||-1768|14107|W|NTN
+hNorrköping Havalimanı||SE||5859|1625|W|NRK
+sNorth Bay||CA||4632|-7947|W|
+hNorth Bay Jack Garland Havalimanı|jack;garland|CA||4636|-7942|W|YYB
+sNorth Bethesda||US||3904|-7712|W|
+sNorth Brunswick||US||4045|-7448|W|
+hNorth Caicos Havalimanı|caicos|TC||2192|-7194|W|NCA
+hNorth Central West Virginia Havalimanı|central;virginia;bridgeport|US|Bridgeport|3930|-8023|W|CKB
+hNorth Eleuthera Havalimanı|eleuthera|BS||2548|-7668|W|ELH
+sNorth Highlands||US||3869|-12137|W|
+sNorth La Crosse||US||4385|-9125|W|
+sNorth Lauderdale||US||2622|-8023|W|
+sNorth Miami Beach||US||2593|-8016|W|
+hNorth Platte Lee Bird Field Havalimanı|field;platte;bird|US||4113|-10068|W|LBF
+hNortheast Florida Havalimanı|st augustine;florida|US|St Augustine|2996|-8134|W|UST
+hNortheast Wyoming Havalimanı|wyoming;gillette|US|Gillette|4435|-10554|W|GCC
+hNorthway Havalimanı||US||6296|-14193|W|ORT
+hNorthwest Alabama Havalimanı|muscle shoals;alabama|US|Muscle Shoals|3475|-8761|W|MSL
+hNorthwest Arkansas National Havalimanı|fayetteville;fayetteville springdale rogers;arkansas;national|US|Fayetteville|3628|-9431|W|XNA
+hNorthwest Florida Beaches Havalimanı|panama city beach;florida;beaches|US|Panama City Beach|3036|-8580|W|ECP
+hNorthwest Terrace-Kitimat Havalimanı|terrace;kitimat|CA||5447|-12858|W|YXT
+sNorthwich||GB||5326|-252|W|
+hNorwich Havalimanı||GB||5268|128|W|NWI
+hNosara Havalimanı|nicoya|CR|Nicoya|998|-8565|W|NOB
+hNoto Satoyama Havalimanı|wajima;satoyama|JP|Wajima|3729|13696|W|NTQ
+hNouméa Magenta Havalimanı|magenta|NC||-2226|16647|W|GEA
+hNoumérat - Moufdi Zakaria Havalimanı|zakaria;moufdi;el atteuf|DZ|El Atteuf|3238|379|W|GHA
+sNova Andradina||BR||-2223|-5334|W|
+sNova Darnytsya||UA||5042|3066|W|
+sNova Kakhovka||UA||4676|3336|W|
+sNova Venécia||BR||-1871|-4040|W|
+sNova Zabudova||UA||5043|3052|W|
+sNoveleta||PH||1443|12088|W|
+hNovi Urengoy Havalimanı|urengoy;novy urengoy|RU||6607|7652|W|NUX
+sNovodvinsk||RU||6442|4082|W|
+sNovokhovrino||RU||5587|3750|W|
+sNovokuz'minki||RU||5572|3778|W|
+sNovovladykino||RU||5585|3758|W|
+sNovovolynsk||UA||5073|2416|W|
+sNovozıbkov|novozybkov|RU||5254|3194|W|
+sNovyy Turtkul||UZ||4155|6102|W|
+hNowshahr Havalimanı||IR||3666|5146|W|NSH
+hNoyabrsk Havalimanı||RU||6318|7527|W|NOJ
+sNsawam||GH||581|-35|W|
+hNuiqsut Havalimanı||US||7021|-15101|W|NUI
+hNuku Hiva Havalimanı|hiva|PF||-880|-14023|W|NHV
+sNumancia||ES||4040|-366|W|
+sNumata||JP||3663|13905|W|
+sNurmijärvi||FI||6046|2481|W|
+sNushki||PK||2955|6602|W|
+hNyagan Havalimanı||RU||6211|6561|W|NYA
+hNyala Havalimanı||SD||1205|2496|W|UYL
+sNyaung||MM||1683|9609|W|
+sNyaung-U||MM||2120|9491|W|
+hNyingchi Mainling Havalimanı|mainling|CN||2930|9434|W|LZY
+sNysa||PL||5047|1733|W|
+sNæstved||DK||5523|1176|W|
+hNîmes-Arles-Camargue Havalimanı|arles;camargue;nimes garons|FR||4376|442|W|FNI
+hOdate Noshiro Havalimanı|noshiro;kitaakita|JP|Kitaakita|4019|14037|W|ONJ
+hPiedras Negras Havalimanı|negras|MX||2863|-10054|W|PDS
+hPresident Obiang Nguema Havalimanı|mengomeyen;nguema;obiang|GQ|Mengomeyén|168|1102|W|GEM
+hQaanaaq Havalimanı||GL||7749|-6939|W|NAQ
+hQuetzalcóatl Havalimanı|nuevo laredo|MX|Nuevo Laredo|2744|-9957|W|NLD
+hRafael Cabrera Havalimanı|cabrera;nueva gerona|CU|Nueva Gerona|2183|-8278|W|GER
+hRanai Havalimanı|ranai natuna besar island|ID|Ranai-Natuna Besar Island|391|10839|W|NTX
+hRouyn Noranda Havalimanı|noranda|CA||4821|-7884|W|YUY
+hRundu Havalimanı||NA||-1796|1972|W|NDU
+hSakon Nakhon Havalimanı|nakhon|TH||1720|10412|W|SNO
+hSangia Nibandera Havalimanı|kolaka;nibandera|ID|Kolaka|-434|12152|W|KXB
+hSebzevar National Havalimanı|sabzevar;national|IR||3617|5760|W|AFZ
+hSenador Nilo Coelho Havalimanı|nilo;coelho;petrolina|BR|Petrolina|-936|-4057|W|PNZ
+hShaheed Benazirabad Havalimanı|benazirabad;nawabashah|PK|Nawabashah|2622|6839|W|WNS
+hSinop Havalimanı||TR||4202|3507|W|NOP
+hSivas Nuri Demirağ Havalimanı|demirag;nuri|TR||3981|3690|W|VAS
+hSkiathos Island National Havalimanı|island;national|GR||3918|2350|W|JSI
+hSouthwest Oregon Havalimanı|oregon;north bend|US|North Bend|4342|-12425|W|OTH
+hSpichenkovo Havalimanı|novokuznetsk|RU|Novokuznetsk|5381|8688|W|NOZ
+hSpringfield Branson National Havalimanı|national;branson|US||3725|-9339|W|SGF
+hSunyani Havalimanı||GH||736|-233|W|NYI
+hTacoma Narrows Havalimanı|narrows|US||4727|-12258|W|TIW
+hTozeur Nefta Havalimanı|nefta|TN||3394|811|W|TOE
+hTweed New Haven Havalimanı|new haven;haven|US||4126|-7289|W|HVN
+hUst-Nera Havalimanı|nera|RU||6455|14312|W|USR
+hVance W. Amory Havalimanı|charlestown;amory|KN|Charlestown|1721|-6259|W|NEV
+hWeifang Nanyuan Havalimanı|nanyuan|CN||3665|11912|W|WEF
+hWichita Dwight D. Eisenhower National Havalimanı|national;dwight;eisenhower|US||3765|-9743|W|ICT
+hXinyuan Nalati Havalimanı|nalati|CN||4343|8338|W|NLT
+hYan'an Nanniwan Havalimanı|nanniwan|CN||3648|10946|W|ENY
+hYanya King Pyrrhus National Havalimanı|national;ioannina;pyrrhus|GR||3970|2082|W|IOA
+hZhalantun Genghis Khan Havalimanı|genghis;khan|CN||4787|12277|W|NZL
+hZhangjiakou Ningyuan Havalimanı|ningyuan|CN||4074|11493|W|ZQZ
+hZielona Góra-Babimost Havalimanı|nowe kramsko;babimost;gora|PL|Nowe Kramsko|5214|1580|W|IEG
+hde Maringá - Sílvio Name Júnior Havalimanı|junior;maringa;silvio;name|BR||-2348|-5202|W|MGF
+hŞırnak Şerafettin Elçi Havalimanı|serafettin;elci|TR||3736|4206|W|NKT
+sNadapuram||IN||1168|7565|V|
+sNadi||FJ||-1780|17742|V|
+sNaharlagun||IN||2710|9370|V|
+sNaila||IN||2202|8257|V|
+sNaini Tal||IN||2940|7945|V|
+sNaju||KR||3503|12672|V|
+sNakodar||IN||3113|7548|V|
+sNalayh||MN||4777|10728|V|
+sNalchiti||BD||2264|9027|V|
+sNaliang||CN||2167|10787|V|
+sNamanyere||TZ||-752|3105|V|
+sNamialo||MZ||-1492|3998|V|
+sNamlea||ID||-326|12709|V|
+sNandigama||IN||1677|8029|V|
+sNangli Sakrawat||IN||2862|7699|V|
+sNanmen||CN||3096|10824|V|
+sNannambra||IN||1099|7591|V|
+sNanshu||CN||3702|12034|V|
+sNarayanpet||IN||1675|7750|V|
+sNargund||IN||1572|7539|V|
+sNarón||ES||4350|-819|V|
+sNarın|naryn|KG||4143|7600|V|
+sNathdwara||IN||2494|7382|V|
+sNattakam||IN||955|7651|V|
+sNaujoji Vilnia||LT||5470|2542|V|
+sNaushahra Virkan||PK||3196|7397|V|
+sNaze||JP||2837|12948|V|
+sNdera||RW||-195|3017|V|
+sNdop||CM||599|1044|V|
+sNebbi||UG||248|3109|V|
+sNeduva||IN||1106|7587|V|
+sNeem ka Thana||IN||2774|7579|V|
+sNejo||ET||950|3550|V|
+sNelamangala||IN||1310|7739|V|
+sNetishyn||UA||5033|2665|V|
+sNettetal||DE||5132|628|V|
+sNeufchâtel-Est–Lebourgneuf||CA||4685|-7134|V|
+sNeumarkt in der Oberpfalz||DE||4928|1146|V|
+sNeustadt/Süd||DE||5093|695|V|
+sNew Achimota||GH||563|-26|V|
+sNew Albany||US|Indiana|3829|-8582|V|
+sNew Badah||PK||2734|6803|V|
+sNew Berlin||US||4298|-8811|V|
+sNew City||US|Illinois|4181|-8766|V|
+sNewala Kisimani||TZ||-1095|3928|V|
+sNewburn||GB||5499|-174|V|
+sNewnan||US||3338|-8480|V|
+sNewton Abbot||GB||5053|-361|V|
+sNgaoundal||CM||650|1327|V|
+sNgororero||RW||-186|2963|V|
+sNguruka||TZ||-511|3104|V|
+sNiakoul Rab||SN||1478|-1727|V|
+sNibong Tebal||MY||517|10048|V|
+sNicastro||IT||3897|1631|V|
+sNiederkassel||DE||5082|704|V|
+sNiendorf||DE||5362|995|V|
+sNijkerk||NL||5222|549|V|
+sNijneudinsk|nizhneudinsk|RU||5491|9903|V|
+sNilanga||IN||1812|7675|V|
+sNildoh||IN||2111|7899|V|
+sNinh Binh||VN||2026|10598|V|
+sNishishinminato||JP||3678|13708|V|
+sNishiwaki||JP||3498|13497|V|
+sNiwai||IN||2636|7592|V|
+sNjala||SL||823|-1202|V|
+sNjoro||KE||-33|3594|V|
+sNoisy-le-Sec||FR||4889|246|V|
+sNokia||FI||6147|2350|V|
+sNong Khae||TH||1434|10087|V|
+sNongthymmai||IN||2556|9191|V|
+sNorth Fort Myers||US||2667|-8188|V|
+sNorth Shields||GB||5502|-145|V|
+sNorthglenn||US||3989|-10499|V|
+sNorwich||US|Connecticut|4152|-7208|V|
+sNossa Senhora da Glória||BR||-1022|-3742|V|
+sNosy Varika||MG||-2058|4853|V|
+sNova Viçosa||BR||-1789|-3937|V|
+sNovo Horizonte||BR|São Paulo|-2147|-4922|V|
+sNovokazalinsk||KZ||4585|6215|V|
+sNovokubansk||RU||4511|4104|V|
+sNovovoronezh||RU||5132|3922|V|
+sNovyi Lviv||UA||4982|2403|V|
+sNové Zámky||SK||4799|1816|V|
+sNowa Sól||PL||5180|1572|V|
+sNowgong||IN||2506|7944|V|
+sNowshahr||IR||3665|5150|V|
+sNueva Rosita||MX||2794|-10122|V|
+sNueve de Julio|9 de julio;ciudad de 9 de julio|AR|Buenos Aires eyaleti|-3544|-6088|V|
+sNuevo San Carlos||GT||1459|-9169|V|
+sNuoro||IT||4032|933|V|
+sNurpur||IN|Uttar Pradeş|2915|7841|V|
+sNyahururu||KE||4|3636|V|
+sNyaungdon||MM||1704|9564|V|
+sNyköping||SE||5875|1701|V|
+sNõmme||EE||5938|2469|V|
+sNürtingen||DE||4863|934|V|
+sN'diareme limamoulaye||SN||1478|-1738|U|
+sNa Klang||TH||1731|10219|U|
+sNabinagar||BD||2389|9097|U|
+sNacogdoches||US||3160|-9466|U|
+sNagai||JP||3810|14004|U|
+sNagalapuram||IN||1339|7980|U|
+sNagato||JP||3438|13120|U|
+sNagavaram||IN||1749|7860|U|
+sNagua||DO||1938|-6985|U|
+sNahiyat Ghammas||IQ||3174|4462|U|
+sNakaloke||UG||115|3415|U|
+sNakamura||JP||3298|13293|U|
+sNakhabino||RU||5585|3718|U|
+sNakhon Phanom||TH||1741|10478|U|
+sNam Can||VN||876|10499|U|
+sNamegata||JP||3601|14050|U|
+sNamerikawa||JP||3676|13736|U|
+sNamhkam||MM||2383|9768|U|
+sNanjikkottai||IN||1073|7914|U|
+sNanping||CN|Çongçing|2909|10699|U|
+sNantan||JP||3511|13549|U|
+sNanuque||BR||-1784|-4035|U|
+sNanyo||JP||3804|14011|U|
+sNarang Mandi||PK||3190|7452|U|
+sNaranjal||EC||-268|-7962|U|
+sNaranjito||EC||-217|-7946|U|
+sNarimasu||JP||3578|13963|U|
+sNarre Warren South||AU||-3804|14529|U|
+sNarsampet||IN||1793|7989|U|
+sNarsinghgarh||IN||2371|7709|U|
+sNarsipatnam||IN||1767|8261|U|
+sNartkala||RU||4355|4385|U|
+sNasarawa||NG||854|771|U|
+sNaspur||IN||1885|7946|U|
+sNatick||US||4228|-7135|U|
+sNaudero||PK||2767|6836|U|
+sNaugatuck||US||4149|-7305|U|
+sNaujininkai||LT||5466|2528|U|
+sNautanwa||IN||2743|8342|U|
+sNavan||IE||5365|-668|U|
+sNavapur||IN||2116|7379|U|
+sNavarre||US||3040|-8686|U|
+sNawabganj||IN|Uttar Pradeş|2854|7963|U|
+sNazaré da Mata||BR||-774|-3523|U|
+sNdibène Dahra||SN||1533|-1548|U|
+sNdouci||CI||586|-476|U|
+sNeefkuceliye||ET||655|4539|U|
+sNema Kunku||GM||1325|-1588|U|
+sNemuro||JP||4332|14557|U|
+sNepanagar||IN||2145|7639|U|
+sNerópolis||BR||-1641|-4922|U|
+sNesttun||NO||6032|535|U|
+sNeu-Isenburg||DE||5005|869|U|
+sNeubau||AT||4820|1635|U|
+sNeuchatel|neuenburg|CH||4699|693|U|
+sNeugraben-Fischbek||DE||5347|984|U|
+sNeuilly-sur-Marne||FR||4885|255|U|
+sNeuruppin||DE||5293|1280|U|
+sNew Amsterdam||GY||625|-5752|U|
+sNew Bern||US||3511|-7704|U|
+sNew City||US|New York|4115|-7399|U|
+sNew Iberia||US||3000|-9182|U|
+sNew Tafo||GH||672|-161|U|
+sNewala||TZ||-1093|3930|U|
+sNewark||US|Delaware|3968|-7575|U|
+sNewbury||GB||5140|-132|U|
+sNewington||US|Connecticut|4170|-7272|U|
+sNgudu||TZ||-297|3333|U|
+sNguigmi|n guigmi|NE||1425|1311|U|
+sNgur||IN||2354|9337|U|
+sNhamatanda||MZ||-1927|3421|U|
+sNiagara||CA||4364|-7941|U|
+sNiangoloko||BF||1028|-492|U|
+sNiederschönhausen||DE||5258|1340|U|
+sNienburg||DE||5264|922|U|
+sNieuw-Vennep||NL||5226|463|U|
+sNiimi||JP||3498|13347|U|
+sNili||AF||3372|6613|U|
+sNinove||BE||5083|403|U|
+sNiquelândia||BR||-1447|-4846|U|
+sNishihara||JP||2625|12774|U|
+sNkhotakota||MW||-1293|3430|U|
+sNkoranza||GH||757|-171|U|
+sNoble Park||AU||-3797|14517|U|
+sNogent-sur-Marne||FR||4884|248|U|
+sNok Kundi||PK||2883|6275|U|
+sNola||CF||352|1605|U|
+sNong Bua Lamphu||TH||1720|10244|U|
+sNorristown||US||4012|-7534|U|
+sNorth Bel Air||US||3954|-7635|U|
+sNorth Center||US||4195|-8768|U|
+sNorth Lawndale||US||4186|-8772|U|
+sNorth Olmsted||US||4142|-8192|U|
+sNorth Providence||US||4185|-7147|U|
+sNorth Ridgeville||US||4139|-8202|U|
+sNorth Royalton||US||4131|-8172|U|
+sNorth Tonawanda||US||4304|-7886|U|
+sNorth Watford||GB||5168|-39|U|
+sNorthbrook||US|Illinois|4213|-8783|U|
+sNortheim||DE||5171|1000|U|
+sNotsé||TG||695|117|U|
+sNouna||BF||1273|-386|U|
+sNova Cruz||BR||-648|-3543|U|
+sNova Russas||BR||-471|-4056|U|
+sNovo Progresso||BR||-715|-5538|U|
+sNovoyavorivs'k||UA||4993|2357|U|
+sNowshera Cantonment||PK||3400|7200|U|
+sNowy Targ||PL||4948|2003|U|
+sNsanje||MW||-1692|3526|U|
+sNsoatre||GH||740|-247|U|
+sNueva Italia de Ruiz||MX||1902|-10209|U|
+sNuevo Imperial||PE||-1308|-7632|U|
+sNungwi||TZ||-573|3930|U|
+sNurlat||RU||5443|5081|U|
+sNurota||UZ||4056|6569|U|
+sNusle||CZ||5006|1444|U|
+sNyachera||UG||-90|3042|U|
+sNyanza||RW||-235|2975|U|
+sNzega||RW||-248|2956|U|
+sNéa Ionía||GR|Tesalya|3938|2293|U|
+sNísia Floresta||BR||-609|-3521|U|
+sNăvodari||RO||4432|2860|U|
+sN'Gaous||DZ||3556|561|T|
+sN'zeto||AO||-723|1287|T|
+sNa'in||IR||3286|5309|T|
+sNabua||PH||1341|12337|T|
+sNacimiento||CL||-3750|-7267|T|
+sNadbai||IN||2722|7720|T|
+sNaduvannur||IN||1149|7578|T|
+sNagar||IN||2742|7710|T|
+sNagar Karnul||IN||1648|7832|T|
+sNagarote||NI||1227|-8656|T|
+sNagqu||CN||3148|9206|T|
+sNahan||IN||3056|7729|T|
+sNahualá||GT||1484|-9132|T|
+sNakatsukuma||JP||3332|13044|T|
+sNakrekal||IN||1716|7943|T|
+sNalbari||IN||2644|9144|T|
+sNalhati||IN||2430|8783|T|
+sNalut||LY||3187|1098|T|
+sNamapa-erati||MZ||-1371|3983|T|
+sNanchital de Lázaro Cárdenas del Río||MX||1807|-9441|T|
+sNanga Eboko||CM||468|1237|T|
+sNanminda||IN||1142|7582|T|
+sNantou||CN|Guangdong|2254|11392|T|
+sNantuo||CN||2986|10753|T|
+sNanya||CN||3108|10809|T|
+sNaqadah||EG||2590|3272|T|
+sNaranjito||CU||2308|-8238|T|
+sNarasannapeta||IN||1841|8404|T|
+sNardò||IT||4018|1803|T|
+sNarra||PH||927|11840|T|
+sNarre Warren||AU||-3803|14530|T|
+sNaruto||JP||3560|14042|T|
+sNasirabad||PK||2738|6792|T|
+sNasirshahr||IR||3549|5114|T|
+sNaujamiestis||LT||5468|2527|T|
+sNaumburg||DE|Saksonya-Anhalt|5115|1181|T|
+sNavolato||MX||2477|-10770|T|
+sNavrongo||GH||1089|-109|T|
+sNawapara||IN||2097|8186|T|
+sNayoro||JP||4435|14246|T|
+sNazaré||BR||-1304|-3901|T|
+sNdélé|n dele|CF||841|2065|T|
+sNeapoli||GR|Orta Makedonya|4065|2294|T|
+sNeckarsulm||DE||4919|923|T|
+sNedroma||DZ||3501|-175|T|
+sNedumbassery||IN||1016|7640|T|
+sNedumpana||IN||891|7669|T|
+sNeedham||US||4228|-7123|T|
+sNeenah||US||4419|-8846|T|
+sNeftekumsk||RU||4476|4499|T|
+sNeietsu||KR||3718|12847|T|
+sNelidovo||RU||5623|3277|T|
+sNelson||GB|Lancashire|5383|-220|T|
+sNer||IN||2049|7787|T|
+sNerekhta||RU||5746|4057|T|
+sNeuburg an der Donau||DE||4873|1119|T|
+sNeukirchen-Vluyn||DE||5145|655|T|
+sNeustadt/Nord||DE||5095|695|T|
+sNevyansk|nev yansk|RU||5749|6021|T|
+sNew Bani Sewif City||EG||2904|3112|T|
+sNew Lenox||US||4151|-8797|T|
+sNew London||US|Connecticut|4136|-7210|T|
+sNew Milton||GB||5076|-167|T|
+sNewburgh||US||4150|-7401|T|
+sNewry||GB||5418|-634|T|
+sNewton Aycliffe||GB||5462|-157|T|
+sNewton Mearns||GB||5577|-433|T|
+sNewtownards||GB||5459|-569|T|
+sNggosi||SB||-943|15992|T|
+sNgunut||ID||-811|11202|T|
+sNhlazatje||ZA||-2604|3079|T|
+sNicholasville||US||3788|-8457|T|
+sNiederrad||DE||5008|863|T|
+sNikolayevsk-na-Amure|nikolayevsk on amure;nikolayevsk on amur|RU||5315|14072|T|
+sNikulino||RU||5567|3747|T|
+sNiles||US|Illinois|4202|-8780|T|
+sNileshwar||IN||1226|7514|T|
+sNinohe||JP||4029|14131|T|
+sNinomiya||JP||3530|13926|T|
+sNirasaki||JP||3570|13845|T|
+sNiscemi||IT||3715|1439|T|
+sNizza Millefonti||IT||4503|767|T|
+sNjombé||CM||458|966|T|
+sNkambe||CM||663|1067|T|
+sNkoteng||CM||452|1203|T|
+sNoborito||JP||3562|13956|T|
+sNokha||IN|Bihar|2510|8412|T|
+sNong Phai||TH||1599|10106|T|
+sNongstoin||IN||2552|9126|T|
+sNorco||US||3393|-11755|T|
+sNordenham||DE||5350|849|T|
+sNorth Andover||US||4270|-7114|T|
+sNorth Chicago||US||4233|-8784|T|
+sNorth Cowichan||CA||4884|-12369|T|
+sNorth Creek||US||4782|-12218|T|
+sNorth Kingstown||US||4155|-7147|T|
+sNorthampton||US|Massachusetts|4233|-7264|T|
+sNorthcote||AU||-3777|14500|T|
+sNortholt||GB||5155|-37|T|
+sNorwood||US|Massachusetts|4219|-7120|T|
+sNova Esperança||BR||-2318|-5220|T|
+sNova Mamoré||BR||-1040|-6533|T|
+sNova Olinda do Norte||BR||-389|-5910|T|
+sNova Prata||BR||-2878|-5161|T|
+sNova Santa Rita||BR||-2985|-5128|T|
+sNova Xavantina||BR||-1466|-5236|T|
+sNovelda||ES||3838|-77|T|
+sNovi Ligure||IT||4476|879|T|
+sNovo Cruzeiro||BR||-1747|-4188|T|
+sNovo Oriente||BR||-553|-4077|T|
+sNovoaleksandrovsk||RU||4550|4123|T|
+sNovobilychi||UA||5048|3035|T|
+sNovogrudok||BY||5359|2582|T|
+sNovyi Rozdil||UA||4947|2413|T|
+sNové Město||CZ||5008|1442|T|
+sNový Jičín||CZ||4959|1801|T|
+sNowy Dwór Mazowiecki||PL||5243|2072|T|
+sNubl||SY||3638|3699|T|
+sNueva Imperial||CL||-3874|-7295|T|
+sNuevo México||MX||2076|-10344|T|
+sNui Sap||VN||1026|10527|T|
+sNuozhadu||CN||2258|10027|T|
+sNur||IR||3657|5202|T|
+sNutley||US||4082|-7416|T|
+sNuwara Eliya||LK||697|8078|T|
+sNyabitekeli||RW||-235|2903|T|
+sNyemo||CN||2944|9015|T|
+sNéa Filadélfeia||GR||3803|2374|T|
+sNíjar||ES||3697|-221|T|
+sNabinagar||IN||2461|8413|S|
+sNacka||SE||5931|1816|S|
+sNadodrze||PL||5113|1703|S|
+sNaduvattam||IN|Kerala|1088|7600|S|
+sNadvirna||UA||4864|2457|S|
+sNafada||NG||1110|1133|S|
+sNagcarlan||PH||1414|12142|S|
+sNagod||IN||2457|8059|S|
+sNagold||DE||4855|872|S|
+sNagykőrös||HU||4703|1978|S|
+sNahiyat al Fuhud||IQ||3097|4672|S|
+sNahiyat ash Shinafiyah||IQ||3158|4465|S|
+sNahrin||AF||3606|6913|S|
+sNainpur||IN||2243|8011|S|
+sNaka-niida||JP||3857|14085|S|
+sNakagusuku||JP||2625|12778|S|
+sNakashibetsu||JP||4355|14497|S|
+sNakhon Nayok||TH||1420|10121|S|
+sNakur||IN||2992|7730|S|
+sNalambur||IN||1309|8017|S|
+sNamacurra||MZ||-1749|3703|S|
+sNamagiripettai||IN||1146|7827|S|
+sNamasuba||UG||69|3242|S|
+sNamayumba||UG||53|3225|S|
+sNambol||IN||2470|9382|S|
+sNamie||JP||3748|14100|S|
+sNamrole||ID||-385|12673|S|
+sNamsa||KR||3593|12705|S|
+sNamutumba||UG||84|3369|S|
+sNamyang||KP||4295|12986|S|
+sNan||TH||1878|10078|S|
+sNandgaon||IN|Maharaştra|2031|7466|S|
+sNanfeng||CN|Hainan|1941|10955|S|
+sNang Rong||TH||1464|10279|S|
+sNangomba||TZ||-1090|3850|S|
+sNanling||CN||2271|10000|S|
+sNansang||MM||2089|9772|S|
+sNapasar||IN||2796|7356|S|
+sNaphegy||HU||4749|1903|S|
+sNaples||US||2614|-8180|S|
+sNara||ML||1517|-729|S|
+sNaraingarh||IN||3048|7713|S|
+sNarainpur||IN||1972|8124|S|
+sNarakal||IN||1004|7622|S|
+sNarasingapuram||IN|Tamil Nadu|1160|7858|S|
+sNaraura||IN||2820|7839|S|
+sNarian-Mar||RU||6767|5310|S|
+sNasriganj||IN||2505|8433|S|
+sNasrullahganj||IN||2268|7727|S|
+sNasu||JP||3704|14009|S|
+sNasukarasuyama||JP||3665|14016|S|
+sNatagaima||CO||362|-7509|S|
+sNatham||IN||1023|7823|S|
+sNaubatpur||IN||2550|8496|S|
+sNaukot||PK||2486|6940|S|
+sNava||MX||2842|-10077|S|
+sNavalcarnero||ES||4029|-401|S|
+sNavalgund||IN||1556|7535|S|
+sNavas||ES|Barselona ili|4142|219|S|
+sNawa||IN||2702|7500|S|
+sNayanakulam||IN||996|7814|S|
+sNazca|nasca|PE||-1483|-7494|S|
+sNdali||BJ||986|272|S|
+sNear South Side||US||4186|-8762|S|
+sNebaj||GT||1541|-9115|S|
+sNechí||CO||809|-7478|S|
+sNefta||TN||3387|788|S|
+sNeheim||DE||5145|797|S|
+sNepomuceno||BR||-2123|-4523|S|
+sNerja||ES||3675|-387|S|
+sNesher||IL||3277|3504|S|
+sNetphen||DE||5092|810|S|
+sNeuehrenfeld||DE||5096|694|S|
+sNeustrelitz||DE||5336|1307|S|
+sNeusäß||DE||4839|1083|S|
+sNew Brighton||US|Minnesota|4507|-9320|S|
+sNew Castle||US|Pensilvanya|4100|-8035|S|
+sNew Fes||MA||3405|-501|S|
+sNew Lynn||NZ||-3691|17469|S|
+sNew Malden||GB||5140|-26|S|
+sNew Smyrna Beach||US||2903|-8093|S|
+sNew Yekepa||LR||758|-854|S|
+sNewberg||US||4530|-12297|S|
+sNewport||GB|Wight Adası|5070|-129|S|
+sNewport||US|Rhode Island|4149|-7131|S|
+sNewton-le-Willows||GB||5345|-260|S|
+sNewtonbrook West||CA||4379|-7943|S|
+sNgawi||ID||-740|11145|S|
+sNgemplak||ID||-755|11072|S|
+sNgoro||ID||-768|11226|S|
+sNiakaramandougou||CI||866|-529|S|
+sNiamtougou||TG||977|111|S|
+sNieder-Ingelheim||DE||4998|807|S|
+sNiellé||CI||1020|-562|S|
+sNijverdal||NL||5236|647|S|
+sNikaho||JP||3927|13994|S|
+sNikol'sk||RU|Penza Oblastı|5372|4607|S|
+sNilakottai||IN||1016|7785|S|
+sNishiarai||JP||3578|13978|S|
+sNishinippori||JP||3573|13977|S|
+sNivari||IN||2535|7880|S|
+sNivelles||BE||5060|433|S|
+sNizhniy Lomov||RU||5353|4368|S|
+sNizhnyaya Tura||RU||5862|5985|S|
+sNocera Superiore||IT||4074|1467|S|
+sNoe Valley||US||3775|-12243|S|
+sNogales||MX|Veracruz|1883|-9716|S|
+sNogi||JP||3623|13973|S|
+sNoicattaro||IT||4103|1699|S|
+sNola||IT||4093|1453|S|
+sNoord||AW||1257|-7003|S|
+sNoordwijk-Binnen||NL||5223|444|S|
+sNorden||DE||5360|721|S|
+sNorfolk||US|Nebraska|4203|-9742|S|
+sNorland||US||2595|-8021|S|
+sNorth Augusta||US||3350|-8197|S|
+sNorth Haven||US||4139|-7286|S|
+sNorth Lakes||AU||-2722|15302|S|
+sNorth Plainfield||US||4063|-7443|S|
+sNorth Platte||US||4112|-10077|S|
+sNorth Potomac||US||3908|-7726|S|
+sNorth Tustin||US||3376|-11779|S|
+sNorthdale||US||2809|-8251|S|
+sNorthport||US|Alabama|3323|-8758|S|
+sNorthwest One||US||3890|-7701|S|
+sNorthwood||US|Kaliforniya|3371|-11776|S|
+sNorton Shores||US||4317|-8626|S|
+sNossa Senhora das Dores||BR||-1049|-3719|S|
+sNova Alvorada do Sul||BR||-2147|-5438|S|
+sNova Milanese||IT||4559|920|S|
+sNova Petrópolis||BR||-2938|-5111|S|
+sNova Soure||BR||-1123|-3848|S|
+sNova Zagora||BG||4248|2602|S|
+sNovaya Usman||RU||5164|3941|S|
+sNovo Aripuanã||BR||-512|-6038|S|
+sNovo Mesto||SI||4580|1517|S|
+sNovopavlovsk||RU||4396|4363|S|
+sNovotitarovskaya||RU||4524|3898|S|
+sNowa Ruda||PL||5058|1650|S|
+sNowrozabad||IN||2335|8098|S|
+sNtcheu||MW||-1482|3464|S|
+sNuenen||NL||5147|555|S|
+sNueva España||ES||4046|-368|S|
+sNueva Loja||EC||9|-7690|S|
+sNuevo Belén||PA||909|-7939|S|
+sNuku'alofa||TO||-2114|-17520|S|
+sNyalikungu||TZ||-318|3378|S|
+sNyamata||RW||-220|3014|S|
+sNyamira||KE||-56|3494|S|
+sNyandoma||RU||6167|4021|S|
+sNyuzen||JP||3694|13750|S|
+sNáchod||CZ||5042|1616|S|
+sNørresundby||DK||5706|992|S|
+sNúcleo Bandeirante||BR||-1587|-4797|S|
+sNaantali||FI||6047|2202|R|
+sNaas||IE||5322|-667|R|
+sNachingwea||TZ||-1037|3876|R|
+sNadim Tiruvuru||IN||1711|8061|R|
+sNagazaki|nagasaki|JP|Tokyo|3573|13969|R|
+sNahorkatiya||IN||2729|9533|R|
+sNailsea||GB||5143|-276|R|
+sNainwa||IN||2577|7585|R|
+sNajafshahr||IR||2939|5572|R|
+sNakhl-e Taqi||IR||2750|5259|R|
+sNakło nad Notecią||PL||5314|1760|R|
+sNalco||IN||2087|8518|R|
+sNaldurg||IN||1782|7628|R|
+sNalloor||IN||831|7722|R|
+sNallıhan||TR|Ankara|4019|3135|R|
+sNam Som||TH||1777|10219|R|
+sNamioka||JP||4071|14059|R|
+sNamminikara||IN||1043|7625|R|
+sNamrup||IN||2719|9532|R|
+sNanauta||IN||2971|7742|R|
+sNandaime||NI||1176|-8605|R|
+sNandri||IN||2631|7310|R|
+sNangli||IN||3169|7489|R|
+sNangwa||TZ||-447|3545|R|
+sNanuet||US||4109|-7401|R|
+sNanyamba||TZ||-1068|3983|R|
+sNarangba||AU||-2720|15296|R|
+sNaranjos||MX||2135|-9769|R|
+sNarauli||IN||2849|7871|R|
+sNaravarikuppam||IN||1319|8018|R|
+sNarkher||IN||2147|7853|R|
+sNarlıca||TR|Hatay|3624|3621|R|
+sNarwar||IN||2564|7791|R|
+sNaryan-Mar|nar yan mar|RU||6764|5300|R|
+sNatahoyo||ES||4354|-568|R|
+sNatchitoches||US||3176|-9309|R|
+sNateputa||IN||1790|7475|R|
+sNatona||BD||2205|9003|R|
+sNattappettai||IN||1282|7975|R|
+sNazaré Paulista||BR||-2318|-4640|R|
+sNcotshane||ZA||-2734|3158|R|
+sNdevana||ZA||-3291|2751|R|
+sNdioum||SN||1651|-1465|R|
+sNdiyona||NA||-1804|2070|R|
+sNeftegorsk||RU||5280|5117|R|
+sNeftçala||AZ||3938|4925|R|
+sNegotino||MK|Negotino Belediyesi|4148|2209|R|
+sNehbandan||IR||3154|6004|R|
+sNeiba||DO||1849|-7142|R|
+sNeira||CO||517|-7552|R|
+sNellimarla||IN||1816|8345|R|
+sNeral||IN||1902|7332|R|
+sNesterovskaya||RU||4324|4505|R|
+sNether Edge||GB||5336|-149|R|
+sNeu Wulmstorf||DE||5347|979|R|
+sNeufahrn bei Freising||DE||4832|1166|R|
+sNeuilly-Plaisance||FR||4886|251|R|
+sNew Canaan||US||4115|-7349|R|
+sNew Caney||US||3016|-9521|R|
+sNew Corella||PH||759|12582|R|
+sNew Glasgow||CA||4558|-6265|R|
+sNew Hope||US||4504|-9339|R|
+sNew Jeshwang||GM||1345|-1666|R|
+sNew Mills||GB||5337|-200|R|
+sNew Springville||US||4059|-7416|R|
+sNewburg||US||3816|-8566|R|
+sNewburyport||US||4281|-7088|R|
+sNewmarket||GB||5224|40|R|
+sNewquay||GB||5042|-507|R|
+sNewton||US|Kansas|3805|-9735|R|
+sNezlobnaya||RU||4412|4340|R|
+sNghen||VN||1845|10578|R|
+sNhamundá||BR||-219|-5671|R|
+sNharêa||AO||-1148|1696|R|
+sNiablé||CI||666|-327|R|
+sNiapidou||CI||535|-606|R|
+sNidda||DE||5041|901|R|
+sNidderau||DE||5024|887|R|
+sNigrán||ES||4214|-881|R|
+sNijlen||BE||5116|467|R|
+sNikol'skoye||RU|Leningrad eyaleti|5970|3078|R|
+sNiles||US|Ohio|4118|-8077|R|
+sNilokheri||IN||2984|7693|R|
+sNimaj||IN||2615|7400|R|
+sNimaparha||IN||2006|8600|R|
+sNioro du Rip||SN||1375|-1580|R|
+sNiquero||CU||2005|-7758|R|
+sNirmali||IN||2631|8659|R|
+sNishitawara||JP||3496|13477|R|
+sNiu Valley||US||2128|-15774|R|
+sNixa||US||3704|-9329|R|
+sNoMa||US||3890|-7701|R|
+sNoamundi||IN||2216|8550|R|
+sNogales||US||3134|-11093|R|
+sNogent-sur-Oise||FR||4927|247|R|
+sNon Sung||TH||1518|10226|R|
+sNookat||KG||4027|7262|R|
+sNootdorp||NL||5204|440|R|
+sNorak||TJ||3839|6932|R|
+sNordestina||BR||-1082|-3943|R|
+sNorris Green||GB||5345|-292|R|
+sNorrtälje||SE||5976|1870|R|
+sNorth Battleford||CA||5278|-10830|R|
+sNorth Bay Shore||US||4075|-7326|R|
+sNorth Bellmore||US||4069|-7353|R|
+sNorth Druid Hills||US||3382|-8431|R|
+sNorth Massapequa||US||4070|-7346|R|
+sNorth Ogden||US||4131|-11196|R|
+sNorth Salt Lake||US||4085|-11191|R|
+sNorth St.James Town||CA||4367|-7938|R|
+sNorthfield||US|Minnesota|4446|-9316|R|
+sNorton||US|Massachusetts|4197|-7119|R|
+sNorwood||US|Ohio|3916|-8446|R|
+sNoto||IT||3689|1507|R|
+sNotting Hill||GB||5151|-21|R|
+sNottuln||DE||5193|735|R|
+sNova Esperança do Piriá||BR||-227|-4697|R|
+sNova Granada||BR||-2053|-4931|R|
+sNova Hartz||BR||-2958|-5090|R|
+sNovate Milanese||IT||4553|914|R|
+sNovaya Derevnya||RU||5999|3029|R|
+sNovoanninskiy||RU||5053|4267|R|
+sNovomichurinsk||RU||5404|3975|R|
+sNovopokrovskaya||RU||4596|4070|R|
+sNovy Oskol||RU||5076|3786|R|
+sNové Mesto nad Váhom||SK||4876|1783|R|
+sNshamba||TZ||-180|3155|R|
+sNsunga||TZ||-114|3139|R|
+sNtandabale||ZM||-1539|2842|R|
+sNtungamo||UG||-88|3026|R|
+sNu'ayjah||QA||2525|5153|R|
+sNueva Bolivia||VE||914|-7109|R|
+sNueva Gerona||CU||2189|-8281|R|
+sNukui||JP||3574|13963|R|
+sNunspeet||NL||5238|579|R|
+sNunungan||PH||782|12396|R|
+sNuofu||CN||2222|9970|R|
+sNyahuka||UG||68|2999|R|
+sNyakabindi||TZ||-263|3398|R|
+sNyimba||ZM||-1456|3081|R|
+sNykøbing Falster||DK||5477|1187|R|
+sNytva||RU||5794|5534|R|
+sNáousa||GR||4063|2207|R|
+sNão-Me-Toque||BR||-2846|-5282|R|
+sNéa Erythraía||GR||3809|2382|R|
+sNéa Mákri||GR||3809|2398|R|
+sNördlingen||DE||4885|1049|R|
+sNaaldwijk||NL||5199|421|Q|
+sNaarden||NL||5230|516|Q|
+sNabunturan||PH||761|12597|Q|
+sNaciria||DZ||3675|383|Q|
+sNagamangala||IN||1282|7675|Q|
+sNagasu||JP||3293|13044|Q|
+sNakaiburi||JP||3430|13553|Q|
+sNakanobu||JP||3560|13971|Q|
+sNakanojo||JP||3659|13884|Q|
+sNal Khera||IN||2384|7624|Q|
+sNalerigu||GH||1053|-37|Q|
+sNallavila||IN||821|7734|Q|
+sNamavundu||UG||36|3382|Q|
+sNambingué||CI||1005|-534|Q|
+sNambiyur||IN||1136|7732|Q|
+sNamponkoré||BF||1174|178|Q|
+sNampundwe||ZM||-1551|2792|Q|
+sNamwala||ZM||-1575|2644|Q|
+sNamysłów||PL||5108|1772|Q|
+sNanaku||JP||4040|14127|Q|
+sNanganga||TZ||-1038|3915|Q|
+sNangavaram||IN||1087|7854|Q|
+sNantwich||GB||5307|-252|Q|
+sNaraina||IN||2679|7521|Q|
+sNaraini||IN||2519|8047|Q|
+sNaranammalpuram||IN||876|7774|Q|
+sNarasimhanaickenpalayam||IN||1112|7694|Q|
+sNarayankher||IN||1803|7777|Q|
+sNaregal||IN||1557|7581|Q|
+sNarnaund||IN||2922|7614|Q|
+sNaroli||IN||2027|7294|Q|
+sNarragansett||US||4145|-7145|Q|
+sNarsala||IN||2109|7914|Q|
+sNatchez||US||3156|-9140|Q|
+sNatiaboani||BF||1170|51|Q|
+sNatividade||BR||-2104|-4197|Q|
+sNauen||DE||5261|1287|Q|
+sNaushahro Firoz||PK||2684|6812|Q|
+sNavalmoral de la Mata||ES||3989|-554|Q|
+sNavalpattu||IN||1075|7878|Q|
+sNavarro||AR||-3501|-5928|Q|
+sNawabganj||IN|Uttar Pradeş|2686|8214|Q|
+sNayagarh||IN||2013|8510|Q|
+sNazareth||IN||856|7797|Q|
+sNeb Sarai||IN||2851|7720|Q|
+sNederland||US||2997|-9399|Q|
+sNeelagiri||IN||1076|7909|Q|
+sNeerpelt||BE||5123|544|Q|
+sNegotin||RS||4423|2253|Q|
+sNegotino||MK|Vrapçişte Belediyesi|4188|2088|Q|
+sNehram||AZ||3912|4546|Q|
+sNerang||AU||-2799|15334|Q|
+sNeratovice||CZ||5026|1452|Q|
+sNerviano||IT||4555|898|Q|
+sNerçinsk|nerchinsk|RU||5198|11659|Q|
+sNeston||GB|Cheshire West ve Chester|5328|-305|Q|
+sNeston||GB|Wiltshire|5141|-220|Q|
+sNesvizh||BY||5322|2668|Q|
+sNeu-Anspach||DE||5032|850|Q|
+sNeuenhagen||DE||5253|1369|Q|
+sNeustadt in Holstein||DE||5411|1081|Q|
+sNevel||RU||5602|2993|Q|
+sNevelsk|nevel sk|RU||4668|14186|Q|
+sNew Castle||US|Indiana|3993|-8537|Q|
+sNew Cross||GB||5148|-4|Q|
+sNew Haven||US|Indiana|4107|-8501|Q|
+sNew Milford||US|New Jersey|4094|-7402|Q|
+sNew Philadelphia||US||4049|-8145|Q|
+sNew Port Richey||US||2824|-8272|Q|
+sNew Territory||US||2959|-9568|Q|
+sNewport||US|Kentucky|3909|-8450|Q|
+sNewport Pagnell||GB||5209|-72|Q|
+sNewton||US|Iowa|4170|-9305|Q|
+sNewtonbrook East||CA||4379|-7941|Q|
+sNeópolis||BR||-1032|-3658|Q|
+sNgara||TZ||-251|3066|Q|
+sNgerengere||TZ||-675|3812|Q|
+sNgora||UG||143|3378|Q|
+sNha Be||VN||1070|10674|Q|
+sNiagara-on-the-Lake||CA||4326|-7909|Q|
+sNicetown-Tioga||US||4001|-7516|Q|
+sNichlaul||IN||2731|8373|Q|
+sNicoya||CR||1015|-8545|Q|
+sNiederkrüchten||DE||5120|622|Q|
+sNigg||GB||5712|-209|Q|
+sNikel||RU||6941|3022|Q|
+sNikolayevsk||RU||5003|4546|Q|
+sNikshahr||IR||2623|6021|Q|
+sNilagiri||IN||2146|8677|Q|
+sNima||CN||3400|10207|Q|
+sNipomo||US||3504|-12048|Q|
+sNisang||IN||2969|7675|Q|
+sNishinoomote||JP||3073|13100|Q|
+sNisko||PL||5052|2214|Q|
+sNiz-Hajo||IN||2625|9152|Q|
+sNizahon II||CI||637|-740|Q|
+sNizhnesortymskiy||RU||6244|7176|Q|
+sNizhnyaya Salda||RU||5808|6072|Q|
+sNiño Jesús||ES||4041|-367|Q|
+sNkhata Bay||MW||-1161|3429|Q|
+sNobres||BR||-1472|-5633|Q|
+sNochistlán de Mejía||MX||2136|-10285|Q|
+sNoci||IT||4079|1713|Q|
+sNohsa||IN||2557|8506|Q|
+sNoisiel||FR||4885|262|Q|
+sNong Kung Si||TH||1665|10330|Q|
+sNongpoh||IN||2590|9188|Q|
+sNorbury||GB||5142|-12|Q|
+sNorcross||US||3394|-8421|Q|
+sNordstadt||DE||5239|972|Q|
+sNorth Amityville||US||4070|-7343|Q|
+sNorth Arlington||US||4079|-7413|Q|
+sNorth Attleborough Center||US||4197|-7132|Q|
+sNorth Aurora||US||4181|-8833|Q|
+sNorth Babylon||US||4072|-7332|Q|
+sNorth Canton||US||4088|-8140|Q|
+sNorth Decatur||US||3379|-8431|Q|
+sNorth Guwahati|guwahati;gauhati dispur gauhati|IN||2620|9172|Q|
+sNorth Liberty||US||4175|-9160|Q|
+sNorth Melbourne||AU||-3780|14495|Q|
+sNorth Myrtle Beach||US||3382|-7868|Q|
+sNorth Valley Stream||US||4069|-7370|Q|
+sNorthallerton||GB||5434|-143|Q|
+sNortham||ZA||-2496|2727|Q|
+sNorwalk||US|Ohio|4124|-8262|Q|
+sNova Era||BR||-1975|-4304|Q|
+sNova Olinda||BR|Ceará|-709|-3968|Q|
+sNova Olímpia||BR|Mato Grosso|-1480|-5729|Q|
+sNova Pazova||RS||4494|2022|Q|
+sNova Resende||BR||-2113|-4642|Q|
+sNovaliches Proper||PH||1472|12105|Q|
+sNovhorod-Siverskyi||UA||5201|3326|Q|
+sNovo Airão||BR||-262|-6094|Q|
+sNovosilikatnyy||RU||5331|8362|Q|
+sNovoukrayinka||UA||4832|3152|Q|
+sNovoul'yanovsk||RU||5415|4839|Q|
+sNovouzensk||RU||5046|4814|Q|
+sNowogard||PL||5367|1512|Q|
+sNowy Tomyśl||PL||5232|1613|Q|
+sNoyon||FR||4958|300|Q|
+sNtungamo||UG|Kanungu|-88|2965|Q|
+sNueva Granada||CO||980|-7439|Q|
+sNuh||IN||2810|7700|Q|
+sNuuanu - Punchbowl||US||2134|-15783|Q|
+sNyamunuka||UG||-83|3009|Q|
+sNyamuswa||TZ||-190|3402|Q|
+sNyangao||TZ||-1033|3928|Q|
+sNyborg||DK||5531|1079|Q|
+sNyon||CH||4638|624|Q|
+sNyzhnya Telychka||UA||5039|3057|Q|
+sNzianouan||CI||601|-482|Q|
+sNässjö||SE||5765|1470|Q|
+sNümbrecht||DE||5090|754|Q|
+sNa Wa||TH||1749|10410|P|
+sNaama||DZ||3327|-32|P|
+sNaberera||TZ||-420|3693|P|
+sNacaome||HN||1354|-8749|P|
+sNadd al Humr||AE||2520|5538|P|
+sNagongera||UG||76|3403|P|
+sNagri||IN|Chhattisgarh|2035|8196|P|
+sNagrota||IN|Cemmu ve Keşmir|3280|7491|P|
+sNagykáta||HU||4742|1974|P|
+sNahf||IL||3293|3532|P|
+sNakameguro||JP||3564|13970|P|
+sNakhon Luang||TH||1446|10061|P|
+sNako||LS||-2962|2777|P|
+sNamaacha||MZ||-2598|3202|P|
+sNamakgale||ZA||-2393|3103|P|
+sNamanga||TZ||-255|3678|P|
+sNamin||IR||3843|4848|P|
+sNamsai||IN||2767|9586|P|
+sNandelav||IN||2172|7300|P|
+sNanhyanga||TZ||-1080|3955|P|
+sNaranja||US||2552|-8042|P|
+sNarath||IN||1196|7539|P|
+sNarayanapuram||IN||1470|7758|P|
+sNartan||RU||4351|4370|P|
+sNarvik||NO||6844|1743|P|
+sNastola||FI||6095|2593|P|
+sNauta||PE||-451|-7358|P|
+sNavashino||RU||5554|4219|P|
+sNavlya||RU||5283|3450|P|
+sNawanshahr||IN|Cemmu ve Keşmir|3277|7453|P|
+sNaxxar||MT||3591|1444|P|
+sNazira||IN||2692|9474|P|
+sNdago||TZ||-460|3435|P|
+sNdofane||SN||1392|-1593|P|
+sNdungu||TZ||-437|3805|P|
+sNeckargemünd||DE||4939|880|P|
+sNegreşti-Oaş||RO||4787|2343|P|
+sNegril||JM||1827|-7835|P|
+sNelson||GB|Caerphilly|5165|-328|P|
+sNemours||FR||4828|269|P|
+sNeqab||IR||3671|5742|P|
+sNesconset||US||4085|-7315|P|
+sNesebar||BG||4266|2774|P|
+sNeubiberg||DE||4808|1166|P|
+sNeuenkirchen||DE|Kuzey Ren-Vestfalya|5224|737|P|
+sNeunkirchen||DE|Kuzey Ren-Vestfalya|5080|800|P|
+sNeustadt||DE||5355|999|P|
+sNeustadt an der Donau||DE||4881|1177|P|
+sNeustadt bei Coburg||DE||5033|1112|P|
+sNew Barnet||GB||5165|-18|P|
+sNew Bongaigaon Railway Colony||IN||2648|9054|P|
+sNew Brighton||CA||5092|-11395|P|
+sNew Carrollton||US||3897|-7688|P|
+sNew Cassel||US||4076|-7357|P|
+sNew Fairfield||US||4147|-7349|P|
+sNew Franklin||US||4094|-8154|P|
+sNew Hamburg||CA||4338|-8070|P|
+sNew Kensington||US||4057|-7976|P|
+sNew River||US||3392|-11214|P|
+sNew Ulm||US||4431|-9446|P|
+sNew Visayas||PH||752|12562|P|
+sNewhaven||GB||5080|6|P|
+sNewington||US|Virjinya|3874|-7718|P|
+sNewport||AU|Victoria|-3784|14488|P|
+sNewport||GB|Telford ve Wrekin|5277|-238|P|
+sNewton||US|Kuzey Karolina|3567|-8122|P|
+sNewtown||AU|Yeni Güney Galler|-3390|15118|P|
+sNeyyur||IN||820|7730|P|
+sNgala||NG||1234|1419|P|
+sNgama||TD|Hadjer-Lamis Bölgesi|1179|1716|P|
+sNganda||SN||1383|-1542|P|
+sNgo||CG||-249|1576|P|
+sNgoc Hoi||VN||2092|10585|P|
+sNibaliw Central||PH||1613|12040|P|
+sNiceville||US||3052|-8648|P|
+sNidzica||PL||5336|2043|P|
+sNiedernhausen||DE||5016|831|P|
+sNiederschöneweide||DE||5246|1352|P|
+sNiederzier||DE||5088|647|P|
+sNieuw Nickerie||SR||593|-5697|P|
+sNilaiyur||IN||986|7806|P|
+sNina Rodrigues||BR||-347|-4390|P|
+sNingthoukhong||IN||2457|9376|P|
+sNioaque||BR||-2114|-5583|P|
+sNirsa||IN||2378|8671|P|
+sNishida||JP||3620|13331|P|
+sNishimonai||JP||3920|14041|P|
+sNiyang||CN||3382|10582|P|
+sNizamabad||IN|Uttar Pradeş|2605|8306|P|
+sNkoaranga||TZ||-333|3685|P|
+sNkoma||UG||30|3062|P|
+sNogent-le-Rotrou||FR||4832|82|P|
+sNollamara||AU||-3188|11585|P|
+sNomathamasanqa||ZA||-3352|2571|P|
+sNong Bua||TH||1586|10059|P|
+sNong Ki||TH||1469|10254|P|
+sNongoa||GN||998|-1015|P|
+sNonoai||BR||-2736|-5277|P|
+sNordstemmen||DE||5216|978|P|
+sNork-Marash||AM||4017|4454|P|
+sNormandia||BR||388|-5962|P|
+sNorridge||US||4196|-8783|P|
+sNorth Adams||US||4270|-7311|P|
+sNorth Auburn||US||3893|-12108|P|
+sNorth Branford||US||4133|-7277|P|
+sNorth Fair Oaks||US||3747|-12220|P|
+sNorth Mankato||US||4417|-9403|P|
+sNorth New Hyde Park||US||4074|-7369|P|
+sNorth Parramatta||AU||-3379|15100|P|
+sNorth Perth||CA||4373|-8097|P|
+sNorth Reading||US||4258|-7108|P|
+sNorth Walsham||GB||5282|139|P|
+sNorthbridge||US||4215|-7165|P|
+sNorthumberland Park||GB||5160|-6|P|
+sNorthview||US||4305|-8560|P|
+sNorthwood||CA||4839|-8928|P|
+sNosivka||UA||5094|3158|P|
+sNosratabad||IR||3616|5010|P|
+sNov||TJ||4015|6937|P|
+sNova Aurora||BR||-2453|-5326|P|
+sNova Bandeirantes||BR||-985|-5781|P|
+sNova Canaã||BR||-1479|-4014|P|
+sNova Crixás||BR||-1410|-5033|P|
+sNova Gorica||SI||4596|1365|P|
+sNova Ipixuna||BR||-492|-4908|P|
+sNova Londrina||BR||-2277|-5298|P|
+sNova Odesa||UA||4731|3177|P|
+sNova Olinda do Maranhão||BR||-281|-4570|P|
+sNova Ponte||BR||-1915|-4767|P|
+sNova Prata do Iguaçu||BR||-2563|-5335|P|
+sNova Timboteua||BR||-121|-4739|P|
+sNova Trento||BR||-2729|-4893|P|
+sNova Veneza||BR|Santa Catarina|-2864|-4950|P|
+sNovaya Lyalya||RU||5905|6059|P|
+sNovi Kodaky||UA||4849|3496|P|
+sNovi Pazar||BG||4335|2720|P|
+sNovohrodivka||UA||4820|3734|P|
+sNovosergiyevka||RU||5209|5365|P|
+sNovosineglazovskiy||RU||5504|6138|P|
+sNovyi Buh||UA||4769|3251|P|
+sNovyy Gorodok||RU||5431|8629|P|
+sNowy Dwór||PL||5111|1696|P|
+sNueva Esperanza||PY||-2451|-5486|P|
+sNuevo Arraiján||PA||893|-7972|P|
+sNuevo San Juan Parangaricutiro||MX||1942|-10213|P|
+sNules||ES||3985|-16|P|
+sNumabukuro||JP||3572|13967|P|
+sNurdağı||TR|Gaziantep|3717|3674|P|
+sNurmahal||IN||3110|7559|P|
+sNuuk||GL||6418|-5172|P|
+sNwe Khway||MM||1702|9615|P|
+sNyakahanga||TZ||-160|3114|P|
+sNyambunwa||KE||-68|3471|P|
+sNyazepetrovsk||RU||5604|5960|P|
+sNybro||SE||5674|1591|P|
+sNymburk||CZ||5019|1504|P|
+sNynäshamn||SE||5890|1795|P|
+sNyzhnya Krynka||UA||4811|3816|P|
+sNyírbátor||HU||4783|2213|P|
+sNáfpaktos||GR||3839|2183|P|
+sNáfplio||GR||3757|2281|P|
+sNéa Alikarnassós||GR||3534|2516|P|
+sNānākuli||US||2139|-15815|P|
+sNacajuca||MX||1817|-9302|O|
+sNachane||IN||1698|7334|O|
+sNachnapara||BD||2217|8997|O|
+sNacozari Viejo|nacozari de garcia|MX||3040|-10965|O|
+sNacozari de García||MX||3037|-10969|O|
+sNadisal||IN||1313|7478|O|
+sNaduvattam||IN|Tamil Nadu|1148|7654|O|
+sNadvoitsy||RU||6389|3426|O|
+sNagano||JP|Miyagi|3809|14066|O|
+sNagapur||IN||1916|7470|O|
+sNagazaki|nagasaki|JP|Yamagata|3833|14028|O|
+sNagina||IN|Haryana|2792|7698|O|
+sNagireddipalli||IN||1427|7910|O|
+sNagothana||IN||1854|7313|O|
+sNagykálló||HU||4787|2184|O|
+sNagytétény||HU||4740|1899|O|
+sNahira||IN||2611|9147|O|
+sNainggolan||ID||244|9889|O|
+sNakhon Thai||TH||1710|10084|O|
+sNakskov||DK||5483|1114|O|
+sNalagarh||IN||3104|7672|O|
+sNalvadi||IN||2076|7862|O|
+sNamalenga||TZ||-1095|3910|O|
+sNambour||AU||-2663|15296|O|
+sNamchi||IN||2716|8836|O|
+sNamikupa||TZ||-1083|3960|O|
+sNangavalli||IN||1176|7789|O|
+sNannilam||IN||1088|7961|O|
+sNanoro||BF||1269|-219|O|
+sNanshan||CN||2254|11394|O|
+sNant Thar Kone||MM||1689|9611|O|
+sNantianhu||CN||2970|10792|O|
+sNanyang||CN|Kansu|3396|10464|O|
+sNanyaojie||CN||2840|10864|O|
+sNaranapuram||IN||945|7784|O|
+sNaranjo||CR||1010|-8438|O|
+sNarasingapuram||IN|Andhra Pradeş|1361|7932|O|
+sNarayanavanam||IN||1343|7959|O|
+sNarimanov||RU||4669|4785|O|
+sNasiyanur||IN||1134|7764|O|
+sNatathara||IN||1051|7626|O|
+sNatrona Heights||US||4062|-7973|O|
+sNattapian||PH||1768|12170|O|
+sNaujoji Akmene||LT||5632|2290|O|
+sNaval||PH||1156|12440|O|
+sNave||IT||4558|1028|O|
+sNavelim||IN|Goa|1553|7398|O|
+sNavelim||IN|Goa|1526|7397|O|
+sNavoloki||RU||5747|4196|O|
+sNawab Char||BD||2371|9037|O|
+sNawabganj||IN|Uttar Pradeş|2650|8031|O|
+sNazareth||BE||5096|359|O|
+sNazıvayevsk|nazyvayevsk|RU||5557|7136|O|
+sNealtican||MX||1905|-9843|O|
+sNecoclí||CO||843|-7679|O|
+sNedlands||AU||-3198|11581|O|
+sNedumpura||IN||1073|7626|O|
+sNehoiu||RO||4542|2630|O|
+sNekrasovskiy||RU||5609|3750|O|
+sNelson||CA||4950|-11729|O|
+sNeman||RU||5503|2203|O|
+sNemili||IN||1298|7962|O|
+sNemyriv||UA||4897|2884|O|
+sNeosho||US||3687|-9437|O|
+sNesoddtangen||NO||5986|1066|O|
+sNeuenburg am Rhein||DE||4781|756|O|
+sNeuenhaus||DE||5250|697|O|
+sNeuenrade||DE||5128|778|O|
+sNeuhausen auf den Fildern||DE||4868|928|O|
+sNeuhof||DE||5045|962|O|
+sNeunkirchen||AT||4772|1608|O|
+sNeustadt an der Aisch||DE||4958|1061|O|
+sNeustadt in Sachsen||DE||5103|1422|O|
+sNeutraubling||DE||4899|1220|O|
+sNevele||BE||5104|355|O|
+sNew Baltimore||US|Michigan|4268|-8274|O|
+sNew Farm||AU||-2747|15305|O|
+sNew Grove||MU||-2041|5761|O|
+sNew Kingman-Butler||US||3527|-11403|O|
+sNew Providence||US||4070|-7440|O|
+sNew Toronto||CA||4360|-7951|O|
+sNewcastle||US|Vaşington|4754|-12216|O|
+sNewman||AU||-2336|11974|O|
+sNewman||US||3731|-12102|O|
+sNewport East||US||4152|-7129|O|
+sNewtonville||US||4235|-7120|O|
+sNewtown||GB||5252|-330|O|
+sNeya||RU||5830|4387|O|
+sNeykkarappatti||IN|Tamil Nadu|1045|7746|O|
+sNeykkarappatti||IN|Tamil Nadu|1162|7811|O|
+sNgama||TD|Hadjer-Lamis Bölgesi|1178|1717|O|
+sNgapali||MM||1844|9432|O|
+sNgcobo||ZA||-3168|2800|O|
+sNgorongoro||TZ||-324|3549|O|
+sNgunnawal||AU||-3517|14911|O|
+sNha Bang||VN||1062|10500|O|
+sNiakoblonyoa||CI||572|-597|O|
+sNideggen||DE||5069|648|O|
+sNiedobczyce||PL||5007|1850|O|
+sNiefern-Öschelbronn||DE||4892|878|O|
+sNiesky||DE||5129|1482|O|
+sNieuwpoort||BE||5113|275|O|
+sNikolassee||DE||5242|1319|O|
+sNiles||US|Michigan|4183|-8625|O|
+sNilo Peçanha||BR||-1360|-3911|O|
+sNishiya||JP||3517|13388|O|
+sNisporeni||MD||4708|2817|O|
+sNizhneye Kazanishche||RU||4276|4716|O|
+sNizhniy Odes||RU||6364|5486|O|
+sNizhniye Sergi||RU||5666|5930|O|
+sNizhnyaya Ala-Archa||KG||4292|7457|O|
+sNobeji||JP||4087|14113|O|
+sNogir||RU||4308|4464|O|
+sNohfelden||DE||4959|714|O|
+sNon Sang||TH||1687|10257|O|
+sNon Thai||TH||1520|10207|O|
+sNonantola||IT||4468|1104|O|
+sNong Chik||TH||684|10118|O|
+sNoordwijkerhout||NL||5226|449|O|
+sNorth Bellport||US||4077|-7294|O|
+sNorth Castle||US||4114|-7368|O|
+sNorth Kamloops||CA||5070|-12037|O|
+sNorth Lindenhurst||US||4071|-7338|O|
+sNorth Madison||US|Indiana|3877|-8540|O|
+sNorth Merrick||US||4069|-7356|O|
+sNorth Palm Beach||US||2682|-8008|O|
+sNorth Riverdale||CA||4367|-7935|O|
+sNorth Ryde||AU||-3380|15112|O|
+sNorth Saanich||CA||4867|-12342|O|
+sNorth Saint Paul||US||4501|-9299|O|
+sNorth Scituate||US|Rhode Island|4183|-7159|O|
+sNorth Smithfield||US||4197|-7155|O|
+sNorth Sound Estates||KY||1929|-8130|O|
+sNorth Valley||US||3517|-10662|O|
+sNorth Wantagh||US||4069|-7351|O|
+sNorthbrook||US|Ohio|3925|-8458|O|
+sNorthlake||US||4192|-8790|O|
+sNorthmead||AU||-3378|15100|O|
+sNorthwood||GB||5161|-42|O|
+sNorthwood Hills||GB||5160|-41|O|
+sNorton||US|Ohio|4103|-8164|O|
+sNossa Senhora do Livramento||BR||-1578|-5635|O|
+sNotodden||NO||5956|926|O|
+sNotre-Dame Limite||FR||4338|536|O|
+sNova Canaã do Norte||BR||-1064|-5571|O|
+sNova Laranjeiras||BR||-2531|-5254|O|
+sNova Ubiratã||BR||-1303|-5525|O|
+sNovaya Igirma||RU||5713|10391|O|
+sNovo Horizonte||BR|Bahia|-1281|-4217|O|
+sNovo Selo||MK||4142|2288|O|
+sNovo Triunfo||BR||-1034|-3842|O|
+sNovoazovs'k||UA||4711|3809|O|
+sNovolukoml||BY||5466|2915|O|
+sNovominskaya||RU||4632|3896|O|
+sNovomyrhorod||UA||4882|3165|O|
+sNovoorsk||RU||5138|5899|O|
+sNovospasskoye||RU||5315|4775|O|
+sNovotroyitske||UA||4635|3433|O|
+sNovoye Devyatkino||RU||6006|3048|O|
+sNovyi Melitopol||UA||4685|3533|O|
+sNový Bor||CZ||5076|1456|O|
+sNowa Dęba||PL||5043|2175|O|
+sNowe Miasto Lubawskie||PL||5342|1960|O|
+sNoé||CI||529|-278|O|
+sNubarashen||AM||4009|4455|O|
+sNuea Khlong||TH||807|9900|O|
+sNueva Concepción||GT||1420|-9130|O|
+sNuevo Ideal||MX||2489|-10507|O|
+sNumakunai||JP||3997|14122|O|
+sNunawading||AU||-3782|14517|O|
+sNundah||AU||-2740|15306|O|
+sNushabad||IR||3408|5144|O|
+sNußloch||DE||4932|870|O|
+sNyanguge||TZ||-255|3320|O|
+sNéa Michanióna||GR||4046|2286|O|
+sNéo Psychikó||GR||3801|2378|O|
+sNörvenich||DE||5081|664|O|
+sNöykkiö||FI||6016|2467|O|
+sNœux-les-Mines||FR||5048|267|O|
+sNadarzyn||PL||5209|2081|N|
+sNaenae||NZ||-4120|17494|N|
+sNag||IN||3173|7494|N|
+sNaganuma||JP||4301|14169|N|
+sNagaoda||JP||3300|13060|N|
+sNagojanahalli||IN||1236|7829|N|
+sNagram||IN||2662|8114|N|
+sNagri Kalan||IN||2382|8634|N|
+sNagyatád||HU||4623|1736|N|
+sNahuatzen||MX||1965|-10192|N|
+sNaigarhi||IN||2479|8178|N|
+sNairn||GB||5758|-388|N|
+sNaka-kawabe||JP||3548|13707|N|
+sNakamatsu||JP||3284|13105|N|
+sNakambala||ZM||-1583|2778|N|
+sNakara||CI||826|-564|N|
+sNakasato||JP||4097|14044|N|
+sNalbach||DE||4938|678|N|
+sNaliya||IN||2326|6883|N|
+sNalua||BD||2249|9041|N|
+sNalundan||PH||975|12307|N|
+sNamli||IN||2346|7506|N|
+sNanakwada||IN||2060|7292|N|
+sNanandy||CI||674|-717|N|
+sNancagua||CL||-3465|-7120|N|
+sNanda||IN||1977|7913|N|
+sNandej||IN||2290|7268|N|
+sNandgaon||IN|Uttar Pradeş|2771|7739|N|
+sNangka||PH|Negros Oriental|940|12282|N|
+sNanticoke||US||4121|-7600|N|
+sNanyou, Shenzhen||CN||2250|11392|N|
+sNanyuan Residential||CN||2254|11410|N|
+sNaolinco de Victoria||MX||1965|-9687|N|
+sNaqneh||IR||3193|5133|N|
+sNarayangarh||IN||2427|7505|N|
+sNari||IN||2177|7207|N|
+sNarman||TR|Erzurum|4034|4186|N|
+sNaro Moru||KE||-16|3702|N|
+sNarsingi||IN|Telangana|1739|7836|N|
+sNaryshkino||RU||5297|3573|N|
+sNashwaaksis||CA||4598|-6666|N|
+sNasipit||PH||897|12529|N|
+sNattarampalli||IN||1259|7851|N|
+sNatuba||BR||-764|-3555|N|
+sNauheim||DE||4995|846|N|
+sNaushahra||IN||3316|7424|N|
+sNavia||ES||4354|-672|N|
+sNawagarh||IN||2190|8161|N|
+sNazaret||ES||2904|-1356|N|
+sNazaré||PT||3960|-907|N|
+sNazária||BR||-535|-4282|N|
+sNeedamangalam||IN||1077|7942|N|
+sNeeroeteren||BE||5109|570|N|
+sNegrete||CL||-3759|-7253|N|
+sNegreşti||RO||4683|2743|N|
+sNeklyudovo||RU||5641|4398|N|
+sNekrasovka||RU|Habarovsk Krayı|4835|13524|N|
+sNembro||IT||4574|976|N|
+sNenagh||IE||5286|-820|N|
+sNerkin Getashen||AM||4014|4527|N|
+sNersingen||DE||4843|1012|N|
+sNervi||IT||4438|903|N|
+sNeu-Guntramsdorf||AT||4806|1632|N|
+sNeuenstadt am Kocher||DE||4923|933|N|
+sNeuhausen||CH||4769|861|N|
+sNeustadt (Hessen)||DE||5085|912|N|
+sNeutral Bay||AU||-3384|15122|N|
+sNeuville-en-Ferrain||FR||5075|316|N|
+sNeves Paulista||BR||-2085|-4963|N|
+sNew Albany||US|Ohio|4008|-8281|N|
+sNew Hyde Park||US||4074|-7369|N|
+sNew Lambton||AU||-3293|15171|N|
+sNew Mill||GB||5357|-175|N|
+sNew Port Richey East||US||2826|-8269|N|
+sNew Romney||GB||5099|94|N|
+sNewberry||US|Güney Karolina|3427|-8162|N|
+sNewcastle||US|Oklahoma|3525|-9760|N|
+sNewlands||KY||1929|-8130|N|
+sNewport||AU|Yeni Güney Galler|-3366|15131|N|
+sNewport||US|Oregon|4464|-12405|N|
+sNewton Highlands||US||4232|-7120|N|
+sNewtown||AU|Queensland|-2756|15193|N|
+sNewtown||AU|Victoria|-3815|14434|N|
+sNewtown||NZ||-4131|17478|N|
+sNgaparou||SN||1446|-1706|N|
+sNgouri||TD||851|1601|N|
+sNguidjlone||SN||1594|-1335|N|
+sNguinou||CI||675|-416|N|
+sNguyen Du||VN||2102|10585|N|
+sNhamayabué||MZ||-1742|3507|N|
+sNhandeara||BR||-2069|-5004|N|
+sNhlangano||SZ||-2711|3120|N|
+sNianba||CN||3331|10547|N|
+sNicolae Bălcescu||RO||4647|2692|N|
+sNicosia||IT||3775|1439|N|
+sNiepołomice||PL||5004|2022|N|
+sNieuw-Lekkerland||NL||5189|469|N|
+sNieuwerkerk aan den IJssel||NL||5197|461|N|
+sNiittykumpu||FI||6017|2476|N|
+sNijoni||TJ||3996|6892|N|
+sNikël||AL||4144|1975|N|
+sNilo||CO||431|-7462|N|
+sNinheira||BR||-1532|-4175|N|
+sNishon Tumani||UZ||3869|6568|N|
+sNittendorf||DE||4902|1196|N|
+sNiu-York||UA||4833|3784|N|
+sNivala||FI||6392|2497|N|
+sNiwari||IN||2888|7754|N|
+sNizhnyaya Maktama||RU||5486|5243|N|
+sNizhnyaya Poyma||RU||5616|9721|N|
+sNkourani||KM||-1139|4329|N|
+sNoale||IT||4555|1206|N|
+sNoginsk-9||RU||5607|3850|N|
+sNogliki||RU||5180|14314|N|
+sNohan||IN||3103|7657|N|
+sNolinsk||RU||5756|4993|N|
+sNonantum||US||4236|-7120|N|
+sNongoma||ZA||-2791|3165|N|
+sNonnweiler||DE||4961|697|N|
+sNoosaville||AU||-2640|15307|N|
+sNor Hachn||AM||4030|4458|N|
+sNorbiton||GB||5141|-28|N|
+sNordkirchen||DE||5174|752|N|
+sNordwalde||DE||5208|748|N|
+sNorfolk||US|Massachusetts|4212|-7133|N|
+sNoria||IN||3252|7480|N|
+sNorman Gardens||AU||-2333|15053|N|
+sNorth Andrews Gardens||US||2619|-8014|N|
+sNorth Bath||US||4393|-6982|N|
+sNorth Bend||US|Oregon|4341|-12422|N|
+sNorth Branch||US||4551|-9298|N|
+sNorth Central||CA||5046|-10463|N|
+sNorth College Hill||US||3922|-8455|N|
+sNorth East Valley||NZ||-4585|17053|N|
+sNorth End||US||4237|-7105|N|
+sNorth Gates||US||4318|-7770|N|
+sNorth Kensington||US||3904|-7707|N|
+sNorth Logan||US||4177|-11180|N|
+sNorth Versailles||US||4038|-7981|N|
+sNorth Ward||KY||1928|-8127|N|
+sNorthampton||US|Pensilvanya|4069|-7550|N|
+sNorthwest Harborcreek||US||4215|-7999|N|
+sNorwalk||US|Iowa|4148|-9368|N|
+sNorwell||US||4216|-7079|N|
+sNossa Senhora Aparecida||BR||-1044|-3749|N|
+sNotre-Dame-de-l'Île-Perrot||CA||4537|-7393|N|
+sNova Bassano||BR||-2872|-5170|N|
+sNova Europa||BR||-2178|-4856|N|
+sNova Floresta||BR||-646|-3620|N|
+sNova Gradiška||HR||4526|1738|N|
+sNova Olinda||BR|Tocantins|-763|-4842|N|
+sNova Veneza||BR|Goiás|-1637|-4932|N|
+sNova Vodolaha||UA||4972|3586|N|
+sNovaya Ladoga||RU||6010|3230|N|
+sNovellara||IT||4484|1073|N|
+sNoventa||IT||4541|1195|N|
+sNovi Travnik||BA||4417|1766|N|
+sNovo Lino||BR||-891|-3565|N|
+sNovo Oriente de Minas||BR||-1742|-4122|N|
+sNovoagansk||RU||6194|7666|N|
+sNovodnistrovsk||UA||4858|2744|N|
+sNovokruchininskiy||RU||5177|11380|N|
+sNovomikhaylovskiy||RU||4426|3886|N|
+sNovomyshastovskaya||RU||4520|3858|N|
+sNovonikolayevskiy||RU||5097|4236|N|
+sNovooleksiyivka||UA||4623|3465|N|
+sNovopodrezkovo||RU||5594|3734|N|
+sNovosel'ye||RU||5981|3007|N|
+sNovosemeykino||RU||5337|5035|N|
+sNovosokol'niki||RU||5635|3016|N|
+sNovyi Svit||UA|Donetsk Oblastı|4781|3802|N|
+sNovyye Lyady||RU||5806|5661|N|
+sNová Dubnica||SK||4893|1815|N|
+sNová Paka||CZ||5049|1552|N|
+sNové Město na Moravě||CZ||4956|1607|N|
+sNové Město nad Metují||CZ||5034|1615|N|
+sNový Lískovec||CZ||4918|1656|N|
+sNowra||AU||-3488|15060|N|
+sNowy Dwór Gdański||PL||5421|1912|N|
+sNueva Concepción||SV||1413|-8930|N|
+sNueva Esperanza||PA||911|-7933|N|
+sNueva Helvecia||UY||-3430|-5723|N|
+sNueva Palestina||MX||1682|-9126|N|
+sNueva Palmira||UY||-3387|-5841|N|
+sNueva Santa Rosa||GT||1438|-9028|N|
+sNuevo León||GT||1579|-9109|N|
+sNuevo Progreso||MX||2605|-9795|N|
+sNukan||IR||3436|4717|N|
+sNurpur||IN|Himaçhal Pradeş|3230|7588|N|
+sNurpur Kalan||IN||3117|7648|N|
+sNuvem||IN||1532|7394|N|
+sNyamti||IN||1415|7558|N|
+sNykøbing Mors||DK||5679|885|N|
+sNyurba||RU||6328|11835|N|
+sNádudvar||HU||4742|2117|N|
+sNärpes||FI||6247|2134|N|
+sNéa Artáki||GR||3852|2363|N|
+sNéa Chalkidóna||GR||3803|2373|N|
+sNéa Kallikráteia||GR||4031|2306|N|
+sNéa Moudhaniá||GR||4024|2328|N|
+sNékédé||CI||646|-600|N|
+sNéon Karlovásion||GR||3779|2670|N|
+sNăsăud||RO||4728|2440|N|
+sN'Douffoukankro||CI||686|-582|M|
+sN'deou||CI||997|-662|M|
+sNa Mom||TH||696|10056|M|
+sNadaikavu||IN||829|7715|M|
+sNadezhda||RU||4410|4460|M|
+sNadigaon||IN||2611|7902|M|
+sNadterechnoje||RU||4362|4534|M|
+sNaftalan||AZ||4051|4682|M|
+sNaga||PH|Zamboanga Sibugay|777|12275|M|
+sNagadoukou||CI||643|-578|M|
+sNagasao||JP||3588|14028|M|
+sNaginimora||IN||2681|9481|M|
+sNaguilian||PH||1702|12184|M|
+sNagykovácsi||HU||4758|1889|M|
+sNaila||DE||5033|1170|M|
+sNakami||JP||3880|14051|M|
+sNakazawa||JP||3598|13822|M|
+sNakijin||JP||2668|12797|M|
+sNakkapalle||IN||1741|8272|M|
+sNallakavundanpalaiyam||IN||1159|7801|M|
+sNallur||IN|Tamil Nadu|887|7752|M|
+sNamane||CI||642|-668|M|
+sNamayan||PH||1458|12102|M|
+sNamborn||DE||4952|714|M|
+sNambutalai||IN||973|7901|M|
+sNambézaria||CI||565|-575|M|
+sNamsos||NO||6447|1150|M|
+sNamtsy||RU||6272|12967|M|
+sNandambakkam||IN||1298|8007|M|
+sNandesari INA||IN||2241|7310|M|
+sNandgad||IN||1558|7457|M|
+sNandi Hills||KE||10|3518|M|
+sNandong||CN||2272|11383|M|
+sNangal Chaudhri||IN||2789|7611|M|
+sNangan||TW||2615|11993|M|
+sNangis||FR||4856|301|M|
+sNanliang Nongchang||CN||3867|10620|M|
+sNanzhushan||CN||2924|10718|M|
+sNapié||CI||929|-558|M|
+sNapoleon||US||4139|-8413|M|
+sNarara||AU||-3340|15134|M|
+sNarasimharajapura||IN||1361|7551|M|
+sNardaran||AZ||4056|5001|M|
+sNarikombu||IN||1288|7505|M|
+sNaro||IT||3729|1379|M|
+sNarot Mehra||IN||3227|7556|M|
+sNarovlya||BY||5180|2950|M|
+sNarrabeen||AU||-3371|15130|M|
+sNarrabri||AU||-3032|14978|M|
+sNarre Warren North||AU||-3798|14532|M|
+sNarynkol||KZ||4273|8017|M|
+sNasvadi||IN||2205|7373|M|
+sNata||BW||-2022|2618|M|
+sNaters||CH||4633|799|M|
+sNathampannai||IN||1041|7879|M|
+sNattalam||IN||828|7723|M|
+sNaunhof||DE||5128|1259|M|
+sNaurskaya||RU||4365|4531|M|
+sNavalur||IN||1284|8023|M|
+sNaya Baradwar||IN||2201|8282|M|
+sNazarathpettai||IN||1305|8008|M|
+sNazareno||BR||-2122|-4461|M|
+sNazareno||MX||2540|-10342|M|
+sNazran|magas|RU|İnguşetya|4322|4477|M|
+sNazário||BR||-1658|-4988|M|
+sNdiago||MR||1617|-1651|M|
+sNdikiniméki||CM||477|1083|M|
+sNdjolé||GA||-18|1076|M|
+sNecaxa||MX||2021|-9801|M|
+sNeede||NL||5213|661|M|
+sNejdek||CZ||5032|1273|M|
+sNekrasovka||RU|Moskova Oblastı|5569|3791|M|
+sNeresheim||DE||4876|1033|M|
+sNerubayske||UA||4654|3063|M|
+sNetherley||GB||5339|-284|M|
+sNettersheim||DE||5049|663|M|
+sNeuenbürg||DE||4885|860|M|
+sNeuendettelsau||DE||4928|1078|M|
+sNeuenhof||CH||4745|833|M|
+sNeufchâteau||FR||4836|570|M|
+sNeukirchen||DE|Hessen|5087|935|M|
+sNeukirchen||DE|Saksonya|5078|1287|M|
+sNeunburg vorm Wald||DE||4935|1239|M|
+sNeunkirchen am Brand||DE||4961|1113|M|
+sNeunkirchen am Main||DE||4992|1165|M|
+sNeusiedl am See||AT||4795|1684|M|
+sNeuötting||DE||4824|1269|M|
+sNevada||US|Missouri|3784|-9435|M|
+sNeves||ST||36|655|M|
+sNew Albany||US|Mississippi|3449|-8901|M|
+sNew Baltimore||US|Virjinya|3877|-7773|M|
+sNew Basford||GB||5297|-117|M|
+sNew Batu Batu||PH||507|11988|M|
+sNew Horizons||CA||4928|-12278|M|
+sNew Prague||US||4454|-9358|M|
+sNew Richmond||US||4512|-9254|M|
+sNew Ross||IE||5240|-694|M|
+sNew Square||US||4114|-7403|M|
+sNew Windsor||NZ||-3690|17470|M|
+sNew Windsor||US||4148|-7402|M|
+sNewark||US|New York|4305|-7710|M|
+sNewbury Park||GB||5158|9|M|
+sNewlands||NZ||-4122|17482|M|
+sNewport||US|Arkansas|3560|-9128|M|
+sNewton||SG||131|10384|M|
+sNewton||US|New Jersey|4106|-7475|M|
+sNewton Upper Falls||US||4231|-7122|M|
+sNgabu||MW||-1649|3491|M|
+sNgaruawahia||NZ||-3767|17516|M|
+sNgou||CM||520|1039|M|
+sNgurore||NG||929|1224|M|
+sNha Nam||VN||2145|10610|M|
+sNidanpur Pt-II||IN||2602|9030|M|
+sNiebüll||DE||5479|883|M|
+sNieder-Olm||DE||4991|821|M|
+sNiederwerrn||DE||5006|1018|M|
+sNiel||BE||5111|433|M|
+sNieppe||FR||5070|284|M|
+sNierstein||DE||4987|834|M|
+sNieves||PH||1533|12095|M|
+sNikol's'ke||UA||4721|3732|M|
+sNikol'sk||RU|Vologda Oblastı|5954|4546|M|
+sNilambur||IN|Tamil Nadu|1106|7708|M|
+sNilombot||PH||1603|12044|M|
+sNilpur||IN||3047|7658|M|
+sNiquinohomo||NI||1191|-8609|M|
+sNishino||JP||3417|13535|M|
+sNittenau||DE||4919|1227|M|
+sNivå||DK||5593|1250|M|
+sNiwas||IN||2305|8044|M|
+sNizampur||IN||2111|7433|M|
+sNizhnegorskiy||UA||4545|3474|M|
+sNizhniy Ingash||RU||5620|9654|M|
+sNizhniye Vyazovyye||RU||5580|4852|M|
+sNizza Monferrato||IT||4477|836|M|
+sNjinikom||CM||623|1028|M|
+sNkubu||KE||-7|3767|M|
+sNoceto||IT||4481|1018|M|
+sNogales||CL||-3272|-7123|M|
+sNoisy-le-Roi||FR||4884|206|M|
+sNokan||JP||3057|13096|M|
+sNokou||TD||1458|1478|M|
+sNolan Hill||CA||5118|-11417|M|
+sNor Kharberd||AM||4009|4448|M|
+sNoranda||AU||-3187|11590|M|
+sNordenstadt||DE||5006|834|M|
+sNordholz||DE||5378|861|M|
+sNorlane||AU||-3810|14435|M|
+sNorth Adelaide||AU||-3491|13859|M|
+sNorth Bay Village||US||2585|-8015|M|
+sNorth Berwick||GB||5606|-272|M|
+sNorth Bondi||AU||-3389|15128|M|
+sNorth Elba||US||4424|-7395|M|
+sNorth Haledon||US||4096|-7419|M|
+sNorth Madison||US|Ohio|4182|-8106|M|
+sNorth Perth||AU||-3193|11585|M|
+sNorth Rocks||AU||-3377|15102|M|
+sNorth Star||US||3976|-7572|M|
+sNorth Sydney||AU||-3384|15121|M|
+sNorth Weeki Wachee||US||2855|-8256|M|
+sNortham||GB||5103|-422|M|
+sNorthfield||US|New Jersey|3937|-7455|M|
+sNorthfield||US|New Jersey|4077|-7432|M|
+sNorthridge||US|Ohio|3999|-8378|M|
+sNorthridge||US|Ohio|3981|-8420|M|
+sNoshio||JP||3578|13950|M|
+sNossa Senhora dos Remédios||BR||-398|-4262|M|
+sNossen||DE||5106|1330|M|
+sNotre-Dame-de-Bondeville||FR||4948|105|M|
+sNotre-Dame-de-Gravenchon||FR||4949|57|M|
+sNotre-Dame-des-Prairies||CA||4605|-7343|M|
+sNouvelle Matmata||TN||3363|1006|M|
+sNova Campina||BR||-2412|-4890|M|
+sNova Fátima||BR|Bahia|-1161|-3963|M|
+sNova Glória||BR||-1514|-4957|M|
+sNova Itarana||BR||-1303|-4007|M|
+sNova Monte Verde||BR||-998|-5753|M|
+sNova Redenção||BR||-1282|-4107|M|
+sNova Santa Rosa||BR||-2447|-5395|M|
+sNove||UA||4853|3212|M|
+sNoventa Vicentina||IT||4529|1155|M|
+sNovi Grad||BA||4505|1638|M|
+sNovi Knezevac||RS||4605|2010|M|
+sNovi Petrivtsi||UA||5063|3044|M|
+sNovi Sanzhary||UA||4933|3431|M|
+sNovo Horizonte do Oeste||BR||-1171|-6200|M|
+sNovo Milosevo||RS||4572|2030|M|
+sNovo-Talitsy||RU||5700|4086|M|
+sNovoaidar||UA||4896|3900|M|
+sNovobureyskiy||RU||4980|12988|M|
+sNovogornyy||RU||5563|6079|M|
+sNovoli||IT||4038|1805|M|
+sNovoselitskoye||RU||4475|4344|M|
+sNovoselytsya||UA||4822|2627|M|
+sNovoselë||AL||4062|1947|M|
+sNovoshakhtinskiy||RU||4403|13217|M|
+sNovosin'kovo||RU||5638|3733|M|
+sNovotroitskaya||RU||4533|4153|M|
+sNovovelichkovskaya||RU||4528|3884|M|
+sNovozavidovskiy||RU||5655|3643|M|
+sNovyi Svit||UA|Donetsk Oblastı|4872|3758|M|
+sNovyy Chirkey||RU||4316|4706|M|
+sNovyy Khushet||RU||4290|4756|M|
+sNovyy Rogachik||RU||4868|4406|M|
+sNovyye Atagi||RU||4314|4577|M|
+sNovyye Lapsary||RU||5607|4721|M|
+sNowy Port||PL||5440|1867|M|
+sNtchisi||MW||-1353|3391|M|
+sNthrowane||ZA||-2675|2875|M|
+sNtossoni||ML||1253|-577|M|
+sNuapatna||IN||2045|8547|M|
+sNuestra Señora del Rosario de Caá Catí||AR||-2775|-5762|M|
+sNueva Ocotepeque||HN||1443|-8918|M|
+sNuevo Celilac||HN||1498|-8833|M|
+sNuevo Necaxa||MX||2021|-9801|M|
+sNuevo Progreso||GT||1479|-9192|M|
+sNurhak||TR|Kahramanmaraş|3796|3744|M|
+sNurmes||FI||6354|2914|M|
+sNurmijärven kirkonkylä||FI||6046|2481|M|
+sNushin||IR||3773|4505|M|
+sNuwerus NC||ZA||-2847|2127|M|
+sNyaung Waing||MM||1667|9632|M|
+sNyergesújfalu||HU||4776|1856|M|
+sNyíradony||HU||4770|2192|M|
+sNzassi||CG||-498|1204|M|
+sNájera||ES||4242|-273|M|
+sNégbatchi||CI||490|-747|M|
+sNérac||FR||4414|34|M|
+sNéro||CI||451|-752|M|
+sNörten-Hardenberg||DE||5163|994|M|
+sNădlac||RO||4617|2075|M|
+sNa Lay||VN||2204|10315|L|
+sNa Tau||VN||2151|10312|L|
+sNabulao||PH||966|12246|L|
+sNachiyar Koil||IN||1092|7945|L|
+sNachrodt-Wiblingwerde||DE||5132|762|L|
+sNafoungolo||CI||1031|-545|L|
+sNagadomi||JP||3543|14023|L|
+sNagam||IN||3393|7479|L|
+sNagata||JP||3468|13556|L|
+sNagatoro||JP||3610|13911|L|
+sNagri||IN|Madhya Pradeş|2385|7514|L|
+sNagsaing||PH||1598|12034|L|
+sNagyecsed||HU||4787|2239|L|
+sNahuizalco||SV||1378|-8974|L|
+sNakasongola||UG||131|3246|L|
+sNakayama||JP||3669|13837|L|
+sNakazato||JP||3574|13975|L|
+sNalang||CN||3452|10370|L|
+sNam Fung Sun Chuen||HK||2228|11421|L|
+sNambu||JP||3528|13845|L|
+sNambucca Heads||AU||-3064|15301|L|
+sNandasmo||NI||1192|-8612|L|
+sNandy||FR||4858|256|L|
+sNanga Medamit||MY||447|11492|L|
+sNangka||PH|Cebu|1055|12397|L|
+sNanguneri||IN||849|7766|L|
+sNanhe||CN||3410|10425|L|
+sNanoose Bay||CA||4927|-12419|L|
+sNanshan Residential||CN||2253|11393|L|
+sNantucket||US||4128|-7010|L|
+sNaoghar||IN||1889|7299|L|
+sNapajedla||CZ||4917|1751|L|
+sNapanee||CA||4425|-7695|L|
+sNapili-Honokowai||US||2098|-15668|L|
+sNappanee||US||4144|-8600|L|
+sNarborough||GB||5257|-120|L|
+sNarellan Vale||AU||-3405|15074|L|
+sNarharpur||IN||2045|8162|L|
+sNarlı||TR|Kahramanmaraş|3739|3714|L|
+sNarraweena||AU||-3376|15128|L|
+sNarsapuram||IN||1810|7888|L|
+sNarsingarh||IN||2391|9125|L|
+sNarsingi||IN|Telangana|1804|7843|L|
+sNasielsk||PL||5259|2081|L|
+sNatividade da Serra||BR||-2338|-4544|L|
+sNattheim||DE||4870|1024|L|
+sNaurhiya||IN||2421|8257|L|
+sNavasota||US||3039|-9609|L|
+sNawu||CN||3495|10291|L|
+sNazarezinho||BR||-692|-3832|L|
+sNazaré do Piauí||BR||-697|-4267|L|
+sNazir Town||PK||3331|7348|L|
+sNašice||HR||4549|1809|L|
+sNdendé||GA||-240|1136|L|
+sNdiagne||SN||1541|-1607|L|
+sNdiamakouta||SN||1332|-1563|L|
+sNdjemin||CI||527|-424|L|
+sNebraska City||US||4068|-9586|L|
+sNederweert||NL||5129|575|L|
+sNeemrana||IN||2799|7639|L|
+sNegenmanneke||BE||5080|429|L|
+sNegrar||IT||4553|1094|L|
+sNegreira||ES||4290|-874|L|
+sNegrelos||PT||4135|-840|L|
+sNejime-kawaminan||JP||3121|13078|L|
+sNekrasovskoye||RU||5768|4037|L|
+sNenagh Bridge||IE||5288|-820|L|
+sNeptune Beach||US||3031|-8140|L|
+sNerinjippettai||IN||1165|7776|L|
+sNetley||GB||5087|-135|L|
+sNette||DE||5156|739|L|
+sNeudorf-Weimershof||LU||4963|617|L|
+sNeue Kolonie Westhausen||DE||5155|737|L|
+sNeufchâteau||BE||4984|544|L|
+sNeuffen||DE||4855|938|L|
+sNeuhaus am Rennweg||DE||5051|1114|L|
+sNeuhofen||DE||4943|842|L|
+sNeulußheim||DE||4929|852|L|
+sNeuried||DE||4809|1147|L|
+sNeustadt an der Orla||DE||5074|1175|L|
+sNeustadt-Glewe||DE||5338|1159|L|
+sNeuves-Maisons||FR||4862|611|L|
+sNeuville-sur-Saône||FR||4588|484|L|
+sNevada||US|Iowa|4202|-9345|L|
+sNevesinje||BA||4326|1811|L|
+sNew Brighton||NZ||-4352|17273|L|
+sNew Cumberland||US||4023|-7688|L|
+sNew Dorp||US||4057|-7412|L|
+sNew London||US|Wisconsin|4439|-8874|L|
+sNew Milford||US|Connecticut|4158|-7341|L|
+sNew Paltz||US||4175|-7409|L|
+sNew Shagunnu||NG||1034|447|L|
+sNew Waterford||CA||4625|-6008|L|
+sNewarthill||GB||5582|-394|L|
+sNewborough||AU||-3817|14629|L|
+sNewbridge||GB||5167|-313|L|
+sNewcastle||GB||5422|-589|L|
+sNewcastle West||IE||5245|-906|L|
+sNewnham||AU||-4139|14711|L|
+sNewport||US|Tennessee|3597|-8319|L|
+sNewtown Trim||IE||5356|-677|L|
+sNeykuppai||IN||1022|7854|L|
+sNezu||JP||3572|13976|L|
+sNeápoli||GR|Mora|3651|2306|L|
+sNgambé||CM||423|1062|L|
+sNiafunke||ML||1593|-399|L|
+sNibley||US||4167|-11183|L|
+sNicholls||AU||-3519|14910|L|
+sNicolosi||IT||3762|1503|L|
+sNidau||CH||4713|724|L|
+sNidrou||CI||690|-718|L|
+sNiedergörsdorf||DE||5198|1299|L|
+sNieheim||DE||5180|911|L|
+sNienstedten||DE||5356|984|L|
+sNieuwerkerken||BE|Limburg|5086|519|L|
+sNikolayevka||RU|Ulyanovsk Oblastı|5313|4721|L|
+sNikolina Gora||RU||5573|3704|L|
+sNilsiä||FI||6321|2808|L|
+sNimbhora Budrukh||IN||2105|7584|L|
+sNimvar||IR||3389|5057|L|
+sNindirí||NI||1200|-8612|L|
+sNiorouhio||CI||577|-612|L|
+sNisa||PT||3951|-765|L|
+sNishimagome||JP||3559|13970|L|
+sNishina||JP||3478|13878|L|
+sNitro||US||3841|-8184|L|
+sNiuwan||CN||2258|11385|L|
+sNizao||DO||1825|-7021|L|
+sNizhnedevitsk||RU||5154|3836|L|
+sNizhniy Dzhengutay||RU||4270|4724|L|
+sNizhniy Kuranakh||RU||5882|12552|L|
+sNizhnyaya Tavda||RU||5767|6618|L|
+sNoble||US||3514|-9739|L|
+sNoble Park North||AU||-3795|14519|L|
+sNogara||IT||4518|1106|L|
+sNolensville||US||3595|-8667|L|
+sNondweni||ZA||-2819|3082|L|
+sNone||IT||4494|754|L|
+sNong Wua So||TH||1716|10257|L|
+sNongumlong||IN||2556|9183|L|
+sNonouan||CI||502|-637|L|
+sNoosa Heads||AU||-2639|15309|L|
+sNopalucán||MX||1922|-9782|L|
+sNor Geghi||AM||4032|4458|L|
+sNora||SE||5952|1504|L|
+sNordheim||DE||4911|913|L|
+sNormandy Park||US||4744|-12234|L|
+sNoro||SB||-822|15720|L|
+sNort-sur-Erdre||FR||4744|-150|L|
+sNorth Amherst||US||4241|-7253|L|
+sNorth Anston||GB||5335|-122|L|
+sNorth Baddesley||GB||5098|-145|L|
+sNorth Bend||US|Vaşington|4750|-12179|L|
+sNorth Brighton||US||4236|-7114|L|
+sNorth Caldwell||US||4086|-7426|L|
+sNorth Ferriby||GB||5372|-51|L|
+sNorth Patchogue||US||4079|-7301|L|
+sNorth Portland||US||4561|-12270|L|
+sNorth Riverside||US||4184|-8782|L|
+sNorth Sarasota||US||2737|-8252|L|
+sNorth Springfield||US||3880|-7720|L|
+sNorth Syracuse||US||4313|-7613|L|
+sNorth Vernon||US||3901|-8562|L|
+sNortham||AU||-3165|11667|L|
+sNortheast Regina||CA||5048|-10461|L|
+sNorthgate||US||3925|-8459|L|
+sNorthport||US|New York|4090|-7334|L|
+sNorton||GB||5413|-79|L|
+sNorton Canes||GB||5267|-196|L|
+sNortorf||DE||5417|985|L|
+sNorwich||US|New York|4253|-7552|L|
+sNossa Senhora do Monte||PT||3267|-1690|L|
+sNotre-Dame du Mont||FR||4329|538|L|
+sNougoua||CI||534|-278|L|
+sNouvel-Ousrou||CI||541|-451|L|
+sNouvelle France||MU||-2037|5756|L|
+sNouzonville||FR||4981|475|L|
+sNova Aliança||BR||-2102|-4950|L|
+sNova Cantu||BR||-2467|-5257|L|
+sNova Fátima||BR|Paraná|-2343|-5056|L|
+sNova Ibiá||BR||-1381|-3963|L|
+sNova Lacerda||BR||-1448|-5961|L|
+sNova Mayachka||UA||4660|3322|L|
+sNova Porteirinha||BR||-1580|-4330|L|
+sNova Praha||UA||4857|3290|L|
+sNova Tebas||BR||-2444|-5195|L|
+sNova Zburivka||UA||4645|3245|L|
+sNovaya Mayna||RU||5415|4975|L|
+sNovi Basy||UA||5086|3488|L|
+sNovo Brdo||XK||4262|2143|L|
+sNovo Mundo||BR||-995|-5520|L|
+sNovo São Joaquim||BR||-1491|-5302|L|
+sNovoderevyankovskaya||RU||4632|3875|L|
+sNovodruzhesk||UA||4896|3835|L|
+sNovokhopersk||RU||5110|4163|L|
+sNovoleushkovskaya||RU||4600|3999|L|
+sNovoozerne||UA||4538|3312|L|
+sNovorozhdestvenskaya||RU||4586|3995|L|
+sNovoshcherbinovskaya||RU||4648|3865|L|
+sNovovarshavka||RU||5417|7470|L|
+sNovyy Urgal||RU||5107|13260|L|
+sNovyye Burasy||RU||5213|4608|L|
+sNová Baňa||SK||4842|1864|L|
+sNový Bydžov||CZ||5024|1549|L|
+sNow Kandeh||IR||3674|5391|L|
+sNoyelles-sous-Lens||FR||5043|287|L|
+sNqutu||ZA||-2821|3068|L|
+sNuevo||US||3380|-11715|L|
+sNuevo Baztán||ES||4037|-324|L|
+sNuevo Cuscatlán||SV||1365|-8927|L|
+sNumaligarh||IN||2662|9372|L|
+sNummi||FI||6046|2231|L|
+sNuporanga||BR||-2073|-4775|L|
+sNura||KZ||5026|7155|L|
+sNurpur||IN|Bihar|2542|8604|L|
+sNyack||US||4109|-7392|L|
+sNykarleby||FI||6352|2253|L|
+sNykvarn||SE|Stokholm ili|5918|1743|L|
+sNyons||FR||4436|514|L|
+sNyrob||RU||6073|5672|L|
+sNyyazow||TM||4184|6013|L|
+sNyzhnia Apsha||UA||4800|2383|L|
+sNyírtelek||HU||4802|2163|L|
+sNzodji||CI||559|-385|L|
+sNámestovo||SK||4941|1948|L|
+sNáxos||GR||3711|2538|L|
+sNærbø||NO||5867|564|L|
+sNéa Pentéli||GR||3806|2386|L|
+sNéa Péramos||GR||3801|2342|L|
+sNépszínháznegyed||HU||4750|1908|L|
+sNünchritz||DE||5130|1339|L|
+sNýřany||CZ||4971|1321|L|
+sNababeep||ZA||-2959|1779|K|
+sNabburg||DE||4945|1218|K|
+sNabisar||PK||2507|6964|K|
+sNaco||MX||3133|-10995|K|
+sNagamangalam||IN||1071|7862|K|
+sNaganohara||JP||3655|13863|K|
+sNagawa||JP||3628|13825|K|
+sNagbukel||PH||1745|12052|K|
+sNagi||JP||3512|13418|K|
+sNagornyy||RU|Altay Cumhuriyeti|5280|8355|K|
+sNagrota||IN|Himaçhal Pradeş|3206|7609|K|
+sNagrota Bagwan||IN||3211|7638|K|
+sNagtipunan||PH||1622|12160|K|
+sNagyhalász||HU||4813|2176|K|
+sNagyszénás||HU||4668|2067|K|
+sNahhalin||PS||3169|3512|K|
+sNai-Ledri||IN||2318|8220|K|
+sNaie||JP||4342|14189|K|
+sNailong||PH||1105|12404|K|
+sNailsworth||GB||5169|-222|K|
+sNaintré||FR||4676|48|K|
+sNakajima||JP||3646|13659|K|
+sNakanokami||JP||3041|13091|K|
+sNakatunguru||TZ||-212|3307|K|
+sNalinnes||BE||5032|445|K|
+sNam Shan Estate||HK||2233|11417|K|
+sNambucca||AU||-3063|15298|K|
+sNampicuan||PH||1573|12062|K|
+sNanawa||PY||-2528|-5770|K|
+sNandibo Un||CI||528|-492|K|
+sNanhera||IN||3032|7685|K|
+sNanpur||IN||2227|7453|K|
+sNanteuil-lès-Meaux||FR||4893|290|K|
+sNaples Manor||US||2609|-8173|K|
+sNaples Park||US||2626|-8181|K|
+sNapoles||PH||1050|12290|K|
+sNaque||BR||-1923|-4233|K|
+sNaracoorte||AU||-3696|14074|K|
+sNarandiba||BR||-2241|-5152|K|
+sNarasingam||IN||997|7818|K|
+sNaremburn||AU||-3382|15120|K|
+sNarjeh||IR||3599|4963|K|
+sNaroda||IN||2307|7266|K|
+sNarra||IN||2378|8610|K|
+sNarrabundah||AU||-3534|14915|K|
+sNarwanwala||PK||3139|7358|K|
+sNarwee||AU||-3395|15107|K|
+sNaryanpur||IN||2695|9386|K|
+sNashtarud||IR||3675|5102|K|
+sNashville||US|Kuzey Karolina|3597|-7797|K|
+sNassau Village-Ratliff||US||3051|-8181|K|
+sNassian||CI||845|-347|K|
+sNat Sin Kone||MM||1660|9605|K|
+sNatividad||PH||1604|12080|K|
+sNato||PH||1361|12354|K|
+sNattarasankottai||IN||987|7855|K|
+sNatá||PA||834|-8052|K|
+sNaumburg||DE|Hessen|5125|917|K|
+sNaval Station Guantanamo Bay||CU||1992|-7514|K|
+sNavarcles||ES||4175|190|K|
+sNavkawada||IN||1992|7911|K|
+sNavoor||IN||1289|7508|K|
+sNavua||FJ||-1822|17817|K|
+sNavàs||ES|Barselona ili|4190|188|K|
+sNazareth||US||4074|-7531|K|
+sNdom||CM||450|956|K|
+sNeckartenzlingen||DE||4859|923|K|
+sNeder Holluf||DK||5536|1045|K|
+sNeder-Hardinxveld||NL||5183|485|K|
+sNedryhailiv||UA||5084|3388|K|
+sNeersen||DE||5125|648|K|
+sNegru Vodă||RO||4382|2820|K|
+sNegur||IR||2539|6114|K|
+sNelluvayi||IN||1068|7618|K|
+sNelson Bay||AU||-3272|15214|K|
+sNemishaieve||UA||5056|3009|K|
+sNemocón||CO||507|-7388|K|
+sNemšová||SK||4897|1812|K|
+sNephi||US||3971|-11184|K|
+sNepi||IT||4224|1234|K|
+sNerokoúros||GR||3548|2404|K|
+sNerva||ES||3770|-655|K|
+sNeubulach||DE||4866|870|K|
+sNeuenkirch||CH||4710|820|K|
+sNeuenkirchen||DE|Aşağı Saksonya|5303|971|K|
+sNeuenstein||DE||4920|958|K|
+sNeufchâtel-en-Bray||FR||4973|144|K|
+sNeugersdorf||DE||5098|1461|K|
+sNeuhaus||DE||5068|1093|K|
+sNeuhausen||DE||4879|878|K|
+sNeuhofen an der Krems||AT||4814|1423|K|
+sNeukirch/Lausitz||DE||5110|1431|K|
+sNeumarkt-Sankt Veit||DE||4836|1251|K|
+sNeustadt an der Waldnaab||DE||4973|1218|K|
+sNeuzeug||AT||4805|1433|K|
+sNew Alresford||GB||5109|-117|K|
+sNew Brighton||US|Pensilvanya|4073|-8031|K|
+sNew Carlisle||US||3994|-8403|K|
+sNew Castle||US|Delaware|3966|-7556|K|
+sNew Dorp Beach||US||4057|-7410|K|
+sNew Gloucester||US||4396|-7028|K|
+sNew Hempstead||US||4115|-7403|K|
+sNew Holland||US||4010|-7609|K|
+sNew Norfolk||AU||-4278|14706|K|
+sNew Stevenston||GB||5582|-397|K|
+sNew Town||AU||-4286|14731|K|
+sNew Washington||PH||1165|12243|K|
+sNew Whiteland||US||3956|-8610|K|
+sNewberry||US|Florida|2965|-8261|K|
+sNewbiggin-by-the-Sea||GB||5519|-151|K|
+sNewington||AU||-3383|15106|K|
+sNewlands||ZA||-3398|1845|K|
+sNewmains||GB||5579|-387|K|
+sNgaio||NZ||-4125|17477|K|
+sNgema Tribal Trust||ZA||-2707|3054|K|
+sNguessankro||CI||663|-430|K|
+sNguti||CM||533|942|K|
+sNibe||DK||5698|964|K|
+sNicolet||CA||4623|-7261|K|
+sNicoreşti||RO||4593|2731|K|
+sNiddrie||AU||-3774|14489|K|
+sNiedenstein||DE||5123|931|K|
+sNiederaula||DE||5080|960|K|
+sNiedereschach||DE||4813|853|K|
+sNiederstetten||DE||4940|992|K|
+sNiemodlin||PL||5064|1762|K|
+sNienberge||DE||5200|756|K|
+sNieul-sur-Mer||FR||4620|-117|K|
+sNieuw-Loosdrecht||NL||5220|514|K|
+sNieuwerkerken||BE|Doğu Flandre|5092|400|K|
+sNieuwkerken-Waas||BE||5119|418|K|
+sNieves||MX||2399|-10302|K|
+sNiikappu||JP||4235|14232|K|
+sNikfer||TR|Denizli|3741|2914|K|
+sNikolayevka||RU|Yahudi Özerk Oblastı|4856|13478|K|
+sNikolo-Berezovka||RU||5612|5416|K|
+sNikologory||RU||5614|4199|K|
+sNilvange||FR||4934|605|K|
+sNimigea de Sus||RO||4728|2432|K|
+sNingchegu||CN||3916|11766|K|
+sNir||IR||3803|4800|K|
+sNiramargar||IN||1289|7492|K|
+sNishitokorozawa||JP||3579|13946|K|
+sNistelrode||NL||5170|556|K|
+sNiyor||MY||209|10328|K|
+sNiz - Mankata||IN||2746|9492|K|
+sNiz Katigorah Pt III||IN||2488|9257|K|
+sNizhneangarsk||RU||5579|10958|K|
+sNkove||TZ||-795|3085|K|
+sNo.2 Goreswar||IN||2653|9173|K|
+sNoeda||PT||4115|-858|K|
+sNogent-sur-Seine||FR||4849|350|K|
+sNogueira||PT||4124|-859|K|
+sNogueira da Regedoura||PT||4101|-859|K|
+sNoord-Hofland||NL||5214|446|K|
+sNoord-Scharwoude||NL||5270|481|K|
+sNoormarkku||FI||6159|2187|K|
+sNoratus||AM||4038|4518|K|
+sNorcasia||CO||558|-7489|K|
+sNordborg||DK||5506|974|K|
+sNorderney||DE||5371|716|K|
+sNorman Park||AU||-2748|15306|K|
+sNortelândia||BR||-1445|-5680|K|
+sNorth Albury||AU||-3606|14693|K|
+sNorth End||CA||4527|-6608|K|
+sNorth Haven||AU||-3479|13849|K|
+sNorth Hills||US|New York|4078|-7368|K|
+sNorth Mackay||AU||-2112|14918|K|
+sNorth Manchester||US||4100|-8577|K|
+sNorth Narrabeen||AU||-3371|15130|K|
+sNorth Nowra||AU||-3486|15057|K|
+sNorth Sydney||CA||4621|-6025|K|
+sNorth Ward||AU||-1925|14681|K|
+sNorthborough||US||4232|-7164|K|
+sNorthbridge||AU||-3381|15122|K|
+sNorthern Liberties||US||3997|-7515|K|
+sNorthfield||US|Illinois|4210|-8778|K|
+sNorthgate||AU||-3486|13863|K|
+sNorthville||US||4243|-8348|K|
+sNorthwood||US|Ohio|4047|-8373|K|
+sNorthwood||US|Ohio|4161|-8347|K|
+sNorway House||CA||5398|-9783|K|
+sNorwood||AU||-3493|13863|K|
+sNorwood||US|Pensilvanya|3989|-7530|K|
+sNorwood||US|New Jersey|4100|-7396|K|
+sNossa Senhora de Lourdes||BR||-1008|-3706|K|
+sNotre Dame||US||4170|-8624|K|
+sNoumousséria I||CI||671|-666|K|
+sNova Borova||UA||5069|2863|K|
+sNova Esperança do Sudoeste||BR||-2591|-5326|K|
+sNova Maringá||BR||-1303|-5707|K|
+sNova Mokošica||HR||4267|1812|K|
+sNova Olinda||BR|Paraíba|-748|-3804|K|
+sNova Olímpia||BR|Paraná|-2347|-5309|K|
+sNova Palma||BR||-2947|-5347|K|
+sNova União||BR|Minas Gerais|-1969|-4358|K|
+sNova União||BR|Rondônia|-1090|-6256|K|
+sNovaci||RO||4430|2599|K|
+sNovallas||PH||951|12312|K|
+sNovaya Bukhtarma||KZ||4963|8352|K|
+sNovhorodka||UA||4836|3265|K|
+sNovi di Modena||IT||4489|1090|K|
+sNovo Oriente do Piauí||BR||-645|-4193|K|
+sNovoarkhanhelsk||UA||4866|3081|K|
+sNovobelokatay||RU||5571|5896|K|
+sNovobod||TJ||3901|7015|K|
+sNovodonetske||UA||4864|3698|K|
+sNovodzhereliyevskaya||RU||4577|3867|K|
+sNovofedorivka||UA||4617|3232|K|
+sNovofedorovka||UA||4509|3357|K|
+sNovoishimskiy||KZ||5320|6677|K|
+sNovoivanovskoye||RU||5570|3737|K|
+sNovokayakent||RU||4239|4799|K|
+sNovomalorossiyskaya||RU||4563|3989|K|
+sNovosilky||UA||5031|3008|K|
+sNovoukrainskoye||RU||4538|4053|K|
+sNovoutkinsk||RU||5699|5956|K|
+sNovovorontsovka||UA||4750|3392|K|
+sNovovyazniki||RU||5620|4217|K|
+sNovozavedennoye||RU||4426|4364|K|
+sNovska||HR||4534|1698|K|
+sNovyy||RU||4337|13202|K|
+sNovyy Sulak||RU||4321|4682|K|
+sNovyy Toryal||RU||5700|4873|K|
+sNové Strašecí||CZ||5015|1390|K|
+sNowa Sarzyna||PL||5032|2234|K|
+sNowangabra||IN||3436|7385|K|
+sNowdezh||IR||2753|5746|K|
+sNowe||PL||5365|1873|K|
+sNoyelles-Godault||FR||5042|299|K|
+sNozawa||JP||3759|13965|K|
+sNthabalala||ZA||-2322|2999|K|
+sNtokou-Raymondville||CG||0|1639|K|
+sNtui||CM||445|1163|K|
+sNua||IN||2804|7527|K|
+sNuahata||IN||2084|8523|K|
+sNueva Guadalupe||SV||1353|-8835|K|
+sNueva Villa de Padilla||MX||2405|-9890|K|
+sNueva-Carteya||ES||3759|-447|K|
+sNueve de Julio||AR|San Juan eyaleti|-3167|-6839|K|
+sNuevo Sullana||PE||-492|-8073|K|
+sNunkiní||MX||2040|-9015|K|
+sNurillo||US||2627|-9812|K|
+sNuriootpa||AU||-3447|13900|K|
+sNutana||CA||5212|-10666|K|
+sNuşfalău||RO||4720|2273|K|
+sNyansiongo||KE||-76|3501|K|
+sNykvarn||SE|Stokholm ili|5980|1830|K|
+sNéa Anchiálos||GR||3928|2282|K|
+sNéoi Epivátes||GR||4050|2291|K|
+sNackenheim||DE||4992|834|J|
+sNadur||MT||3604|1429|J|
+sNagbalaye||PH||925|12288|J|
+sNaguabo||PR||1821|-6573|J|
+sNai Chung||HK||2243|11426|J|
+sNaifaru||MV||544|7337|J|
+sNaklo||SI||4627|1432|J|
+sNallippalaiyam||IN||1124|7815|J|
+sNamdrik||MH||560|16810|J|
+sNanbonkaha||CI||974|-516|J|
+sNanchang, Shenzhen||CN||2260|11384|J|
+sNandlstadt||DE||4854|1181|J|
+sNané||CI||769|-719|J|
+sNapier||ZA||-3447|1990|J|
+sNaranjito||PR||1830|-6624|J|
+sNarni||IT||4252|1253|J|
+sNarni Scalo||IT||4254|1252|J|
+sNasrallah||TN||3536|983|J|
+sNassau||DE||5031|780|J|
+sNassogne||BE||5013|534|J|
+sNaubaisa Goan||IN||2680|9422|J|
+sNavas de San Juan||ES||3818|-332|J|
+sNazarje||SI||4632|1495|J|
+sNdelele||CM||404|1493|J|
+sNdroq||AL||4126|1966|J|
+sNedelino||BG||4146|2508|J|
+sNeiafu||TO||-1865|-17398|J|
+sNeilston||GB||5579|-443|J|
+sNelsonville||US||3946|-8223|J|
+sNemenčinė||LT||5485|2547|J|
+sNerul||IN||1551|7378|J|
+sNesterov||RU||5463|2257|J|
+sNesvady||SK||4793|1813|J|
+sNeudenau||DE||4929|927|J|
+sNeverkino||RU||5279|4674|J|
+sNeviano||IT||4011|1812|J|
+sNevogilde||PT||4117|-868|J|
+sNew Burlington||US||3926|-8456|J|
+sNew Ferry||GB||5336|-299|J|
+sNew Haven||US|Michigan|4309|-8415|J|
+sNew Ipswich||US||4275|-7185|J|
+sNew Martinsville||US||3964|-8086|J|
+sNewcastle||KN||1720|-6258|J|
+sNewmarket||US||4308|-7094|J|
+sNewton Corner||US||4236|-7120|J|
+sNezhinka||RU||5177|5537|J|
+sNgardmau||PW||761|13457|J|
+sNgchemiangel||PW||745|13448|J|
+sNgchesar Hamlet||PW||747|13461|J|
+sNgereklmadel||PW||749|13449|J|
+sNgerkeai||PW||755|13464|J|
+sNgerulmud||PW||750|13462|J|
+sNgetkib||PW||736|13451|J|
+sNghia Dan||VN||1930|10543|J|
+sNgong Ping||HK||2226|11390|J|
+sNgongotaha||NZ||-3808|17620|J|
+sNiba||CN||3446|10308|J|
+sNicola Town||KN||1738|-6275|J|
+sNiederfischbach||DE||5085|787|J|
+sNiederwenigern||DE||5140|714|J|
+sNiederwiesa||DE||5087|1302|J|
+sNieuw Amsterdam||SR||589|-5509|J|
+sNieuw-Bergen||NL||5160|605|J|
+sNikolayevka||RU|Mordovya|5415|4514|J|
+sNilandhoo||MV||306|7289|J|
+sNine||PT||4146|-855|J|
+sNingchang||CN||3148|10964|J|
+sNinhue||CL||-3639|-7240|J|
+sNiseko||JP||4281|14069|J|
+sNiz-Bahjani||IN||2638|9142|J|
+sNizhniye Achaluki||RU||4340|4476|J|
+sNizhnyaya Omka||RU||5543|7494|J|
+sNkurenkuru||NA||-1764|1862|J|
+sNogamerzin-Yurt||RU||4365|4489|J|
+sNole||IT||4524|757|J|
+sNombre de Dios||MX||2385|-10425|J|
+sNong Truong Tran Phu||VN||2148|10473|J|
+sNoorderwijk||BE||5114|484|J|
+sNorberto de la Riestra||AR||-3527|-5978|J|
+sNormanhurst||AU||-3372|15110|J|
+sNorth Fond du Lac||US||4381|-8848|J|
+sNorth Harford Road||US||3937|-7655|J|
+sNorth Hill Village||AI||1821|-6308|J|
+sNorth Horr||KE||332|3707|J|
+sNorth Scituate||US|Massachusetts|4222|-7079|J|
+sNorth Side||AI||1823|-6304|J|
+sNorth Side||KY||1935|-8121|J|
+sNorth Tamworth||AU||-3108|15092|J|
+sNorthfield||US|New Hampshire|4343|-7159|J|
+sNorthumberland||US||4313|-7359|J|
+sNossa Senhora de Nazaré||BR||-463|-4217|J|
+sNova Colinas||BR||-712|-4626|J|
+sNova Erechim||BR||-2690|-5291|J|
+sNova Sintra||CV||1487|-2470|J|
+sNova Vas||SI||4577|1451|J|
+sNovaci||MK||4104|2146|J|
+sNovaya Tavolzhanka||RU||5035|3683|J|
+sNoventa di Piave||IT||4566|1253|J|
+sNovobataysk||RU||4690|3978|J|
+sNovodmitriyevskaya||RU||4483|3888|J|
+sNovodolinskiy||KZ||4971|7271|J|
+sNovohuivynske||UA||5021|2869|J|
+sNovokorsunskaya||RU||4564|3915|J|
+sNovomykolayivka||UA||4797|3590|J|
+sNovopetrovskoye||RU||5599|3647|J|
+sNovosmolinskiy||RU||5628|4305|J|
+sNowogród Bobrzański||PL||5180|1524|J|
+sNozhay-Yurt||RU||4309|4638|J|
+sNueil-les-Aubiers||FR||4693|-58|J|
+sNufringen||DE||4862|889|J|
+sNuits-Saint-Georges||FR||4714|495|J|
+sNukunonu||TK||-920|-17185|J|
+sNykøbing Sjælland||DK||5592|1167|J|
+sNéguépié||CI||1035|-652|J|
+sNýrsko||CZ||4929|1314|J|

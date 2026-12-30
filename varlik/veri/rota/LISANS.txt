@@ -1,0 +1,23 @@
+Rota ve CO₂ hesabının dünya verisi. Dosyalar 30 Aralık 2026'da kaynak/rota-veri/hepsi.sh ile kuruldu.
+
+deniz.txt, acik.txt
+  Eurostat SeaRoute deniz ağından (marnet_plus_50km) türetildi. Telif hakkı Avrupa Birliği, EUPL 1.2.
+  Kaynak: https://github.com/eurostat/searoute
+  Değişiklikler: limanlar ağa bağlandı, boğaz ve kanallar işaretlendi, limanlar arasında kullanılmayan
+  yollar atıldı, Hazar hatları eklendi, çizgiler sadeleştirildi. Bu iki dosya da EUPL 1.2 ile verilir;
+  lisansın metni: ../../lisans/eupl-1.2.txt
+  acik.txt ayrıca Natural Earth kıyılarını kullanır.
+
+kara.txt, ray.txt, harita.txt
+  Natural Earth 1:10m ve 1:50m, kamu malı. https://www.naturalearthdata.com/
+  Sonradan açılan yollar ve hatlar elle eklendi, kapalı sınırlar kesildi.
+
+liman.txt
+  NGA World Port Index, kamu malı. https://msi.nga.mil/Publications/WPI
+
+hava.txt
+  OurAirports, kamu malı. https://ourairports.com/data/
+
+yer/, gar.txt
+  GeoNames, CC BY 4.0. https://www.geonames.org/
+  (geonamescache 3.0.2 paketi üzerinden; Türkçe adlar Natural Earth'ten ve elle eklendi)

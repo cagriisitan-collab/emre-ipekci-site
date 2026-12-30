@@ -1,0 +1,2719 @@
+sGuangzhou|dongguan guangdong|CN||2312|11325|4|
+sDelhi||IN||2865|7723|2|
+sDakka|dhaka|BD||2371|9041|1|
+sDongguan||CN||2302|11375|1|
+lBremerhaven Limanı|bremen|DE||5353|858|y|DEBRV
+lCebel Ali Limanı|dubai|AE||2502|5505|y|AEJEA
+lCezayir Limanı|algiers;el djazacr|DZ||3677|307|y|DZALG
+lDimyat Limanı|damietta;port said|EG||3148|3175|y|EGDAM
+lDurban Limanı||ZA||-2987|3107|y|ZADUR
+lGdańsk Limanı|danzig|PL||5435|1867|y|PLGDN
+lHamburg Limanı||DE||5353|993|y|DEHAM
+lKazablanka Limanı|dar el beida;casablanca|MA||3360|-762|y|MACAS
+lKopenhag Limanı|copenhagen|DK||5570|1262|y|DKCPH
+sDalian||CN||3891|12160|x|
+sDarüsselam|dar es salaam|TZ||-682|3927|x|
+sDubai||AE||2508|5531|v|
+sDurban||ZA||-2986|3103|v|
+sKazablanka|casablanca;dar el beida|MA||3359|-761|v|
+lAarhus Limanı|arhus|DK||5615|1022|u|DKAAR
+lBejaia Limanı||DZ||3675|508|u|DZBJA
+lCaucedo Limanı|santo domingo|DO||1843|-6963|u|DOCAU
+lCibuti Limanı|djibouti|DJ||1160|4313|u|DJJIB
+lDa Nang Limanı||VN||1610|10822|u|VNDAD
+lDakar Limanı||SN||1468|-1743|u|SNDKR
+lDalian Limanı||CN||3893|12165|u|CNDLC
+lDammam Limanı|ad dammam|SA||2650|5020|u|SADMM
+lDarüsselam Limanı|dar es salaam|TZ||-682|3930|u|TZDAR
+lDerince Limanı|sancaktepe|TR||4075|2983|u|TRDRC
+lDouala Limanı||CM||405|968|u|CMDLA
+lDublin Limanı||IE||5335|-620|u|IEDUB
+lDıraç Limanı|durres;tiran|AL||4132|1945|u|ALDRZ
+lHalife Limanı|dubai|AE||2481|5468|u|AEKHL
+lHamad Limanı|doha|QA||2502|5162|u|QAHMD
+sDaegu|taegu|KR||3587|12859|t|
+sDakar||SN||1469|-1744|t|
+sDepok||ID|Batı Cava|-640|10682|s|
+sDatong|datong shanxi|CN|Şansi|4009|11329|r|
+sDavao|davao city|PH||707|12561|r|
+sDiyarbakır||TR||3791|4022|r|
+lBremen Limanı||DE||5313|877|q|DEBRE
+sDaejeon|taejon daejon|KR||3635|12738|q|
+sDaqing||CN||4658|12500|q|
+sDazhou||CN|Siçuan|3121|10746|q|
+lDundee Limanı|edinburgh|GB||5647|-295|q|GBDUN
+lKiel Limanı||DE||5432|1013|q|DEKEL
+lOran Limanı|wahran|DZ||3570|-63|q|DZORN
+lRostock Limanı||DE||5410|1213|q|DERSK
+sŞam|damascus;dimashq|SY||3351|3629|q|
+sAd Dammam|dammam|SA||2643|5010|p|
+sDa Nang||VN||1607|10822|p|
+sDallas|dallas fort worth|US|Teksas|3278|-9681|p|
+sDhanbad||IN||2380|8643|p|
+sDombivali||IN||1922|7308|p|
+sDouala||CM||405|970|p|
+sDnipro|dnipropetrovsk|UA||4847|3504|o|
+sDongying||CN||3746|11849|o|
+sDublin||IE||5333|-625|o|
+sDonetsk|donets k|UA||4802|3780|n|
+sDuque de Caxias||BR||-2279|-4331|n|
+lAnnaba Limanı||DZ||3692|777|m|DZAAE
+lBrake Limanı|bremen|DE||5333|848|m|DEBKE
+lCuxhaven Limanı||DE||5387|872|m|DECUX
+lDampier Limanı||AU||-2063|11672|m|AUDAM
+lDarwin Limanı||AU||-1247|13085|m|AUDRW
+lDe Kastri Limanı||RU||5147|14078|m|RUDKA
+lDedeağaç Limanı|alexandroupoli|GR||4083|2588|m|GRAXD
+sDenver|denver aurora|US||3974|-10498|m|
+sDera Ismail Khan||PK||3183|7090|m|
+sDeyang||CN||3113|10438|m|
+sDharavi||IN||1905|7287|m|
+sDodoma||TZ||-617|3574|m|
+lDordrecht Limanı|rotterdam|NL||5182|465|m|NLDOR
+lDrammen Limanı|oslo|NO||5973|1025|m|NODRM
+lDumai Limanı||ID||168|10145|m|IDDUM
+lDunkerque Limanı|dunkerque port est|FR||5105|238|m|FRDKK
+lDuqm Limanı||OM||1967|5772|m|OMDQM
+lEmden Limanı||DE||5333|718|m|DEEME
+lLübeck Limanı|hamburg|DE||5388|1070|m|DELBC
+lSanto Domingo Limanı||DO||1847|-6988|m|DOSDQ
+lStudstrup Limanı||DK||5625|1035|m|DKSSV
+lVado Ligure Limanı|di vado;rada di vado;cenova|IT||4426|845|m|ITVDL
+sBhilai|durg bhilainagar|IN||2121|8143|l|
+sCibuti|djibouti|DJ||1159|4315|l|
+sDandong||CN||4013|12439|l|
+sDenpasar||ID||-865|11522|l|
+sDetroit||US||4233|-8305|l|
+sDezhou||CN||3745|11637|l|
+sDortmund||DE||5151|747|l|
+sDuşanbe|dushanbe|TJ||3854|6878|l|
+sDüsseldorf||DE||5122|678|l|
+sDaxing'anling||CN||5233|12471|k|
+sDehradun||IN||3032|7803|k|
+sDera Ghazi Khan||PK||3005|7064|k|
+sDresden||DE||5105|1374|k|
+sDuisburg||DE||5143|677|k|
+sDurgapur||IN|Batı Bengal|2352|8731|k|
+sGdańsk|danzig|PL||5435|1865|k|
+sVictoria de Durango|durango|MX||2402|-10466|k|
+sDaloa||CI||688|-645|j|
+sDasmarinas||PH||1433|12094|j|
+sDavangere||IN||1447|7593|j|
+sDi An||VN||1091|10677|j|
+sDingxi||CN||3557|10462|j|
+sLahey|the hague;den haag|NL||5208|430|j|
+lAabenraa Limanı|abenra|DK||5505|943|i|DKAAB
+lAalborg Limanı|alborg|DK||5705|993|i|DKAAL
+hAba Tenna Dejazmach Yilma Havalimanı|yilma;tenna;dejazmach;dire dawa|ET|Dire Dawa|962|4186|i|DIR
+hAl Maktoum Havalimanı|dubai;maktoum|AE|Dubai|2490|5516|i|DWC
+lArica Limanı|de arica;rada de arica|CL||-1847|-7033|i|CLARI
+lArzew Limanı||DZ||3585|-30|i|DZAZW
+lAssens Limanı||DK||5527|988|i|DKASN
+hBaotou Donghe Havalimanı|donghe|CN||4056|11000|i|BAV
+hBicol Havalimanı|legazpi|PH|Legazpi|1311|12368|i|DRP
+hBlaise Diagne Havalimanı|diagne;dakar|SN|Dakar|1467|-1707|i|DSS
+hBobo Dioulasso Havalimanı|dioulasso|BF||1116|-433|i|BOY
+lBützfleth Limanı||DE||5365|952|i|DEBUZ
+hCap FAP David Abenzur Rengifo Havalimanı|rengifo;david;abenzur;pucallpa|PE|Pucallpa|-838|-7457|i|PCL
+hCharlotte Douglas Havalimanı|douglas|US||3521|-8094|i|CLT
+hChief Dawid Stuurman Havalimanı|stuurman;dawid;gqeberha|ZA|Gqeberha|-3399|2562|i|PLZ
+hCibuti-Ambouli Havalimanı|ambouli;djibouti city|DJ||1155|4316|i|JIB
+hCongonhas–Deputado Freitas Nobre Havalimanı|sao paulo;nobre;freitas;deputado|BR|São Paulo|-2363|-4665|i|CGH
+hDa Nang Havalimanı|nang|VN||1604|10820|i|DAD
+sDachang||CN|Şanghay|3131|12142|i|
+hDaegu Havalimanı||KR||3589|12866|i|TAE
+hDakhla Havalimanı||EH||2372|-1593|i|VIL
+hDalaman Havalimanı||TR||3671|2879|i|DLM
+lDalhousie Limanı||CA||4807|-6637|i|CADHS
+hDalian Zhoushuizi Havalimanı|zhoushuizi|CN||3897|12154|i|DLC
+hDallas Havalimanı|dallas fort worth|US||3290|-9704|i|DFW
+hDallas Love Field Havalimanı|field;love|US||3284|-9685|i|DAL
+hDaniel K. Inouye Havalimanı|honolulu;inouye|US|Honolulu|2132|-15793|i|HNL
+hDaniel Oduber Quirós Havalimanı|liberia;quiros;oduber|CR|Liberia|1059|-8554|i|LIR
+hDara Sakor Havalimanı|ta noun;sakor|KH|Ta Noun|1091|10323|i|DSY
+sDarnytsya||UA||5042|3070|i|
+lDartmouth Limanı|dartmouth harbour|GB||5035|-362|i|GBDTM
+hDarwin Havalimanı||AU||-1241|13088|i|DRW
+hDashoguz Havalimanı|dasoguz|TM|Daşoğuz|4176|5984|i|TAZ
+hDatong Yungang Havalimanı|yungang|CN||4006|11348|i|DAT
+lDavao Limanı|davao city|PH||707|12562|i|PHDVO
+hDavid the Builder Kutaisi Havalimanı|kopitnari;builder;kutaisi|GE|Kopitnari|4218|4249|i|KUT
+sDaye||CN||3008|11495|i|
+sDayrah||AE||2527|5530|i|
+hDebrecen Havalimanı||HU||4749|2162|i|DEB
+hDel Caribe Santiago Mariño Havalimanı|isla margarita;santiago;marino;caribe|VE|Isla Margarita|1091|-6397|i|PMV
+lDelfzijl Limanı||NL||5333|693|i|NLDZL
+sDelmas||HT||1854|-7230|i|
+lDen Helder Limanı||NL||5297|478|i|NLDHR
+hDenpasar I Gusti Ngurah Rai Havalimanı|ngurah;kuta;gusti|ID|Kuta|-875|11517|i|DPS
+hDenver Havalimanı||US||3986|-10467|i|DEN
+hDeputado Luiz Eduardo Magalhães Havalimanı|salvador;eduardo;luiz;magalhaes|BR|Salvador|-1291|-3832|i|SSA
+hDes Moines Havalimanı|moines|US||4153|-9366|i|DSM
+sDesna||UA|Kiev|5052|3068|i|
+hDetroit Wayne County Havalimanı|county;wayne|US||4221|-8335|i|DTW
+hDevi Ahilya Bai Holkar Havalimanı|ahilya;holkar;indore|IN|Indore|2272|7580|i|IDR
+lDevonport Limanı||AU||-4118|14637|i|AUDPO
+sDhule||IN||2090|7478|i|
+sDiadema||BR||-2369|-4662|i|
+hDiego Aracena Havalimanı|aracena;iquique|CL|Iquique|-2054|-7018|i|IQQ
+lDieppe Limanı||FR||4993|108|i|FRDPE
+sDiepsloot||ZA||-2593|2801|i|
+lDigby Limanı||CA||4462|-6577|i|CADIG
+lDikili Limanı||TR||3907|2688|i|TRDIK
+lDili Limanı||TL||-853|12558|i|TLDIL
+hDiori Hamani Havalimanı|niamey;hamani|NE|Niamey|1348|218|i|NIM
+sDire Dawa||ET||959|4187|i|
+hDjerba Zarzis Havalimanı|zarzis;mellita|TN|Mellita|3388|1078|i|DJE
+lDnipro-Buzkıy Limanı|dnipro buzkyy|UA||4673|3188|i|
+sDniprovskyi||UA||5045|3060|i|
+sDoha||QA||2529|5153|i|
+lDoha Limanı||QA||2528|5153|i|QADOH
+hDomodedovo Havalimanı|moskova;moscow|RU|Moskova|5541|3791|i|DME
+hDon Mueang Havalimanı|bangkok;mueang|TH|Bangkok|1391|10061|i|DMK
+sDong Da||VN||2101|10582|i|
+lDongshan Limanı||CN||2376|11750|i|CNDSN
+hDortheys Hiyo Eluay Havalimanı|hiyo;eluay;sentani|ID|Sentani|-258|14052|i|DJJ
+hDortmund Havalimanı||DE||5152|761|i|DTM
+hDouala Havalimanı||CM||401|972|i|DLA
+lDouglas Limanı||IM||5415|-447|i|IMDGS
+hDr. Antonio Agostinho Neto Havalimanı|neto;luanda;antonio;agostinho|AO|Luanda|-905|1350|i|NBJ
+hDr. Babasaheb Ambedkar Havalimanı|nagpur;ambedkar;babasaheb|IN|Nagpur|2109|7905|i|NAG
+hDresden Havalimanı||DE||5113|1377|i|DRS
+lDuba Limanı||SA||2757|3553|i|SADHU
+hDubai Havalimanı||AE||2525|5537|i|DXB
+lDubai Limanı|dubayy|AE||2527|5530|i|AEDXB
+hDublin Havalimanı||IE||5343|-626|i|DUB
+lDubrovnik Limanı||HR||4267|1808|i|HRDBV
+hDubrovnik Ruđer Bošković Havalimanı|ruder;boskovic|HR||4256|1827|i|DBV
+sDuhok|dihok;dahuk|IQ||3687|4299|i|
+sDumai||ID||167|10144|i|
+hDunhuang Mogao Havalimanı|mogao|CN||4016|9481|i|DNH
+hDuqm Havalimanı||OM||1950|5763|i|DQM
+lDutch Harbor Limanı|dutch|US||5390|-16653|i|USDUT
+hDuşanbe Havalimanı|dushanbe|TJ||3854|6882|i|DYU
+hDzaoudzi Pamandzi Havalimanı|pamandzi|YT||-1281|4528|i|DZA
+lDörtyol Limanı||TR||3686|3613|i|TRDYL
+hDüsseldorf Havalimanı||DE||5129|677|i|DUS
+lEckernförde Limanı||DE||5448|983|i|DEECK
+hEl Alamein Havalimanı|alamein|EG||3092|2846|i|DBB
+hEl Dorado Havalimanı|dorado;bogota|CO|Bogotá|470|-7415|i|BOG
+lEsbjerg Limanı||DK||5547|845|i|DKEBJ
+lFaaborg Limanı|faborg|DK||5510|1025|i|DKFAA
+lFlensburg Limanı||DE||5480|943|i|DEFLF
+hFrancisco Bangoy Havalimanı|davao;bangoy|PH|Davao|713|12565|i|DVO
+hFrederick Douglass Greater Rochester Havalimanı|rochester;greater;douglass|US||4312|-7767|i|ROC
+lFrederikshavn Limanı||DK||5743|1055|i|DKFDH
+lGlückstadt Limanı||DE||5378|942|i|DEGLU
+hGoa Dabolim Havalimanı|dabolim;vasco da gama|IN|Vasco da Gama|1538|7383|i|GOI
+lHaderslev Limanı||DK||5525|950|i|DKHAD
+lHaina Limanı|puerto de haina|DO||1842|-7002|i|DOINA
+hHamad Havalimanı|doha|QA|Doha|2527|5161|i|DOH
+hHazrat Shahjalal Havalimanı|shahjalal;dakka;dhaka|BD|Dakka|2384|9040|i|DAC
+lHolstebro-Stuer Limanı||DK||5650|858|i|DKHSB
+hIndira Gandhi Havalimanı|gandhi;new delhi;yeni delhi|IN|Yeni Delhi|2856|7710|i|DEL
+hJezkazgan National Havalimanı|zhezkazgan;national|KZ||4771|6774|i|DZN
+hJulius Nyerere Havalimanı|dar es salaam;darusselam;nyerere|TZ|Darüsselam|-687|3921|i|DAR
+hKadena Havalimanı|okinawa|JP|Okinawa|2635|12777|i|DNA
+lKalundborg Limanı||DK||5568|1110|i|DKKAL
+hKing Abdulaziz Havalimanı|dhahran;zahran;abdulaziz|SA|Zahran|2627|5015|i|DHA
+hKing Fahd Havalimanı|fahd;ad dammam|SA|Ad Dammam|2647|4980|i|DMM
+hKing Shaka Havalimanı|shaka;durban|ZA|Durban|-2961|3112|i|DUR
+lKolding Limanı||DK||5548|950|i|DKKOL
+lKorsør Limanı||DK||5533|1113|i|DKKRR
+lLas Calderas Limanı||DO||1822|-7052|i|DOLCS
+hLizbon Humberto Delgado Havalimanı|humberto;delgado;lisbon|PT||3878|-914|i|LIS
+hLéopold Sédar Senghor Havalimanı|senghor;sedar;dakar|SN|Dakar|1474|-1748|i|DKR
+lLübeck-Travemünde Limanı||DE||5397|1088|i|DETRV
+lMarstal Limanı||DK||5492|1033|i|DKMRS
+lMiddelfart Limanı||DK||5550|973|i|DKMID
+hN'Djamena Havalimanı|djamena|TD||1213|1503|i|NDJ
+lNakskov Limanı||DK||5483|1113|i|DKNAK
+hNoida Havalimanı|gautam buddha nagar|IN|Gautam Buddha Nagar|2818|7761|i|DXN
+lNyborg Limanı||DK||5532|1080|i|DKNBG
+lNykøbing Limanı||DK||5477|1187|i|DKNYF
+lNæstved Limanı||DK||5523|1175|i|DKNVD
+lOdense Limanı||DK||5542|1038|i|DKODE
+hOrdos Ejin Horo Havalimanı|horo;ejin|CN||3949|10986|i|DSN
+lPapenburg Limanı||DE||5310|738|i|DEPAP
+hPekin Daxing Havalimanı|beijing;daxing|CN||3950|11641|i|PKX
+hPresident Donald J. Trump Havalimanı|west palm beach;donald;trump|US|West Palm Beach|2668|-8010|i|DJT
+hPresidente Nicolau Lobato Havalimanı|lobato;dili;nicolau|TL|Dili|-855|12552|i|DIL
+lPuerto Plata Limanı||DO||1980|-7070|i|DOPOP
+hRaleigh-Durham Havalimanı|durham|US||3588|-7879|i|RDU
+lRanders Limanı||DK||5647|1005|i|DKRAN
+lRendsburg Limanı||DE||5430|968|i|DEREN
+hRhodes "Diagoras" Havalimanı|diagoras|GR||3641|2809|i|RHO
+hRonald Reagan Washington National Havalimanı|reagan;national;washington|US||3885|-7704|i|DCA
+lRudkøbing Limanı||DK||5495|1072|i|DKRKB
+lRønne Limanı||DK||5510|1470|i|DKRNN
+lSakskøbing Limanı||DK||5480|1163|i|DKSAX
+hSan Diego Havalimanı|diego|US||3273|-11719|i|SAN
+lSan Pedro de Macorís Limanı||DO||1845|-6932|i|DOSPM
+lSanta Barbara de Samana Limanı||DO||1920|-6933|i|DOSAM
+lSanta Cruz de Barahona Limanı||DO||1820|-7108|i|DOBRX
+hSantos Dumont Havalimanı|rio de janeiro;dumont|BR|Rio de Janeiro|-2291|-4316|i|SDU
+hSaskatoon John G. Diefenbaker Havalimanı|diefenbaker|CA||5217|-10670|i|YXE
+lSkagen Limanı|skagen havn|DK||5772|1060|i|DKSKA
+lSkikda Limanı||DZ||3688|692|i|DZSKI
+lStubbekøbing Limanı||DK||5488|1205|i|DKSBK
+lSvendborg Limanı||DK||5507|1062|i|DKSVE
+lSønderborg Limanı||DK||5492|978|i|DKSGD
+sTaraz|dzhambul|KZ||4290|7137|i|
+hTaraz Havalimanı||KZ||4285|7130|i|DMB
+hTiska Djanet Havalimanı|djanet|DZ||2429|946|i|DJG
+hTuzla Havalimanı|dubrave gornje|BA|Dubrave Gornje|4446|1872|i|TZL
+lVejle Limanı||DK||5572|955|i|DKVEJ
+hWashington Dulles Havalimanı|dulles|US||3894|-7746|i|IAD
+lWilhelmshaven Limanı||DE||5353|817|i|DEWVN
+lWismar Limanı||DE||5390|1147|i|DEWIS
+hZakynthos "Dionysios Solomos" Havalimanı|solomos;dionysios|GR||3775|2088|i|ZTH
+hZhangjiajie Hehua Havalimanı|hehua|CN||2910|11044|i|DYG
+hŞam Havalimanı|damascus|SY||3341|3652|i|DAM
+hŞiraz Shahid Dastghaib Havalimanı|shahid;dastghaib;shiraz|IR||2954|5259|i|SYZ
+sDarbhanga||IN||2615|8590|h|
+sDemenhur|damanhur|EG||3103|3047|h|
+sDenizli||TR||3777|2909|h|
+sDewas||IN||2297|7606|h|
+sDimyat|damietta|EG||3142|3181|h|
+sDindigul||IN||1037|7798|h|
+sDivaniye|al diwaniyah|IQ||3199|4493|h|
+sDa Lat||VN||1195|10844|g|
+sDengzhou||CN|Henan|3268|11209|g|
+sDerby||GB||5292|-148|g|
+sDessie||ET||1113|3963|g|
+sDeyrizor|deir ez zor|SY||3534|4014|g|
+sDezful||IR||3238|4841|g|
+sDjelfa||DZ||3467|326|g|
+sDonghai||CN||2295|11564|g|
+sDongtai||CN||3285|12031|g|
+sDurg||IN||2119|8128|g|
+sDurham||US|Kuzey Karolina|3599|-7890|g|
+sDali||CN||2558|10021|f|
+sDaliang||CN||2284|11325|f|
+sDanlí||HN||1403|-8658|f|
+sDebrecen||HU||4753|2162|f|
+sDehiwala-Mount Lavinia||LK||684|7987|f|
+sDeoghar||IN||2449|8670|f|
+sDes Moines||US|Iowa|4160|-9361|f|
+sDhangadhi||NP||2870|8059|f|
+sDien Ban||VN||1589|10825|f|
+sDiez de Octubre||CU||2309|-8236|f|
+sDigri||PK||2516|6911|f|
+sDinajpur||BD||2563|8864|f|
+sDivinópolis||BR||-2014|-4489|f|
+sDosquebradas||CO||484|-7567|f|
+sDzerjinsk|dzerzhinsk|RU||5624|4346|f|
+sCizzak|jizzax;jizzakh;dzhizak|UZ||4013|6783|e|
+sDadu||PK||2673|6778|e|
+sDagupan||PH||1604|12033|e|
+sDajal||PK||2956|7038|e|
+sDamazin|ad damazin|SD||1179|3436|e|
+sDanshui||TW||2517|12144|e|
+sDaule||EC||-186|-7998|e|
+sDaşoğuz|dashkhovuz|TM||4184|5997|e|
+sDesnyanskyi||UA||5151|3132|e|
+sDessalines||HT||1926|-7252|e|
+sDharan||NP||2681|8728|e|
+sDhirkot||PK||3404|7358|e|
+sDinapur Nizamat||IN||2564|8505|e|
+sDonaustadt||AT||4823|1646|e|
+sDongling||CN||4181|12358|e|
+sDubréka||GN||979|-1352|e|
+sDudley||GB||5250|-208|e|
+sDundo||AO||-737|2082|e|
+sDunhuang||CN||4017|9468|e|
+sDuyun||CN||2627|10752|e|
+sDüzce||TR||4084|3116|e|
+sDıraç|durres|AL||4132|1945|e|
+sSan Sebastián|donostia san sebastian|ES||4331|-197|e|
+sCiudad Delicias|delicias|MX||2819|-10547|d|
+sDalupura||IN||2861|7732|d|
+sDar Bouazza||MA||3352|-782|d|
+sDarmstadt||DE||4987|865|d|
+sDebre Birhan|debre berhan|ET||968|3953|d|
+sDeer Valley||US||3368|-11213|d|
+sDelegación Cuajimalpa de Morelos||MX||1937|-9929|d|
+sDeoli||IN|Delhi|2850|7723|d|
+sDhamar||YE||1454|4441|d|
+sDibrugarh||IN||2748|9491|d|
+sDijon||FR||4731|501|d|
+sDila||ET||642|3832|d|
+sDili||TL||-856|12557|d|
+sDinapore||IN||2564|8505|d|
+sDingzhou||CN||3851|11499|d|
+sDiourbel||SN||1465|-1624|d|
+sDisuq||EG||3113|3065|d|
+sDong Ha||VN||1682|10710|d|
+sDong Xoai||VN||1153|10688|d|
+sDourados||BR||-2222|-5481|d|
+sDubai Investments Park||AE||2501|5516|d|
+sDuc Pho||VN||1481|10896|d|
+sDuc Trong||VN||1174|10837|d|
+sDundee||GB||5647|-297|d|
+sDunhua||CN||4337|12823|d|
+sDabou||CI||533|-438|c|
+sDam Dam||IN||2263|8842|c|
+sDamoh||IN||2383|7944|c|
+sDanshui||CN||2280|11447|c|
+sDarjiling||IN||2703|8827|c|
+sDarwin||AU||-1246|13084|c|
+sDaska Kalan||PK||3232|7435|c|
+sDaur||PK||2646|6832|c|
+sDawei|tavoy|MM||1408|9819|c|
+sDawukou||CN||3904|10640|c|
+sDayton||US|Ohio|3976|-8419|c|
+sDebre Mark'os|debre marqos|ET||1035|3773|c|
+sDebre Tabor||ET||1185|3802|c|
+sDenton||US||3321|-9713|c|
+sDeoria||IN||2650|8378|c|
+sDerince||TR|Kocaeli|4076|2981|c|
+sDharmavaram||IN||1441|7772|c|
+sDhaulpur||IN||2669|7788|c|
+sDimapur||IN||2591|9372|c|
+sDimitrovgrad||RU||5421|4962|c|
+sDin Daeng||TH||1379|10057|c|
+sDivo||CI||584|-536|c|
+sDixinn||GN||955|-1367|c|
+sDoilungdeqen||CN||2966|9099|c|
+sDokri||PK||2737|6810|c|
+sDolisie||CG||-420|1267|c|
+sDong Hoi||VN||1747|10662|c|
+sDongyang||CN|Zhejiang|2927|12023|c|
+sDorud||IR||3349|4906|c|
+sDos Hermanas||ES||3728|-592|c|
+sDunedin||NZ||-4587|17050|c|
+sDagenham||GB||5155|17|b|
+sDaito||JP||3471|13562|b|
+sDakhla||EH||2368|-1596|b|
+sDaly City||US||3771|-12246|b|
+sDaoukro||CI||706|-396|b|
+sDartmouth||CA||4467|-6358|b|
+sDasha||CN||2311|11344|b|
+sDatun||CN||3481|11690|b|
+sDavenport||US||4152|-9058|b|
+sDaxing||CN|Pekin|3974|11633|b|
+sDayrut||EG||2756|3081|b|
+sDchira El Jihadia||MA||3037|-955|b|
+sDeesa||IN||2426|7218|b|
+sDehui||CN||4454|12569|b|
+sDelhi Cantonment||IN||2860|7713|b|
+sDelicias||ES|Zaragoza ili|4165|-91|b|
+sDelta||CA||4909|-12305|b|
+sDepok||ID|Yogyakarta Özel Bölgesi|-776|11043|b|
+sDera Murad Jamali||PK||2855|6822|b|
+sDerbent||RU||4207|4829|b|
+sDerne|darnah;derna|LY||3277|2264|b|
+sDhamtari||IN||2071|8155|b|
+sDharashiv||IN||1818|7604|b|
+sDidao||CN||4535|13084|b|
+sDigos||PH||675|12536|b|
+sDikirnis||EG||3109|3159|b|
+sDinaig||PH||717|12421|b|
+sDohad||IN||2283|7426|b|
+sDoncaster||GB||5352|-113|b|
+sDonghae|donghae city|KR||3754|12911|b|
+sDordrecht||NL||5181|467|b|
+sDouliu||TW||2371|12054|b|
+sDowney||US||3394|-11813|b|
+sDrammen||NO||5974|1020|b|
+sDubai Marina||AE||2509|5515|b|
+sDuekoué||CI||674|-735|b|
+sDuma|douma|SY||3357|3640|b|
+sDumaguete||PH||931|12331|b|
+sDusit||TH||1378|10052|b|
+sDąbrowa Górnicza||PL||5033|1920|b|
+sDaanbantayan||PH||1125|12401|a|
+sDaharki||PK||2805|6970|a|
+sDaisen||JP||3944|14049|a|
+sDalai|da an|CN||4550|12430|a|
+sDamansara Damai||MY||320|10159|a|
+sDanjiangkou||CN||3254|11151|a|
+sDaotian||CN||3683|11890|a|
+sDapitan||PH||866|12342|a|
+sDarlington||GB||5452|-155|a|
+sDatia||IN||2567|7846|a|
+sDausa||IN||2689|7634|a|
+sDavie||US||2606|-8023|a|
+sDaxi||TW||2488|12129|a|
+sDearborn||US||4232|-8318|a|
+sDelft||NL||5201|436|a|
+sDelmas||ZA||-2615|2868|a|
+sDeltona||US||2890|-8126|a|
+sDengzhou||CN|Şantung|3781|12076|a|
+sDeoband||IN||2970|7768|a|
+sDeqing||CN||3054|11996|a|
+sDera|dar a;daraa|SY||3262|3610|a|
+sDeventer||NL||5226|616|a|
+sDhar||IN||2259|7530|a|
+sDijkot||PK||3122|7300|a|
+sDinga||PK||3264|7372|a|
+sDipalpur||PK||3067|7365|a|
+sDipolog||PH||857|12333|a|
+sDjougou||BJ||971|167|a|
+sDoddaballapura||IN||1329|7754|a|
+sDogonbadan||IR||3036|5080|a|
+sDongcun||CN||3678|12116|a|
+sDongsheng||CN||3982|10998|a|
+sDongxing||CN||2155|10797|a|
+sDorchester||US||4230|-7107|a|
+sDschang||CM||544|1005|a|
+sDubai Silicon Oasis||AE||2512|5539|a|
+sDucheng||CN||2324|11153|a|
+sDuitama||CO||582|-7303|a|
+sDukuhturi||ID||-690|10908|a|
+sDuluth||US|Minnesota|4678|-9211|a|
+sDunhou||CN||2705|11490|a|
+sDunkirk||FR||5103|238|a|
+sDuobao||CN||3067|11269|a|
+sDüren||DE||5080|649|a|
+sZahran|dhahran|SA||2629|5011|a|
+sDacheng||CN||1951|10939|Z|
+sDachnoye||RU||5984|3026|Z|
+sDaet||PH||1411|12296|Z|
+sDali Old Town||CN||2569|10016|Z|
+sDamiao||CN|Jiangsu|3426|11736|Z|
+sDanané||CI||726|-815|Z|
+sDanbury||US||4139|-7345|Z|
+sDangkao||KH||1151|10489|Z|
+sDarayya||SY||3346|3623|Z|
+sDarhan|darkhan|MN||4949|10592|Z|
+sDashiqiao||CN||4064|12250|Z|
+sDaugavpils||LV||5588|2653|Z|
+sDaura||NG|Yobe Eyaleti|1155|1141|Z|
+sDavid||PA||843|-8243|Z|
+sDawbon||MM||1652|9560|Z|
+sDaytona Beach||US||2921|-8102|Z|
+sDazaifu||JP||3351|13052|Z|
+sDazhong||CN||3320|12046|Z|
+sDecatur||US|Illinois|3984|-8895|Z|
+sDeerfield Beach||US||2632|-8010|Z|
+sDegan||CN||2928|10623|Z|
+sDelgado||SV||1372|-8917|Z|
+sDelmenhorst||DE||5305|863|Z|
+sDenau|denov|UZ||3827|6790|Z|
+sDetmold||DE||5194|887|Z|
+sDeurne||BE||5122|447|Z|
+sDharapuram||IN||1074|7753|Z|
+sDholka||IN||2273|7244|Z|
+sDhoraji||IN||2173|7045|Z|
+sDhrangadhra||IN||2299|7147|Z|
+sDhulian||IN||2468|8795|Z|
+sDias d'Ávila||BR||-1261|-3830|Z|
+sDien Bien Phu||VN||2139|10302|Z|
+sDiyarb Najm||EG||3075|3144|Z|
+sDon Carlos||PH||768|12500|Z|
+sDondo||MZ||-1961|3474|Z|
+sDongdu||CN||3585|11770|Z|
+sDonggongon||MY||591|11610|Z|
+sDonghe||CN|Siçuan|3223|10630|Z|
+sDongkan||CN||3400|11983|Z|
+sDongxia||CN||3675|11858|Z|
+sDoral||US||2582|-8036|Z|
+sDorsten||DE||5166|697|Z|
+sDosso||NE||1305|319|Z|
+sDouar Hicher||TN||3683|1009|Z|
+sDrobeta-Turnu Severin|drobeta turmu sererin|RO||4463|2265|Z|
+sDrohobych||UA||4935|2351|Z|
+sDubai Festival|dubai festival city|AE||2522|5536|Z|
+sDundee||ZA||-2817|3023|Z|
+sDushan||CN||2583|10753|Z|
+sDöbling||AT||4825|1633|Z|
+sLondonderry/Derry|derry|GB||5500|-731|Z|
+sDabra||IN|Madhya Pradeş|2589|7833|Y|
+sDabwali||IN||2995|7474|Y|
+sDadri||IN||2855|7755|Y|
+sDainava (Kaunas)||LT||5492|2397|Y|
+sDale City||US||3864|-7731|Y|
+sDambulla||LK||786|8065|Y|
+sDamghan||IR||3617|5434|Y|
+sDanao||PH|Cebu|1052|12403|Y|
+sDar Kulayb||BH||2607|5050|Y|
+sDar Naim||MR||1811|-1593|Y|
+sDarab||IR||2875|5454|Y|
+sDaraw||EG||2441|3292|Y|
+sDarnytskyi Masyv||UA||5044|3063|Y|
+sDarya Khan||PK||3178|7110|Y|
+sDashi||CN|Çongçing|3009|10622|Y|
+sDashitou||CN||4331|12851|Y|
+sDatong||CN|Anhui|3262|11706|Y|
+sDavis||US||3854|-12174|Y|
+sDaxu||CN||3428|11755|Y|
+sDayr Mawas||EG||2764|3085|Y|
+sDelray Beach||US||2646|-8007|Y|
+sDembi Dolo|dembi dollo|ET||853|3480|Y|
+sDengbu||CN||2821|11682|Y|
+sDeqen||CN||2996|9072|Y|
+sDessau||DE||5184|1225|Y|
+sDeva||RO||4588|2290|Y|
+sDewsbury||GB||5369|-163|Y|
+sDharmapuri||IN||1213|7816|Y|
+sDhenkanal||IN||2066|8560|Y|
+sDhubri||IN||2602|8999|Y|
+sDialakorodji||ML||1270|-796|Y|
+sDimbokro||CI||665|-471|Y|
+sDinalupihan||PH||1488|12045|Y|
+sDingjia||CN||2941|10614|Y|
+sDinslaken||DE||5156|674|Y|
+sDiphu||IN||2584|9343|Y|
+sDishna||EG||2612|3247|Y|
+sDistrict of Taher||DZ||3677|590|Y|
+sDjibo||BF||1410|-163|Y|
+sDmitrov||RU||5634|3752|Y|
+sDoba||TD||866|1685|Y|
+sDobriç|dobrich|BG||4356|2783|Y|
+sDolgoprudnyy||RU||5595|3750|Y|
+sDolores Hidalgo||MX||2116|-10093|Y|
+sDon Torcuato||AR||-3449|-5863|Y|
+sDondo||AO|Cuanza Norte Bölgesi|-968|1443|Y|
+sDondo||AO|Cuanza Norte Bölgesi|-905|1532|Y|
+sDongfeng||CN||4267|12553|Y|
+sDongning||CN||4408|13112|Y|
+sDormagen||DE||5110|683|Y|
+sDorogomilovo||RU||5574|3755|Y|
+sDothan||US||3122|-8539|Y|
+sDouane||TN||3645|1076|Y|
+sDougnane||SN||1496|-1687|Y|
+sDovzhansk||UA||4808|3965|Y|
+sDowntown Vancouver||CA||4928|-12312|Y|
+sDoğubayazıt||TR|Ağrı|3955|4408|Y|
+sDrancy||FR||4893|245|Y|
+sDubna||RU|Moskova Oblastı|5674|3719|Y|
+sDundalk||US||3925|-7652|Y|
+sDuoba||CN||3666|10153|Y|
+sDurame||ET||723|3788|Y|
+sDuyen Hai||VN||963|10649|Y|
+sDédougou||BF||1246|-346|Y|
+sDabhel||IN||2041|7288|X|
+sDabhoi||IN||2218|7343|X|
+sDai Mo||VN||2098|10577|X|
+sDakhla||MA||3041|-955|X|
+sDalianwan||CN||3903|12170|X|
+sDandeli||IN||1527|7462|X|
+sDangila||ET||1127|3683|X|
+sDaokou||CN||3557|11452|X|
+sDapaong||TG||1086|21|X|
+sDapeng||CN||3428|11708|X|
+sDartford||GB||5145|21|X|
+sDashahe||CN||3454|11662|X|
+sDate||JP|Fukuşima Prefektörlüğü|3782|14050|X|
+sDatong||CN|Çongçing|2860|10667|X|
+sDaudnagar||IN||2503|8440|X|
+sDavtashen||AM||4022|4448|X|
+sDaxing||CN|Yünnan|2726|10086|X|
+sDayr al Balah||PS||3142|3435|X|
+sDazeshan||CN||3699|11992|X|
+sDeSoto||US||3259|-9686|X|
+sDearborn Heights||US||4234|-8327|X|
+sDecatur||US|Alabama|3461|-8698|X|
+sDedeağaç|alexandroupoli|GR||4085|2588|X|
+sDeglur||IN||1855|7758|X|
+sDehdasht||IR||3079|5057|X|
+sDelano||US|Kaliforniya|3577|-11925|X|
+sDelmiro Gouveia||BR||-939|-3800|X|
+sDen Helder||NL||5296|476|X|
+sDeolali||IN|Maharaştra|1994|7383|X|
+sDes Plaines||US||4203|-8788|X|
+sDevakottai||IN||995|7882|X|
+sDhanmondi||BD||2374|9038|X|
+sDhone||IN||1540|7787|X|
+sDhuri||IN||3037|7587|X|
+sDiamond Bar||US||3403|-11781|X|
+sDianbu||CN||3670|12035|X|
+sDianzi||CN||3690|11987|X|
+sDibaya-Lubwe||CD||-416|1986|X|
+sDidwana||IN||2740|7458|X|
+sDiffa||NE||1332|1261|X|
+sDilling||SD||1205|2965|X|
+sDingtao||CN||3507|11557|X|
+sDjemmal||TN||3562|1076|X|
+sDo Son||VN||2071|10679|X|
+sDobo||ID||-576|13423|X|
+sDom Eliseu||BR||-428|-4750|X|
+sDomodedovo||RU||5544|3775|X|
+sDompu||ID||-854|11846|X|
+sDonetsk||RU||4834|3995|X|
+sDongola|karma|SD||1918|3048|X|
+sDongxi||CN||2876|10666|X|
+sDorbod||CN||4686|12444|X|
+sDowntown DC||US||3889|-7702|X|
+sDrean||DZ||3668|775|X|
+sDrummondville||CA||4588|-7248|X|
+sDruzhkivka||UA||4862|3753|X|
+sDublin||US|Kaliforniya|3770|-12194|X|
+sDubuque||US||4250|-9066|X|
+sDullewala||PK||3183|7144|X|
+sDumraon||IN||2555|8415|X|
+sDumyat al Jadidah||EG||3143|3168|X|
+sDunfermline||GB||5607|-346|X|
+sDunstable||GB||5189|-52|X|
+sDurbanville||ZA||-3383|1865|X|
+sDuzhou||CN||2988|10708|X|
+sDörtyol||TR|Hatay|3684|3623|X|
+hAir Force Colonel Alfredo Mendivil Duarte Havalimanı|alfredo;colonel;mendivil;duarte;force;ayacucho|PE|Ayacucho|-1315|-7420|W|AYP
+hAlberto Delgado Havalimanı|trinidad;delgado|CU|Trinidad|2179|-8000|W|TND
+hAlexandroupoli Democritus Havalimanı|alexandroupolis;democritus|GR|Alexandroupolis|4086|2596|W|AXD
+hAlferez Fap David Figueroa Fernandini Havalimanı|fernandini;huanuco;david;figueroa|PE|Huánuco|-988|-7620|W|HUU
+hArrachart Havalimanı|antisiranana|MG|Antisiranana|-1235|4929|W|DIE
+hBaicheng Chang'an Havalimanı|chang|CN||4551|12302|W|DBC
+hBergerac Dordogne-Périgord airport Havalimanı|perigord;dordogne|FR||4483|52|W|EGC
+hCamilo Daza Havalimanı|cucuta;daza|CO|Cúcuta|793|-7251|W|CUC
+hCanefield Havalimanı||DM||1534|-6139|W|DCF
+hCastres Mazamet Havalimanı|mazamet|FR||4356|229|W|DCM
+hCity of Derry Havalimanı|derry;londonderry derry|GB|Londonderry/Derry|5504|-716|W|LDY
+hCotabato Havalimanı|datu odin sinsuat|PH|Datu Odin Sinsuat|716|12421|W|CBO
+hCut Nyak Dhien Havalimanı|nyak;dhien;kuala pesisir|ID|Kuala Pesisir|404|9625|W|MEQ
+sDa'an||CN||2938|10601|W|
+sDahanu||IN||1997|7271|W|
+sDahegam||IN||2317|7282|W|
+sDahuangshan||CN||3429|11734|W|
+hDala Havalimanı|borlange|SE|Borlange|6042|1552|W|BLE
+hDalanzadgad Havalimanı||MN||4361|10437|W|DLZ
+hDali Fengyi Havalimanı|fengyi|CN||2565|10032|W|DLU
+sDalli Rajhara||IN||2059|8108|W|
+sDalu||CN||2973|10622|W|
+sDaman||IN||2041|7283|W|
+sDamaturu||NG||1175|1196|W|
+sDamoujia||CN||3654|11981|W|
+sDamxung||CN||3048|9111|W|
+sDamyang||KR||3532|12698|W|
+hDandong Langtou Havalimanı|langtou|CN||4003|12429|W|DDG
+hDane County Truax Field Havalimanı|truax;madison;county;field|US|Madison|4314|-8934|W|MSN
+sDangjiang||CN||2165|10912|W|
+hDangriga Havalimanı||BZ||1698|-8823|W|DGA
+hDaniel Z. Romualdez Havalimanı|tacloban city;romualdez;tacloban|PH|Tacloban|1123|12503|W|TAC
+sDanville||US|Kaliforniya|3782|-12200|W|
+hDaocheng Yading Havalimanı|garze;yading|CN|Garzê|2932|10006|W|DCY
+sDara||SN||1535|-1548|W|
+hDarbhanga Havalimanı||IN||2619|8592|W|DBR
+hDaru Havalimanı||PG||-909|14321|W|DAU
+sDaund||IN||1847|7458|W|
+hDauphin Barker Havalimanı|barker|CA||5110|-10005|W|YDN
+hDawadmi Havalimanı||SA||2445|4412|W|DWD
+hDawei Havalimanı||MM||1410|9820|W|TVY
+hDawson City Havalimanı||CA||6404|-13913|W|YDA
+hDawson Community Havalimanı|community;glendive|US|Glendive|4714|-10481|W|GDV
+hDaxing'anling Elunchun Havalimanı|elunchun;anling;jiagedaqi|CN|Jiagedaqi|5037|12412|W|JGD
+hDaytona Beach Havalimanı|beach|US||2918|-8106|W|DAB
+hDazhou Jinya Havalimanı|jinya|CN||3105|10744|W|DZH
+sDeKalb||US||4193|-8875|W|
+hDeKalb Peachtree Havalimanı|peachtree;atlanta|US|Atlanta|3388|-8430|W|PDK
+hDeadhorse Havalimanı||US||7019|-14846|W|SCC
+hDeadman's Cay Havalimanı||BS||2318|-7509|W|LGI
+hDeauville Normandie airport Havalimanı|normandie|FR||4937|15|W|DOL
+sDebark||ET||1316|3790|W|
+hDecatur Havalimanı||US||3983|-8887|W|DEC
+sDededo Village||GU||1352|14484|W|
+hDeer Lake Havalimanı|lake|CA||4921|-5740|W|YDF
+hDeering Havalimanı||US||6607|-16277|W|DRG
+sDegeh Bur||ET||822|4356|W|
+sDehloran||IR||3269|4727|W|
+hDehong Mangshi Havalimanı|mangshi|CN||2440|9853|W|LUM
+hDehradun Jolly Grant Havalimanı|jolly;grant|IN||3019|7818|W|DED
+sDehu Road||IN||1868|7373|W|
+hDelta County Havalimanı|county;escanaba|US|Escanaba|4572|-8709|W|ESC
+sDendermonde||BE||5103|410|W|
+hDepati Amir Havalimanı|amir;pangkalpinang;pangkal pinang|ID|Pangkalpinang|-216|10614|W|PGK
+hDera Ghazi Khan Havalimanı|khan;ghazi|PK||2996|7049|W|DEA
+sDeressia||TD||976|1627|W|
+hDesierto de Atacama Havalimanı|atacama;copiapo|CL|Copiapó|-2726|-7078|W|CPO
+hDestin Executive Havalimanı|executive|US||3040|-8647|W|DSI
+hDestin-Fort Walton Beach Havalimanı|valparaiso;beach;walton;fort|US|Valparaiso|3048|-8652|W|VPS
+hDevils Lake Havalimanı|lake|US||4812|-9891|W|DVL
+sDevinuwara||LK||593|8059|W|
+hDevonport Havalimanı||AU||-4117|14643|W|DPO
+hDezful Havalimanı||IR||3243|4840|W|DEF
+sDeçan||XK||4254|2029|W|
+sDhampur||IN||2931|7851|W|
+sDhanpuri||IN||2319|8156|W|
+hDhoho Havalimanı|kediri|ID|Kediri|-775|11195|W|DHX
+sDiamantina||BR||-1825|-4360|W|
+sDiamniadio||SN||1472|-1718|W|
+sDiaoyucheng||CN||3000|10627|W|
+hDibrugarh Havalimanı||IN||2748|9502|W|DIB
+hDickinson Theodore Roosevelt Havalimanı|roosevelt;theodore|US||4680|-10280|W|DIK
+hDien Bien Phu Havalimanı|bien|VN||2140|10301|W|DIN
+sDig||IN||2747|7733|W|
+sDiglipur||IN||1327|9300|W|
+sDigras||IN||2010|7772|W|
+hDillingham Havalimanı||US||5904|-15851|W|DLG
+hDimapur Havalimanı||IN||2588|9377|W|DMU
+sDiobahika||TZ||-334|3152|W|
+hDipolog Havalimanı||PH||860|12334|W|DPL
+hDiqing Shangri-La Havalimanı|shangri|CN||2779|9968|W|DIG
+hDix-Sept Rosado Havalimanı|mossoro;sept;rosado|BR|Mossoró|-520|-3736|W|MVF
+hDiyarbakır Havalimanı||TR||3789|4020|W|DIY
+sDiégonéfla||CI||629|-557|W|
+hDodge City Havalimanı||US||3776|-9997|W|DDC
+sDodola||ET||698|3918|W|
+hDodoma Havalimanı||TZ||-617|3576|W|DOD
+sDoetinchem||NL||5196|629|W|
+sDogondoutchi||NE||1364|403|W|
+sDohar||BD||2359|9014|W|
+sDois Vizinhos||BR||-2573|-5306|W|
+hDole Tavaux Havalimanı|tavaux|FR||4704|543|W|DLE
+sDollard-Des Ormeaux||CA||4549|-7382|W|
+sDome||GH||565|-24|W|
+hDomine Eduard Osok Havalimanı|osok;eduard;sorong|ID|Sorong|-89|13129|W|SOQ
+hDomingo Faustino Sarmiento Havalimanı|faustino;san juan;sarmiento|AR|San Juan|-3157|-6842|W|UAQ
+sDondaicha||IN||2132|7457|W|
+hDonegal Havalimanı||IE||5504|-834|W|CFN
+hDong Hoi Havalimanı||VN||1752|10659|W|VDH
+hDong Tac Havalimanı|tuy hoa|VN|Tuy Hoa|1305|10933|W|TBB
+sDongcheng||CN||1971|10946|W|
+sDonggang||TW||2247|12045|W|
+hDongola Havalimanı||SD||1915|3043|W|DOG
+hDongying Shengli Havalimanı|shengli|CN||3750|11879|W|DOY
+sDori||BF||1403|-3|W|
+sDornbirn||AT||4741|974|W|
+sDoropo||CI||981|-335|W|
+hDothan Havalimanı||US||3132|-8545|W|DHN
+sDouai||FR||5037|308|W|
+sDouera||DZ||3667|294|W|
+hDouglas-Charles Havalimanı|marigot;charles|DM|Marigot|1555|-6130|W|DOM
+hDover Air Terminal Havalimanı|terminal|US||3913|-7547|W|DOV
+sDowleswaram||IN||1695|8178|W|
+sDowners Grove||US||4181|-8801|W|
+hDr. Antonio Nicolás Briceño Havalimanı|nicolas;briceno;valera;antonio|VE|Valera|934|-7058|W|VLV
+hDr. Ferdinand Lumban Tobing Havalimanı|ferdinand;sibolga;lumban;tobing|ID|Sibolga|156|9889|W|FLZ
+sDracena||BR||-2148|-5153|W|
+sDrachten||NL||5311|610|W|
+sDraper||US||4052|-11186|W|
+sDreta de l'Eixample||ES||4140|217|W|
+sDrogheda||IE||5372|-635|W|
+sDráma||GR||4115|2415|W|
+hDuBois Havalimanı||US||4118|-7890|W|DUJ
+sDubbo||AU||-3224|14860|W|
+hDubbo City Havalimanı||AU||-3222|14857|W|DBO
+sDublin||US|Ohio|4010|-8311|W|
+hDubuque Havalimanı||US||4240|-9071|W|DBQ
+hDuluth Havalimanı||US||4684|-9220|W|DLH
+sDumfries||GB||5507|-361|W|
+sDumka||IN||2427|8725|W|
+sDunaújváros||HU||4696|1894|W|
+sDundalk||IE||5400|-642|W|
+hDundee Havalimanı||GB||5645|-303|W|DND
+hDundo Havalimanı|chitato|AO|Chitato|-740|2082|W|DUE
+hDunedin Havalimanı||NZ||-4593|17020|W|DUD
+sDungarpur||IN|Racasthan|2384|7371|W|
+sDunkwa||GH||596|-178|W|
+sDunwoody||US||3395|-8433|W|
+hDurango La Plata County Havalimanı|plata;county|US||3715|-10775|W|DRO
+sDurham||GB||5478|-158|W|
+sDyane||IN||2057|7453|W|
+sDzerzhinsky||RU||5563|3786|W|
+sDülmen||DE||5183|728|W|
+sDębica||PL||5005|2141|W|
+sDěčín||CZ||5078|1421|W|
+hEnrique Malek Havalimanı|malek;david|PA|David|839|-8244|W|DAV
+hFernando Luis Ribas Dominicci Havalimanı|luis;san juan;dominicci;ribas|PR|San Juan|1846|-6610|W|SIG
+hFort Dodge Havalimanı|dodge|US||4255|-9419|W|FOD
+hFuyuan Dongji Havalimanı|dongji|CN||4820|13436|W|FYJ
+hGeneral Guadalupe Victoria Havalimanı|durango;victoria;victoria de durango;guadalupe|MX|Victoria de Durango|2413|-10453|W|DGO
+hGeneral Wayne A. Downing Peoria Havalimanı|peoria;downing;wayne|US||4066|-8969|W|PIA
+hGeorge Dick Montshioa Havalimanı|mafeking;dick;montshioa|ZA|Mafeking|-2580|2555|W|MBD
+hHaixi Delingha Havalimanı|delingha|CN||3713|9727|W|HXD
+hItanagar Donyi Polo Hollongi Havalimanı|polo;hollongi;donyi|IN||2697|9364|W|HGI
+hJames M. Cox Dayton Havalimanı|dayton|US||3990|-8422|W|DAY
+hKangra Havalimanı||IN||3216|7626|W|DHM
+hKazi Nazrul Islam Havalimanı|durgapur;islam;nazrul|IN|Durgapur|2362|8724|W|RDP
+hKebri Dahar Havalimanı|dahar|ET||673|4424|W|ABK
+hLahad Datu Havalimanı|datu|MY||503|11832|W|LDU
+hLien Khuong Havalimanı|da lat;khuong|VN|Da Lat|1175|10837|W|DLI
+hLüliang Dawu Havalimanı|dawu|CN||3768|11114|W|LLV
+hMid Delta Havalimanı|delta;greenville|US|Greenville|3348|-9099|W|GLH
+hNiagara District Havalimanı|district;niagara on the lake|CA|Niagara-on-the-Lake|4319|-7917|W|YCM
+hOwensboro Daviess County Havalimanı|county;daviess|US||3774|-8717|W|OWB
+hParnaíba - Prefeito Doutor João Silva Filho Havalimanı|filho;doutor;joao;prefeito;silva|BR||-289|-4173|W|PHB
+hPiloto Osvaldo Marques Dias Havalimanı|alta floresta;osvaldo;dias;marques|BR|Alta Floresta|-987|-5611|W|AFL
+hPinang Kampai Havalimanı|dumai;kampai|ID|Dumai|161|10143|W|DUM
+hPuerto Deseado Havalimanı|deseado|AR||-4774|-6590|W|PUD
+hSari Dasht-e Naz Havalimanı|dasht|IR||3664|5319|W|SRY
+hShaoguan Danxia Havalimanı|danxia|CN||2498|11342|W|HSC
+hShark Bay Havalimanı|denham|AU|Denham|-2590|11358|W|MJK
+hShigatse Tingri Havalimanı|tingri;xigaze|CN|Xigazê|2860|8680|W|DDR
+hSibulan Havalimanı|dumaguete;dumaguete city|PH|Dumaguete|933|12330|W|DGT
+hSir Charles Gaetan Duval Havalimanı|duval;gaetan;port mathurin;charles|MU|Port Mathurin|-1976|6336|W|RRG
+hSivas Nuri Demirağ Havalimanı|demirag;nuri|TR||3981|3690|W|VAS
+hSondok Havalimanı|sondong ni|KP|Sŏndŏng-ni|3975|12747|W|DSO
+hSüleyman Demirel Havalimanı|demirel;isparta|TR|Isparta|3786|3037|W|ISE
+hTabarka-Aïn Draham Havalimanı|draham|TN||3698|888|W|TBJ
+hTeesside Havalimanı|darlington|GB|Darlington|5451|-143|W|MME
+hTom Madsen Havalimanı|madsen;unalaska|US|Unalaska|5390|-16654|W|DUT
+hTottori Sand Dunes Conan Havalimanı|conan;dunes;sand|JP||3553|13417|W|TTJ
+hUgolny Yuri Ryktheu Havalimanı|ryktheu;yuri;anadyr|RU|Anadyr|6473|17774|W|DYR
+hUmaru Musa Yar'adua Havalimanı|musa;katsina;adua|NG|Katsina|1301|766|W|DKA
+hWadi Al Dawasir Havalimanı|dawasir|SA||2050|4520|W|WAE
+hWeihai Dashuibo Havalimanı|dashuibo|CN||3719|12223|W|WEH
+hWichita Dwight D. Eisenhower National Havalimanı|national;dwight;eisenhower|US||3765|-9743|W|ICT
+hWudalianchi Dedu Havalimanı|dedu;heihe|CN|Heihe|4844|12613|W|DTU
+hde Maringá - Sílvio Name Júnior Havalimanı|junior;maringa;silvio;name|BR||-2348|-5202|W|MGF
+hÇardak Havalimanı|denizli|TR|Denizli|3779|2970|W|DNZ
+sCanköy|dzhankoy;dzhankoi|UA||4571|3439|V|
+sDachang||CN|Çongçing|3127|10980|V|
+sDachau||DE||4826|1143|V|
+sDadamtu||CN||4398|8131|V|
+sDaik-u||MM||1780|9667|V|
+sDaizhuang||CN||3451|11785|V|
+sDakoro||NE||1451|676|V|
+sDalnegorsk||RU||4456|13562|V|
+sDamaia||PT||3875|-921|V|
+sDan Phuong||VN||2109|10566|V|
+sDanville||US|Virjinya|3659|-7940|V|
+sDar Chabanne||TN||3647|1075|V|
+sDar as Salam||EG||2628|3206|V|
+sDar el Beida||DZ||3671|321|V|
+sDargaz||IR||3744|5911|V|
+sDaryapur||IN||2092|7733|V|
+sDashtobod||UZ||4013|6849|V|
+sDatteln||DE||5166|735|V|
+sDaxing||CN|Çongçing|2956|10616|V|
+sDebila||DZ||3352|695|V|
+sDej||RO||4715|2387|V|
+sDel Pilar||PH||1504|12070|V|
+sDel Rio||US||2936|-10090|V|
+sDelaware||US||4030|-8307|V|
+sDenia||ES||3884|11|V|
+sDesio||IT||4562|920|V|
+sDeveli||TR|Kayseri|3839|3549|V|
+sDhabad||SO||643|4646|V|
+sDhaka||IN||2667|8517|V|
+sDharmanagar||IN||2437|9217|V|
+sDhi as Sufal||YE||1383|4411|V|
+sDhupgari||IN||2659|8901|V|
+sDiamond Harbour||IN||2219|8819|V|
+sDibai||IN||2821|7826|V|
+sDilbeek||BE||5085|426|V|
+sDimitrovgrad||BG||4205|2560|V|
+sDimona||IL||3107|3503|V|
+sDindarpur||IN||2860|7699|V|
+sDinhata||IN||2614|8946|V|
+sDiwek||ID||-758|11223|V|
+sDjapadji||CI||529|-682|V|
+sDjenne||ML||1391|-455|V|
+sDjugu||CD||192|3050|V|
+sDogbo||BJ||680|178|V|
+sDohazari||BD||2216|9207|V|
+sDolo||ET||1350|3964|V|
+sDom Pedrito||BR||-3098|-5467|V|
+sDomaa-Ahenkro||GH||727|-287|V|
+sDon Benito||ES||3896|-586|V|
+sDongargarh||IN||2119|8075|V|
+sDongyang||CN|Çongçing|2983|10645|V|
+sDorcheh Piaz||IR||3262|5156|V|
+sDouentza||ML||1501|-295|V|
+sDover||GB||5113|131|V|
+sDover||US|Delaware|3916|-7552|V|
+sDovercourt-Wallace Emerson-Junction||CA||4367|-7944|V|
+sDraa el Mizan||DZ||3654|383|V|
+sDraguignan||FR||4354|646|V|
+sDreieich||DE||5002|870|V|
+sDuaca||VE||1029|-6916|V|
+sDubai International Financial Centre||AE||2521|5528|V|
+sDubno||UA||5041|2576|V|
+sDubti||ET||1173|4108|V|
+sDukuria||BD||2371|9037|V|
+sDumila||TZ||-638|3734|V|
+sDuncanville||US||3265|-9691|V|
+sDunedin||US||2802|-8277|V|
+sDungu||CD||-362|1885|V|
+sDunhao||CN||3133|10836|V|
+sDunyapur||PK||2980|7174|V|
+sDuong Minh Chau||VN||1138|10623|V|
+sDurazno||UY||-3338|-5652|V|
+sDurian Tunggal||MY||231|10228|V|
+sDuvernay||CA||4558|-7367|V|
+sDwarka||IN||2224|6897|V|
+sDzerzhinskiy||RU||5563|3784|V|
+sDade||CN||3121|10834|U|
+sDagze||CN||2967|9135|U|
+sDahmani||TN||3594|883|U|
+sDajin||CN||3151|10845|U|
+sDakota Ridge||US||3962|-10514|U|
+sDalton||US|Georgia|3477|-8497|U|
+sDalung||ID||-863|11517|U|
+sDana Point||US||3347|-11770|U|
+sDanai||MM||2636|9672|U|
+sDandenong||AU||-3798|14520|U|
+sDanderyd||SE||5940|1802|U|
+sDania Beach||US||2605|-8014|U|
+sDanville||US|Illinois|4012|-8763|U|
+sDaocheng||CN||2904|10030|U|
+sDarsi||IN||1577|7968|U|
+sDarwen||GB||5370|-246|U|
+sDasheng||CN|Şantung|3632|11886|U|
+sDate||JP|Hokkaidō|4247|14087|U|
+sDaye||ET||988|3827|U|
+sDe Aar||ZA||-3065|2401|U|
+sDeLand||US||2903|-8130|U|
+sDeal||GB||5122|140|U|
+sDedza||MW||-1438|3433|U|
+sDeer Park||US|Teksas|2971|-9512|U|
+sDeeside||GB||5320|-304|U|
+sDeggendorf||DE||4884|1296|U|
+sDelijan||IR||3399|5068|U|
+sDemnate||MA||3173|-701|U|
+sDenai Alam||MY||316|10152|U|
+sDeolali||IN|Maharaştra|1947|7462|U|
+sDera||ET||840|3885|U|
+sDerry Village||US||4289|-7131|U|
+sDes Moines||US|Vaşington|4740|-12232|U|
+sDescalvado||BR||-2190|-4762|U|
+sDesnogorsk||RU||5415|3328|U|
+sDet Udom||TH||1491|10508|U|
+sDeulgaon Raja||IN||2002|7604|U|
+sDhamnod||IN||2221|7547|U|
+sDhandhuka||IN||2238|7199|U|
+sDharamsala||IN||3222|7632|U|
+sDharangaon||IN||2101|7527|U|
+sDharmabad||IN||1889|7785|U|
+sDharmadam||IN||1178|7546|U|
+sDharuhera||IN||2821|7680|U|
+sDianra||CI||894|-625|U|
+sDidy||MG||-1812|4853|U|
+sDiema||ML||1454|-919|U|
+sDieppe||FR||4992|108|U|
+sDietzenbach||DE||5001|878|U|
+sDighwara||IN||2574|8501|U|
+sDikhil||DJ||1110|4237|U|
+sDinar||TR|Afyonkarahisar|3806|3017|U|
+sDinskaya||RU||4522|3923|U|
+sDipayal||NP||2926|8094|U|
+sDire||ML||1626|-340|U|
+sDiriamba||NI||1186|-8624|U|
+sDivandarreh||IR||3591|4702|U|
+sDjamaa||DZ||3353|599|U|
+sDjidiouia||DZ||3593|83|U|
+sDobryanka||RU||5846|5641|U|
+sDois Irmãos||BR||-2958|-5109|U|
+sDolores||AR||-3632|-5768|U|
+sDomingos Martins||BR||-2036|-4066|U|
+sDoncaster East||AU||-3779|14515|U|
+sDong Phu||VN||1567|10822|U|
+sDonskoy||RU|Tula Oblastı|5397|3833|U|
+sDorohoi||RO||4795|2640|U|
+sDouglasville||US||3375|-8475|U|
+sDouz||TN||3347|902|U|
+sDover||US|New Hampshire|4320|-7087|U|
+sDowlatabad||IR||3280|5170|U|
+sDownsview-Roding-CFB||CA||4373|-7949|U|
+sDragash||XK||4203|2065|U|
+sDreux||FR||4874|137|U|
+sDrozhzhino||RU||5553|3760|U|
+sDubrajpur||IN||2379|8738|U|
+sDulce Nombre de Culmí||HN||1510|-8553|U|
+sDunakeszi||HU||4764|1914|U|
+sDungun||MY||478|10342|U|
+sDupax Del Norte||PH||1631|12111|U|
+sDupnitsa||BG||4226|2312|U|
+sDursh Khela||PK||3500|7245|U|
+sDwarsloop||ZA||-2479|3110|U|
+sDyker Heights||US||4062|-7401|U|
+sDyurtyuli||RU||5549|5486|U|
+sDzierżoniów||PL||5073|1665|U|
+sDzodze||GH||624|100|U|
+sDúbravka||SK||4819|1704|U|
+sDún Laoghaire||IE||5329|-614|U|
+sDa'il||SY||3275|3613|T|
+sDabajuro||VE||1102|-7068|T|
+sDabat||ET||1298|3776|T|
+sDabola||GN||1074|-1111|T|
+sDachang Shandao||CN||3928|12260|T|
+sDafengdong||CN||2671|10781|T|
+sDagestanskiye Ogni||RU||4212|4819|T|
+sDakor||IN||2275|7315|T|
+sDalfsen||NL||5251|626|T|
+sDalnereçensk|dalnerechensk|RU||4593|13374|T|
+sDamad||SA||1710|4278|T|
+sDamavand||IR||3572|5207|T|
+sDano||BF||1115|-306|T|
+sDanvers||US||4258|-7093|T|
+sDar Chioukh||DZ||3490|349|T|
+sDar el Haj Taieb||TN||3478|1074|T|
+sDardoq||UZ||4082|7283|T|
+sDarwha||IN||2031|7777|T|
+sDashi||CN|Kansu|3490|10519|T|
+sDasna||IN||2868|7752|T|
+sDassa-Zoumè||BJ||775|218|T|
+sDaud Khel||PK||3288|7157|T|
+sDaura||NG|Katsina Eyaleti|1303|832|T|
+sDaventry||GB||5226|-116|T|
+sDavydkovo||RU||5572|3747|T|
+sDayr Hafir||SY||3616|3771|T|
+sDeder||ET||931|4144|T|
+sDedovsk||RU||5587|3712|T|
+sDeer Park||US|New York|4076|-7333|T|
+sDeinze||BE||5098|353|T|
+sDelbrück||DE||5177|856|T|
+sDelfzijl||NL||5333|692|T|
+sDeli Tua||ID||351|9868|T|
+sDelicias||ES|Madrid|4040|-369|T|
+sDelitzsch||DE||5153|1234|T|
+sDellys||DZ||3692|391|T|
+sDemak||ID||-689|11064|T|
+sDembech'a||ET||1055|3748|T|
+sDemiyivka||UA||5040|3052|T|
+sDen Den||TN||3681|1011|T|
+sDenton||GB||5346|-212|T|
+sDeori Khas||IN||2339|7902|T|
+sDesaiganj||IN||2062|7996|T|
+sDesert Hot Springs||US||3396|-11650|T|
+sDesmarchais-Crawford||CA||4545|-7358|T|
+sDevadurga||IN||1642|7694|T|
+sDevanahalli||IN||1325|7771|T|
+sDevarkonda||IN||1669|7892|T|
+sDevonport||AU||-4118|14635|T|
+sDhamas||SO||315|4134|T|
+sDhanaura||IN||2896|7826|T|
+sDhanera||IN||2451|7202|T|
+sDhari||IN||2133|7103|T|
+sDhrol||IN||2257|7042|T|
+sDiaoubé||SN||1292|-1417|T|
+sDiawala||CI||1011|-547|T|
+sDibba Al-Fujairah||AE||2559|5626|T|
+sDibba Al-Hisn||AE||2562|5627|T|
+sDich Vong||VN||2103|10580|T|
+sDidcot||GB||5161|-124|T|
+sDidim||TR|Aydın|3738|2726|T|
+sDidouche Mourad||DZ||3645|664|T|
+sDiego Martin||TT||1072|-6157|T|
+sDieppe||CA||4608|-6469|T|
+sDikwa||NG||1204|1392|T|
+sDimbaza||ZA||-3283|2722|T|
+sDimtu||ET||693|3813|T|
+sDinapur Cantonment||IN||2564|8502|T|
+sDiourou||ML||1369|-583|T|
+sDivnogorsk||RU||5596|9238|T|
+sDix Hills||US||4080|-7334|T|
+sDiébougou||BF||1096|-325|T|
+sDlhé diely||SK||4815|1705|T|
+sDoboj||BA||4473|1809|T|
+sDobropillia||UA||4847|3709|T|
+sDodge City||US||3775|-10002|T|
+sDogomet||GN||1059|-1118|T|
+sDole||FR||4709|549|T|
+sDolynska||UA||4812|3278|T|
+sDon Valley Village||CA||4378|-7935|T|
+sDongen||NL||5163|494|T|
+sDongwenquan||CN||2946|10686|T|
+sDoraha||IN||3080|7602|T|
+sDoreen||AU||-3760|14515|T|
+sDorstfeld||DE||5150|741|T|
+sDotzheim||DE||5007|820|T|
+sDougabougou||ML||1382|-612|T|
+sDouglas||IE||5187|-844|T|
+sDouglas||IM||5415|-448|T|
+sDowntown Halifax||CA||4465|-6358|T|
+sDraa Ben Khedda||DZ||3673|396|T|
+sDracut||US||4267|-7130|T|
+sDraveil||FR||4868|241|T|
+sDrexel Heights||US||3214|-11103|T|
+sDrexel Hill||US||3995|-7529|T|
+sDriefontein||ZA||-2697|3044|T|
+sDriyorejo||ID||-737|11262|T|
+sDronten||NL||5252|572|T|
+sDubrovnik||HR||4264|1811|T|
+sDuiven||NL||5195|601|T|
+sDuliajan||IN||2736|9532|T|
+sDuliajan Oil Town||IN||2736|9531|T|
+sDuluth||US|Georgia|3400|-8414|T|
+sDunga Bunga||PK||2975|7324|T|
+sDurango||ES||4317|-263|T|
+sDurleşti||MD||4702|2876|T|
+sDushi||CN||2915|10653|T|
+sDzyarzhynsk||BY||5368|2713|T|
+sDüsseldorf-Pempelfort||DE||5124|679|T|
+sKuta|denpasar|ID||-872|11517|T|
+sDa Nyin Kone||MM||1693|9609|S|
+sDabeiba||CO||700|-7627|S|
+sDagadji||CI||513|-681|S|
+sDagana||SN||1648|-1560|S|
+sDagbao I||CI||556|-602|S|
+sDalandzadgad|dalanzadgad|MN||4357|10442|S|
+sDaliyat al Karmel||IL||3269|3505|S|
+sDalmine||IT||4565|961|S|
+sDalsingh Sarai||IN||2567|8584|S|
+sDalyoni Bolo||TJ||3975|6900|S|
+sDambai||GH||807|18|S|
+sDamboa||NG||1116|1276|S|
+sDamboya||ET||735|3795|S|
+sDamnoen Saduak||TH||1352|9995|S|
+sDamongo||GH||908|-182|S|
+sDampit||ID||-821|11275|S|
+sDamua||IN||2219|7847|S|
+sDandenong North||AU||-3797|14521|S|
+sDanghara||TJ||3810|6934|S|
+sDankov||RU||5325|3914|S|
+sDaphne||US||3060|-8790|S|
+sDar||KH||1179|10609|S|
+sDarien||US|Illinois|4175|-8797|S|
+sDarreh Shahr||IR||3314|4738|S|
+sDarton||GB||5359|-153|S|
+sDaruba||ID||205|12829|S|
+sDasheng||CN|Çongçing|2989|10690|S|
+sDashu||CN||3121|10932|S|
+sDasnapur||IN||1965|7851|S|
+sDasuya||IN||3182|7565|S|
+sDataganj||IN||2803|7941|S|
+sDattapur||IN||2078|7814|S|
+sDavlekanovo||RU||5422|5503|S|
+sDawan||CN||3002|10682|S|
+sDax||FR||4371|-105|S|
+sDayang||CN||3499|10607|S|
+sDe Meern||NL||5208|504|S|
+sDe Pere||US||4445|-8806|S|
+sDebaltseve||UA||4834|3840|S|
+sDecatur||US|Georgia|3377|-8430|S|
+sDedham||US||4224|-7117|S|
+sDejvice||CZ||5010|1439|S|
+sDel City||US||3544|-9744|S|
+sDelanggu||ID||-762|11068|S|
+sDemba||CD||-550|2227|S|
+sDemirci||TR|Manisa|3905|2866|S|
+sDenain||FR||5033|339|S|
+sDeneysville||ZA||-2689|2810|S|
+sDenison||US|Teksas|3376|-9654|S|
+sDenkanikota||IN||1253|7779|S|
+sDeogarh||IN||2154|8473|S|
+sDeoli||IN|Racasthan|2576|7538|S|
+sDerby||US|Kansas|3755|-9727|S|
+sDerry||US||4288|-7133|S|
+sDesenzano del Garda||IT||4547|1054|S|
+sDeuil-la-Barre||FR||4898|233|S|
+sDevarshola||IN||1154|7644|S|
+sDevrek||TR|Zonguldak|4122|3196|S|
+sDhafní||GR||3795|2373|S|
+sDhamanagar||IN||2092|8645|S|
+sDhankuta||NP||2698|8733|S|
+sDharampur||IN|Gucerat|2054|7317|S|
+sDhekiajuli||IN||2670|9248|S|
+sDiamantino||BR||-1441|-5645|S|
+sDianella||AU||-3189|11587|S|
+sDibate||ET||1065|3622|S|
+sDickinson||US|Kuzey Dakota|4688|-10279|S|
+sDiemen||NL||5234|496|S|
+sDien Thanh||VN||1898|10560|S|
+sDiest||BE||5099|505|S|
+sDigboi||IN||2739|9562|S|
+sDigih Habar Es||ET||644|4598|S|
+sDillenburg||DE||5074|829|S|
+sDillingen||DE||4936|673|S|
+sDinanagar||IN||3214|7547|S|
+sDindori||IN||2294|8108|S|
+sDinuba||US||3654|-11939|S|
+sDioila||ML||1249|-680|S|
+sDitzingen||DE||4883|907|S|
+sDiu||IN||2071|7098|S|
+sDivichibazar||AZ||4120|4899|S|
+sDixiana||US||3374|-8665|S|
+sDjidja||BJ||734|193|S|
+sDoda||IN||3315|7555|S|
+sDois Córregos||BR||-2237|-4838|S|
+sDok Kham Tai||TH||1916|9999|S|
+sDokolo||UG||190|3318|S|
+sDokuchayevsk||UA||4775|3768|S|
+sDolton||US||4164|-8761|S|
+sDom Pedro||BR||-504|-4444|S|
+sDombe Grande||AO||-1295|1310|S|
+sDonaueschingen||DE||4796|850|S|
+sDoncaster||AU||-3779|14512|S|
+sDonghol-Sigon||GN||1180|-1222|S|
+sDongta||CN||3808|10634|S|
+sDooru Verinag||IN||3356|7523|S|
+sDorset Park||CA||4375|-7928|S|
+sDouako||GN||973|-1018|S|
+sDroichead Nua||IE||5318|-680|S|
+sDroitwich||GB||5227|-215|S|
+sDroylsden||GB||5348|-215|S|
+sDrzetowo-Grabowo||PL||5345|1458|S|
+sDuarte||US||3414|-11798|S|
+sDuba||SA||2735|3569|S|
+sDubai Internet|dubai internet city|AE||2510|5516|S|
+sDubnica nad Váhom||SK||4896|1817|S|
+sDubăsari||MD||4727|2917|S|
+sDuderstadt||DE||5151|1026|S|
+sDudinka||RU||6941|8618|S|
+sDugda||IN||2375|8617|S|
+sDuiwelskloof||ZA||-2369|3014|S|
+sDum Duma||IN||2757|9556|S|
+sDunajská Streda||SK||4799|1761|S|
+sDuncan||CA||4878|-12370|S|
+sDuncan||US||3450|-9796|S|
+sDupont Circle||US||3891|-7704|S|
+sDutsen Wai||NG||1085|820|S|
+sDyatkovo|dyat kovo|RU||5360|3434|S|
+sDécines-Charpieu||FR||4577|496|S|
+sDöbeln||DE||5112|1311|S|
+sAmargadhi|dadeldhura|NP||2930|8058|R|
+sDabakala||CI||836|-443|R|
+sDaboh||IN||2600|7888|R|
+sDagomys||RU||4367|3967|R|
+sDaguan||CN|Çongçing|2926|10698|R|
+sDailekh||NP||2884|8171|R|
+sDaimiel||ES||3907|-361|R|
+sDalaman||TR|Muğla|3677|2880|R|
+sDalap-Uliga-Dorrit||MH||709|17138|R|
+sDalat||MY||267|11208|R|
+sDalserf||GB||5573|-392|R|
+sDammarie-les-Lys||FR||4852|265|R|
+sDanao||PH|Bohol|955|12376|R|
+sDanzi||CN||3086|10801|R|
+sDaran||IR||3299|5041|R|
+sDarazo||NG||1100|1041|R|
+sDarchula||NP||2983|8055|R|
+sDareda||TZ||-422|3555|R|
+sDarende||TR|Malatya|3855|3751|R|
+sDargeçit||TR|Mardin|3755|4172|R|
+sDarien||US|Connecticut|4108|-7347|R|
+sDaro||MY||252|11143|R|
+sDashun||CN||2957|10705|R|
+sDayal||PK||3331|7370|R|
+sDayal Pur||IN||2872|7727|R|
+sDeBary||US||2888|-8131|R|
+sDebar||MK||4152|2052|R|
+sDeception Bay||AU||-2719|15303|R|
+sDee Why||AU||-3375|15129|R|
+sDeer Park||AU||-3777|14477|R|
+sDeerfield||US||4217|-8784|R|
+sDegema Hulk||NG||476|675|R|
+sDehaqan||IR||3194|5165|R|
+sDekoa||CF||632|1908|R|
+sDel Remedio||PH||1409|12131|R|
+sDelta del Tigre||UY||-3476|-5636|R|
+sDen'enchofu||JP||3560|13967|R|
+sDeoli||IN|Maharaştra|2065|7848|R|
+sDeoranian||IN||2863|7948|R|
+sDera Bugti||PK||2904|6916|R|
+sDergaon||IN||2670|9397|R|
+sDesa Petaling||MY||308|10171|R|
+sDeshnoke||IN||2780|7334|R|
+sDevadanapatti||IN||1015|7764|R|
+sDevgadh Bariya||IN||2271|7391|R|
+sDewdney East||CA||5045|-10455|R|
+sDeán Funes||AR||-3042|-6435|R|
+sDhanaula||IN||3028|7557|R|
+sDhariwal||IN||3196|7532|R|
+sDharmkot||IN||3095|7523|R|
+sDharur||IN||1882|7611|R|
+sDhaunkal||PK||3241|7414|R|
+sDhaurahra||IN||2800|8109|R|
+sDhing||IN||2647|9247|R|
+sDhoro Naro||PK||2550|6957|R|
+sDhulagari||IN||2258|8817|R|
+sDiamante||AR||-3207|-6064|R|
+sDiamond Head / Kapahulu / Saint Louis Heights||US||2128|-15781|R|
+sDianshui||CN||2928|10809|R|
+sDianópolis||BR||-1163|-4682|R|
+sDickinson||US|Teksas|2946|-9505|R|
+sDietikon||CH||4740|840|R|
+sDigne-les-Bains||FR||4409|623|R|
+sDiinsoor||SO||241|4298|R|
+sDikodougou||CI||907|-577|R|
+sDillingen an der Donau||DE||4858|1050|R|
+sDingolfing||DE||4864|1249|R|
+sDingshi||CN||2878|10855|R|
+sDinguiraye||GN||1129|-1071|R|
+sDinnington||GB||5337|-120|R|
+sDippa Kunda||GM||1344|-1669|R|
+sDiscovery Bay||HK||2230|11402|R|
+sDivino||BR||-2061|-4215|R|
+sDixon||US|Kaliforniya|3845|-12182|R|
+sDiyadin||TR|Ağrı|3954|4367|R|
+sDizangué||CM||377|998|R|
+sDizicheh||IR||3239|5151|R|
+sDiósgyőr||HU||4810|2068|R|
+sDjakotomé||BJ||690|172|R|
+sDo'stlik Shahri||UZ||4053|6803|R|
+sDobrush||BY||5241|3131|R|
+sDoka||SD||1352|3577|R|
+sDolyna||UA||4897|2397|R|
+sDombóvár||HU||4638|1814|R|
+sDonauwörth||DE||4872|1078|R|
+sDongchuan||CN||3737|10184|R|
+sDongjia||CN||3022|10771|R|
+sDongobesh||TZ||-407|3538|R|
+sDorval||CA||4545|-7375|R|
+sDouar Tindja||TN||3717|975|R|
+sDouar Toulal||MA||3388|-560|R|
+sDouglas||US|Illinois|4183|-8762|R|
+sDoukouya||CI||643|-556|R|
+sDourbali||TD||1181|1587|R|
+sDover||US|New Jersey|4088|-7456|R|
+sDowntown Eastside||CA||4928|-12309|R|
+sDriebergen-Rijsenburg||NL||5205|528|R|
+sDriekoppies||ZA||-2570|3156|R|
+sDronfield||GB||5330|-148|R|
+sDrăgăşani||RO||4465|2427|R|
+sDudelange||LU||4948|609|R|
+sDugulubgey||RU||4366|4354|R|
+sDukinfield||GB||5347|-209|R|
+sDumbarton||GB||5594|-457|R|
+sDumbéa||NC||-2216|16646|R|
+sDumjor||IN||2262|8825|R|
+sDumont||US||4094|-7400|R|
+sDunbar-Southlands||CA||4924|-12319|R|
+sDupax del Sur||PH||1628|12109|R|
+sDura||PS||3151|3503|R|
+sDurango||US||3728|-10788|R|
+sDurgapur||IN|Maharaştra|2001|7930|R|
+sDziałdowo||PL||5324|2017|R|
+sDzuunharaa|zuunkharaa|MN||4885|10646|R|
+sDübendorf||CH||4740|862|R|
+sDabas||HU||4719|1931|Q|
+sDadhar||PK||2947|6765|Q|
+sDaggakraal||ZA||-2713|2998|Q|
+sDahlem||DE||5246|1329|Q|
+sDai Loc||VN||1588|10812|Q|
+sDaigo||JP||3677|14035|Q|
+sDajabón||DO||1955|-7171|Q|
+sDalain Hob||CN||4197|10106|Q|
+sDalkola||IN||2588|8784|Q|
+sDallas||US|Oregon|4492|-12332|Q|
+sDamascus||US|Maryland|3929|-7720|Q|
+sDamiao||CN|Çongçing|2964|10607|Q|
+sDamme||DE||5252|820|Q|
+sDamnagar||IN||2169|7152|Q|
+sDan Khun Thot||TH||1521|10177|Q|
+sDanforth East York||CA||4369|-7933|Q|
+sDanilov||RU||5819|4017|Q|
+sDanta||IN||2730|7519|Q|
+sDanville||US|Kentucky|3765|-8477|Q|
+sDapoli||IN||1776|7319|Q|
+sDarasuram||IN||1095|7936|Q|
+sDarien||CO||393|-7648|Q|
+sDarnytsya Car Repair Plant Microdistrict||UA||5045|3068|Q|
+sDaru||PG||-908|14321|Q|
+sDashan||CN||2300|10011|Q|
+sDastgerd||IR||3280|5166|Q|
+sDavorlim||IN||1527|7399|Q|
+sDaxie||CN||3007|10811|Q|
+sDazhuang||CN||3496|10534|Q|
+sDeba||NG||1021|1139|Q|
+sDefiance||US||4128|-8436|Q|
+sDegtyarsk||RU||5670|6009|Q|
+sDelcevo||MK||4197|2277|Q|
+sDemerval Lobão||BR||-536|-4268|Q|
+sDen Chai||TH||1798|10005|Q|
+sDenderleeuw||BE||5089|408|Q|
+sDenizciler||TR|Hatay|3664|3621|Q|
+sDenville||US||4089|-7448|Q|
+sDeori||IN|Chhattisgarh|2210|8227|Q|
+sDepalpur||IN||2285|7554|Q|
+sDepew||US||4290|-7869|Q|
+sDera Colliery Township||IN||2095|8517|Q|
+sDera Mandi||IN||2844|7718|Q|
+sDerhachi||UA||5011|3612|Q|
+sDesa Parkcity||MY||319|10163|Q|
+sDestelbergen||BE||5106|380|Q|
+sDetroit-Shoreway||US||4148|-8173|Q|
+sDeutz||DE||5093|697|Q|
+sDeux-Montagnes||CA||4553|-7390|Q|
+sDevgarh||IN||2553|7391|Q|
+sDevizes||GB||5135|-199|Q|
+sDevínska Nová Ves||SK||4821|1698|Q|
+sDhanot||PK||2958|7175|Q|
+sDharampuri||IN||2215|7534|Q|
+sDharmapuram||IN||812|7739|Q|
+sDharni||IN||2155|7689|Q|
+sDhulikhel||NP||2762|8554|Q|
+sDiadi||PH||1673|12136|Q|
+sDianga||CN||3406|10321|Q|
+sDiapaga||BF||1207|179|Q|
+sDickson||US||3608|-8739|Q|
+sDidam||NL||5194|613|Q|
+sDieburg||DE||4990|885|Q|
+sDiepenbeek||BE||5091|542|Q|
+sDiepholz||DE||5261|837|Q|
+sDignago||CI||629|-628|Q|
+sDiksmuide||BE||5103|286|Q|
+sDilijan||AM||4074|4486|Q|
+sDinh Van||VN||1179|10824|Q|
+sDiourouzon||CI||689|-752|Q|
+sDirba||IN||3007|7600|Q|
+sDiscovery Park||HK||2238|11411|Q|
+sDivnoye||RU||4591|4335|Q|
+sDixon||US|Illinois|4184|-8948|Q|
+sDiéhiba||CI||690|-741|Q|
+sDjambala||CG||-254|1475|Q|
+sDniprorudne||UA||4739|3500|Q|
+sDocklands||AU||-3781|14495|Q|
+sDolný Kubín||SK||4921|1930|Q|
+sDologon||PH||784|12504|Q|
+sDolores||UY||-3353|-5822|Q|
+sDoma||NG||839|836|Q|
+sDomalanoan||PH||1600|12021|Q|
+sDomchanch||IN||2447|8569|Q|
+sDomodossola||IT||4612|829|Q|
+sDomont||FR||4903|233|Q|
+sDon Antonio||MX||1987|-9893|Q|
+sDonaghmede||IE||5340|-616|Q|
+sDonghui||CN||2244|9980|Q|
+sDongjiang||CN||3338|10495|Q|
+sDonna||US||2617|-9805|Q|
+sDonskoye||RU||4545|4197|Q|
+sDorchester||GB||5072|-243|Q|
+sDorking||GB||5123|-33|Q|
+sDormentes||BR||-845|-4077|Q|
+sDornakal||IN||1744|8015|Q|
+sDouarnenez||FR||4810|-433|Q|
+sDouglas||US|Arizona|3134|-10955|Q|
+sDour||BE||5040|378|Q|
+sDrensteinfurt||DE||5180|774|Q|
+sDriouch||MA||3498|-338|Q|
+sDrochia||MD||4804|2781|Q|
+sDruzhba||UZ||4122|6131|Q|
+sDuayaw-Nkwanta||GH||717|-210|Q|
+sDublin||US|Georgia|3254|-8290|Q|
+sDubovka||RU|Volgograd Oblastı|4906|4483|Q|
+sDucos||MQ||1458|-6097|Q|
+sDuffel||BE||5110|451|Q|
+sDukku||NG||1082|1077|Q|
+sDukli||IN||2380|9130|Q|
+sDulsberg||DE||5358|1006|Q|
+sDumra||IN|Bihar|2657|8552|Q|
+sDunaharaszti||HU||4735|1910|Q|
+sDunayivtsi||UA||4889|2685|Q|
+sDunbage||CN||3886|7750|Q|
+sDuncraig||AU||-3183|11578|Q|
+sDurant||US||3399|-9637|Q|
+sDure||CN||4651|8853|Q|
+sDursunbey||TR|Balıkesir|3959|2863|Q|
+sDutse||NG||1176|934|Q|
+sDuxbury||US||4204|-7067|Q|
+sDvůr Králové nad Labem||CZ||5043|1581|Q|
+sDyer||US||4149|-8752|Q|
+sDyersburg||US||3603|-8939|Q|
+sDysselsdorp||ZA||-3358|2244|Q|
+sDzaoudzi||YT||-1278|4526|Q|
+sDzuunmod|zuunmod|MN||4771|10695|Q|
+sDésarmes||HT||1899|-7239|Q|
+sDārzciems||LV||5695|2417|Q|
+sDęblin||PL||5156|2185|Q|
+sĐakovo||HR||4531|1841|Q|
+sDabiran||IR||2841|5419|P|
+sDadra||IN||2033|7297|P|
+sDafrahinou Darinsala||CI||643|-709|P|
+sDahlhausen||DE||5143|715|P|
+sDaira Din Panah||PK||3057|7094|P|
+sDaireaux||AR||-3660|-6175|P|
+sDakpadou||CI||526|-607|P|
+sDalbandin||PK||2889|6441|P|
+sDalby||AU||-2718|15126|P|
+sDalcahue||CL||-4238|-7365|P|
+sDalican||PH||697|12440|P|
+sDalipuga||PH||832|12425|P|
+sDalkeith||GB||5589|-307|P|
+sDallas||US|Georgia|3392|-8484|P|
+sDalmatovo||RU||5626|6293|P|
+sDamasak||NG||1311|1251|P|
+sDamodarpur||IN||2614|8535|P|
+sDandu||CN||2984|10715|P|
+sDankaur||IN||2835|7756|P|
+sDantewara||IN||1889|8135|P|
+sDapchi||NG||1250|1150|P|
+sDaporijo||IN||2799|9423|P|
+sDapéoua||CI||614|-688|P|
+sDardenne Prairie||US||3877|-9073|P|
+sDarfo Boario Terme||IT||4589|1019|P|
+sDargahan||IR||2696|5606|P|
+sDariya||IN||3070|7682|P|
+sDarras Hall||GB||5504|-176|P|
+sDarłowo||PL||5442|1641|P|
+sDaulatpur||IN|Pencap|3227|7563|P|
+sDaulatpur||PK||2650|6797|P|
+sDavie Village||CA||4928|-12313|P|
+sDavinópolis||BR||-553|-4739|P|
+sDaxi||CN|Çongçing|2909|10915|P|
+sDe Doorns||ZA||-3348|1967|P|
+sDebre|peshkopi|AL||4168|2043|P|
+sDedemsvaart||NL||5260|646|P|
+sDelareyville||ZA||-2669|2546|P|
+sDelémont|delsberg|CH||4736|734|P|
+sDeming||US||3227|-10776|P|
+sDemirci||TR|Bursa|3980|2902|P|
+sDemre||TR|Antalya|3624|2998|P|
+sDentsville||US||3406|-8096|P|
+sDenzlingen||DE||4807|788|P|
+sDeodápolis||BR||-2228|-5416|P|
+sDeolimet||IN||2116|7897|P|
+sDeori||IN|Maharaştra|2107|8037|P|
+sDerby||US|Connecticut|4132|-7309|P|
+sDerzhavinsk||KZ||5110|6632|P|
+sDesamparados||CR||995|-8451|P|
+sDestin||US||3039|-8650|P|
+sDetva||SK||4856|1942|P|
+sDevendranagar||IN||2462|8038|P|
+sDevrukh||IN||1707|7362|P|
+sDewa||IN||2704|8117|P|
+sDhakuakhana||IN||2720|9446|P|
+sDharamjaigarh||IN||2246|8321|P|
+sDhasa||IN||2180|7152|P|
+sDhemaji||IN||2748|9458|P|
+sDiagonal Mar||ES||4141|222|P|
+sDiancun||CN||3377|10582|P|
+sDiangobo||CI|Agneby|615|-364|P|
+sDianra-Village||CI||876|-624|P|
+sDicle||TR|Diyarbakır|3837|4006|P|
+sDidsbury||GB||5342|-223|P|
+sDiego de Almagro||CL||-2639|-7005|P|
+sDieren||NL||5205|610|P|
+sDigapahandi||IN||1937|8457|P|
+sDigboi Oil Town||IN||2739|9562|P|
+sDikili||TR|İzmir|3907|2689|P|
+sDinant||BE||5026|491|P|
+sDindima||NG||1023|1015|P|
+sDingle||GB||5338|-296|P|
+sDionísio Cerqueira||BR||-2626|-5364|P|
+sDiping||CN||2576|10924|P|
+sDiscovery Bay||US||3791|-12160|P|
+sDison||BE||5061|585|P|
+sDivriği||TR|Sivas|3937|3811|P|
+sDiyodar||IN||2411|7177|P|
+sDoboka||IN||2612|9286|P|
+sDoembang Nangbuat||TH||1483|10010|P|
+sDokkum||NL||5332|600|P|
+sDokpodon||CI||519|-545|P|
+sDolbeau-Mistassini||CA||4888|-7223|P|
+sDom Feliciano||BR||-3070|-5211|P|
+sDomžale||SI||4614|1459|P|
+sDongargaon||IN||2097|8085|P|
+sDonghe||CN|Yünnan|2292|10007|P|
+sDongshi||TW||2346|12015|P|
+sDonmatías||CO||649|-7539|P|
+sDonskoy||RU|Rostov Oblastı|4741|4026|P|
+sDonvale||AU||-3779|14517|P|
+sDoonside||AU||-3377|15087|P|
+sDorado||PR||1846|-6627|P|
+sDorfen||DE||4827|1216|P|
+sDorog||HU||4772|1874|P|
+sDos de Mayo||AR||-2702|-5468|P|
+sDostluk||TM||3775|6534|P|
+sDostpur||IN||2627|8247|P|
+sDouglasdale||CA||5094|-11399|P|
+sDouglaston||US||4077|-7375|P|
+sDouping||CN||3352|10546|P|
+sDover||US|Ohio|4052|-8147|P|
+sDowntown Dubai||AE||2519|5528|P|
+sDoğanşehir||TR|Malatya|3809|3787|P|
+sDrapetsóna||GR||3795|2362|P|
+sDriffield||GB||5401|-44|P|
+sDrogichin||BY||5219|2516|P|
+sDrongen||BE||5105|366|P|
+sDrug Mulla||IN||3449|7429|P|
+sDruid Hills||US||3378|-8434|P|
+sDubai Sports|dubai sports city|AE||2504|5522|P|
+sDudhani||IN||1736|7637|P|
+sDudhi||IN||2421|8324|P|
+sDueville||IT||4564|1155|P|
+sDulwich Hill||AU||-3390|15114|P|
+sDumas||US||3587|-10197|P|
+sDunda||TZ||-812|3425|P|
+sDundigal||IN||1761|7841|P|
+sDundonald||GB||5459|-580|P|
+sDungas||NE||1306|934|P|
+sDunmore||US||4142|-7563|P|
+sDuong Dong||VN||1022|10396|P|
+sDuping||CN||3093|11010|P|
+sDursley||GB||5168|-235|P|
+sDutywa||ZA||-3210|2830|P|
+sDuuban||ET||668|4607|P|
+sDuvergé||DO||1838|-7152|P|
+sDuvernay-Est||CA||4565|-7361|P|
+sDzhalil||RU||5502|5274|P|
+sDöhren||DE||5234|976|P|
+sDăbuleni||RO||4380|2408|P|
+sDărmăneşti||RO|Bacău ili|4637|2648|P|
+sDąbie||PL||5340|1468|P|
+sDębno||PL||5274|1470|P|
+sD'Iberville||US||3043|-8889|O|
+sDadaab||KE||5|4031|O|
+sDagua||CO||366|-7669|O|
+sDaguan||CN|Çongçing|3055|10781|O|
+sDahiri||CI||526|-553|O|
+sDai Dong||VN||1587|10802|O|
+sDai Nghia||VN||1588|10809|O|
+sDai Quang||VN||1587|10805|O|
+sDakingari||NG||1165|406|O|
+sDalmau||IN||2606|8103|O|
+sDamascus||US|Oregon|4542|-12246|O|
+sDamba||AO||-668|1513|O|
+sDamilag||PH||835|12481|O|
+sDamme||BE||5125|328|O|
+sDamé||CI||707|-315|O|
+sDange||NG||1285|535|O|
+sDanguira||CI||567|-377|O|
+sDao||PH||1139|12269|O|
+sDar Ould Zidouh||MA||3231|-690|O|
+sDar Pein South||MM||1703|9637|O|
+sDar el Barka||MR||1668|-1470|O|
+sDarabani||RO||4818|2658|O|
+sDarb-e Behesht||IR||2924|5733|O|
+sDarby||US||3992|-7526|O|
+sDariawad||IN||2410|7444|O|
+sDarling||ZA||-3338|1838|O|
+sDarlinghurst||AU||-3388|15122|O|
+sDaromehar||PK||2479|6818|O|
+sDarvisheh||IR||3124|4867|O|
+sDassel||DE||5180|969|O|
+sDaultala||PK||3319|7314|O|
+sDaurala||IN||2911|7770|O|
+sDavenstedt||DE||5237|967|O|
+sDavidson||US||3550|-8084|O|
+sDavos||CH||4680|984|O|
+sDawlish||GB||5058|-347|O|
+sDawson Creek||CA||5576|-12024|O|
+sDayapar||IN||2363|6890|O|
+sDazhou||CN|Çongçing|3088|10850|O|
+sDe Haan||BE||5127|303|O|
+sDe Lier||NL||5198|425|O|
+sDeRidder||US||3085|-9329|O|
+sDeerlijk||BE||5085|335|O|
+sDegollado||MX||2047|-10215|O|
+sDehrud||IR||3635|5966|O|
+sDeir el Asad||IL||3294|3526|O|
+sDejen||ET||1017|3813|O|
+sDek'emhare||ER||1507|3905|O|
+sDekina||NG||769|704|O|
+sDel Monte||PH||1464|12102|O|
+sDelhi||US||3743|-12078|O|
+sDelice||TR|Kırıkkale|3995|3403|O|
+sDeltebre||ES||4072|71|O|
+sDelvada||IN||2078|7105|O|
+sDemmin||DE||5391|1303|O|
+sDennery||LC||1391|-6089|O|
+sDeori||IN|Chhattisgarh|2145|8262|O|
+sDerinkuyu||TR|Niğde|3838|3473|O|
+sDesborough||GB||5244|-82|O|
+sDeshun||CN||2618|10932|O|
+sDestrehan||US||2994|-9035|O|
+sDever Inder Bug||IN||3446|7445|O|
+sDevipattinam||IN||948|7890|O|
+sDevon||ZA||-2636|2878|O|
+sDewetsdorp||ZA||-2958|2667|O|
+sDhana||IN||2375|7886|O|
+sDharmaram||IN||1830|7949|O|
+sDhuwaran||IN||2224|7276|O|
+sDiabo||CI||779|-517|O|
+sDiamond Creek||AU||-3767|14515|O|
+sDiamond Springs||US||3869|-12081|O|
+sDiarabana||CI||819|-661|O|
+sDiavatá||GR||4069|2286|O|
+sDiez||DE||5037|801|O|
+sDigora||RU||4316|4416|O|
+sDiliskelesi||TR|Kocaeli|4078|2953|O|
+sDinan||FR||4846|-205|O|
+sDinard||FR||4863|-206|O|
+sDinkelsbühl||DE||4907|1032|O|
+sDinklage||DE||5266|813|O|
+sDiofior||SN||1419|-1666|O|
+sDiplo||PK||2447|6958|O|
+sDippoldiswalde||DE||5090|1367|O|
+sDispur|gauhati dispur|IN||2614|9180|O|
+sDiss||GB||5238|111|O|
+sDistracción||CO||1090|-7289|O|
+sDivinolândia||BR||-2166|-4674|O|
+sDiwakari||IN||2756|7666|O|
+sDobbs Ferry||US||4101|-7387|O|
+sDoctor Phillips||US||2845|-8149|O|
+sDoesburg||NL||5201|614|O|
+sDofteana||RO||4632|2652|O|
+sDohrighat||IN||2627|8351|O|
+sDois Irmãos do Buriti||BR||-2068|-5530|O|
+sDolhasca||RO||4743|2660|O|
+sDolinsk||RU||4733|14280|O|
+sDolneni||MK||4142|2145|O|
+sDom Basílio||BR||-1376|-4177|O|
+sDomažlice||CZ||4944|1293|O|
+sDommasandra||IN||1288|7775|O|
+sDomoni||KM||-1226|4453|O|
+sDon Sak||TH||932|9969|O|
+sDongmazar||CN||4383|8185|O|
+sDongshan||CN||3376|10443|O|
+sDonnybrook||IE||5331|-622|O|
+sDonzdorf||DE||4869|981|O|
+sDoon South||CA||4338|-8043|O|
+sDoraville||US||3390|-8428|O|
+sDordrecht||ZA||-3137|2705|O|
+sDores do Indaiá||BR||-1946|-4560|O|
+sDorogobuzh||RU||5492|3330|O|
+sDossenheim||DE||4945|867|O|
+sDouagué||CI||748|-713|O|
+sDouglas||US|Georgia|3151|-8285|O|
+sDover||CA||5102|-11399|O|
+sDover||SG||130|10378|O|
+sDownham Market||GB||5261|38|O|
+sDowntown||CA||5354|-11350|O|
+sDowntown||US|Hawaii|2130|-15786|O|
+sDragør||DK||5559|1267|O|
+sDranesville||US||3900|-7735|O|
+sDrawsko Pomorskie||PL||5353|1581|O|
+sDrezna||RU||5574|3885|O|
+sDrochtersen||DE||5371|938|O|
+sDrolshagen||DE||5102|777|O|
+sDrouin||AU||-3814|14586|O|
+sDrummoyne||AU||-3385|15115|O|
+sDruskininkai||LT||5402|2399|O|
+sDrøbak||NO||5966|1063|O|
+sDrăgăneşti-Olt||RO||4417|2453|O|
+sDuartina||BR||-2241|-4940|O|
+sDuas Barras||BR||-2205|-4252|O|
+sDubinino||RU||5562|8909|O|
+sDuc Tho||VN||1854|10558|O|
+sDudley||US||4205|-7193|O|
+sDufferin Grove||CA||4366|-7943|O|
+sDugny||FR||4895|242|O|
+sDugo Selo||HR||4581|1624|O|
+sDumarkunda||IN||2371|8679|O|
+sDundrum||IE||5329|-626|O|
+sDunetha||IN||2043|7285|O|
+sDungannon||GB||5450|-677|O|
+sDunkirk||US||4248|-7933|O|
+sDurağan||TR|Sinop|4142|3505|O|
+sDurmersheim||DE||4893|827|O|
+sDutsin-Ma||NG||1245|750|O|
+sDzitbalché||MX||2032|-9006|O|
+sDáli||CY||3502|3342|O|
+sDário Meira||BR||-1444|-3991|O|
+sDąbrowa Tarnowska||PL||5017|2099|O|
+sDabao||CN||3347|10558|N|
+sDabhol||IN||1759|7318|N|
+sDabo||ID||-49|10456|N|
+sDaheli||IN||2027|7288|N|
+sDahira||CI||654|-632|N|
+sDajia||CN||2637|10885|N|
+sDalaba||GN||1069|-1225|N|
+sDalakovo||RU||4324|4459|N|
+sDalgety Bay||GB||5603|-335|N|
+sDalumangcob||PH||722|12430|N|
+sDamara||CF||496|1870|N|
+sDambatta||NG||1244|852|N|
+sDamrei Phong||KH||1217|10608|N|
+sDamusi||CN||3776|7661|N|
+sDananyu||CN||3343|10576|N|
+sDancalan||PH||998|12274|N|
+sDancu||MD||4676|2821|N|
+sDandi||IN||1980|7277|N|
+sDanesfahan||IR||3581|4974|N|
+sDanforth||CA||4368|-7933|N|
+sDangriga|stann creek town|BZ||1697|-8823|N|
+sDaniel Flores||CR||934|-8367|N|
+sDaniëlskuil||ZA||-2819|2354|N|
+sDanja||NG||1138|756|N|
+sDannhauser||ZA||-2802|3006|N|
+sDanville||US|Indiana|3976|-8653|N|
+sDapperbuurt||NL||5236|493|N|
+sDapto||AU||-3450|15079|N|
+sDaqiao||CN||3375|10528|N|
+sDariun||IR||2956|5293|N|
+sDarnall||ZA||-2927|3136|N|
+sDarnétal||FR||4945|115|N|
+sDarya Khan Marri||PK||2668|6829|N|
+sDarzab||AF||3598|6538|N|
+sDashi||CN|Çongçing|3020|10754|N|
+sDashkasan||AZ||4052|4608|N|
+sDasiripuram||IN||1312|8003|N|
+sDatta||CI||594|-532|N|
+sDatça||TR|Muğla|3674|2768|N|
+sDaugavgrīva||LV||5704|2404|N|
+sDaulatabad||IN||1994|7522|N|
+sDavutlar||TR|Aydın|3773|2729|N|
+sDavydovo||RU||5561|3886|N|
+sDayou||CN||2899|10733|N|
+sDayr al Ghusun||PS||3235|3508|N|
+sDayton||US|Nevada|3924|-11959|N|
+sDazuocun||CN||2489|11897|N|
+sDe Bilt||NL||5211|518|N|
+sDe Panne||BE||5110|259|N|
+sDe Pinte||BE||5099|365|N|
+sDeForest||US||4325|-8934|N|
+sDeanwood||US||3890|-7693|N|
+sDebipur||IN||2425|8862|N|
+sDebre Sina||ET||985|3976|N|
+sDebre Werk||ET||1067|3817|N|
+sDebschwitz||DE||5086|1207|N|
+sDecatur||US|Indiana|4083|-8493|N|
+sDediapada||IN||2163|7359|N|
+sDedovichi||RU||5755|2995|N|
+sDeganwy||GB||5330|-383|N|
+sDeir Hanna||IL||3286|3536|N|
+sDel Aire||US||3392|-11837|N|
+sDeleni||RO||4747|2688|N|
+sDelligsen||DE||5194|980|N|
+sDelta||BR||-1998|-4777|N|
+sDembeni||YT||-1284|4518|N|
+sDenham Springs||US||3049|-9096|N|
+sDenkendorf||DE||4870|932|N|
+sDent||US||3919|-8465|N|
+sDeodora||IN||2261|8036|N|
+sDeohra||IN||2314|8160|N|
+sDerazhnya||UA||4927|2743|N|
+sDerecske||HU||4735|2157|N|
+sDergachi||RU||5123|4877|N|
+sDerventa||BA||4498|1791|N|
+sDetroit Lakes||US||4682|-9585|N|
+sDettingen an der Erms||DE||4853|934|N|
+sDevapur||IN||1904|7935|N|
+sDevikapuram||IN||1250|7925|N|
+sDevsar||IN||2079|7298|N|
+sDhahaban||SA||1810|4162|N|
+sDhamda||IN||2145|8132|N|
+sDhanegaon||IN||1913|7734|N|
+sDhekelia||GB||3498|3373|N|
+sDhuusamarreeb|dusmareb|SO||554|4639|N|
+sDiafla||CI||742|-687|N|
+sDialakoro||CI||819|-584|N|
+sDiassa||CI||642|-670|N|
+sDibobli||CI||674|-702|N|
+sDidiévi||CI||713|-490|N|
+sDidoko||CI||602|-531|N|
+sDiedorf||DE||4835|1078|N|
+sDielheim||DE||4928|874|N|
+sDierkow-Neu||DE||5411|1217|N|
+sDießen am Ammersee||DE||4795|1110|N|
+sDigah||AZ||4049|4987|N|
+sDigoin||FR||4648|398|N|
+sDimaruguri||IN||2635|9271|N|
+sDingley Village||AU||-3798|14513|N|
+sDiphupar A||IN||2586|9377|N|
+sDiriomo||NI||1188|-8605|N|
+sDishman||US||4766|-11728|N|
+sDissen||DE||5212|820|N|
+sDivisópolis||BR||-1573|-4100|N|
+sDiédrou||CI||699|-778|N|
+sDjigbagui||CI||561|-687|N|
+sDnestrovsc||MD||4662|2991|N|
+sDno||RU||5783|2997|N|
+sDoberlug-Kirchhain||DE||5163|1356|N|
+sDobre Miasto||PL||5399|2040|N|
+sDobrinka||RU||5217|4047|N|
+sDoctor Arroyo||MX||2367|-10018|N|
+sDodong-ri||KR||3750|13090|N|
+sDois Riachos||BR||-939|-3710|N|
+sDola||IN||2322|8213|N|
+sDolna Banjica||MK||4179|2091|N|
+sDolores||GT||1651|-8942|N|
+sDolores||PH|Doğu Samar|1204|12548|N|
+sDom Inocêncio||BR||-901|-4197|N|
+sDombarovskiy|dombarovsky|RU||5076|5954|N|
+sDombasle-sur-Meurthe||FR||4862|636|N|
+sDomérat||FR||4636|253|N|
+sDona Inês||BR||-660|-3563|N|
+sDonduşeni||MD||4824|2761|N|
+sDong Khilek||TH||1408|10143|N|
+sDongan Hills||US||4059|-7410|N|
+sDongou||CG||205|1805|N|
+sDongxi Zhen||CN||3027|10807|N|
+sDonkamokam||IN||2593|9271|N|
+sDoorn||NL||5203|535|N|
+sDorchester||CA||4298|-8107|N|
+sDores de Campos||BR||-2111|-4402|N|
+sDos Hermanas||PH||1074|12304|N|
+sDossor||KZ||4753|5297|N|
+sDouchy-les-Mines||FR||5030|339|N|
+sDouglas-Gilpin||CA||4924|-12298|N|
+sDouradina||BR|Paraná|-2338|-5329|N|
+sDourdan||FR||4853|201|N|
+sDoveton||AU||-3799|14524|N|
+sDownpatrick||GB||5433|-572|N|
+sDowntown St. John's||CA||4756|-5271|N|
+sDoğanhisar||TR|Konya|3815|3168|N|
+sDracevo||MK||4194|2152|N|
+sDrezdenko||PL||5284|1583|N|
+sDriftwood Village||KY||1935|-8125|N|
+sDruzhny||BY||5362|2790|N|
+sDuPont||US||4710|-12263|N|
+sDubliany||UA||4990|2409|N|
+sDubove||UA||4817|2389|N|
+sDubovka||RU|Tula Oblastı|5395|3806|N|
+sDubrovytsya||UA||5157|2656|N|
+sDulag||PH||1095|12503|N|
+sDumangas||PH||1082|12271|N|
+sDumar Kachhar||IN||2317|8211|N|
+sDumont||BR||-2124|-4797|N|
+sDunaföldvár||HU||4681|1893|N|
+sDunbar||GB||5600|-251|N|
+sDunblane||GB||5619|-396|N|
+sDunn||US||3531|-7861|N|
+sDuque Bacelar||BR||-416|-4294|N|
+sDurbuy||BE||5035|546|N|
+sDurga Nagar Part-V||IN||2488|9288|N|
+sDurham||US|New Hampshire|4313|-7093|N|
+sDvubratskiy||RU||4524|3980|N|
+sDéville-lès-Rouen||FR||4947|105|N|
+sDíon||GR||4017|2248|N|
+sDörverden||DE||5285|924|N|
+sDAMAC Hills||AE||2503|5525|M|
+sDabburiya||IL||3269|3537|M|
+sDabra||IN|Chhattisgarh|2178|8308|M|
+sDachne||UA||4658|3055|M|
+sDahab||EG||2848|3450|M|
+sDahali||IN||2610|9150|M|
+sDahay||PH||639|12471|M|
+sDahbed||UZ||3976|6692|M|
+sDahe||CN||3150|10962|M|
+sDahedian||CN||3365|10605|M|
+sDahi||IN||2211|7459|M|
+sDai Cuong||VN||1585|10808|M|
+sDairy Farm||SG||137|10377|M|
+sDake-onsen||JP||3761|14036|M|
+sDala||AO|Lunda Sul Bölgesi|-1103|2020|M|
+sDala||AO|Bié Bölgesi|-1378|1672|M|
+sDalaguete||PH||976|12353|M|
+sDalavaipatti||IN||1166|7808|M|
+sDalhart||US||3606|-10251|M|
+sDalhousie||CA||5111|-11416|M|
+sDalhousie||IN||3255|7595|M|
+sDalingxia||CN||2254|11400|M|
+sDalmuir||GB||5591|-443|M|
+sDalton in Furness||GB||5416|-318|M|
+sDalyellup||AU||-3341|11562|M|
+sDammartin-en-Goële||FR||4905|268|M|
+sDamonojodi||IN||1876|8292|M|
+sDamulog||PH||748|12494|M|
+sDan Gora||NG||1153|815|M|
+sDan Sadau||NG||1130|650|M|
+sDandedih||IN||2416|8633|M|
+sDania||CI||715|-684|M|
+sDannenberg||DE||5310|1109|M|
+sDapa||PH||976|12605|M|
+sDar Ouled Khalifa||TN||3535|862|M|
+sDarakokaha||CI||829|-516|M|
+sDarapur||IN||3451|7441|M|
+sDarasun||RU||5166|11397|M|
+sDardilly||FR||4581|475|M|
+sDarfield||GB||5353|-138|M|
+sDarley||AU||-3766|14444|M|
+sDarque||PT||4168|-877|M|
+sDaryanah||LY||3235|2031|M|
+sDasht-e Archi||AF||3713|6917|M|
+sDatu Piang||PH||703|12450|M|
+sDaulatpur||IN|Batı Bengal|2533|8833|M|
+sDaun||DE||5020|683|M|
+sDauphin||CA||5115|-10005|M|
+sDavidsonville||US||3892|-7663|M|
+sDayton||US|Teksas|3005|-9489|M|
+sDe Kruiskamp||NL||5170|526|M|
+sDebak||MY||157|11142|M|
+sDecorah||US||4330|-9179|M|
+sDegache||TN||3398|821|M|
+sDehaq||IR||3310|5096|M|
+sDehari||IN||2015|7274|M|
+sDehri||IN||2267|7552|M|
+sDekan||IN||2471|7510|M|
+sDelahey||AU||-3772|14478|M|
+sDelavan||US||4263|-8864|M|
+sDelfim Moreira||BR||-2251|-4528|M|
+sDelfinópolis||BR||-2034|-4685|M|
+sDeliatyn||UA||4852|2463|M|
+sDelmar||US||4262|-7383|M|
+sDelogozda||MK||4126|2072|M|
+sDelta||US||3874|-10807|M|
+sDemidov||RU||5527|3152|M|
+sDenbigh||GB||5318|-342|M|
+sDengkil||MY||286|10168|M|
+sDeniliquin||AU||-3553|14495|M|
+sDenison||US|Iowa|4202|-9536|M|
+sDenny||GB||5602|-391|M|
+sDeogiri||IN||2032|7780|M|
+sDeputado Irapuan Pinheiro||BR||-592|-3927|M|
+sDerbent||TR|Konya|3801|3202|M|
+sDerby||US|Colorado|3984|-10492|M|
+sDereli||TR|Giresun|4074|3844|M|
+sDerrimut||AU||-3779|14477|M|
+sDes Peres||US||3860|-9043|M|
+sDesaguadero||BO||-1657|-6903|M|
+sDesamangalam||IN||1075|7623|M|
+sDescanso||BR||-2683|-5350|M|
+sDesterro||BR||-729|-3709|M|
+sDesterro de Entre Rios||BR||-2066|-4433|M|
+sDetmerode||DE||5239|1074|M|
+sDeutschlandsberg||AT||4682|1522|M|
+sDevnya||BG||4322|2757|M|
+sDexter||US||3680|-8996|M|
+sDhannabah||PS||3231|3504|M|
+sDhanwar||IN||2441|8598|M|
+sDharapur||IN||2615|9164|M|
+sDharmaragar||IN||2435|9213|M|
+sDhilwan||IN||3151|7535|M|
+sDhola||IN||2188|7177|M|
+sDiamondhead||US||3039|-8936|M|
+sDiapé||CI||601|-393|M|
+sDiawara||SN||1502|-1254|M|
+sDiby||CI||566|-298|M|
+sDidymóteicho||GR||4135|2649|M|
+sDietmannsried||DE||4781|1029|M|
+sDimako||CM||438|1357|M|
+sDinas Powys||GB||5143|-321|M|
+sDinghaicun||CN||2628|11979|M|
+sDingshan||CN||2871|10659|M|
+sDinxperlo||NL||5186|649|M|
+sDiok'nisi||GE||4163|4239|M|
+sDioundiou||NE||1262|354|M|
+sDiscovery Bay||JM||1846|-7740|M|
+sDitang||CN||2961|10822|M|
+sDittelbrunn||DE||5007|1022|M|
+sDizaj Diz||IR||3846|4502|M|
+sDjalabango||GM||1328|-1668|M|
+sDjebibina||TN||3612|1010|M|
+sDjiguenni||MR||1573|-867|M|
+sDjowol||MR||1606|-1337|M|
+sDjursholm||SE||5940|1806|M|
+sDjélisso||CI||1019|-539|M|
+sDoaba||PK||3342|7074|M|
+sDobanovci||RS||4483|2022|M|
+sDobele||LV||5662|2328|M|
+sDobrada||BR||-2152|-4839|M|
+sDobříš||CZ||4978|1417|M|
+sDock Junction||US||3120|-8152|M|
+sDoctor Alberto Oviedo Mota||MX||3223|-11517|M|
+sDoha||IN||2768|7694|M|
+sDoiwala||IN||3018|7812|M|
+sDolianova||IT||3938|918|M|
+sDolo||IT||4543|1208|M|
+sDolores||PH|Quezon|1402|12141|M|
+sDom Aquino||BR||-1581|-5492|M|
+sDommaranandyala||IN||1486|7836|M|
+sDon Wun||MM||1714|9727|M|
+sDonaldsonville||US||3010|-9099|M|
+sDondi||IN||2049|8109|M|
+sDonets||UA||4951|3657|M|
+sDongdai||CN||2624|11962|M|
+sDonji Vakuf||BA||4414|1740|M|
+sDonnycarney||IE||5337|-621|M|
+sDormont||US||4040|-8003|M|
+sDornstadt||DE||4847|994|M|
+sDornstetten||DE||4847|850|M|
+sDorridge||GB||5237|-175|M|
+sDottignies||BE||5073|330|M|
+sDoubleview||AU||-3190|11578|M|
+sDouglas||AU||-1932|14675|M|
+sDouglas||CA|Britanya Kolumbiyası|4910|-12265|M|
+sDougodou||CI||530|-535|M|
+sDoumbiadougou||CI||660|-732|M|
+sDourado||BR||-2210|-4832|M|
+sDoué-la-Fontaine||FR||4719|-28|M|
+sDowa||MW||-1365|3394|M|
+sDowningtown||US||4001|-7570|M|
+sDowntown Commercial Core||CA||5105|-11407|M|
+sDowntown Moncton||CA||4609|-6479|M|
+sDoylestown||US||4031|-7513|M|
+sDoñihue||CL||-3423|-7096|M|
+sDragalina||RO||4443|2732|M|
+sDragomireşti||RO||4492|2533|M|
+sDrenova||HR||4535|1443|M|
+sDrosiá||GR||3812|2386|M|
+sDruento||IT||4513|758|M|
+sDrumheller||CA||5146|-11271|M|
+sDryanovo||BG||4298|2548|M|
+sDryden||CA||4978|-9275|M|
+sDuBois||US||4112|-7876|M|
+sDubai Motor|dubai motor city|AE||2505|5524|M|
+sDubovskoye||RU||4741|4277|M|
+sDubrovka||RU|Leningrad eyaleti|5984|3093|M|
+sDubrovka||RU|Bryansk Oblastı|5369|3351|M|
+sDubí||CZ||5069|1379|M|
+sDuchcov||CZ||5060|1375|M|
+sDuférébo||CI||709|-345|M|
+sDuku||NG||1124|491|M|
+sDulayti||CN||4777|8708|M|
+sDumbarton||US||3760|-7749|M|
+sDumbrăveni||RO|Suceava ili|4765|2642|M|
+sDumbrăveni||RO|Sibiu ili|4623|2457|M|
+sDuminichi||RU||5393|3511|M|
+sDunajská Lužná||SK||4808|1726|M|
+sDunavarsány||HU||4728|1907|M|
+sDunbar||US||3836|-8174|M|
+sDungarvan||IE||5209|-763|M|
+sDunn Loring||US||3889|-7722|M|
+sDunoon||GB||5595|-493|M|
+sDuong Lam||VN||2115|10547|M|
+sDurandé||BR||-2020|-4180|M|
+sDusak||TM||3720|6002|M|
+sDusti||TJ||3735|6866|M|
+sDuvall||US||4774|-12199|M|
+sDyatlovo||BY||5346|2541|M|
+sDykanka||UA||4983|3452|M|
+sDylym||RU||4307|4663|M|
+sDzepciste||MK||4203|2100|M|
+sDzerzhinskoye||RU||5683|9523|M|
+sDédifla||CI||729|-659|M|
+sDéma||CI||731|-648|M|
+sDéols||FR||4683|170|M|
+sDévaványa||HU||4703|2097|M|
+sDörentrup||DE||5204|900|M|
+sDüzköy||TR|Trabzon|4087|3942|M|
+sDărmăneşti||RO|Dâmbovița ili|4492|2578|M|
+sDabolim||IN||1540|7386|L|
+sDade City||US||2836|-8220|L|
+sDadiya||NG||962|1144|L|
+sDaganzo de Arriba||ES||4054|-345|L|
+sDagotière||MU||-2024|5756|L|
+sDagumba-an||PH||815|12459|L|
+sDahili||CI||550|-678|L|
+sDahlonega||US||3453|-8398|L|
+sDairo||CI||566|-547|L|
+sDaisy Hill||AU||-2763|15316|L|
+sDalaki||IR||2943|5129|L|
+sDalhem||BE||5071|573|L|
+sDalkey||IE||5328|-610|L|
+sDallas||AU||-3767|14494|L|
+sDallgow-Döberitz||DE||5254|1306|L|
+sDalton||US|Massachusetts|4247|-7317|L|
+sDamnak Khchas||KH||1350|10341|L|
+sDampremy||BE||5042|443|L|
+sDamrei Choan Khla||KH||1269|10490|L|
+sDanbao||CN||3286|10477|L|
+sDanbury||GB||5172|58|L|
+sDancu||RO||4715|2767|L|
+sDankama||NG||1330|779|L|
+sDannstadt-Schauernheim||DE||4944|831|L|
+sDaraga||PH||1315|12371|L|
+sDarch||AU||-3181|11585|L|
+sDari||IN||2372|8538|L|
+sDaringbarhi||IN||1991|8412|L|
+sDarnestown||US||3910|-7729|L|
+sDaroot-Korgon||KG||3955|7221|L|
+sDarovskoy||RU||5877|4796|L|
+sDaruvar||HR||4559|1723|L|
+sDaspalla||IN||2034|8485|L|
+sDass||NG||1000|952|L|
+sDavoren Park||AU||-3469|13867|L|
+sDavudabad||IR|Tahran Eyaleti|3540|5156|L|
+sDaxi||CN|Çongçing|3100|10964|L|
+sDayr Dibwan||PS||3191|3527|L|
+sDayton||US|Tennessee|3549|-8501|L|
+sDayton||US|New Jersey|4037|-7451|L|
+sDazkırı||TR|Afyonkarahisar|3792|2986|L|
+sDačice||CZ||4908|1544|L|
+sDe Doornakkers||NL||5144|551|L|
+sDe Greiden||NL||5295|591|L|
+sDe Queen||US||3404|-9434|L|
+sDe Soto||US|Missouri|3814|-9056|L|
+sDealesville||ZA||-2867|2577|L|
+sDebeljaca||RS||4507|2060|L|
+sDecatur||US|Teksas|3323|-9759|L|
+sDecazeville||FR||4456|225|L|
+sDecimomannu||IT||3931|897|L|
+sDecize||FR||4683|346|L|
+sDedenevo||RU||5624|3752|L|
+sDegerfors||SE||5924|1443|L|
+sDeh Pahn||IR||3435|4714|L|
+sDeh Qa'ed||IR||2930|5119|L|
+sDehua||CN||2647|10874|L|
+sDeizisau||DE||4871|939|L|
+sDelafield||US||4306|-8840|L|
+sDelden||NL||5226|671|L|
+sDelfshaven||NL||5190|445|L|
+sDelphos||US||4084|-8434|L|
+sDelson||CA||4537|-7355|L|
+sDemirköprü||TR|İzmir|3847|2710|L|
+sDemirtaş||TR|Bursa|4027|2910|L|
+sDemopolis||US||3252|-8784|L|
+sDen Burg||NL||5305|480|L|
+sDenise||BR||-1474|-5705|L|
+sDenton Holme||GB||5488|-294|L|
+sDeokar||IN||2157|8132|L|
+sDeomali||IN||2719|9547|L|
+sDeparture Bay||CA||4920|-12398|L|
+sDera Nanak||IN||3204|7503|L|
+sDerne||DE||5157|752|L|
+sDernekpazarı||TR|Trabzon|4080|4024|L|
+sDesna||UA|Çernigov Oblastı|5093|3077|L|
+sDesula||IN||2753|7668|L|
+sDettelbach||DE||4980|1017|L|
+sDevils Lake||US||4811|-9887|L|
+sDevin||BG||4174|2440|L|
+sDevon||CA||5337|-11374|L|
+sDevonshire Parish||BM||3231|-6476|L|
+sDevrekani||TR|Kastamonu|4160|3384|L|
+sDhali||IN||1051|7719|L|
+sDhanal||IN||2115|7954|L|
+sDharchula||IN||2985|8052|L|
+sDhorimanna||IN||2520|7144|L|
+sDhromolaxia||CY||3488|3359|L|
+sDiacohou-Sud||CI||679|-587|L|
+sDiamarakro||CI||624|-332|L|
+sDiangbanasso||CI||908|-464|L|
+sDiangobo||CI|Comoé|657|-334|L|
+sDianoufla||CI||680|-601|L|
+sDiekholzen||DE||5210|992|L|
+sDiekirch||LU||4987|615|L|
+sDietenheim||DE||4821|1007|L|
+sDigal||PH||675|12480|L|
+sDighomi||GE||4177|4473|L|
+sDih||IN||2614|8141|L|
+sDilek||TR|Malatya|3844|3825|L|
+sDillon||US||3442|-7937|L|
+sDinahican||PH||1472|12172|L|
+sDinan Bashnoian Wala||PK||2977|7327|L|
+sDingalan||PH||1539|12139|L|
+sDingras||PH||1810|12070|L|
+sDinkelscherben||DE||4835|1059|L|
+sDionísio||BR||-1984|-4278|L|
+sDiosig||RO||4730|2200|L|
+sDirceu Arcoverde||BR||-934|-4243|L|
+sDiveyevo||RU||5504|4325|L|
+sDivinolândia de Minas||BR||-1880|-4261|L|
+sDivinópolis do Tocantins||BR||-980|-4921|L|
+sDivion||FR||5047|251|L|
+sDivisa Alegre||BR||-1572|-4134|L|
+sDivičani||BA||4437|1733|L|
+sDivjakë||AL||4100|1953|L|
+sDivonne-les-Bains||FR||4636|613|L|
+sDiéouzon||CI||716|-732|L|
+sDjebel Abiod||TN||3698|908|L|
+sDjebeniana||TN||3503|1091|L|
+sDjidoubaye||CI||609|-749|L|
+sDmitriyevka||RU||5288|4079|L|
+sDobroeşti||RO||4445|2618|L|
+sDobroslav||UA||4682|3095|L|
+sDobrotvir||UA||5021|2438|L|
+sDobruška||CZ||5029|1616|L|
+sDoctor Juan León Mallorquín||PY||-2543|-5525|L|
+sDodóni||GR||3954|2077|L|
+sDoftana||RO||4515|2580|L|
+sDogana||SM||4398|1249|L|
+sDois Irmãos do Tocantins||BR||-926|-4906|L|
+sDokshytsy||BY||5489|2777|L|
+sDokuchayevske||UA||4989|3645|L|
+sDoké||CI||659|-811|L|
+sDolgoderevenskoye||RU||5535|6134|L|
+sDoljeşti||RO||4703|2698|L|
+sDolni Chiflik||BG||4299|2772|L|
+sDolores||ES||3814|-77|L|
+sDolores||HN||1487|-8882|L|
+sDolores||NI||1186|-8622|L|
+sDolzhanskaya||RU||4663|3780|L|
+sDom Expedito Lopes||BR||-696|-4164|L|
+sDomat||CH||4683|945|L|
+sDomna||RU||5189|11315|L|
+sDomneşti-Sârbi||RO||4438|2592|L|
+sDomobly||CI||653|-757|L|
+sDomène||FR||4520|583|L|
+sDon Bosco||FR||4371|728|L|
+sDonabate||IE||5349|-615|L|
+sDonaghadee||GB||5464|-554|L|
+sDondukovskaya||RU||4488|4036|L|
+sDong'an||CN||3178|10909|L|
+sDonges||FR||4732|-208|L|
+sDonimalai Township||IN||1506|7659|L|
+sDonnacona||CA||4668|-7172|L|
+sDor Mărunt||RO||4445|2692|L|
+sDores do Rio Preto||BR||-2069|-4185|L|
+sDorgali||IT||4029|959|L|
+sDornach||CH||4748|762|L|
+sDornapal||IN||1816|8151|L|
+sDouar el Caid el Gueddari||MA||3442|-609|L|
+sDouglas||US|Massachusetts|4205|-7174|L|
+sDouglas||US|Wyoming|4276|-10538|L|
+sDoutor Camargo||BR||-2356|-5222|L|
+sDoutor Severiano||BR||-609|-3837|L|
+sDoverlândia||BR||-1672|-5232|L|
+sDovhe||UA||4837|2328|L|
+sDovol'noye||RU||5449|7967|L|
+sDownside||GB||5131|-41|L|
+sDowntown||US|Maryland|3929|-7662|L|
+sDowntown Brooklyn||US||4069|-7399|L|
+sDowntown Dieppe||CA||4610|-6474|L|
+sDoxey||MX||2009|-9924|L|
+sDoğanyol||TR|Malatya|3831|3903|L|
+sDraa Esmar||DZ||3627|272|L|
+sDrabiv||UA||4996|3215|L|
+sDragodana||RO||4473|2535|L|
+sDrebkau||DE||5165|1422|L|
+sDreiliņi||LV||5694|2424|L|
+sDromore||GB|Banbridge|5441|-615|L|
+sDry Run||US||3910|-8433|L|
+sDubrowna||BY||5457|3069|L|
+sDukhan||QA||2542|5078|L|
+sDukhnah||SA||2536|4362|L|
+sDuki||PK||3015|6857|L|
+sDul'durga||RU||5067|11359|L|
+sDulao||PH||1054|12294|L|
+sDulovo||BG||4382|2715|L|
+sDumbrava Roşie||RO||4688|2643|L|
+sDumingag||PH||817|12335|L|
+sDumra||IN|Jharkhand|2380|8621|L|
+sDunay||RU||4288|13234|L|
+sDunboyne||IE||5342|-647|L|
+sDunellen||US||4059|-7447|L|
+sDunlop||AU||-3519|14902|L|
+sDunluce||CA||5362|-11353|L|
+sDuntocher||GB||5592|-442|L|
+sDurach||DE||4769|1034|L|
+sDurack||AU||-2759|15299|L|
+sDural||AU||-3368|15102|L|
+sDusheti||GE||4209|4470|L|
+sDust Mohammad Khan||IR||3114|6179|L|
+sDzidzantun||MX||2125|-8904|L|
+sDúrcal||ES||3699|-357|L|
+sDüdingen||CH||4685|719|L|
+sDăneți||RO||4398|2405|L|
+sDabai||NG||1148|521|K|
+sDabizhuang||CN||3919|11726|K|
+sDabo||SN||1288|-1448|K|
+sDachuan||CN||3372|10444|K|
+sDacula||US||3399|-8390|K|
+sDahme||DE||5187|1343|K|
+sDai Tan||VN||1583|10805|K|
+sDaiba||JP||3563|13977|K|
+sDainville||FR||5028|273|K|
+sDairago||IT||4557|886|K|
+sDakoutun||CN||3958|11723|K|
+sDalavaypuram||IN||939|7750|K|
+sDalby||SE||5567|1335|K|
+sDallar||AZ||4086|4603|K|
+sDalry||GB||5571|-472|K|
+sDame-Marie||HT||1856|-7442|K|
+sDamwâld||NL||5329|600|K|
+sDanilovka||RU||5036|4411|K|
+sDankalwa||NG||1174|1219|K|
+sDannevirke||NZ||-4021|17610|K|
+sDanville||US|Alabama|3441|-8709|K|
+sDanyi-Apéyémé||TG||720|70|K|
+sDappar||IN||3052|7682|K|
+sDaraj||LY||3017|1046|K|
+sDarcinópolis||BR||-671|-4775|K|
+sDarkhovin||IR||3074|4842|K|
+sDarlington||US||3430|-7988|K|
+sDarndale||IE||5340|-619|K|
+sDarregueira||AR||-3769|-6316|K|
+sDartmouth||GB||5035|-358|K|
+sDaru||SL||799|-1084|K|
+sDaryapur Kalan||IN||2881|7701|K|
+sDasinayakkanpatti||IN||1161|7814|K|
+sDasing||DE||4838|1105|K|
+sDassun||PH||1775|12171|K|
+sDatas||BR||-1845|-4366|K|
+sDaundi Lohara||IN||2079|8106|K|
+sDauwendaele||NL||5149|363|K|
+sDavrapada||IN||1880|7308|K|
+sDavudabad||IR|Merkezi Eyaleti|3429|4986|K|
+sDavyd-Haradok||BY||5206|2722|K|
+sDavydovka||RU||5116|3943|K|
+sDawesville||AU||-3263|11563|K|
+sDaxi||CN|Çongçing|2880|10917|K|
+sDayr Abu Da'if||PS||3246|3536|K|
+sDayr Samit||PS||3152|3497|K|
+sDayr Yusuf||JO||3249|3580|K|
+sDayr al Asafir||SY||3347|3642|K|
+sDayton||US|Ohio|3911|-8447|K|
+sDe Blaak||NL||5155|504|K|
+sDe Drait||NL||5310|607|K|
+sDe Heeg||NL||5082|572|K|
+sDe Reit||NL||5156|505|K|
+sDe Soto||US|Kansas|3898|-9497|K|
+sDeFuniak Springs||US||3072|-8612|K|
+sDebdou||MA||3398|-304|K|
+sDebesy||RU||5765|5381|K|
+sDechy||FR||5035|312|K|
+sDedoplistsqaro||GE||4147|4610|K|
+sDeer Lake||CA||4917|-5743|K|
+sDeer Park||US|Ohio|3921|-8439|K|
+sDeggingen||DE||4860|972|K|
+sDehdez||IR||3171|5029|K|
+sDehu||IN||1872|7377|K|
+sDeir el Ahmar||LB||3413|3613|K|
+sDeißlingen||DE||4811|861|K|
+sDelacombe||AU||-3759|14381|K|
+sDelano||US|Minnesota|4504|-9379|K|
+sDelhi||CA||4285|-8050|K|
+sDelle||FR||4751|700|K|
+sDelvinë||AL||3995|2010|K|
+sDem'yanovo||RU||6035|4708|K|
+sDemikhovo||RU||5580|3888|K|
+sDemyansk||RU||5764|3247|K|
+sDenderhoutem||BE||5087|402|K|
+sDengi||NG||937|996|K|
+sDenmead||GB||5090|-107|K|
+sDerendingen||CH||4720|759|K|
+sDerýneia||CY||3506|3396|K|
+sDesaguadero||PE||-1657|-6904|K|
+sDespeñaderos||AR||-3181|-6429|K|
+sDesur||IN||1244|7948|K|
+sDeta||RO||4539|2122|K|
+sDettenhausen||DE||4861|910|K|
+sDettingen unter Teck||DE||4862|945|K|
+sDeuchendorf||AT||4747|1532|K|
+sDevoto||AR||-3140|-6231|K|
+sDhar Souk||MA||3465|-428|K|
+sDhin||IN||3127|7561|K|
+sDhodra Mohar||IN||2227|7789|K|
+sDiaguily||MR||1485|-1239|K|
+sDiakoptó||GR||3820|2220|K|
+sDiamante||BR||-743|-3826|K|
+sDianambroufla||CI||666|-562|K|
+sDiasson||CI||597|-373|K|
+sDibaj||IR||3643|5422|K|
+sDibao||CN||3066|10890|K|
+sDiboké||CI||644|-811|K|
+sDiboll||US||3119|-9478|K|
+sDickson City||US||4147|-7561|K|
+sDidizo||CI||565|-546|K|
+sDiepoldsau||CH||4739|966|K|
+sDierdorf||DE||5055|765|K|
+sDietenhofen||DE||4940|1069|K|
+sDietfurt||DE||4904|1159|K|
+sDietlikon / Dietlikon (Dorf)||CH||4742|862|K|
+sDigaru Gaon||IN||2616|9199|K|
+sDighawani||IN||2221|7881|K|
+sDighton||US||4181|-7112|K|
+sDigvijaygram||IN||2243|6983|K|
+sDilsen||BE||5104|572|K|
+sDimawso||MM||1955|9716|K|
+sDina Huapi||AR||-4107|-7116|K|
+sDingle||PH||1100|12267|K|
+sDingwall||GB||5760|-443|K|
+sDiogountourou||MR||1477|-1225|K|
+sDiouloulou||SN||1305|-1660|K|
+sDishmuk||IR||3130|5040|K|
+sDisina||NG||1148|992|K|
+sDistrict Heights||US||3886|-7689|K|
+sDitrău||RO||4682|2552|K|
+sDivenié||CG||-268|1209|K|
+sDives-sur-Mer||FR||4928|-10|K|
+sDivisa Nova||BR||-2151|-4620|K|
+sDivnomorskoye||RU||4450|3813|K|
+sDiónysos||GR||3810|2388|K|
+sDiósd||HU||4741|1895|K|
+sDjibrosso||CI||877|-700|K|
+sDjidjikro||CI||531|-488|K|
+sDmitriyev||RU||5213|3508|K|
+sDniprovske||UA||4859|3441|K|
+sDobczyce||PL||4988|2009|K|
+sDobreşti||RO||4685|2230|K|
+sDobrota||ME||4245|1877|K|
+sDobrovelychkivka||UA||4839|3118|K|
+sDobroye||RU||5286|3981|K|
+sDobřany||CZ||4965|1329|K|
+sDodworth||GB||5354|-153|K|
+sDog City||KY||1931|-8138|K|
+sDohna||DE||5096|1386|K|
+sDokmoka||IN||2621|9305|K|
+sDol-de-Bretagne||FR||4855|-175|K|
+sDolgorukovo||RU||5232|3835|K|
+sDolní Lutyně||CZ||4990|1843|K|
+sDomampot||PH||1600|12065|K|
+sDomanivka||UA||4763|3099|K|
+sDomingo Arenas||MX||1914|-9846|K|
+sDomnești||RO||4440|2592|K|
+sDomusnovas||IT||3932|865|K|
+sDona Euzébia||BR||-2132|-4281|K|
+sDong Loc||VN||1838|10572|K|
+sDongchong||CN||2252|11403|K|
+sDongditou||CN||3927|11737|K|
+sDongyuan||CN||2492|11875|K|
+sDonja Mahala||BA||4504|1867|K|
+sDonji Miholjac||HR||4576|1817|K|
+sDonsol||PH||1291|12359|K|
+sDoornkop||ZA||-2561|2943|K|
+sDoornsteeg||NL||5223|545|K|
+sDornhan||DE||4835|851|K|
+sDorongan Punta||PH||1581|12032|K|
+sDossobuono||IT||4539|1091|K|
+sDosson||IT||4564|1225|K|
+sDouba||CN||3326|10547|K|
+sDouglas||CA|New Brunswick|4598|-6673|K|
+sDouglass Hills||US||3824|-8555|K|
+sDoullens||FR||5016|234|K|
+sDoumé||CM||423|1345|K|
+sDoun Yay||KH||1078|10444|K|
+sDouradina||BR|Mato Grosso do Sul|-2204|-5461|K|
+sDourges||FR||5044|299|K|
+sDoutor Ulysses||BR||-2457|-4942|K|
+sDouékpé||CI||714|-733|K|
+sDowagiac||US||4198|-8611|K|
+sDowntown Charlottetown||CA||4623|-6313|K|
+sDowntown Dartmouth||CA||4467|-6357|K|
+sDowsett Highlands||US||2134|-15783|K|
+sDrajna de Jos||RO||4522|2605|K|
+sDrayo||CI||626|-604|K|
+sDrayton Valley||CA||5322|-11499|K|
+sDresher||US||4014|-7517|K|
+sDriemanspolder||NL||5205|449|K|
+sDromana||AU||-3833|14496|K|
+sDromore||GB|Omagh|5451|-746|K|
+sDronero||IT||4446|736|K|
+sDruten||NL||5189|561|K|
+sDrăgăneşti||RO|Galați ili|4578|2747|K|
+sDu Quoin||US||3801|-8924|K|
+sDuarte||MX||2109|-10152|K|
+sDuba-Yurt||RU||4304|4573|K|
+sDubki||RU||4302|4684|K|
+sDubna||RU|Tula Oblastı|5415|3696|K|
+sDubňany||CZ||4892|1709|K|
+sDudenhofen||DE||4932|839|K|
+sDudeştii Vechi||RO||4605|2048|K|
+sDudley Park||AU||-3255|11573|K|
+sDuga Resa||HR||4545|1550|K|
+sDuindorp||NL||5209|426|K|
+sDukhovnitskoye||RU||5248|4821|K|
+sDulangan||PH||1146|12296|K|
+sDulce Grande||MX||2300|-10217|K|
+sDullstroom||ZA||-2542|3011|K|
+sDumari urf Damodarpur Shahjahan||IN||2610|8536|K|
+sDumpay||PH||1588|12039|K|
+sDundarave||CA||4934|-12319|K|
+sDundas Valley||AU||-3379|15105|K|
+sDundonald||CA||5215|-10673|K|
+sDundori||KE||-25|3624|K|
+sDungamal||IN||1968|8518|K|
+sDungarpur||IN|Gucerat|2129|7176|K|
+sDunholme||GB||5330|-47|K|
+sDunlap||US|Indiana|4164|-8592|K|
+sDunningen||DE||4821|851|K|
+sDunnville||CA||4290|-7962|K|
+sDuonfla||CI||684|-550|K|
+sDuquesne||US||4038|-7986|K|
+sDurena||IN||2238|8259|K|
+sDurham||US|Kaliforniya|3965|-12180|K|
+sDusi||IN||1278|7968|K|
+sDuvenstedt||DE||5371|1010|K|
+sDwaraka Tirumala||IN||1695|8126|K|
+sDworp||BE||5073|430|K|
+sDyce||GB||5721|-218|K|
+sDymer||UA||5079|3030|K|
+sDynów||PL||4982|2223|K|
+sDyougoublé||CI||953|-594|K|
+sDzhalka||RU||4332|4599|K|
+sDzhubga||RU||4432|3871|K|
+sDziałoszyn||PL||5112|1887|K|
+sDzierzgoń||PL||5392|1935|K|
+sDzilam González||MX||2128|-8893|K|
+sDzumogne||YT||-1272|4512|K|
+sDömsöd||HU||4709|1901|K|
+sDötlingen||DE||5294|838|K|
+sDünyamalılar||AZ||3977|4776|K|
+sDüğrek||TR|Muğla|3721|2841|K|
+sDărmăneşti||RO|Suceava ili|4773|2615|K|
+sDąbrowa Białostocka||PL||5365|2335|K|
+sĐurđevac||HR||4604|1707|K|
+sDaday||TR|Kastamonu|4148|3347|J|
+sDadhapatna||IN||2041|8583|J|
+sDado||PH||705|12446|J|
+sDaga||BT||2708|8988|J|
+sDaghagheleh||IR||3139|4869|J|
+sDahlen||DE||5136|1300|J|
+sDaigyoji||JP||3360|13085|J|
+sDainé II||CI||743|-761|J|
+sDairy Flat||NZ||-3667|17465|J|
+sDaleville||US||3131|-8571|J|
+sDalgopol||BG||4305|2735|J|
+sDalimammadli||AZ||4069|4657|J|
+sDamalerimuttur||IN||1254|7857|J|
+sDamerdjog||DJ||1149|4319|J|
+sDananon||CI||761|-636|J|
+sDangyang||CN||3141|10998|J|
+sDanilovgrad||ME||4255|1915|J|
+sDaouo||CI||740|-662|J|
+sDar Ali Ben Hassene||TN||3550|1070|J|
+sDarab Kola||IR||3656|5325|J|
+sDargaville||NZ||-3593|17388|J|
+sDarling Heights||AU||-2760|15193|J|
+sDastna||IR||3206|5077|J|
+sDavydiv||UA||4975|2414|J|
+sDawangtai||CN||3928|11749|J|
+sDayap||PH||1418|12133|J|
+sDayton||US|Minnesota|4524|-9351|J|
+sDayu||CN||3383|10404|J|
+sDe Westereen||NL||5326|604|J|
+sDe Witt||US||4182|-9054|J|
+sDeba||ES||4330|-235|J|
+sDebrzno||PL||5354|1724|J|
+sDecima||IT||4471|1123|J|
+sDeleşti||RO||4670|2755|J|
+sDelhi Hills||US||3909|-8461|J|
+sDellwood||US||3875|-9029|J|
+sDelong||CN||2891|10726|J|
+sDelta||MX||3235|-11520|J|
+sDemarest||US||4096|-7396|J|
+sDembankané||SN||1509|-1270|J|
+sDemir Hisar||MK||4122|2120|J|
+sDemir Kapija||MK||4141|2224|J|
+sDerebucak||TR|Konya|3739|3151|J|
+sDersca||RO||4798|2620|J|
+sDeschutes River Woods||US||4399|-12136|J|
+sDesselgem||BE||5089|336|J|
+sDestrnik||SI||4649|1588|J|
+sDesvres||FR||5067|183|J|
+sDeukhuri||NP||2783|8273|J|
+sDevecser||HU||4710|1744|J|
+sDharampur||IN|Bihar|2588|8577|J|
+sDhatau||IN||1843|7315|J|
+sDhihdhoo||MV||689|7311|J|
+sDhrosiá||GR||3848|2355|J|
+sDiamante do Norte||BR||-2266|-5286|J|
+sDiano Marina||IT||4391|808|J|
+sDiegem||BE||5090|443|J|
+sDieppe Bay Town||KN||1741|-6281|J|
+sDietramszell||DE||4785|1160|J|
+sDifferdange||LU||4952|589|J|
+sDigheli||IN||2644|9146|J|
+sDiguvametta||IN||1540|7883|J|
+sDingden||DE||5177|661|J|
+sDingli||MT||3586|1438|J|
+sDinteloord||NL||5164|437|J|
+sDioulabougou-Boléko||CI||535|-517|J|
+sDivača||SI||4568|1397|J|
+sDivino de São Lourenço||BR||-2062|-4168|J|
+sDjanet||DZ||2456|948|J|
+sDjidji||CI||615|-569|J|
+sDjékanou||CI||648|-512|J|
+sDmitrovsk||RU||5250|3515|J|
+sDobje pri Planini||SI||4614|1539|J|
+sDobrna||SI||4634|1523|J|
+sDobroteşti||RO||4428|2488|J|
+sDobrova||SI||4605|1439|J|
+sDobrovnik||SI||4665|1635|J|
+sDobrovo||SI||4600|1353|J|
+sDobšiná||SK||4882|2037|J|
+sDoctor Mora||MX||2114|-10032|J|
+sDoffing||US||2627|-9839|J|
+sDojo||JP||3586|13961|J|
+sDoksy||CZ||5056|1466|J|
+sDol pri Ljubljani||SI||4609|1460|J|
+sDolenjske Toplice||SI||4576|1506|J|
+sDollyar-Dzhagir||AZ||4088|4604|J|
+sDollymount||IE||5336|-618|J|
+sDolni Dabnik||BG||4340|2443|J|
+sDolní Chabry||CZ||5015|1445|J|
+sDom Silvério||BR||-2016|-4297|J|
+sDomagnano||SM||4395|1247|J|
+sDomaniç||TR|Kütahya|3980|2961|J|
+sDomeikava||LT||5497|2392|J|
+sDompierre-sur-Mer||FR||4619|-106|J|
+sDondon||HT||1953|-7224|J|
+sDonington le Heath||GB||5271|-138|J|
+sDonoratico||IT||4317|1057|J|
+sDonovans||CA||4752|-5284|J|
+sDonsohouo||CI||645|-570|J|
+sDores de Guanhães||BR||-1906|-4293|J|
+sDorgeli||RU||4267|4729|J|
+sDornava||SI||4644|1595|J|
+sDornheim||DE||4988|848|J|
+sDos Palos||US||3699|-12063|J|
+sDoschatoye||RU||5539|4210|J|
+sDosrius||ES||4158|242|J|
+sDouvres-la-Délivrande||FR||4929|-38|J|
+sDouvrin||FR||5051|283|J|
+sDove Valley||US||3958|-10483|J|
+sDowntown Fredericton||CA||4596|-6664|J|
+sDoña Mencía||ES||3755|-436|J|
+sDoğankent||TR|Adana|3684|3534|J|
+sDragomer||SI||4602|1438|J|
+sDravograd||SI||4659|1502|J|
+sDridu||RO||4470|2645|J|
+sDriedorf||DE||5063|818|J|
+sDrăguşeni||RO||4597|2775|J|
+sDrăguțeşti||RO||4497|2323|J|
+sDrăgăneşti||RO|Prahova ili|4482|2630|J|
+sDuda||RO||4675|2804|J|
+sDudpatil I||IN||2491|9279|J|
+sDumfries||US||3857|-7733|J|
+sDuncan Town||BS||2219|-7573|J|
+sDuncans||JM||1847|-7754|J|
+sDungarpur||IN|Gucerat|2145|7049|J|
+sDunlap||US|Tennessee|3537|-8539|J|
+sDursunlu||TR|Hatay|3617|3616|J|
+sDusslingen||DE||4845|906|J|
+sDvory nad Žitavou||SK||4799|1827|J|
+sDvurechensk||RU||5660|6110|J|

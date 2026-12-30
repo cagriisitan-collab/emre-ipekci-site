@@ -1,0 +1,495 @@
+sQingdao||CN||3606|12038|z|
+lManila Limanı|quezon|PH||1458|12097|y|PHMNL
+lHamad Limanı|doha|QA||2502|5162|u|QAHMD
+lQingdao Limanı||CN||3602|12021|u|CNTAO
+sQuezon|quezon city|PH|Quezon City|1465|12105|u|
+sQuito||EC||-23|-7852|u|
+sQueens||US||4068|-7384|t|
+sQingyang||CN|Kansu|3571|10764|s|
+sQingyuan||CN|Guangdong|2370|11303|r|
+sKetta|quetta|PK||3018|6700|q|
+sQuanzhou||CN||2491|11859|q|
+sQujing||CN||2548|10378|q|
+sSantiago de Querétaro|queretaro|MX||2059|-10039|q|
+sQingpu||CN||3115|12111|p|
+sQinzhou||CN||2198|10865|p|
+sKum|qom|IR||3464|5088|n|
+sQiqihar|qiqihaer|CN||4734|12396|n|
+sQuzhou||CN||2896|11887|n|
+lFangchenggang Limanı|fang cheng;qinzhou|CN||2175|10835|m|CNFAN
+sQinhuangdao||CN||3994|11959|m|
+lQinhuangdao Limanı||CN||3993|11962|m|CNSHP
+lQuébec Limanı|quebec city|CA||4682|-7122|m|CAQUE
+lRas Laffan Limanı||QA||2592|5158|m|QARLF
+sQionghai||CN||1924|11046|k|
+sQui Nhon|quy nhon|VN||1378|10922|k|
+sQuébec|quebec city|CA||4681|-7121|k|
+hBender Qassim Havalimanı|bosaso;qassim|SO|Bosaso|1128|4914|i|BSA
+hCapitán FAP José A. Quiñones González Havalimanı|gonzalez;quinones;chiclayo|PE|Chiclayo|-679|-7983|i|CIX
+hDaniel Oduber Quirós Havalimanı|liberia;quiros;oduber|CR|Liberia|1059|-8554|i|LIR
+lDoha Limanı||QA||2528|5153|i|QADOH
+hJoya Andina Havalimanı|quijarro;andina|BO|Quijarro|-2044|-6686|i|UYU
+hKetta Havalimanı|quetta|PK||3025|6694|i|UET
+sKızılorda|kyzylorda;qyzlorda kyzylorda|KZ||4485|6551|i|
+hMariscal Sucre Havalimanı|sucre;quito|EC|Quito|-13|-7835|i|UIO
+hPhú Quốc Havalimanı|phu quoc island;quoc|VN|Phu Quoc Island|1017|10399|i|PQC
+hPrince Naif bin Abdulaziz Havalimanı|abdulaziz;naif;qassim|SA|Qassim|2630|4377|i|ELQ
+hQaisumah–Hafar Al-Batin Havalimanı|hafar;batin|SA||2834|4613|i|AQI
+hQasem Soleimani Havalimanı|soleimani;ahvaz|IR|Ahvaz|3134|4876|i|AWZ
+lQeqertarsuaq Limanı||GL||6923|-5353|i|GLJGO
+hQeshm Havalimanı||IR||2675|5590|i|GSM
+hQingdao Jiaodong Havalimanı|jiaodong|CN||3636|12009|i|TAO
+hQiqihar Sanjiazi Havalimanı|sanjiazi|CN||4723|12391|i|NDG
+sQitaihe||CN||4577|13100|i|
+sQuan Muoi||VN||1077|10667|i|
+hQuanzhou Jinjiang Havalimanı|jinjiang|CN||2480|11859|i|JJN
+lQuanzhou Limanı||CN||2488|11860|i|CNQZL
+hQuatro de Fevereiro Havalimanı|luanda;fevereiro|AO|Luanda|-886|1323|i|LAD
+hQuebec Jean Lesage Havalimanı|jean;lesage|CA||4679|-7139|i|YQB
+hQueen Alia Havalimanı|amman;alia|JO|Amman|3172|3599|i|AMM
+hQueen Beatrix Havalimanı|beatrix;oranjestad|AW|Oranjestad|1250|-7001|i|AUA
+hQueenstown Havalimanı||NZ||-4502|16875|i|ZQN
+sQuelimane||MZ||-1788|3689|i|
+lQuincy Limanı||US||4225|-7097|i|USMQI
+hSantiago de Querétaro Intercontinental Havalimanı|intercontinental;queretaro|MX||2062|-10019|i|QRO
+lUmm Said Limanı||QA||2492|5157|i|QAUMS
+sKazvin|qazvin|IR||3627|5000|h|
+sQods||IR||3572|5111|h|
+sQuan Muoi Mot||VN||1076|10664|h|
+sKarşi|qarshi;karshi|UZ||3886|6579|g|
+sKina|qina;qena|EG||2616|3273|g|
+sKokand|qo qon|UZ||4053|7094|g|
+sQarchak||IR||3543|5158|g|
+sQibao||CN||3115|12136|g|
+sQuan Sau||VN||1075|10665|g|
+sQuang Ngai||VN||1512|10879|g|
+sQuilmes||AR||-3472|-5825|g|
+sQa'em Shahr||IR||3647|5287|f|
+sQingzhou||CN||3670|11848|f|
+sQuan Ba||VN||1077|10669|f|
+sQuevedo||EC||-103|-7946|f|
+sQuilicura||CL||-3337|-7071|f|
+sQuthbullapur||IN||1750|7846|f|
+sKamışlı|al qamishli;qamishli|SY||3705|4123|e|
+sQadirpur Ran||PK||3029|7167|e|
+sQianjiang||CN|Hubei|3042|11289|e|
+sQuan Bon||VN||1077|10671|e|
+sQuan Nam||VN||1076|10667|e|
+sQuarto Oggiaro||IT||4551|914|e|
+sQuetzaltenango|quezaltenango|GT||1484|-9152|e|
+sQuillacollo||BO||-1739|-6628|e|
+sQalyub||EG||3018|3121|d|
+sQianjiang||CN|Çongçing|2953|10877|d|
+sQueimados||BR||-2272|-4356|d|
+sQeładize||IQ||3618|4513|c|
+sQuan Duc Thinh||VN||1031|10574|c|
+sQuibdó||CO||569|-7666|c|
+sQuilpué||CL||-3305|-7144|c|
+sGoçan|quchan|IR||3711|5851|b|
+sQal'at Sukkar||IQ||3186|4607|b|
+sQiaotou||CN|Çinghay|3694|10167|b|
+sQingnian|linqing|CN|Şantung|3684|11571|b|
+sQueenstown||ZA||-3190|2688|b|
+sQueenstown Estate||SG||129|10380|b|
+sQueluz||PT||3876|-925|b|
+sQuezon||PH|Bukidnon|773|12510|b|
+sQurayyat||SA||3133|3734|b|
+sKatif|al qatif;qatif governorate|SA||2657|5001|a|
+sQamdo||CN||3113|9718|a|
+sQaraçuxur||AZ||4040|4997|a|
+sQasr Bin Ghashir||LY||3268|1318|a|
+sQincheng||CN||2721|11653|a|
+sQiongshan||CN||2001|11035|a|
+sQonce||ZA||-3288|2739|a|
+sQorveh||IR||3517|4781|a|
+sQubo Saeed Khan||PK||2787|6771|a|
+sQufu||CN||3560|11699|a|
+sQuincy||US|Massachusetts|4225|-7100|a|
+sQuissecula||AO||-1139|1509|a|
+sQuvasoy||UZ||4030|7198|a|
+sBişa|qal at bishah;bisha governorate|SA||2000|4261|Z|
+sKonurat|qunghirot;qo ng irot|UZ||4304|5884|Z|
+sQiaoguan||CN||3656|11888|Z|
+sQinggang||CN|Çongçing|2947|10624|Z|
+sQingquan||CN|Hubei|3045|11526|Z|
+sQiuji||CN||3380|11800|Z|
+sQuatre Bornes||MU||-2026|5748|Z|
+sQuixadá||BR||-497|-3902|Z|
+sQuixeramobim||BR||-520|-3929|Z|
+sQus||EG||2592|3276|Z|
+sQaraqash||CN||3727|7973|Y|
+sQarasu||CN||4420|8042|Y|
+sQiantang||CN||3018|10632|Y|
+sQinggang||CN|Heilongjiang|4670|12609|Y|
+sQingshuping||CN||2738|11202|Y|
+sQingyang||CN|Şantung|3750|12126|Y|
+sQionghu||CN||2884|11236|Y|
+sQipan||CN||3424|11822|Y|
+sQuartu Sant'Elena||IT||3923|925|Y|
+sQuillota||CL||-3288|-7125|Y|
+sQuimper||FR||4800|-410|Y|
+sQurayyat||OM||2326|5892|Y|
+sQuwaysina||EG||3056|3116|Y|
+sKulsary|qulsary|KZ||4695|5402|X|
+sQabula||PK||3018|7307|X|
+sQingfu||CN||2844|10452|X|
+sQingxichang||CN||2840|10890|X|
+sQinnan||CN||3325|11991|X|
+sQiryat Ata||IL||3281|3511|X|
+sQishan||CN|Jiangsu|3463|11680|X|
+sQishan||CN|Anhui|2984|11772|X|
+sQoryooley||SO||179|4453|X|
+sQueens Village||US||4073|-7374|X|
+sQuíbor||VE||993|-6962|X|
+hAin Arnat Havalimanı|setif;arnat|DZ|Setif|3618|533|W|QSF
+hAkwa Ibom Havalimanı|uyo;ibom|NG|Uyo|487|809|W|QUO
+hBella Coola Havalimanı|coola|CA||5239|-12660|W|QBC
+hEl Caraño Havalimanı|carano;quibdo|CO|Quibdó|569|-7664|W|UIB
+hFuyu Chaganhu Havalimanı|qian gorlos mongol autonomous county;chaganhu|CN|Qian Gorlos Mongol Autonomous County|4493|12455|W|YSQ
+hKamışlı Havalimanı|qamishli|SY||3702|4119|W|KAC
+hLinyi Qiyang Havalimanı|qiyang|CN||3505|11841|W|LYI
+hPhu Cat Havalimanı|quy nohn|VN|Quy Nohn|1396|10904|W|UIH
+hQaanaaq Havalimanı||GL||7749|-6939|W|NAQ
+sQabqa||CN||3628|10061|W|
+sQalqilyah||PS||3219|3497|W|
+hQamdo Bangda Havalimanı|bangda|CN||3055|9711|W|BPX
+hQaqortoq Havalimanı||GL||6076|-4607|W|JJU
+sQasr al Qarabulli||LY||3275|1371|W|
+sQayroqqum||TJ||4027|6980|W|
+hQianjiang Wulingshan Havalimanı|wulingshan|CN||2951|10883|W|JIQ
+sQianliu||CN||2290|10020|W|
+hQiemo Yudu Havalimanı|yudu|CN||3823|8547|W|IQM
+sQillin||EG||3105|3085|W|
+sQing'an||CN||3397|11788|W|
+sQingshanquan||CN||3442|11736|W|
+hQingyang Xifeng Havalimanı|xifeng|CN||3580|10760|W|IQN
+hQinhuangdao Beidaihe Havalimanı|beidaihe|CN||3967|11906|W|BPE
+hQionghai Bo'ao Havalimanı||CN||1914|11045|W|BAR
+sQiryat Bialik||IL||3283|3509|W|
+sQiryat Motsqin||IL||3284|3508|W|
+sQisha||CN||2158|10848|W|
+hQuad City Havalimanı|moline|US|Moline|4145|-9051|W|MLI
+hQualicum Beach Havalimanı|beach|CA||4934|-12439|W|XQU
+sQueimadas||BR|Paraíba|-736|-3590|W|
+hQuelimane Havalimanı||MZ||-1786|3687|W|UEL
+hQuepos Managua Havalimanı|managua|CR||944|-8413|W|XQP
+hQuesnel Havalimanı||CA||5303|-12251|W|YQZ
+hQuetzalcóatl Havalimanı|nuevo laredo|MX|Nuevo Laredo|2744|-9957|W|NLD
+hQuilpie Havalimanı||AU||-2661|14425|W|ULP
+sQuimistán||HN||1535|-8841|W|
+hQuincy Baldwin Field Havalimanı|field;baldwin|US||3994|-9119|W|UIN
+sQuinte West||CA||4418|-7757|W|
+sQuirinópolis||BR||-1845|-5045|W|
+sQuva||UZ||4052|7207|W|
+hQuzhou Havalimanı||CN||2897|11890|W|JUZ
+hSalerno Costa d'Amalfi Havalimanı|costa;amalfi|IT||4062|1491|W|QSR
+hSam Mbakwe Cargo Havalimanı|owerri;mbakwe;cargo|NG|Owerri|543|721|W|QOW
+hShache Havalimanı||CN||3825|7706|W|QSZ
+hWarri Havalimanı|okpe|NG|Okpe|560|582|W|QRW
+hXichang Qingshan Havalimanı|qingshan;liangshan|CN|Liangshan|2799|10218|W|XIC
+sKuneytire|al qunaytirah;quneitra|SY||3313|3582|V|
+sQa'en||IR||3373|5918|V|
+sQaha||EG||3028|3121|V|
+sQal'at Salih||IQ||3153|4729|V|
+sQasr-e Qand||IR||2625|6075|V|
+sQiamdasht||IR||3552|5165|V|
+sQina||CN||2631|10063|V|
+sQiryat Yam||IL||3285|3507|V|
+sQorof||ET||658|4643|V|
+sQuan Hau||VN||1740|10664|V|
+sQuarto||IT||4088|1414|V|
+sQuincy||US|Illinois|3994|-9141|V|
+sQushi||CN||2522|9860|V|
+sQuxu||CN||2936|9073|V|
+sQidar||IR||3611|4859|U|
+sQorasuv||UZ||4073|7289|U|
+sQuedas do Iguaçu||BR||-2545|-5290|U|
+sQueen Creek||US||3325|-11163|U|
+sQuiapo||PH||1460|12098|U|
+sQuimbaya||CO||462|-7576|U|
+sQuinchía||CO||534|-7573|U|
+sQuitilipi||AR||-2687|-6022|U|
+sQuthing||LS||-3040|2770|U|
+sQutur||EG||3097|3096|U|
+sQa'emiyeh||IR||2985|5159|T|
+sQacha's Nek||LS||-3012|2869|T|
+sQahderijan||IR||3258|5145|T|
+sQarah Zia od Din||IR||3889|4503|T|
+sQarek||CN||3837|7699|T|
+sQibray||UZ||4139|6946|T|
+sQilian||CN||3818|10024|T|
+sQinglian||CN||3119|10924|T|
+sQingshizui||CN||3747|10143|T|
+sQingxi||CN||2980|10746|T|
+sQiryat Mal'akhi||IL||3173|3475|T|
+sQo'rg'ontepa||UZ||4073|7276|T|
+sQuakers Hill||AU||-3373|15088|T|
+sQuang Phu||VN||1282|10808|T|
+sQuart de Poblet||ES||3948|-44|T|
+sQueensbury||US||4338|-7361|T|
+sQueimadas||BR|Bahia|-1098|-3963|T|
+sQuelele||GW||1187|-1563|T|
+sQuerecotillo||PE||-484|-8065|T|
+sQuerência||BR||-1260|-5220|T|
+sQuesada||CR||1033|-8443|T|
+sQuezaltepeque||SV||1383|-8927|T|
+sQuibala||AO||-1073|1498|T|
+sQuijingue||BR||-1075|-3921|T|
+sQuillabamba||PE||-1286|-7269|T|
+sQuinta Do Conde||PT||3857|-904|T|
+sQuintana||ES||4044|-365|T|
+sQuinze-Vingts||FR||4885|237|T|
+sQadian||IN||3182|7538|S|
+sQarawul||AF||3722|6878|S|
+sQeshm||IR||2695|5627|S|
+sQiaotou||CN|Kansu|3311|10481|S|
+sQift||EG||2600|3282|S|
+sQingnian||CN|Çongçing|2887|10684|S|
+sQir Moav||JO||3118|3570|S|
+sQiryat HaYovel||IL||3177|3517|S|
+sQiryat Shmona||IL||3321|3557|S|
+sQualiano||IT||4092|1415|S|
+sQuang Minh||VN||2119|10577|S|
+sQuaraí||BR||-3039|-5645|S|
+sQuarteira||PT||3707|-810|S|
+sQuatro Barras||BR||-2537|-4908|S|
+sQuattromiglia||IT||3934|1624|S|
+sQuba||AZ||4136|4851|S|
+sQuedlinburg||DE||5179|1115|S|
+sQuellón||CL||-4312|-7362|S|
+sQuerenburg||DE||5145|727|S|
+sQuintero||CL||-3279|-7153|S|
+sQuipungo||AO||-1482|1454|S|
+sQuissamã||BR||-2211|-4147|S|
+sQabatiyah||PS||3241|3528|R|
+sQaisumah||SA||2831|4613|R|
+sQandala||SO||1147|4987|R|
+sQarah||SY||3416|3674|R|
+sQaryat Suluq||LY||3167|2025|R|
+sQasr-e Shirin||IR||3452|4558|R|
+sQatana||SY||3344|3608|R|
+sQianhu||CN||3480|10558|R|
+sQiemo||CN||3813|8553|R|
+sQingfeng||CN||2934|10583|R|
+sQingping||CN||2998|10652|R|
+sQir||IR||2848|5303|R|
+sQiryat Tiv'on||IL||3271|3513|R|
+sQitang||CN||2978|10629|R|
+sQuankou||CN||3735|10174|R|
+sQuaregnon||BE||5044|387|R|
+sQueensdale||ZA||-3187|2698|R|
+sQuezon||PH|Nueva Ecija|1555|12081|R|
+sQuickborn||DE||5373|991|R|
+sQuipapá||BR||-883|-3601|R|
+sQuispamsis||CA||4542|-6595|R|
+sQuitandinha||BR||-2587|-4950|R|
+sQuiterianópolis||BR||-584|-4070|R|
+sQuixeré||BR||-507|-3799|R|
+sQalansuwa||IL||3228|3498|Q|
+sQarquzah||LY||3275|1284|Q|
+sQasr Khiyar||LY||3270|1385|Q|
+sQinglong||CN|Çongçing|3078|10926|Q|
+sQingyang||CN|Çongçing|2953|10720|Q|
+sQo'shko'pir||UZ||4153|6035|Q|
+sQormi||MT||3588|1447|Q|
+sQuartiere Otto||IT||4549|914|Q|
+sQueenstown||GB||5148|-15|Q|
+sQuelfes||PT||3706|-782|Q|
+sQuillón||CL||-3675|-7247|Q|
+sQuisqueya||DO||1856|-6941|Q|
+sQuixelô||BR||-625|-3920|Q|
+sQusar||AZ||4143|4843|Q|
+sQaderabad||IR||3028|5327|P|
+sQarazhal|karazhal|KZ||4801|7080|P|
+sQarqin||AF||3742|6604|P|
+sQia'erbage||CN||3834|7731|P|
+sQianhai Bay Area||CN||2254|11389|P|
+sQiaotou||CN|Kansu|3414|10503|P|
+sQingsheng||CN||2932|10551|P|
+sQingshui||CN||2494|9846|P|
+sQinting||CN||3473|10635|P|
+sQishan||CN|Kansu|3423|10540|P|
+sQobustan||AZ||4008|4941|P|
+sQuadrilatero||IT||4508|767|P|
+sQuakenbrück||DE||5267|795|P|
+sQuartier du Port||FR||4370|729|P|
+sQuatis||BR||-2241|-4426|P|
+sQuatá||BR||-2225|-5070|P|
+sQuchi||CN||3104|10975|P|
+sQueen's Park||GB||5153|-21|P|
+sQuemado de Güines||CU||2279|-8025|P|
+sQuepem||IN||1521|7408|P|
+sQuicunzo||AO||-818|1445|P|
+sQuierschied||DE||4932|705|P|
+sQuilalí||NI||1357|-8603|P|
+sQuilenda||AO||-1147|1413|P|
+sQuimoh||IN||3372|7509|P|
+sQuintanar de la Orden||ES||3959|-304|P|
+sQuiroga||MX||1966|-10152|P|
+sQuivicán||CU||2282|-8236|P|
+sQuixico||AO||-799|1442|P|
+sQukou||CN||3114|10848|P|
+sQulan|kulan|KZ||4291|7272|P|
+sQuynh Loi||VN||2098|10587|P|
+sKalat|qalat|AF||3211|6691|O|
+sKebele|qabala|AZ||4098|4785|O|
+sQabbasin||SY||3631|3816|O|
+sQanavat||IR||3461|5103|O|
+sQarah Bagh||AF||3494|6178|O|
+sQax||AZ||4142|4692|O|
+sQibah||SA||2740|4433|O|
+sQiryat Eqron||IL||3186|3482|O|
+sQiziltepa||UZ||4003|6485|O|
+sQongkur||CN||4812|8711|O|
+sQoroq||IR|Mazenderan Eyaleti|3659|5305|O|
+sQorqi-ye Sofla||IR||3639|5967|O|
+sQuarry Bay||HK||2229|11421|O|
+sQuartucciu||IT||3925|918|O|
+sQuartz Hill||US||3465|-11822|O|
+sQuatipuru||BR||-90|-4701|O|
+sQuebrangulo||BR||-932|-3647|O|
+sQueensborough||CA||4918|-12293|O|
+sQueenswood Heights||CA||4547|-7551|O|
+sQuerência do Norte||BR||-2308|-5348|O|
+sQuezon||PH|Negros Occidental|1044|12326|O|
+sQugaona||CN||3343|10463|O|
+sQuicabo||AO||-831|1383|O|
+sQuilombo||BR||-2673|-5272|O|
+sQuimilí||AR||-2765|-6242|O|
+sQuimperlé||FR||4787|-355|O|
+sQuisao||PH||1443|12133|O|
+sQuissico|zavala|MZ||-2472|3474|O|
+sQunli||CN||3030|10584|O|
+sQuzhang||CN||2185|10957|O|
+sKale-i Nev|qala i naw;qal eh ye now|AF||3499|6313|N|
+sKomsomolets|qarabalyq|KZ||5375|6206|N|
+sQahjavarestan||IR||3270|5184|N|
+sQana||LB||3321|3530|N|
+sQarchi Gak||AF||3704|6679|N|
+sQashar||KZ||5337|6287|N|
+sQazigund||IN||3364|7514|N|
+sQiancheng||CN||2719|10977|N|
+sQingjiang||CN||2928|10547|N|
+sQingliu||CN||2959|10533|N|
+sQinglong||CN|Çongçing|3017|10778|N|
+sQinglong||CN|Çongçing|2978|10614|N|
+sQiushan||CN||3436|10490|N|
+sQorovulbozor||UZ||3950|6479|N|
+sQorveh-ye Dargazin||IR||3531|4910|N|
+sQualicum Beach||CA||4935|-12444|N|
+sQuarrata||IT||4385|1098|N|
+sQuecholac||MX||1895|-9766|N|
+sQueensferry||GB||5599|-340|N|
+sQueenstown||NZ||-4503|16866|N|
+sQueluz||BR||-2254|-4477|N|
+sQuerfurt||DE||5138|1160|N|
+sQueréndaro||MX||1981|-10089|N|
+sQuesnel||CA||5298|-12249|N|
+sQuetigny||FR||4732|512|N|
+sQuezon||PH|Isabela|1731|12161|N|
+sQuinta do Anjo||PT||3857|-894|N|
+sQuiruvilca||PE||-797|-7820|N|
+sQuixabeira||BR||-1141|-4013|N|
+sQulukay||CN||4396|8166|N|
+sQushui||CN||3068|10802|N|
+sQuéven||FR||4779|-342|N|
+sKarkaralı|qarqaraly;karkaraly|KZ||4941|7547|M|
+sQaffin||PS||3243|3508|M|
+sQal'ah-ye Shahr||AF||3555|6557|M|
+sQalaqayın||AZ||3998|4848|M|
+sQaminis||LY||3166|2002|M|
+sQanawat||SY||3275|3661|M|
+sQandulah||LY||3254|2158|M|
+sQarne Shomeron||PS||3217|3508|M|
+sQaryat Umar al Mukhtar||LY||3263|2168|M|
+sQiaotou||CN|Çongçing|3011|10826|M|
+sQiaozi||CN||2941|10839|M|
+sQidu||CN||2677|11955|M|
+sQixing||CN||3068|10748|M|
+sQuail Hill||US||3365|-11778|M|
+sQuakertown||US||4044|-7534|M|
+sQuatiguá||BR||-2357|-4991|M|
+sQueensbury||GB||5377|-185|M|
+sQueijas||PT||3872|-926|M|
+sQueimada Nova||BR||-858|-4142|M|
+sQuepos||CR||943|-8416|M|
+sQuesería||MX||1939|-10357|M|
+sQuezon||PH|Palawan|924|11803|M|
+sQuibaxe||AO||-850|1459|M|
+sQuincy||US|Florida|3059|-8458|M|
+sQuincy-sous-Sénart||FR||4867|253|M|
+sQuinns Rocks||AU||-3167|11570|M|
+sQuinta de Tilcoco||CL||-3436|-7097|M|
+sQuinta do Gato||PT||4063|-862|M|
+sQuintanar del Rey||ES||3933|-193|M|
+sQuirihue||CL||-3628|-7254|M|
+sQusmuryn||KZ||5245|6462|M|
+sQuévy-le-Petit||BE||5037|394|M|
+sQabalan||PS||3210|3529|L|
+sQabilanbek||KZ||4149|6928|L|
+sQatanah||PS||3183|3512|L|
+sQingguang||CN||3920|11703|L|
+sQingyuan||CN|Çongçing|2895|10736|L|
+sQirah||LY||2759|1435|L|
+sQoroq||IR|Gülistan Eyaleti|3689|5471|L|
+sQotbabad||IR||2864|5364|L|
+sQuartier Militaire||MU||-2025|5760|L|
+sQubadlı||AZ||3934|4658|L|
+sQuebo||GW||1133|-1493|L|
+sQueen Mary Park||CA||5355|-11352|L|
+sQueens Park||AU||-3200|11595|L|
+sQuesnoy-sur-Deûle||FR||5071|300|L|
+sQuestembert||FR||4766|-245|L|
+sQueula||IN||1539|7399|L|
+sQuezon||PH||1401|12218|L|
+sQuilmaná||PE||-1295|-7638|L|
+sQuilo-quilo||PH||1386|12122|L|
+sQuincy||US|Vaşington|4723|-11985|L|
+sQuinhámel||GW||1189|-1586|L|
+sQuinpool District||CA||4464|-6360|L|
+sQuintana||BR||-2207|-5031|L|
+sQuinto di Treviso||IT||4564|1217|L|
+sQuixabá||BR||-772|-3785|L|
+sQuiévrain||BE||5041|368|L|
+sQal'eh Now Khaleseh||IR||3551|5152|K|
+sQaryat al Bayyadah||LY||3257|2125|K|
+sQasr Libiya||LY||3263|2142|K|
+sQeshlaq-e Pa'in||IR||3540|5158|K|
+sQiaotou Community||CN||2269|11381|K|
+sQihama||CN||3338|10199|K|
+sQilong||CN||2935|10722|K|
+sQingquan||CN|Çongçing|2880|10839|K|
+sQiongkulecun||CN||3809|8554|K|
+sQiryat Ye'arim||IL||3180|3510|K|
+sQuadrivio||IT||4062|1510|K|
+sQuang Loc||VN||1840|10577|K|
+sQuarto d'Altino||IT||4558|1237|K|
+sQuatre Cocos||MU||-2020|5777|K|
+sQueanbeyan||AU||-3535|14923|K|
+sQuebradillas||PR||1847|-6694|K|
+sQuechultenango||MX||1741|-9924|K|
+sQueen Village||US||3993|-7515|K|
+sQuerqueville||FR||4966|-169|K|
+sQuesada||ES||3784|-307|K|
+sQuiage||AO||-851|1495|K|
+sQuiberon||FR||4748|-312|K|
+sQuilchena||CA||4924|-12315|K|
+sQuilá||MX||2442|-10722|K|
+sQuinta del Cedro||MX||3244|-11707|K|
+sQuinto Barrio (Ejido Cahuacán)||MX||1962|-9942|K|
+sQuinzano d'Oglio||IT||4531|1001|K|
+sQuiévrechain||FR||5039|367|K|
+sQumbu||ZA||-3116|2887|K|
+sQaqortoq||GL||6072|-4604|J|
+sQeshlaq||IR||3564|5098|J|
+sQrendi||MT||3583|1446|J|
+sQuan Hanh||VN||1878|10565|J|
+sQuezon||PH|Nueva Vizcaya|1650|12127|J|
+sQuiindy||PY||-2598|-5723|J|
+sQuincy-Voisins||FR||4890|288|J|
+sQuinta de Santo António||PT||3865|-924|J|
+sQuinta do Sol||BR||-2385|-5213|J|
+sQuintana de la Serena||ES||3875|-567|J|
+sQuintín Arauz||MX||1837|-9321|J|
+sQumaym||JO||3257|3573|J|
+sQuorndon||GB||5274|-117|J|

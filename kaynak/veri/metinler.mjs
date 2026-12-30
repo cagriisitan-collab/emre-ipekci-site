@@ -19,9 +19,11 @@ export const METINLER = [
   ['d7p', '8. durak: Teslim', 'Alıntı', 'Lojistik bir ürünün ihtiyaç duyulduğu noktaya teslimi ile ancak son bulur.', 200],
   ['merakb', 'Konular', 'Başlık', 'Neyi merak ediyorsunuz?', 60],
   ['tezgahb', 'Araçlar', 'Başlık', 'Okumak\u00a0yetmez, deneyin', 60],
-  ['tezgahp', 'Araçlar', 'Metin', 'Derste ve stajda işe yarayacak dört araç. Hepsi tarayıcınızda çalışır, girdiğiniz bilgi hiçbir yere gitmez.', 240],
+  ['tezgahp', 'Araçlar', 'Metin', 'Derste ve stajda işe yarayacak hesaplar ve çizimler. Hepsi tarayıcınızda çalışır, girdiğiniz bilgi hiçbir yere gitmez.', 240],
   ['gemib', 'Gemi haritası', 'Başlık', 'Gemiler şu anda nerede?', 60],
   ['gemip', 'Gemi haritası', 'Metin', 'Karadeniz’den Süveyş’e, Samsun Limanı’ndan Şanghay’a, gemileri canlı haritada izleyin.', 240],
+  ['rotab', 'Rota kutusu', 'Başlık', 'Hangi yoldan gitsin?', 60],
+  ['rotap', 'Rota kutusu', 'Metin', 'Dünyanın iki noktasını yazın; deniz, demir, kara ve hava yolunu süresi ve karbon salımıyla karşılaştırın.', 240],
   ['sahab', 'Yazılar', 'Başlık', '{n}\u00a0yazı, {n}\u00a0konteyner', 60],
   ['sahap', 'Yazılar', 'Metin', 'Her kutu bir yazı, rengi konusu. Üstüne gelin ya da dokunun, içinde ne olduğunu görün.', 240],
   ['ogrencib', 'Öğrenciler', 'Başlık', 'Lojistik bölümünü mü düşünüyorsunuz?', 70],
@@ -37,3 +39,6 @@ export const METINLER = [
   ['sorun', 'Soru sor sayfası', 'Formun yanındaki not', 'Yoğun dönemlerde yanıt gecikebilir.', 200],
 ];
 export const METIN = Object.fromEntries(METINLER.map(([k, , , m]) => [k, m]));
+/** Değişen varsayılanlar: kayıtlı metin eskisinin aynısıysa hiç değiştirilmemiş sayılır, yenisi gösterilir */
+const ESKI = { tezgahp: 'Derste ve stajda işe yarayacak dört araç. Hepsi tarayıcınızda çalışır, girdiğiniz bilgi hiçbir yere gitmez.' };
+export const metinGuncel = (d) => { for (const k in ESKI) if (d[k] === ESKI[k]) d[k] = METIN[k]; return d; };

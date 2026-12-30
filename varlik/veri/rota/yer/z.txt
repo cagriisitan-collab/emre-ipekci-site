@@ -1,0 +1,961 @@
+lCape Town Limanı||ZA||-3392|1842|y|ZACPT
+lDurban Limanı||ZA||-2987|3107|y|ZADUR
+sZhengzhou||CN||3476|11365|w|
+sZhongshan||CN|Guangdong|2252|11338|v|
+lGqeberha Limanı|port elizabeth|ZA||-3395|2564|u|ZAPLZ
+lZeebrugge Limanı||BE||5133|320|u|BEZEE
+sZibo||CN||3679|11806|u|
+sZhuhai||CN|Guangdong|2228|11357|s|
+sZunyi||CN||2769|10691|s|
+sZapopan||MX||2072|-10339|q|
+sZhangjiagang||CN||3186|12054|q|
+sZhanjiang||CN||2123|11039|q|
+sZhaoqing||CN||2305|11246|q|
+sZhongwei||CN||3751|10519|p|
+sZigong||CN||2934|10478|p|
+sZamboanga|zamboanga city|PH||691|12207|o|
+sZaria||NG||1111|772|o|
+sZhu Cheng City||CN||3600|11940|o|
+sZhuzhou||CN||2783|11315|o|
+sZaozhuang||CN||3486|11755|n|
+sZhabei||CN||3126|12146|n|
+sZhenjiang|zhenjiang jiangsu|CN||3221|11946|n|
+sZhoushan||CN||2999|12220|n|
+sZiyang||CN||3012|10465|n|
+lMossel Bay Limanı||ZA||-3417|2215|m|ZAMZY
+lRichards Bay Limanı||ZA||-2881|3210|m|ZARCB
+lSaldanha Bay Limanı||ZA||-3303|1797|m|ZASDB
+sZaporijya|zaporizhzhya;zaporizhzhia;zaporiyhzhya|UA||4785|3512|m|
+sZaragoza||ES||4166|-88|m|
+sZengibar|zanzibar;zanzibar city|TZ||-616|3920|m|
+sZerka|zarqa;az zarqa|JO||3207|3609|m|
+sZhangjiakou||CN||4078|11487|m|
+sZhaotong||CN||2732|10372|m|
+sZhumadian||CN||3298|11403|m|
+lZirkuh Limanı||AE||2502|5300|m|AEZUR
+sZagreb||HR||4581|1598|l|
+sZhangzhou||CN||2451|11766|l|
+sZahidan|zahedan|IR||2950|6086|k|
+sZhangye||CN||3893|10045|k|
+sZhoukou||CN||3363|11463|k|
+sZhucheng||CN||3599|11940|k|
+sZagazig||EG||3059|3150|j|
+sZhangjiajie||CN||2913|11048|j|
+sZürih|zurich|CH||4737|855|j|
+hAbeid Amani Karume Havalimanı|zengibar;zanzibar;amani;karume|TZ|Zengibar|-622|3922|i|ZNZ
+hBrüksel Havalimanı|zaventem|BE|Zaventem|5090|448|i|BRU
+hDalian Zhoushuizi Havalimanı|zhoushuizi|CN||3897|12154|i|DLC
+hDjerba Zarzis Havalimanı|zarzis;mellita|TN|Mellita|3388|1078|i|DJE
+lEast London Limanı||ZA||-3303|2792|i|ZAELS
+hIxtapa-Zihuatanejo Havalimanı|zihuatanejo|MX||1760|-10146|i|ZIH
+hJezkazgan National Havalimanı|zhezkazgan;national|KZ||4771|6774|i|DZN
+hKing Abdulaziz Havalimanı|dhahran;zahran;abdulaziz|SA|Zahran|2627|5015|i|DHA
+hLa Araucanía Havalimanı|araucania;temuco|CL|Temuco|-3893|-7265|i|ZCO
+hLanzhou Zhongchuan Havalimanı|zhongchuan|CN||3652|10362|i|LHW
+hLjubljana Jože Pučnik Havalimanı|joze;zgornji brnik;pucnik|SI|Zgornji Brnik|4622|1446|i|LJU
+hOsmany Havalimanı|sylhet|BD|Sylhet|2496|9186|i|ZYL
+hQueenstown Havalimanı||NZ||-4502|16875|i|ZQN
+hSaint-Pierre Pierrefonds Havalimanı|pierrefonds;pierre|RE||-2132|5542|i|ZSE
+hSan Salvador Havalimanı|salvador|BS||2406|-7452|i|ZSA
+hShijiazhuang Zhengding Havalimanı|zhengding|CN||3828|11470|i|SJW
+lZaandam Limanı||NL||5243|483|i|NLZAA
+hZadar Havalimanı||HR||4410|1535|i|ZAD
+lZadar Limanı||HR||4412|1522|i|HRZAD
+hZagora Havalimanı||MA||3027|-586|i|OZG
+hZagreb Franjo Tuđman Havalimanı|velika gorica;tudman;franjo|HR|Velika Gorica|4574|1607|i|ZAG
+hZahidan Havalimanı|zahedan|IR||2948|6091|i|ZAH
+hZakynthos "Dionysios Solomos" Havalimanı|solomos;dionysios|GR||3775|2088|i|ZTH
+hZamboanga Havalimanı||PH||692|12206|i|ZAM
+lZamboanga Limanı|zamboanga city|PH||690|12207|i|PHZAM
+hZaragoza Havalimanı||ES||4167|-104|i|ZAZ
+lZaviye Limanı|az zawiya|LY||3280|1272|i|LYZAW
+hZayed Havalimanı|abu dabi;abu dhabi|AE|Abu Dabi|2444|5465|i|AUH
+hZenata – Messali El Hadj Havalimanı|hadj;messali|DZ||3501|-146|i|TLM
+sZencan|zanjan|IR||3668|4850|i|
+lZengibar Limanı|zanzibar;zanzibar city|TZ||-617|3918|i|TZZNZ
+hZhangjiajie Hehua Havalimanı|hehua|CN||2910|11044|i|DYG
+lZhangjiangang Limanı||CN||3197|12040|i|CNZJG
+lZhangzhou Limanı||CN||2468|11815|i|CNZZU
+lZhanjiang Limanı||CN||2120|11040|i|CNZNG
+hZhanjiang Wuchuan Havalimanı|wuchuan|CN||2148|11059|i|ZHA
+lZhapu Limanı||CN||3058|12108|i|CNZPU
+hZhengzhou Xinzheng Havalimanı|xinzheng|CN||3453|11385|i|CGO
+lZhoushan Limanı||CN||3000|12210|i|CNZOS
+hZhoushan Putuoshan Havalimanı|putuoshan|CN||2993|12236|i|HSN
+hZhuhai Jinwan Havalimanı|jinwan|CN||2201|11338|i|ZUH
+hZhukovsky Havalimanı|moskova;moscow|RU|Moskova|5555|3815|i|ZIA
+lZonguldak Limanı||TR||4146|3179|i|TRZON
+hZumbi dos Palmares Havalimanı|palmares;maceio|BR|Maceió|-951|-3579|i|MCZ
+hZvartnots Havalimanı|erivan;yerevan|AM|Erivan|4015|4440|i|EVN
+lZárate Limanı||AR||-3408|-5903|i|ARZAE
+hZürih Havalimanı|zurich|CH||4746|855|i|ZRH
+sZinder||NE||1381|899|h|
+sJitomir|zhytomyr;zhytomyra|UA||5026|2868|g|
+sZeytinburnu||TR|İstanbul|4099|2890|g|
+sZoucheng||CN||3540|11697|g|
+sZumpango||MX||1980|-9910|g|
+sZelenograd||RU||5598|3718|f|
+sZhubei|jhubei|TW||2484|12101|f|
+sZiguinchor||SN||1257|-1627|f|
+sZitong||CN||3018|10583|f|
+sZliten||LY||3247|1457|f|
+sZabrze||PL||5032|1879|e|
+sZamora de Hidalgo|zamora|MX||1998|-10229|e|
+sZango||AO||-901|1338|e|
+sZaoyang||CN||3213|11275|e|
+sZawiya||LY||3275|1273|e|
+sZhengding||CN||3815|11457|e|
+sZhenping||CN||3303|11223|e|
+sZhenzhou||CN||3228|11917|e|
+sZlatoust||RU||5517|5965|e|
+sZarichnyi||UA||5090|3481|d|
+sZemun||RS||4485|2040|d|
+sZenica||BA||4420|1790|d|
+sZhaodong||CN||4605|12596|d|
+sZhicheng||CN|Hubei|3030|11150|d|
+sZhulebino||RU||5570|3785|d|
+sZaanstad||NL||5245|481|c|
+sZabul|zabol|IR||3103|6149|c|
+sZacatecas||MX||2277|-10258|c|
+sZama||JP||3549|13939|c|
+sZhalantun|zalantun|CN||4801|12274|c|
+sZheleznodorozhnyy||RU|Moskova Oblastı|5574|3802|c|
+sZhoucun||CN||3682|11782|c|
+sZipaquirá||CO||502|-7400|c|
+sZugló||HU||4752|1911|c|
+sZwolle||NL||5251|609|c|
+sZyablikovo||RU||5562|3777|c|
+sZyuzino||RU||5566|3757|c|
+sJezkazgan|zhezqazghan;zhezkazgan|KZ||4779|6771|b|
+sZefta||EG||3071|3124|b|
+sZhanaozen||KZ||4334|5286|b|
+sZhaoyuan||CN|Şantung|3736|12041|b|
+sZhaozhou||CN||4571|12527|b|
+sZhonghe||CN|Çongçing|2845|10899|b|
+sZhongxiang||CN||3117|11258|b|
+sZhuji||CN||2972|12024|b|
+sZhujing||CN||3090|12116|b|
+sZielona Góra||PL||5194|1551|b|
+sZoetermeer||NL||5206|449|b|
+sZomba||MW||-1539|3532|b|
+sZonguldak||TR||4145|3179|b|
+sJeleznogorsk|zheleznogorsk|RU||5234|3536|a|
+sZaho|zaxo;zakho|IQ||3715|4269|a|
+sZahran|dhahran|SA||2629|5011|a|
+sZelenodolsk||RU||5584|4852|a|
+sZerakpur||IN||3066|7682|a|
+sZhaogezhuang||CN||3977|11841|a|
+sZhaoyuan||CN|Heilongjiang|4552|12508|a|
+sZheleznogorsk||RU||5625|9353|a|
+sZhongduo||CN||2885|10876|a|
+sZhonggulou||CN||3082|10838|a|
+sZhongshu||CN||2452|10377|a|
+sZhoujiaba||CN||3084|10837|a|
+sZhudong||TW||2473|12109|a|
+sZhukovsky||RU||5560|3812|a|
+sZiway||ET||793|3872|a|
+sZwickau||DE||5073|1249|a|
+sZárate||AR||-3410|-5902|a|
+sZaandam||NL||5244|483|Z|
+sZahir Pir||PK||2881|7052|Z|
+sZahle||LB||3385|3590|Z|
+sZaraza||VE||935|-6532|Z|
+sZarzis||TN||3350|1111|Z|
+sZhangzhai||CN||3462|11695|Z|
+sZhangzhuang||CN||3452|11701|Z|
+sZhaodun||CN||3430|11786|Z|
+sZhlobin||BY||5289|3002|Z|
+sZhoucheng||CN||3591|11631|Z|
+sZhuanghe||CN||3970|12299|Z|
+sZhuangyuan||CN||3731|12083|Z|
+sZlín||CZ||4923|1767|Z|
+sZrenjanin||RS||4538|2038|Z|
+sŽilina||SK||4922|1874|Z|
+sZacapa||GT||1497|-8953|Y|
+sZadar||HR||4412|1523|Y|
+sZagné||CI||621|-748|Y|
+sZahirabad||IN||1768|7761|Y|
+sZalaegerszeg||HU||4684|1684|Y|
+sZamora||ES||4151|-574|Y|
+sZamość||PL||5072|2325|Y|
+sZarechnyy||RU|Penza Oblastı|5320|4519|Y|
+sZarechnyy||RU|Penza Oblastı|5313|4658|Y|
+sZayed|zayed city|AE||2365|5371|Y|
+sZeist||NL||5209|523|Y|
+sZelenogorsk||RU|Krasnoyarsk Krayı|5611|9459|Y|
+sZhangji||CN||3414|11738|Y|
+sZhangjiachuan||CN||3499|10621|Y|
+sZhaobaoshan||CN||2997|12169|Y|
+sZhenlai||CN||4585|12320|Y|
+sZhicheng||CN|Zhejiang|3101|11991|Y|
+sZhijiang||CN||3042|11175|Y|
+sZiauddin Pur||IN||2871|7728|Y|
+sZográfos||GR||3798|2377|Y|
+sŻory||PL||5005|1870|Y|
+sZabid||YE||1420|4332|X|
+sZalău||RO||4720|2305|X|
+sZamoskvorech'ye||RU||5573|3763|X|
+sZaragoza||PH|Nueva Ecija|1545|12080|X|
+sZarand||IR||3081|5656|X|
+sZarinsk||RU||5371|8494|X|
+sZarrin Shahr||IR||3239|5138|X|
+sZawiercie||PL||5049|1942|X|
+sZehlendorf||DE||5243|1325|X|
+sZepu||CN||3819|7727|X|
+sZgierz||PL||5186|1941|X|
+sZhangfeng||CN||2419|9780|X|
+sZhaozhuang||CN||3474|11646|X|
+sZhawa||CN||3721|7963|X|
+sZhefang||CN||2427|9828|X|
+sZhigulevsk||RU||5340|4951|X|
+sZhob||PK||3134|6945|X|
+sZhongxin||CN||2662|10127|X|
+sZhongxing||CN|Jiangsu|3370|11868|X|
+sZhujiajiao||CN||3111|12106|X|
+sZhutuo||CN||2902|10585|X|
+sZhuyi||CN||3103|10939|X|
+sZhuzhai||CN||3476|11681|X|
+sZibihu||CN||2611|9995|X|
+sZile||TR|Tokat|4030|3589|X|
+sZinacantepec||MX||1928|-9973|X|
+sZizhuang||CN||3436|11749|X|
+sZouerat||MR||2274|-1247|X|
+sZushi||JP||3529|13958|X|
+sZvishavane||ZW||-2033|3007|X|
+sZvyahel||UA||5059|2761|X|
+sZürich (Kreis 11)||CH||4742|852|X|
+sŻoliborz||PL||5227|2099|X|
+sŽižkov||CZ||5008|1445|X|
+hBathurst Havalimanı|south tetagouche|CA|South Tetagouche|4763|-6574|W|ZBF
+hBella Bella Havalimanı||CA||5219|-12816|W|ZEL
+hCapitán Av. Selin Zeitun Lopez Havalimanı|riberalta;selin;zeitun;lopez|BO|Riberalta|-1101|-6608|W|RIB
+hCañal Bajo Carlos Hott Siebert Havalimanı|hott;bajo;carlos;siebert;osorno|CL|Osorno|-4061|-7306|W|ZOS
+hChabahar Konarak Havalimanı|konarak|IR||2544|6038|W|ZBR
+hGeneral Leobardo C. Ruiz Havalimanı|leobardo;zacatecas;ruiz|MX|Zacatecas|2289|-10269|W|ZCL
+hGuardia Marina Zañartu Havalimanı|puerto williams;marina;zanartu|CL|Puerto Williams|-5493|-6763|W|WPU
+hHeringsdorf Havalimanı|zirchow|DE|Zirchow|5388|1415|W|HDF
+hHuaihua Zhijiang Havalimanı|zhijiang|CN||2744|10970|W|HJJ
+hInuvik Mike Zubko Havalimanı|mike;zubko|CA||6830|-13348|W|YEV
+hJuancho E. Yrausquin Havalimanı|zion s hill;yrausquin|BQ|Zion's Hill|1765|-6322|W|SAB
+hMasset Havalimanı||CA||5403|-13212|W|ZMT
+hNewman Havalimanı||AU||-2342|11980|W|ZNE
+hNoumérat - Moufdi Zakaria Havalimanı|zakaria;moufdi;el atteuf|DZ|El Atteuf|3238|379|W|GHA
+hPichoy Havalimanı|valdivia|CL|Valdivia|-3965|-7309|W|ZAL
+hPlaya de Oro Havalimanı|manzanillo|MX|Manzanillo|1914|-10456|W|ZLO
+hRomeu Zema Havalimanı|araxa;zema|BR|Araxá|-1956|-4696|W|AAX
+hSandy Lake Havalimanı|lake|CA||5306|-9334|W|ZSJ
+hShaikh Zaid Havalimanı|zaid;rahim yar khan|PK|Rahim Yar Khan|2838|7028|W|RYK
+hShuozhou Zirun Havalimanı|zirun|CN||3927|11269|W|SZH
+hTazadit Havalimanı|zouerate|MR|Zouérate|2276|-1248|W|OUZ
+sZaafarana||EG||2911|3266|W|
+sZacapu||MX||1982|-10179|W|
+hZafer Havalimanı|altintas|TR|Altıntaş|3911|3013|W|KZR
+sZagora||MA||3033|-584|W|
+sZajecar||RS||4390|2226|W|
+sZaranj||AF||3096|6186|W|
+hZarzaitine - In Aménas Havalimanı|in amenas;amenas|DZ||2805|964|W|IAM
+sZavolzh'ye||RU||5664|4339|W|
+sZduńska Wola||PL||5160|1894|W|
+hZhalantun Genghis Khan Havalimanı|genghis;khan|CN||4787|12277|W|NZL
+hZhangjiakou Ningyuan Havalimanı|ningyuan|CN||4074|11493|W|ZQZ
+hZhangye Ganzhou Havalimanı|ganzhou|CN||3880|10068|W|YZY
+hZhaotong Zhaoyang Havalimanı|zhaoyang|CN||2721|10369|W|ZAT
+sZhengji||CN||3444|11704|W|
+sZhenxi||CN||2990|10746|W|
+sZhetiqara|zhitikara|KZ||5219|6120|W|
+hZhigansk Havalimanı||RU||6680|12336|W|ZIX
+sZhigou||CN||3592|11922|W|
+hZhob Havalimanı|fort sandeman|PK|Fort Sandeman|3136|6946|W|PZH
+sZhonghe||CN|Çongçing|3118|10813|W|
+hZhongwei Shapotou Havalimanı|shapotou|CN||3757|10515|W|ZHY
+sZhushan||TW||2376|12068|W|
+hZielona Góra-Babimost Havalimanı|nowe kramsko;babimost;gora|PL|Nowe Kramsko|5214|1580|W|IEG
+hZiguinchor Havalimanı||SN||1256|-1628|W|ZIG
+hZinder Havalimanı||NE||1378|898|W|ZND
+hZomin Havalimanı||UZ||4001|6841|W|OMN
+sZongo||CD||434|1859|W|
+hZonguldak Çaycuma Havalimanı|caycuma|TR||4151|3209|W|ONQ
+sZouila||TN||3550|1106|W|
+sZouzhuang||CN||3460|11805|W|
+hZunyi Maotai Havalimanı|maotai|CN||2796|10644|W|WMT
+hZunyi Xinzhou Havalimanı|xinzhou|CN||2781|10725|W|ZYI
+sZuénoula||CI||743|-605|W|
+sZwijndrecht||NL||5182|463|W|
+hZyryanka Havalimanı||RU||6575|15089|W|ZKP
+sZürich (Kreis 3)||CH||4736|850|W|
+sZürich (Kreis 9)||CH||4738|848|W|
+sZacatecoluca||SV||1351|-8887|V|
+sZacatelco||MX||1922|-9824|V|
+sZainsk||RU||5532|5207|V|
+sZaio||MA||3494|-273|V|
+sZeghanghane||MA||3516|-300|V|
+sZelenokumsk||RU||4441|4388|V|
+sZhancheng||CN||3418|11776|V|
+sZhaojia||CN||3108|10841|V|
+sZhetysay||KZ||4078|6833|V|
+sZhiping||CN||2926|10636|V|
+sZhonghe||CN|Yünnan|2506|9840|V|
+sZhovti Vody||UA||4835|3350|V|
+sZhuhai||CN|Çongçing|2937|10588|V|
+sZhutang||CN||2272|9981|V|
+sZhuyuan||CN|Çongçing|3130|10926|V|
+sZira||IN||3097|7499|V|
+sZugdidi||GE||4251|4187|V|
+sZutphen||NL||5214|620|V|
+sZvolen||SK||4857|1915|V|
+sZwedru||LR||607|-814|V|
+sZé Doca||BR||-327|-4566|V|
+sZürich (Kreis 10)||CH||4741|850|V|
+sŻary||PL||5164|1514|V|
+sŻyrardów||PL||5205|2045|V|
+sJarkent|zharkent|KZ||4417|8001|U|
+sZacatlán||MX||1994|-9796|U|
+sZaida||PK||3406|7247|U|
+sZaidpur||IN||2683|8133|U|
+sZalinjay||SD||1291|2347|U|
+sZamania||IN||2542|8356|U|
+sZapala||AR||-3890|-7007|U|
+sZapotlanejo||MX||2062|-10307|U|
+sZaqatala||AZ||4163|4664|U|
+sZarhalol||TJ||3746|6817|U|
+sZarqan||IR||2977|5272|U|
+sZegoua||ML||1049|-565|U|
+sZentsujicho||JP||3423|13378|U|
+sZgorzelec||PL||5115|1501|U|
+sZhakou||CN||2171|10948|U|
+sZhangatas||KZ||4356|6973|U|
+sZhelou||CN||2497|10582|U|
+sZhmerynka||UA||4904|2811|U|
+sZhong'ao||CN||2976|10567|U|
+sZhonghe||CN|Hainan|1974|10934|U|
+sZhoujia||CN||3042|10754|U|
+sZhuxi||CN|Çongçing|2954|10567|U|
+sZima||RU||5392|10204|U|
+sZiniaré||BF||1258|-130|U|
+sZintan||LY||3193|1225|U|
+sZiyang Chengguanzhen||CN||3252|10853|U|
+sZnamensk||RU||4858|4573|U|
+sZnojmo||CZ||4886|1605|U|
+sZorgo|zorgho|BF||1225|-62|U|
+sZug||CH||4717|852|U|
+sZuvare|zuwarah;zuwara|LY||3293|1208|U|
+sZweibrücken||DE||4925|737|U|
+sZáběhlice||CZ||5006|1450|U|
+sZürich (Kreis 7)||CH||4737|858|U|
+sŻywiec||PL||4969|1919|U|
+sJeleznogorsk-İlimski|zheleznogorsk ilimskiy;zheleznogorsk ilimsky|RU||5658|10413|T|
+sZagor'ye||RU||5558|3767|T|
+sZakopane||PL||4930|1995|T|
+sZaliohouan||CI||680|-624|T|
+sZaltbommel||NL||5181|524|T|
+sZambezi||ZM||-1354|2310|T|
+sZanandore||BI||-325|3011|T|
+sZanesville||US||3994|-8201|T|
+sZarechnyy||RU|Sverdlovsk Oblastı|5681|6133|T|
+sZarya||RU||5576|3810|T|
+sZarzal||CO||439|-7607|T|
+sZaventem||BE||5088|447|T|
+sZavodoukovsk||RU||5650|6655|T|
+sZawyat an Nwacer||MA||3338|-762|T|
+sZawyat ech Cheikh||MA||3264|-592|T|
+sZeitz||DE||5105|1214|T|
+sZelino||MK||4198|2106|T|
+sZernograd||RU||4685|4031|T|
+sZevenaar||NL||5193|607|T|
+sZeya||RU||5374|12726|T|
+sZhengxing||CN||2946|10613|T|
+sZheshan||CN||3615|11895|T|
+sZhifeng||CN||2965|10578|T|
+sZhongshan||CN|Kansu|3494|10588|T|
+sZhongxing New Village||TW||2396|12069|T|
+sZhuyang||CN||2906|10594|T|
+sZighout Youcef||DZ||3653|671|T|
+sZionsville||US||3995|-8626|T|
+sZirndorf||DE||4944|1095|T|
+sZittau||DE||5090|1481|T|
+sZlatopil||UA||4938|3622|T|
+sZolotonosha||UA||4967|3204|T|
+sZomin Shaharchasi||UZ||3996|6840|T|
+sZouan-Hounien||CI||692|-821|T|
+sZouma||CN|Çongçing|3057|10844|T|
+sZuitai||CN||3333|10560|T|
+sZunheboto||IN||2597|9452|T|
+sZürich (Kreis 12)||CH||4740|858|T|
+sZürich (Kreis 2)||CH||4734|852|T|
+sZürich (Kreis 4) / Aussersihl||CH||4738|852|T|
+sZürich (Kreis 6)||CH||4739|854|T|
+sZürich (Kreis 9) / Altstetten||CH||4739|849|T|
+sŻagań||PL||5162|1531|T|
+sZabrat||AZ||4048|4994|S|
+sZabré||BF||1118|-63|S|
+sZacatepec||MX|Morelos|1865|-9919|S|
+sZacualtipán||MX||2065|-9866|S|
+sZafar||UZ||4098|6890|S|
+sZafarwal||PK||3234|7490|S|
+sZalun||MM||1748|9556|S|
+sZambrów||PL||5299|2224|S|
+sZapotiltic||MX||1963|-10342|S|
+sZaragoza||CO||749|-7487|S|
+sZaragoza||GT||1465|-9089|S|
+sZarautz||ES||4328|-217|S|
+sZaraysk||RU||5476|3888|S|
+sZdolbuniv||UA||5052|2625|S|
+sZedelgem||BE||5114|314|S|
+sZee Kone||MM||1695|9610|S|
+sZekeriya||TR|İstanbul|4120|2903|S|
+sZemoura||DZ||3572|76|S|
+sZeribet el Oued||DZ||3468|651|S|
+sZhangaqorghan||KZ||4391|6725|S|
+sZhanhe||CN||2686|10091|S|
+sZheleznovodsk||RU||4414|4300|S|
+sZhongchao||CN||2614|10922|S|
+sZhoubai||CN||2953|10882|S|
+sZhouqu Chengguanzhen||CN||3378|10436|S|
+sZhouzhuang||CN||3112|12084|S|
+sZhuojiacun||MO||2216|11356|S|
+sZhuxi||CN|Çongçing|3112|10829|S|
+sZikhron Ya'aqov||IL||3257|3495|S|
+sZion||US||4245|-8783|S|
+sZnamyanka||UA||4872|3266|S|
+sZolochiv||UA|Lviv Oblastı|4981|2490|S|
+sZottegem||BE||5087|381|S|
+sZou||CI||698|-780|S|
+sZumpango del Río||MX||1765|-9953|S|
+sZungeru||NG||981|615|S|
+sZuru||NG||1144|523|S|
+sZverevo||RU||4803|4012|S|
+sZwevegem||BE||5081|334|S|
+sZărnești||RO|Brașov ili|4556|2532|S|
+sZąbki||PL||5229|2111|S|
+sDzuunharaa|zuunkharaa|MN||4885|10646|R|
+sZacoalco de Torres||MX||2023|-10357|R|
+sZakiyah||SY||3333|3616|R|
+sZaouiet Sousse||TN||3579|1063|R|
+sZaprešić||HR||4586|1581|R|
+sZastron||ZA||-3030|2708|R|
+sZavety Il'icha||RU|Moskova Oblastı|5604|3785|R|
+sZağvan|zaghouan|TN||3640|1014|R|
+sZeerust||ZA||-2554|2608|R|
+sZeewolde||NL||5233|554|R|
+sZele||BE||5107|404|R|
+sZelenchukskaya||RU||4385|4159|R|
+sZemst||BE||5098|446|R|
+sZerbst||DE||5197|1209|R|
+sZestaponi||GE||4211|4303|R|
+sZhendong||CN||3119|10840|R|
+sZhirnovsk||RU||5098|4478|R|
+sZhongshan||CN|Çongçing|2886|10634|R|
+sZhongzhai||CN||3319|10442|R|
+sZhosaly||KZ||4549|6408|R|
+sZhuantang||CN||2890|10667|R|
+sZhukovka||RU||5353|3373|R|
+sZhuoshui||CN||2930|10877|R|
+sZhuravlivka||UA||5001|3627|R|
+sZinguédéssé||BF||1225|-158|R|
+sZinjibar||YE||1313|4538|R|
+sZinvié||BJ||662|236|R|
+sZishui||CN||3141|10831|R|
+sZonhoven||BE||5099|537|R|
+sZubia||ES||3712|-358|R|
+sZuhres||UA||4801|3827|R|
+sZwijndrecht||BE||5122|433|R|
+sZülpich||DE||5069|665|R|
+sZürich (Kreis 11) / Oerlikon||CH||4741|854|R|
+sZürich (Kreis 3) / Sihlfeld||CH||4737|851|R|
+sZürich (Kreis 6) / Unterstrass||CH||4740|854|R|
+sZłotów||PL||5336|1704|R|
+sŽabovřesky||CZ||4921|1657|R|
+sŽatec||CZ||5033|1355|R|
+sŽidenice||CZ||4920|1665|R|
+sŽďár nad Sázavou||CZ||4956|1594|R|
+sDzuunmod|zuunmod|MN||4771|10695|Q|
+sZachary||US||3065|-9116|Q|
+sZafra||ES||3843|-642|Q|
+sZamora||EC||-406|-7895|Q|
+sZandvoort||NL||5237|453|Q|
+sZapolyarnyy||RU||6943|3081|Q|
+sZaragoza||MX|Puebla|1977|-9756|Q|
+sZarumilla||PE||-350|-8027|Q|
+sZaslawye||BY||5401|2727|Q|
+sZaysan||KZ||4747|8487|Q|
+sZaïbo||CI||699|-667|Q|
+sZelenogradsk||RU||5496|2048|Q|
+sZemio||CF||503|2514|Q|
+sZengfu||CN||2951|10699|Q|
+sZeralda||DZ||3671|284|Q|
+sZeramedine||TN||3558|1073|Q|
+sZeulenroda-Triebes||DE||5065|1198|Q|
+sZhaoxing||CN||2591|10918|Q|
+sZhen'an||CN||3115|10832|Q|
+sZherdevka||RU||5185|4145|Q|
+sZhongba||CN||3404|10503|Q|
+sZhongling||CN||2830|10896|Q|
+sZhouxi||CN||2648|10792|Q|
+sZhushan||CN|Çongçing|3073|10827|Q|
+sZhuzilin||CN||2254|11402|Q|
+sZielonka||PL||5230|2116|Q|
+sZigon||MM||1834|9562|Q|
+sZimnicea||RO||4366|2536|Q|
+sZimovniki||RU||4715|4247|Q|
+sZinacatepec||MX||1834|-9725|Q|
+sZinapécuaro de Figueroa||MX||1986|-10083|Q|
+sZir Ab||IR||3618|5297|Q|
+sZola Predosa||IT||4449|1122|Q|
+sZolder||BE||5102|531|Q|
+sZossen||DE||5222|1345|Q|
+sZoukougbeu||CI||676|-686|Q|
+sZumarraga||PH||1164|12484|Q|
+sZuunmod||MN||4771|10695|Q|
+sZvenigorod||RU||5573|3686|Q|
+sZvenyhorodka||UA||4908|3096|Q|
+sZvečan||XK||4291|2084|Q|
+sZytkavicy||BY||5222|2786|Q|
+sZé||BJ||678|230|Q|
+sZéaglo||CI||656|-782|Q|
+sZürich (Kreis 10) / Höngg||CH||4740|850|Q|
+sZürich (Kreis 10) / Wipkingen||CH||4740|853|Q|
+sZürich (Kreis 11) / Affoltern||CH||4742|851|Q|
+sZürich (Kreis 11) / Seebach||CH||4742|855|Q|
+sZürich (Kreis 2) / Wollishofen||CH||4734|853|Q|
+sZürich (Kreis 8)||CH||4735|856|Q|
+sZürich (Kreis 9) / Albisrieden||CH||4737|849|Q|
+sZłotoryja||PL||5113|1592|Q|
+sŻabbar||MT||3588|1454|Q|
+sŽiar nad Hronom||SK||4859|1885|Q|
+sAtasu|zhangaarqa|KZ||4869|7164|P|
+sZag||MA||2802|-929|P|
+sZagoréta||CI||668|-615|P|
+sZaguiéta||CI||679|-606|P|
+sZaltan||LY||3295|1187|P|
+sZangguy||CN||3728|7877|P|
+sZaouia Ait Ishak||MA||3276|-573|P|
+sZaozersk||RU||6940|3245|P|
+sZara||TR|Sivas|3990|3776|P|
+sZareh Sharan|zarghun shahr;zarghun shar|AF||3285|6845|P|
+sZavidovići||BA||4445|1815|P|
+sZavitinsk||RU||5011|12944|P|
+sZavodskoy||RU||4346|13228|P|
+sZavolzhsk||RU||5748|4214|P|
+sZbarazh||UA||4966|2578|P|
+sZdzieszowice||PL||5042|1812|P|
+sZegban||CI||516|-559|P|
+sZehak||IR||3089|6168|P|
+sZehdenick||DE||5298|1333|P|
+sZelenodolsk||UA||4755|3366|P|
+sZelenogorsk||RU|Sankt Petersburg|6020|2970|P|
+sZemamra||MA||3262|-870|P|
+sZephyrhills||US||2823|-8218|P|
+sZeulenroda||DE||5065|1198|P|
+sZhabinka||BY||5220|2401|P|
+sZhalagash||KZ||4508|6468|P|
+sZhangzi||CN||3903|12273|P|
+sZhashkiv||UA||4925|3010|P|
+sZhengyang||CN||2946|10879|P|
+sZhisheng||CN||2937|10565|P|
+sZhonggang||CN||3152|10887|P|
+sZhovkva||UA||5006|2397|P|
+sZiama Mansouria||DZ||3667|548|P|
+sZimapan||MX||2074|-9938|P|
+sZiro||IN||2759|9384|P|
+sZizur Mayor||ES||4279|-169|P|
+sZlote Lany||PL||4981|1907|P|
+sZmiiv||UA||4970|3636|P|
+sZnamenskoye||RU|Omsk Oblastı|5713|7383|P|
+sZofío||ES||4038|-372|P|
+sZolote||UA||4870|3852|P|
+sZouan||CI||655|-760|P|
+sZouma||CN|Çongçing|2942|10846|P|
+sZubin Potok||XK||4291|2069|P|
+sZulte||BE||5092|345|P|
+sZunil||GT||1478|-9148|P|
+sZábřeh||CZ||4988|1687|P|
+sZürich (Kreis 3) / Alt-Wiedikon||CH||4736|851|P|
+sZürich (Kreis 4) / Hard||CH||4738|851|P|
+sZąbkowice Śląskie||PL||5059|1681|P|
+sZłocieniec||PL||5353|1601|P|
+sŻabianka-Wejhera-Jelitkowo-Tysiąclecia||PL||5442|1857|P|
+sŻnin||PL||5285|1772|P|
+sŽivinice||BA||4445|1865|P|
+sQuissico|zavala|MZ||-2472|3474|O|
+sZagarolo||IT||4184|1282|O|
+sZajas||MK||4161|2094|O|
+sZakamensk||RU||5038|10329|O|
+sZakrzów||PL||5117|1714|O|
+sZakynthos||GR||3778|2090|O|
+sZala||AO||-784|1406|O|
+sZalanga||NG||1061|1018|O|
+sZamiin Uud||MN||4372|11191|O|
+sZandhoven||BE||5121|466|O|
+sZango||NG||1305|849|O|
+sZaprudnya||RU||5657|3743|O|
+sZarach||IR||3199|5423|O|
+sZaragoza||SV||1359|-8929|O|
+sZaranou||CI||643|-336|O|
+sZaruma||EC||-369|-7961|O|
+sZaspa-Młyniec||PL||5439|1860|O|
+sZaspa-Rozstaje||PL||5440|1861|O|
+sZata||CI||688|-540|O|
+sZella-Mehlis||DE||5066|1066|O|
+sZellik||BE||5088|427|O|
+sZelzate||BE||5119|381|O|
+sZemetchino||RU||5350|4262|O|
+sZetel||DE||5342|797|O|
+sZetland||AU||-3391|15121|O|
+sZeven||DE||5330|928|O|
+sZevio||IT||4537|1113|O|
+sZgorzelisko||PL||5114|1713|O|
+sZhdanivka||UA||4815|3826|O|
+sZhetybay||KZ||4359|5210|O|
+sZhifang||CN||3373|10548|O|
+sZhongfeng||CN||2890|10644|O|
+sZhongmiao||CN||3277|10535|O|
+sZhongtang||CN||2961|10883|O|
+sZhufo||CN||2922|10850|O|
+sZhukov||RU||5502|3674|O|
+sZimatlán de Álvarez||MX||1687|-9678|O|
+sZlaté Moravce||SK||4839|1840|O|
+sZmeinogorsk||RU||5116|8219|O|
+sZnamenka||RU|Oryol Oblastı|5290|3598|O|
+sZofingen||CH||4729|795|O|
+sZonnebeke||BE||5087|299|O|
+sZorritos||PE||-368|-8068|O|
+sZoualet||MA||3394|-547|O|
+sZriba-Village||TN||3634|1025|O|
+sZschopau||DE||5075|1308|O|
+sZuidwijk||NL||5188|449|O|
+sZuyevka||RU||5840|5113|O|
+sZvenigovo||RU||5597|4802|O|
+sZwönitz||DE||5063|1281|O|
+sZymna Voda||UA||4983|2388|O|
+sZérégbo||CI||707|-791|O|
+sZündorf||DE||5087|705|O|
+sZürich (Kreis 12) / Hirzenbach||CH||4740|859|O|
+sZürich (Kreis 5)||CH||4739|852|O|
+sŻejtun||MT||3586|1453|O|
+sŻurrieq||MT||3583|1448|O|
+sZa Yat Kwin||MM||1715|9631|N|
+sZaadi||CI||633|-574|N|
+sZaandijk||NL||5247|481|N|
+sZabaykal'sk||RU||4965|11733|N|
+sZacatepec||MX|Puebla|1927|-9753|N|
+sZacualpa||GT||1503|-9088|N|
+sZadonsk||RU||5239|3893|N|
+sZafarabad||IN||2570|8273|N|
+sZafferana Etnea||IT||3768|1510|N|
+sZahed Shahr||IR||2875|5380|N|
+sZaki Biam||NG||751|961|N|
+sZalari||RU||5356|10251|N|
+sZall-Herr||AL||4139|1983|N|
+sZalukokoazhe||RU||4390|4321|N|
+sZambakro||CI||673|-541|N|
+sZambrano||CO||975|-7482|N|
+sZangué||CI||643|-536|N|
+sZaozyorni|zaozyornyy;zaozyorny|RU||5596|9471|N|
+sZapadnaya Dvina||RU||5626|3207|N|
+sZaragoza||MX|Veracruz|1796|-9464|N|
+sZaragoza||MX|Coahuila|2849|-10092|N|
+sZardob||AZ||4022|4771|N|
+sZarechnyy||RU|Buryatya|5185|10752|N|
+sZav'yalovo||RU||5284|8092|N|
+sZavety Il'icha||RU|Habarovsk Krayı|4903|14026|N|
+sZay Kone East||MM||1688|9611|N|
+sZayukovo||RU||4362|4333|N|
+sZbraslav||CZ||4998|1439|N|
+sZefyri||GR||3807|2372|N|
+sZeuthen||DE||5235|1362|N|
+sZeydabad||IR||2960|5554|N|
+sZhangmianyi||CN||3515|10623|N|
+sZheshart||RU||6207|4957|N|
+sZhongliao||TW||2411|12054|N|
+sZhovtneve||UA||4873|3752|N|
+sZhydachiv||UA||4938|2414|N|
+sZibashahr||IR||3238|5157|N|
+sZierbena||ES||4335|-308|N|
+sZierikzee||NL||5165|392|N|
+sZillah|zella|LY||2855|1754|N|
+sZindah Jan||AF||3434|6175|N|
+sZinkiv||UA||5021|3436|N|
+sZirefuxiati||CN||3822|7703|N|
+sZiębice||PL||5060|1704|N|
+sZlatni Pyasatsi||BG||4328|2804|N|
+sZnamenskoye||RU|Çeçenistan|4368|4513|N|
+sZoersel||BE||5127|471|N|
+sZollikofen||CH||4700|746|N|
+sZorleni||RO||4627|2772|N|
+sZoroyo||CI||590|-665|N|
+sZoshigaya||JP||3572|13972|N|
+sZoukouboué||CI||711|-678|N|
+sZubova Polyana||RU||5408|4284|N|
+sZuchwil||CH||4720|757|N|
+sZumarraga||ES||4309|-231|N|
+sZvezdnyy||RU||5773|5631|N|
+sZwiesel||DE||4902|1324|N|
+sZymohiria||UA||4859|3894|N|
+sZyrya||AZ||4037|5029|N|
+sZéga||CI||650|-642|N|
+sZürich (Kreis 12) / Schwamendingen-Mitte||CH||4741|857|N|
+sZürich (Kreis 3) / Friesenberg||CH||4736|850|N|
+sZürich (Kreis 4) / Langstrasse||CH||4738|853|N|
+sZürich (Kreis 5) / Gewerbeschule||CH||4738|853|N|
+sZürich (Kreis 6) / Oberstrass||CH||4739|855|N|
+sZürich (Kreis 7) / Hottingen||CH||4737|856|N|
+sZürich (Kreis 7) / Witikon||CH||4736|859|N|
+sŻuromin||PL||5307|1991|N|
+sŻychlin||PL||5224|1963|N|
+sŽupanja||HR||4508|1870|N|
+sZabalj||RS||4537|2006|M|
+sZabré||CI||531|-628|M|
+sZacapoaxtla||MX||1987|-9759|M|
+sZagoryanskiy||RU||5593|3796|M|
+sZalaszentgrót||HU||4694|1708|M|
+sZalesovo||RU||5399|8474|M|
+sZalishchyky||UA||4864|2573|M|
+sZalla||ES||4323|-313|M|
+sZangbawa||CN||3488|10386|M|
+sZangiabad||IR||3041|5692|M|
+sZaouiat Djedidi||TN||3664|1057|M|
+sZaoxia||CN||2269|11380|M|
+sZaporizhzhya-Live||UA||4787|3521|M|
+sZargan-e Karaneh||IR||3137|4876|M|
+sZarzir||IL||3273|3521|M|
+sZastavna||UA||4852|2584|M|
+sZaterechnyy||RU||4479|4521|M|
+sZavodske||UA||5040|3340|M|
+sZawadzkie||PL||5061|1848|M|
+sZayam||AZ||4090|4589|M|
+sZayda||MA||3282|-496|M|
+sZaza del Medio||CU||2200|-7937|M|
+sZazeran||IR||3260|5150|M|
+sZea||VE||838|-7178|M|
+sZell||DE||4869|806|M|
+sZell am See||AT||4732|1280|M|
+sZelów||PL||5146|1922|M|
+sZhanibek|zhanybek|KZ||4942|4685|M|
+sZhanpu||CN||2984|10764|M|
+sZhatay||RU||6216|12983|M|
+sZheleznodorozhnyy||RU|İrkutsk Oblastı|5791|10278|M|
+sZhezkent||KZ||5093|8136|M|
+sZhibek Zholy||KZ||4148|6936|M|
+sZhongqiao||CN||2933|10730|M|
+sZia'abad||IR||3599|4945|M|
+sZillmere||AU||-2736|15304|M|
+sZiplignan||CI||645|-584|M|
+sZirara||MA||3424|-574|M|
+sZirl||AT||4727|1124|M|
+sZizhao||CN||3053|10794|M|
+sZlatna||RO||4611|2323|M|
+sZlíčín||CZ||5006|1429|M|
+sZnamenka||RU|Tambov Oblastı|5242|4143|M|
+sZohoa||CI||632|-616|M|
+sZolochiv||UA|Harkiv Oblastı|5027|3598|M|
+sZomergem||BE||5112|356|M|
+sZona Colonial||DO||1847|-6989|M|
+sZorneding||DE||4808|1182|M|
+sZorzor||LR||778|-943|M|
+sZounké||BJ||662|253|M|
+sZoutleeuw||BE||5083|510|M|
+sZuhres-2||UA||4802|3830|M|
+sZumaia||ES||4329|-225|M|
+sZvornik||BA||4439|1910|M|
+sZwanenburg||NL||5238|475|M|
+sZwenkau||DE||5122|1233|M|
+sZwoleń||PL||5136|2159|M|
+sZékrézinssou||CI||707|-428|M|
+sZürich (Kreis 2) / Enge||CH||4736|853|M|
+sŽepče||BA||4443|1804|M|
+sZacamulpa||MX||1936|-9933|L|
+sZacapechpan||MX||1905|-9835|L|
+sZadawa||NG||1145|1037|L|
+sZagorje ob Savi||SI||4613|1500|L|
+sZanfouénou||CI||671|-411|L|
+sZangilan||AZ||3908|4666|L|
+sZanica||IT||4564|969|L|
+sZanè||IT||4572|1145|L|
+sZaodrou||CI||716|-718|L|
+sZaojiacheng||CN||3928|11744|L|
+sZaokskiy||RU||5473|3740|L|
+sZaouiet Kountech||TN||3563|1077|L|
+sZaragoza||PH|Pangasinan|1639|11994|L|
+sZarah Sharan||AF||3315|6879|L|
+sZarichne||UA|Rivne Oblastı|5181|2613|L|
+sZaural'skiy||RU||5479|6124|L|
+sZavetnoye||RU||4712|4389|L|
+sZavidovo||RU||5653|3653|L|
+sZboriv||UA||4966|2514|L|
+sZbąszyń||PL||5225|1593|L|
+sZehkalut||IR||2779|5859|L|
+sZelenoborskiy||RU||6684|3236|L|
+sZellingen||DE||4990|982|L|
+sZemer||IL||3237|3503|L|
+sZempoala||MX||1992|-9867|L|
+sZermatt||CH||4602|775|L|
+sZhabari i Ultë||XK||4287|2084|L|
+sZhagulu||CN||3465|10318|L|
+sZhangwan||CN||2671|11959|L|
+sZheleznodorozhnyy||RU|Çelyabinsk Oblastı|5510|6155|L|
+sZholymbet||KZ||5174|7171|L|
+sZhulyany||UA||5039|3044|L|
+sZhumysker||KZ||4933|4940|L|
+sZhuyuan||CN|Guangdong|2254|11402|L|
+sZichem||BE||5100|498|L|
+sZierenberg||DE||5137|930|L|
+sZikisso||CI||606|-570|L|
+sZimatepec||MX||1942|-9816|L|
+sZingem||BE||5090|365|L|
+sZirc||HU||4726|1787|L|
+sZiéagui||CI||556|-691|L|
+sZlatograd||BG||4138|2510|L|
+sZmeyskaya||RU||4334|4416|L|
+sZolakar||AM||4013|4538|L|
+sZongolica||MX||1867|-9700|L|
+sZonlé I||CI||736|-777|L|
+sZorynsk||UA||4841|3862|L|
+sZougouzoa||CI||621|-659|L|
+sZouhounou||CI||661|-329|L|
+sZovuni||AM||4023|4451|L|
+sZubtsov||RU||5618|3459|L|
+sZuidhorn||NL||5325|640|L|
+sZundert||NL||5147|466|L|
+sZusmarshausen||DE||4840|1060|L|
+sZutendaal||BE||5093|558|L|
+sZwijnaarde||BE||5100|371|L|
+sZwingenberg||DE||4972|861|L|
+sZéalé||CI||699|-816|L|
+sZépréguhé||CI||691|-637|L|
+sZéribéri||CI||538|-544|L|
+sZürich (Kreis 7) / Fluntern||CH||4738|856|L|
+sZürich (Kreis 7) / Hirslanden||CH||4736|857|L|
+sŻarów||PL||5094|1649|L|
+sŻmigród||PL||5147|1691|L|
+sŻukowo||PL||5434|1836|L|
+sŽelezný Brod||CZ||5064|1525|L|
+sŽeliezovce||SK||4805|1865|L|
+sZa'tarah||PS||3167|3526|K|
+sZacháro||GR||3748|2165|K|
+sZadioa||CI||643|-640|K|
+sZagh Marz||IR||3680|5330|K|
+sZagon||RO||4577|2612|K|
+sZaguinasso||CI||1005|-636|K|
+sZahia||CI||692|-658|K|
+sZahirogbeu||CI||676|-688|K|
+sZaigrayevo||RU||5183|10826|K|
+sZakarékro||CI||511|-560|K|
+sZakuéoua||CI||625|-651|K|
+sZalegoshch||RU||5290|3689|K|
+sZamboanguita||PH||910|12320|K|
+sZanaga||CG||-285|1383|K|
+sZaouiet Medien||TN||3677|909|K|
+sZaouiet ed Debarh||DZ||2970|71|K|
+sZapatoca||CO||682|-7327|K|
+sZaragoza||MX|Meksika|1915|-9964|K|
+sZarasai||LT||5573|2625|K|
+sZarat||TN||3367|1035|K|
+sZarech'ye||RU||5569|3739|K|
+sZarichne||UA|Dnipropetrovsk Oblastı|4873|3531|K|
+sZarnaq||IR||3809|4708|K|
+sZavodskoy||KZ||5247|7202|K|
+sZavoronezhskoye||RU||5288|4055|K|
+sZawoja||PL||4964|1954|K|
+sZdvinsk||RU||5470|7867|K|
+sZeeland||US||4281|-8602|K|
+sZeil||DE||5001|1059|K|
+sZeithain||DE||5133|1334|K|
+sZeitlarn||DE||4908|1211|K|
+sZel'va||BY||5315|2481|K|
+sZelenivka||UA||4672|3266|K|
+sZelhem||NL||5201|635|K|
+sZell im Wiesental||DE||4771|785|K|
+sZelo Buon Persico||IT||4541|943|K|
+sZephyrhills West||US||2823|-8221|K|
+sZero Branco||IT||4560|1216|K|
+sZetea||RO||4638|2537|K|
+sZhangaqala||KZ||4922|5029|K|
+sZhirnov||RU||4817|4113|K|
+sZhizdra||RU||5375|3474|K|
+sZhongping||CN||2842|10913|K|
+sZhongshan||CN|Guangdong|2255|11392|K|
+sZhongxing||CN|Guangdong|2258|11394|K|
+sZhongyi||CN||3009|10833|K|
+sZhushan||CN|Çongçing|3072|10757|K|
+sZhuyuan||CN|Kansu|3389|10470|K|
+sZhympity||KZ||5026|5260|K|
+sZilair||RU||5223|5744|K|
+sZimmerman||US||4544|-9359|K|
+sZimmern ob Rottweil||DE||4817|859|K|
+sZitlala||MX||1769|-9919|K|
+sZitlaltépec||MX||1920|-9791|K|
+sZlatitsa||BG||4272|2413|K|
+sZmiyevka||RU||5267|3638|K|
+sZoar||ZA||-3350|2144|K|
+sZogno||IT||4579|966|K|
+sZollikon||CH||4734|857|K|
+sZona Industriale||IT||4085|1428|K|
+sZorya||UA||4599|2969|K|
+sZraluo||CI||757|-589|K|
+sZschorlau||DE||5057|1265|K|
+sZsámbék||HU||4755|1872|K|
+sZubří||CZ||4947|1809|K|
+sZuera||ES||4187|-79|K|
+sZuid-Scharwoude||NL||5269|481|K|
+sZuiderburen||NL||5317|584|K|
+sZuni||IT||4122|1413|K|
+sZuni Pueblo||US||3507|-10885|K|
+sZuogaimanma||CN||3500|10305|K|
+sZuya||UA||4505|3432|K|
+sZvecka||RS||4464|2016|K|
+sZvoriştea||RO||4783|2628|K|
+sZwevezele||BE||5104|321|K|
+sZykovo||RU||5596|9316|K|
+sZyryanskoye||RU||5683|8663|K|
+sZákamenné||SK||4939|1929|K|
+sZürich (Kreis 1)||CH||4737|854|K|
+sZürich (Kreis 8) / Mühlebach||CH||4736|856|K|
+sZăneşti||RO||4682|2655|K|
+sZărneşti||RO|Buzău ili|4530|2687|K|
+sZłotniki||PL||5114|1689|K|
+sŽamberk||CZ||5009|1647|K|
+sŽarnovica||SK||4848|1872|K|
+sŽebětín||CZ||4921|1649|K|
+sŽeljezno Polje||BA||4440|1794|K|
+sZa'abeel||AE||2523|5530|J|
+sZagórz||PL||4951|2227|J|
+sZahesi||GE||4182|4475|J|
+sZakharivka||UA||4733|2975|J|
+sZandberg||NL||5157|478|J|
+sZaouiet Azmour||TN||3692|1101|J|
+sZapata||US||2691|-9927|J|
+sZapfendorf||DE||5002|1093|J|
+sZavrč||SI||4639|1605|J|
+sZbąszynek||PL||5224|1582|J|
+sZebrzydowice||PL||4988|1861|J|
+sZeelst||NL||5142|542|J|
+sZelarino||IT||4552|1221|J|
+sZelenikovo||MK||4188|2159|J|
+sZelenogorskiy||RU||5503|8700|J|
+sZemeş||RO||4658|2642|J|
+sZephyrhills South||US||2821|-8219|J|
+sZgornja Hajdina||SI||4641|1584|J|
+sZgornja Kungota||SI||4664|1561|J|
+sZgornje Gorje||SI||4638|1407|J|
+sZgornje Jezersko||SI||4639|1451|J|
+sZhaksy||KZ||5191|6732|J|
+sZharrëz||AL||4071|1965|J|
+sZhelezinka||KZ||5354|7531|J|
+sZhigalovo||RU||5481|10516|J|
+sZi Byu Gon||MM||1674|9592|J|
+sZlynka||RU||5243|3174|J|
+sZnamyanka Druha||UA||4871|3260|J|
+sZogbodoua||CI||573|-631|J|
+sZokoguhé-Didéguhé||CI||707|-646|J|
+sZons||DE||5112|684|J|
+sZreče||SI||4638|1538|J|
+sZrnovci||MK||4186|2244|J|
+sZürich (Kreis 12) / Saatlen||CH||4741|856|J|
+sŻebbuġ||MT||3607|1424|J|
+sŻołynia||PL||5016|2231|J|
+sŽabljak||ME||4315|1912|J|
+sŽalec||SI||4625|1516|J|
+sŽelezniki||SI||4622|1417|J|
+sŽetale||SI||4627|1583|J|
+sŽiri||SI||4604|1411|J|
+sŽužemberk||SI||4583|1493|J|

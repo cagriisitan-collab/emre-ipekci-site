@@ -1,0 +1,912 @@
+lBaltimore Limanı||US||3927|-7658|y|USBAL
+lBoston Limanı||US||4235|-7105|y|USBOS
+lHouston Limanı||US||2968|-9502|y|USHOU
+lLos Angeles Limanı||US||3375|-11825|y|USLAX
+lNew Orleans Limanı||US||2995|-9005|y|USMSY
+lNew York Limanı||US||4067|-7414|y|USNYC
+lNorfolk Limanı|virginia beach|US||3685|-7630|y|USORF
+lOakland Limanı|san jose|US||3782|-12233|y|USOAK
+lOdessa Limanı|odesa|UA||4648|3073|y|UAODS
+lPhiladelphia Limanı||US||3995|-7513|y|USPHL
+lSeattle Limanı||US||4760|-12233|y|USSEA
+lCharleston Limanı||US||3278|-7992|u|USCHS
+lHonolulu Limanı||US||2130|-15787|u|USHNL
+lJacksonville Limanı|jacksonville florida|US||3032|-8165|u|USJAX
+lKocaeli Limanı|umraniye|TR||4076|2972|u|TRIZT
+lLong Beach Limanı|los angeles|US||3377|-11818|u|USLGB
+lMiami Limanı||US||2578|-8018|u|USMIA
+lMontevideo Limanı||UY||-3490|-5622|u|UYMVD
+lSavannah Limanı||US||3208|-8108|u|USSAV
+lTacoma Limanı||US||4728|-12242|u|USTIW
+lUmm Kasr Limanı|basra|IQ||3003|4795|u|IQUQR
+sUrumçi|urumqi;rumqi wulumqi|CN||4380|8760|u|
+lGalveston Limanı|houston|US||2932|-9478|q|USGLS
+lMobile Limanı||US||3068|-8812|q|USMOB
+lPortland Limanı||US||4552|-12267|q|USPDX
+lSivastopol Limanı|sevastopol|UA||4462|3353|q|UASVP
+lÇornomorsk Limanı|illichivsk;odessa|UA||4630|3065|q|UAILK
+sUfa||RU||5474|5597|o|
+sUlsan||KR||3554|12932|o|
+sUlan Batur|ulan bator;ulaanbaatar|MN||4791|10688|n|
+lBeaumont Limanı||US||3008|-9408|m|USBPT
+lBremerton Limanı|seattle|US||4757|-12265|m|USPWT
+lBridgeport Limanı|bridgeport stamford|US||4117|-7318|m|USBDR
+lCorpus Christi Limanı||US||2782|-9740|m|USCRP
+lHilo Limanı||US||1973|-15507|m|USITO
+lMakassar Limanı|ujung pandang;kota makassar ujung pandang|ID||-513|11940|m|IDUPG
+lNewport News Limanı|virginia beach|US||3697|-7643|m|USNNS
+lPort Arthur Limanı||US||2983|-9397|m|USPOA
+lPort Everglades Limanı|miami|US||2610|-8012|m|USPEF
+lPortland Limanı||US||4367|-7025|m|USPWM
+lProvidence Limanı||US||4180|-7140|m|USPVD
+lSan Diego Limanı|tijuana|US||3272|-11718|m|USSAN
+lTampa Limanı|tampa st petersburg|US||2792|-8245|m|USTPA
+lUbe Limanı|ube ko;fukuoka|JP||3393|13123|m|JPUBJ
+lUddevalla Limanı||SE||5833|1188|m|SEUDD
+lUlsan Limanı|busan|KR||3545|12940|m|KRUSN
+lVancouver Limanı|portland|US||4563|-12268|m|USVAN
+lWilmington Limanı|philadelphia|US||3973|-7555|m|USILG
+lWilmington Limanı||US||3423|-7795|m|USILM
+sUlyanovsk|ul yanovsk|RU||5433|4839|l|
+sÜmraniye||TR|İstanbul|4102|2912|l|
+sUberlândia||BR||-1892|-4828|k|
+sUcda|oujda;taza|MA||3468|-191|k|
+sUjjain||IN||2318|7578|k|
+sUlanqab||CN||4099|11313|k|
+sUlhasnagar||IN||1922|7315|k|
+sUtsunomiya||JP||3657|13988|k|
+sÜsküdar||TR|İstanbul|4102|2901|k|
+sUdaipur||IN|Racasthan|2459|7371|j|
+sUijeongbu|uijeongbu si|KR||3774|12705|j|
+sUvira||CD||-340|2914|j|
+sUyo||NG||505|793|j|
+sÜsküp|skopje|MK||4200|2143|j|
+lAberdeen Limanı||US||4698|-12382|i|USGHR
+lAdak Limanı|adak naval air station|US||5187|-17663|i|USAXK
+lAkkerman Limanı|belgorod dnestrovsky|UA||4618|3038|i|UABGD
+hAl-Ula Havalimanı||SA||2648|3812|i|ULH
+lAnacortes Limanı||US||4852|-12262|i|USOTS
+lAstoria Limanı||US||4620|-12383|i|USAST
+hBaikal Havalimanı|ulan ude|RU|Ulan Ude|5181|10744|i|UUD
+lBangor Limanı||US||4480|-6877|i|USBGR
+lBath Limanı||US||4392|-6982|i|USBTH
+lBaton Rouge Limanı||US||3045|-9118|i|USBTR
+lBellingham Limanı||US||4875|-12250|i|USBLI
+lBerdiansk Limanı|berdyansk|UA||4675|3678|i|UAERD
+lBrownsville Limanı||US||2595|-9740|i|USBRO
+lBrunswick Limanı||US||3115|-8150|i|USSSI
+hBuyant-Ukhaa Havalimanı|ukhaa;ulan batur;ulaanbaatar|MN|Ulan Batur|4784|10677|i|ULN
+lCordova Limanı||US||6055|-14577|i|USCDV
+lDutch Harbor Limanı|dutch|US||5390|-16653|i|USDUT
+lEureka Limanı||US||4080|-12418|i|USEKA
+lEverett Limanı||US||4800|-12222|i|USPAE
+lFernandina Beach Limanı||US||3068|-8147|i|USFEB
+hGeneral Ulpiano Paez Havalimanı|paez;salinas la libertad;ulpiano|EC|Salinas/La Libertad|-221|-8099|i|SNC
+lGloucester Limanı||US||4260|-7067|i|USGLC
+lGulfport Limanı||US||3035|-8908|i|USGPT
+lHerson Limanı|kherson|UA||4662|3260|i|UAKHE
+hHewanorra Havalimanı|vieux fort|LC|Vieux Fort|1373|-6095|i|UVF
+hJoya Andina Havalimanı|quijarro;andina|BO|Quijarro|-2044|-6686|i|UYU
+lJuneau Limanı||US||5830|-13442|i|USJNU
+lKawaihae Limanı||US||2003|-15583|i|USKWH
+lKefe Limanı|feodosiya|UA||4502|3543|i|UAFEO
+lKerç Limanı|kerch|UA||4535|3648|i|UAKEH
+lKetchikan Limanı||US||5533|-13165|i|USKTN
+hKetta Havalimanı|quetta|PK||3025|6694|i|UET
+lKey West Limanı||US||2455|-8182|i|USEYW
+hKobe Havalimanı||JP||3463|13522|i|UKB
+lKodiak Limanı||US||5778|-15240|i|USADQ
+lLake Charles Limanı||US||3022|-9325|i|USLCH
+lLeonardo Limanı||US||4043|-7407|i|USDOJ
+lLongview Limanı||US||4613|-12293|i|USLOG
+hMahaçkale Uytash Havalimanı|uytash;makhachkala|RU||4282|4765|i|MCX
+hManshuk Mametova Havalimanı|uralsk;mametova|KZ|Uralsk|5115|5154|i|URA
+lMarcus Hook Limanı||US||3982|-7542|i|USMAH
+lMare Island Limanı||US||3810|-12227|i|USMI8
+hMariscal Sucre Havalimanı|sucre;quito|EC|Quito|-13|-7835|i|UIO
+lMariupol Limanı||UA||4708|3757|i|UAMPW
+lMonterey Limanı||US||3662|-12188|i|USMY3
+lMıkolayiv Limanı|mykolaiv;mykolayiv|UA||4695|3198|i|UANLV
+lNawiliwili Bay Limanı||US||2195|-15935|i|USNIJ
+lNew Bedford Limanı||US||4163|-7092|i|USNBD
+lNew Haven Limanı||US||4123|-7292|i|USHVN
+lNew London Limanı||US||4135|-7208|i|USNLO
+lNewport Limanı||US||4150|-7133|i|USNPT
+lNome Limanı||US||6450|-16542|i|USOME
+lOlympia Limanı||US||4705|-12290|i|USOLM
+hOskemen Havalimanı|ust kamenogorsk|KZ||5004|8250|i|UKK
+lPanama City Limanı||US||3013|-8565|i|USPFN
+lPascagoula Limanı||US||3035|-8857|i|USPGL
+lPensacola Limanı||US||3040|-8722|i|USPNS
+hPerugia San Francesco d'Assisi – Umbria Havalimanı|assisi;umbria;francesco|IT||4310|1251|i|PEG
+lPetersburg Limanı||US||5682|-13295|i|USPSG
+lPivdennıy Limanı|yuzhnyy|UA||4660|3102|i|UAYZE
+lPort Allen Limanı||US||2190|-15958|i|USPAL
+lPort Angeles Limanı||US||4812|-12343|i|USCLM
+lPort Manatee Limanı||US||2763|-8257|i|USPME
+lPort Neches Limanı||US||3000|-9395|i|USPON
+lPort St Joe Limanı||US||2982|-8532|i|USPSJ
+lPort Townsend Limanı||US||4812|-12275|i|USTWD
+lPortsmouth Limanı||US||4308|-7075|i|USPSM
+lQuincy Limanı||US||4225|-7097|i|USMQI
+lSalem Limanı||US||4252|-7088|i|USSLM
+hSamui Havalimanı|na thon|TH|Na Thon|955|10006|i|USM
+lSearsport Limanı||US||4445|-6892|i|USSRP
+lSeward Limanı||US||6010|-14943|i|USSWD
+lSitka Limanı||US||5705|-13533|i|USSIT
+lSouth Bend Limanı||US||4667|-12378|i|USACJ
+lSouthwest Pass Limanı||US||2845|-9070|i|USSW8
+lSt. James Limanı||US||2998|-9083|i|USSNJ
+hSultan Hasanuddin Havalimanı|makassar;hasanuddin|ID|Makassar|-508|11955|i|UPG
+lTexas City Limanı||US||2938|-9492|i|USTXT
+lTiverton Limanı||US||4163|-7122|i|USTIV
+hU-Tapao–Rayong–Pattaya Havalimanı|pattaya;rayong;tapao|TH||1268|10100|i|UTP
+hUcda Angads Havalimanı|ahl angad;angads|MA|Ahl Angad|3479|-193|i|OUD
+hUdon Thani Havalimanı|thani|TH||1739|10279|i|UTH
+hUfa Havalimanı||RU||5456|5587|i|UFA
+hUlan Batur Chinggis Khaan Havalimanı|chinggis;batur;khaan;ulaanbaatar|MN||4765|10682|i|UBN
+sUlan Ude||RU||5183|10760|i|
+hUmeå Havalimanı||SE||6379|2028|i|UME
+lUmeå Limanı|umea hamn|SE||6370|2035|i|SEUME
+lUmm Said Limanı||QA||2492|5157|i|QAUMS
+sUmuahia||NG||552|749|i|
+hUrgenç Havalimanı|urgench|UZ||4158|6064|i|UGC
+hUrumçi Tianshan Havalimanı|tianshan;urumqi|CN||4391|8748|i|URC
+lUshuaia Limanı||AR||-5482|-6830|i|ARUSH
+lUstka Limanı||PL||5458|1685|i|PLUST
+sUtrecht||NL||5209|512|i|
+lUtö Limanı||FI||5978|2137|i|FIUTO
+lUusikaupunki Limanı||FI||6080|2140|i|FIUKI
+sUşak||TR||3867|2941|i|
+lWashington Limanı|washington d c|US||3887|-7703|i|USWAS
+lWeehawken Limanı||US||4077|-7402|i|USWJQ
+lWrangell Limanı||US||5647|-13238|i|USWRG
+lWrightsville Limanı||US||3422|-7782|i|USWGC
+lYonkers Limanı||US||4093|-7390|i|USYON
+hYujno-Sahalinsk Havalimanı|sahalinsk;yuzhno sakhalinsk|RU||4689|14272|i|UUS
+lÜmmü'l-Kayveyn Limanı|umm al qaywayn|AE||2558|5558|i|AEQIW
+lÜnye Limanı||TR||4114|3729|i|TRUNY
+hÜsküp Havalimanı|ilinden|MK|Ilinden|4196|2162|i|SKP
+sKariega|uitenhage|ZA||-3376|2540|h|
+sOral|ural sk|KZ||5125|5143|h|
+sUberaba||BR||-1975|-4793|h|
+sUruapan||MX||1942|-10206|h|
+sUíge||AO||-761|1506|h|
+sÖskemen|ust kamenogorsk|KZ||4997|8261|h|
+sUlu Bedok||SG||133|10393|g|
+sUluberiya||IN||2248|8810|f|
+sUpper West Side||US||4079|-7398|f|
+sUbe||JP||3394|13125|e|
+sUgep||NG||581|808|e|
+sUji||JP||3489|13580|e|
+sUnaizah||SA||2610|4400|e|
+sUngaran||ID||-714|11040|e|
+sUppsala||SE||5986|1764|e|
+sUrayasu||JP||3566|13990|e|
+sUdupi||IN||1333|7475|d|
+sUeda||JP||3640|13828|d|
+sUlanhot|ulan hot|CN||4608|12208|d|
+sUmarkot||PK||2536|6974|d|
+sUnnao||IN||2655|8049|d|
+sUrdaneta||PH||1598|12057|d|
+sUrgenç|urganch;urgench|UZ||4155|6063|d|
+sUrsynów||PL||5215|2105|d|
+sUssuriysk||RU||4380|13196|d|
+sUbon Ratchathani||TH||1524|10485|c|
+sUdon Thani||TH||1742|10279|c|
+sUlm||DE||4840|999|c|
+sUmeå||SE||6383|2026|c|
+sUruguaiana||BR||-2975|-5709|c|
+sUruma||JP||2638|12786|c|
+sUsera||ES||4039|-370|c|
+sUbá||BR||-2112|-4294|b|
+sUdgir||IN||1839|7712|b|
+sUhta|ukhta|RU||6357|5369|b|
+sUjgorod|uzhhorod|UA||4862|2229|b|
+sUllyul||KP||3851|12519|b|
+sUmm Qasr||IQ||3004|4792|b|
+sUmuarama||BR||-2377|-5332|b|
+sUniversal City||US|Kaliforniya|3414|-11835|b|
+sUpata||VE||802|-6241|b|
+sUppal Kalan||IN||1741|7856|b|
+sUrasoe||JP||2626|12773|b|
+sUromi||NG||670|633|b|
+sUbatuba||BR||-2343|-4507|a|
+sUdine||IT||4607|1324|a|
+sUnaí||BR||-1636|-4691|a|
+sUnch'on-up||KP||3857|12543|a|
+sUndok||KP||4252|13033|a|
+sUshirombo||TZ||-349|3196|a|
+sUsolye-Sibirskoye|usol ye sibirskoye|RU||5275|10365|a|
+sUst-İlimsk|ust ulimsk|RU||5800|10266|a|
+sÚjpest||HU||4757|1908|a|
+sÚstí nad Labem||CZ||5066|1403|a|
+sUbud||ID||-851|11527|Z|
+sUccle||BE||5080|434|Z|
+sUdhampur||IN||3292|7514|Z|
+sUghelli||NG||549|600|Z|
+sUkunda||KE||-429|3956|Z|
+sUlu Tiram||MY||160|10382|Z|
+sUman||UA||4875|3022|Z|
+sUngsang||KR||3541|12917|Z|
+sUnion City||US|Kaliforniya|3760|-12202|Z|
+sUpland||US||3410|-11765|Z|
+sUshiku||JP||3597|14013|Z|
+sÜnye||TR|Ordu|4114|3729|Z|
+sUalog||PH||1057|12339|Y|
+sUdumalaippettai||IN||1059|7725|Y|
+sUeno-ebisumachi||JP||3476|13613|Y|
+sUga||NG||594|708|Y|
+sUiwang||KR||3737|12695|Y|
+sUnion City||US|New Jersey|4078|-7402|Y|
+sUnião dos Palmares||BR||-916|-3603|Y|
+sUnna||DE||5154|769|Y|
+sUpington||ZA||-2845|2126|Y|
+sUpper Gilgil||KE||-21|3627|Y|
+sUrla||TR|İzmir|3832|2676|Y|
+sUrun-Islampur||IN||1705|7427|Y|
+sUsta Muhammad||PK||2818|6804|Y|
+sUtica||US||4310|-7523|Y|
+sUwajima||JP||3322|13256|Y|
+sUxbridge||GB||5155|-48|Y|
+sUyovu||TZ||-328|3153|Y|
+sUzice||RS||4386|1985|Y|
+sÜrgüt|urgut shahri|UZ||3942|6726|Y|
+sUbauro||PK||2816|6973|X|
+sUjhani||IN||2800|7901|X|
+sUki||JP||3262|13066|X|
+sUllagaram||IN||1298|8020|X|
+sUllal||IN||1281|7486|X|
+sUmm Ruwaba||SD||1291|3122|X|
+sUmm al Qaywayn|umm al quwain city;umm al quwain|AE||2556|5556|X|
+sUmm el Fahm||IL||3252|3515|X|
+sUmred||IN||2085|7932|X|
+sUna||IN|Gucerat|2082|7104|X|
+sUnion||US|New Jersey|4070|-7426|X|
+sUniversity Heights||CA||5214|-10658|X|
+sUniversity of Texas||US||3029|-9774|X|
+sUniversitäts- und Hansestadt Greifswald||DE||5409|1340|X|
+sUnião da Vitória||BR||-2623|-5109|X|
+sUnjha||IN||2380|7239|X|
+sUpleta||IN||2174|7028|X|
+sUptown||US||4197|-8765|X|
+sUreña||VE||792|-7244|X|
+sUriangato||MX||2014|-10118|X|
+sUritsk||RU||5984|3018|X|
+sUshuaia||AR||-5481|-6832|X|
+sUsulután||SV||1334|-8844|X|
+sUtrera||ES||3719|-578|X|
+sUttaradit||TH||1763|10009|X|
+sUzlovaya||RU||5398|3816|X|
+hAkwa Ibom Havalimanı|uyo;ibom|NG|Uyo|487|809|W|QUO
+hBilorai Havalimanı|bilogai|ID|Bilogai|-374|13703|W|UGU
+hBouarfa Havalimanı||MA||3251|-198|W|UAR
+hBulgan Havalimanı||MN||4885|10348|W|UGA
+hBügülme Havalimanı|bugulma|RU||5464|5280|W|UUA
+hCommander in Chief of FALINTIL, Kay Rala Xanana Gusmão, Havalimanı|gusmao;xanana;falintil;chief;rala;suai|TL|Suai|-930|12529|W|UAI
+hConcord-Padgett Havalimanı|padgett|US||3539|-8071|W|USA
+hDomingo Faustino Sarmiento Havalimanı|faustino;san juan;sarmiento|AR|San Juan|-3157|-6842|W|UAQ
+hEl Caraño Havalimanı|carano;quibdo|CO|Quibdó|569|-7664|W|UIB
+hEl Ubeyd Havalimanı|el obeid;ubeyd|SD||1315|3023|W|EBD
+hFrancisco B. Reyes Havalimanı|coron;reyes|PH|Coron|1212|12010|W|USU
+hGeneral Urquiza Havalimanı|urquiza;parana|AR|Paraná|-3179|-6048|W|PRA
+hGulu Havalimanı||UG||281|3227|W|ULU
+hGurayat Havalimanı||SA||3141|3728|W|URY
+hIndian Mountain LRRS Havalimanı|lrrs;utopia creek;mountain|US|Utopia Creek|6599|-15370|W|UTO
+hK. D. Matanzima Havalimanı|matanzima;mthatha|ZA|Mthatha|-3155|2867|W|UTT
+hKumejima Havalimanı||JP||2636|12671|W|UEO
+hKuressaare Havalimanı||EE||5823|2251|W|URE
+hLensk Havalimanı||RU||6072|11483|W|ULK
+hMaharana Pratap Havalimanı|udaipur;pratap|IN|Udaipur|2462|7390|W|UDR
+hMário de Almeida Franco Havalimanı|franco;uberaba;almeida|BR|Uberaba|-1977|-4796|W|UBA
+hNortheast Florida Havalimanı|st augustine;florida|US|St Augustine|2996|-8134|W|UST
+hNovi Urengoy Havalimanı|urengoy;novy urengoy|RU||6607|7652|W|NUX
+hNyala Havalimanı||SD||1205|2496|W|UYL
+hOuvéa Havalimanı||NC||-2064|16657|W|UVE
+hPhu Cat Havalimanı|quy nohn|VN|Quy Nohn|1396|10904|W|UIH
+hPirineus - la Seu d'Urgel Havalimanı|urgel;la seu d urgell pyrenees and andorra|ES|La Seu d'Urgell Pyrenees and Andorra|4234|141|W|LEU
+hProfessor Urbano Ernesto Stumpf Havalimanı|ernesto;urbano;sao jose dos campos;stumpf|BR|São José dos Campos|-2323|-4586|W|SJK
+hPurdue University Havalimanı|west lafayette;university|US|West Lafayette|4041|-8694|W|LAF
+hQuelimane Havalimanı||MZ||-1786|3687|W|UEL
+hQuilpie Havalimanı||AU||-2661|14425|W|ULP
+hQuincy Baldwin Field Havalimanı|field;baldwin|US||3994|-9119|W|UIN
+hRaiatea Havalimanı|uturoa|PF|Uturoa|-1672|-15147|W|RFP
+hRanong Havalimanı||TH||978|9859|W|UNN
+hRubem Berta Havalimanı|uruguaiana;berta|BR|Uruguaiana|-2978|-5704|W|URG
+hSanta Elena de Uairén Havalimanı|elena;uairen|VE||455|-6115|W|SNV
+hSurat Thani Havalimanı|thani|TH||913|9914|W|URT
+hTen. Cel. Aviador César Bombonato Havalimanı|cesar;uberlandia;bombonato;aviador|BR|Uberlândia|-1888|-4823|W|UDI
+hTom Madsen Havalimanı|madsen;unalaska|US|Unalaska|5390|-16654|W|DUT
+hUbon Ratchathani Havalimanı|ratchathani|TH||1525|10487|W|UBP
+sUcu Seles||AO||-1141|1431|W|
+hUgolny Yuri Ryktheu Havalimanı|ryktheu;yuri;anadyr|RU|Anadyr|6473|17774|W|DYR
+hUhta Havalimanı|ukhta|RU||6357|5380|W|UCT
+sUiju||KP||4020|12453|W|
+hUlaangom Havalimanı||MN||5007|9194|W|ULO
+hUlanqab Jining Havalimanı|jining|CN||4113|11311|W|UCB
+hUlsan Havalimanı||KR||3559|12935|W|USN
+hUlyanovsk Baratayevka Havalimanı|baratayevka|RU||5427|4823|W|ULV
+hUlyanovsk Vostochny Havalimanı|cherdakly;vostochny|RU|Cherdakly|5440|4880|W|ULY
+sUmarkhed||IN||1960|7769|W|
+hUmaru Musa Yar'adua Havalimanı|musa;katsina;adua|NG|Katsina|1301|766|W|DKA
+sUmeki||JP||3167|13038|W|
+hUnalakleet Havalimanı||US||6389|-16080|W|UNK
+hUnion Island Havalimanı|island|VC||1260|-6141|W|UNI
+hUniversity of Illinois Willard Havalimanı|savoy;illinois;willard|US|Savoy|4004|-8828|W|CMI
+sUnião||BR||-459|-4286|W|
+sUnnan||JP||3524|13290|W|
+sUntolovo||RU||6001|3021|W|
+sUozu||JP||3680|13740|W|
+hUpington Havalimanı||ZA||-2840|2126|W|UTN
+sUpper Bicutan||PH||1450|12105|W|
+sUpper Hutt||NZ||-4114|17505|W|
+hUray Havalimanı||RU||6010|6483|W|URJ
+sUrbandale||US||4163|-9371|W|
+hUri Michaeli Haifa Havalimanı|hayfa;michaeli;haifa|IL|Hayfa|3281|3504|W|HFA
+hUrmia Havalimanı||IR||3767|4507|W|OMH
+sUrsus||PL||5220|2088|W|
+hUruapan - Licenciado y General Ignacio Lopez Rayon Havalimanı|rayon;ignacio;licenciado;lopez|MX||1940|-10204|W|UPN
+sUruará||BR||-372|-5374|W|
+sUruaçu||BR||-1452|-4914|W|
+hUshuaia - Malvinas Argentinas Havalimanı|argentinas;malvinas|AR||-5484|-6830|W|USH
+hUsiminas Havalimanı|ipatinga|BR|Ipatinga|-1947|-4249|W|IPN
+sUsinsk||RU||6601|5753|W|
+hUsinsk Havalimanı||RU||6600|5737|W|USK
+sUst-Kut||RU||5680|10579|W|
+hUst-Kut Havalimanı||RU||5686|10573|W|UKX
+sUst-Labinsk||RU||4521|3969|W|
+hUst-Nera Havalimanı|nera|RU||6455|14312|W|USR
+hUtarom Havalimanı|kaimana|ID|Kaimana|-364|13370|W|KNG
+sUtengule||TZ||-890|3333|W|
+hUtkela Havalimanı|bhawanipatna|IN|Bhawanipatna|2010|8318|W|UKE
+sUttar Char Fasson||BD||2223|9071|W|
+sUzgen||KG||4077|7330|W|
+hVelikiy Ustyug Havalimanı|ustyug|RU||6079|4626|W|VUS
+hWiley Post Will Rogers Memorial Havalimanı|post;utqiagvik;memorial;will;rogers|US|Utqiaġvik|7129|-15677|W|BRW
+hYamaguchi Ube Havalimanı|ube|JP||3393|13128|W|UBJ
+hYulinshi Yuyang Havalimanı|yuyang|CN||3836|10959|W|UYN
+hÖlgii Mongolei Havalimanı|mongolei|MN||4899|8992|W|ULG
+sUchaly||RU||5436|5944|V|
+sUchqurghon Shahri||UZ||4111|7208|V|
+sUgliç|uglich|RU||5752|3832|V|
+sUlianópolis||BR||-374|-4749|V|
+sUmi||JP||3357|13051|V|
+sUmm Ghuwaylinah||QA||2559|5115|V|
+sUmm Hajar|oum hadjer|TD||1330|1970|V|
+sUmán||MX||2088|-8975|V|
+sUniversity||US||2807|-8244|V|
+sUnzen||JP||3277|13025|V|
+sUpplands Väsby||SE||5952|1791|V|
+sUray||RU||6013|6479|V|
+sUrbana||US|Illinois|4011|-8821|V|
+sUrmston||GB||5345|-235|V|
+sUrus-Martan||RU||4313|4554|V|
+sUryupinsk||RU||5081|4201|V|
+sUsuki||JP||3312|13180|V|
+sUto||JP||3268|13067|V|
+sUzunköprü||TR|Edirne|4127|2669|V|
+sÚcua||AO||-865|1416|V|
+sÚjlipótváros||HU||4752|1905|V|
+sÚjpalota||HU||4754|1914|V|
+sUbajara||BR||-385|-4092|U|
+sUbari||LY||2659|1278|U|
+sUdaipur||IN|Racasthan|2772|7547|U|
+sUdaipur||IN|Tripura|2353|9148|U|
+sUddevalla||SE||5835|1194|U|
+sUden||NL||5166|562|U|
+sUdomlya||RU||5788|3501|U|
+sUekimachi-mono||JP||3290|13069|U|
+sUelzen||DE||5296|1057|U|
+sUjiie||JP||3668|13997|U|
+sUlaangom||MN||4998|9207|U|
+sUlliyeri||IN||1145|7577|U|
+sUlundi||ZA||-2834|3142|U|
+sUmarga||IN||1784|7662|U|
+sUmaria||IN||2352|8084|U|
+sUmluj||SA||2502|3727|U|
+sUmreth||IN||2270|7312|U|
+sUn||IN|Gucerat|2389|7177|U|
+sUnchagao||IN||1670|7427|U|
+sUngheni||MD||4721|2780|U|
+sUniversidad||ES||4043|-371|U|
+sUniversity City||US|Missouri|3866|-9031|U|
+sUniversity Place||US||4724|-12255|U|
+sUnión de Reyes||CU||2280|-8154|U|
+sUonuma||JP||3724|13896|U|
+sUpper Arlington||US||3999|-8306|U|
+sUrambo||TZ||-507|3205|U|
+sUran||IN||1888|7294|U|
+sUravakonda||IN||1494|7725|U|
+sUrbano Santos||BR||-321|-4340|U|
+sUsilampatti||IN||997|7779|U|
+sUst-Dzheguta||RU||4408|4198|U|
+sUster||CH||4735|872|U|
+sUtmanzai||PK||3419|7176|U|
+sUwa||JP||3336|13251|U|
+sÚbeda||ES||3801|-337|U|
+sUchkuduk||UZ||4105|6278|T|
+sUdaipurwati||IN||2773|7547|T|
+sUithoorn||NL||5224|483|T|
+sUjeścisko-Łostowice||PL||5432|1860|T|
+sUkhrul||IN||2512|9436|T|
+sUkiha||JP||3336|13075|T|
+sUliyazhathura||IN||858|7692|T|
+sUlu Kelang||MY||318|10177|T|
+sUmargam||IN||2020|7275|T|
+sUmarkot||IN||1967|8221|T|
+sUmm Salal Muhammad||QA||2542|5141|T|
+sUnamaucheri||IN||1286|8011|T|
+sUnecha||RU||5284|3269|T|
+sUnggi||KP||4234|13041|T|
+sUniversidade Rural||BR||-2277|-4369|T|
+sUniversity Heights||US|New York|4086|-7391|T|
+sUniversity Park||US|Florida|2575|-8037|T|
+sUnterschleißheim||DE||4828|1158|T|
+sUpper Alton||US||3891|-9015|T|
+sUpper Dir||PK||3521|7188|T|
+sUrachiche||VE||1016|-6901|T|
+sUrakam||IN|Kerala|1105|7599|T|
+sUreshinomachi-shimojuku||JP||3311|13000|T|
+sUrucurituba||BR||-313|-5816|T|
+sUtan||ID||-618|10695|T|
+sUtena||LT||5550|2560|T|
+sUtraula||IN||2732|8242|T|
+sUttamapalaiyam||IN||981|7733|T|
+sUvarovo||RU||5198|4226|T|
+sUychi||UZ||4103|7185|T|
+sÚjszeged||HU||4625|2017|T|
+sÜbach-Palenberg||DE||5092|612|T|
+sUauá||BR||-984|-3948|S|
+sUbaidullahganj||IN||2300|7759|S|
+sUbiaja||NG||666|638|S|
+sUbiratã||BR||-2455|-5299|S|
+sUcuma||AO||-1296|1506|S|
+sUenohara||JP||3562|13912|S|
+sUgrakheri||IN||2938|7701|S|
+sUherské Hradiště||CZ||4907|1746|S|
+sUkima||JP||3579|13970|S|
+sUlundurpet||IN||1169|7929|S|
+sUmarsera||IN||2037|7812|S|
+sUmbaúba||BR||-1138|-3766|S|
+sUndurkhaan|ondorkhaan;ondorhaan|MN||4732|11066|S|
+sUniondale||US||4070|-7359|S|
+sUnionport||US||4083|-7385|S|
+sUniversity Park||US|Teksas|3285|-9680|S|
+sUnnamalaikadai||IN||830|7724|S|
+sUpper Coomera||AU||-2788|15329|S|
+sUrk||NL||5266|560|S|
+sUrmar||IN||3168|7564|S|
+sUrunda||TZ||-865|3430|S|
+sUruçuca||BR||-1459|-3928|S|
+sUruçuí||BR||-723|-4456|S|
+sUst-Katav||RU||5494|5818|S|
+sUthai Thani||TH||1538|10002|S|
+sUttiramerur||IN||1261|7976|S|
+sUvinza||TZ||-510|3039|S|
+sÜberlingen||DE||4777|917|S|
+sUbaíra||BR||-1327|-3966|R|
+sUckfield||GB||5097|10|R|
+sUdaipura||IN||2307|7851|R|
+sUdangudi||IN||843|7803|R|
+sUerdingen||DE||5135|664|R|
+sUetersen||DE||5369|966|R|
+sUkmerge||LT||5525|2475|R|
+sUmbri||IN||2071|7703|R|
+sUmm Shawkah||SD||1332|3377|R|
+sUmm as Summaq||JO||3189|3585|R|
+sUmutara||RW||-130|3032|R|
+sUn Chau Estate||HK||2234|11416|R|
+sUna||BR||-1529|-3908|R|
+sUna||IN|Himaçhal Pradeş|3146|7627|R|
+sUnchahra||IN||2438|8078|R|
+sUnion City||US|Georgia|3359|-8454|R|
+sUnion Hill-Novelty Hill||US||4768|-12203|R|
+sUniversal City||US|Teksas|2955|-9829|R|
+sUnterhaching||DE||4807|1162|R|
+sUpper Saint Clair||US||4034|-8008|R|
+sUrrao||CO||632|-7613|R|
+sUruburetama||BR||-362|-3951|R|
+sUrucará||BR||-254|-5776|R|
+sUrussanga||BR||-2852|-4932|R|
+sUsa River||TZ||-337|3685|R|
+sUsangi||TZ||-370|3767|R|
+sUshtobe||KZ||4525|7798|R|
+sUsman||RU||5204|3973|R|
+sUtazu||JP||3430|13382|R|
+sUttangarai||IN||1227|7854|R|
+sUva||RU||5699|5219|R|
+sUxbridge||CA||4410|-7912|R|
+sUC Irvine||US||3364|-11784|Q|
+sUarini||BR||-299|-6511|Q|
+sUbaitaba||BR||-1431|-3932|Q|
+sUbatã||BR||-1421|-3953|Q|
+sUbrique||ES||3668|-545|Q|
+sUchiko||JP||3355|13265|Q|
+sUchiza||PE||-846|-7646|Q|
+sUchkeken||RU||4395|4252|Q|
+sUdalguri||IN||2675|9210|Q|
+sUdaçni|udachny;udachnyy|RU||6643|11240|Q|
+sUgie||ZA||-3120|2823|Q|
+sUherský Brod||CZ||4903|1765|Q|
+sUjar||AZ||4052|4765|Q|
+sUjur|uzhur|RU||5532|8983|Q|
+sUkiah||US||3915|-12321|Q|
+sUliastay|uliastai|MN||4774|9684|Q|
+sUlongué||MZ||-1472|3436|Q|
+sUmina Beach||AU||-3352|15131|Q|
+sUmirim||BR||-368|-3935|Q|
+sUmm Lakhba||QA||2534|5147|Q|
+sUmm Suqaym||AE||2515|5521|Q|
+sUndera||IN||2235|7313|Q|
+sUnhel||IN||2334|7556|Q|
+sUniversity City||US|Pensilvanya|3995|-7519|Q|
+sUniversity Endowment Lands||CA||4926|-12324|Q|
+sUnquillo||AR||-3124|-6431|Q|
+sUnterkrozingen||DE||4792|769|Q|
+sUpper Norwood||GB||5142|-9|Q|
+sUrandi||BR||-1477|-4266|Q|
+sUrucuia||BR||-1613|-4574|Q|
+sUrziceni||RO||4472|2663|Q|
+sUsagara||TZ||-268|3300|Q|
+sUsehat||IN||2780|7924|Q|
+sUsevia||TZ||-710|3123|Q|
+sUshibukamachi||JP||3220|13002|Q|
+sUshitsu||JP||3731|13715|Q|
+sUslar||DE||5166|964|Q|
+sUstka||PL||5458|1686|Q|
+sUstroń||PL||4972|1880|Q|
+sUtebo||ES||4171|-100|Q|
+sUthal||PK||2581|6662|Q|
+sUtinga||BR||-1208|-4109|Q|
+sUtnur||IN||1937|7878|Q|
+sUttarkashi||IN||3073|7844|Q|
+sUttukuli||IN||1065|7698|Q|
+sUvalde||US||2921|-9979|Q|
+sUyun al Jiwa||SA||2650|4363|Q|
+sÚstí nad Orlicí||CZ||4997|1639|Q|
+sÜrgüp||TR|Nevşehir|3863|3491|Q|
+sUbagai||JP||3655|14007|P|
+sUbaporanga||BR||-1964|-4211|P|
+sUbstadt-Weiher||DE||4916|863|P|
+sUch-Korgon||KG||4023|7206|P|
+sUdaiyarpalaiyam||IN||1119|7929|P|
+sUdala||IN||2158|8657|P|
+sUdayendram||IN||1270|7862|P|
+sUdel'naya||RU||5564|3804|P|
+sUdi||NG||632|742|P|
+sUetake||JP||3621|13910|P|
+sUgbokpo||NG||765|788|P|
+sUglegorsk||RU||4908|14207|P|
+sUhingen||DE||4870|959|P|
+sUibaí||BR||-1134|-4213|P|
+sUiramutã||BR||460|-6017|P|
+sUiraúna||BR||-652|-3841|P|
+sUklana||IN||2951|7588|P|
+sUkrainian Village||US||4190|-8768|P|
+sUkrayinka||UA||5014|3075|P|
+sUmburanas||BR||-1073|-4133|P|
+sUmri||IN|Maharaştra|1904|7765|P|
+sUn||IN|Uttar Pradeş|2958|7726|P|
+sUnion Square||US||4238|-7110|P|
+sUniversity Heights||US|Ohio|4150|-8154|P|
+sUnión Hidalgo||MX||1647|-9483|P|
+sUpanema||BR||-564|-3726|P|
+sUpper Grand Lagoon||US||3016|-8574|P|
+sUrakam||IN|Kerala|1043|7622|P|
+sUrakawa||JP||4216|14278|P|
+sUrbiztondo||PH||1582|12033|P|
+sUrtaowul||UZ||4119|6915|P|
+sUruana||BR||-1550|-4968|P|
+sUruobo-Okija||NG||590|684|P|
+sUruoca||BR||-331|-4056|P|
+sUrupês||BR||-2120|-4929|P|
+sUruzgan||AF||3293|6663|P|
+sUrzhar||KZ||4709|8163|P|
+sUsingen||DE||5034|854|P|
+sUst-Abakan||RU||5384|9139|P|
+sUst-Ordınski|ust ordynskiy;ust ordynsky|RU||5281|10475|P|
+sUthukkottai||IN||1334|7989|P|
+sUtran||IN||2123|7287|P|
+sUttoxeter||GB||5290|-186|P|
+sUusikaupunki||FI||6080|2141|P|
+sUyar||RU||5581|9433|P|
+sUzwil||CH||4744|913|P|
+sÚjfehértó||HU||4780|2168|P|
+sÚjhegy||HU||4747|1917|P|
+sUba||NG||1046|1322|O|
+sUbaí||BR||-1629|-4478|O|
+sUdayagiri||IN||2012|8437|O|
+sUdiyavara||IN||1330|7474|O|
+sUeckermünde||DE||5374|1404|O|
+sUglovoye||RU||4333|13209|O|
+sUhříněves||CZ||5003|1460|O|
+sUitgeest||NL||5253|471|O|
+sUkrayinsk||UA||4810|3737|O|
+sUlcinj||ME||4193|1922|O|
+sUlenje||TZ||-893|3368|O|
+sUllanlinna||FI||6016|2495|O|
+sUllur||IN||1097|7941|O|
+sUlricehamn||SE||5779|1341|O|
+sUluborlu||TR|Isparta|3808|3045|O|
+sUlverston||GB||5420|-310|O|
+sUlvila||FI||6143|2187|O|
+sUmbertide||IT||4330|1234|O|
+sUmejima||JP||3578|13980|O|
+sUmm Kaddadah||SD||1360|2669|O|
+sUmm as Sahik||SA||2665|4992|O|
+sUmrala||IN||2184|7180|O|
+sUmurlu||TR|Aydın|3785|2796|O|
+sUnguía||CO||804|-7709|O|
+sUnhos||PT||3882|-912|O|
+sUniara||IN|Racasthan|2615|7522|O|
+sUniara||IN|Racasthan|2592|7603|O|
+sUnidad Habitacional José María Morelos y Pavón||MX||1882|-9926|O|
+sUnion||US|Missouri|3845|-9101|O|
+sUnion Market||US||3891|-7700|O|
+sUničov||CZ||4977|1712|O|
+sUppala||IN||1268|7490|O|
+sUpper Montclair||US||4085|-7420|O|
+sUpper Roxborough||US||4006|-7524|O|
+sUpper Wong Tai Sin Estate||HK||2234|11419|O|
+sUppermill||GB||5355|-201|O|
+sUppidamangalam||IN||1090|7816|O|
+sUrangan||AU||-2529|15291|O|
+sUrbana||US|Ohio|4011|-8375|O|
+sUren||RU||5746|4579|O|
+sUrlați||RO||4498|2623|O|
+sUrubici||BR||-2802|-4959|O|
+sUrupá||BR||-1113|-6237|O|
+sUrussu||RU||5460|5346|O|
+sUrzhum||RU||5711|5000|O|
+sUsgao||IN||1543|7407|O|
+sUspenskoye||RU||4483|4139|O|
+sUssel||FR||4555|231|O|
+sUst-Donetskiy||RU||4764|4087|O|
+sUst-Kinel'skiy||RU||5327|5058|O|
+sUtekhol||IN||1824|7329|O|
+sUtete||TZ||-799|3876|O|
+sUtiel||ES||3957|-120|O|
+sUttar Champamura||IN||2383|9134|O|
+sUvel'skiy||RU||5444|6136|O|
+sUxbridge||US||4208|-7163|O|
+sUzyn||UA||4982|3042|O|
+sÚjpéteritelep||HU||4741|1919|O|
+sÜberherrn||DE||4924|670|O|
+sÜllő||HU||4739|1936|O|
+sUboldo||IT||4562|900|N|
+sUchoa||BR||-2095|-4917|N|
+sUdono||JP||3374|13601|N|
+sUdpura||IN||2473|7598|N|
+sUejima||JP||3274|13075|N|
+sUgleural'skiy||RU||5894|5759|N|
+sUjalaiwadi||IN||1667|7427|N|
+sUl'yanovka||RU||5964|3076|N|
+sUlft||NL||5189|638|N|
+sUlu Kinta||MY||467|10122|N|
+sUm Jar Al Gharbiyya||SD||1380|3241|N|
+sUmarizal||BR||-599|-3781|N|
+sUmbuzeiro||BR||-770|-3566|N|
+sUmegaoka||JP||3566|13965|N|
+sUmm al Aranib||LY||2613|1474|N|
+sUmrangso||IN||2551|9274|N|
+sUmri||IN|Madhya Pradeş|2651|7894|N|
+sUnion City||US|Tennessee|3642|-8906|N|
+sUnion Park||US||2857|-8129|N|
+sUniontown||US||3990|-7972|N|
+sUnión Chocó||PA||808|-7754|N|
+sUnión de Tula||MX||1996|-10427|N|
+sUnterföhring||DE||4819|1164|N|
+sUnterhausen||DE||4843|926|N|
+sUpi||PH|Maguindanao|703|12417|N|
+sUpminster||GB||5156|26|N|
+sUpper Mount Gravatt||AU||-2756|15308|N|
+sUptown||CA||4921|-12292|N|
+sUqlat as Suqur||SA||2583|4220|N|
+sUraí||BR||-2320|-5080|N|
+sUrbana||US|Maryland|3933|-7735|N|
+sUrdorf||CH||4739|843|N|
+sUrengoy||RU||6597|7837|N|
+sUri||IN||3409|7403|N|
+sUricani||RO||4534|2315|N|
+sUrucânia||BR||-2035|-4274|N|
+sUsakos||NA||-2200|1559|N|
+sUshigome||JP||3546|14039|N|
+sUsiacurí||CO||1074|-7498|N|
+sUskumruköy||TR|İstanbul|4122|2902|N|
+sUsmate-Velate||IT||4565|936|N|
+sUst-Nera||RU||6457|14324|N|
+sUster / Kirch-Uster||CH||4735|872|N|
+sUstrzyki Dolne||PL||4943|2259|N|
+sUstyuzhna||RU||5884|3643|N|
+sUttukkuli||IN||1117|7745|N|
+sUtuado||PR||1827|-6670|N|
+sUyuni||BO||-2046|-6683|N|
+sUzda||BY||5346|2721|N|
+sÚjezd nad Lesy||CZ||5008|1466|N|
+sU Minh||VN||941|10497|M|
+sUdenhout||NL||5161|514|M|
+sUduma||IN||1244|7502|M|
+sUedem||DE||5167|627|M|
+sUgento||IT||3993|1816|M|
+sUgine||FR||4576|642|M|
+sUhldingen-Mühlhofen||DE||4773|925|M|
+sUitkerke||BE||5131|314|M|
+sUlmi||RO||4449|2578|M|
+sUlubey||TR|Ordu|4087|3775|M|
+sUludere||TR|Şırnak|3744|4285|M|
+sUmm Sa'ad||LY||3161|2505|M|
+sUmm ar Rizam||LY||3253|2301|M|
+sUmsning||IN||2574|9189|M|
+sUmunede||NG||627|631|M|
+sUncha Sawana||IN||2962|7700|M|
+sUncía||BO||-1847|-6657|M|
+sUngsang-nodongjagu||KP||4236|13046|M|
+sUnieux||FR||4540|427|M|
+sUnion||US|Güney Karolina|3472|-8162|M|
+sUniversity||CA||4366|-7940|M|
+sUniversity Park||US|Kaliforniya|3366|-11781|M|
+sUnión de San Antonio||MX||2113|-10201|M|
+sUnión y Progreso||MX||1887|-9712|M|
+sUntergruppenbach||DE||4909|928|M|
+sUnterägeri||CH||4714|859|M|
+sUpper Riccarton||NZ||-4353|17257|M|
+sUpper Saddle River||US||4106|-7410|M|
+sUppiliyapuram||IN||1126|7851|M|
+sUppinangadi||IN||1284|7525|M|
+sUpton Lea||GB||5152|-58|M|
+sUptown Saint John||CA||4527|-6606|M|
+sUrbach||DE||4882|958|M|
+sUrdinarrain||AR||-3269|-5889|M|
+sUrgnano||IT||4560|969|M|
+sUribia||CO||1172|-7227|M|
+sUrireo||MX||2021|-10084|M|
+sUrrugne||FR||4336|-170|M|
+sUrubamba||PE||-1330|-7212|M|
+sUrumita||CO||1056|-7301|M|
+sUrânia||BR||-2025|-5064|M|
+sUsatove||UA||4653|3065|M|
+sUsenge||KE||-7|3406|M|
+sUspenka||UA||4839|3916|M|
+sUsuppur||IN||1138|7970|M|
+sUtai||IN||2112|8138|M|
+sUtrecht||ZA||-2766|3032|M|
+sUyskoye||RU||5438|6000|M|
+sUzès||FR||4401|442|M|
+sÚvaly||CZ||5007|1473|M|
+sÜberruhr-Holthausen||DE||5142|708|M|
+sUckange||FR||4930|615|L|
+sUdeşti||RO||4757|2642|L|
+sUetze||DE||5247|1020|L|
+sUffenheim||DE||4954|1023|L|
+sUglekamensk||RU||4322|13323|L|
+sUgu||IN||2680|8032|L|
+sUkal||IN||2124|7358|L|
+sUkwa||IN||2197|8047|L|
+sUlladulla||AU||-3536|15047|L|
+sUlmeni||RO|Maramureș ili|4747|2330|L|
+sUltimo||AU||-3388|15120|L|
+sUmag||HR||4543|1352|L|
+sUmari||BR||-665|-3870|L|
+sUmatilla||US||4592|-11934|L|
+sUmbergaon INA||IN||2017|7278|L|
+sUmbrăreşti||RO||4572|2747|L|
+sUmm Dafog||SD||1046|2332|L|
+sUmzimhle||ZA||-2694|2673|L|
+sUngheni||RO||4648|2447|L|
+sUngureni-Jianu||RO||4788|2678|L|
+sUnion||US|Ohio|3990|-8431|L|
+sUnionville||US||3509|-8051|L|
+sUniversity Park||US|Illinois|4144|-8768|L|
+sUniversity Town Center||US||3365|-11783|L|
+sUnsworth Heights||NZ||-3675|17472|L|
+sUntermeitingen||DE||4816|1081|L|
+sUntersiggenthal||CH||4750|826|L|
+sUpar Hali||IN||2610|9151|L|
+sUppalavadi||IN||1177|7978|L|
+sUpper Sandusky||US||4083|-8328|L|
+sUpwey||AU||-3790|14533|L|
+sUra Vajgurore||AL||4077|1988|L|
+sUral'skiy||RU||5793|5555|L|
+sUrazovo||RU||5008|3804|L|
+sUrraween||AU||-2530|15282|L|
+sUshaw Moor||GB||5478|-165|L|
+sUsmajac||MX||1987|-10354|L|
+sUsoke||TZ||-517|3235|L|
+sUspantán||GT||1535|-9087|L|
+sUst-Barguzin||RU||5341|10903|L|
+sUst-Kalmanka||RU||5212|8331|L|
+sUsui||JP||3573|14018|L|
+sUta||IT||3929|895|L|
+sUttar Krishnapur Part-I||IN||2479|9279|L|
+sUğurludağ||TR|Çorum|4045|3445|L|
+sÚjlak||HU||4753|1904|L|
+sÚjszász||HU||4730|2008|L|
+sUbarana||BR||-2117|-4972|K|
+sUbinskoye||RU||5531|7968|K|
+sUddingston||GB||5582|-408|K|
+sUdobnaya||RU||4419|4155|K|
+sUetendorf||CH||4677|757|K|
+sUhrichsville||US||4039|-8135|K|
+sUkata||NG||1083|582|K|
+sUkholovo||RU||5379|4049|K|
+sUlbroka||LV||5694|2430|K|
+sUlety||RU||5136|11248|K|
+sUlldecona||ES||4060|45|K|
+sUlluaya||RU||4237|4737|K|
+sUlsteinvik||NO||6234|585|K|
+sUlus||TR|Bartın|4158|3264|K|
+sUlverstone||AU||-4116|14618|K|
+sUlysses||US||3758|-10136|K|
+sUmarkhanguda||IN||1727|7867|K|
+sUmba||RU||6669|3434|K|
+sUmberto I||AR||-3087|-6135|K|
+sUmbrete||ES||3737|-616|K|
+sUmka||RS||4468|2030|K|
+sUmm Al Sheif||AE||2513|5521|K|
+sUnanderra||AU||-3445|15085|K|
+sUnderwood||AU||-2761|15311|K|
+sUndy||GB||5158|-281|K|
+sUngca||PH||1075|12255|K|
+sUnidad Minera 11 de Julio||MX||2010|-9872|K|
+sUnion||US|Kentucky|3895|-8468|K|
+sUnion Beach||US||4045|-7418|K|
+sUnion Gap||US||4656|-12048|K|
+sUniondale||ZA||-3366|2312|K|
+sUntergriesbach||DE||4857|1367|K|
+sUntsukul||RU||4271|4679|K|
+sUpi||PH|Isabela|1708|12183|K|
+sUpton||GB||5361|-129|K|
+sUrbania||IT||4367|1252|K|
+sUrbino||IT||4373|1264|K|
+sUrcos||PE||-1369|-7162|K|
+sUrecheşti||RO||4560|2707|K|
+sUrgeses||PT||4143|-830|K|
+sUrkarakh||RU||4216|4763|K|
+sUrmary||RU||5568|4794|K|
+sUrnieta||ES||4325|-199|K|
+sUrvan||RU||4349|4376|K|
+sUshachi||BY||5518|2862|K|
+sUsol'ye||RU||5942|5668|K|
+sUst-Charyshskaya Pristan||RU||5239|8366|K|
+sUst-Talovka||KZ||5055|8185|K|
+sUstaritz||FR||4340|-146|K|
+sUsurbil||ES||4327|-205|K|
+sUttar Athiabari||IN||2652|9096|K|
+sUznach||CH||4722|898|K|
+sUzundere||TR|Erzurum|4053|4154|K|
+sUzungeçit||TR|Şırnak|3749|4299|K|
+sUğur Mumcu||TR|İzmir|3853|2704|K|
+sÚjkígyós||HU||4658|2103|K|
+sÚpice||CZ||5051|1602|K|
+sUaboe||NR||-51|16692|J|
+sUbirajara||BR||-2253|-4966|J|
+sUelsen||DE||5249|688|J|
+sUjae||MH||893|16576|J|
+sUla||TR|Muğla|3710|2842|J|
+sUlimang||PW||762|13464|J|
+sUlken Naryn||KZ||4921|8451|J|
+sUlmeni||RO|Călărași ili|4415|2672|J|
+sUlubey||TR|Uşak|3842|2929|J|
+sUmatac Village||GU||1330|14466|J|
+sUmiray||PH||1522|12141|J|
+sUmkirch||DE||4803|777|J|
+sUmm Salal Ali||QA||2547|5140|J|
+sUn'goofaaru||MV||567|7303|J|
+sUnhošť||CZ||5009|1413|J|
+sUnterseen||CH||4669|785|J|
+sUplands||CA||5049|-10461|J|
+sUporovo||RU||5631|6627|J|
+sUpper Land||KY||1936|-8139|J|
+sUrtenen||CH||4703|750|J|
+sUryv-Pokrovka||RU||5112|3916|J|
+sUsogorsk||RU||6341|4869|J|
+sUst-Kulom||RU||6169|5369|J|
+sUst-Tsilma||RU||6544|5215|J|
+sUst-Uda||RU||5417|10303|J|
+sUster / Ober-Uster||CH||4735|873|J|
+sUtashinai||JP||4352|14205|J|
+sUtrik||MH||1123|16985|J|
+sUttar Krishnapur Pt III||IN||2478|9279|J|
+sUturoa||PF||-1673|-15144|J|
+sÚrsulo Galván||MX||1941|-9636|J|
+sÜhlingen-Birkendorf||DE||4772|832|J|

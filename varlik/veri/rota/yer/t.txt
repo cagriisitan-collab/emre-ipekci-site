@@ -1,0 +1,4015 @@
+sHo Chi Minh City|thanh pho ho chi minh;th nh pho ho chy minh|VN||1082|10663|3|
+sTianjin||CN||3914|11718|2|
+sTokyo||JP||3569|13969|1|
+sTaipei||TW||2505|12153|0|
+sTahran|tehran|IR||3569|5142|z|
+lBangkok Limanı||TH||1370|10058|y|THBKK
+lKaohsiung Limanı||TW||2262|12025|y|TWKHH
+lKeelung Limanı|taipei|TW||2513|12177|y|TWKEL
+lSamsun Limanı||TR||4130|3636|y|TRSSX
+lTaichung Limanı||TW||2430|12050|y|TWTXG
+lTallinn Limanı||EE||5945|2477|y|EETLL
+lTanca Med Limanı|tanca|MA||3590|-552|y|MAPTM
+lTianjin Limanı|tanggu|CN||3897|11783|y|CNTXG
+lTokyo Limanı||JP||3567|13975|y|JPTYO
+lTrieste Limanı||IT||4565|1375|y|ITTRS
+lYokohama Limanı|tokyo|JP||3545|13958|y|JPYOK
+lİzmir Limanı||TR||3845|2715|y|TRIZM
+sTaiyuan|taiyuan shanxi|CN|Şansi|3787|11256|w|
+sTangshan|tangshan hebei|CN||3964|11818|v|
+lAlgeciras Limanı|tanca|ES||3613|-543|u|ESALG
+lAliağa Limanı|izmir|TR||3880|2693|u|TRALI
+lAltamira Limanı|tampico|MX||2248|-9785|u|MXATM
+lAmbarlı Limanı|istanbul|TR||4096|2868|u|TRAMR
+lAntalya Limanı||TR||3684|3061|u|TRAYT
+lBandırma Limanı||TR||4035|2797|u|TRBDM
+lDarüsselam Limanı|dar es salaam|TZ||-682|3930|u|TZDAR
+lDerince Limanı|sancaktepe|TR||4075|2983|u|TRDRC
+lDıraç Limanı|durres;tiran|AL||4132|1945|u|ALDRZ
+lGebze Limanı|istanbul|TR||4077|2952|u|TRGEB
+lGemlik Limanı|bursa|TR||4042|2912|u|TRGEM
+lKocaeli Limanı|umraniye|TR||4076|2972|u|TRIZT
+lLaem Chabang Limanı||TH||1308|10088|u|THLCH
+lLomé Limanı||TG||613|128|u|TGLFW
+lMersin Limanı|adana|TR||3680|3464|u|TRMER
+lPort of Spain Limanı||TT||1065|-6152|u|TTPOS
+lRadès Limanı|tunus|TN||3680|1027|u|TNRAD
+lSelanik Limanı|thessaloniki|GR||4063|2293|u|GRSKG
+lTacoma Limanı||US||4728|-12242|u|USTIW
+sTaichung|t aichung|TW||2415|12068|u|
+lTanjung Pelepas Limanı|singapur|MY||135|10355|u|MYTPP
+lTauranga Limanı||NZ||-3763|17617|u|NZTRG
+lTekirdağ Limanı||TR||4090|2750|u|TRTEK
+lTema Limanı|akra|GH||563|2|u|GHTEM
+lToamasina Limanı||MG||-1815|4942|u|MGTMM
+sToronto||CA||4371|-7940|u|
+lTrabzon Limanı||TR||4100|3975|u|TRTZX
+lTürkmenbaşı Limanı|turkmenbasy;turkmenbashi|TM||4000|5297|u|TMKRW
+lİskenderun Limanı|antakya|TR||3660|3618|u|TRISK
+sDaegu|taegu|KR||3587|12859|t|
+sTangerang||ID||-618|10663|s|
+sTaşkent|tashkent|UZ||4126|6922|s|
+sTai'an|taian shandong|CN|Şantung|3619|11712|r|
+sTainan|t ainan|TW||2299|12021|r|
+sThane||IN||1920|7296|r|
+sTijuana||MX||3250|-11700|r|
+sDaejeon|taejon daejon|KR||3635|12738|q|
+lKawasaki Limanı|kawasaki ko;tokyo|JP||3550|13977|q|JPKWS
+lMuuga Limanı|muuga port of tallin;tallinn|EE||5950|2497|q|EEMUG
+lPaldiski Limanı|paldiski south harbor;paldiski south;tallinn|EE||5933|2408|q|EEPLS
+lTaipei Limanı|tan shui|TW||2518|12140|q|TWTPE
+sTaizhou||CN|Jiangsu|3249|11991|q|
+sTaizhou||CN|Zhejiang|2866|12143|q|
+lTaranto Limanı||IT||4047|1720|q|ITTAR
+lTarragona Limanı||ES||4110|123|q|ESTAR
+sTebriz|tabriz|IR||3808|4629|q|
+lTeesport Limanı|newcastle upon tyne|GB||5465|-113|q|GBTEE
+sThe Bronx||US||4085|-7387|q|
+sTirunelveli||IN||873|7768|q|
+lToulon Limanı|marsilya|FR||4310|592|q|FRTLN
+sTaguig||PH||1452|12108|p|
+sTianshui||CN||3458|10574|p|
+sTrablus|tripoli;tarabulus tripoli|LY||3289|1319|p|
+sTanca|tangier|MA||3577|-580|o|
+sTeni||IN||1001|7748|o|
+sTiflis|tbilisi;t bilisi|GE||4169|4483|o|
+sTiruchirappalli|trichy;trichinopoly tiruchirappalli|IN||1082|7870|o|
+sTiruppur|tirupur|IN||1112|7735|o|
+sTouba||SN||1486|-1588|o|
+sTrujillo||PE||-812|-7903|o|
+sTaicang||CN||3145|12109|n|
+sTaiz|ta izz|YE||1358|4402|n|
+sTakeo||KH||1099|10478|n|
+sTegucigalpa||HN||1408|-8721|n|
+sTeresina||BR||-509|-4280|n|
+sThanh Hoa||VN||1980|10577|n|
+sTorino|turin|IT||4507|769|n|
+lCeuta Limanı|tanca|ES||3590|-532|m|ESCEU
+lHualien Limanı|hua lien kang;hualien city|TW||2398|12160|m|TWHUN
+lSan Diego Limanı|tijuana|US||3272|-11718|m|USSAN
+lSattahip Limanı||TH||1262|10092|m|THSAT
+lSuao Limanı|su ao|TW||2460|12187|m|TWSUO
+lTagonoura Limanı|tagonoura ko;tokyo|JP||3513|13870|m|JPTGO
+sTaif|ta if|SA||2127|4042|m|
+lTakoradi Limanı||GH||488|-173|m|GHTKD
+lTampa Limanı|tampa st petersburg|US||2792|-8245|m|USTPA
+lTampico Limanı||MX||2222|-9787|m|MXTAM
+lTanca Limanı|tanger;tangier|MA||3578|-582|m|MATNG
+sTasikmalaya||ID||-733|10822|m|
+lTerneuzen Limanı|bruksel|NL||5135|382|m|NLTNZ
+sThiruvananthapuram||IN||849|7695|m|
+sTolyatti||RU||5353|4935|m|
+sTorreón||MX||2554|-10342|m|
+lTrablus Limanı|tripoli;tarabulus tripoli;mina tarabulus tripoli|LY||3290|1318|m|LYTIP
+lTrablusşam Limanı|tarabulus;beyrut|LB||3445|3583|m|LBKYE
+lTrincomalee Limanı|trincomalee harbor|LK||855|8122|m|LKTRR
+lTrois-Rivières Limanı||CA||4635|-7255|m|CATRR
+lTromsø Limanı||NO||6965|1897|m|NOTOS
+sTunus|tunis|TN||3682|1017|m|
+lTurku Limanı||FI||6045|2223|m|FITKU
+lTuxpan Limanı||MX||2095|-9740|m|MXTUX
+lTynemouth Limanı|newcastle upon tyne|GB||5500|-140|m|GBTYM
+sTümen|tyumen|RU||5715|6553|m|
+sJingmen|jingmen city;tianmen|CN||3103|11220|l|
+sTanta||EG||3079|3100|l|
+sTebük|tabuk|SA||2840|3657|l|
+sThuan An||VN||1092|10671|l|
+sTlalnepantla||MX||1954|-9920|l|
+sTlalpan||MX||1930|-9916|l|
+sTlaquepaque||MX||2064|-10329|l|
+sTomsk||RU||5650|8498|l|
+sTshikapa||CD||-642|2080|l|
+sTuxtla|tuxtla gutierrez|MX||1675|-9312|l|
+sTalatona||AO||-892|1319|k|
+sTanggu||CN||3902|11765|k|
+sThembisa||ZA||-2600|2823|k|
+sThu Duc||VN||1085|10677|k|
+sToluca|toluca de lerdo|MX||1929|-9965|k|
+sTonghua||CN||4172|12593|k|
+sToulouse||FR||4360|144|k|
+sTucson||US||3222|-11093|k|
+sTuen Mun||HK||2239|11397|k|
+sTula||RU||5420|3762|k|
+sUcda|oujda;taza|MA||3468|-191|k|
+sLahey|the hague;den haag|NL||5208|430|j|
+sTakamatsu||JP||3433|13405|j|
+sTamale||GH||940|-84|j|
+sTaman Petaling||MY||320|10165|j|
+sTampa|tampa st petersburg|US||2795|-8246|j|
+sTando Allahyar||PK||2546|6872|j|
+sTando Bago||PK||2479|6897|j|
+sTaoyuan||TW||2499|12130|j|
+sTartus||SY||3489|3589|j|
+sTel Aviv||IL||3208|3478|j|
+sTetouan||MA||3558|-537|j|
+sThai Nguyen||VN||2159|10585|j|
+sThoothukudi||IN||877|7813|j|
+sTiran|tirana|AL||4133|1982|j|
+sTonalá||MX|Jalisco|2062|-10324|j|
+sTongchuan||CN|Şensi|3490|10895|j|
+sToyama||JP||3670|13722|j|
+sToyota||JP|Aichi|3508|13715|j|
+sTseung Kwan O||HK||2233|11425|j|
+sTulsa||US||3615|-9599|j|
+sTver||RU||5686|3590|j|
+hA.N.R. Robinson Havalimanı|robinson;scarborough|TT|Scarborough|1115|-6083|i|TAB
+hAba Tenna Dejazmach Yilma Havalimanı|yilma;tenna;dejazmach;dire dawa|ET|Dire Dawa|962|4186|i|DIR
+hAdolfo López Mateos Havalimanı|toluca;mateos;lopez|MX|Toluca|1934|-9957|i|TLC
+hAguenar – Hadj Bey Akhamok Havalimanı|akhamok;tamanrasset;hadj|DZ|Tamanrasset|2281|545|i|TMR
+hAhmed Sékou Touré Havalimanı|toure;konakri;sekou;conakry|GN|Konakri|958|-1361|i|CKY
+lAlanya Limanı||TR||3653|3200|i|TRALA
+lAyvalık Limanı||TR||3932|2668|i|TRAYV
+hBarnaul Gherman Titov Havalimanı|titov;gherman|RU||5336|8354|i|BAX
+lBartın Limanı||TR||4169|3223|i|TRBTN
+hBeauvais-Tillé airport Havalimanı|tille|FR||4945|211|i|BVA
+hBelgrad Nikola Tesla Havalimanı|nikola;belgrade;tesla|RS||4482|2031|i|BEG
+hBen Gurion Havalimanı|gurion;tel aviv|IL|Tel Aviv|3201|3489|i|TLV
+hBir Tikendrajit Havalimanı|imphal;tikendrajit|IN|Imphal|2476|9390|i|IMF
+lBizerte Limanı|banzart|TN||3728|988|i|TNBIZ
+lBodrum Limanı||TR||3703|2743|i|TRBXN
+hBohol-Panglao Havalimanı|panglao|PH||957|12377|i|TAG
+hBoise Air Terminal Havalimanı|terminal|US||4356|-11622|i|BOI
+hBonriki Havalimanı|south tarawa|KI|South Tarawa|138|17315|i|TRW
+hCape Town Havalimanı|town|ZA||-3397|1860|i|CPT
+hCapitán FAP Carlos Martínez de Pinillos Havalimanı|pinillos;carlos;trujillo;martinez|PE|Trujillo|-808|-7911|i|TRU
+hCarlos Concha Torres Havalimanı|torres;tachina;concha|EC|Tachina|98|-7963|i|ESM
+hChengdu Tianfu Havalimanı|tianfu|CN||3031|10444|i|TFU
+hChubu Centrair Havalimanı|centrair;tokoname|JP|Tokoname|3486|13680|i|NGO
+hChuuk Havalimanı|weno island|FM|Weno Island|746|15184|i|TKK
+hDaegu Havalimanı||KR||3589|12866|i|TAE
+hDara Sakor Havalimanı|ta noun;sakor|KH|Ta Noun|1091|10323|i|DSY
+hDashoguz Havalimanı|dasoguz|TM|Daşoğuz|4176|5984|i|TAZ
+lDikili Limanı||TR||3907|2688|i|TRDIK
+lDili Limanı||TL||-853|12558|i|TLDIL
+lDörtyol Limanı||TR||3686|3613|i|TRDYL
+hEl Tepual Havalimanı|tepual;puerto montt|CL|Puerto Montt|-4144|-7309|i|PMC
+hErcan Havalimanı|tymbou|XN|Tymbou|3515|3351|i|ECN
+lErdek Limanı||TR||4039|2780|i|TRERK
+lFatsa Limanı||TR||4104|3750|i|TRFAS
+hFelipe Carrillo Puerto Tulum Havalimanı|carrillo;puerto;tulum|MX||2017|-8766|i|TQO
+lFethiye Limanı||TR||3662|2910|i|TRFET
+lFilyos Limanı||TR||4159|3206|i|TRFIL
+lFinike Limanı||TR||3629|3015|i|TRFIN
+hFua'amotu Havalimanı|nuku alofa;amotu|TO|Nuku'alofa|-2124|-17515|i|TBU
+lGabes Limanı||TN||3390|1012|i|TNGAE
+hGeneral Abelardo L. Rodriguez Havalimanı|abelardo;rodriguez;tijuana|MX|Tijuana|3254|-11697|i|TIJ
+hGeneral Tunde Idiagbon Havalimanı|ilorin;idiagbon;tunde;ilorin ogbomosho|NG|Ilorin|844|449|i|ILR
+lGiresun Limanı||TR||4092|3839|i|TRGIR
+hGolden Ring Yaroslavl Havalimanı|ring;yaroslavl;tunoshna|RU|Tunoshna|5756|4016|i|IAR
+hGovernador Jorge Teixeira de Oliveira Havalimanı|jorge;oliveira;porto velho;teixeira|BR|Porto Velho|-871|-6390|i|PVH
+lGüllük Limanı||TR||3724|2760|i|TRGUL
+hHarbin Taiping Havalimanı|taiping|CN||4562|12625|i|HRB
+lHaydarpaşa Limanı||TR||4100|2901|i|TRIST
+hHazrat Sultan Havalimanı|turkistan|KZ|Türkistan|4331|6855|i|HSA
+lHopa Limanı||TR||4142|4141|i|TRHOP
+hHuangshan Tunxi Havalimanı|tunxi|CN||2973|11826|i|TXN
+hImam Khomeini Havalimanı|tehran;tahran;khomeini|IR|Tahran|3542|5115|i|IKA
+hIngeniero Aeronáutico Ambrosio L.V. Taravella Havalimanı|cordoba;taravella;ambrosio;aeronautico|AR|Córdoba|-3131|-6421|i|COR
+hIssyk-Kul Havalimanı|tamchy|KG|Tamchy|4259|7670|i|IKU
+hIvato Havalimanı|antananarivo|MG|Antananarivo|-1880|4748|i|TNR
+hJijel Ferhat Abbas Havalimanı|ferhat;abbas;tahir|DZ|Tahir|3679|587|i|GJL
+hJinan Yaoqiang Havalimanı|yaoqiang|CN||3686|11722|i|TNA
+hJosep Tarradellas Barcelona-El Prat Havalimanı|barcelona;tarradellas;barselona;prat|ES|Barselona|4130|208|i|BCN
+lKarabiga Limanı||TR||4041|2731|i|TRKBG
+lKaradeniz Ereğli Limanı||TR||4130|3141|i|TRERE
+lKarasu Limanı||TR||4112|3069|i|TRKRS
+hKulob Havalimanı||TJ||3799|6981|i|TJU
+lKuşadası Limanı||TR||3786|2725|i|TRKUS
+hLa Araucanía Havalimanı|araucania;temuco|CL|Temuco|-3893|-7265|i|ZCO
+hLa Tontouta Havalimanı|noumea;tontouta|NC|Nouméa|-2201|16621|i|NOU
+hLamezia Terme Sant'Eufemia Havalimanı|sant;eufemia;terme|IT||3891|1625|i|SUF
+hLennart Meri Tallinn Havalimanı|tallinn;meri|EE||5941|2483|i|TLL
+hLomé–Tokoin Havalimanı|tokoin|TG||617|125|i|LFW
+hLong Thanh Havalimanı|thanh;ho chi minh city|VN|Ho Chi Minh City|1077|10704|i|LTH
+lMarmaris Limanı||TR||3685|2828|i|TRMRM
+hMcGhee Tyson Havalimanı|knoxville maryville;tyson;knoxville|US|Knoxville|3581|-8399|i|TYS
+hMehrabad Havalimanı|tehran;tahran|IR|Tahran|3569|5131|i|THR
+lMenzel Bourguiba Limanı||TN||3715|980|i|TNMBA
+hMitiga Havalimanı|tripoli;trablus|LY|Trablus|3289|1329|i|MJI
+lMudanya Limanı||TR||4038|2889|i|TRMUD
+hNadzab Tomodachi Havalimanı|lae;tomodachi|PG|Lae|-657|14673|i|LAE
+hNovosibirsk Tolmachevo Havalimanı|tolmachevo|RU||5502|8262|i|OVB
+hO.R. Tambo Havalimanı|tambo;johannesburg|ZA|Johannesburg|-2614|2825|i|JNB
+lOrdu Limanı||TR||4100|3788|i|TRORD
+hOuagadougou Thomas Sankara Havalimanı|thomas;sankara|BF||1235|-151|i|OUA
+lPanalanoy Limanı|tacloban|PH||1125|12500|i|PHTAC
+lPattani Limanı||TH||695|10130|i|THPTN
+lPenghu Limanı|peng hu kang|TW||2358|11953|i|TWMZG
+lPhuket Limanı||TH||783|9840|i|THPKT
+hPiedmont Triad Havalimanı|greensboro;triad|US|Greensboro|3610|-7994|i|GSO
+hPodgorica Havalimanı||ME||4236|1925|i|TGD
+lPoint Lisas Port Limanı|point lisas|TT||1038|-6148|i|TTPTS
+hPresident Donald J. Trump Havalimanı|west palm beach;donald;trump|US|West Palm Beach|2668|-8010|i|DJT
+hPrince Sultan bin Abdulaziz Havalimanı|tebuk;tabuk;abdulaziz|SA|Tebük|2837|3662|i|TUU
+hQingdao Jiaodong Havalimanı|jiaodong|CN||3636|12009|i|TAO
+hReno Tahoe Havalimanı|tahoe|US||3950|-11977|i|RNO
+lRize Limanı||TR||4104|4052|i|TRRIZ
+hRoman Tmetuchl Havalimanı|tmetuchl;babelthuap island|PW|Babelthuap Island|737|13454|i|ROR
+hRoshchino Havalimanı|tyumen;tumen|RU|Tümen|5718|6533|i|TJM
+hSandefjord, Torp Havalimanı|torp|NO||5919|1026|i|TRF
+hSania Ramel Havalimanı|ramel;tetouan|MA|Tetouan|3559|-532|i|TTU
+hSeattle–Tacoma Havalimanı|tacoma|US||4745|-12231|i|SEA
+hSelanik Macedonia Havalimanı|macedonia;thessaloniki|GR||4052|2297|i|SKG
+lSfaks Limanı|mersa sfax|TN||3473|1077|i|TNSFA
+hShenyang Taoxian Havalimanı|taoxian|CN||4164|12348|i|SHE
+lSinop Limanı||TR||4203|3516|i|TRSIC
+hSir Abubakar Tafawa Balewa Bauchi State Havalimanı|balewa;tafawa;bauchi;abubakar;state|NG||1048|974|i|BCU
+lSorong Limanı|tg sorong|ID||-88|13123|i|
+lSusa Limanı|sousse|TN||3582|1064|i|TNSUS
+hSão Tomé Havalimanı|tome|ST||38|671|i|TMS
+lTagbilaran Limanı|tagbilaran city|PH||965|12385|i|PHTAG
+hTaichung Havalimanı||TW||2426|12062|i|RMQ
+hTaif Havalimanı||SA||2148|4054|i|TIF
+hTainan Havalimanı||TW||2295|12021|i|TNN
+hTaipei Songshan Havalimanı|songshan|TW||2507|12155|i|TSA
+hTaiwan Taoyuan Havalimanı|taoyuan|TW||2508|12123|i|TPE
+hTaiyuan Wusu Havalimanı|wusu|CN||3775|11263|i|TYN
+hTakamatsu Havalimanı||JP||3421|13402|i|TAK
+sTakasaki||JP||3633|13902|i|
+sTakatsuki||JP||3485|13562|i|
+sTakoradi||GH||490|-176|i|
+lTakuma Limanı||JP||3422|13368|i|JPTKM
+lTalara Limanı||PE||-458|-8128|i|PETYL
+lTalcahuano Limanı||CL||-3670|-7310|i|CLTAL
+sTallinn||EE||5944|2475|i|
+hTampa Havalimanı||US||2798|-8253|i|TPA
+hTampere-Pirkkala Havalimanı|pirkkala|FI||6141|2360|i|TMP
+hTan Son Nhat Havalimanı|nhat;ho chi minh city|VN|Ho Chi Minh City|1082|10665|i|SGN
+hTanca Ibn Battuta Havalimanı|tangier;battuta|MA||3573|-592|i|TNG
+hTancredo Neves Havalimanı|neves;belo horizonte|BR|Belo Horizonte|-1964|-4397|i|CNF
+sTanga||TZ||-507|3910|i|
+lTanga Limanı||TZ||-508|3912|i|TZTGT
+lTanjungredeb Limanı||ID||215|11748|i|
+sTanzhou||CN||2226|11347|i|
+sTapachula||MX||1491|-9226|i|
+sTaraz|dzhambul|KZ||4290|7137|i|
+hTaraz Havalimanı||KZ||4285|7130|i|DMB
+sTarlac|tarlac city|PH||1548|12060|i|
+sTarsus||TR|Mersin|3692|3489|i|
+lTartus Limanı||SY||3490|3587|i|SYTTS
+sTawau||MY||424|11789|i|
+hTaşkent Havalimanı|tashkent|UZ||4126|6928|i|TAS
+lTaşucu Limanı||TR||3631|3388|i|TRTAS
+hTebriz Havalimanı|tabriz|IR||3813|4624|i|TBZ
+hTecho Havalimanı|phnom penh|KH|Phnom Penh|1136|10492|i|KTI
+hTed Stevens Anchorage Havalimanı|stevens;anchorage|US||6118|-14999|i|ANC
+sTemara||MA||3393|-691|i|
+hTemeşvar Traian Vuia Havalimanı|timisoara;vuia;traian|RO||4581|2134|i|TSR
+hTenerife Norte-Ciudad de La Laguna Havalimanı|ciudad;laguna;norte|ES||2848|-1634|i|TFN
+hTenerife Sur Havalimanı||ES||2804|-1657|i|TFS
+hTeniente Benjamín Matienzo Havalimanı|benjamin;san miguel de tucuman;matienzo|AR|San Miguel de Tucumán|-2684|-6510|i|TUC
+hTeniente Luis Candelaria Havalimanı|san carlos de bariloche;candelaria;luis|AR|San Carlos de Bariloche|-4115|-7116|i|BRC
+hTeniente Ramon A. Ayub Gonzalez Havalimanı|ramon;gonzalez;ayub;encarnacion|PY|Encarnación|-2723|-5584|i|ENO
+lTerracina Limanı||IT||4128|1326|i|ITTRC
+hTerrance B. Lettsome Havalimanı|lettsome;beef island|VG|Beef Island|1845|-6454|i|EIS
+sTete||MZ||-1616|3359|i|
+hTete Havalimanı||MZ||-1610|3364|i|TET
+lTexas City Limanı||US||2938|-9492|i|USTXT
+lThevenard Limanı||AU||-3217|13365|i|AUTHE
+hThiruvananthapuram Havalimanı||IN||848|7692|i|TRV
+sThu Dau Mot||VN||1098|10665|i|
+lThursday Island Limanı||AU||-1058|14222|i|AUTIS
+hTianjin Binhai Havalimanı|binhai|CN||3912|11735|i|TSN
+hTiflis Havalimanı|tbilisi|GE||4167|4495|i|TBS
+lTiksi Limanı||RU||7164|12889|i|RUIKS
+lTimaru Limanı||NZ||-4440|17125|i|NZTIU
+hTiran Mother Teresa Havalimanı|mother;rinas;teresa|AL|Rinas|4141|1972|i|TIA
+lTirebolu Limanı||TR||4101|3882|i|TRTRB
+hTiruchirappalli Havalimanı||IN||1076|7872|i|TRZ
+hTirupati Havalimanı||IN||1363|7954|i|TIR
+hTiska Djanet Havalimanı|djanet|DZ||2429|946|i|DJG
+lTiverton Limanı||US||4163|-7122|i|USTIV
+sToamasina||MG||-1815|4940|i|
+hToamasina Ambalamanasy Havalimanı|ambalamanasy|MG||-1811|4939|i|TMM
+lToba Limanı||JP||3448|13685|i|JPTOB
+lTobruk Limanı|mersa tobruq|LY||3208|2398|i|LYTOB
+lTocopilla Limanı||CL||-2208|-7023|i|CLTOQ
+hTocumen Havalimanı||PA||907|-7938|i|PTY
+sTokorozawa||JP||3580|13947|i|
+hTokushima Awaodori Havalimanı|awaodori|JP||3413|13461|i|TKS
+hTokyo Haneda Havalimanı|haneda|JP||3555|13979|i|HND
+lToledo Limanı||PH||1037|12363|i|PHSNG
+lTomakomai Limanı|tomakomai ko|JP||4263|14163|i|JPTMK
+hTombouktou Havalimanı|timbuktu|ML|Timbuktu|1673|-301|i|TOM
+hTomsk Kamov Havalimanı|kamov|RU||5638|8521|i|TOF
+sTongling||CN||3095|11778|i|
+hToowoomba Wellcamp Havalimanı|wellcamp|AU||-2756|15179|i|WTB
+lTopolobampo Limanı||MX||2560|-10907|i|MXTPB
+hTorino Havalimanı|caselle torinese|IT|Caselle Torinese|4520|765|i|TRN
+lTornio Limanı||FI||6577|2417|i|FITOR
+hToronto Pearson Havalimanı|pearson|CA||4368|-7963|i|YYZ
+lTorre Annunziata Limanı||IT||4075|1445|i|ITTOA
+hToulouse-Blagnac Havalimanı|blagnac|FR||4363|136|i|TLS
+hToussaint Louverture Havalimanı|louverture;port au prince|HT|Port-au-Prince|1858|-7229|i|PAP
+lTownsville Limanı||AU||-1925|14683|i|AUTSV
+sToyohashi||JP||3477|13738|i|
+sToyonaka||JP||3478|13547|i|
+lTramandai Limanı||BR||-2998|-5013|i|BRTRM
+lTrani Limanı||IT||4128|1642|i|ITTNI
+lTranneset Limanı||NO||6042|502|i|
+lTrelleborg Limanı||SE||5536|1315|i|SETRG
+hTreviso Havalimanı||IT||4565|1219|i|TSF
+hTribhuvan Havalimanı|katmandu;kathmandu|NP|Katmandu|2770|8536|i|KTM
+hTrieste Havalimanı|ronchi dei legionari trieste|IT|Ronchi dei Legionari/Trieste|4583|1347|i|TRS
+hTromsø Havalimanı||NO||6968|1892|i|TOS
+hTrondheim, Værnes Havalimanı|vaernes|NO||6346|1092|i|TRD
+lTsuruga Limanı|tsuruga ko|JP||3565|13607|i|JPTRG
+lTuapse Limanı||RU||4410|3907|i|RUTUA
+hTucson Havalimanı||US||3212|-11094|i|TUS
+hTulsa Havalimanı||US||3620|-9589|i|TUL
+hTunus Carthage Havalimanı|tunis;carthage|TN||3685|1023|i|TUN
+hTurbat Havalimanı||PK||2598|6303|i|TUK
+hTurku Havalimanı||FI||6051|2226|i|TKU
+sTurmero||VE||1023|-6747|i|
+lTuticorin Limanı||IN||880|7817|i|INTUT
+hTuzla Havalimanı|dubrave gornje|BA|Dubrave Gornje|4446|1872|i|TZL
+lTvedestrand Limanı||NO||5861|894|i|NOTVE
+hTürkmenabat Havalimanı||TM||3893|6356|i|CRZ
+hU-Tapao–Rayong–Pattaya Havalimanı|pattaya;rayong;tapao|TH||1268|10100|i|UTP
+hUdon Thani Havalimanı|thani|TH||1739|10279|i|UTH
+hUrumçi Tianshan Havalimanı|tianshan;urumqi|CN||4391|8748|i|URC
+hWuhan Tianhe Havalimanı|tianhe|CN||3077|11421|i|WUH
+hYakubu Tali Havalimanı|tali;tamale|GH|Tamale|955|-87|i|TML
+lYumurtalık (Ceyhan) Limanı||TR||3677|3579|i|TRYUM
+hZagreb Franjo Tuđman Havalimanı|velika gorica;tudman;franjo|HR|Velika Gorica|4574|1607|i|ZAG
+hZenata – Messali El Hadj Havalimanı|hadj;messali|DZ||3501|-146|i|TLM
+lZengibar Limanı|zanzibar;zanzibar city|TZ||-617|3918|i|TZZNZ
+lZonguldak Limanı||TR||4146|3179|i|TRZON
+lÇanakkale (Kepez) Limanı||TR||4010|2638|i|TRCKZ
+lÇeşme Limanı||TR||3832|2630|i|TRCES
+hÇukurova Havalimanı|tarsus|TR|Tarsus|3689|3507|i|COV
+lÜnye Limanı||TR||4114|3729|i|TRUNY
+lİnebolu Limanı||TR||4198|3376|i|TRINE
+sAmara|al amarah;thi qar|IQ||3184|4714|h|
+sSelanik|thessaloniki|GR||4064|2293|h|
+sTabora||TZ||-502|3283|h|
+sTacna||PE||-1801|-7025|h|
+sTambov||RU||5274|4144|h|
+sTampico|ciudad madero tamaulipas|MX||2229|-9788|h|
+sTantou||CN|Guangdong|2275|11383|h|
+sTaubaté||BR||-2303|-4556|h|
+sTegal||ID||-687|10914|h|
+sTepic||MX||2151|-10489|h|
+sThanh Xuan||VN||2099|10580|h|
+sThanjavur||IN||1079|7914|h|
+sThiès||SN||1479|-1693|h|
+sThrissur||IN||1052|7622|h|
+sTieling||CN||4229|12384|h|
+sTin Shui Wai||HK||2246|11400|h|
+sTirupati|tirupathi|IN||1364|7942|h|
+sTláhuac||MX||1929|-9901|h|
+sTongshan|xuzhou|CN||3418|11716|h|
+sToshima||JP||3576|13974|h|
+sTsuen Wan||HK||2237|11411|h|
+sTumkur||IN||1334|7710|h|
+sTungi||BD||2389|9040|h|
+sNorth Shore|takapuna|NZ||-3680|17475|g|
+sTaboão da Serra||BR||-2363|-4679|g|
+sTacloban||PH||1124|12500|g|
+sTaganrog||RU||4724|3891|g|
+sTai Po||HK||2245|11417|g|
+sTampere||FI||6150|2379|g|
+sTampines Estate||SG||136|10394|g|
+sTampines New Town||SG||135|10395|g|
+sTanghe||CN|Henan|3269|11283|g|
+sTarakan||ID||331|11759|g|
+sTehuacán||MX||1846|-9740|g|
+sTemeşvar|timisoara|RO||4575|2123|g|
+sThi Tran Dong Trieu||VN||2108|10651|g|
+sThika||KE||-103|3707|g|
+sThiès Nones||SN||1478|-1697|g|
+sThuqbah||SA||2626|5020|g|
+sTiruvottiyur||IN||1316|8030|g|
+sTokushima||JP||3407|13457|g|
+sToledo||US||4166|-8356|g|
+sToli-Toli||ID||104|12082|g|
+sTongliao||CN||4361|12227|g|
+sTrabzon||TR||4100|3973|g|
+sTri-Cities||US||4625|-11920|g|
+sTsu||JP||3473|13652|g|
+sTsukuba||JP||3608|14012|g|
+sTurfan|turpan|CN||4295|8918|g|
+sTacoma||US||4725|-12244|f|
+sTaiping||MY||485|10073|f|
+sTaito||JP||3571|13978|f|
+sTakarazuka||JP||3480|13536|f|
+sTan An||VN||1054|10641|f|
+sTanjung Pinang||ID||92|10446|f|
+sTargu Mureş||RO||4654|2456|f|
+sTaytay||PH|Rizal|1456|12113|f|
+sTeluk Intan||MY||402|10102|f|
+sTemuco||CL||-3874|-7260|f|
+sTernate||ID||79|12738|f|
+sTernopil||UA||4955|2559|f|
+sTerrassa||ES||4157|202|f|
+sThanh Pho Ba Ria||VN||1050|10717|f|
+sTilburg||NL||5156|509|f|
+sTokch'on||KP||3975|12626|f|
+sToledo||PH||1038|12364|f|
+sTongchuanshi|tongchuan|CN||3507|10908|f|
+sTrieste||IT||4565|1378|f|
+sTripoli||LB||3443|3584|f|
+sTrondheim||NO||6343|1040|f|
+sTuluá||CO||408|-7620|f|
+sTunduma||TZ||-930|3277|f|
+sTurku||FI||6045|2227|f|
+sTürkistan||KZ||4329|6826|f|
+sTürkmenabat|chardzhev|TM||3907|6358|f|
+sPanalanoy|tacloban|PH||1125|12501|e|
+sTachikawa||JP|Tokyo|3571|13942|e|
+sTaguatinga||BR|Federal Bölge|-1583|-4806|e|
+sTakaoka||JP||3675|13702|e|
+sTalca||CL||-3542|-7165|e|
+sTalhar||PK||2488|6881|e|
+sTallahassee||US||3044|-8428|e|
+sTambaram||IN||1292|8013|e|
+sTan Chau||VN||1080|10524|e|
+sTando Adam||PK||2577|6866|e|
+sTangail||BD||2425|8992|e|
+sTanjungbalai||ID||297|9980|e|
+sTaranto||IT||4046|1725|e|
+sTeluknaga||ID||-610|10664|e|
+sTemirtav|temirtau|KZ||5005|7295|e|
+sTempe||US||3341|-11191|e|
+sTeresópolis||BR||-2242|-4298|e|
+sThanh Khe||VN||1607|10819|e|
+sThi Tran Dai Tu||VN||2163|10564|e|
+sThuan Thanh||VN||2105|10608|e|
+sTilimsan|tlemcen|DZ||3488|-132|e|
+sTimon|teresina|BR||-509|-4284|e|
+sTirmiz|termez|UZ||3722|6728|e|
+sTiyaret|tiaret|DZ||3537|132|e|
+sToliara||MG||-2335|4367|e|
+sTomakomai||JP||4264|14160|e|
+sToruń||PL||5301|1860|e|
+sTottori|tottori shi|JP||3550|13423|e|
+sTownsville||AU||-1927|14681|e|
+sToyokawa||JP||3482|13740|e|
+sTsentralnyi||UA||4710|3755|e|
+sTsing Yi Town||HK||2235|11410|e|
+sTunja||CO||554|-7336|e|
+sTébessa|tbessa|DZ||3540|812|e|
+sTacheng||CN||4675|8296|d|
+sTahoua||NE||1489|527|d|
+sTaishan||CN||2225|11278|d|
+sTalcahuano||CL||-3672|-7312|d|
+sTam Ky||VN||1557|10847|d|
+sTama||JP||3564|13947|d|
+sTambacounda||SN||1377|-1367|d|
+sTaozhou||CN||3091|11941|d|
+sTarija||BO||-2154|-6473|d|
+sTaunggyi||MM||2079|9704|d|
+sTauranga||NZ||-3769|17617|d|
+sTay Ho||VN||2107|10581|d|
+sTaza||MA||3421|-401|d|
+sTeixeira de Freitas||BR||-1754|-3974|d|
+sTelford||GB||5268|-245|d|
+sTema||GH||567|-2|d|
+sTempe Junction||US||3341|-11194|d|
+sTeshi Old Town||GH||558|-11|d|
+sTetuán de las Victorias||ES||4046|-370|d|
+sThanesar||IN||2997|7683|d|
+sThenali||IN||1624|8064|d|
+sThi Tran Thuan Chau||VN||2144|10369|d|
+sThot Not||VN||1027|10553|d|
+sTinh Bien||VN||1060|10494|d|
+sTiraspol||MD||4684|2963|d|
+sTiruvannamalai|tiruvannaamalai|IN||1223|7907|d|
+sTochigi||JP||3638|13973|d|
+sTongzhou||CN||3990|11666|d|
+sTonk||IN||2617|7579|d|
+sTordher||PK||3399|7229|d|
+sTorrance||US||3384|-11834|d|
+sTouggourt||DZ||3311|607|d|
+sToulon||FR||4312|593|d|
+sTra Vinh||VN||995|10634|d|
+sTrang Bang||VN||1103|10636|d|
+sTrois-Rivières||CA||4635|-7255|d|
+sTsuchiura||JP||3609|14021|d|
+sTuguegarao||PH||1762|12172|d|
+sTuxtepec||MX||1809|-9613|d|
+sTuy Hoa||VN||1310|10932|d|
+sDawei|tavoy|MM||1408|9819|c|
+sTabuk||PH|Kalinga|1747|12147|c|
+sTabuk||PH|Kalinga|1741|12128|c|
+sTahta||EG||2677|3150|c|
+sTalisay||PH|Cebu|1024|12385|c|
+sTargówek||PL||5229|2105|c|
+sTarime||TZ||-135|3437|c|
+sTarragona||ES||4112|125|c|
+sTasek Glugor||MY||548|10050|c|
+sTatuí||BR||-2336|-4786|c|
+sTay Ninh|thanh pho tay ninh|VN||1131|10610|c|
+sTekirdağ||TR||4098|2751|c|
+sTelde||ES||2799|-1542|c|
+sTengyue||CN||2499|9851|c|
+sThanh pho Song Cong||VN||2148|10584|c|
+sThaton||MM||1692|9737|c|
+sThornton||US||3987|-10497|c|
+sThousand Oaks||US||3417|-11884|c|
+sTimika||ID||-461|13668|c|
+sTitagarh||IN||2274|8837|c|
+sTitiwangsa||MY||318|10170|c|
+sToa Payoh New Town||SG||134|10385|c|
+sToba Tek Singh||PK||3097|7248|c|
+sTobruk||LY||3209|2395|c|
+sTokat||TR||4031|3655|c|
+sTondabayashicho||JP||3450|13560|c|
+sToowoomba||AU||-2756|15195|c|
+sTopeka||US||3905|-9568|c|
+sTorbat-e Heydariyeh||IR||3527|5922|c|
+sTottenham||GB||5160|-7|c|
+sTours||FR||4739|70|c|
+sTrento||IT||4607|1112|c|
+sTrindade||BR|Goiás|-1665|-4949|c|
+sTsaritsyno||RU||5563|3765|c|
+sTsuruoka||JP||3872|13982|c|
+sTumxuk||CN||3987|7906|c|
+sTuz Khurmatu||IQ||3489|4463|c|
+sTuzla||BA||4454|1867|c|
+sTychy||PL||5014|1897|c|
+sTyoply Stan||RU||5562|3749|c|
+sTyre||LB||3327|3519|c|
+sTáriba||VE||782|-7222|c|
+sTacurong||PH||669|12468|b|
+sTadepalligudem||IN||1681|8153|b|
+sTadpatri||IN||1491|7801|b|
+sTaganskiy||RU||5573|3767|b|
+sTaibai||CN||3082|10836|b|
+sTaipa||MO||2216|11356|b|
+sTaitung|taitung city|TW||2276|12114|b|
+sTajimi||JP||3532|13713|b|
+sTaldıkorgan|taldykorgan|KZ||4502|7837|b|
+sTaling Chan||TH||1378|10046|b|
+sTalisay||PH|Bacolod|1074|12297|b|
+sTalkha||EG||3105|3138|b|
+sTandil||AR||-3733|-5914|b|
+sTando Muhammad Khan||PK||2512|6854|b|
+sTangará da Serra||BR||-1462|-5749|b|
+sTanjung Pandan|tanjungpandan|ID||-273|10763|b|
+sTanza||PH||1468|12094|b|
+sTaonan||CN||4533|12278|b|
+sTaourirt||MA||3441|-290|b|
+sTarnów||PL||5001|2099|b|
+sTaungoo||MM||1894|9643|b|
+sTaunsa||PK||3070|7065|b|
+sTayabas||PH||1403|12159|b|
+sTebingtinggi|tebing tinggi|ID||333|9916|b|
+sTemecula||US||3349|-11715|b|
+sTepexpan||MX||1961|-9894|b|
+sTerni||IT||4256|1264|b|
+sTerrebonne||CA||4570|-7365|b|
+sTexcoco de Mora||MX||1951|-9888|b|
+sTeziutlan||MX||1982|-9736|b|
+sTeófilo Otoni||BR||-1786|-4151|b|
+sThohoyandou||ZA||-2295|3048|b|
+sThoi Lai||VN||1007|10556|b|
+sThon Buri||TH||1372|10049|b|
+sThunder Bay||CA||4838|-8925|b|
+sThung Khru||TH||1363|10051|b|
+sTianfu||CN|Şantung|3726|12205|b|
+sTieli||CN||4698|12805|b|
+sTigwav||HT||1843|-7287|b|
+sTima||EG||2691|3143|b|
+sTinaquillo||VE||992|-6830|b|
+sTinsukia||IN||2749|9536|b|
+sTivaouane||SN||1495|-1682|b|
+sTizi Ouzou||DZ||3671|405|b|
+sTobolsk||RU||5820|6825|b|
+sTocoa||HN||1568|-8600|b|
+sTokai||JP|Aichi|3502|13691|b|
+sTokoza||ZA||-2636|2813|b|
+sTokuyama||JP||3405|13182|b|
+sToledo||BR|Paraná|-2471|-5374|b|
+sTongren||CN|Çinghay|3551|10202|b|
+sToride||JP||3590|14008|b|
+sTorrejón de Ardoz||ES||4046|-347|b|
+sTotonicapán||GT||1491|-9136|b|
+sToufen||TW||2469|12091|b|
+sTrincomalee||LK||858|8123|b|
+sTroparevo||RU||5566|3748|b|
+sTsentralno-Miskyi||UA|Donetsk Oblastı|4830|3803|b|
+sTshilenge||CD||-1097|2290|b|
+sTsuyama||JP||3505|13400|b|
+sTubarão||BR||-2847|-4901|b|
+sTulancingo||MX||2008|-9836|b|
+sTung Chung||HK||2229|11394|b|
+sTungipara||BD||2290|8990|b|
+sTurgutlu||TR|Manisa|3850|2770|b|
+sTurhal||TR|Tokat|4039|3608|b|
+sTuscaloosa||US||3321|-8757|b|
+sTuyen Quang||VN||2182|10521|b|
+sTyler||US||3235|-9530|b|
+sTagaytay||PH||1410|12093|a|
+sTagbilaran|tagbilaran city|PH||966|12385|a|
+sTaikkyi||MM||1731|9596|a|
+sTajrish||IR||3580|5143|a|
+sTajura||LY||3288|1335|a|
+sTakasago||JP||3476|13479|a|
+sTakayama||JP||3613|13725|a|
+sTalara||PE||-458|-8127|a|
+sTalavera de la Reina||ES||3996|-483|a|
+sTaman Melawati||MY||321|10175|a|
+sTan Binh||VN||1080|10666|a|
+sTanda||IN|Uttar Pradeş|2655|8266|a|
+sTanfang||CN||3670|11867|a|
+sTangwu||CN||3645|11886|a|
+sTaroudant||MA||3047|-888|a|
+sTartu||EE||5838|2673|a|
+sTarut||SA||2657|5004|a|
+sTatuapé||BR||-2354|-4657|a|
+sTecomán||MX||1892|-10388|a|
+sTekstil'shchiki||RU||5570|3774|a|
+sTellicherry||IN||1175|7549|a|
+sTema New Town||GH||565|3|a|
+sTemixco||MX||1885|-9923|a|
+sTepatitlán de Morelos||MX||2082|-10276|a|
+sTha Raeng||TH||1387|10065|a|
+sThakhek|muang khammouan|LA||1741|10483|a|
+sThayetmyo||MM||1932|9518|a|
+sThe Woodlands||US||3016|-9549|a|
+sThimphu||BT||2747|8964|a|
+sThul||PK||2824|6878|a|
+sThuong Cat||VN||2109|10573|a|
+sTiefu||CN||3453|11803|a|
+sTiflet||MA||3389|-631|a|
+sTiko||CM||408|936|a|
+sTiruchengode||IN||1138|7789|a|
+sTiébo||SN||1463|-1623|a|
+sToledo||ES||3986|-402|a|
+sToms River||US||3995|-7420|a|
+sTongren||CN|Guizhou|2772|10919|a|
+sTorre del Greco||IT||4079|1437|a|
+sTourcoing||FR||5072|316|a|
+sTracy||US||3774|-12143|a|
+sTrelew||AR||-4325|-6531|a|
+sTrenton||US|New Jersey|4022|-7474|a|
+sTreviso||IT||4567|1224|a|
+sTrier||DE||4976|664|a|
+sTsentralno-Miskyi||UA|Donetsk Oblastı|4806|3797|a|
+sTual||ID||-563|13275|a|
+sTucupita||VE||906|-6205|a|
+sTucuruvi||BR||-2348|-4661|a|
+sTucuruí||BR||-377|-4968|a|
+sTuggeranong||AU||-3542|14907|a|
+sTulcán||EC||81|-7772|a|
+sTumaco|tumaco narino|CO||179|-7879|a|
+sTumbes||PE||-356|-8044|a|
+sTwifu Praso||GH||561|-155|a|
+sTübingen||DE||4852|905|a|
+sTürkmenbaşı|turkmenbasy;turkmenbashi|TM||4002|5296|a|
+sBeidao|tianshui|CN||3457|10589|Z|
+sTabatinga||BR|Amazonas|-423|-6994|Z|
+sTailândia||BR||-295|-4895|Z|
+sTaixing||CN||3217|12001|Z|
+sTakefu||JP||3590|13617|Z|
+sTakestan||IR||3607|4970|Z|
+sTala||EG||3068|3094|Z|
+sTalagang||PK||3293|7242|Z|
+sTaliparamba||IN||1204|7536|Z|
+sTallaght||IE||5329|-637|Z|
+sTaman Senai||MY||160|10364|Z|
+sTamanrasset|tamanghasset|DZ||2278|552|Z|
+sTamiyah||EG||2948|3096|Z|
+sTamworth||GB||5263|-170|Z|
+sTan-Tan||MA||2844|-1110|Z|
+sTanashicho||JP||3573|13954|Z|
+sTando Jam||PK||2543|6853|Z|
+sTangjiazhuang||CN||3974|11845|Z|
+sTangping||CN||2203|11194|Z|
+sTanjay||PH||952|12316|Z|
+sTanuku||IN||1675|8168|Z|
+sTargu Jiu||RO||4505|2328|Z|
+sTarub||ID||-693|10917|Z|
+sTatebayashi||JP||3625|13953|Z|
+sTatsuno||JP|Hyōgo ili|3483|13454|Z|
+sTatvan||TR|Bitlis|3849|4228|Z|
+sTechiman||GH||759|-194|Z|
+sTefé||BR||-337|-6472|Z|
+sTekstylnyk||UA||4795|3770|Z|
+sTelêmaco Borba||BR||-2432|-5062|Z|
+sTemple||US||3110|-9734|Z|
+sTepeji del Río de Ocampo||MX||1990|-9934|Z|
+sTezpur||IN||2663|9280|Z|
+sThaba Nchu||ZA||-2921|2684|Z|
+sThanh Liet||VN||2097|10582|Z|
+sThanhlyin||MM||1678|9625|Z|
+sThawi Watthana||TH||1378|10038|Z|
+sThi Tran Mao Khe||VN||2106|10659|Z|
+sTianguá||BR||-373|-4099|Z|
+sTikamgarh||IN||2474|7883|Z|
+sTimbuktu||ML||1677|-301|Z|
+sTimóteo||BR||-1958|-4265|Z|
+sTindivanam||IN||1223|7966|Z|
+sTiznit||MA||2970|-973|Z|
+sTlaxcala|senorio de tlaxcala|MX||1932|-9824|Z|
+sTome||JP||3871|14116|Z|
+sTopi||PK||3407|7262|Z|
+sTorrent||ES||3944|-47|Z|
+sTorrevieja||ES||3798|-68|Z|
+sTosu||JP||3337|13052|Z|
+sTown n Country||US||2801|-8258|Z|
+sToyooka||JP||3554|13482|Z|
+sTrinidad||BO||-1483|-6490|Z|
+sTroisdorf||DE||5081|715|Z|
+sTroitsk||RU|Çelyabinsk Oblastı|5409|6157|Z|
+sTroy||US|Michigan|4261|-8315|Z|
+sTrujillo Alto||PR||1835|-6601|Z|
+sTrês Corações||BR||-2170|-4525|Z|
+sTrês Lagoas||BR||-2079|-5170|Z|
+sTrês Rios||BR||-2212|-4321|Z|
+sTsubame||JP||3766|13893|Z|
+sTsurusaki||JP||3325|13169|Z|
+sTuban||ID|Doğu Cava|-690|11206|Z|
+sTumen||CN|Jilin|4297|12984|Z|
+sTupi||PH||633|12495|Z|
+sTura||IN||2551|9020|Z|
+sTurbat||PK||2600|6305|Z|
+sTurlock||US||3749|-12085|Z|
+sTustin||US||3375|-11783|Z|
+sTúxpam de Rodríguez Cano||MX||2096|-9741|Z|
+sKalkandelen|tetovo|MK||4201|2097|Y|
+sT'aet'an-up||KP||3809|12530|Y|
+sTacarigua||VE||1009|-6792|Y|
+sTacuarembó|rivera|UY||-3172|-5598|Y|
+sTadepalle||IN||1648|8060|Y|
+sTagajo|tagajo shi|JP||3830|14100|Y|
+sTahara||JP||3467|13727|Y|
+sTahe||CN||5232|12470|Y|
+sTaihe||CN|Çongçing|3010|10605|Y|
+sTailai||CN||4639|12341|Y|
+sTaitou||CN||3703|11863|Y|
+sTaj Pul||IN||2849|7731|Y|
+sTakaishi||JP||3452|13543|Y|
+sTalavera||PH||1559|12092|Y|
+sTalukan|taloqan|AF||3674|6953|Y|
+sTaman Senawang Indah||MY||269|10199|Y|
+sTamana||JP||3295|13057|Y|
+sTamano||JP||3452|13395|Y|
+sTamarac||US||2621|-8025|Y|
+sTamba||JP||3517|13503|Y|
+sTanabe||JP|Kyoto|3482|13577|Y|
+sTanabe||JP|Wakayama|3373|13537|Y|
+sTanauan||PH|Batangas|1409|12115|Y|
+sTanba||JP||3516|13504|Y|
+sTandur||IN||1725|7758|Y|
+sTangxiang||CN||2970|10572|Y|
+sTangzhai||CN||3443|11659|Y|
+sTanjong Malim||MY||368|10152|Y|
+sTanjung Selor||ID||284|11737|Y|
+sTantou||CN|Fujian|2603|11960|Y|
+sTaoluo||CN||3527|11937|Y|
+sTaozhuang||CN||3485|11733|Y|
+sTargovişte||RO||4493|2546|Y|
+sTarn Taran||IN||3145|7493|Y|
+sTarnowskie Góry||PL||5045|1886|Y|
+sTartagal||AR||-2252|-6381|Y|
+sTatabánya||HU||4759|1838|Y|
+sTatavin|tataouine|TN||3293|1045|Y|
+sTaungdwingyi||MM||2001|9555|Y|
+sTaunton||GB||5101|-310|Y|
+sTauá||BR||-600|-4029|Y|
+sTaylor||US|Michigan|4224|-8327|Y|
+sTaylorsville||US||4067|-11194|Y|
+sTczew||PL||5409|1878|Y|
+sTecate||MX||3257|-11663|Y|
+sTejen||TM||3738|6051|Y|
+sTempelhof||DE||5247|1340|Y|
+sTendo||JP||3835|14037|Y|
+sTenkodogo||BF||1178|-37|Y|
+sTenri||JP||3458|13583|Y|
+sTepi||ET||720|3545|Y|
+sTerre Haute||US||3947|-8741|Y|
+sThai Hoa||VN||1892|10497|Y|
+sThakurgaon||BD||2603|8847|Y|
+sThanh Pho Uong Bi||VN||2103|10677|Y|
+sThanlyin||MM||1677|9625|Y|
+sThenkasi||IN||896|7732|Y|
+sTianchang||CN||3800|11402|Y|
+sTianliu||CN||3700|11878|Y|
+sTianpeng||CN||3099|10394|Y|
+sTianzhuang||CN||3680|11974|Y|
+sTihoretsk|tikhoretsk|RU||4585|4012|Y|
+sTihvin|tikhvin|RU||5964|3353|Y|
+sTinongan||PH||1022|12304|Y|
+sTiptur||IN||1326|7648|Y|
+sTiquipaya||BO||-1734|-6622|Y|
+sTirupattur||IN||1249|7857|Y|
+sTissemsilt||DZ||3561|181|Y|
+sTogane||JP||3555|14037|Y|
+sTohana||IN||2971|7590|Y|
+sTokmok||KG||4284|7530|Y|
+sTomaszów Mazowiecki||PL||5153|2001|Y|
+sTomigusuku||JP||2619|12768|Y|
+sTomé-Açu||BR||-242|-4815|Y|
+sTongaat||ZA||-2957|3112|Y|
+sTongyeong||KR||3485|12843|Y|
+sTonypandy||GB||5162|-346|Y|
+sTorquay||GB||5046|-353|Y|
+sTorremolinos||ES||3662|-450|Y|
+sTournai||BE||5061|339|Y|
+sTowada||JP||4062|14121|Y|
+sToyoake||JP||3504|13700|Y|
+sTrang||TH||756|9961|Y|
+sTrapani||IT||3802|1254|Y|
+sTrinidad||CU||2180|-7998|Y|
+sTripunittura||IN||994|7633|Y|
+sTriyuga||NP||2679|8670|Y|
+sTrnava||SK||4838|1759|Y|
+sTroyes||FR||4830|409|Y|
+sTrujillo||VE||937|-7044|Y|
+sTríkala||GR||3955|2177|Y|
+sTshela||CD||-500|1295|Y|
+sTsuruga||JP||3565|13606|Y|
+sTsurugashima||JP||3596|13940|Y|
+sTsushima||JP|Aichi|3517|13672|Y|
+sTu Son||VN||2110|10597|Y|
+sTuapse||RU||4410|3908|Y|
+sTulangan Utara||ID||-747|11265|Y|
+sTulare||US||3621|-11935|Y|
+sTulca|tulcea|RO||4518|2881|Y|
+sTultepec||MX||1968|-9913|Y|
+sTulungagung||ID||-807|11190|Y|
+sTunasan||PH||1438|12105|Y|
+sTupã||BR||-2193|-5051|Y|
+sTurayf||SA||3167|3866|Y|
+sTuymazı|tuymazy|RU||5461|5371|Y|
+sTynemouth||GB||5502|-143|Y|
+sTôlanaro||MG||-2503|4698|Y|
+sLop Buri|lopburi;thahanbok lop buri|TH||1480|10065|X|
+sTa Khmau||KH||1148|10495|X|
+sTabaco||PH||1336|12373|X|
+sTachilek||MM||2045|9988|X|
+sTadmur||SY||3456|3828|X|
+sTagawa||JP||3363|13080|X|
+sTaifu||CN||2898|10564|X|
+sTakab||IR||3640|4711|X|
+sTakizawa||JP||3980|14113|X|
+sTalagante||CL||-3366|-7093|X|
+sTalegaon Dabhade||IN||1874|7368|X|
+sTaliwang||ID||-874|11685|X|
+sTallang-dong||KR||3349|12648|X|
+sTalnakh||RU||6949|8840|X|
+sTamiami||US||2576|-8040|X|
+sTan Uyen||VN||1108|10679|X|
+sTanay||PH||1450|12128|X|
+sTandoni||IN||1093|7809|X|
+sTangzhang||CN||3415|11725|X|
+sTanjungagung||ID||-394|10380|X|
+sTaoyuan||CN|Jiangsu|3385|11777|X|
+sTaquara||BR||-2965|-5078|X|
+sTaquaritinga||BR||-2141|-4850|X|
+sTarbes||FR||4323|7|X|
+sTarhuna||LY||3244|1363|X|
+sTarif Kalba||AE||2507|5633|X|
+sTarma||PE||-1142|-7569|X|
+sTarneit||AU||-3784|14466|X|
+sTashan||CN||3434|11757|X|
+sTaunton||US||4190|-7109|X|
+sTavşanlı||TR|Kütahya|3954|2950|X|
+sTeghra||IN||2549|8594|X|
+sTemerluh||MY||345|10242|X|
+sTengréla||CI||1048|-641|X|
+sTennala||IN||1099|7594|X|
+sTeoloyucan||MX||1974|-9918|X|
+sTeplice||CZ||5064|1382|X|
+sTeramo||IT||4266|1370|X|
+sTerbanggi Besar||ID||-488|10522|X|
+sTessaoua||NE||1376|799|X|
+sTha Maka||TH||1390|9977|X|
+sThai Binh||VN||2045|10634|X|
+sThanbyuzayat||MM||1597|9773|X|
+sTharyarwady||MM||1765|9579|X|
+sThe Hammocks||US||2567|-8044|X|
+sThe Trails of Frisco||US||3316|-9687|X|
+sThe Villages||US||2893|-8196|X|
+sThi Tran Phuoc Buu||VN||1053|10740|X|
+sThiruvarur||IN||1077|7964|X|
+sThodupuzha||IN||989|7672|X|
+sThomazeau||HT||1865|-7209|X|
+sThongwa|thongwa township|MM||1676|9652|X|
+sTigard||US||4543|-12277|X|
+sTijucas||BR||-2724|-4863|X|
+sTilhar||IN||2796|7974|X|
+sTimashyovsk||RU||4562|3895|X|
+sTingo María||PE||-930|-7600|X|
+sTinley Park||US||4157|-8778|X|
+sTirhanimine||MA||3524|-395|X|
+sTirumangalam||IN||982|7798|X|
+sTirur||IN||1091|7592|X|
+sTirurangadi||IN||1104|7592|X|
+sTiruttangal||IN||948|7783|X|
+sTiruvalla||IN||938|7657|X|
+sTiruvallur||IN||1314|7991|X|
+sTiu Keng Leng||HK||2230|11425|X|
+sTlokweng||BW||-2467|2597|X|
+sTobias Barreto||BR||-1118|-3800|X|
+sTocumen||PA||909|-7938|X|
+sTokamachi||JP||3713|13877|X|
+sToki||JP||3535|13718|X|
+sTokoname||JP||3488|13685|X|
+sTolga||DZ||3472|538|X|
+sTomiya||JP||3839|14089|X|
+sTomé||CL||-3662|-7296|X|
+sTongchuan||CN|Siçuan|3109|10509|X|
+sTorrelavega||ES||4335|-405|X|
+sToumodi|toumodi sakassou|CI||656|-502|X|
+sTowson||US||3940|-7660|X|
+sTrairi||BR||-328|-3927|X|
+sTramandaí||BR||-2998|-5013|X|
+sTran Van Thoi||VN||908|10498|X|
+sTrang Bom||VN||1095|10701|X|
+sTrani||IT||4128|1641|X|
+sTremembé||BR|São Paulo|-2296|-4555|X|
+sTrenčín||SK||4889|1804|X|
+sTres Arroyos||AR||-3838|-6028|X|
+sTrichardt||ZA||-2649|2923|X|
+sTrês Pontas||BR||-2137|-4551|X|
+sTsévié||TG||643|121|X|
+sTuanbao||CN||3034|10913|X|
+sTukh||EG||3035|3120|X|
+sTulun||RU||5457|10058|X|
+sTundla||IN|Uttar Pradeş|2721|7824|X|
+sTuni||IN||1736|8255|X|
+sTurbaco||CO||1033|-7541|X|
+sTutóia||BR||-276|-4227|X|
+sTuytepa||UZ||4103|6936|X|
+sTäby||SE||5944|1807|X|
+sTønsberg||NO||5927|1041|X|
+sTürbet Cam|torbat e jam|IR||3524|6062|X|
+hAji Pangeran Tumenggung Pranoto Havalimanı|tumenggung;samarinda;pranoto;pangeran|ID|Samarinda|-37|11725|W|AAP
+hAlberto Delgado Havalimanı|trinidad;delgado|CU|Trinidad|2179|-8000|W|TND
+hAmado Nervo National Havalimanı|national;tepic;nervo|MX|Tepic|2142|-10484|W|TPQ
+hAndros Town Havalimanı|town|BS||2470|-7780|W|ASD
+hAngel Albino Corzo Havalimanı|tuxtla gutierrez;albino;corzo;tuxtla|MX|Tuxtla|1656|-9303|W|TGZ
+hAnqing Tianzhushan Havalimanı|tianzhushan|CN||3058|11705|W|AQG
+hAnshan Teng'ao Havalimanı|teng|CN||4111|12285|W|AOG
+hArthur's Town Havalimanı|town|BS||2463|-7567|W|ATC
+hBayannur Tianjitai Havalimanı|tianjitai|CN||4093|10774|W|RLK
+hBeidao Maijishan Havalimanı|tianshui;maijishan|CN|Tianshui|3456|10586|W|THQ
+hBengbu Tenghu Havalimanı|tenghu|CN||3317|11706|W|BFY
+hBilly Bishop Toronto City Havalimanı|bishop;toronto|CA||4363|-7940|W|YTZ
+hBocas del Toro "Isla Colón" Havalimanı|toro;isla;colon;isla colon|PA||934|-8225|W|BOC
+hBokeo Havalimanı|ton phueng|LA|Ton Phueng|2032|10017|W|BOR
+hBrno-Tuřany Havalimanı|turany|CZ||4915|1669|W|BRQ
+hBuon Ma Thuot Havalimanı|thuot|VN||1267|10812|W|BMV
+hCadete FAP Guillermo Del Castillo Paredes Havalimanı|tarapoto;guillermo;paredes;castillo|PE|Tarapoto|-651|-7637|W|TPP
+hCapitan Oriel Lea Plaza Havalimanı|oriel;tarija;plaza|BO|Tarija|-2156|-6470|W|TJA
+hCaptain Pedro Canga Rodríguez Havalimanı|rodriguez;tumbes;pedro;canga|PE|Tumbes|-355|-8038|W|TBP
+hCaptain Victor Montes Arias Havalimanı|victor;montes;talara;arias|PE|Talara|-458|-8125|W|TYL
+hCavern City Air Terminal Havalimanı|terminal;carlsbad|US|Carlsbad|3234|-10426|W|CNM
+hChangde Taohuayuan Havalimanı|taohuayuan|CN||2892|11164|W|CGD
+hCheikh Larbi Tébessi Havalimanı|larbi;tebessi|DZ||3543|812|W|TEE
+hCherry Capital Havalimanı|traverse city;capital|US|Traverse City|4474|-8558|W|TVC
+hChina Bay Havalimanı|trincomalee|LK|Trincomalee|854|8118|W|TRR
+hClayton J. Lloyd Havalimanı|the valley;lloyd|AI|The Valley|1820|-6305|W|AXA
+hCongo Town Havalimanı|andros;town|BS|Andros|2416|-7759|W|TZN
+hCoronel FAP Carlos Ciriani Santa Rosa Havalimanı|carlos;tacna;santa;rosa;ciriani|PE|Tacna|-1805|-7028|W|TCQ
+hDane County Truax Field Havalimanı|truax;madison;county;field|US|Madison|4314|-8934|W|MSN
+hDaniel Z. Romualdez Havalimanı|tacloban city;romualdez;tacloban|PH|Tacloban|1123|12503|W|TAC
+hDawei Havalimanı||MM||1410|9820|W|TVY
+hDickinson Theodore Roosevelt Havalimanı|roosevelt;theodore|US||4680|-10280|W|DIK
+hDole Tavaux Havalimanı|tavaux|FR||4704|543|W|DLE
+hDong Tac Havalimanı|tuy hoa|VN|Tuy Hoa|1305|10933|W|TBB
+hDover Air Terminal Havalimanı|terminal|US||3913|-7547|W|DOV
+hDr. Ferdinand Lumban Tobing Havalimanı|ferdinand;sibolga;lumban;tobing|ID|Sibolga|156|9889|W|FLZ
+hEast Texas Havalimanı|longview;texas|US|Longview|3238|-9471|W|GGG
+hEl Calafate - Commander Armando Tola Havalimanı|tola;armando;calafate;commander|AR||-5028|-7205|W|FTE
+hEl Tajín National Havalimanı|national;tajin;poza rica de hidalgo;poza rica|MX|Poza Rica de Hidalgo|2060|-9746|W|PAZ
+hEl Tari Havalimanı|tari;kupang|ID|Kupang|-1017|12367|W|KOE
+hEl Tehuelche Havalimanı|tehuelche;puerto madryn|AR|Puerto Madryn|-4276|-6510|W|PMY
+hEl Trompillo Havalimanı|trompillo;santa cruz de la sierra;santa cruz|BO|Santa Cruz de la Sierra|-1781|-6317|W|SRZ
+hEugene F. Kranz Toledo Express Havalimanı|express;toledo;kranz|US||4159|-8381|W|TOL
+hFrancisco Manglona Borja Havalimanı|tinian island;manglona;borja|MP|Tinian Island|1500|14562|W|TIQ
+hFrancisco Sarabia Tinoco Havalimanı|torreon;tinoco;sarabia|MX|Torreón|2556|-10340|W|TRC
+hGeneral Francisco Javier Mina Havalimanı|javier;ciudad madero;francisco;tampico;mina|MX|Tampico|2229|-9787|W|TAM
+hGeneral Rodolfo Sánchez Taboada Havalimanı|rodolfo;mexicali;sanchez;taboada|MX|Mexicali|3263|-11524|W|MXL
+hGerardo Tobar López Havalimanı|tobar;buenaventura;lopez|CO|Buenaventura|382|-7699|W|BUN
+hGobernador Ramón Trejo Noel Havalimanı|ramon;trejo;rio grande;noel|AR|Rio Grande|-5378|-6775|W|RGA
+hGolden Triangle Havalimanı|triangle;columbus w point starkville|US|Columbus/W Point/Starkville|3345|-8859|W|GTR
+hGustavo Vargas Havalimanı|vargas;tame|CO|Tame|645|-7176|W|TME
+hIllizi Takhamalt Havalimanı|takhamalt|DZ||2672|862|W|VVZ
+hInia William Tuuta Memorial Havalimanı|tuuta;memorial;te one;william|NZ|Te One|-4381|-17647|W|CHT
+hIthaca Tompkins Havalimanı|tompkins|US||4249|-7646|W|ITH
+hJalal Talabani Havalimanı|sulaymaniyah;talabani;suleymaniye|IQ|Süleymaniye|3556|4532|W|ISU
+hJorge E. Gonzalez Torres Havalimanı|gonzalez;san jose del guaviare;torres|CO|San José Del Guaviare|258|-7264|W|SJE
+hJoslin Field Magic Valley Havalimanı|twin falls;valley;magic;field|US|Twin Falls|4248|-11449|W|TWF
+hJosé Aponte de la Torre Havalimanı|aponte;ceiba;torre|PR|Ceiba|1825|-6564|W|NRR
+hJosé Tadeo Monagas Havalimanı|maturin;monagas;tadeo|VE|Maturín|975|-6315|W|MUN
+hJuwata Havalimanı|tarakan|ID|Tarakan|333|11756|W|TRK
+hKalimarau Havalimanı|tanjung redeb borneo island|ID|Tanjung Redeb - Borneo Island|215|11743|W|BEJ
+hKemi-Tornio Havalimanı|tornio|FI||6578|2458|W|KEM
+hKonotori Tajima Havalimanı|tajima;toyooka|JP|Toyooka|3551|13479|W|TJH
+hLa Florida Havalimanı|tumaco;florida|CO|Tumaco|181|-7875|W|TCO
+hLajes Havalimanı|praia da vitoria|PT|Praia da Vitória|3876|-2709|W|TER
+hLeonard M. Thompson Havalimanı|thompson;marsh harbour|BS|Marsh Harbour|2651|-7708|W|MHH
+hLieutenant Colonel Luis A. Mantilla Havalimanı|luis;colonel;tulcan;mantilla|EC|Tulcán|81|-7771|W|TUA
+hMaramureș Havalimanı|tautii magheraus|RO|Tăuții-Măgherăuș|4766|2346|W|BAY
+hMoorea Temae Havalimanı|moorea maiao;temae|PF|Moorea-Maiao|-1749|-14976|W|MOZ
+hMozes Kilangin Havalimanı|timika;kilangin|ID|Timika|-453|13689|W|TIM
+hNaha Havalimanı|tabukan utara|ID|Tabukan Utara|368|12553|W|NAH
+hNakhon Si Thammarat Havalimanı|thammarat|TH||854|9994|W|NST
+hNew Bight Havalimanı|bight;cat island|BS|Cat Island|2432|-7545|W|TBI
+hNew Tanegashima Havalimanı|tanegashima|JP||3061|13099|W|TNE
+hNorthwest Terrace-Kitimat Havalimanı|terrace;kitimat|CA||5447|-12858|W|YXT
+hObando Cesar Gaviria Trujillo Havalimanı|puerto inirida;trujillo;cesar;gaviria|CO|Puerto Inírida|385|-6791|W|PDA
+hPendopo Havalimanı|talang gudang sumatra island|ID|Talang Gudang-Sumatra Island|-329|10388|W|PDO
+hPoprad-Tatry Havalimanı|tatry|SK||4907|2024|W|TAT
+hRadin Inten II Havalimanı|inten;bandar lampung|ID|Bandar Lampung|-525|10518|W|TKG
+hRaja Haji Fisabilillah Havalimanı|haji;tanjung pinang bintan island;fisabilillah|ID|Tanjung Pinang-Bintan Island|92|10453|W|TNJ
+hRembele Havalimanı|takengon|ID|Takengon|472|9685|W|TXE
+hSafakes Thyna Havalimanı|sfax;thyna|TN||3472|1069|W|SFA
+hSan Tomé Havalimanı|tome;el tigre|VE|El Tigre|895|-6415|W|SOM
+hSanga Sanga Havalimanı|bongao|PH|Bongao|505|11974|W|TWT
+hSanta Teresita Havalimanı|teresita|AR||-3654|-5672|W|SST
+hSenador Petrônio Portela Havalimanı|portela;petronio;teresina|BR|Teresina|-506|-4282|W|THE
+hShigatse Tingri Havalimanı|tingri;xigaze|CN|Xigazê|2860|8680|W|DDR
+hSir Barry Bowen Havalimanı|belize city;bowen;barry|BZ|Belize City|1752|-8820|W|TZA
+hSukhothai Havalimanı||TH||1724|9982|W|THS
+hSultan Babullah Havalimanı|babullah;ternate|ID|Ternate|83|12738|W|TTE
+hSultan Mahmud Havalimanı|kuala terengganu;mahmud|MY|Kuala Terengganu|538|10310|W|TGG
+hSurat Thani Havalimanı|thani|TH||913|9914|W|URT
+sT'aebaek||KR||3718|12899|W|
+hTaba Havalimanı||EG||2959|3478|W|TCP
+hTabarka-Aïn Draham Havalimanı|draham|TN||3698|888|W|TBJ
+sTabas||IR||3360|5692|W|
+hTabatinga Havalimanı||BR||-426|-6994|W|TBT
+hTachileik Havalimanı||MM||2048|9994|W|THL
+hTacoma Narrows Havalimanı|narrows|US||4727|-12258|W|TIW
+sTafo||GH||673|-161|W|
+sTafí Viejo||AR||-2673|-6526|W|
+sTaifa||GH||566|-25|W|
+hTaitung Havalimanı|taitung city|TW||2275|12110|W|TTT
+hTaiz Havalimanı||YE||1369|4414|W|TAI
+hTaizhou Luqiao Havalimanı|luqiao|CN||2856|12143|W|HYN
+sTakahama||JP|Aichi|3492|13698|W|
+hTakapoto Havalimanı||PF||-1471|-14525|W|TKP
+hTakaroa Havalimanı||PF||-1446|-14502|W|TKX
+sTakashima||JP||3541|13602|W|
+sTakashimadaira||JP||3579|13966|W|
+sTakeo||JP||3319|13002|W|
+sTaketoyo||JP||3485|13692|W|
+sTakikawa||JP||4355|14191|W|
+hTakoradi Havalimanı|sekondi;sekondi takoradi|GH|Sekondi|490|-177|W|TKD
+sTakua Pa||TH||887|9834|W|
+hTalagi Havalimanı|archangelsk|RU|Archangelsk|6460|4072|W|ARH
+hTaldıkorgan Havalimanı|taldykorgan|KZ||4512|7844|W|TDK
+sTalence||FR||4481|-59|W|
+sTalinding||GM||1343|-1667|W|
+hTallahassee Havalimanı||US||3040|-8435|W|TLH
+sTaman Melati||MY||322|10172|W|
+sTaman Permas Jaya||MY||151|10382|W|
+sTamluk||IN||2230|8793|W|
+sTamu||MM||2422|9431|W|
+sTamworth||AU||-3109|15093|W|
+hTamworth Havalimanı||AU||-3108|15085|W|TMW
+hTan Tan Havalimanı||MA||2845|-1116|W|TTA
+hTanah Merah Havalimanı|merah|ID||-610|14030|W|TMH
+sTanalur||IN||1095|7591|W|
+sTanda||IN|Uttar Pradeş|2898|7894|W|
+hTanga Havalimanı||TZ||-509|3907|W|TGT
+sTangba||CN||3002|10580|W|
+sTanjung Balai||ID||100|10342|W|
+hTaos Havalimanı||US||3645|-10568|W|TSM
+hTapachula Havalimanı||MX||1479|-9237|W|TAP
+hTaplejung Havalimanı||NP||2735|8770|W|TPJ
+hTarama Havalimanı||JP||2465|12468|W|TRA
+sTarauacá||BR||-816|-7077|W|
+hTarbes-Lourdes-Pyrénées Havalimanı|lourdes;pyrenees|FR||4318|-1|W|LDE
+sTarkwa||GH||530|-199|W|
+sTarnobrzeg||PL||5057|2168|W|
+hTartu Havalimanı||EE||5831|2669|W|TAY
+hTashikuergan Hongqilafu Havalimanı|hongqilafu|CN||3766|7529|W|HQL
+sTateyama||JP||3498|13987|W|
+hTaupo Havalimanı||NZ||-3874|17608|W|TUO
+hTauranga Havalimanı||NZ||-3767|17620|W|TRG
+hTawau Havalimanı||MY||431|11812|W|TWU
+sTaxco de Alarcón|taxco|MX||1855|-9961|W|
+sTay Mo||VN||2100|10575|W|
+hTazadit Havalimanı|zouerate|MR|Zouérate|2276|-1248|W|OUZ
+sTchaourou||BJ||889|260|W|
+hTebelian Havalimanı|sintang|ID|Sintang|-5|11146|W|SQG
+hTeesside Havalimanı|darlington|GB|Darlington|5451|-143|W|MME
+hTefé Havalimanı||BR||-338|-6472|W|TFF
+hTekirdağ Çorlu Havalimanı|corlu|TR||4114|2792|W|TEQ
+hTelluride Havalimanı||US||3795|-10791|W|TEX
+sTeluk Panglima Garang||MY||291|10147|W|
+hTen. Cel. Aviador César Bombonato Havalimanı|cesar;uberlandia;bombonato;aviador|BR|Uberlândia|-1888|-4823|W|UDI
+hTengchong Tuofeng Havalimanı|baoshan;tuofeng|CN|Baoshan|2494|9849|W|TCZ
+hTeniente Av. Jorge Henrich Arauz Havalimanı|jorge;arauz;henrich;trinidad|BO|Trinidad|-1482|-6492|W|TDD
+hTennant Creek Havalimanı|creek|AU||-1963|13418|W|TCA
+hTenzing-Hillary Havalimanı|lukla;hillary|NP|Lukla|2769|8673|W|LUA
+hTermas de Río Hondo international Havalimanı|international;hondo|AR||-2750|-6494|W|RHD
+hTeterboro Havalimanı||US||4085|-7406|W|TEB
+sTeupasenti||HN||1422|-8670|W|
+sTevragh Zeina||MR||1810|-1599|W|
+hTexarkana Havalimanı||US||3345|-9399|W|TXK
+sTexas City||US||2938|-9490|W|
+hTezpur Havalimanı||IN||2671|9278|W|TEZ
+sTha Yang||TH||1296|9991|W|
+sThan||IN||2257|7120|W|
+hThandwe Havalimanı||MM||1846|9430|W|SNW
+hThangool Havalimanı|biloela|AU|Biloela|-2449|15058|W|THG
+hThargomindah Havalimanı||AU||-2799|14381|W|XTG
+sThatta||PK||2475|6792|W|
+hThe Eastern Iowa Havalimanı|iowa;cedar rapids;eastern|US|Cedar Rapids|4188|-9171|W|CID
+hThe Pas Havalimanı||CA||5397|-10109|W|YQD
+sThi Tran Dam Ha||VN||2135|10760|W|
+sThi Tran Ngai Giao||VN||1065|10725|W|
+hThief River Falls Havalimanı|river;falls|US||4807|-9618|W|TVF
+sThionville||FR||4936|616|W|
+sThiruthani||IN||1318|7962|W|
+hThompson Havalimanı||CA||5580|-9786|W|YTH
+sThoubal||IN||2464|9400|W|
+sThun||CH||4675|762|W|
+hThunder Bay Havalimanı||CA||4837|-8932|W|YQT
+sTiberias||IL||3279|3553|W|
+sTierra Blanca||MX||1845|-9636|W|
+hTiga Havalimanı||NC||-2110|16780|W|TGJ
+sTighri||IN||2851|7724|W|
+sTikapur||NP||2853|8112|W|
+hTikehau Havalimanı|tuherahera|PF|Tuherahera|-1512|-14823|W|TIH
+hTiksi Havalimanı||RU||7170|12890|W|IKS
+hTimaru Havalimanı||NZ||-4430|17123|W|TIU
+sTimbaúba||BR||-751|-3532|W|
+sTimbó||BR||-2682|-4927|W|
+hTimimoun Havalimanı||DZ||2924|28|W|TMX
+hTimmins Havalimanı||CA||4857|-8138|W|YTS
+hTindouf Havalimanı||DZ||2770|-817|W|TIN
+sTinduf|tindouf|DZ||2767|-815|W|
+sTinghir||MA||3151|-553|W|
+hTinson Pen Havalimanı||JM||1799|-7682|W|KTP
+hTioman Havalimanı|tioman island|MY|Tioman Island|282|10416|W|TOD
+sTipitapa||NI||1220|-8610|W|
+sTipton||GB||5253|-207|W|
+sTire||TR|İzmir|3809|2774|W|
+hTiree Havalimanı|balemartine|GB|Balemartine|5650|-687|W|TRE
+hTirmiz Havalimanı|termez|UZ||3729|6731|W|TMJ
+sTirupparangunram||IN||988|7807|W|
+sTitao||BF||1377|-207|W|
+sTitusville||US|Florida|2861|-8081|W|
+hTivat Havalimanı||ME||4240|1872|W|TIV
+sTizayuca||MX||1984|-9898|W|
+sTizimín||MX||2114|-8815|W|
+hTjilik Riwut Havalimanı|riwut;palangkaraya|ID|Palangkaraya|-223|11394|W|PKY
+sTlapa de Comonfort||MX||1755|-9858|W|
+hTobolsk Remezov Havalimanı|remezov|RU||5806|6835|W|RMZ
+hTobías Bolaños Havalimanı|bolanos;san jose|CR|San José|996|-8414|W|SYQ
+hTofino Havalimanı||CA||4908|-12578|W|YAZ
+hTokachi-Obihiro Havalimanı|obihiro|JP||4273|14322|W|OBO
+hTokat Havalimanı||TR||4032|3639|W|TJK
+hTokua Havalimanı|kokopo|PG|Kokopo|-434|15238|W|RAB
+hTokunoshima Havalimanı|amagi|JP|Amagi|2784|12888|W|TKN
+hToliara Havalimanı||MG||-2338|4373|W|TLE
+hTom Madsen Havalimanı|madsen;unalaska|US|Unalaska|5390|-16654|W|DUT
+sTomioka||JP|Gunma|3625|13890|W|
+sTonami||JP||3662|13694|W|
+hToncontín Havalimanı|tegucigalpa|HN|Tegucigalpa|1406|-8722|W|TGU
+sTondalam||IN||1150|7635|W|
+hTonghua Sanyuanpu Havalimanı|sanyuanpu|CN||4205|12573|W|TNH
+hTongliao Havalimanı||CN||4356|12220|W|TGO
+hTongren Fenghuang Havalimanı|fenghuang|CN||2788|10931|W|TEN
+hTongshan Guanyin Havalimanı|guanyin;xuzhou|CN|Xuzhou|3406|11756|W|XUZ
+hToraja Havalimanı||ID||-318|11992|W|TRT
+sTorbalı||TR|İzmir|3818|2734|W|
+sTorjok|torzhok|RU||5704|3496|W|
+sTororo||UG||69|3418|W|
+sTorre Annunziata||IT||4075|1445|W|
+hTorsby Havalimanı||SE||6016|1299|W|TYF
+hTotegegie Havalimanı||PF||-2308|-13489|W|GMR
+hTottori Sand Dunes Conan Havalimanı|conan;dunes;sand|JP||3553|13417|W|TTJ
+hTouat-Cheikh Sidi Mohamed Belkebir Havalimanı|sidi;mohamed;cheikh;belkebir;adrar|DZ|Adrar|2784|-19|W|AZR
+hTouggourt Sidi Madhi Havalimanı|sidi;madhi|DZ||3307|609|W|TGR
+hTouho Havalimanı||NC||-2079|16526|W|TOU
+hToulon-Hyères Havalimanı|hyeres|FR||4310|615|W|TLN
+hTours Val de Loire Havalimanı|loire|FR||4743|73|W|TUF
+sTovar||VE||833|-7175|W|
+hTownsville Havalimanı||AU||-1925|14677|W|TSV
+hToyama Kitokito Havalimanı|kitokito|JP||3665|13719|W|TOY
+hTozeur Nefta Havalimanı|nefta|TN||3394|811|W|TOE
+hTrabzon Havalimanı||TR||4100|3979|W|TZX
+hTrang Havalimanı||TH||751|9962|W|TST
+hTrat Havalimanı|laem ngop|TH|Laem Ngop|1227|10232|W|TDX
+hTreasure Cay Havalimanı||BS||2675|-7739|W|TCB
+hTrenton Mercer Havalimanı|mercer;ewing township|US|Ewing Township|4028|-7481|W|TTN
+sTreptow||DE||5249|1344|W|
+hTres De Mayo Havalimanı|mayo;puerto asis|CO|Puerto Asís|51|-7650|W|PUU
+hTri Cities Havalimanı|cities;pasco|US|Pasco|4626|-11912|W|PSC
+hTri-Cities TN Havalimanı|blountville;cities|US|Blountville|3648|-8241|W|TRI
+hTri-State Havalimanı|huntington;state|US|Huntington|3837|-8256|W|HTS
+sTrollhättan||SE||5828|1229|W|
+hTrollhättan-Vänersborg Havalimanı|vanersborg|SE||5832|1235|W|THN
+hTrombetas Havalimanı|oriximina|BR|Oriximiná|-149|-5640|W|TMT
+sTroy||US|New York|4273|-7369|W|
+sTrstenik||RS||4362|2100|W|
+hTruckee Tahoe Havalimanı|tahoe|US||3932|-12014|W|TKF
+sTsiroanomandidy||MG||-1877|4605|W|
+sTsukubamirai||JP||3598|14001|W|
+hTsushima Havalimanı||JP||3428|12933|W|TSJ
+sTubod||PH|Lanao del Norte|806|12379|W|
+hTubuai Havalimanı||PF||-2337|-14952|W|TUB
+sTucano||BR||-1096|-3879|W|
+sTuckahoe||US|Virjinya|3759|-7756|W|
+sTucupido||VE||927|-6577|W|
+hTucuruí Havalimanı||BR||-379|-4972|W|TUR
+hTugdan Havalimanı|tablas island|PH|Tablas Island|1231|12208|W|TBH
+hTuguegarao Havalimanı|tuguegarao city|PH||1764|12173|W|TUG
+sTukuyu||TZ||-925|3365|W|
+sTulkarm||PS||3231|3503|W|
+sTumsar||IN||2138|7973|W|
+sTunduru||TZ||-1107|3735|W|
+hTunggul Wulung Havalimanı|wulung;cilacap|ID|Cilacap|-765|10903|W|CXP
+hTupelo Havalimanı||US||3427|-8877|W|TUP
+hTuraif Havalimanı||SA||3169|3873|W|TUI
+sTurbo||CO||809|-7673|W|
+sTurda||RO||4657|2378|W|
+hTurfan Jiaohe Havalimanı|turpan;jiaohe|CN||4303|8910|W|TLQ
+sTurnhout||BE||5132|494|W|
+sTushan||CN||3422|11784|W|
+sTutayev||RU||5787|3953|W|
+sTuusula||FI||6040|2503|W|
+sTuyserkan||IR||3455|4844|W|
+sTwante||MM||1671|9593|W|
+hTweed New Haven Havalimanı|new haven;haven|US||4126|-7289|W|HVN
+sTwin Falls||US||4256|-11446|W|
+hTyler Pounds Havalimanı|pounds|US||3235|-9540|W|TYR
+hTârgu Mureş Transilvania Havalimanı|recea;mures;transilvania|RO|Recea|4647|2441|W|TGM
+hTôlanaro Havalimanı||MG||-2504|4696|W|FTU
+sTômbua|tombwa|AO||-1580|1184|W|
+hTürkmenbaşı Havalimanı|turkmenbasy|TM||4006|5301|W|KRW
+sVallenar|trehuaco|CL||-2858|-7076|W|
+hVincenzo Florio Trapani-Birgi Havalimanı|birgi;florio;trapani|IT||3791|1249|W|TPS
+hWarukin Havalimanı|tanta tabalong|ID|Tanta-Tabalong|-222|11544|W|TJG
+hWaynesville-St. Robert-Forney Field Havalimanı|fort leonard wood;forney;robert;field|US|Fort Leonard Wood|3774|-9214|W|TBN
+hWhitegrass Havalimanı|tanna island|VU|Tanna Island|-1946|16922|W|TAH
+hWuzhou Xijiang Havalimanı|xijiang;tangbu|CN|Tangbu|2340|11109|W|WUZ
+hYakima Air Terminal McAllister Field Havalimanı|terminal;mcallister;field|US||4657|-12054|W|YKM
+hYangzhou Taizhou Havalimanı|taizhou|CN||3256|11972|W|YTY
+sT'is Isat||ET||1148|3758|V|
+sTaal||PH||1388|12092|V|
+sTadjenanet||DZ||3612|599|V|
+sTagbina||PH||845|12617|V|
+sTagudin||PH||1694|12044|V|
+sTaibao||TW||2346|12033|V|
+sTaki||IN||2259|8893|V|
+sTalakkad||IN||1088|7593|V|
+sTalas||KG||4252|7224|V|
+sTalas||TR|Kayseri|3869|3555|V|
+sTalata Mafara||NG||1257|606|V|
+sTalattala||IN||887|7667|V|
+sTalcher||IN||2095|8523|V|
+sTalghar||KZ||4330|7724|V|
+sTalipapa||PH||1469|12103|V|
+sTallbisah||SY||3484|3673|V|
+sTamamura||JP||3630|13912|V|
+sTaman Greenwood||MY||323|10170|V|
+sTaman Sri Sinar||MY||319|10165|V|
+sTaman Tun Dr Ismail||MY||315|10163|V|
+sTamba-Sasayama||JP||3507|13522|V|
+sTambolaka||ID||-943|11924|V|
+sTambopata||PE||-1267|-6936|V|
+sTanda||CI||780|-317|V|
+sTandlianwala||PK||3103|7313|V|
+sTange||CN||3463|10484|V|
+sTanjung||ID||-217|11541|V|
+sTank||PK||3222|7038|V|
+sTaounate||MA||3454|-464|V|
+sTarawa||KI||133|17298|V|
+sTarikere||IN||1371|7581|V|
+sTarutung||ID||201|9897|V|
+sTasgaon||IN||1704|7460|V|
+sTatkon||MM||2468|9507|V|
+sTatsunocho-tominaga||JP||3486|13455|V|
+sTavda||RU||5804|6527|V|
+sTaybad||IR||3474|6078|V|
+sTayma||SA||2762|3854|V|
+sTayşet|tayshet|RU||5593|9799|V|
+sTazoult-Lambese||DZ||3548|626|V|
+sTchibanga||GA||-293|1098|V|
+sTeaneck||US||4090|-7402|V|
+sTebesbest||DZ||3312|608|V|
+sTeboulba||TN||3564|1097|V|
+sTecuci||RO||4585|2743|V|
+sTegel||DE||5258|1329|V|
+sTeknaf||BD||2086|9230|V|
+sTelychka||UA||5040|3057|V|
+sTemblador||VE||901|-6264|V|
+sTemple City||US||3411|-11806|V|
+sTemryuk||RU||4527|3740|V|
+sTeotônio Vilela||BR||-991|-3636|V|
+sTepotzotlán||MX||1972|-9922|V|
+sTera||NE||1401|75|V|
+sTeruel||ES||4035|-111|V|
+sTetu||KE||-43|3692|V|
+sTexarkana||US|Teksas|3343|-9405|V|
+sTeykovo||RU||5686|4054|V|
+sThakurdwara||IN||2919|7886|V|
+sThanatpin||MM||1729|9658|V|
+sThe Acreage||US||2679|-8027|V|
+sThe Colony||US||3309|-9689|V|
+sThin Gan Kyun Gyi||MM||1696|9616|V|
+sThoi Binh||VN||936|10510|V|
+sThottada||IN||1184|7542|V|
+sTiancheng||CN||3087|10837|V|
+sTiel||NL||5189|543|V|
+sTieqiao||CN||3104|10813|V|
+sTietê||BR||-2310|-4771|V|
+sTighenif||DZ||3542|33|V|
+sTikrit||IQ||3462|4368|V|
+sTilda Newra||IN||2155|8180|V|
+sTimizart||DZ||3680|427|V|
+sTimmins||CA||4847|-8133|V|
+sTinaco||VE||970|-6843|V|
+sTine Biougra||MA||3021|-938|V|
+sTinnanur||IN||1311|8003|V|
+sTirkadavur||IN||892|7659|V|
+sTirupati NMA||IN||1363|7949|V|
+sTit Mellil||MA||3356|-749|V|
+sTokai||JP|Ibaraki|3647|14056|V|
+sTokar||SD||1843|3773|V|
+sTomelloso||ES||3916|-302|V|
+sTomobe||JP||3635|14030|V|
+sTonbridge||GB||5120|27|V|
+sTonekabon||IR||3682|5087|V|
+sToritama||BR||-801|-3606|V|
+sTorres||BR||-2934|-4973|V|
+sTortuguitas||AR||-3448|-5875|V|
+sTosno||RU||5954|3088|V|
+sToyosu||JP||3565|13979|V|
+sTrenque Lauquen||AR||-3597|-6273|V|
+sTres Cantos||ES||4060|-371|V|
+sTrikonavattam||IN||889|7667|V|
+sTriprangod||IN||1084|7595|V|
+sTroitsk||RU|Moskova|5548|3731|V|
+sTromsø||NO||6965|1896|V|
+sTrowbridge||GB||5132|-221|V|
+sTruganina||AU||-3782|14475|V|
+sTrumbull||US||4124|-7320|V|
+sTsubata||JP||3667|13674|V|
+sTsz Wan Shan||HK||2235|11420|V|
+sTubarjal||SA||3050|3822|V|
+sTucumã||BR|Pará|-675|-5116|V|
+sTuensang||IN||2627|9482|V|
+sTullus||SD||1109|2453|V|
+sTulsipur||NP||2813|8230|V|
+sTumba||SE||5920|1783|V|
+sTumeremo||VE||730|-6150|V|
+sTuntum||BR||-526|-4465|V|
+sTunuyán||AR||-3358|-6902|V|
+sTur|el tor|EG||2824|3362|V|
+sTuraif||SA||3167|3866|V|
+sTuriaçu||BR||-166|-4537|V|
+sTursunzoda||TJ||3851|6823|V|
+sTuvagudi||IN||1075|7882|V|
+sTuxiang||CN||3071|10916|V|
+sTuzer|tozeur|TN||3392|813|V|
+sTyldesley||GB||5351|-247|V|
+sTábor||CZ||4941|1466|V|
+sTúquerres||CO||109|-7762|V|
+sTında|tynda|RU||5515|12474|V|
+sTřinec||CZ||4968|1867|V|
+sTaastrup||DK||5565|1230|U|
+sTabanan||ID||-854|11513|U|
+sTabount||MA||3090|-692|U|
+sTabuleiro do Norte||BR||-525|-3813|U|
+sTadif||SY||3635|3753|U|
+sTafas||SY||3274|3607|U|
+sTage'erqi||CN||3855|7726|U|
+sTagoloan||PH||854|12475|U|
+sTahla||MA||3405|-442|U|
+sTahuna||ID||361|12549|U|
+sTai Kok Tsui||HK||2232|11416|U|
+sTai Koo||HK||2228|11422|U|
+sTaikoo Shing||HK||2229|11422|U|
+sTaiobeiras||BR||-1581|-4223|U|
+sTakahashi||JP||3478|13362|U|
+sTakehara||JP||3434|13292|U|
+sTala||MX||2065|-10370|U|
+sTalikota||IN||1647|7631|U|
+sTamalous||DZ||3684|664|U|
+sTaman Pelangi||MY||243|10268|U|
+sTaman Seremban Jaya||MY||268|10197|U|
+sTamesna||MA||3382|-692|U|
+sTamura||JP||3743|14060|U|
+sTanchang Chengguanzhen||CN||3404|10439|U|
+sTandalti||SD||1302|3187|U|
+sTanggulangin||ID||-750|11270|U|
+sTangi||PK||3430|7165|U|
+sTangjin||KR||3689|12663|U|
+sTangkak||MY||227|10255|U|
+sTanguá||BR||-2273|-4271|U|
+sTangyan||MM||2249|9839|U|
+sTantoyuca||MX||2135|-9823|U|
+sTaolin||CN||3580|11953|U|
+sTaoyuan||CN|Yünnan|2623|10056|U|
+sTarakeswar||IN||2289|8801|U|
+sTaramangalam||IN||1169|7797|U|
+sTaranagar||IN|Racasthan|2867|7503|U|
+sTargovishte||BG||4325|2657|U|
+sTatau||MY||288|11285|U|
+sTaunusstein||DE||5015|815|U|
+sTawaramoto||JP||3455|13579|U|
+sTchéboa||CM||903|1318|U|
+sTecpán Guatemala||GT||1476|-9099|U|
+sTenosique||MX||1747|-9142|U|
+sTeremky||UA||5037|3046|U|
+sTeresa||PH||1456|12122|U|
+sTermoli||IT||4200|1499|U|
+sTerracina||IT||4129|1324|U|
+sTeutônia||BR||-2945|-5181|U|
+sTexarkana||US|Arkansas|3344|-9404|U|
+sTha Bo||TH||1785|10258|U|
+sThabazimbi||ZA||-2459|2741|U|
+sThamesmead||GB||5150|12|U|
+sThana Bhawan||IN||2959|7742|U|
+sThanneermukkom||IN||966|7638|U|
+sThenhippalam||IN||1113|7588|U|
+sTheunissen||ZA||-2841|2670|U|
+sThi Tran Lam Son||VN||1990|10541|U|
+sThi Tran Pho Lu||VN||2232|10419|U|
+sThonon-les-Bains||FR||4637|648|U|
+sThornton-Cleveleys||GB||5387|-302|U|
+sThrogs Neck||US||4082|-7382|U|
+sThuraiyur||IN||1115|7860|U|
+sThívai||GR||3833|2332|U|
+sTi Port-de-Paix|port de paix|HT||1993|-7283|U|
+sTianfu||CN|Çongçing|2987|10650|U|
+sTianzhong||TW||2386|12059|U|
+sTiassalé||CI||590|-482|U|
+sTibati||CM||647|1263|U|
+sTibiri||NE|Maradi|1356|705|U|
+sTicul||MX||2040|-8953|U|
+sTienen||BE||5081|494|U|
+sTifra||IN||2206|8213|U|
+sTigre||AR||-3443|-5858|U|
+sTillaberi||NE||1421|145|U|
+sTiruchchendur||IN||850|7812|U|
+sTirukkoyilur||IN||1197|7920|U|
+sTirumuruganpundi||IN||1116|7731|U|
+sTitlagarh||IN||2029|8315|U|
+sTlajomulco de Zúñiga||MX||2047|-10345|U|
+sTlapacoyan||MX||1996|-9721|U|
+sTo'rqao'rg'on||UZ||4100|7151|U|
+sTobelo||ID||173|12801|U|
+sTogitsu||JP||3283|12985|U|
+sTomi||JP||3636|13836|U|
+sTonalá||MX|Chiapas|1609|-9375|U|
+sTondano||ID||131|12491|U|
+sTongjing||CN||2986|10684|U|
+sTooele||US||4053|-11230|U|
+sToon||JP||3379|13289|U|
+sTopki||RU||5528|8561|U|
+sToretsk||UA||4839|3785|U|
+sTorre-Pacheco||ES||3774|-95|U|
+sTorrington||US|Connecticut|4180|-7312|U|
+sTortosa||ES||4081|52|U|
+sTotton||GB||5092|-149|U|
+sTouros||BR||-520|-3546|U|
+sTrau Quy||VN||2102|10594|U|
+sTravnik||BA||4423|1767|U|
+sTrebinje||BA||4271|1834|U|
+sTrekhgornyy||RU||5482|5845|U|
+sTremblay-en-France||FR||4895|257|U|
+sTrindade||BR|Pernambuco|-776|-4027|U|
+sTrutnov||CZ||5056|1591|U|
+sTs'khinvali||GE||4223|4397|U|
+sTsugaru||JP||4080|14040|U|
+sTsuma||JP||3210|13140|U|
+sTsuru||JP||3555|13891|U|
+sTucacas||VE||1079|-6833|U|
+sTud||EG||2558|3253|U|
+sTudela||ES||4206|-160|U|
+sTudiyalur||IN||1108|7694|U|
+sTuljapur||IN||1801|7607|U|
+sTumbi||TZ||-507|3273|U|
+sTunceli||TR||3910|3954|U|
+sTupelo||US||3426|-8870|U|
+sTuraiyur||IN||1115|7860|U|
+sTurilândia||BR||-222|-4531|U|
+sTuttlingen||DE||4798|882|U|
+sTélimélé||GN||1090|-1303|U|
+sTönisvorst||DE||5132|649|U|
+sTırnova|gorna oryahovitsa;veliko tarnovo|BG||4313|2570|U|
+sTřebíč||CZ||4921|1588|U|
+sSantiago de Tolú|tolu|CO||952|-7558|T|
+sSão João dos Inhamuns|taua|BR||-600|-4028|T|
+sTabira||BR||-759|-3754|T|
+sTabou||CI||442|-735|T|
+sTacámbaro de Codallos||MX||1924|-10146|T|
+sTafile|at tafilah;tafilah|JO||3084|3560|T|
+sTainai||JP||3806|13941|T|
+sTaiping||CN|Yünnan|2466|9785|T|
+sTakada||JP||3530|13657|T|
+sTakahagi||JP||3672|14072|T|
+sTalaja||IN||2135|7204|T|
+sTalakkolattur||IN||1135|7576|T|
+sTalamba||PK||3053|7224|T|
+sTalikkulam||IN||1044|7609|T|
+sTall Rif'at||SY||3647|3709|T|
+sTallkalakh||SY||3467|3626|T|
+sTaloda||IN||2156|7421|T|
+sTam O'Shanter-Sullivan||CA||4378|-7930|T|
+sTaman OUG||MY||307|10168|T|
+sTaman Scientex||MY||151|10392|T|
+sTaman Universiti||MY||153|10362|T|
+sTamansourt||MA||3176|-811|T|
+sTambo Grande||PE||-493|-8034|T|
+sTambunan||MY||572|11640|T|
+sTame||CO||646|-7174|T|
+sTampin||MY||247|10223|T|
+sTamra||IL||3285|3520|T|
+sTanah Merah||MY||580|10215|T|
+sTandag||PH||908|12620|T|
+sTangub||PH||806|12375|T|
+sTanguiéta||BJ||1062|127|T|
+sTanout||NE||1497|889|T|
+sTanuma||JP||3637|13958|T|
+sTapah Road||MY||417|10120|T|
+sTara||RU||5690|7437|T|
+sTarsadi||IN||2147|7295|T|
+sTarui||JP||3537|13653|T|
+sTatarka||UA||5047|3049|T|
+sTaungup||MM||1886|9424|T|
+sTaupo||NZ||-3868|17608|T|
+sTaverny||FR||4903|222|T|
+sTawakule||CN||3776|8022|T|
+sTayu||ID||-654|11105|T|
+sTayyibat al Imam||SY||3527|3671|T|
+sTchamba||TG||903|142|T|
+sTeapa||MX||1756|-9295|T|
+sTebourba||TN||3683|984|T|
+sTecamachalco||MX|Puebla|1888|-9773|T|
+sTecax|tekax|MX||2021|-8929|T|
+sTehri||IN||3039|7848|T|
+sTejupilco de Hidalgo||MX||1890|-10015|T|
+sTekeli||KZ||4487|7873|T|
+sTekkalakote||IN||1553|7688|T|
+sTekkali||IN||1861|8424|T|
+sTela||HN||1577|-8747|T|
+sTelabastagan||PH||1512|12061|T|
+sTelerghma||DZ||3612|635|T|
+sTeluk Dalam||ID||57|9780|T|
+sTemple Terrace||US||2804|-8239|T|
+sTemse||BE||5113|421|T|
+sTenes||DZ||3651|131|T|
+sTepeaca||MX||1897|-9790|T|
+sTequila||MX||2088|-10384|T|
+sTequisquiapan||MX||2052|-9989|T|
+sTerdal||IN||1649|7505|T|
+sTerlizzi||IT||4113|1655|T|
+sTermas de Río Hondo||AR||-2749|-6486|T|
+sTerme||TR|Samsun|4121|3697|T|
+sTerneuzen||NL||5134|383|T|
+sTernivka||UA||4853|3607|T|
+sTerny||UA||4815|3356|T|
+sTewksbury||US||4261|-7123|T|
+sTeyateyaneng||LS||-2915|2775|T|
+sTha Kham||TH||911|9923|T|
+sTha Muang||TH||1396|9964|T|
+sThal||PK||3548|7224|T|
+sThamaga||BW||-2467|2554|T|
+sTharad||IN||2440|7163|T|
+sThatcham||GB||5140|-126|T|
+sThe Palm Jumeirah||AE||2512|5514|T|
+sTheniet el Had||DZ||3587|203|T|
+sThetford-Mines||CA||4609|-7131|T|
+sThiais||FR||4876|240|T|
+sThodiyoor||IN||908|7658|T|
+sThomasville||US|Kuzey Karolina|3588|-8008|T|
+sThomson||SG||135|10384|T|
+sThung Song||TH||816|9968|T|
+sThuwal||SA||2228|3911|T|
+sTianducheng||CN||3039|12024|T|
+sTianwei||TW||2389|12052|T|
+sTiaoshi||CN||2928|10664|T|
+sTierralta||CO||817|-7606|T|
+sTikil Dingay||ET||1298|3704|T|
+sTikkotti||IN||1148|7562|T|
+sTimaru||NZ||-4440|17125|T|
+sTimbiras||BR||-426|-4394|T|
+sTirat Karmel||IL||3276|3497|T|
+sTirawari||IN||2980|7693|T|
+sTirmitine||DZ||3665|398|T|
+sTirukkalikkunram||IN||1261|8006|T|
+sTizi Gheniff||DZ||3659|377|T|
+sTocache||PE||-819|-7652|T|
+sTocopilla||CL||-2209|-7020|T|
+sToin||JP||3509|13660|T|
+sTokai||MY||603|10041|T|
+sTokmak||UA||4726|3571|T|
+sTomilino||RU||5566|3795|T|
+sTomohon||ID||132|12480|T|
+sTongeren||BE||5078|546|T|
+sTongxi||CN||3000|10613|T|
+sTono||JP||3932|14153|T|
+sTosa||JP||3350|13344|T|
+sTosayamadacho-nakano||JP||3360|13368|T|
+sToshbuloq||UZ||4092|7158|T|
+sTotana||ES||3777|-150|T|
+sTouba||CI||828|-768|T|
+sTouboro||CM||777|1536|T|
+sTougan||BF||1307|-307|T|
+sTougué||GN||1145|-1166|T|
+sTournefeuille||FR||4359|132|T|
+sToyo||JP||3567|13981|T|
+sToyoshina||JP||3630|13790|T|
+sTracuateua||BR||-108|-4690|T|
+sTralee||IE||5227|-970|T|
+sTrappes||FR||4877|202|T|
+sTraralgon||AU||-3820|14654|T|
+sTraun||AT||4822|1424|T|
+sTreinta y Tres||UY||-3323|-5439|T|
+sTrelleborg||SE||5538|1316|T|
+sTrenggalek||ID||-808|11171|T|
+sTriggiano||IT||4107|1693|T|
+sTripoliçe|tripoli|GR||3751|2238|T|
+sTristán Suárez||AR||-3489|-5857|T|
+sTrittala||IN||1080|7613|T|
+sTriunfo||BR|Rio Grande do Sul|-2994|-5172|T|
+sTroy||US|Ohio|4004|-8420|T|
+sTruskavets||UA||4928|2350|T|
+sTrês Marias||BR||-1821|-4524|T|
+sTrês Passos||BR||-2746|-5393|T|
+sTsaratanana||MG||-1680|4765|T|
+sTsiombe||MG||-2530|4548|T|
+sTsushima||JP|Nagasaki|3421|12929|T|
+sTu Bong||VN||1277|10930|T|
+sTualatin||US||4538|-12276|T|
+sTucker||US||3385|-8422|T|
+sTujunga||US||3425|-11829|T|
+sTula de Allende||MX||2005|-9934|T|
+sTultitlán de Mariano Escobedo||MX||1965|-9917|T|
+sTulu Bolo||ET||867|3822|T|
+sTuomuwusitang||CN||3836|7723|T|
+sTupaciguara||BR||-1859|-4870|T|
+sTupanatinga||BR||-875|-3734|T|
+sTurek||PL||5202|1850|T|
+sTurnu Măgurele||RO||4375|2487|T|
+sTurrialba||CR||990|-8368|T|
+sTurubah||SA||2826|4292|T|
+sTuxpan||MX|Jalisco|1956|-10338|T|
+sTwentynine Palms||US||3414|-11605|T|
+sTârnăveni||RO||4633|2430|T|
+sTabay||VE||863|-7108|S|
+sTabligbo||TG||658|150|S|
+sTacaratu||BR||-911|-3815|S|
+sTacoronte||ES||2848|-1641|S|
+sTadotsu||JP||3428|13375|S|
+sTaesal-li||KR||3697|12645|S|
+sTafiré||CI||907|-516|S|
+sTai'an||CN|Çongçing|3007|10581|S|
+sTaiping||CN|Çongçing|3026|10729|S|
+sTak||TH||1687|9913|S|
+sTakaba||KE||336|4022|S|
+sTakabo||JP||3413|13453|S|
+sTakahata||JP||3800|14019|S|
+sTakanawa||JP||3563|13973|S|
+sTakelsa||TN||3678|1063|S|
+sTakinomiya||JP||3425|13392|S|
+sTakum||NG||727|998|S|
+sTalisay||PH|Batangas|1409|12102|S|
+sTallkayf||IQ||3649|4312|S|
+sTaluker Char Doani||BD||2214|8994|S|
+sTalwara||IN|Pencap|3194|7589|S|
+sTam Giang||VN||880|10518|S|
+sTaman Desa||MY||311|10169|S|
+sTamandaré||BR||-876|-3510|S|
+sTamazunchale||MX||2126|-9879|S|
+sTambaú||BR||-2170|-4727|S|
+sTamboril||BR||-483|-4032|S|
+sTamboril||DO||1949|-7061|S|
+sTammampatti||IN||1144|7849|S|
+sTanabi||BR||-2063|-4965|S|
+sTandai||SB||-945|15995|S|
+sTanglin||SG||132|10382|S|
+sTanjung Sepat||MY||266|10156|S|
+sTanjungtiram||ID||406|9837|S|
+sTanki Leendert||AW||1254|-7002|S|
+sTansen||NP||2787|8355|S|
+sTaoru||IN||2821|7695|S|
+sTapa||IN||3030|7537|S|
+sTapejara||BR|Rio Grande do Sul|-2807|-5201|S|
+sTaphan Hin||TH||1622|10042|S|
+sTaquari||BR||-2980|-5186|S|
+sTaquaritinga do Norte||BR||-790|-3604|S|
+sTaquarituba||BR||-2353|-4924|S|
+sTarana||IN||2333|7604|S|
+sTarch'a Sodo||ET||715|3717|S|
+sTarpon Springs||US||2815|-8276|S|
+sTata||HU||4765|1832|S|
+sTatarsk||RU||5522|7598|S|
+sTatsuno-kita||JP||3460|13569|S|
+sTattankuttai||IN||1144|7772|S|
+sTauramena||CO||502|-7275|S|
+sTaveta||KE||-340|3768|S|
+sTayga||RU||5607|8562|S|
+sTaylors||US||3492|-8230|S|
+sTazah Khurmatu||IQ||3530|4433|S|
+sTaş-Kömür|tash kumyr;tashkomur|KG||4135|7222|S|
+sTaştagol|tashtagol|RU||5277|8789|S|
+sTbeng Meanchey|phnom tbeng meanchey|KH||1381|10498|S|
+sTbilisskaya||RU||4536|4020|S|
+sTcholliré||CM||840|1417|S|
+sTearce||MK||4208|2105|S|
+sTebedu||MY||103|11036|S|
+sTeck Whye||SG||138|10375|S|
+sTecumseh||CA||4232|-8288|S|
+sTegina||NG||1007|619|S|
+sTejar||CR||974|-8423|S|
+sTekane||MR||1660|-1535|S|
+sTekari||IN||2494|8484|S|
+sTeloloapan||MX||1837|-9987|S|
+sTelsiai||LT||5598|2225|S|
+sTeluk Nibung||ID||300|9982|S|
+sTenango de Arista||MX||1910|-9959|S|
+sTenno||JP||3990|13997|S|
+sTeocaltiche||MX||2143|-10257|S|
+sTeodoro Sampaio||BR|São Paulo|-2253|-5217|S|
+sTeotihuacán de Arista||MX||1969|-9886|S|
+sTepecik||TR|İstanbul|4103|2855|S|
+sTequixquiac||MX||1991|-9914|S|
+sTeremky-II||UA||5038|3045|S|
+sTermini Imerese||IT||3798|1370|S|
+sTerrier Rouge||HT||1964|-7195|S|
+sTerrytown||US||2991|-9003|S|
+sTha Mai||TH||1262|10200|S|
+sTharangambadi||IN||1103|7985|S|
+sThazhecode||IN||1132|7598|S|
+sThe Beaches||CA||4367|-7930|S|
+sThe Crossings||US||2567|-8040|S|
+sThetford||GB||5242|75|S|
+sThi Tran Na Duong||VN||2170|10696|S|
+sThi Tran Tien Yen||VN||2133|10741|S|
+sThirunavaya||IN||1087|7599|S|
+sThiruthuraipoondi||IN||1053|7963|S|
+sThiruvankulam||IN||995|7637|S|
+sThornaby-on-Tees||GB||5453|-130|S|
+sThornlie||AU||-3206|11596|S|
+sTijara||IN||2793|7686|S|
+sTimbiquí||CO||277|-7767|S|
+sTimimoun||DZ||2926|24|S|
+sTimurni||IN||2237|7723|S|
+sTinde||TZ||-388|3320|S|
+sTiom||ID||-392|13845|S|
+sTiran||IR||3270|5115|S|
+sTirora||IN||2140|7993|S|
+sTiruchanur||IN||1361|7945|S|
+sTiruppuvanam||IN||983|7826|S|
+sTiruverumbur||IN||1079|7877|S|
+sTisaiyanvilai||IN||834|7787|S|
+sTittagudi||IN||1141|7912|S|
+sTiverton||GB||5090|-349|S|
+sTivoli||IT||4196|1280|S|
+sTixtla de Guerrero||MX||1757|-9940|S|
+sTizi-n-Tleta||DZ||3655|406|S|
+sTiébissou||CI||716|-522|S|
+sTocantinópolis||BR||-633|-4742|S|
+sTochio-honcho||JP||3748|13900|S|
+sTodabhim||IN||2692|7682|S|
+sTodaraisingh||IN||2602|7548|S|
+sTog Wajaale||SO||960|4334|S|
+sToguçin|toguchin|RU||5524|8440|S|
+sTomares||ES||3737|-605|S|
+sTombel||CM||475|967|S|
+sTongjiaxi||CN||2968|10644|S|
+sTongyangdao||CN||4177|10997|S|
+sTonota||BW||-2144|2746|S|
+sTopoľčany||SK||4856|1817|S|
+sTorcy||FR||4885|265|S|
+sTorre del Mar||ES||3674|-409|S|
+sTorrelodones||ES||4058|-393|S|
+sTorres Vedras||PT||3909|-926|S|
+sTortona||IT||4490|886|S|
+sTosya||TR|Kastamonu|4102|3404|S|
+sToubakoura||ML||1346|-738|S|
+sToviklin||BJ||689|184|S|
+sToyohama||JP||3471|13693|S|
+sTrafalgar||ES||4043|-370|S|
+sTraipu||BR||-997|-3700|S|
+sTram Chim||VN||1067|10556|S|
+sTrat||TH||1224|10252|S|
+sTrebišov||SK||4863|2172|S|
+sTremont||US||4085|-7391|S|
+sTres Isletas||AR||-2634|-6043|S|
+sTreviglio||IT||4552|959|S|
+sTrikarpur South||IN||1212|7519|S|
+sTrinidad||UY||-3352|-5690|S|
+sTriolet||MU||-2006|5755|S|
+sTriparappu||IN||839|7727|S|
+sTrizidela do Vale||BR||-457|-4462|S|
+sTroitskaya||RU|İnguşetya|4331|4498|S|
+sTrotwood||US||3980|-8431|S|
+sTrucuk||ID||-772|11066|S|
+sTruro||GB||5027|-505|S|
+sTrês Coroas||BR||-2952|-5078|S|
+sTrês de Maio||BR||-2777|-5424|S|
+sTsawwassen||CA||4902|-12308|S|
+sTsetserleg||MN||4748|10145|S|
+sTsim Sha Tsui||HK||2230|11417|S|
+sTsirang||BT||2702|9012|S|
+sTsukumiura||JP||3308|13187|S|
+sTsumeb||NA||-1925|1771|S|
+sTsurugi-asahimachi||JP||3645|13663|S|
+sTsz Ching Estate||HK||2235|11420|S|
+sTuban||ID|Bali|-874|11517|S|
+sTubmanburg||LR||687|-1082|S|
+sTucaní||VE||897|-7127|S|
+sTulsipur||IN||2753|8242|S|
+sTuneri||IN||1170|7563|S|
+sTupiza||BO||-2144|-6572|S|
+sTurabah||SA||2121|4163|S|
+sTustin Legacy||US||3370|-11783|S|
+sTuwaite||CN||3734|7977|S|
+sTuxpan||MX|Nayarit|2194|-10530|S|
+sTía Juana||VE||1026|-7136|S|
+sTörökszentmiklós||HU||4718|2042|S|
+sthi xa Quang Tri||VN||1675|10718|S|
+sT'ongch'on-up||KP||3895|12789|R|
+sTabarka||TN||3695|876|R|
+sTabursuq||TN||3646|925|R|
+sTadikombu||IN||1044|7795|R|
+sTadjoura||DJ||1179|4288|R|
+sTadmait||DZ||3674|390|R|
+sTaft||IR||3174|5420|R|
+sTaftan||PK||2895|6159|R|
+sTai Wai||HK||2237|11418|R|
+sTai Wo Hau||HK||2237|11412|R|
+sTai'an||CN|Çongçing|3080|10866|R|
+sTaibet||DZ||3309|639|R|
+sTaiping||CN|Çongçing|2990|10604|R|
+sTaió||BR||-2712|-5000|R|
+sTajerouine||TN||3589|855|R|
+sTak Long Estate||HK||2233|11420|R|
+sTakanabe||JP||3213|13150|R|
+sTakanosu||JP|Akita|4022|14037|R|
+sTakedamachi||JP||3297|13140|R|
+sTakenotsuka||JP||3579|13980|R|
+sTakhatpur||IN||2213|8187|R|
+sTaku||JP||3328|13011|R|
+sTal'menka||RU||5382|8357|R|
+sTalala||IN||2105|7053|R|
+sTalitay||PH||703|12470|R|
+sTalitsa||RU|Sverdlovsk Oblastı|5688|6002|R|
+sTalitsa||RU|Sverdlovsk Oblastı|5701|6373|R|
+sTaloc||PH||1057|12290|R|
+sTalod||IN||2335|7295|R|
+sTalwandi Sabo||IN||2998|7508|R|
+sTamallalt||MA||3182|-751|R|
+sTamazula de Gordiano||MX||1968|-10325|R|
+sTambuwal||NG||1241|465|R|
+sTamenglong||IN||2502|9349|R|
+sTamuning||GU||1349|14478|R|
+sTamuning-Tumon-Harmon Village||GU||1349|14478|R|
+sTandahimba||TZ||-1075|3963|R|
+sTanhaçu||BR||-1402|-4125|R|
+sTanushimarumachi-toyoki||JP||3335|13068|R|
+sTapauá||BR||-563|-6318|R|
+sTaperoá||BR|Bahia|-1354|-3910|R|
+sTaquarana||BR||-964|-3650|R|
+sTarakea||TZ||-300|3756|R|
+sTarifa||ES||3601|-561|R|
+sTarko-Sale||RU||6492|7777|R|
+sTartar||AZ||4034|4693|R|
+sTarumizu||JP||3148|13070|R|
+sTata||MA||2974|-797|R|
+sTatsuno||JP|Nagano|3598|13800|R|
+sTaung Thu Kone||MM||1690|9611|R|
+sTaurage||LT||5525|2229|R|
+sTavernes de la Valldigna||ES||3907|-27|R|
+sTaşova||TR|Amasya|4076|3632|R|
+sTchin Tabaraden||NE||1590|580|R|
+sTegelen||NL||5134|614|R|
+sTeguise||ES||2906|-1356|R|
+sTel Sheva||IL||3125|3486|R|
+sTelavi||GE||4192|4547|R|
+sTelgte||DE||5198|778|R|
+sTelhara||IN||2103|7684|R|
+sTeliamura||IN||2384|9163|R|
+sTeloi Kanan||MY||572|10066|R|
+sTelok Blangah||SG||127|10381|R|
+sTeltow||DE||5240|1326|R|
+sTeminabuan||ID||-144|13201|R|
+sTempleogue||IE||5330|-631|R|
+sTempleton-Est||CA||4549|-7559|R|
+sTeofilândia||BR||-1148|-3900|R|
+sTepa||GH||701|-217|R|
+sTerek||RU||4348|4414|R|
+sTernate||PH||1429|12072|R|
+sTerra Roxa||BR|Paraná|-2416|-5410|R|
+sTerra Santa||BR||-210|-5649|R|
+sTerrace||CA||5452|-12860|R|
+sTerrazas del Valle||MX||3249|-11683|R|
+sTervuren||BE||5082|451|R|
+sTettnang||DE||4767|959|R|
+sTewkesbury||GB||5199|-216|R|
+sTezu||IN||2791|9613|R|
+sTha Ruea||TH||1457|10073|R|
+sThaikkattussery||IN||977|7634|R|
+sThakurganj||IN||2643|8813|R|
+sThala||TN||3557|867|R|
+sThambon Na Mueang||TH||1406|10137|R|
+sThara||IN||2397|7182|R|
+sThasra||IN||2280|7321|R|
+sThe Peak||HK||2226|11416|R|
+sThi Tran Dat Do||VN||1049|10727|R|
+sThi Tran Nuoc Hai||VN||2274|10615|R|
+sThi Tran That Khe||VN||2226|10647|R|
+sThiadiaye||SN||1442|-1670|R|
+sThiene||IT||4571|1148|R|
+sThoen||TH||1761|9922|R|
+sThomastown||AU||-3768|14502|R|
+sThomasville||US|Georgia|3084|-8398|R|
+sThornbury||AU||-3776|14501|R|
+sThorncliffe Park||CA||4371|-7935|R|
+sThorold||CA||4312|-7920|R|
+sTibagi||BR||-2451|-5041|R|
+sTielt||BE|Batı Flandre|5100|333|R|
+sTilili||ET||1085|3702|R|
+sTillsonburg||CA||4286|-8073|R|
+sTilpat||IN||2847|7733|R|
+sTimayy al Imdid||EG||3094|3153|R|
+sTime||NO||5873|570|R|
+sTimotes||VE||898|-7074|R|
+sTinja||TN||3716|976|R|
+sTiquisate||GT||1428|-9136|R|
+sTiquisio||CO||856|-7426|R|
+sTirumala||IN||1368|7935|R|
+sTirumeshi||IN||1305|8006|R|
+sTiruppalai||IN||998|7813|R|
+sTiruvankod||IN||825|7730|R|
+sTiruvattar||IN||833|7727|R|
+sTitabor Town||IN||2659|9419|R|
+sTizi Rached||DZ||3667|419|R|
+sTlaquiltenango||MX||1863|-9916|R|
+sToktogul||KG||4187|7294|R|
+sTolosa||ES||4313|-208|R|
+sTolú Viejo||CO||945|-7544|R|
+sTomar||PT||3960|-841|R|
+sTomaszów Lubelski||PL||5045|2342|R|
+sTombôco||AO||-681|1333|R|
+sTonantins||BR||-287|-6780|R|
+sTondi||IN||974|7902|R|
+sTongelre||NL||5145|552|R|
+sTonggu||CN|Çongçing|3093|10973|R|
+sTonggu||CN|Çongçing|2878|10868|R|
+sTongle||CN||2946|10720|R|
+sTor Lupara||IT||4200|1262|R|
+sTorgau||DE||5156|1300|R|
+sTorhout||BE||5107|310|R|
+sTorit||SS||441|3257|R|
+sTornio||FI||6585|2415|R|
+sTorqabeh||IR||3631|5937|R|
+sTorquay||AU|Victoria|-3833|14433|R|
+sTortiya||CI||877|-569|R|
+sTorur||IN||1758|7966|R|
+sToshloq||UZ||4048|7177|R|
+sTouih||CI||526|-653|R|
+sTourlaville||FR||4964|-157|R|
+sTownline||CA||4906|-12236|R|
+sTraunreut||DE||4796|1259|R|
+sTraunstein||DE||4787|1264|R|
+sTrecate||IT||4543|874|R|
+sTrenton||US|Michigan|4214|-8318|R|
+sTres de Mayo||MX||1887|-9921|R|
+sTrezzano sul Naviglio||IT||4542|906|R|
+sTrikarpur North||IN||1215|7517|R|
+sTrofa||PT||4134|-856|R|
+sTromsdalen||NO||6965|1902|R|
+sTropicana Indah||MY||314|10159|R|
+sTrostyanets||UA|Sumi Oblastı|5048|3497|R|
+sTroy||US|Alabama|3181|-8597|R|
+sTroyan||BG||4289|2472|R|
+sTrudovoye||RU||4330|13208|R|
+sTrussville||US||3362|-8661|R|
+sTrzebinia||PL||5016|1947|R|
+sTrês Barras||BR||-2611|-5032|R|
+sTshitereke||ZA||-2288|3049|R|
+sTsuha||JP||2666|12809|R|
+sTsukawaki||JP||3328|13116|R|
+sTsuruda||JP||3195|13048|R|
+sTubbergen||NL||5241|678|R|
+sTubize||BE||5069|420|R|
+sTuen Mun San Hui||HK||2240|11398|R|
+sTufanganj||IN||2632|8967|R|
+sTukwila||US||4747|-12226|R|
+sTullahoma||US||3536|-8621|R|
+sTulum||MX||2021|-8746|R|
+sTumwater||US||4701|-12291|R|
+sTuohula||CN||3724|7969|R|
+sTupanciretã||BR||-2908|-5384|R|
+sTuqiang||CN||5290|12277|R|
+sTurar Ryskulov||KZ||4253|7035|R|
+sTurinsk||RU||5805|6370|R|
+sTurmalina||BR||-1729|-4273|R|
+sTuscany||CA||5112|-11424|R|
+sTutong||BN||480|11465|R|
+sTutume||BW||-2049|2703|R|
+sTwinsburg||US||4131|-8144|R|
+sTyagadurgam||IN||1174|7908|R|
+sTyrnyauz||RU||4338|4292|R|
+sTysons||US||3892|-7723|R|
+sTârgu Neamț||RO||4720|2637|R|
+sTârgu Secuiesc||RO||4600|2613|R|
+sTías||ES||2896|-1365|R|
+sHeroica Ciudad de Tlaxiaco|tlaxiaco|MX||1727|-9768|Q|
+sTachiarai||JP||3340|13062|Q|
+sTacony||US||4003|-7504|Q|
+sTadaoka-higashi||JP||3449|13540|Q|
+sTadigadapa||IN||1647|8070|Q|
+sTadley||GB||5135|-113|Q|
+sTadó||CO||527|-7656|Q|
+sTafresh||IR||3469|5002|Q|
+sTagas||PH||1317|12372|Q|
+sTahlequah||US||3592|-9497|Q|
+sTai Mei Tuk||HK||2247|11423|Q|
+sTai Shui Hang||HK||2241|11422|Q|
+sTajpur||IN||2916|7848|Q|
+sTak Bai||TH||626|10205|Q|
+sTaka-Töölö||FI||6018|2492|Q|
+sTakanini||NZ||-3704|17493|Q|
+sTakatsukadai||JP||3458|13573|Q|
+sTakhatgarh||IN||2532|7300|Q|
+sTakoma Park||US||3898|-7701|Q|
+sTalacogon||PH||846|12578|Q|
+sTaleigao||IN||1547|7383|Q|
+sTalladega||US||3344|-8611|Q|
+sTallmadge||US||4110|-8144|Q|
+sTalwandi Bhai||IN||3086|7493|Q|
+sTamaru||JP||3448|13663|Q|
+sTammenga||SR||583|-5520|Q|
+sTamuín||MX||2201|-9878|Q|
+sTanakpur||IN||2907|8011|Q|
+sTanauan||PH|Leyte|1111|12502|Q|
+sTangancícuaro de Arista||MX||1989|-10221|Q|
+sTangfang||CN||3139|10931|Q|
+sTangla||IN||2666|9191|Q|
+sTanji||GM||1335|-1679|Q|
+sTanjia||CN||3146|10850|Q|
+sTanque Novo||BR||-1355|-4249|Q|
+sTanque Verde||US||3225|-11074|Q|
+sTapejara||BR|Paraná|-2373|-5287|Q|
+sTapiramutá||BR||-1185|-4079|Q|
+sTapolca||HU||4688|1744|Q|
+sTapurah||BR||-1274|-5651|Q|
+sTarabya||TR|İstanbul|4113|2905|Q|
+sTaradale||CA||5112|-11394|Q|
+sTaranagar||IN|Tripura|2397|9137|Q|
+sTarancón||ES||4001|-301|Q|
+sTaree||AU||-3191|15245|Q|
+sTarqui||CO||211|-7582|Q|
+sTasbuget||KZ||4477|6555|Q|
+sTassin-la-Demi-Lune||FR||4575|479|Q|
+sTaufkirchen||DE|Bavyera|4805|1162|Q|
+sTavares||US||2880|-8173|Q|
+sTavira||PT||3713|-765|Q|
+sTaxkowruk||CN||4389|8131|Q|
+sTaylor||US|Teksas|3057|-9741|Q|
+sTaylor-Massey||CA||4370|-7930|Q|
+sTaylors Hill||AU||-3771|14475|Q|
+sTaylors Lakes||AU||-3770|14479|Q|
+sTaşköprü||TR|Kastamonu|4151|3421|Q|
+sTaşucu||TR|Mersin|3632|3388|Q|
+sTe Atatu Peninsula||NZ||-3684|17465|Q|
+sTe Atatu South||NZ||-3686|17465|Q|
+sTebela||ET||671|3777|Q|
+sTeboulbou||TN||3385|1011|Q|
+sTecámac||MX||1971|-9897|Q|
+sTecámac de Felipe Villanueva||MX||1971|-9897|Q|
+sTejuçuoca||BR||-399|-3958|Q|
+sTekkeköy||TR|Samsun|4121|3646|Q|
+sTekwane||ZA||-2548|3115|Q|
+sTelfs||AT||4731|1107|Q|
+sTembedgha|timbedra|MR||1624|-817|Q|
+sTemplestowe||AU||-3775|14515|Q|
+sTemplin||DE||5312|1350|Q|
+sTena||EC||-100|-7781|Q|
+sTensta||SE||5939|1790|Q|
+sTeo||ES||4280|-855|Q|
+sTeodoro Schmidt||CL||-3899|-7309|Q|
+sTeolocholco||MX||1924|-9819|Q|
+sTeolândia||BR||-1360|-3949|Q|
+sTeonthar||IN||2498|8164|Q|
+sTeopisca||MX||1654|-9247|Q|
+sTepalcatepec||MX||1919|-10285|Q|
+sTepatlaxco de Hidalgo||MX||1908|-9797|Q|
+sTepeapulco||MX||1979|-9855|Q|
+sTerenos||BR||-2044|-5486|Q|
+sTergnier||FR||4966|330|Q|
+sTerra Boa||BR||-2377|-5244|Q|
+sTerra Preta||BR||-2263|-4705|Q|
+sTerrace Heights||US|New York|4072|-7377|Q|
+sTerrell||US||3274|-9628|Q|
+sTerzigno||IT||4080|1449|Q|
+sTessenderlo||BE||5107|509|Q|
+sTetla||MX||1944|-9810|Q|
+sTevaram||IN||990|7728|Q|
+sTezoyuca||MX||1959|-9891|Q|
+sThaba-Tseka||LS||-2952|2861|Q|
+sThandla||IN||2301|7458|Q|
+sThap Khlo||TH||1616|10060|Q|
+sThap Than||TH||1546|9989|Q|
+sTharu Shah||PK||2694|6812|Q|
+sThe Dalles||US||4559|-12118|Q|
+sThe Gap||AU||-2744|15294|Q|
+sThekkumkara||IN||1028|7621|Q|
+sThenia||DZ||3673|356|Q|
+sThi Tran Ba Che||VN||2127|10728|Q|
+sThi Tran Trung Khanh||VN||2284|10652|Q|
+sThi Tran Viet Quang||VN||2242|10481|Q|
+sThilogne||SN||1592|-1366|Q|
+sThimiri||IN||1283|7931|Q|
+sThiruvaiyaru||IN||1088|7910|Q|
+sThorapadi||IN||1289|7912|Q|
+sThorne||GB||5361|-96|Q|
+sThree Lakes||US||2564|-8040|Q|
+sThubelihle||ZA||-2622|2929|Q|
+sThulamahashi||ZA||-2472|3120|Q|
+sTianjia||CN||3009|10586|Q|
+sTibau do Sul||BR||-619|-3509|Q|
+sTieshan||CN||2969|10550|Q|
+sTiffin||US||4111|-8318|Q|
+sTifton||US||3145|-8351|Q|
+sTijucas do Sul||BR||-2593|-4918|Q|
+sTikri Kalan||IN||2868|7697|Q|
+sTillmans Corner||US||3059|-8817|Q|
+sTilst||DK||5619|1011|Q|
+sTimes Square||US||4076|-7399|Q|
+sTin Wan||HK||2225|11415|Q|
+sTindal||IN||1132|7767|Q|
+sTing Kau||HK||2237|11408|Q|
+sTingi||TZ||-1130|3503|Q|
+sTintane||MR||1639|-1017|Q|
+sTinton Falls||US||4030|-7410|Q|
+sTiong Bahru Estate||SG||128|10383|Q|
+sTipasa||DZ||3659|245|Q|
+sTirebolu||TR|Giresun|4101|3881|Q|
+sTirthahalli||IN||1369|7525|Q|
+sTirunageswaram||IN||1096|7943|Q|
+sTiszaújváros||HU||4793|2108|Q|
+sTita||BF||1192|-252|Q|
+sTitirangi||NZ||-3694|17466|Q|
+sTiwi||PH||1346|12368|Q|
+sTlaltenango de Sánchez Román||MX||2178|-10330|Q|
+sTlokoeng||ZA||-3069|2851|Q|
+sTo Kwa Wan||HK||2232|11419|Q|
+sToay||AR||-3667|-6438|Q|
+sToba||JP||3448|13684|Q|
+sTobetsu||JP||4322|14152|Q|
+sTobré||BJ||1019|213|Q|
+sTocancipá||CO||497|-7391|Q|
+sTocantins||BR||-2118|-4302|Q|
+sTodi||IT||4278|1241|Q|
+sTogoshi||JP||3561|13972|Q|
+sTolentino||IT||4321|1329|Q|
+sToma||BF||1276|-290|Q|
+sToneri||JP||3581|13977|Q|
+sTonga||CM||497|1070|Q|
+sTongging||ID||290|9852|Q|
+sTonj||SS||727|2868|Q|
+sTooting||GB||5143|-16|Q|
+sTordera||ES||4170|272|Q|
+sTorodi||NE||1312|180|Q|
+sTorredembarra||ES||4115|140|Q|
+sTorremaggiore||IT||4169|1529|Q|
+sTorrox||ES||3676|-395|Q|
+sTorvaianica||IT||4162|1246|Q|
+sTosham||IN||2887|7592|Q|
+sTostado||AR||-2923|-6177|Q|
+sTottenham Hale||GB||5159|-6|Q|
+sTotteridge||GB||5163|-20|Q|
+sTouagui||CI||543|-656|Q|
+sToukountouna||BJ||1050|137|Q|
+sToul||FR||4868|589|Q|
+sToyoda||JP||3502|13667|Q|
+sToyota||JP|Aomori|4075|14125|Q|
+sToyoyama||JP||3525|13691|Q|
+sTradate||IT||4571|891|Q|
+sTraiguén||CL||-3825|-7267|Q|
+sTrairão||BR||-457|-5594|Q|
+sTrajpar||IN||2282|7087|Q|
+sTral||IN||3393|7512|Q|
+sTraverse City||US||4476|-8562|Q|
+sTrbovlje||SI||4615|1505|Q|
+sTremedal||BR||-1498|-4141|Q|
+sTrento||PH||805|12606|Q|
+sTrentola-Ducenta||IT||4098|1417|Q|
+sTres Valles||MX||1824|-9614|Q|
+sTrindade||BR|Santa Catarina|-2759|-4852|Q|
+sTrinity-Bellwoods||CA||4365|-7941|Q|
+sTrossingen||DE||4808|864|Q|
+sTroutdale||US||4554|-12239|Q|
+sTrubchevsk||RU||5258|3377|Q|
+sTruckee||US||3933|-12018|Q|
+sTrudivskyi||UA||4795|3756|Q|
+sTrung Phung||VN||2100|10583|Q|
+sTrzcianka||PL||5304|1646|Q|
+sTshiame||ZA||-2833|2899|Q|
+sTsimlyansk||RU||4765|4209|Q|
+sTsotsin-Yurt||RU||4324|4600|Q|
+sTsuiki||JP||3367|13104|Q|
+sTuantian||CN||2471|9865|Q|
+sTubas||PS||3232|3537|Q|
+sTuchang||CN||2993|10649|Q|
+sTuchkovo||RU||5560|3647|Q|
+sTucumã||BR|Pará|-15|-5006|Q|
+sTui||ES||4205|-864|Q|
+sTukums||LV||5697|2316|Q|
+sTulantongo||MX||1953|-9887|Q|
+sTullamore||IE||5327|-749|Q|
+sTulle||FR||4527|177|Q|
+sTullinge||SE||5920|1790|Q|
+sTunapuna||TT||1065|-6139|Q|
+sTung Tau Estate||HK||2233|11419|Q|
+sTupi Paulista||BR||-2138|-5157|Q|
+sTupungato||AR||-3337|-6915|Q|
+sTuraru||BR||-360|-3943|Q|
+sTurgutreis||TR|Muğla|3702|2727|Q|
+sTurkmengala||TM||3742|6234|Q|
+sTuzantla||MX||1920|-10057|Q|
+sTzaneen||ZA||-2383|3016|Q|
+sTàrrega||ES||4165|114|Q|
+sTécpan de Galeana||MX||1722|-10063|Q|
+sTô||BF||1144|-223|Q|
+sTønder||DK||5493|887|Q|
+sTabalosos||PE||-635|-7668|P|
+sTabata||JP||3574|13976|P|
+sTabatinga||BR|São Paulo|-2174|-4869|P|
+sTabi||AO||-818|1336|P|
+sTabuse||JP||3395|13207|P|
+sTacaimbó||BR||-832|-3629|P|
+sTachov||CZ||4980|1263|P|
+sTaggia||IT||4385|785|P|
+sTaglio||IT||4502|1221|P|
+sTaguatinga||BR|Tocantins|-1240|-4644|P|
+sTaguaí||BR||-2345|-4941|P|
+sTahannout||MA||3135|-795|P|
+sTai Seng||SG||134|10390|P|
+sTai Wo||HK||2245|11416|P|
+sTai Yuen Estate||HK||2246|11417|P|
+sTailong||CN||3090|10852|P|
+sTaishi||JP||3452|13564|P|
+sTakanodai||JP||3575|13961|P|
+sTakasaka||JP||3600|13940|P|
+sTakkolam||IN||1302|7973|P|
+sTako||JP||3573|14047|P|
+sTal||IN||2372|7539|P|
+sTalainayar Agraharam||IN||1056|7977|P|
+sTalanga||HN||1440|-8708|P|
+sTalbahat||IN||2504|7843|P|
+sTaldom||RU||5673|3753|P|
+sTalne||UA||4889|3070|P|
+sTalodi||SD||1063|3038|P|
+sTaloje||IN||1909|7310|P|
+sTalovaya||RU||5112|4073|P|
+sTanagura||JP||3703|14038|P|
+sTanakkangulam||IN||989|7804|P|
+sTang Krasang||KH||1257|10505|P|
+sTangará||BR|Rio Grande do Norte|-620|-3580|P|
+sTanghe||CN|Çongçing|2896|10605|P|
+sTanjung Bungah||MY||546|10028|P|
+sTantramar||CA||4593|-6440|P|
+sTanumah||SA||2710|4413|P|
+sTapaninkylä||FI||6026|2500|P|
+sTaperoá||BR|Paraíba|-721|-3683|P|
+sTapes||BR||-3067|-5140|P|
+sTapiola||FI||6018|2481|P|
+sTaraclia||MD||4590|2867|P|
+sTaradale||NZ||-3953|17685|P|
+sTarascon||FR||4381|466|P|
+sTarashcha||UA||4956|3050|P|
+sTarguist||MA||3494|-432|P|
+sTaromske||UA||4844|3479|P|
+sTarqumya||PS||3158|3501|P|
+sTarrafal||CV||1528|-2375|P|
+sTartarugalzinho||BR||151|-5091|P|
+sTarumirim||BR||-1928|-4201|P|
+sTarumã||BR||-2275|-5058|P|
+sTashiro||JP||4039|14154|P|
+sTati||IN||2338|8544|P|
+sTattayyangarpettai||IN||1112|7845|P|
+sTauberbischofsheim||DE||4962|966|P|
+sTaucha||DE||5138|1248|P|
+sTavares||BR|Paraíba|-764|-3788|P|
+sTavistock||GB||5055|-414|P|
+sTavricheskoye||RU||5459|7364|P|
+sTay Dang||VN||2120|10542|P|
+sTayynsha|taiynsha;tajynsha|KZ||5385|6977|P|
+sTchirozerine||NE||1722|776|P|
+sTe Aro||NZ||-4129|17478|P|
+sTe Awamutu||NZ||-3801|17533|P|
+sTeays Valley||US||3845|-8193|P|
+sTecuala||MX||2240|-10546|P|
+sTedim||MM||2338|9365|P|
+sTeegalpahad||IN||1886|7949|P|
+sTehachapi||US||3513|-11845|P|
+sTeignmouth||GB||5055|-350|P|
+sTeixeira||BR||-722|-3725|P|
+sTekanpur||IN||2599|7828|P|
+sTel Mond||IL||3225|3492|P|
+sTelamba||BN||473|11457|P|
+sTelisai||BN||474|11456|P|
+sTelo||IN||2382|8612|P|
+sTemanur||IN||833|7725|P|
+sTemascalcingo||MX||1992|-10000|P|
+sTempio Pausania||IT||4090|910|P|
+sTemplestowe Lower||AU||-3777|14512|P|
+sTenafly||US||4093|-7396|P|
+sTenambakkam||IN||1281|7973|P|
+sTenancingo de Degollado||MX||1896|-9959|P|
+sTendukheda||IN||2340|7954|P|
+sTenente Portela||BR||-2737|-5376|P|
+sTengampudur||IN||812|7746|P|
+sTepetlixpa||MX||1903|-9882|P|
+sTepoztlán||MX||1899|-9910|P|
+sTerebovlia||UA||4930|2569|P|
+sTeremky-I||UA||5037|3046|P|
+sTernat||BE||5087|417|P|
+sTerra Rica||BR||-2273|-5262|P|
+sTessit||ML||1522|-30|P|
+sTestour||TN||3655|944|P|
+sTetiiv||UA||4937|2967|P|
+sTeulada||ES||3873|10|P|
+sThach Ha||VN||1837|10586|P|
+sThale||DE||5175|1104|P|
+sThalwil||CH||4729|856|P|
+sThat Phanom||TH||1694|10471|P|
+sThazhakara||IN||925|7657|P|
+sThe Boldons||GB||5494|-145|P|
+sThe Glebe||CA||4540|-7569|P|
+sThi Tran Ba Hang||VN||2142|10587|P|
+sThi Tran Na Sam||VN||2206|10662|P|
+sThibodaux||US||2980|-9082|P|
+sThiers||FR|Puy-de-Dôme|4586|355|P|
+sThirukattupalli||IN||1084|7896|P|
+sThirumittacode-II||IN||1073|7616|P|
+sThiruvidaimaruthur||IN||1100|7945|P|
+sThisted||DK||5696|869|P|
+sTho Tang||VN||2126|10549|P|
+sTholey||DE||4948|704|P|
+sThompson||CA|Manitoba|5574|-9786|P|
+sThompson||CA|Britanya Kolumbiyası|4917|-12317|P|
+sThonotosassa||US||2806|-8230|P|
+sThornlands||AU||-2756|15326|P|
+sThornton Heath||GB||5140|-10|P|
+sThottiyam||IN||1099|7833|P|
+sThuin||BE||5034|429|P|
+sThulamahashe||ZA||-2472|3121|P|
+sThurayur||IN||1153|7567|P|
+sThuy Phuong||VN||2108|10578|P|
+sThérmi||GR||4055|2302|P|
+sThônex||CH||4619|620|P|
+sTianhe||CN||3129|10819|P|
+sTibú||CO||864|-7274|P|
+sTicuantepe||NI||1202|-8620|P|
+sTidjikja||MR||1856|-1143|P|
+sTiergarten||DE||5252|1337|P|
+sTierra Amarilla||CL||-2747|-7026|P|
+sTigbauan||PH||1067|12238|P|
+sTihuatlan||MX||2071|-9753|P|
+sTikadi||IN||2126|7923|P|
+sTikkanbankad||IN||822|7727|P|
+sTikri||IN||2923|7735|P|
+sTikri Khurd||IN||2884|7712|P|
+sTilang Pur Kotla||IN||2865|7703|P|
+sTilbury||GB||5146|36|P|
+sTimberwood Park||US||2969|-9850|P|
+sTimbo||GN||1063|-1183|P|
+sTimmapur||IN||1905|7864|P|
+sTin Hau||HK||2228|11419|P|
+sTinchlik||UZ||4048|7155|P|
+sTingalachi||IN||820|7730|P|
+sTinogasta||AR||-2807|-6756|P|
+sTirumullaivasal||IN||1124|7984|P|
+sTirupporur||IN||1273|8019|P|
+sTiszavasvári||HU||4797|2135|P|
+sTizapán el Alto||MX||2016|-10304|P|
+sTjakastad||ZA||-2599|3082|P|
+sTlacolula de Matamoros||MX||1696|-9648|P|
+sTlalmanalco||MX||1921|-9880|P|
+sTlaxco||MX||1961|-9812|P|
+sTlaxcoapan||MX||2009|-9922|P|
+sToboso||PH||1071|12352|P|
+sTocaima||CO||446|-7463|P|
+sToi||JP|Fukuoka|3358|13068|P|
+sTokoroa||NZ||-3823|17587|P|
+sTola Rampurwa Motalke Kurwa Mathia||IN||2687|8453|P|
+sTolland||US||4187|-7237|P|
+sTomba-kanssa||GN||1172|-1019|P|
+sTomiño||ES||4199|-876|P|
+sTonawanda||US||4302|-7888|P|
+sTongkang Pechah||MY||192|10296|P|
+sTonosho||JP||3448|13417|P|
+sTonya||TR|Trabzon|4088|3928|P|
+sToongabbie||AU||-3378|15095|P|
+sToorak||AU||-3784|14501|P|
+sTorelló||ES||4205|227|P|
+sTori-Bossito||BJ||650|214|P|
+sTornesch||DE||5370|972|P|
+sToro||CO||461|-7608|P|
+sToropets||RU||5650|3164|P|
+sTorre del Campo||ES||3777|-390|P|
+sTorredonjimeno||ES||3777|-396|P|
+sTorres Novas||PT||3948|-854|P|
+sTorrijos||ES||3998|-428|P|
+sTosagua||EC||-79|-8023|P|
+sTostedt||DE||5327|972|P|
+sToulépleu Gueré||CI||657|-843|P|
+sTovarkovo||RU||5468|3594|P|
+sTracunhaém||BR||-780|-3524|P|
+sTrancoso||MX||2274|-10237|P|
+sTranovaho||MG||-2530|4497|P|
+sTranås||SE||5804|1498|P|
+sTrastevere||IT||4188|1247|P|
+sTravagliato||IT||4552|1008|P|
+sTravemünde||DE||5396|1087|P|
+sTrebur||DE||4993|841|P|
+sTredegar||GB||5177|-325|P|
+sTremelo||BE||5099|471|P|
+sTremestieri Etneo||IT||3756|1508|P|
+sTrepuzzi||IT||4041|1808|P|
+sTreuchtlingen||DE||4895|1091|P|
+sTricase||IT||3993|1835|P|
+sTrikur||IN||1046|7627|P|
+sTrinitapoli||IT||4136|1609|P|
+sTriunfo||BR|Pernambuco|-784|-3810|P|
+sTroja||CZ||5012|1442|P|
+sTroon||GB||5554|-466|P|
+sTrou aux Biches||MU||-2003|5755|P|
+sTruro||CA||4537|-6327|P|
+sTryavna||BG||4287|2550|P|
+sTsivil'sk||RU||5587|4748|P|
+sTsogni||GA||-280|1016|P|
+sTsuruta||JP||4075|14043|P|
+sTucapel||CL||-3729|-7195|P|
+sTuchola||PL||5359|1786|P|
+sTucuran||PH||785|12357|P|
+sTuineje||ES||2832|-1405|P|
+sTukakgomo||ZA||-2474|3011|P|
+sTulchyn||UA||4867|2887|P|
+sTumen||CN|Kansu|3477|10588|P|
+sTung Tau Tsuen||HK||2245|11403|P|
+sTuogerigaizi||CN||3685|8147|P|
+sTuqiao||CN||2977|10601|P|
+sTurgen||KZ||4340|7759|P|
+sTurgun||CN||4698|8984|P|
+sTurnov||CZ||5058|1515|P|
+sTurpanyuzi||CN||4400|8148|P|
+sTuruvekere||IN||1316|7667|P|
+sTurvo||BR|Santa Catarina|-2893|-4968|P|
+sTurvo||BR|Paraná|-2504|-5153|P|
+sTushi||CN||2892|10887|P|
+sTwello||NL||5224|610|P|
+sTwimoraet'o||KP||3900|12569|P|
+sTwistringen||DE||5280|864|P|
+sTyazhinskiy||RU||5611|8852|P|
+sTávros||GR||3797|2369|P|
+sTârgu Frumos||RO||4720|2700|P|
+sTârgu Ocna||RO||4628|2661|P|
+sTórshavn|thorshavn|FO||6201|-677|P|
+sȚăndărei||RO||4464|2766|P|
+sTabapuã||BR||-2096|-4903|O|
+sTabocas do Brejo Velho||BR||-1270|-4401|O|
+sTacuru||BR||-2363|-5502|O|
+sTafalla||ES||4253|-167|O|
+sTagami||JP||3771|13907|O|
+sTai Hang||HK||2228|11419|O|
+sTai Mong Tsai||HK||2240|11430|O|
+sTaipu||BR||-562|-3560|O|
+sTakai||NG||1158|911|O|
+sTakalghat||IN||2092|7895|O|
+sTakapuna||NZ||-3679|17478|O|
+sTakaungu||KE||-368|3986|O|
+sTakieta||NE||1368|853|O|
+sTakli||IN||2047|7502|O|
+sTala||KE||-127|3732|O|
+sTalaiyur||IN||1101|7685|O|
+sTalant||FR||4734|501|O|
+sTalgram||IN||2705|7965|O|
+sTalgua||HN||1470|-8870|O|
+sTalibon||PH||1015|12432|O|
+sTaltal||CL||-2541|-7049|O|
+sTamagawa||JP||3562|13962|O|
+sTamalpais-Homestead Valley||US||3788|-12254|O|
+sTamanar||MA||3100|-968|O|
+sTamaraikkulam||IN||1011|7756|O|
+sTamarakutamkudiyiruppu||IN||810|7749|O|
+sTamarana||BR||-2372|-5110|O|
+sTamm||DE||4892|912|O|
+sTanjung Tokong||MY||546|10031|O|
+sTanping||CN||3381|10498|O|
+sTaopingxiang||CN||3416|10495|O|
+sTapiratiba||BR||-2147|-4675|O|
+sTarare||FR||4590|443|O|
+sTarazona||ES||4190|-173|O|
+sTarboro||US||3590|-7754|O|
+sTarimoro||MX||2029|-10076|O|
+sTarnos||FR||4354|-146|O|
+sTarquinia||IT||4225|1176|O|
+sTarragindi||AU||-2753|15305|O|
+sTarrytown||US||4108|-7386|O|
+sTassila||MA||2997|-964|O|
+sTatarbunary||UA||4584|2961|O|
+sTati Siding||BW||-2127|2749|O|
+sTatsinskaya||RU||4819|4128|O|
+sTaukkyan||MM||1704|9614|O|
+sTaurianova||IT||3836|1601|O|
+sTaurisano||IT||3996|1821|O|
+sTavagnacco||IT||4611|1322|O|
+sTavas||TR|Denizli|3757|2907|O|
+sTaviano||IT||3998|1808|O|
+sTawang Town||IN||2757|9180|O|
+sTaylorville||US||3955|-8929|O|
+sTayug||PH||1603|12074|O|
+sTaşkent||TR|Konya|3692|3249|O|
+sTchétaly||CI||618|-707|O|
+sTecalitlán||MX||1947|-10331|O|
+sTecolutilla||MX||1828|-9333|O|
+sTegueste||ES||2852|-1634|O|
+sTeixeiras||BR||-2065|-4286|O|
+sTekkumbagam||IN||1012|7642|O|
+sTemirlanovka||KZ||4260|6926|O|
+sTempoal de Sánchez||MX||2152|-9839|O|
+sTenancingo||MX||1915|-9820|O|
+sTenente Ananias||BR||-647|-3818|O|
+sTeningen||DE||4813|781|O|
+sTepalcingo||MX||1859|-9885|O|
+sTepatepec||MX||2025|-9909|O|
+sTepelene||AL||4030|2002|O|
+sTercan||TR|Erzincan|3978|4038|O|
+sTeror||ES||2806|-1555|O|
+sTerra Nova||BR|Bahia|-1237|-4067|O|
+sTerra Nova||BR|Bahia|-1239|-3862|O|
+sTerra Nova do Norte||BR||-1052|-5523|O|
+sTerra Roxa||BR|Paraná|-2386|-5003|O|
+sTerre Rouge||MU||-2013|5753|O|
+sTerrigal||AU||-3345|15145|O|
+sTerryville||US|New York|4091|-7307|O|
+sTeteven||BG||4292|2427|O|
+sTetyushi||RU||5494|4883|O|
+sTeverola||IT||4100|1421|O|
+sTewantin||AU||-2639|15303|O|
+sThame||GB||5175|-98|O|
+sTharike||IN||3087|7578|O|
+sThe Mountain||KY||1933|-8120|O|
+sThe Ponds||AU||-3370|15091|O|
+sThe Wharf||US||3888|-7702|O|
+sTheux||BE||5053|581|O|
+sThi Tran Na Hang||VN||2235|10538|O|
+sThi Tran Yen Binh||VN||2173|10496|O|
+sThondamuthur||IN||1099|7684|O|
+sThongju||IN||2476|9394|O|
+sThornbury||GB||5161|-252|O|
+sThouars||FR||4698|-21|O|
+sThumanë||AL||4155|1968|O|
+sThummalamenta||IN||1503|7802|O|
+sTibigan||PH||995|12396|O|
+sTibri||IN||3200|7545|O|
+sTidworth||GB||5123|-166|O|
+sTielt-Winge||BE||5092|488|O|
+sTierra Colorada||MX||1717|-9953|O|
+sTigaon||PH||1363|12350|O|
+sTimberlake||US||3732|-7926|O|
+sTimgad||DZ||3549|647|O|
+sTimperley||GB||5340|-233|O|
+sTimón||ES||4048|-360|O|
+sTineo||ES||4334|-641|O|
+sTirumalaiyampalaiyam||IN||1088|7693|O|
+sTirumalarajanpatnam||IN||1087|7983|O|
+sTirupananthal||IN||1109|7945|O|
+sTirurageswaram||IN||1301|8015|O|
+sTissa||MA||3429|-466|O|
+sTiszaföldvár||HU||4698|2025|O|
+sTiszafüred||HU||4762|2077|O|
+sTiszakécske||HU||4693|2010|O|
+sTitay||PH||781|12253|O|
+sTitisee-Neustadt||DE||4792|819|O|
+sTitron||IN||2967|7732|O|
+sTixkokob||MX||2100|-8939|O|
+sTiégba||CI||623|-565|O|
+sTiémélékro||CI||649|-462|O|
+sTodmorden||GB||5371|-210|O|
+sTokiwadai||JP||3576|13969|O|
+sTolna||HU||4643|1878|O|
+sTomar do Geru||BR||-1137|-3784|O|
+sTomarza||TR|Kayseri|3845|3580|O|
+sTomball||US||3010|-9562|O|
+sTomeşti||RO||4712|2768|O|
+sTondon||GN||1037|-1335|O|
+sTongcheng||CN||3140|10974|O|
+sTonggu||CN|Çongçing|2961|10547|O|
+sToongabbie West||AU||-3378|15093|O|
+sToowong||AU||-2748|15298|O|
+sToplița||RO||4692|2535|O|
+sTopoloveni||RO||4482|2508|O|
+sTor Tre Teste||IT||4188|1259|O|
+sTorgelow||DE||5363|1401|O|
+sTori||EE||5848|2482|O|
+sTorre del Lago Puccini||IT||4383|1029|O|
+sTorresdale||US||4005|-7500|O|
+sTorrington Park||JM||1799|-7679|O|
+sTorroella de Montgrí||ES||4204|313|O|
+sTosashimizu||JP||3278|13296|O|
+sTosmur||TR|Antalya|3653|3205|O|
+sTototlán||MX||2054|-10279|O|
+sTotowa||US||4091|-7421|O|
+sTottakkurichchi||IN||1107|7803|O|
+sToumoukro||CI||1039|-575|O|
+sToungo||NG||812|1205|O|
+sTovuz||AZ||4099|4563|O|
+sTower Hill||JM||1801|-7665|O|
+sTown and Country||US||3861|-9046|O|
+sTrai Khoai||VN||2113|10534|O|
+sTrajano de Morais||BR||-2206|-4207|O|
+sTranekær||DK||5500|1084|O|
+sTranent||GB||5594|-295|O|
+sTrapiche||PH||1068|12243|O|
+sTravilah||US||3907|-7726|O|
+sTreharris||GB||5166|-331|O|
+sTrenton||US|Ohio|3948|-8446|O|
+sTrezzo sull'Adda||IT||4561|951|O|
+sTriel-sur-Seine||FR||4898|201|O|
+sTrimbak||IN||1993|7353|O|
+sTring||GB||5179|-66|O|
+sTrinidad||CO||541|-7166|O|
+sTrinity||US|Florida|2818|-8268|O|
+sTrofarello||IT||4498|775|O|
+sTroitskiy||RU|Sverdlovsk Oblastı|5706|6375|O|
+sTroitskoye||RU|Altay Cumhuriyeti|5298|8468|O|
+sTrophy Club||US||3300|-9718|O|
+sTrostberg an der Alz||DE||4803|1256|O|
+sTroy||US|Missouri|3898|-9098|O|
+sTrzebnica||PL||5131|1706|O|
+sTrélazé||FR||4745|-47|O|
+sTrês Barras do Paraná||BR||-2542|-5318|O|
+sTrês Cachoeiras||BR||-2946|-4992|O|
+sTselina||RU||4653|4103|O|
+sTshabong|tsabong|BW||-2605|2245|O|
+sTsimbeo||KM||-1221|4446|O|
+sTsrar Sharif||IN||3386|7477|O|
+sTucson Estates||US||3219|-11109|O|
+sTukrah||LY||3253|2058|O|
+sTukzar||AF||3595|6642|O|
+sTulbagh||ZA||-3329|1914|O|
+sTulln||AT||4833|1606|O|
+sTumpat||MY||620|10217|O|
+sTundhul||IN||2332|8524|O|
+sTupac Amaru||PE||-1371|-7615|O|
+sTuri||IT||4092|1702|O|
+sTurramurra||AU||-3373|15113|O|
+sTurtle Rock||US||3364|-11781|O|
+sTurín||SV||1397|-8977|O|
+sTuyum||PH||998|12256|O|
+sTwo Rivers||US||4415|-8757|O|
+sTwon-Brass||NG||431|624|O|
+sTyngsboro||US||4268|-7142|O|
+sTyukalinsk||RU||5587|7220|O|
+sTyul'kubas||KZ||4249|7030|O|
+sTyup||KG||4273|7836|O|
+sTábua||PT||4036|-803|O|
+sTéiri||CI||640|-598|O|
+sTörökbálint||HU||4743|1891|O|
+sTýrnavos||GR||3974|2229|O|
+sTabaporã||BR||-1131|-5682|N|
+sTabubil||PG||-527|14123|N|
+sTacourably||CI||726|-718|N|
+sTactic||GT||1532|-9035|N|
+sTaffuh||PS||3154|3505|N|
+sTaft||US||3514|-11946|N|
+sTagaw-Bay||AF||3570|6606|N|
+sTaihe||CN|Çongçing|3064|10926|N|
+sTaipingchang||CN||2945|10697|N|
+sTajiri||JP||3443|13525|N|
+sTakahama||JP|Fukui|3549|13555|N|
+sTakanomachi||JP||3617|13848|N|
+sTakanosu||JP|Kumamoto|3220|13018|N|
+sTakoréagui||CI||576|-679|N|
+sTaksimo||RU||5635|11489|N|
+sTalen||IN||2357|7673|N|
+sTalpadi||IN||1277|7489|N|
+sTalsint||MA||3254|-344|N|
+sTaman||RU||4521|3672|N|
+sTaman Ikan Emas||MY||312|10172|N|
+sTaman Rajawali||MY||589|11805|N|
+sTambura||SS||560|2747|N|
+sTameslouht||MA||3149|-810|N|
+sTammun||PS||3228|3538|N|
+sTampakan||PH|Güney Cotabato|649|12508|N|
+sTamási||HU||4663|1828|N|
+sTangalle||LK||602|8080|N|
+sTangdhar||IN||3440|7386|N|
+sTangermünde||DE||5254|1198|N|
+sTanglin Halt||SG||130|10380|N|
+sTangwani||PK||2828|6900|N|
+sTanhuato de Guerrero||MX||2028|-10233|N|
+sTankara||IN||2266|7075|N|
+sTanquián de Escobedo||MX||2161|-9866|N|
+sTantangan||PH||662|12475|N|
+sTaobin||CN||3455|10369|N|
+sTaobly||CI||741|-719|N|
+sTaoyuan||CN|Guangdong|2258|11396|N|
+sTapalqué||AR||-3636|-6003|N|
+sTapera||BR||-2863|-5287|N|
+sTapping||AU||-3172|11580|N|
+sTapukrah||IN||2811|7683|N|
+sTara||JP||3302|13018|N|
+sTaragi||JP||3227|13093|N|
+sTarasovskiy||RU||4873|4036|N|
+sTarin Kot|tarinkot|AF||3263|6588|N|
+sTarki||RU||4294|4750|N|
+sTarlapalli||IN||1883|7949|N|
+sTarnogaj||PL||5108|1706|N|
+sTarusa||RU||5472|3717|N|
+sTatsumi||JP||3565|13981|N|
+sTavernes Blanques||ES||3950|-37|N|
+sTavriysk||UA||4675|3342|N|
+sTawa||NZ||-4117|17483|N|
+sTazarka||TN||3655|1084|N|
+sTazhakudi||IN||823|7745|N|
+sTe Puke||NZ||-3778|17633|N|
+sTecklenburg||DE||5222|781|N|
+sTecolotlán||MX||2020|-10405|N|
+sTeddington||GB||5142|-33|N|
+sTega Cay||US||3502|-8103|N|
+sTeisendorf||DE||4785|1282|N|
+sTeixeira Soares||BR||-2537|-5046|N|
+sTekit||MX||2054|-8933|N|
+sTekoh||MX||2074|-8947|N|
+sTelaga Batu||MY||547|10023|N|
+sTello||CO||307|-7514|N|
+sTeluk Mas||MY||217|10232|N|
+sTemiskaming Shores||CA||4749|-7972|N|
+sTemple||CA||5109|-11395|N|
+sTendrara||MA||3305|-200|N|
+sTenman||JP||3538|13336|N|
+sTeocelo||MX||1939|-9697|N|
+sTeplodar||UA||4650|3032|N|
+sTequisistlán Primero||MX||1960|-9896|N|
+sTer Aar||NL||5217|471|N|
+sTerenozek||KZ||4505|6498|N|
+sTerra Alta||BR||-104|-4791|N|
+sTerra de Areia||BR||-2959|-5007|N|
+sTerralba||IT||3972|864|N|
+sTerrasini||IT||3815|1308|N|
+sTetela del Volcán||MX||1889|-9873|N|
+sTeterow||DE||5377|1258|N|
+sTetlanohcán||MX||1926|-9816|N|
+sTexistepec||MX||1789|-9482|N|
+sThamarit||OM||1767|5403|N|
+sThanh Phu||VN||995|10652|N|
+sThanniyam||IN||1042|7613|N|
+sThe Blue Mountains||CA||4456|-8046|N|
+sThe Hamptons||CA||5349|-11368|N|
+sThe Pinery||US||3946|-10473|N|
+sThe Village||US||3556|-9755|N|
+sTherwil||CH||4750|756|N|
+sThi Tran Binh Minh||VN||1999|10606|N|
+sThi Tran Muong Khuong||VN||2276|10412|N|
+sThirsk||GB||5423|-134|N|
+sThistletown-Beaumond Heights||CA||4374|-7956|N|
+sThomaston||US||3289|-8433|N|
+sThompson||US||4196|-7186|N|
+sThorigny-sur-Marne||FR||4889|272|N|
+sTianba||CN||3140|10886|N|
+sTibbi Jay Singh||PK||3088|7322|N|
+sTiburon||US||3787|-12246|N|
+sTieupleu||CI||704|-815|N|
+sTillicum||CA||4845|-12340|N|
+sTilogne Tokossel||SN||1597|-1360|N|
+sTimau||KE||8|3724|N|
+sTimberlane||US||2988|-9003|N|
+sTimmendorfer Strand||DE||5400|1078|N|
+sTimonium||US||3944|-7662|N|
+sTimrå||SE||6249|1733|N|
+sTinajdad||MA||3151|-503|N|
+sTinambac||PH||1382|12333|N|
+sTindwari||IN||2562|8053|N|
+sTinqueux||FR||4925|398|N|
+sTipp City||US||3996|-8417|N|
+sTiptree||GB||5181|75|N|
+sTirhassaline||MA||3278|-565|N|
+sTirschenreuth||DE||4988|1233|N|
+sTirukurangudi||IN||844|7757|N|
+sTirumakudal Narsipur||IN||1221|7690|N|
+sTiruppundurutti||IN||1086|7908|N|
+sTiruvalam||IN||1298|7927|N|
+sTiruvennanallur||IN||1186|7937|N|
+sTisul||RU||5576|8831|N|
+sTittachcheri||IN||1087|7979|N|
+sTittangulam||IN||917|7790|N|
+sTitu||RO||4465|2553|N|
+sTiébiéssou||CI||535|-489|N|
+sTiéningboué||CI||818|-572|N|
+sTišnov||CZ||4935|1642|N|
+sTlahualilo de Zaragoza||MX||2611|-10344|N|
+sTlaixpan||MX||1891|-9774|N|
+sTlaltizapán||MX||1869|-9912|N|
+sTlapehuala||MX||1824|-10054|N|
+sTlatlauquitepec||MX||1985|-9750|N|
+sTobarito||MX||2737|-10990|N|
+sTobatí||PY||-2526|-5708|N|
+sTobly Bangolo||CI||674|-719|N|
+sTocina||ES||3761|-573|N|
+sTocuyo de La Costa||VE||1104|-6837|N|
+sTodorovo||BA||4509|1593|N|
+sTofol||FM||532|16301|N|
+sTokuwase||JP||2776|12903|N|
+sTolbazy||RU||5401|5589|N|
+sTolochin||BY||5441|2969|N|
+sTolworth||GB||5138|-28|N|
+sTomah||US||4398|-9050|N|
+sTomatlán||MX||1994|-10525|N|
+sTombokro||CI||693|-550|N|
+sTommot||RU||5896|12629|N|
+sTomok Bolon||ID||265|9886|N|
+sTomono||CI||833|-610|N|
+sTongouolan||CI||716|-331|N|
+sTongqiao||CN||2952|10577|N|
+sTonla||CI||635|-564|N|
+sTonneins||FR||4439|31|N|
+sTonyrefail||GB||5158|-343|N|
+sTopchikha||RU||5282|8312|N|
+sTopes de Collantes||CU||2191|-8002|N|
+sToppenish||US||4638|-12031|N|
+sTorbeyevo||RU||5408|4325|N|
+sTori-Fatehpur||IN||2546|7911|N|
+sToro||ES||4152|-540|N|
+sTorre Santa Susanna||IT||4047|1774|N|
+sTorrinha||BR||-2243|-4817|N|
+sTorslanda||SE||5772|1177|N|
+sTortum||TR|Erzurum|4029|4154|N|
+sTosontsengel||MN||4876|9828|N|
+sTot'ma||RU||5997|4276|N|
+sTotoras||AR||-3258|-6117|N|
+sTournon-sur-Rhône||FR||4507|483|N|
+sTouwsrivier||ZA||-3334|2003|N|
+sTowcester||GB||5213|-99|N|
+sTra Que Vegetable Village||VN||1590|10834|N|
+sTrabia||IT||3800|1363|N|
+sTrahé||CI||472|-718|N|
+sTrebbin||DE||5222|1322|N|
+sTrecastagni||IT||3762|1508|N|
+sTres Ríos||CR||991|-8399|N|
+sTrescine||IT||4102|1462|N|
+sTrets||FR||4345|568|N|
+sTreuen||DE||5054|1230|N|
+sTreviolo||IT||4567|961|N|
+sTriandría||GR||4062|2297|N|
+sTrim||IE||5356|-679|N|
+sTriunfo||BR|Paraíba|-657|-3860|N|
+sTrogir||HR||4351|1625|N|
+sTroina / Draginai||IT||3778|1460|N|
+sTroitskoye||RU|Kalmukya|4641|4426|N|
+sTrou du Nord||HT||1962|-7202|N|
+sTroy||US|Illinois|3873|-8988|N|
+sTroya||CI||625|-750|N|
+sTrudobelikovskiy||RU||4527|3815|N|
+sTrujillo||ES||3946|-588|N|
+sTrujillo||HN||1592|-8595|N|
+sTrzebiatów||PL||5406|1526|N|
+sTrá Mhór||IE||5216|-715|N|
+sTsafe||NG||1196|692|N|
+sTsugawa||JP||3768|13946|N|
+sTsui Chuk Garden||HK||2235|11419|N|
+sTsuno||JP||3225|13157|N|
+sTuam||IE||5352|-885|N|
+sTulalip||US||4807|-12229|N|
+sTulunan||PH||683|12488|N|
+sTungendorf||DE||5410|1000|N|
+sTurbaná||CO||1027|-7544|N|
+sTutrakan||BG||4405|2661|N|
+sTutzing||DE||4791|1128|N|
+sTuxpan||MX|Michoacán|1957|-10046|N|
+sTweed Heads||AU||-2818|15355|N|
+sTwist||DE||5264|707|N|
+sTyachiv||UA||4801|2357|N|
+sTysmenytsia||UA||4890|2485|N|
+sTyul'gan||RU||5234|5616|N|
+sTyuratam||KZ||4565|6331|N|
+sTzucacab||MX||2007|-8905|N|
+sTårnby||DK||5563|1260|N|
+sTöging am Inn||DE||4826|1258|N|
+sTököl||HU||4732|1896|N|
+sTúrkeve||HU||4710|2075|N|
+sTürkan||AZ||4036|5022|N|
+sTăşnad||RO||4748|2258|N|
+sTœk L'ak||KH||1157|10490|N|
+sKachiry|terengkol;kashyr|KZ||5307|7610|M|
+sSantiago de la Peña|tuxpan;municipio de tuxpan|MX||2094|-9741|M|
+sTaber||CA||4979|-11215|M|
+sTabo||CI||624|-514|M|
+sTachikawa||JP|Kyoto|3485|13588|M|
+sTacima||BR||-649|-3564|M|
+sTaco Pozo||AR||-2562|-6327|M|
+sTacoaleche||MX||2282|-10240|M|
+sTacotalpa||MX||1760|-9283|M|
+sTagkawayan Sabang||PH||1399|12253|M|
+sTaiji||CN||2933|10866|M|
+sTaiyuan||CN|Çongçing|2969|10828|M|
+sTajpura||IN||1289|7932|M|
+sTakaharu||JP||3192|13102|M|
+sTalagutong||PH||626|12567|M|
+sTalakag||PH||823|12460|M|
+sTalange||FR||4924|617|M|
+sTalat-n-Ya'qoub||MA||3099|-819|M|
+sTalisay||PH|Camarines Norte|1413|12292|M|
+sTalkhapur Dumra||IN||2656|8551|M|
+sTalpa de Allende||MX||2038|-10482|M|
+sTalsi||LV||5725|2258|M|
+sTamala||RU||5254|4325|M|
+sTamanoi||JP||3753|14037|M|
+sTamborine Mountain||AU||-2797|15320|M|
+sTambovka||RU||5010|12806|M|
+sTamines||BE||5043|461|M|
+sTampakan||PH|Tawi-Tawi|492|11979|M|
+sTamugan||PH||723|12538|M|
+sTamulté de las Sabanas||MX||1816|-9278|M|
+sTan Ninh||VN||1033|10644|M|
+sTanaina||US||6163|-14943|M|
+sTangapur||IN||1640|7863|M|
+sTangará||BR|Santa Catarina|-2710|-5125|M|
+sTangellamudi||IN||1672|8111|M|
+sTanjung Piandang||MY||507|10038|M|
+sTanquinho||BR||-1198|-3910|M|
+sTanr Balidih||IN||2367|8605|M|
+sTapaninvainio||FI||6026|2498|M|
+sTapilon||PH||1128|12403|M|
+sTapiraí||BR||-2396|-4751|M|
+sTapulikaupunki||FI||6028|2502|M|
+sTarabha||IN||2073|8367|M|
+sTaraghin||LY||2592|1442|M|
+sTarapur Pt VI||IN||2485|9277|M|
+sTarata||BO||-1761|-6602|M|
+sTarecuato||MX||1984|-10247|M|
+sTari||PG||-584|14295|M|
+sTarichar Kalan||IN||2541|7889|M|
+sTaringa||AU||-2749|15298|M|
+sTarleton||GB||5368|-283|M|
+sTarrafas||BR||-668|-3976|M|
+sTarxien||MT||3587|1452|M|
+sTaseyevo||RU||5722|9489|M|
+sTashir||AM||4112|4429|M|
+sTashqorghan||CN||3778|7522|M|
+sTasso Fragoso||BR||-848|-4574|M|
+sTatahuicapan||MX||1825|-9476|M|
+sTaufkirchen||DE|Bavyera|4835|1213|M|
+sTavarede||PT||4017|-885|M|
+sTavrichanka||RU||4333|13186|M|
+sTavua||FJ||-1744|17786|M|
+sTaw Pyar||MM||1222|9845|M|
+sTaytay||PH|Palawan|1082|11950|M|
+sTayud||PH||1038|12401|M|
+sTazirbu||LY||2567|2107|M|
+sTaznakht||MA||3058|-720|M|
+sTaï||CI||587|-746|M|
+sTe Hapara||NZ||-3865|17799|M|
+sTecumseh||US|Michigan|4200|-8394|M|
+sTekman||TR|Erzurum|3964|4151|M|
+sTelica||NI||1252|-8686|M|
+sTemirgoyevskaya||RU||4511|4028|M|
+sTemnikov||RU||5463|4322|M|
+sTemperance||US||4178|-8357|M|
+sTemple Hills||US||3881|-7695|M|
+sTempleton||US|Kaliforniya|3555|-12071|M|
+sTenabo||MX||2004|-9023|M|
+sTenextepango||MX||1873|-9896|M|
+sTeok||IN||2683|9442|M|
+sTeotitlán de Flores Magón||MX||1813|-9707|M|
+sTepetitla||MX||1927|-9838|M|
+sTerekli-Mekteb||RU||4417|4587|M|
+sTerenure||IE||5331|-629|M|
+sTeresva||UA||4800|2370|M|
+sTerezópolis de Goias||BR||-1648|-4909|M|
+sTerno d'Isola||IT||4569|953|M|
+sTerra Nova||BR|Pernambuco|-823|-3938|M|
+sTerra Roxa||BR|São Paulo|-2079|-4833|M|
+sTerur||IN||817|7747|M|
+sTeshikaga||JP||4348|14450|M|
+sTestaccio||IT||4187|1248|M|
+sTetepango||MX||2010|-9915|M|
+sTešanj||BA||4461|1799|M|
+sTha Pyay Kone||MM||1673|9614|M|
+sThaikattussery||IN||1046|7624|M|
+sThan-Khamharia||IN||2180|8134|M|
+sThann||FR||4781|710|M|
+sThaon-les-Vosges||FR||4825|642|M|
+sThe Parks At Walter Reed||US||3897|-7703|M|
+sTheobroma||BR||-1024|-6236|M|
+sThevur||IN||1152|7775|M|
+sThi Tran Cao Loc||VN||2187|10677|M|
+sThi Tran Dong Dang||VN||2195|10670|M|
+sThi Tran Dong Van||VN||2328|10536|M|
+sThi Tran Pho Rang||VN||2223|10448|M|
+sThi Tran Tan Yen||VN||2207|10503|M|
+sThi Tran Yen Minh||VN||2312|10514|M|
+sThief River Falls||US||4812|-9618|M|
+sThiers||FR|Alpes-Maritimes|4370|726|M|
+sThompsonville||US||4200|-7260|M|
+sThorncliffe||CA||5110|-11407|M|
+sThornleigh||AU||-3373|15108|M|
+sThornton||AU||-3278|15163|M|
+sThorpe Hamlet||GB||5263|131|M|
+sThousand Palms||US||3382|-11639|M|
+sThree Rivers||CA||4618|-6257|M|
+sThree Rivers||US||4194|-8563|M|
+sThuan Thien||VN||1847|10579|M|
+sThuir||FR||4263|276|M|
+sThurgoona||AU||-3604|14700|M|
+sThurles||IE||5268|-780|M|
+sThyolo||MW||-1607|3514|M|
+sTianguan||CN||2884|10846|M|
+sTianxingsi||CN||2935|10676|M|
+sTibanbang||PH||663|12611|M|
+sTibiri||NE|Dosso|1311|400|M|
+sTibro||SE||5842|1416|M|
+sTidaholm||SE||5818|1396|M|
+sTidavur||IN||1149|7870|M|
+sTiefeng||CN||3097|10840|M|
+sTielou||CN||3291|10446|M|
+sTikaitnagar||IN||2695|8157|M|
+sTikam Batu||MY||559|10044|M|
+sTikarapara||IN||1962|8350|M|
+sTikipunga||NZ||-3569|17432|M|
+sTikkurila||FI||6029|2504|M|
+sTilomar||TL||-934|12511|M|
+sTimaná||CO||197|-7593|M|
+sTin Wan Estate||HK||2225|11415|M|
+sTingalpa||AU||-2747|15313|M|
+sTingambato||MX||1950|-10185|M|
+sTionk Essil||SN||1279|-1652|M|
+sTira Sujanpur||IN||3183|7651|M|
+sTiradentes||BR||-2111|-4418|M|
+sTirano||IT||4621|1016|M|
+sTirodi||IN||2169|7972|M|
+sTiros||BR||-1900|-4596|M|
+sTiruppalaikudi||IN||955|7892|M|
+sTiruvengadam||IN||926|7767|M|
+sTismana||RO||4505|2297|M|
+sTitabar||IN||2660|9420|M|
+sTitiribí||CO||606|-7579|M|
+sTitz||DE||5101|642|M|
+sTiverton||US||4163|-7121|M|
+sTié-Iné||CI||690|-760|M|
+sTiékou-Carrefour||CI||636|-429|M|
+sTiéme||CI||954|-732|M|
+sTlachichuca||MX||1911|-9742|M|
+sTlacotalpan||MX||1861|-9566|M|
+sTlacotepec||MX|Puebla|1868|-9766|M|
+sTlahuelilpan||MX||2013|-9923|M|
+sTlalixtac de Cabrera||MX||1707|-9665|M|
+sTlanalapa||MX||1982|-9860|M|
+sTlayacapan||MX||1896|-9898|M|
+sTlumach||UA||4887|2500|M|
+sTobarra||ES||3859|-169|M|
+sTocantínia||BR||-956|-4838|M|
+sToccoa||US||3458|-8333|M|
+sTogur||RU||5836|8283|M|
+sToijala||FI||6117|2384|M|
+sTokoji||JP||3393|13513|M|
+sTolmezzo||IT||4640|1302|M|
+sTolstoy-Yurt||RU||4344|4578|M|
+sTomarovka||RU||5068|3623|M|
+sTomazina||BR||-2378|-4995|M|
+sTomblaine||FR||4868|622|M|
+sTombolo||IT||4564|1182|M|
+sTombos||BR||-2090|-4202|M|
+sTomislavgrad||BA||4372|1723|M|
+sTomoura||JP||3359|13436|M|
+sTompkinsville||US||4064|-7408|M|
+sTondela||PT||4052|-808|M|
+sTongzi||CN||2956|10795|M|
+sTonk Khurd||IN||2310|7622|M|
+sTonse East||IN||1340|7472|M|
+sTopanga||US||3409|-11860|M|
+sToppila||FI||6504|2544|M|
+sToprakkale||TR|Osmaniye|3707|3615|M|
+sTorbay||CA||4767|-5273|M|
+sTordesillas||ES||4150|-500|M|
+sToritto||IT||4100|1668|M|
+sTorpa||IN||2294|8509|M|
+sTorpoint||GB||5038|-420|M|
+sTorre Boldone||IT||4572|971|M|
+sTorre de Moncorvo||PT||4117|-705|M|
+sTorres de la Alameda||ES||4040|-336|M|
+sTorri di Quartesolo||IT||4552|1162|M|
+sTorshälla||SE||5942|1647|M|
+sTortolì||IT||3993|966|M|
+sTotnes||GB||5043|-368|M|
+sTotolapa||MX||2056|-9748|M|
+sTottington||GB||5361|-234|M|
+sToukola||FI||6021|2497|M|
+sToulépleu||CI||658|-841|M|
+sTounfit||MA||3247|-525|M|
+sTournan-en-Brie||FR||4874|277|M|
+sTovarkovskiy||RU||5368|3821|M|
+sToyako-onsemmachi||JP||4257|14082|M|
+sTqibuli||GE||4235|4300|M|
+sTrail||CA||4910|-11770|M|
+sTrawaininkro||CI||606|-688|M|
+sTrebaseleghe||IT||4559|1204|M|
+sTrebisacce||IT||3987|1653|M|
+sTrecase||IT||4077|1444|M|
+sTremonton||US||4171|-11217|M|
+sTreorchy||GB||5166|-351|M|
+sTres Lomas||AR||-3646|-6286|M|
+sTrescore Balneario||IT||4569|984|M|
+sTreuenbrietzen||DE||5210|1287|M|
+sTreze Tílias||BR||-2700|-5141|M|
+sTriangle||US||3855|-7734|M|
+sTribeca||US||4072|-7401|M|
+sTrinidad||US||3717|-10450|M|
+sTrittau||DE||5361|1041|M|
+sTrn||BA||4486|1724|M|
+sTrofaiach||AT||4743|1501|M|
+sTrois-Rivières||GP||1598|-6164|M|
+sTroitsko-Pechorsk||RU||6272|5617|M|
+sTrooz||BE||5057|570|M|
+sTropical Gardens||KY||1929|-8135|M|
+sTrostyanets||UA|Vinnitsa Oblastı|4851|2923|M|
+sTruong Son||VN||1838|10573|M|
+sTrzemeszno||PL||5256|1782|M|
+sTrørød||DK||5584|1254|M|
+sTsakani||ZA||-2462|3105|M|
+sTsengel||MN||4948|10089|M|
+sTsingoni||YT||-1279|4510|M|
+sTsukiji||JP||3566|13977|M|
+sTu Trung||VN||2120|10553|M|
+sTuan Giao||VN||2158|10342|M|
+sTuba City||US||3613|-11124|M|
+sTubará||CO||1088|-7498|M|
+sTubay||PH||917|12552|M|
+sTubod||PH|Davao del Norte|737|12564|M|
+sTuburan||PH||664|12227|M|
+sTuek Kraham||KH||1421|10495|M|
+sTuira||FI||6503|2547|M|
+sTujering||GM||1332|-1679|M|
+sTukan||CN||2938|10768|M|
+sTuli||IN||2666|9464|M|
+sTullibody||GB||5613|-384|M|
+sTullins||FR||4530|549|M|
+sTumayr||SA||2570|4587|M|
+sTundra||IN||2168|8261|M|
+sTuneiras do Oeste||BR||-2387|-5288|M|
+sTung Loc||VN||1846|10581|M|
+sTungao||PH||878|12557|M|
+sTuol Tumpung||KH||1155|10491|M|
+sTuomarinkylä||FI||6026|2497|M|
+sTuparendi||BR||-2776|-5448|M|
+sTuparetama||BR||-760|-3731|M|
+sTupãssi||BR||-2459|-5351|M|
+sTura||HU||4761|1960|M|
+sTurate||IT||4566|900|M|
+sTurceni||RO||4468|2337|M|
+sTurunçova||TR|Antalya|3637|3014|M|
+sTuschen||GY||688|-5834|M|
+sTuscumbia||US||3473|-8770|M|
+sTuskegee||US||3242|-8569|M|
+sTut||TR|Adıyaman|3780|3792|M|
+sTutay||PH||1025|12358|M|
+sTuy||PH||1402|12073|M|
+sTuzamapan||MX||1940|-9686|M|
+sTvrdošín||SK||4934|1956|M|
+sTweed Heads South||AU||-2820|15354|M|
+sTweeling||ZA||-2756|2852|M|
+sTwyford||GB||5148|-86|M|
+sTymovskoye||RU||5085|14266|M|
+sTárnok||HU||4737|1885|M|
+sTârgu Cărbuneşti||RO||4495|2352|M|
+sTârgşoru Vechi||RO||4487|2592|M|
+sTézié||CI||639|-630|M|
+sTöss (Kreis 4)||CH||4748|870|M|
+sTürkeli||TR|Sinop|4195|3434|M|
+sTýn nad Vltavou||CZ||4922|1442|M|
+sTāfuna||AS||-1434|-17072|M|
+sTămăşeni||RO||4698|2693|M|
+sTřeboň||CZ||4900|1477|M|
+sȚibăneşti||RO||4692|2733|M|
+sTa Dar Chaung||MM||1674|9617|L|
+sTabagné||CI||799|-307|L|
+sTabaloslos||PE||-639|-7663|L|
+sTabasco||MX||2186|-10291|L|
+sTabuaço||PT||4112|-757|L|
+sTacaná||GT||1524|-9207|L|
+sTadcaster||GB||5388|-126|L|
+sTadine||NC||-2155|16788|L|
+sTadworth||GB||5129|-24|L|
+sTafraout||MA||2972|-897|L|
+sTaga||JP||3523|13629|L|
+sTagab||AF||3486|6965|L|
+sTagadi||CI||863|-263|L|
+sTaglio di Po||IT||4500|1221|L|
+sTai Hang Estate (East & West)||HK||2233|11417|L|
+sTaigum||AU||-2734|15304|L|
+sTaipi Duidam||IN||2729|9604|L|
+sTaita||NZ||-4118|17495|L|
+sTaiúva||BR||-2112|-4845|L|
+sTakasu||JP||4384|14235|L|
+sTakhlibilar Pathar||IN||2650|9094|L|
+sTalavera||PE||-1365|-7343|L|
+sTalayuela||ES||3999|-561|L|
+sTalent||US||4225|-12279|L|
+sTalera||IN||2532|7573|L|
+sTaligaman||PH||890|12566|L|
+sTaliouine||MA||3053|-791|L|
+sTalipadi||IN||1307|7485|L|
+sTallulah||US||3241|-9119|L|
+sTalléré||CI||920|-615|L|
+sTaluksangay||PH||695|12218|L|
+sTamalpais Valley||US||3788|-12255|L|
+sTamanredjo||SR||579|-5502|L|
+sTamaqua||US||4080|-7597|L|
+sTamarindo||CR||1030|-8584|L|
+sTamayo||DO||1839|-7120|L|
+sTamaşi||RO||4648|2698|L|
+sTambulig||PH||807|12353|L|
+sTamzawah||LY||2757|1420|L|
+sTanah Rata||MY||446|10138|L|
+sTananger||NO||5894|557|L|
+sTanbi||CI||823|-257|L|
+sTancítaro||MX||1934|-10236|L|
+sTaneytown||US||3966|-7717|L|
+sTankéssi||CI||735|-320|L|
+sTanvald||CZ||5074|1531|L|
+sTapilula||MX||1725|-9302|L|
+sTappan||US||4102|-7395|L|
+sTaquarivaí||BR||-2392|-4869|L|
+sTarabai||BR||-2230|-5156|L|
+sTarapur||IN|Bihar|2509|8666|L|
+sTarapur||IN|Maharaştra|1986|7268|L|
+sTarapur VII||IN||2481|9278|L|
+sTarariras||UY||-3427|-5762|L|
+sTarazona de la Mancha||ES||3925|-192|L|
+sTarcento||IT||4621|1322|L|
+sTaretan||MX||1933|-10192|L|
+sTarhjicht||MA||2906|-943|L|
+sTarkastad||ZA||-3201|2626|L|
+sTarkhovka||RU||6007|2997|L|
+sTashla||RU||5177|5274|L|
+sTashtyp||RU||5280|8989|L|
+sTasqala||KZ||5111|5029|L|
+sTateishi||JP||3898|14112|L|
+sTatishchevo||RU||5167|4559|L|
+sTauste||ES||4192|-125|L|
+sTavarnelle Val di Pesa||IT||4356|1117|L|
+sTaxisco||GT||1407|-9047|L|
+sTayikkad||IN||1059|7606|L|
+sTaylor Mill||US||3900|-8450|L|
+sTayo||CI||567|-635|L|
+sTaytayan||PH||773|12650|L|
+sTecamachalco||MX|Meksika|1936|-9896|L|
+sTechirghiol||RO||4405|2860|L|
+sTeculután||GT||1499|-8972|L|
+sTecumseh||US|Oklahoma|3526|-9694|L|
+sTeiuş||RO||4620|2368|L|
+sTelega||RO||4513|2578|L|
+sTeleneşti||MD||4750|2836|L|
+sTell City||US||3795|-8677|L|
+sTemascal||MX||1824|-9640|L|
+sTemozon||MX||2080|-8820|L|
+sTempleton||US|Massachusetts|4256|-7207|L|
+sTen Hills||US||4240|-7109|L|
+sTenango de las Flores||MX||2021|-9799|L|
+sTenares||DO||1937|-7035|L|
+sTenenkou||ML||1446|-492|L|
+sTennodai||JP||3587|14004|L|
+sTeno||CL||-3487|-7116|L|
+sTenterden||GB||5107|69|L|
+sTeodoro Sampaio||BR|Bahia|-1230|-3864|L|
+sTeofipol||UA||4984|2642|L|
+sTequisistlán||MX||1960|-9894|L|
+sTerbuny||RU||5215|3828|L|
+sTereze||RU||4394|4244|L|
+sTerezinha||BR||-906|-3662|L|
+sTernevskaya||RU||4585|4041|L|
+sTernitz||AT||4772|1604|L|
+sTerra Branca||CV||1492|-2352|L|
+sTerrace End||NZ||-4035|17563|L|
+sTerrace Heights||US|Vaşington|4661|-12044|L|
+sTerrasson-Lavilledieu||FR||4513|130|L|
+sTervel||BG||4375|2741|L|
+sTerville||FR||4935|613|L|
+sTerwillegar Towne||CA||5345|-11358|L|
+sTesechoacan||MX||1814|-9566|L|
+sTeslić||BA||4461|1786|L|
+sTeteringen||NL||5161|482|L|
+sTeublitz||DE||4922|1209|L|
+sTeutschenthal||DE||5145|1180|L|
+sTevriz||RU||5751|7240|L|
+sTeya||RU||6037|9263|L|
+sTha Khanon||TH||903|9895|L|
+sTha Wun Taw||MM||1676|9594|L|
+sThal||CH||4747|957|L|
+sThalwil / Dorfkern||CH||4729|857|L|
+sTham Phannara||TH||842|9940|L|
+sThames||NZ||-3714|17554|L|
+sThamewali||PK||3278|7178|L|
+sThannhausen||DE||4828|1047|L|
+sThe Belcher's||HK||2228|11413|L|
+sThelepte||TN||3498|859|L|
+sThenzawl||IN||2332|9275|L|
+sThermalito||US||3951|-12159|L|
+sThi Tran Khanh Yen||VN||2209|10425|L|
+sThi Tran Meo Vac||VN||2316|10541|L|
+sThi Tran Thanh Ha||VN||2059|10568|L|
+sThien Loc||VN||1850|10577|L|
+sThinadhoo||MV||53|7300|L|
+sTholen||NL||5153|422|L|
+sTholur||IN||1057|7613|L|
+sThomson||US||3347|-8250|L|
+sThornhill||GB||5154|-319|L|
+sThouaré-sur-Loire||FR||4727|-144|L|
+sThrakomakedónes||GR||3813|2376|L|
+sThrapston||GB||5240|-54|L|
+sThurmont||US||3962|-7741|L|
+sThurso||GB||5859|-353|L|
+sTiana||ES||4148|227|L|
+sTiegang||CN||2260|11388|L|
+sTiglauigan||PH||1095|12336|L|
+sTiji||LY||3201|1135|L|
+sTila||MX||1730|-9243|L|
+sTilarán||CR||1047|-8497|L|
+sTileagd||RO||4707|2220|L|
+sTilodih||IN||2421|8625|L|
+sTimbó Grande||BR||-2662|-5067|L|
+sTingüindín||MX||1974|-10248|L|
+sTinhou||CI||644|-816|L|
+sTir Pul||AF||3459|6127|L|
+sTirrenia||IT||4363|1029|L|
+sTis||IR||2536|6062|L|
+sTitahi Bay||NZ||-4110|17483|L|
+sTitchfield||GB||5085|-124|L|
+sTlacotepec||MX|Guerrero|1779|-9998|L|
+sTlapanaloya||MX||1994|-9910|L|
+sToazéo||CI||680|-733|L|
+sTobol||KZ||5269|6259|L|
+sTochtepec||MX||1884|-9782|L|
+sTodi||IN||2511|7426|L|
+sTodireşti||RO|Yaș ili|4732|2683|L|
+sTohoun||TG||703|162|L|
+sTojšići||BA||4448|1879|L|
+sTokaryovka||RU||5200|4115|L|
+sTokombere||NG||1122|1349|L|
+sTokonou||GN||965|-978|L|
+sTokuru||IN||1296|7484|L|
+sTola Mansaraut||IN||2680|8454|L|
+sTolcayuca||MX||1996|-9892|L|
+sToledo||BR|Minas Gerais|-2274|-4637|L|
+sTolleson||US||3345|-11226|L|
+sToma||JP||4382|14252|L|
+sTomakivka||UA||4781|3474|L|
+sTomalá||HN||1423|-8878|L|
+sTomelilla||SE||5554|1395|L|
+sTomioka||JP|Kumamoto|3252|13004|L|
+sTomondo||JP||3457|13577|L|
+sTona||ES||4185|223|L|
+sTonanitla||MX||1969|-9905|L|
+sTongerlo||BE||5111|492|L|
+sTonnay-Charente||FR||4594|-89|L|
+sTopolobampo||MX||2560|-10905|L|
+sTopolovgrad||BG||4208|2633|L|
+sTorata||PE||-1708|-7084|L|
+sTorkaman||IR||3759|4739|L|
+sTornaľa||SK||4842|2033|L|
+sTornquist||AR||-3810|-6222|L|
+sTorquay||AU|Queensland|-2528|15288|L|
+sTorregrotta||IT||3820|1535|L|
+sTorreperogil||ES||3804|-329|L|
+sTorrington||US|Wyoming|4206|-10418|L|
+sTortosa||PH||1093|12309|L|
+sToscolano Maderno||IT||4564|1061|L|
+sTotolac||MX||1933|-9826|L|
+sTotskoye||RU||5253|5275|L|
+sToudu||CN||2894|10718|L|
+sToumanguié||CI||533|-332|L|
+sTouza||TN||3564|1083|L|
+sToyosato||JP||3520|13623|L|
+sTra My||VN||1534|10822|L|
+sTraiskirchen||AT||4801|1629|L|
+sTranbjerg||DK||5610|1014|L|
+sTrancas||AR||-2623|-6528|L|
+sTranqueras||UY||-3120|-5575|L|
+sTrazegnies||BE||5046|433|L|
+sTreasure Island||US||2777|-8277|L|
+sTrebujena||ES||3687|-618|L|
+sTreillières||FR||4733|-163|L|
+sTremembé||BR|São Paulo|-2346|-4663|L|
+sTremseh||SY||3527|3650|L|
+sTres Postes||EC||-199|-7960|L|
+sTrevelin||AR||-4309|-7146|L|
+sTreze de Maio||BR||-2856|-4915|L|
+sTrignac||FR||4732|-219|L|
+sTrigueros||ES||3739|-683|L|
+sTrinidad de Copán||HN||1495|-8874|L|
+sTrinity||US|Kuzey Karolina|3589|-7999|L|
+sTrino||IT||4520|830|L|
+sTrith-Saint-Léger||FR||5032|348|L|
+sTrochtelfingen||DE||4831|924|L|
+sTroia||IT||4136|1532|L|
+sTroitskaya||RU|Krasnodar Krayı|4513|3813|L|
+sTroitske||UA||4991|3828|L|
+sTrombudo Central||BR||-2730|-4979|L|
+sTrompsburg||ZA||-3003|2578|L|
+sTropea||IT||3867|1590|L|
+sTrstená||SK||4936|1961|L|
+sTrumann||US||3567|-9051|L|
+sTrunovskoye||RU||4549|4214|L|
+sTrust Feed||ZA||-2940|3054|L|
+sTrégunc||FR||4786|-385|L|
+sTrélissac||FR||4520|78|L|
+sTrévoux||FR||4594|477|L|
+sTrês Fronteiras||BR||-2024|-5089|L|
+sTrílofos||GR||4047|2297|L|
+sTržačka Raštela||BA||4498|1578|L|
+sTsarychanka||UA||4894|3449|L|
+sTsiolkovskiy||RU||5177|12812|L|
+sTsolo||ZA||-3131|2876|L|
+sTsqaltubo||GE||4233|4260|L|
+sTsqnet'i||GE||4169|4470|L|
+sTsuwano||JP||3447|13177|L|
+sTsz Hong Estate||HK||2235|11420|L|
+sTuart Hill||AU||-3190|11583|L|
+sTuba Zangariya||IL||3297|3559|L|
+sTuchów||PL||4989|2105|L|
+sTuckahoe||US|New York|4095|-7383|L|
+sTuding||PH||1641|12064|L|
+sTufts University||US||4241|-7112|L|
+sTughyl||KZ||4772|8421|L|
+sTugun||AU||-2815|15350|L|
+sTuiuti||BR||-2282|-4669|L|
+sTullamarine||AU||-3770|14488|L|
+sTulpehocken||US||4004|-7520|L|
+sTuluceşti||RO||4557|2803|L|
+sTuma||RU||5515|4055|L|
+sTumbotino||RU||5600|4302|L|
+sTumgaon||IN||2119|8212|L|
+sTunes||PT||3717|-826|L|
+sTuntenhausen||DE||4794|1202|L|
+sTurbigo||IT||4553|874|L|
+sTurka||UA||4915|2303|L|
+sTurki||RU||5199|4327|L|
+sTurkmenbasy||TM||4001|5312|L|
+sTurzovka||SK||4940|1862|L|
+sTurț||RO||4798|2322|L|
+sTuscania||IT||4242|1187|L|
+sTuszyn||PL||5161|1953|L|
+sTuttle||US||3529|-9781|L|
+sTuxtla Chico||MX||1494|-9217|L|
+sTvarditsa||BG||4270|2590|L|
+sTwardogóra||PL||5136|1747|L|
+sTweespruit||ZA||-2919|2703|L|
+sTwin Brooks||CA||5344|-11353|L|
+sTwin Lakes||CA||5050|-10468|L|
+sTwin Rivers||US||4026|-7449|L|
+sTyonlé||CI||706|-767|L|
+sTyrnävä||FI||6476|2565|L|
+sTyrone||US|Georgia|3347|-8460|L|
+sTyube||RU||4305|4731|L|
+sTámesis||CO||566|-7571|L|
+sTápiószecső||HU||4745|1961|L|
+sTéteghem||FR||5102|244|L|
+sTótkomlós||HU||4642|2073|L|
+sTúcume||PE||-651|-7986|L|
+sTürkheim||DE||4806|1064|L|
+sTürkler||TR|Antalya|3660|3182|L|
+sTýniště nad Orlicí||CZ||5015|1608|L|
+sTărlungeni||RO||4563|2575|L|
+sTłuszcz||PL||5243|2144|L|
+st Harde||NL||5242|588|L|
+sȚibana||RO||4698|2733|L|
+sTabango||PH||1131|12437|K|
+sTabu||PH||989|12271|K|
+sTabuan||PH||952|12285|K|
+sTacherting||DE||4808|1257|K|
+sTaciba||BR||-2239|-5128|K|
+sTada Khandrika||IN||1359|8003|K|
+sTadikarakonam||IN||833|7741|K|
+sTafihan||IR||2942|5266|K|
+sTago||PH||902|12623|K|
+sTahably Glodé||CI||674|-724|K|
+sTaiaçu||BR||-2114|-4851|K|
+sTaiki||JP||4250|14327|K|
+sTain-l'Hermitage||FR||4507|486|K|
+sTaipas||PT||4148|-835|K|
+sTaishihe||CN||3371|10518|K|
+sTajao||PH||1031|12358|K|
+sTakamori||JP||3282|13113|K|
+sTakaro||NZ||-4036|17559|K|
+sTakhta-Bazar||TM||3596|6292|K|
+sTaksony||HU||4733|1907|K|
+sTalaban||PH||1013|12287|K|
+sTalaigua Viejo||CO||931|-7459|K|
+sTalakan||RU||5026|13027|K|
+sTalakkudi||IN||1087|7872|K|
+sTalavera La Real||ES||3888|-677|K|
+sTalipaw||PH||591|12109|K|
+sTalisayan||PH||699|12193|K|
+sTalitsy||RU||5653|4233|K|
+sTalni||IN||1988|7647|K|
+sTalovyy||RU||4781|4011|K|
+sTaltal||PH||1559|11995|K|
+sTalugtug||PH||1578|12081|K|
+sTalusan||PH||743|12281|K|
+sTamayo||PH||1588|12028|K|
+sTamayong||PH||713|12538|K|
+sTammela||FI|Tavastia Proper|6081|2377|K|
+sTammela||FI|Pirkanmaa|6150|2378|K|
+sTamnag||PH||657|12488|K|
+sTampella||FI||6150|2377|K|
+sTanacu||RO||4668|2782|K|
+sTangerhütte||DE||5244|1181|K|
+sTanglewilde||US||4705|-12278|K|
+sTanglewilde-Thompson Place||US||4705|-12278|K|
+sTangstedt||DE||5373|1009|K|
+sTangwei||CN||2270|11380|K|
+sTanintharyi||MM||1209|9901|K|
+sTanokuchi||JP||3506|13810|K|
+sTanque d'Arca||BR||-953|-3643|K|
+sTaohuayuan||CN||2261|11388|K|
+sTaormina||IT||3785|1529|K|
+sTaos||US||3641|-10557|K|
+sTaoudi||CI||814|-343|K|
+sTaoyan||CN||3477|10379|K|
+sTaoyuan Ju||CN||2262|11386|K|
+sTapalpa||MX||1995|-10376|K|
+sTapanila||FI||6026|2502|K|
+sTapira||BR||-2332|-5307|K|
+sTaqanak||IR||3222|5084|K|
+sTar||IN||2540|8434|K|
+sTaradell||ES||4187|229|K|
+sTarandacuao||MX||2000|-10052|K|
+sTarasivtsi||UA||4821|2636|K|
+sTarfaya||MA||2794|-1293|K|
+sTarnogskiy Gorodok||RU||6050|4358|K|
+sTarp||DE||5467|940|K|
+sTarrant||US||3358|-8677|K|
+sTarímbaro||MX||1980|-10118|K|
+sTasti Tea Garden||IN||2665|8915|K|
+sTatarka||RU||4496|4195|K|
+sTatsugo||JP||2845|12960|K|
+sTavernerio||IT||4580|914|K|
+sTavildara||TJ||3870|7048|K|
+sTaw Taik||MM||1696|9612|K|
+sTawara||CI||966|-565|K|
+sTaylor||US|Pensilvanya|4139|-7571|K|
+sTazacorte||ES||2864|-1793|K|
+sTazovsky||RU||6747|7872|K|
+sTaşlıçay||TR|Ağrı|3963|4337|K|
+sTeabo||MX||2040|-8928|K|
+sTeaca||RO||4692|2452|K|
+sTebengau||MY||605|10033|K|
+sTecozautla||MX||2053|-9963|K|
+sTefenni||TR|Burdur|3731|2978|K|
+sTegheria||IN||2613|9222|K|
+sTehuitzingo||MX||1833|-9828|K|
+sTehuixtla||MX||1856|-9927|K|
+sTeià||ES||4150|232|K|
+sTelciu||RO||4743|2440|K|
+sTellico Village||US||3568|-8426|K|
+sTelopea||AU||-3379|15104|K|
+sTelč||CZ||4918|1545|K|
+sTemamatla||MX||1920|-9887|K|
+sTemascalapa||MX||1983|-9890|K|
+sTemax||MX||2115|-8894|K|
+sTemizhbekskaya||RU||4545|4084|K|
+sTemoac||MX||1877|-9878|K|
+sTempler Bestari||MY||329|10164|K|
+sTempleuve-en-Pévèle||FR||5052|318|K|
+sTenango del Aire||MX||1916|-9886|K|
+sTencarola||IT||4539|1181|K|
+sTenente Laurentino Cruz||BR||-615|-3672|K|
+sTenja||HR||4550|1875|K|
+sTenkanidiyur||IN||1337|7471|K|
+sTenleytown||US||3895|-7709|K|
+sTeontepec||MX||1849|-9753|K|
+sTeotlaltzingo||MX||1923|-9850|K|
+sTepecoacuilco de Trujano||MX||1829|-9946|K|
+sTepetlaoxtoc de Hidalgo||MX||1957|-9882|K|
+sTeple||UA||4831|3956|K|
+sTeplyk||UA||4867|2974|K|
+sTequesta||US||2696|-8009|K|
+sTeras||MY||374|10181|K|
+sTerekti||KZ||5122|5196|K|
+sTerespol||PL||5208|2362|K|
+sTerheijden||NL||5164|475|K|
+sTerku Kallikulam||IN||835|7766|K|
+sTerra Nova||CA||4917|-12319|K|
+sTerranuova Bracciolini||IT||4355|1158|K|
+sTerryville||US|Connecticut|4168|-7301|K|
+sTetbury||GB||5164|-216|K|
+sTeufen||CH||4739|939|K|
+sTexcalac||MX||1942|-9809|K|
+sTezonapa||MX||1861|-9668|K|
+sTešanjka||BA||4467|1801|K|
+sThabakgolo||ZA||-2480|3103|K|
+sThabana Morena||LS||-2996|2742|K|
+sThalheim||DE||5070|1285|K|
+sThalmässing||DE||4909|1122|K|
+sThames Ditton||GB||5139|-34|K|
+sThan Uyen||VN||2196|10388|K|
+sThanh Nguyen||VN||2041|10593|K|
+sThanna Mandi||IN||3354|7438|K|
+sTharandt||DE||5099|1358|K|
+sThe Pacifica||HK||2233|11415|K|
+sThe Pas||CA||5382|-10124|K|
+sThe Range||AU||-2339|15050|K|
+sThe Village of Indian Hill||US||3918|-8434|K|
+sTheix||FR||4763|-265|K|
+sThekashu Pt.-II||IN||2598|9079|K|
+sTheodore||US||3055|-8818|K|
+sThi Tran Sin Ho||VN||2237|10323|K|
+sThi Tran Tinh Tuc||VN||2265|10588|K|
+sThi Tran Vinh Tuy||VN||2227|10489|K|
+sThiers||FR|Bouches-du-Rhône|4330|538|K|
+sThirroul||AU||-3432|15092|K|
+sThorpe||GB||5141|-54|K|
+sThourotte||FR||4948|288|K|
+sThree Points||US||3208|-11131|K|
+sThum||DE||5067|1295|K|
+sThyez||FR||4608|654|K|
+sThônes||FR||4588|633|K|
+sTianchi||CN||3322|10475|K|
+sTianyuan||CN||3159|10921|K|
+sTiapoum||CI||514|-302|K|
+sTibau||BR||-484|-3725|K|
+sTichla||EH||2158|-1497|K|
+sTiefenbronn||DE||4882|880|K|
+sTierp||SE||6034|1752|K|
+sTierra Buena||US||3915|-12167|K|
+sTigpalay||PH||749|12234|K|
+sTiksi||RU||7169|12887|K|
+sTilcara||AR||-2358|-6540|K|
+sTilff||BE||5056|558|K|
+sTilisarao||AR||-3273|-6529|K|
+sTilouline||DZ||2704|-9|K|
+sTiltil||CL||-3308|-7093|K|
+sTimber Pines||US||2847|-8260|K|
+sTimberlea||CA||4466|-6375|K|
+sTimbé do Sul||BR||-2883|-4985|K|
+sTimiryazevskiy|timiryazevskoye;timiryazevskoe|RU||5649|8488|K|
+sTin Ma Court||HK||2234|11419|K|
+sTinaan||PH||1127|12375|K|
+sTinana||AU||-2555|15267|K|
+sTinerkouk||DZ||2972|71|K|
+sTinganga||KE||-113|3681|K|
+sTingjiang||CN||2607|11951|K|
+sTinpahar||IN||2498|8773|K|
+sTintafor||SL||863|-1322|K|
+sTirlyanskiy||RU||5421|5858|K|
+sTiszalök||HU||4802|2138|K|
+sTiszalúc||HU||4804|2107|K|
+sTitel||RS||4521|2029|K|
+sTiti||MY||300|10208|K|
+sTittmoning||DE||4806|1277|K|
+sTitusville||US|Pensilvanya|4163|-7967|K|
+sTivat||ME||4244|1869|K|
+sTlaltenango||MX||1917|-9834|K|
+sTlamacazapa||MX||1850|-9950|K|
+sTlatenchi||MX||1860|-9919|K|
+sTlet El Hanchane||MA||3152|-944|K|
+sTobong||ID||329|10629|K|
+sTocatlán||MX||1939|-9803|K|
+sTodireşti||RO|Suceava ili|4770|2603|K|
+sTodireşti||RO|Vaslui ili|4685|2737|K|
+sTogochi||JP||3457|13223|K|
+sToksovo||RU||6015|3052|K|
+sTola Baliadih||IN||2474|8643|K|
+sTola Chain||IN||2474|8641|K|
+sTola Pairamatihana||IN||2468|8635|K|
+sToledo||CO||731|-7248|K|
+sTolur||IN||1313|7996|K|
+sTomashpil||UA||4854|2851|K|
+sTombodu||SL||814|-1062|K|
+sTomika||JP||3548|13698|K|
+sTomás Romero Pereira||PY||-2653|-5526|K|
+sTonacatepeque||SV||1378|-8912|K|
+sTongouson||PH||502|12013|K|
+sTonkino||RU||5737|4646|K|
+sTonnerre||FR||4786|397|K|
+sToormina||AU||-3035|15309|K|
+sTopchanchi||IN||2390|8620|K|
+sTopraisar||RO||4402|2845|K|
+sTopsham||US||4393|-6998|K|
+sToramangalam||IN||1169|7790|K|
+sTorban||IN||2477|9395|K|
+sTorbole Casaglia||IT||4551|1012|K|
+sTorkalaki||IR||3224|4885|K|
+sToronto||AU||-3301|15159|K|
+sTorreblanca||ES||4022|20|K|
+sTorrejón de la Calzada||ES||4020|-380|K|
+sTorrelles de Llobregat||ES||4135|198|K|
+sTorrita di Siena||IT||4317|1178|K|
+sTortoreto Lido||IT||4280|1394|K|
+sTotolapan||MX||1898|-9892|K|
+sToulouges||FR||4267|283|K|
+sToupah||CI||532|-457|K|
+sTournus||FR||4657|491|K|
+sTourvré||CI||990|-650|K|
+sTown Plat||CA||4596|-6665|K|
+sTownsend||GB||5176|-34|K|
+sTraben-Trarbach||DE||4995|712|K|
+sTrafaria||PT||3867|-923|K|
+sTrakai||LT||5464|2493|K|
+sTranby||NO||5981|1026|K|
+sTransua||CI||755|-301|K|
+sTrapeang Chan||KH||1247|10441|K|
+sTrasacco||IT||4196|1353|K|
+sTraversetolo||IT||4464|1038|K|
+sTrebukhiv||UA||5048|3090|K|
+sTreffurt||DE||5114|1023|K|
+sTremp||ES||4217|89|K|
+sTrendelburg||DE||5157|942|K|
+sTrenton||US|Missouri|4008|-9362|K|
+sTres Marías||MX||1905|-9924|K|
+sTrial Farm||BZ||1810|-8857|K|
+sTricesimo||IT||4616|1322|K|
+sTriftern||DE||4839|1301|K|
+sTrimbach||CH||4737|789|K|
+sTrinity Beach||AU||-1679|14570|K|
+sTrissino||IT||4556|1138|K|
+sTroitskiy||RU|Belgorod Oblastı|5136|3753|K|
+sTrooper||US||4015|-7540|K|
+sTrosa||SE||5890|1755|K|
+sTrouville-sur-Mer||FR||4937|8|K|
+sTrujillo||CO||421|-7632|K|
+sTruth or Consequences||US||3313|-10725|K|
+sTruşeşti||RO||4777|2702|K|
+sTrèbes||FR||4321|244|K|
+sTsagan Aman||RU||4756|4672|K|
+sTsarevo||BG||4217|2785|K|
+sTselinnoye||RU|Kurgan Oblastı|5450|6368|K|
+sTselinnoye||RU|Altay Cumhuriyeti|5308|8566|K|
+sTsementnyy||RU||5747|6015|K|
+sTseminyu||IN||2592|9422|K|
+sTsentoroy||RU||4301|4622|K|
+sTshandama||ZA||-2275|3051|K|
+sTsoundzou 1||YT||-1281|4520|K|
+sTsui Wan Estate||HK||2227|11424|K|
+sTsur Itshak||IL||3224|3500|K|
+sTsyrkuny||UA||5008|3639|K|
+sTsz Man Estate||HK||2235|11420|K|
+sTséri||CY||3507|3332|K|
+sTuakau||NZ||-3727|17494|K|
+sTuapejat||ID||-203|9959|K|
+sTucheng||CN||3163|10923|K|
+sTucunduva||BR||-2766|-5444|K|
+sTudela de Duero||ES||4158|-458|K|
+sTudi||CN||2950|10790|K|
+sTudor Vladimirescu||RO|Galați ili|4557|2765|K|
+sTudor Vladimirescu||RO|Brăila ili|4522|2780|K|
+sTufeşti||RO||4505|2782|K|
+sTufilândia||BR||-367|-4564|K|
+sTugulym||RU||5706|6465|K|
+sTukhmir Pur||IN||2872|7726|K|
+sTula||IR||2698|5621|K|
+sTulay na Lupa||PH||1409|12279|K|
+sTulnici||RO||4592|2667|K|
+sTumbe||IN||1287|7499|K|
+sTumiritinga||BR||-1898|-4165|K|
+sTumut||AU||-3531|14822|K|
+sTunas do Paraná||BR||-2497|-4909|K|
+sTuncurry||AU||-3217|15250|K|
+sTundla||IN|Haryana|3038|7686|K|
+sTung Hei Court||HK||2228|11422|K|
+sTunstall||GB||5306|-221|K|
+sTura||RU||6428|10022|K|
+sTuran||RU||5215|9392|K|
+sTurbiv||UA||4934|2872|K|
+sTuriisk||UA||5109|2453|K|
+sTurinskaya Sloboda||RU||5762|6438|K|
+sTurner||US||4426|-7026|K|
+sTurochak||RU||5226|8712|K|
+sTuruntayevo||RU||5220|10764|K|
+sTurčianske Teplice||SK||4886|1886|K|
+sTutova||RO||4612|2755|K|
+sTutu||VI||1834|-6489|K|
+sTuzhai||CN||2498|11883|K|
+sTuzla||RO||4400|2863|K|
+sTuzlukçu||TR|Konya|3848|3163|K|
+sTvardița||MD||4615|2896|K|
+sTvedestrand||NO||5862|893|K|
+sTweed Heads West||AU||-2819|15352|K|
+sTwin Lakes||US|Wisconsin|4253|-8825|K|
+sTwin Lakes||US|Colorado|3982|-10500|K|
+sTyrone||US|Pensilvanya|4067|-7824|K|
+sTyumentsevo||RU||5332|8150|K|
+sTápiószele||HU||4734|1988|K|
+sTápiószentmárton||HU||4734|1975|K|
+sTát||HU||4774|1865|K|
+sTârnova||RO||4632|2180|K|
+sTéglás||HU||4772|2168|K|
+sTýnec nad Sázavou||CZ||4983|1459|K|
+sTălmaciu||RO||4567|2426|K|
+sTătărani||RO||4500|2527|K|
+sTătăruşi||RO||4735|2660|K|
+sTřebechovice pod Orebem||CZ||5020|1599|K|
+sTřešť||CZ||4929|1548|K|
+sȚigăneşti||RO||4390|2537|K|
+sTa Xbiex||MT||3590|1449|J|
+sTa'ū||AS||-1423|-16951|J|
+sTabalah||SA||1995|4240|J|
+sTabina||PH||747|12341|J|
+sTabor||SI||4623|1502|J|
+sTabuc Pontevedra||PH||1148|12282|J|
+sTacuba||SV||1390|-8993|J|
+sTaghazout||MA||3054|-971|J|
+sTahmoor||AU||-3422|15059|J|
+sTaiohae||PF||-891|-14010|J|
+sTakamaka||SC||-477|5550|J|
+sTakhtamukay||RU||4492|3899|J|
+sTalalaivka||UA|Çernigov Oblastı|5096|3192|J|
+sTalalaivka||UA|Sumi Oblastı|5084|3314|J|
+sTalisay||PH|Quezon|1318|12262|J|
+sTalofofo Village||GU||1336|14476|J|
+sTalwara||IN|Cemmu ve Keşmir|3310|7479|J|
+sTamaki||NZ||-3689|17486|J|
+sTamalín||MX||2134|-9781|J|
+sTamarin||MU||-2033|5737|J|
+sTamazulapam Villa del Progreso||MX||1768|-9757|J|
+sTambo||PE||-1480|-7392|J|
+sTamgaon||IN||1665|7430|J|
+sTamiahua||MX||2128|-9745|J|
+sTamontaka||PH||718|12423|J|
+sTancacha||AR||-3224|-6398|J|
+sTannum Sands||AU||-2395|15137|J|
+sTanrake Village||TV||-725|17715|J|
+sTaoudenni||ML||2268|-398|J|
+sTapa||EE||5926|2596|J|
+sTaping||IN||2384|8549|J|
+sTapon||PH||1006|12345|J|
+sTara Hills||US||3799|-12232|J|
+sTaro||SB||-671|15640|J|
+sTaroa||MH||871|17123|J|
+sTarrafal de São Nicolau||CV||1657|-2436|J|
+sTartaro||PH||1517|12102|J|
+sTarumovka||RU||4408|4654|J|
+sTaulaga||AS||-1106|-17109|J|
+sTavares||BR|Rio Grande do Sul|-3129|-5109|J|
+sTavazzano||IT||4533|940|J|
+sTayaman||PH||1323|12057|J|
+sTayoltita||MX||2410|-10593|J|
+sTaysan||PH||1387|12110|J|
+sTayturka||RU||5287|10346|J|
+sTayzhina||RU||5367|8744|J|
+sTaze eyyam||TM||3817|5805|J|
+sTazehabad||IR||3663|5148|J|
+sTeano||IT||4125|1407|J|
+sTecali||MX||1890|-9797|J|
+sTecchiena||IT||4169|1335|J|
+sTecolotes||MX||3257|-11498|J|
+sTelese Terme||IT||4122|1453|J|
+sTeneriffe||AU||-2746|15305|J|
+sTenom||MY||512|11594|J|
+sTepetzintla||MX||2116|-9785|J|
+sTeploye||RU||5362|3759|J|
+sTequexquináhuac||MX||1948|-9882|J|
+sTeren'ga||RU||5372|4837|J|
+sTerme||IT||3814|1516|J|
+sTermi||IN||2377|8606|J|
+sTerrell Hills||US||2947|-9845|J|
+sTetritsqaro||GE||4154|4446|J|
+sTezontepec||MX||1988|-9882|J|
+sTharial||IN||3235|7561|J|
+sThe Bottom||BQ||1763|-6325|J|
+sThe Quarter||AI||1821|-6304|J|
+sThe Valley||AI||1822|-6306|J|
+sThiells||US||4121|-7402|J|
+sThomas Magena home||KE||-77|3475|J|
+sTiakur||ID||-815|12780|J|
+sTianguismanalco||MX||1898|-9845|J|
+sTiaong||PH||1396|12132|J|
+sTibnah||JO||3248|3573|J|
+sTichigan||US||4283|-8820|J|
+sTieganlike||CN||3903|8819|J|
+sTielt||BE|Flaman Brabant|5094|491|J|
+sTiemen||CN||3050|10771|J|
+sTierra Nueva||MX||2167|-10057|J|
+sTignieu||FR||4575|519|J|
+sTillicoultry||GB||5615|-374|J|
+sTinajo||ES||2906|-1368|J|
+sTinyahuarco||PE||-1077|-7628|J|
+sTipton||US||4028|-8604|J|
+sTiradentes do Sul||BR||-2739|-5409|J|
+sTisma||NI||1208|-8602|J|
+sTiszaalpár||HU||4681|2000|J|
+sTiztoutine||MA||3497|-315|J|
+sTišina||SI||4665|1609|J|
+sTlacotepec||MX|Morelos|1881|-9875|J|
+sTlanchinol||MX||2099|-9866|J|
+sToa Alta||PR||1839|-6625|J|
+sToa Baja||PR||1844|-6626|J|
+sTobi Village||PW||300|13112|J|
+sTodos Santos||MX||2345|-11022|J|
+sTodtnau||DE||4783|794|J|
+sToga Village||TV||-629|17631|J|
+sToi||JP|Shizuoka|3490|13880|J|
+sTolmin||SI||4618|1373|J|
+sTonganoxie||US||3911|-9509|J|
+sTonho||CI||990|-573|J|
+sTopa||IN||2374|8547|J|
+sTorchiarolo||IT||4048|1805|J|
+sTorre a Mare||IT||4108|1700|J|
+sTorreglia||IT||4534|1174|J|
+sTorteval||GG||4943|-265|J|
+sTossa de Mar||ES||4172|293|J|
+sTotness||SR||588|-5633|J|
+sToto||IN||2313|8453|J|
+sTottenham||CA||4402|-7981|J|
+sTqvarch'eli||GE||4284|4168|J|
+sTracyton||US||4761|-12266|J|
+sTrans-en-Provence||FR||4350|649|J|
+sTrappenkamp||DE||5404|1021|J|
+sTrashi Yangtse||BT||2761|9150|J|
+sTrashigang||BT||2733|9155|J|
+sTrebnje||SI||4590|1502|J|
+sTrenzano||IT||4548|1001|J|
+sTres Palos||MX||1683|-9978|J|
+sTriberg||DE||4813|823|J|
+sTriesen||LI||4711|953|J|
+sTriesenberg||LI||4712|954|J|
+sTrifeşti||RO|Yaș ili|4745|2752|J|
+sTrifeşti||RO|Neamț ili|4692|2682|J|
+sTrilport||FR||4896|295|J|
+sTrinity||KN||1730|-6278|J|
+sTritenii de Jos||RO||4658|2400|J|
+sTrnovska Vas||SI||4652|1589|J|
+sTrongsa||BT||2750|9051|J|
+sTroyitske||UA||4654|3002|J|
+sTrzin||SI||4614|1456|J|
+sTržič||SI||4636|1431|J|
+sTsetsebjwe||BW||-2242|2840|J|
+sTsimasham||BT||2710|8954|J|
+sTuban||PH||682|12539|J|
+sTucumcari||US||3517|-10373|J|
+sTudora||RO||4752|2663|J|
+sTufanbeyli||TR|Adana|3826|3622|J|
+sTuglie||IT||4007|1810|J|
+sTulagi||SB||-910|16015|J|
+sTulcingo de Valle||MX||1804|-9844|J|
+sTumcon Ilawod||PH||1092|12267|J|
+sTune||DK||5559|1217|J|
+sTung Wui Estate||HK||2233|11419|J|
+sTung Yuk Court||HK||2228|11423|J|
+sTupandi||BR||-2948|-5142|J|
+sTurgay|torghay;torgaj|KZ||4963|6349|J|
+sTurgenevo||RU||5485|4633|J|
+sTurnišče||SI||4663|1631|J|
+sTurpin Hills||US||3911|-8438|J|
+sTurriff||GB||5754|-246|J|
+sTurtas||RU||5894|6913|J|
+sTurtle Creek||US||4041|-7983|J|
+sTurís||ES||3938|-70|J|
+sTuxedo Park||CA||5107|-11406|J|
+sTuzha||RU||5761|4794|J|
+sTuzi||ME||4237|1933|J|
+sTuřany||CZ||4915|1667|J|
+sTvrdošovce||SK||4809|1807|J|
+sTvøroyri||FO||6156|-681|J|
+sTympáki||GR||3507|2477|J|
+sTyukhtet||RU||5654|8932|J|
+sTzimol||MX||1618|-9219|J|
+sTârgu Trotuş||RO||4627|2667|J|
+sTönning||DE||5432|894|J|
+sTüri||EE||5881|2543|J|
+sTărtăşeşti||RO||4458|2581|J|
+sTřemošná||CZ||4982|1339|J|
+sȚicleni||RO||4488|2340|J|
+sȚifeşti||RO||4585|2710|J|

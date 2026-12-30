@@ -1,0 +1,2519 @@
+sRio de Janeiro||BR||-2291|-4318|z|
+lNovorossiysk Limanı||RU||4472|3778|y|RUNVS
+lRiga Limanı||LV||5695|2410|y|LVRIX
+lRijeka Limanı||HR||4533|1443|y|HRRJK
+lRio Grande Limanı|pelotas|BR||-3205|-5208|y|BRRIG
+lRio de Janeiro Limanı||BR||-2290|-4317|y|BRRIO
+lRotterdam Limanı||NL||5195|405|y|NLRTM
+lSt. Petersburg Limanı|sankt peterburg saint petersburg;saint petersburg|RU||5993|3030|y|RULED
+lVladivostok Limanı||RU||4311|13189|y|RUVVO
+sRiyad|riyadh;ar riyadh|SA||2469|4672|w|
+sRawalpindi||PK||3360|7305|v|
+lBender Enzeli Limanı|rest|IR||3747|4947|u|IRBAZ
+lKöstence Limanı|constanta|RO||4417|2865|u|ROCND
+lMahaçkale Limanı|machackala;makhachkala|RU||4299|4751|u|RUMCX
+lOlya Limanı|astrahan|RU||4578|4755|u|RUOYA
+lRadès Limanı|tunus|TN||3680|1027|u|TNRAD
+lRavenna Limanı||IT||4449|1228|u|ITRAN
+lReykjavík Limanı||IS||6415|-2193|u|ISREY
+lRizhao Limanı||CN||3538|11957|u|CNRZH
+lSuape Limanı|recife|BR||-840|-3497|u|BRSUA
+sUrumçi|urumqi;rumqi wulumqi|CN||4380|8760|u|
+lVisakhapatnam Limanı|rasapudipalem|IN||1769|8329|u|INVTZ
+sRoma|rome|IT||4189|1251|t|
+sRabat||MA||3401|-683|r|
+sRasapudipalem||IN||1773|8332|r|
+sRecife||BR||-805|-3488|r|
+lBrest Limanı|rade de brest|FR||4838|-450|q|FRBES
+lCherbourg Limanı|rade de cherbourg|FR||4965|-163|q|FRCER
+lCivitavecchia Limanı|roma|IT||4210|1177|q|ITCVV
+lMurmansk Limanı||RU||6898|3305|q|RUMMK
+sRajkot||IN||2229|7079|q|
+lRostock Limanı||DE||5410|1213|q|DERSK
+lRouen Limanı|port of rouen|FR||4945|107|q|FRURO
+sRa's Bayrut||LB||3390|3548|p|
+sRaipur||IN|Chhattisgarh|2123|8163|o|
+sRanchi||IN||2334|8531|o|
+sRangpur||BD||2575|8925|o|
+sRostov-na-Donu|rostov on don;rostov on don rostov na donu|RU||4722|3971|o|
+sRohini||IN||2874|7707|n|
+sRosario||AR||-3295|-6064|n|
+sRotterdam||NL||5192|448|n|
+sRui'an||CN||2778|12066|n|
+lArhangelsk Limanı|arkhangel sk;arkhangels k;arkhangelsk|RU||6453|4052|m|RUARH
+lDe Kastri Limanı||RU||5147|14078|m|RUDKA
+lDordrecht Limanı|rotterdam|NL||5182|465|m|NLDOR
+lKaliningrad Limanı||RU||5470|2048|m|RUKGD
+sRajshahi||BD||2437|8860|m|
+lRas Laffan Limanı||QA||2592|5158|m|QARLF
+lRas Tanura Limanı|ras tannurah;ad dammam|SA||2663|5017|m|SARTA
+lRas Şukeyr Limanı|ras shukhier|EG||2813|3328|m|EGRSH
+lRauma Limanı||FI||6112|2145|m|FIRAU
+lRecife Limanı||BR||-805|-3487|m|BRREC
+sRibeirão Preto||BR||-2118|-4781|m|
+lRichards Bay Limanı||ZA||-2881|3210|m|ZARCB
+sRiga||LV||5695|2411|m|
+lRoad Town Limanı|road harbor;road|VG||1842|-6462|m|VGRAD
+lRochefort Limanı||FR||4593|-95|m|FRRCO
+lRosario Limanı||AR||-3295|-6063|m|ARROS
+lRuveys Limanı|jabal az zannah ruways|AE||2420|5270|m|AEJED
+lVado Ligure Limanı|di vado;rada di vado;cenova|IT||4426|845|m|ITVDL
+lVostoçnıy Limanı|vostochnyy|RU||4275|13308|m|RUVYP
+lVıborg Limanı|vyborg|RU||6072|2875|m|RUVYG
+sReynosa||MX||2608|-9828|l|
+sReşt|rasht|IR||3728|4959|l|
+sRizhao||CN||3541|11953|l|
+sRahim Yar Khan||PK||2842|7030|k|
+sRakka|ar raqqah;raqqa|SY||3595|3901|k|
+sRaleigh||US||3577|-7864|k|
+sRuiru||KE||-115|3696|k|
+sRyazan||RU||5463|3970|k|
+sRach Gia||VN||1001|10508|j|
+sRajpur Sonarpur||IN||2244|8843|j|
+sRamgundam||IN||1880|7945|j|
+sRio Branco||BR||-997|-6781|j|
+hA.N.R. Robinson Havalimanı|robinson;scarborough|TT|Scarborough|1115|-6083|i|TAB
+lAleksandrovsk-Sahalinskiy Limanı|aleksandrovsk sakhalinskiy|RU||5090|14213|i|RUSAK
+hAlluri Sitarama Raju Havalimanı|raju;visakhapatnam;sitarama|IN|Visakhapatnam|1797|8350|i|VTZ
+hAnnaba Rabah Bitat Havalimanı|bitat;rabah|DZ||3683|781|i|AAE
+lArica Limanı|de arica;rada de arica|CL||-1847|-7033|i|CLARI
+hAristides Pereira Havalimanı|rabil;pereira|CV|Rabil|1614|-2289|i|BVC
+hAsturias Havalimanı|ranon|ES|Ranón|4356|-603|i|OVD
+hAyatollah Hashemi Rafsanjani Havalimanı|kirman;kerman;rafsanjani;hashemi|IR|Kirman|3027|5695|i|KER
+lBaltiysk Limanı||RU||5463|1990|i|RUBLT
+hBeyrut Rafic Hariri Havalimanı|rafic;beirut;hariri|LB||3382|3549|i|BEY
+hCam Ranh Havalimanı|ranh;nha trang nha trang aiurportcam ranh|VN|Nha Trang/nha Trang aiurportCam Ranh|1200|10922|i|CXR
+hCap FAP David Abenzur Rengifo Havalimanı|rengifo;david;abenzur;pucallpa|PE|Pucallpa|-838|-7457|i|PCL
+hCaptain Renán Elías Olivera Havalimanı|elias;renan;pisco;olivera|PE|Pisco|-1374|-7622|i|PIO
+hCarlos Rovirosa Pérez Havalimanı|perez;rovirosa;villahermosa|MX|Villahermosa|1799|-9282|i|VSA
+hCiampino–G. B. Pastine Havalimanı|rome;pastine;roma|IT|Roma|4180|1260|i|CIA
+hCristiano Ronaldo Havalimanı|ronaldo;funchal|PT|Funchal|3270|-1677|i|FNC
+hDubrovnik Ruđer Bošković Havalimanı|ruder;boskovic|HR||4256|1827|i|DBV
+hEl Salvador Saint Óscar Arnulfo Romero y Galdámez Havalimanı|salvador;galdamez;romero;san salvador;arnulfo;oscar|SV|San Salvador|1344|-8906|i|SAL
+hFederico Fellini Havalimanı|fellini;rimini|IT|Rimini|4402|1261|i|RMI
+hFrederick Douglass Greater Rochester Havalimanı|rochester;greater;douglass|US||4312|-7767|i|ROC
+lGalați Limanı||RO||4542|2808|i|ROGAL
+hGeneral Abelardo L. Rodriguez Havalimanı|abelardo;rodriguez;tijuana|MX|Tijuana|3254|-11697|i|TIJ
+hGeneral Rafael Buelna Havalimanı|rafael;buelna;mazatlan|MX|Mazatlán|2316|-10626|i|MZT
+hGeneral Roberto Fierro Villalobos Havalimanı|chihuahua;villalobos;roberto;fierro|MX|Chihuahua|2870|-10596|i|CUU
+hGolden Ring Yaroslavl Havalimanı|ring;yaroslavl;tunoshna|RU|Tunoshna|5756|4016|i|IAR
+hGustavo Rojas Pinilla Havalimanı|pinilla;san andres;rojas|CO|San Andrés|1258|-8171|i|ADZ
+hHarry Reid Havalimanı|reid;las vegas|US|Las Vegas|3608|-11515|i|LAS
+lHolmsk Limanı|kholmsk|RU||4705|14205|i|RUKHO
+hJuan Manuel Gálvez Havalimanı|manuel;coxen hole;galvez|HN|Coxen Hole|1632|-8652|i|RTB
+hKarlsruhe Baden-Baden Havalimanı|rheinmunster;baden|DE|Rheinmünster|4878|808|i|FKB
+hKeflavik Havalimanı|reykjavik|IS|Reykjavík|6399|-2261|i|KEF
+hKing Khalid Havalimanı|khalid;riyadh;riyad|SA|Riyad|2496|4670|i|RUH
+hKişinev Havalimanı|chisinau|MD||4693|2893|i|RMO
+hKochi Ryoma Havalimanı|nankoku;ryoma|JP|Nankoku|3355|13367|i|KCZ
+hKolombo Ratmalana Havalimanı|ratmalana;colombo|LK||682|7989|i|RML
+lKorsakov Limanı||RU||4662|14277|i|RUKOR
+lKronştadt Limanı|kronshtadt|RU||5998|2978|i|RUKDT
+lLazarev Limanı||RU||5222|14152|i|RULAZ
+lMagadan Limanı|bukhta nagayeva magadan|RU||5957|15072|i|RUMAG
+hManuel Crescencio Rejón Havalimanı|crescencio;rejon;merida|MX|Mérida|2093|-8965|i|MID
+hMarakeş Menara Havalimanı|marrakesh;menara|MA||3160|-804|i|RAK
+hMarsa Alam Havalimanı|alam|EG||2556|3459|i|RMF
+lMezen Limanı||RU||6583|4418|i|RUMEZ
+lNahodka Limanı|nakhodka|RU||4280|13288|i|RUNJK
+hNelson Mandela Havalimanı|mandela;praia|CV|Praia|1494|-2348|i|RAI
+hOKC Will Rogers World Havalimanı|oklahoma city;world;will;rogers|US|Oklahoma City|3539|-9760|i|OKC
+hOecusse Route of the Sandalwood Havalimanı|oecussi ambeno;sandalwood;route|TL|Oecussi-Ambeno|-920|12434|i|OEC
+lOstrovnoy Gremikha Limanı||RU||6806|3953|i|RUGRH
+hOwen Roberts Havalimanı|roberts;george town|KY|George Town|1929|-8136|i|GCM
+hPiloto Norberto Fernández Havalimanı|fernandez;norberto;rio gallegos|AR|Río Gallegos|-5161|-6931|i|RGL
+hPlatov Havalimanı|rostov on don;rostov na donu|RU|Rostov-na-Donu|4749|3992|i|ROV
+lRaahe Limanı||FI||6468|2442|i|FIRAA
+hRabat-Salé Havalimanı|sale|MA||3405|-675|i|RBA
+lRabaul Limanı||PG||-420|15218|i|PGRAB
+lRabocheostrovsk Limanı||RU||6499|3480|i|
+hRafael Nuñez Havalimanı|nunez;cartagena|CO|Cartagena|1044|-7551|i|CTG
+hRaja Bhoj Havalimanı|bhoj;bhopal|IN|Bhopal|2329|7734|i|BHO
+sRajamahendravaram||IN||1701|8178|i|
+hRajiv Gandhi Havalimanı|gandhi;haydarabad;hyderabad|IN|Haydarabad|1723|7843|i|HYD
+hRajkot Havalimanı||IN||2238|7104|i|HSR
+hRaleigh-Durham Havalimanı|durham|US||3588|-7879|i|RDU
+hRamon Havalimanı|eilat|IL|Eilat|2973|3501|i|ETM
+lRamsey Limanı||IM||5432|-437|i|IMRAM
+lRamsgate Limanı||GB||5133|142|i|GBRMG
+hRamón Villeda Morales Havalimanı|san pedro sula;villeda;morales|HN|San Pedro Sula|1545|-8792|i|SAP
+lRanders Limanı||DK||5647|1005|i|DKRAN
+hRarotonga Havalimanı|avarua|CK|Avarua|-2120|-15981|i|RAR
+lRas Abu Zanimah Limanı||EG||2903|3312|i|EGAZA
+lRas Al Khafji Limanı||SA||2843|4858|i|SARAR
+lRas Al Mishab Limanı||SA||2812|4863|i|SARAM
+sRas el-Hayme|ras al khaimah;ra s al khaymah|AE||2579|5594|i|
+hRas el-Hayme Havalimanı|hayme;ras al khaimah|AE||2561|5594|i|RKT
+hRecife Havalimanı||BR||-813|-3492|i|REC
+hRed Sea Havalimanı|hanak|SA|Hanak|2563|3709|i|RSI
+lReggio di Calabria Limanı||IT||3813|1565|i|ITREG
+hRegion of Murcia Havalimanı|corvera;murcia|ES|Corvera|3780|-112|i|RMU
+lRendsburg Limanı||DE||5430|968|i|DEREN
+hReno Tahoe Havalimanı|tahoe|US||3950|-11977|i|RNO
+hResistencia Havalimanı||AR||-2745|-5906|i|RES
+hReus Havalimanı||ES||4115|117|i|REU
+hRhode Island T. F. Green Havalimanı|providence warwick;green;providence;island|US|Providence|4173|-7143|i|PVD
+hRhodes "Diagoras" Havalimanı|diagoras|GR||3641|2809|i|RHO
+hRichmond Havalimanı||US||3751|-7732|i|RIC
+hRiga Havalimanı||LV||5692|2397|i|RIX
+hRijeka Havalimanı||HR||4522|1457|i|RJK
+hRikaze Peace Havalimanı|peace;xigaze|CN||2935|8930|i|RKZ
+lRimini Limanı||IT||4408|1257|i|ITRMI
+lRimouski Limanı||CA||4845|-6852|i|CARIM
+lRinggi Cove Limanı||SB||-812|15710|i|SBRIN
+hRio Branco-Plácido de Castro Havalimanı|placido;branco;castro|BR||-987|-6789|i|RBR
+hRio Grande do Norte Havalimanı|grande;natal;norte|BR|Natal|-577|-3537|i|NAT
+hRio de Janeiro Galeão – Tom Jobim Havalimanı|janeiro;jobim;galeao|BR||-2281|-4325|i|GIG
+lRiposto Limanı|riposta|IT||3774|1521|i|ITRPT
+lRiviere du Loup Limanı||CA||4783|-6952|i|CARDL
+hRiyan Havalimanı|mukalla;el mukelle|YE|El-Mukelle|1466|4938|i|RIY
+lRize Limanı||TR||4104|4052|i|TRRIZ
+hRobert Gabriel Mugabe Havalimanı|gabriel;mugabe;harare|ZW|Harare|-1793|3109|i|HRE
+hRobert L. Bradshaw Havalimanı|basseterre;bradshaw|KN|Basseterre|1731|-6272|i|SKB
+hRoberts Havalimanı|monrovia|LR|Monrovia|623|-1036|i|ROB
+lRodos Limanı|rodhos|GR||3645|2823|i|GRRHO
+hRodríguez Ballón Havalimanı|ballon;arequipa|PE|Arequipa|-1634|-7157|i|AQP
+sRohtak||IN||2889|7659|i|
+hRoland Garros Havalimanı|sainte marie;garros|RE|Sainte-Marie|-2089|5552|i|RUN
+hRoman Tmetuchl Havalimanı|tmetuchl;babelthuap island|PW|Babelthuap Island|737|13454|i|ROR
+hRoma–Fiumicino Leonardo da Vinci Havalimanı|vinci;fiumicino;rome;leonardo|IT||4180|1225|i|FCO
+hRonald Reagan Washington National Havalimanı|reagan;national;washington|US||3885|-7704|i|DCA
+lRonehamn Limanı||SE||5712|1850|i|SERNH
+lRonneby Limanı||SE||5617|1530|i|SERNB
+hRosario Islas Malvinas Havalimanı|islas;malvinas|AR||-3290|-6078|i|ROS
+hRoshchino Havalimanı|tyumen;tumen|RU|Tümen|5718|6533|i|TJM
+lRosslare Limanı||IE||5225|-633|i|IEROE
+lRostov-na-Donu Limanı||RU||4717|3972|i|RURND
+lRosyth Limanı||GB||5602|-343|i|GBROY
+hRota Havalimanı|rota island|MP|Rota Island|1417|14524|i|ROP
+hRotterdam The Hague Havalimanı|hague|NL||5196|444|i|RTM
+hRovaniemi Havalimanı||FI||6656|2583|i|RVN
+lRovinj Limanı||HR||4508|1363|i|HRROV
+lRudkøbing Limanı||DK||5495|1072|i|DKRKB
+sRustenburg||ZA||-2567|2724|i|
+hRzeszów-Jasionka Havalimanı|jasionka|PL||5011|2202|i|RZE
+lRønne Limanı||DK||5510|1470|i|DKRNN
+hSam Ratulangi Havalimanı|manado;ratulangi|ID|Manado|155|12493|i|MDC
+hSania Ramel Havalimanı|ramel;tetouan|MA|Tetouan|3559|-532|i|TTU
+hSantiago-Rosalía de Castro Havalimanı|castro;rosalia;santiago de compostela|ES|Santiago de Compostela|4290|-842|i|SCQ
+hSantos Dumont Havalimanı|rio de janeiro;dumont|BR|Rio de Janeiro|-2291|-4316|i|SDU
+lSeverodvinsk Limanı||RU||6458|3977|i|RUSEW
+hSiem Reap-Angkor Havalimanı|angkor;reap|KH||1337|10422|i|SAI
+hSir Seewoosagur Ramgoolam Havalimanı|ramgoolam;plaine magnien;seewoosagur|MU|Plaine Magnien|-2043|5768|i|MRU
+lSlavyanka Limanı||RU||4287|13138|i|RUSKA
+hSoummam–Abane Ramdane Havalimanı|abane;bejaia;ramdane|DZ|Béjaia|3671|507|i|BJA
+hSouthwest Florida Havalimanı|fort myers;florida|US|Fort Myers|2653|-8175|i|RSW
+lSovetskaya Gavan Limanı||RU||4897|14027|i|RUSOG
+hTaichung Havalimanı||TW||2426|12062|i|RMQ
+hTeniente Ramon A. Ayub Gonzalez Havalimanı|ramon;gonzalez;ayub;encarnacion|PY|Encarnación|-2723|-5584|i|ENO
+lTiksi Limanı||RU||7164|12889|i|RUIKS
+hTiran Mother Teresa Havalimanı|mother;rinas;teresa|AL|Rinas|4141|1972|i|TIA
+hTrieste Havalimanı|ronchi dei legionari trieste|IT|Ronchi dei Legionari/Trieste|4583|1347|i|TRS
+lTuapse Limanı||RU||4410|3907|i|RUTUA
+hU-Tapao–Rayong–Pattaya Havalimanı|pattaya;rayong;tapao|TH||1268|10100|i|UTP
+hVárzea Grande–Marechal Rondon Havalimanı|cuiaba;rondon;marechal;grande|BR|Cuiabá|-1565|-5612|i|CGB
+lVısotsk Limanı|gavan vysotsk|RU||6062|2857|i|RUVYS
+hYangon Havalimanı||MM||1691|9613|i|RGN
+hŁódź Władysław Reymont Havalimanı|wladyslaw;reymont|PL||5172|1940|i|LCJ
+sRamiros||AO||-906|1305|h|
+sRampur||IN|Uttar Pradeş|2881|7903|h|
+sRandburg||ZA||-2609|2800|h|
+sReading||GB||5146|-97|h|
+sResistencia||AR||-2746|-5899|h|
+sReşid|rosetta|EG||3140|3042|h|
+sRibeirão das Neves||BR||-1977|-4409|h|
+sRiverside||US|Kaliforniya|3395|-11740|h|
+sRoodepoort||ZA||-2616|2787|h|
+sRufisque||SN||1472|-1727|h|
+sRamagundam||IN||1876|7947|g|
+sRanipet||IN||1292|7933|g|
+sRatlam||IN||2333|7504|g|
+sReno||US||3953|-11981|g|
+sRichards Bay||ZA||-2878|3204|g|
+sRiobamba||EC||-167|-7866|g|
+sRishon LeTsiyyon||IL||3197|3479|g|
+sRivne||UA|Rivne Oblastı|5062|2624|g|
+sRondonópolis||BR||-1647|-5464|g|
+sRourkela||IN||2222|8486|g|
+sRugao||CN||3237|12058|g|
+sRusseifa||JO||3202|3605|g|
+sRadom||PL||5140|2115|f|
+sRaichur||IN||1621|7736|f|
+sRamadi|ar ramadi|IQ||3342|4331|f|
+sRancagua||CL||-3417|-7074|f|
+sRaniganj||IN|Telangana|1743|7849|f|
+sRaurkela Industrial Township||IN||2220|8486|f|
+sRegina||CA||5045|-10462|f|
+sRennes||FR||4811|-167|f|
+sRewa||IN||2453|8129|f|
+sRichmond||CA|Britanya Kolumbiyası|4917|-12314|f|
+sRichmond||US|Virjinya|3755|-7746|f|
+sRio Verde||BR||-1780|-5093|f|
+sRochester||US|New York|4315|-7762|f|
+sRufisque est||SN||1472|-1727|f|
+sRıbinsk|rybinsk|RU||5805|3884|f|
+sSan Bernardino|riverside san bernardino|US||3411|-11729|f|
+sRaebareli||IN||2623|8123|e|
+sRaiganj||IN||2561|8812|e|
+sRamat Gan||IL||3208|3481|e|
+sRancho Cucamonga||US||3411|-11759|e|
+sRangel||AO||-883|1326|e|
+sRawang||MY||332|10158|e|
+sRayon KTZ||UA||4994|3637|e|
+sReggio Calabria||IT||3811|1566|e|
+sReggio nell'Emilia||IT||4470|1063|e|
+sReims||FR||4927|403|e|
+sRengasdengklok||ID||-616|10730|e|
+sRichmond Hill||CA||4387|-7944|e|
+sRio Claro||BR|São Paulo|-2241|-4756|e|
+sRio Grande||BR||-3203|-5210|e|
+sRiohacha||CO||1154|-7291|e|
+sRostock||DE||5409|1214|e|
+sRoxas|roxas city|PH|Capiz|1159|12275|e|
+sRzeszów||PL||5004|2200|e|
+sMusanze|ruhengeri|RW||-150|2963|d|
+sRafsanjan||IR||3041|5599|d|
+sRaigarh||IN||2190|8340|d|
+sRaj-Nandgaon||IN||2110|8103|d|
+sRamna Maidan||BD||2373|9040|d|
+sRegensburg||DE||4902|1210|d|
+sRehovot||IL||3189|3481|d|
+sRenca||CL||-3340|-7071|d|
+sRewari||IN||2820|7662|d|
+sRimini||IT||4406|1257|d|
+sRio das Ostras||BR||-2253|-4194|d|
+sRobertsonpet||IN||1296|7828|d|
+sRockford||US|Illinois|4227|-8909|d|
+sRosemont–La Petite-Patrie||CA||4554|-7361|d|
+sRubtsovsk||RU||5151|8121|d|
+sRuda Śląska||PL||5026|1886|d|
+sRudrapur||IN||2898|7940|d|
+sRuqi||SO||997|4343|d|
+sRutchenkivskyi||UA||4798|3770|d|
+sRío Cuarto||AR||-3313|-6435|d|
+sRabak||SD||1318|3274|c|
+sRafah||PS||3130|3424|c|
+sRajapalayam||IN||945|7755|c|
+sRamenki||RU||5570|3750|c|
+sRandfontein||ZA||-2618|2770|c|
+sRangkasbitung||ID||-636|10625|c|
+sRaniganj||IN|Batı Bengal|2362|8713|c|
+sRawson||AR|San Juan eyaleti|-3158|-6854|c|
+sRecklinghausen||DE||5161|720|c|
+sRelizane||DZ||3574|56|c|
+sRetiro||ES||4041|-368|c|
+sRio Pequeno||BR||-2357|-4676|c|
+sRionegro||CO||616|-7537|c|
+sRodriguez||PH||1476|12120|c|
+sRosario||PH|Batangas|1363|12122|c|
+sRoseville||US|Kaliforniya|3875|-12129|c|
+sRudni|rudnyy;rudniy|KZ||5297|6311|c|
+sRustavi||GE||4156|4498|c|
+sRusçuk|ruse|BG||4385|2595|c|
+sRybnik||PL||5010|1854|c|
+sRanebennur||IN||1462|7563|b|
+sRangamati||BD||2264|9219|b|
+sRantauprapat||ID||210|9983|b|
+sRanyah||IQ||3626|4488|b|
+sRaposo Tavares||BR||-2359|-4679|b|
+sRayong||TH||1268|10126|b|
+sRecanto das Emas||BR||-1591|-4806|b|
+sRemscheid||DE||5118|719|b|
+sResende||BR||-2247|-4445|b|
+sRessano Garcia||MZ||-2544|3200|b|
+sReus||ES||4116|111|b|
+sReutlingen||DE||4849|920|b|
+sReykjavík||IS||6414|-2190|b|
+sRiacho Fundo II||BR||-1590|-4805|b|
+sRialto||US||3411|-11737|b|
+sRibeirão Pires||BR||-2371|-4641|b|
+sRichardson||US||3295|-9673|b|
+sRichmond||US|Kaliforniya|3794|-12235|b|
+sRijeka||HR||4533|1444|b|
+sRishra||IN||2272|8835|b|
+sRivière-des-Prairies–Pointe-aux-Trembles||CA||4564|-7358|b|
+sRize||TR||4102|4052|b|
+sRobat Karim||IR||3548|5108|b|
+sRochester||US|Minnesota|4402|-9247|b|
+sRodenkirchen||DE||5089|699|b|
+sRoorkee||IN||2987|7789|b|
+sRotherham||GB||5343|-136|b|
+sRouen||FR||4944|110|b|
+sRouiba||DZ||3674|328|b|
+sRound Rock||US||3051|-9768|b|
+sRustaq||OM||2339|5742|b|
+sRafaela||AR||-3125|-6149|a|
+sRahlstedt||DE||5360|1016|a|
+sRaja Jang||PK||3122|7425|a|
+sRajpura||IN||3048|7659|a|
+sRamenskoye||RU||5556|3824|a|
+sRamgarh||IN|Jharkhand|2363|8552|a|
+sRamnicu Valcea||RO||4510|2437|a|
+sRat Burana||TH||1368|10051|a|
+sRatchaburi||TH||1354|9982|a|
+sRatingen||DE||5130|685|a|
+sRayachoti||IN||1406|7875|a|
+sReading||US|Pensilvanya|4034|-7593|a|
+sReconquista||AR||-2915|-5965|a|
+sRed Deer||CA||5227|-11380|a|
+sRedding||US||4059|-12239|a|
+sRedditch||GB||5231|-195|a|
+sRedenção||BR|Pará|-803|-5003|a|
+sRedwood City||US||3749|-12224|a|
+sRenala Khurd||PK||3088|7360|a|
+sRenqiu||CN||3871|11610|a|
+sRenton||US||4748|-12222|a|
+sRetalhuleu||GT||1454|-9168|a|
+sRiberalta||BO||-1101|-6605|a|
+sRichmond Hill||US|New York|4070|-7383|a|
+sRio Largo||BR||-948|-3585|a|
+sRio Rancho||US||3523|-10666|a|
+sRoanoke||US|Virjinya|3727|-7994|a|
+sRochdale||GB||5362|-216|a|
+sRoha||IN|Maharaştra|1844|7312|a|
+sRohri||PK||2769|6890|a|
+sRomford||GB||5158|19|a|
+sRoquetas de Mar||ES||3676|-261|a|
+sRosarito||MX||3236|-11705|a|
+sRoswell||US|Georgia|3402|-8436|a|
+sRoubaix||FR||5069|317|a|
+sRubio||VE||770|-7236|a|
+sRukban||JO||3331|3870|a|
+sRutoma||UG||-57|3038|a|
+sRuwa||ZW||-1789|3124|a|
+sRyazanskiy||RU||5573|3777|a|
+sRyugasaki||JP||3590|14018|a|
+sRío Gallegos||AR||-5163|-6925|a|
+sRa'anana||IL||3218|3487|Z|
+sRabigh||SA||2280|3903|Z|
+sRabkavi||IN||1648|7511|Z|
+sRabkavi-Banhatti||IN||1647|7512|Z|
+sRacine||US||4273|-8778|Z|
+sRades||TN||3677|1027|Z|
+sRagusa||IT||3693|1472|Z|
+sRamhormoz||IR||3128|4960|Z|
+sRamla||IL||3193|3486|Z|
+sRapid City||US||4408|-10323|Z|
+sRatchathewi||TH||1376|10053|Z|
+sRatnagiri||IN||1699|7331|Z|
+sRatodero||PK||2780|6829|Z|
+sRavenna||IT||4441|1220|Z|
+sReef Al Fujairah|reef al fujairah city|AE||2514|5625|Z|
+sReinickendorf||DE||5256|1334|Z|
+sRemedios de Escalada de San Martín||AR||-3473|-5840|Z|
+sRepentigny||CA||4574|-7345|Z|
+sReutov||RU||5576|3786|Z|
+sReşița||RO||4530|2189|Z|
+sRheine||DE||5229|744|Z|
+sRheinhausen||DE||5140|671|Z|
+sRichard-Toll||SN||1646|-1570|Z|
+sRikaze|xigaze|CN||2925|8888|Z|
+sRio do Sul||BR||-2721|-4964|Z|
+sRivera||UY||-3091|-5555|Z|
+sRochester Hills||US||4266|-8315|Z|
+sRock Hill||US||3492|-8103|Z|
+sRockhampton||AU||-2338|15051|Z|
+sRolândia||BR||-2331|-5137|Z|
+sRoosendaal||NL||5153|447|Z|
+sRosh Ha'Ayin||IL||3210|3496|Z|
+sRouissat||DZ||3192|535|Z|
+sRubí||ES||4149|203|Z|
+sRueil-Malmaison||FR||4888|219|Z|
+sRugby||GB||5237|-126|Z|
+sRundu||NA||-1792|1977|Z|
+sRussas||BR||-494|-3798|Z|
+sRutshuru||CD||-119|2945|Z|
+sRabwah||PK||3176|7291|Y|
+sRaghogarh||IN||2444|7720|Y|
+sRaha||ID||-484|12272|Y|
+sRaipur||BD||2304|9077|Y|
+sRajbiraj||NP||2654|8675|Y|
+sRajin||KP||4226|13028|Y|
+sRajsamand||IN||2507|7388|Y|
+sRamanathapuram||IN||937|7883|Y|
+sRamos Arizpe||MX||2554|-10095|Y|
+sRanaghat||IN||2318|8857|Y|
+sRancho Cordova||US||3859|-12130|Y|
+sRanders||DK||5646|1004|Y|
+sRas Tanura||SA||2671|5007|Y|
+sRatangarh||IN|Racasthan|2808|7462|Y|
+sRath||IN||2559|7957|Y|
+sRayadrug||IN||1470|7685|Y|
+sRayagada||IN||1917|8341|Y|
+sRechytsa||BY||5236|3039|Y|
+sRedlands||US|Kaliforniya|3406|-11718|Y|
+sRedmond||US|Vaşington|4767|-12212|Y|
+sRedondo Beach||US||3385|-11839|Y|
+sRenukut||IN||2422|8304|Y|
+sRenzhao||CN||3664|12020|Y|
+sRepublica||BR||-2354|-4664|Y|
+sReseda||US||3420|-11854|Y|
+sRevda||RU|Sverdlovsk Oblastı|5680|5994|Y|
+sRhondda||GB||5166|-345|Y|
+sRidgewood||US|New York|4070|-7391|Y|
+sRishikesh||IN||3011|7829|Y|
+sRitto||JP||3503|13600|Y|
+sRivas-Vaciamadrid||ES||4033|-351|Y|
+sRiverview||US|Florida|2787|-8233|Y|
+sRjev|rzhev|RU||5626|3433|Y|
+sRocklin||US||3879|-12124|Y|
+sRockville||US|Maryland|3908|-7715|Y|
+sRogers||US|Arkansas|3633|-9412|Y|
+sRoman||RO||4692|2693|Y|
+sRosales||PH||1589|12063|Y|
+sRosenheim||DE||4786|1212|Y|
+sRossendale||GB||5368|-228|Y|
+sRossosh||RU|Voronej Oblastı|5112|3851|Y|
+sRossosh||RU|Voronej Oblastı|5020|3957|Y|
+sRotorua||NZ||-3814|17625|Y|
+sRovaniemi||FI||6650|2569|Y|
+sRowlett||US||3290|-9656|Y|
+sRoyal Tunbridge Wells||GB||5113|26|Y|
+sRunan||CN||3300|11435|Y|
+sRuncorn||GB||5334|-273|Y|
+sTacuarembó|rivera|UY||-3172|-5598|Y|
+sRacibórz||PL||5009|1822|X|
+sRajanpur||PK||2910|7033|X|
+sRajgangpur||IN||2220|8458|X|
+sRajgarh||IN|Racasthan|2864|7539|X|
+sRamapuram||IN|Tamil Nadu|1303|8018|X|
+sRamganj||BD||2310|9085|X|
+sRamnagar||IN|Uttarakhand|2939|7913|X|
+sRampur Hat||IN||2418|8778|X|
+sRampura Phul||IN||3028|7524|X|
+sRancho Penasquitos||US||3296|-11712|X|
+sRaxaul||IN||2698|8485|X|
+sRazampeta||IN||1420|7916|X|
+sRedhill||GB||5124|-17|X|
+sReghaia||DZ||3674|334|X|
+sRegistro||BR||-2449|-4784|X|
+sRenfrew-Collingwood||CA||4924|-12304|X|
+sRepalle||IN||1602|8083|X|
+sReservoir||AU||-3772|14500|X|
+sReston||US||3897|-7734|X|
+sRevere||US||4241|-7101|X|
+sReyhanlı||TR|Hatay|3627|3657|X|
+sRibeira do Pombal||BR||-1083|-3854|X|
+sRichland||US|Vaşington|4629|-11928|X|
+sRidder||KZ||5035|8352|X|
+sRio Bonito||BR||-2271|-4261|X|
+sRio de Mouro||PT||3877|-933|X|
+sRioverde||MX||2193|-9999|X|
+sRocky Mount||US||3594|-7779|X|
+sRodos|rhodes|GR||3644|2822|X|
+sRoeselare||BE||5095|312|X|
+sRogers Park||US||4201|-8767|X|
+sRolim de Moura||BR||-1180|-6180|X|
+sRondon do Pará||BR||-478|-4807|X|
+sRopar||IN||3097|7653|X|
+sRosemead||US||3408|-11807|X|
+sRoshanpura||IN||2860|7699|X|
+sRoskilde||DK||5564|1208|X|
+sRoslavl||RU||5395|3286|X|
+sRoyal Leamington Spa||GB||5229|-152|X|
+sRoyal Oak||US||4249|-8314|X|
+sRubizhne||UA||4901|3838|X|
+sRumonge||BI||-397|2944|X|
+sRybatskoye||RU||5984|3050|X|
+sRío Grande||AR||-5379|-6771|X|
+sRío Tercero|ciudad de rio tercero|AR||-3218|-6411|X|
+sRîbniţa||MD||4777|2901|X|
+sRüsselsheim am Main||DE||4999|842|X|
+hAbdul Rachman Saleh Havalimanı|rachman;malang;saleh|ID|Malang|-793|11271|W|MLG
+hAlbert J Ellis Havalimanı|richlands;ellis|US|Richlands|3483|-7761|W|OAJ
+hAlmirante Marco Andres Zar Havalimanı|andres;marco;rawson|AR|Rawson|-4321|-6527|W|REL
+hAlmirante Padilla Havalimanı|padilla;riohacha|CO|Riohacha|1153|-7293|W|RCH
+hAntonio Rivera Rodriguez Havalimanı|vieques;rodriguez;rivera|PR|Vieques|1813|-6549|W|VQS
+hAntonio Roldán Betancur Havalimanı|carepa;betancur;roldan|CO|Carepa|781|-7672|W|APO
+hArar Havalimanı||SA||3091|4114|W|RAE
+hArua Havalimanı||UG||305|3091|W|RUA
+hAyers Rock Connellan Havalimanı|connellan;rock;yulara|AU|Yulara|-2519|13098|W|AYQ
+hBarter Island Long Range Radar Station Havalimanı|range;long;radar;station;island|US||7013|-14358|W|BTI
+hBaton Rouge Havalimanı|rouge|US||3053|-9115|W|BTR
+hBayannur Tianjitai Havalimanı|tianjitai|CN||4093|10774|W|RLK
+hBenjamin Rivera Noriega Havalimanı|rivera;culebra;noriega|PR|Culebra|1831|-6530|W|CPX
+hBirsa Munda Havalimanı|ranchi;munda|IN|Ranchi|2331|8532|W|IXR
+hBornholm Havalimanı|ronne|DK|Rønne|5506|1476|W|RNN
+hBrigadeiro Lysias Rodrigues Havalimanı|palmas;lysias;rodrigues|BR|Palmas|-1029|-4836|W|PMW
+hBrigadier Mayor D Cesar Raul Ojeda Havalimanı|ojeda;cesar;mayor;san luis;raul|AR|San Luis|-3327|-6636|W|LUQ
+hCalifornia Redwood Coast-Humboldt County Havalimanı|coast;humboldt;redwood;county;arcata eureka|US|Arcata/Eureka|4098|-12411|W|ACV
+hCampbell River Havalimanı|river|CA||4995|-12527|W|YBL
+hCapital Region Havalimanı|lansing;region|US|Lansing|4278|-8459|W|LAN
+hCapitán Av. Selin Zeitun Lopez Havalimanı|riberalta;selin;zeitun;lopez|BO|Riberalta|-1101|-6608|W|RIB
+hCaptain Pedro Canga Rodríguez Havalimanı|rodriguez;tumbes;pedro;canga|PE|Tumbes|-355|-8038|W|TBP
+hCentral Wyoming Havalimanı|wyoming;riverton|US|Riverton|4306|-10846|W|RIW
+hChicago Rockford Havalimanı|rockford|US||4220|-8910|W|RFD
+hCommander in Chief of FALINTIL, Kay Rala Xanana Gusmão, Havalimanı|gusmao;xanana;falintil;chief;rala;suai|TL|Suai|-930|12529|W|UAI
+hCoronel FAP Carlos Ciriani Santa Rosa Havalimanı|carlos;tacna;santa;rosa;ciriani|PE|Tacna|-1805|-7028|W|TCQ
+hDaniel Z. Romualdez Havalimanı|tacloban city;romualdez;tacloban|PH|Tacloban|1123|12503|W|TAC
+hDickinson Theodore Roosevelt Havalimanı|roosevelt;theodore|US||4680|-10280|W|DIK
+hDix-Sept Rosado Havalimanı|mossoro;sept;rosado|BR|Mossoró|-520|-3736|W|MVF
+hErie Tom Ridge Field Havalimanı|ridge;field|US||4208|-8017|W|ERI
+hF. D. Roosevelt Havalimanı|roosevelt;oranjestad|BQ|Oranjestad|1750|-6298|W|EUX
+hFernando Luis Ribas Dominicci Havalimanı|luis;san juan;dominicci;ribas|PR|San Juan|1846|-6610|W|SIG
+hForlì-Luigi Ridolfi Havalimanı|luigi;ridolfi|IT||4419|1207|W|FRL
+hFrancisco B. Reyes Havalimanı|coron;reyes|PH|Coron|1212|12010|W|USU
+hGeneral Antonio Cárdenas Rodríguez National Havalimanı|rodriguez;cardenas;antonio;national;ixtepec|MX|Ixtepec|1645|-9509|W|IZT
+hGeneral Leobardo C. Ruiz Havalimanı|leobardo;zacatecas;ruiz|MX|Zacatecas|2289|-10269|W|ZCL
+hGeneral Lucio Blanco Havalimanı|blanco;reynosa;lucio|MX|Reynosa|2601|-9823|W|REX
+hGeneral Rodolfo Sánchez Taboada Havalimanı|rodolfo;mexicali;sanchez;taboada|MX|Mexicali|3263|-11524|W|MXL
+hGlauber de Andrade Rocha Havalimanı|vitoria da conquista;rocha;andrade|BR|Vitória da Conquista|-1491|-4091|W|VDC
+hGobernador Ramón Trejo Noel Havalimanı|ramon;trejo;rio grande;noel|AR|Rio Grande|-5378|-6775|W|RGA
+hGodofredo P. Ramos Havalimanı|ramos;caticlan|PH|Caticlan|1192|12195|W|MPH
+hGovernor José Richa Havalimanı|richa;londrina|BR|Londrina|-2333|-5113|W|LDB
+hGreater Moncton Roméo LeBlanc Havalimanı|leblanc;romeo;moncton|CA||4611|-6468|W|YQM
+hGustavo Rizo Havalimanı|rizo;baracoa|CU|Baracoa|2037|-7451|W|BCA
+hHagerstown Richard A Henson Field Havalimanı|field;henson;richard|US||3971|-7773|W|HGR
+hHay River Havalimanı|river|CA||6084|-11578|W|YHY
+hHenry E. Rohlsen Havalimanı|rohlsen;christiansted|VI|Christiansted|1770|-6480|W|STX
+hJoão Correa da Rocha Havalimanı|correa;rocha;maraba|BR|Marabá|-537|-4914|W|MAB
+hKaukura Havalimanı|raitahiti|PF|Raitahiti|-1566|-14688|W|KKR
+hKazi Nazrul Islam Havalimanı|durgapur;islam;nazrul|IN|Durgapur|2362|8724|W|RDP
+hKnox County Havalimanı|rockland;county|US|Rockland|4406|-6910|W|RKD
+hKopenhag Roskilde Havalimanı|roskilde|DK||5559|1213|W|RKE
+hLa Grande Rivière Havalimanı|grande;riviere|CA||5363|-7770|W|YGL
+hLa Rochelle Île de Ré Havalimanı|rochelle|FR||4618|-120|W|LRH
+hLa Ronge Havalimanı|ronge|CA||5515|-10526|W|YVC
+hLeh Kushok Bakula Rimpochee Havalimanı|rimpochee;kushok;bakula|IN||3414|7755|W|IXL
+hLeite Lopes Havalimanı|lopes;ribeirao preto|BR|Ribeirão Preto|-2113|-4777|W|RAO
+hLightning Ridge Havalimanı|ridge|AU||-2945|14798|W|LHG
+hLockhart River Havalimanı|river|AU||-1279|14330|W|IRG
+hLogroño-Agoncillo Havalimanı|agoncillo|ES||4246|-232|W|RJL
+hMaestro Marinho Franco Havalimanı|franco;marinho;rondonopolis|BR|Rondonópolis|-1658|-5472|W|ROO
+hMaria Reiche Neuman Havalimanı|nazca;reiche;neuman|PE|Nazca|-1485|-7496|W|NZC
+hMaribor Edvard Rusjan Havalimanı|rusjan;edvard|SI||4648|1569|W|MBX
+hMassena Richards Field Havalimanı|field;richards|US||4494|-7484|W|MSS
+hMattala Rajapaksa Havalimanı|rajapaksa|LK||628|8112|W|HRI
+hMayor General FAP Armando Revoredo Iglesias Havalimanı|armando;revoredo;iglesias;cajamarca|PE|Cajamarca|-714|-7849|W|CJA
+hMo i Rana, Røssvoll Havalimanı|rana;rossvoll|NO||6636|1430|W|MQN
+hMoises Benzaquen Rengifo Havalimanı|rengifo;yurimaguas;benzaquen|PE|Yurimaguas|-589|-7612|W|YMS
+hMário Ribeiro Havalimanı|ribeiro;montes claros|BR|Montes Claros|-1671|-4382|W|MOC
+hOrang Havalimanı|hoemun ri|KP|Hoemun-ri|4143|12965|W|RGO
+hOrenburg Central Havalimanı|central|RU||5179|5546|W|REN
+hPeace River Havalimanı|river|CA||5623|-11745|W|YPE
+hPerpignan-Rivesaltes Havalimanı|rivesaltes|FR||4274|287|W|PGF
+hPowell River Havalimanı|river|CA||4983|-12450|W|YPW
+hPrefeito Renato Moreira Havalimanı|renato;imperatriz;moreira|BR|Imperatriz|-553|-4746|W|IMP
+hPres. Gral. Óscar D. Gestido Binational Havalimanı|rivera;gestido;binational;rivera santana do livramento;gral;oscar|UY|Rivera|-3097|-5548|W|RVY
+hPrince Rupert Havalimanı|rupert|CA||5429|-13045|W|YPR
+hProf. Eribelto Manoel Reino State Havalimanı|manoel;sao jose do rio preto;reino;state;eribelto|BR|São José do Rio Preto|-2082|-4941|W|SJP
+hRAF Ascension Island Havalimanı|island;ascension;cat hill|SH|Cat Hill|-797|-1439|W|ASI
+hRach Gia Havalimanı||VN||996|10513|W|VKG
+hRadin Inten II Havalimanı|inten;bandar lampung|ID|Bandar Lampung|-525|10518|W|TKG
+sRadomsko||PL||5107|1944|W|
+sRaduzhny||RU||6210|7747|W|
+hRafael Cabrera Havalimanı|cabrera;nueva gerona|CU|Nueva Gerona|2183|-8278|W|GER
+hRafael Hernández Havalimanı|hernandez;aguadilla|PR|Aguadilla|1849|-6713|W|BQN
+sRafah||EG||3128|3424|W|
+hRafha Havalimanı||SA||2963|4349|W|RAH
+hRafsanjan Havalimanı||IR||3030|5605|W|RJN
+hRahadi Osman Havalimanı|ketapang;osman|ID|Ketapang|-182|10996|W|KTG
+hRaiatea Havalimanı|uturoa|PF|Uturoa|-1672|-15147|W|RFP
+sRaisen||IN||2333|7778|W|
+hRaja Haji Fisabilillah Havalimanı|haji;tanjung pinang bintan island;fisabilillah|ID|Tanjung Pinang-Bintan Island|92|10453|W|TNJ
+hRajahmundry Havalimanı|madhurapudi|IN|Madhurapudi|1711|8181|W|RJA
+hRaleigh County Memorial Havalimanı|memorial;county;beaver|US|Beaver|3779|-8112|W|BKW
+hRalph Wien Memorial Havalimanı|memorial;wien;kotzebue|US|Kotzebue|6688|-16260|W|OTZ
+sRamachandrapuram||IN||1684|8203|W|
+sRamallah||PS||3190|3520|W|
+sRamat HaSharon||IL||3215|3484|W|
+sRameswaram||IN|Tamil Nadu|929|7931|W|
+sRamnagar||IN|Bihar|2716|8432|W|
+sRamnagar||IN|Uttar Pradeş|2527|8303|W|
+sRampura||IN|Pencap|3026|7524|W|
+hRamsar Havalimanı||IR||3691|5069|W|RZR
+hRanai Havalimanı|ranai natuna besar island|ID|Ranai-Natuna Besar Island|391|10839|W|NTX
+sRanavav||IN||2169|6974|W|
+sRancho Palos Verdes||US||3374|-11839|W|
+sRancho Santa Margarita||US||3364|-11760|W|
+sRanchuelo||CU||2237|-8015|W|
+hRange Havalimanı|hibbing|US|Hibbing|4738|-9284|W|HIB
+hRangiroa Havalimanı||PF||-1495|-14766|W|RGI
+sRanjangaon S||IN||1984|7521|W|
+hRankin Inlet Havalimanı|inlet|CA||6281|-9212|W|YRT
+hRanong Havalimanı||TH||978|9859|W|UNN
+sRanyah||SA||2125|4285|W|
+hRapid City Havalimanı||US||4405|-10306|W|RAP
+sRas Gharib||EG||2836|3308|W|
+sRas el Oued||DZ||3594|503|W|
+sRasipuram||IN||1146|7819|W|
+sRasskazovo||RU||5266|4189|W|
+sRastatt||DE||4886|821|W|
+sRatnapura||LK||669|8040|W|
+sRavensburg||DE||4778|961|W|
+sRawalakot||PK||3386|7376|W|
+sRecodo||PH||695|12196|W|
+hRed Lake Havalimanı|lake|CA||5107|-9379|W|YRL
+hRedding Havalimanı||US||4051|-12229|W|RDD
+sRedford||US||4238|-8330|W|
+sRedruth||GB||5023|-522|W|
+hReggio Calabria Havalimanı|calabria|IT||3807|1565|W|REG
+hRegina Havalimanı||CA||5043|-10466|W|YQR
+hRegion of Waterloo Havalimanı|breslau;waterloo|CA|Breslau|4346|-8038|W|YKF
+sRegla||CU||2313|-8233|W|
+sRego Park||US||4073|-7385|W|
+sRehnan||IR||3268|5160|W|
+sReino de Bandim||GW||1185|-1560|W|
+sRejon placu Świętego Macieja||PL||5112|1704|W|
+sRembangan||ID||-670|11134|W|
+hRembele Havalimanı|takengon|ID|Takengon|472|9685|W|TXE
+hRendani Havalimanı|manokwari|ID|Manokwari|-89|13405|W|MKW
+hRennes-Saint-Jacques Havalimanı|jacques;saint jacques de la lande|FR|Saint-Jacques-de-la-Lande|4807|-173|W|RNS
+hResolute Bay Havalimanı||CA||7472|-9497|W|YRB
+hRetalhuleu Havalimanı||GT||1452|-9170|W|RER
+hRewa, Chorhata, REWA Havalimanı|chorhata|IN||2450|8122|W|REW
+hReykjavík Havalimanı||IS||6413|-2194|W|RKV
+sRheda-Wiedenbrück||DE||5185|830|W|
+hRhinelander Oneida County Havalimanı|county;oneida|US||4563|-8947|W|RHI
+sRho||IT||4553|904|W|
+hRicardo García Posada Havalimanı|el salvador;posada;garcia|CL|El Salvador|-2631|-6977|W|ESR
+hRichards Bay Havalimanı||ZA||-2874|3209|W|RCB
+hRick Husband Amarillo Havalimanı|amarillo;husband|US||3522|-10171|W|AMA
+hRickenbacker Havalimanı|columbus|US|Columbus|3981|-8293|W|LCK
+sRidderkerk||NL||5187|460|W|
+sRijswijk||NL||5204|433|W|
+sRio Grande da Serra||BR||-2374|-4640|W|
+sRio Tinto||PT||4118|-856|W|
+hRishiri Havalimanı||JP||4524|14119|W|RIS
+sRivoli||IT||4507|751|W|
+hRize–Artvin Havalimanı|artvin|TR||4118|4085|W|RZV
+hRizhao Shanzihe Havalimanı|shanzihe|CN||3541|11932|W|RIZ
+sRizhuang||CN||3695|12038|W|
+hRoanoke–Blacksburg Havalimanı|blacksburg|US||3733|-7998|W|ROA
+hRoberts Field Havalimanı|field;redmond|US|Redmond|4425|-12115|W|RDM
+hRoberval Havalimanı||CA||4852|-7227|W|YRJ
+hRochester Havalimanı||US||4391|-9250|W|RST
+hRock Sound Havalimanı|sound|BS||2489|-7618|W|RSD
+hRockhampton Havalimanı||AU||-2338|15048|W|ROK
+sRockwall||US||3293|-9646|W|
+hRodez–Aveyron Havalimanı|rodez marcillac;aveyron|FR|Rodez/Marcillac|4441|248|W|RDZ
+sRodgau||DE||5003|889|W|
+sRoermond||NL||5119|599|W|
+hRogue Valley-Medford Havalimanı|valley;medford|US||4237|-12287|W|MFR
+hRoi Et Havalimanı||TH||1612|10377|W|ROI
+hRoma Havalimanı||AU||-2655|14877|W|RMA
+hRomeu Zema Havalimanı|araxa;zema|BR|Araxá|-1956|-4696|W|AAX
+hRonneby Havalimanı||SE||5627|1526|W|RNB
+sRoquette||FR||4886|238|W|
+sRoseville||US|Michigan|4250|-8294|W|
+hRostock-Laage Havalimanı|laage|DE||5392|1228|W|RLG
+sRoswell||US|New Mexico|3339|-10452|W|
+hRoswell Air Center Havalimanı|center|US||3330|-10453|W|ROW
+hRotorua Havalimanı||NZ||-3811|17632|W|ROT
+sRottenburg||DE||4848|894|W|
+sRouge||CA||4380|-7917|W|
+hRouyn Noranda Havalimanı|noranda|CA||4821|-7884|W|YUY
+sRovenky||UA||4808|3938|W|
+sRovigo||IT||4507|1179|W|
+sRowland Heights||US||3398|-11791|W|
+hRoxas Havalimanı|roxas city|PH||1160|12275|W|RXS
+sRtishchevo||RU||5226|4379|W|
+hRubem Berta Havalimanı|uruguaiana;berta|BR|Uruguaiana|-2978|-5704|W|URG
+hRuby Havalimanı||US||6473|-15547|W|RBY
+sRudow||DE||5242|1349|W|
+sRudsar||IR||3714|5029|W|
+sRumia||PL||5457|1839|W|
+hRundu Havalimanı||NA||-1796|1972|W|NDU
+hRuoqiang Loulan Havalimanı|ruoqiang town;loulan|CN|Ruoqiang Town|3897|8801|W|RQA
+hRurutu Havalimanı||PF||-2243|-15136|W|RUR
+hRutland - Southern Vermont Havalimanı|vermont;southern|US||4353|-7295|W|RUT
+sRuzayevka||RU||5406|4495|W|
+sRwamagana||RW||-195|3043|W|
+sRwamwanja Refugee Camp||UG||35|3065|W|
+sRyogoku||JP||3572|14037|W|
+sRyuo||JP|Yamanashi|3565|13850|W|
+hRøros Havalimanı||NO||6258|1134|W|RRS
+hRørvik, Ryum Havalimanı|ryum|NO||6484|1115|W|RVK
+hSanta Maria Havalimanı|maria|BR||-2971|-5369|W|RIA
+hSanta Rosa - Artillery Colonel Victor Larrea Havalimanı|victor;larrea;colonel;artillery;rosa|EC||-344|-8000|W|ETR
+hSanta Rosa Havalimanı|rosa|AR||-3659|-6428|W|RSA
+hSardar-e-Jangal Havalimanı|rest;jangal;rasht|IR|Reşt|3732|4962|W|RAS
+hShah Makhdum Havalimanı|makhdum;rajshahi|BD|Rajshahi|2444|8862|W|RJH
+hShaikh Zaid Havalimanı|zaid;rahim yar khan|PK|Rahim Yar Khan|2838|7028|W|RYK
+hSidney - Richland Havalimanı|richland|US||4771|-10419|W|SDY
+hSir Charles Gaetan Duval Havalimanı|duval;gaetan;port mathurin;charles|MU|Port Mathurin|-1976|6336|W|RRG
+hSitka Rocky Gutierrez Havalimanı|gutierrez;rocky|US||5705|-13536|W|SIT
+hSouthwest Wyoming Havalimanı|wyoming;rock springs|US|Rock Springs|4159|-10907|W|RKS
+hStony Rapids Havalimanı|rapids|CA||5925|-10584|W|YSF
+hSwami Vivekananda Havalimanı|vivekananda;raipur|IN|Raipur|2118|8174|W|RPR
+hTermas de Río Hondo international Havalimanı|international;hondo|AR||-2750|-6494|W|RHD
+hThief River Falls Havalimanı|river;falls|US||4807|-9618|W|TVF
+hTjilik Riwut Havalimanı|riwut;palangkaraya|ID|Palangkaraya|-223|11394|W|PKY
+hTobolsk Remezov Havalimanı|remezov|RU||5806|6835|W|RMZ
+hTokua Havalimanı|kokopo|PG|Kokopo|-434|15238|W|RAB
+hTârgu Mureş Transilvania Havalimanı|recea;mures;transilvania|RO|Recea|4647|2441|W|TGM
+hUbon Ratchathani Havalimanı|ratchathani|TH||1525|10487|W|UBP
+hUgolny Yuri Ryktheu Havalimanı|ryktheu;yuri;anadyr|RU|Anadyr|6473|17774|W|DYR
+hUruapan - Licenciado y General Ignacio Lopez Rayon Havalimanı|rayon;ignacio;licenciado;lopez|MX||1940|-10204|W|UPN
+hVarşova Radom Havalimanı|radom|PL||5139|2121|W|RDO
+hVila Real Havalimanı|real|PT||4127|-772|W|VRL
+hWaynesville-St. Robert-Forney Field Havalimanı|fort leonard wood;forney;robert;field|US|Fort Leonard Wood|3774|-9214|W|TBN
+hWestern Neb. Rgnl Havalimanı|rgnl;scottsbluff|US|Scottsbluff|4187|-10360|W|BFF
+hWiley Post Will Rogers Memorial Havalimanı|post;utqiagvik;memorial;will;rogers|US|Utqiaġvik|7129|-15677|W|BRW
+hYeosu Havalimanı||KR||3484|12762|W|RSU
+hYoron Havalimanı||JP||2704|12840|W|RNJ
+sRadhanpur||IN||2383|7160|V|
+sRahimah||SA||2671|5006|V|
+sRahuri||IN||1939|7465|V|
+sRajakilpakkam||IN||1292|8017|V|
+sRajapolah||ID||-722|10819|V|
+sRajgir||IN||2503|8542|V|
+sRajula||IN||2104|7144|V|
+sRamanattukara||IN||1118|7587|V|
+sRamganj Mandi||IN||2465|7594|V|
+sRamon||PH||1678|12154|V|
+sRamsar||IR||3692|5065|V|
+sRamsgate||GB||5134|142|V|
+sRangat||IN||1251|9292|V|
+sRantepao||ID||-297|11990|V|
+sRatia||IN||2969|7558|V|
+sRaub||MY||379|10186|V|
+sRauma||FI||6113|2151|V|
+sRavar||IR||3127|5681|V|
+sRavu||IN||2264|7581|V|
+sRawatbhata||IN||2493|7559|V|
+sRazam||IN||1845|8366|V|
+sRealejo Alto||ES||2838|-1659|V|
+sRedcar||GB||5462|-106|V|
+sRedcliff||ZW||-1903|2978|V|
+sRemanso||BR||-962|-4208|V|
+sRengo||CL||-3441|-7086|V|
+sRenyi||CN||2951|10548|V|
+sRetiro||AR||-3458|-5838|V|
+sReuleuet||ID||522|9628|V|
+sRevelganj||IN||2579|8464|V|
+sReynoldsburg||US||3995|-8281|V|
+sRezh||RU||5737|6140|V|
+sRezé||FR||4719|-157|V|
+sRiacho Fundo||BR||-1588|-4802|V|
+sRichfield||US|Minnesota|4488|-9328|V|
+sRichmond||US|Indiana|3983|-8489|V|
+sRichmond West||US||2561|-8043|V|
+sRieti||IT||4240|1286|V|
+sRifu||JP||3833|14098|V|
+sRimouski||CA||4845|-6852|V|
+sRincón de la Victoria||ES||3672|-428|V|
+sRio Branco do Sul||BR||-2519|-4931|V|
+sRio Brilhante||BR||-2180|-5455|V|
+sRio Negrinho||BR||-2625|-4952|V|
+sRipollet||ES||4150|216|V|
+sRisalpur Cantonment||PK||3406|7199|V|
+sRiverton||US|Utah|4052|-11194|V|
+sRoanne||FR||4604|407|V|
+sRobertsganj||IN||2469|8307|V|
+sRobit||ET|Amhara Bölgesi|999|3990|V|
+sRock Island||US||4151|-9058|V|
+sRohnert Park||US||3834|-12270|V|
+sRoi Et||TH||1606|10365|V|
+sRolim de Moura do Guaporé||BR||-1308|-6228|V|
+sRome||US|Georgia|3426|-8516|V|
+sRomeoville||US||4165|-8809|V|
+sRomny||UA||5074|3350|V|
+sRompin||MY||271|10250|V|
+sRonda||ES||3674|-517|V|
+sRosa Zarate||EC||33|-7947|V|
+sRosny-sous-Bois||FR||4887|250|V|
+sRostokino||RU||5583|3767|V|
+sRosário||BR||-294|-4425|V|
+sRosário do Sul||BR||-3026|-5491|V|
+sRouached||DZ||3646|604|V|
+sRoy||US||4116|-11203|V|
+sRoyal Palm Beach||US||2671|-8023|V|
+sRozzano||IT||4538|916|V|
+sRudan||IR||2744|5719|V|
+sRujewa||TZ||-870|3438|V|
+sRukungiri||UG||-84|2994|V|
+sRurópolis||BR||-410|-5491|V|
+sRusape||ZW||-1853|3213|V|
+sRushden||GB||5229|-60|V|
+sRuteng||ID||-861|12046|V|
+sRákospalota||HU||4756|1912|V|
+sRâmnicu Sărat||RO||4538|2705|V|
+sRío Blanco||MX||1883|-9716|V|
+sRødovre||DK||5568|1245|V|
+sRadebeul||DE||5111|1366|U|
+sRadnor||US||4005|-7536|U|
+sRadolfzell||DE||4774|897|U|
+sRafiganj||IN||2482|8463|U|
+sRahachow||BY||5309|3005|U|
+sRahatgarh||IN||2379|7839|U|
+sRairangpur||IN||2227|8617|U|
+sRaiwind||PK||3125|7422|U|
+sRajakhera||IN||2690|7817|U|
+sRajauli||IN||2464|8550|U|
+sRajpipla||IN||2187|7350|U|
+sRamapuram||IN|Andhra Pradeş|1310|7918|U|
+sRamdurg||IN||1595|7530|U|
+sRamgarh||IN|Racasthan|2817|7498|U|
+sRamotswa||BW||-2487|2587|U|
+sRamu||KE||393|4122|U|
+sRanam||KP||4171|12968|U|
+sRandallstown||US||3937|-7680|U|
+sRandolph||US|Massachusetts|4216|-7104|U|
+sRanipur||PK||2729|6851|U|
+sRaposa||BR|Maranhão|-242|-4410|U|
+sRapperswil||CH||4723|882|U|
+sRas el Aioun||DZ||3567|565|U|
+sRasra||IN||2586|8385|U|
+sRass el Djebel||TN||3722|1013|U|
+sRawatsar||IN||2927|7440|U|
+sRayleigh||GB||5159|60|U|
+sRazzakov||KG||3984|6953|U|
+sRedan||US||3375|-8413|U|
+sReggane||DZ||2672|17|U|
+sReghin-Sat||RO||4678|2472|U|
+sRehli||IN||2364|7906|U|
+sRehoboth||NA||-2332|1709|U|
+sReino de Antula||GW||1190|-1558|U|
+sRemchi||DZ||3506|-143|U|
+sRemedios||CU||2249|-7955|U|
+sRemuna||IN||2153|8687|U|
+sRethymno||GR||3537|2448|U|
+sRheinberg||DE||5155|660|U|
+sRheinfelden||DE||4756|779|U|
+sRiacho de Santana||BR||-1361|-4294|U|
+sRiachão do Jacuípe||BR||-1181|-3939|U|
+sRibeirão||BR||-851|-3538|U|
+sRibáuè||MZ||-1494|3832|U|
+sRiccione||IT||4400|1266|U|
+sRichmond||US|Kentucky|3775|-8429|U|
+sRichmond||ZA||-2987|3027|U|
+sRietberg||DE||5181|843|U|
+sRio Claro||TT||1031|-6118|U|
+sRio Negro||BR||-2611|-4980|U|
+sRio Pardo||BR||-2999|-5238|U|
+sRio Real||BR||-1148|-3793|U|
+sRio das Pedras||BR||-2284|-4761|U|
+sRishton||UZ||4036|7128|U|
+sRisod||IN||1998|7679|U|
+sRivadavia||AR||-3319|-6846|U|
+sRiviera Beach||US|Florida|2678|-8006|U|
+sRobbah||DZ||3328|691|U|
+sRobertson||ZA||-3380|1989|U|
+sRock Forest||CA||4536|-7200|U|
+sRolleston||NZ||-4358|17238|U|
+sRomans-sur-Isère||FR||4505|507|U|
+sRome||US|New York|4321|-7546|U|
+sRongai||KE||-17|3586|U|
+sRongjiang||CN||2655|10125|U|
+sRonglong||CN||2944|10545|U|
+sRorainópolis||BR||95|-6042|U|
+sRosas||ES||4043|-359|U|
+sRosenberg||US||2956|-9581|U|
+sRosera||IN|Bihar|2575|8603|U|
+sRoseville||US|Minnesota|4501|-9316|U|
+sRostov|rostov veliky|RU||5719|3941|U|
+sRovereto||IT||4589|1104|U|
+sRowville||AU||-3793|14523|U|
+sRubidoux||US||3400|-11741|U|
+sRudarpur||IN||2644|8361|U|
+sRuislip||GB||5157|-42|U|
+sRuma||RS||4501|1982|U|
+sRumbek||SS||681|2968|U|
+sRutherglen||GB||5583|-421|U|
+sRutland||CA||4990|-11939|U|
+sRéo||BF||1232|-247|U|
+sRío Bueno||CL||-4033|-7296|U|
+sRío Grande||MX|Zacatecas|2383|-10303|U|
+sRadcliffe||GB||5356|-232|T|
+sRahway||US||4061|-7428|T|
+sRaikot||IN||3065|7560|T|
+sRaipur||IN|Uttarakhand|3031|7809|T|
+sRais Hamidou||DZ||3682|301|T|
+sRaisinghnagar||IN||2954|7345|T|
+sRaisio||FI||6049|2217|T|
+sRajaldesar||IN||2803|7447|T|
+sRajaori||IN||3338|7431|T|
+sRajgarh||IN|Racasthan|2724|7662|T|
+sRajgarh||IN|Madhya Pradeş|2401|7673|T|
+sRajura||IN||1978|7936|T|
+sRamallo||AR||-3349|-6001|T|
+sRamanayyapeta||IN||1695|8224|T|
+sRambouillet||FR||4864|183|T|
+sRamgarh||IN|Racasthan|2725|7518|T|
+sRampur||IN|Uttar Pradeş|2981|7745|T|
+sRamsey||US|Minnesota|4526|-9345|T|
+sRancharia||BR||-2223|-5089|T|
+sRandolph||US|New Jersey|4085|-7458|T|
+sRandudongkal||ID||-710|10932|T|
+sRandwick||AU||-3391|15125|T|
+sRangia||IN||2645|9161|T|
+sRaojan||BD||2254|9192|T|
+sRapallo||IT||4435|923|T|
+sRapar||IN||2357|7065|T|
+sRaseborg||FI||5998|2344|T|
+sRathenow||DE||5261|1234|T|
+sRaver||IN||2125|7604|T|
+sRawson||AR|Chubut eyaleti|-4330|-6511|T|
+sRayduzhnyi Masyv||UA||5049|3059|T|
+sRaytown||US||3901|-9446|T|
+sRazgrad||BG||4353|2652|T|
+sReddipalaiyam||IN||1311|8012|T|
+sRedenção||BR|Ceará|-423|-3873|T|
+sRedmond||US|Oregon|4427|-12117|T|
+sRedondela||ES||4228|-861|T|
+sReedley||US||3660|-11945|T|
+sReengus||IN||2736|7557|T|
+sReforma||MX||1786|-9315|T|
+sReisterstown||US||3947|-7683|T|
+sRejon placu Grunwaldzkiego||PL||5112|1706|T|
+sRembau||MY||259|10209|T|
+sRemseck am Neckar||DE||4887|927|T|
+sRemuera||NZ||-3688|17480|T|
+sRendsburg||DE||5430|967|T|
+sRenigunta||IN||1365|7951|T|
+sRenwal||IN||2716|7536|T|
+sRepelón||CO||1050|-7512|T|
+sRequena||PE||-506|-7385|T|
+sRetreat||ZA||-3406|1848|T|
+sRexburg||US||4383|-11179|T|
+sRezekne||LV||5651|2734|T|
+sRhawnhurst||US||4006|-7506|T|
+sRheinbach||DE||5063|695|T|
+sRhennouch||TN||3394|1006|T|
+sRhosllannerchrugog||GB||5301|-306|T|
+sRhyl||GB||5332|-349|T|
+sRibeira||ES||4274|-844|T|
+sRich||MA||3226|-450|T|
+sRichmond||AU|Victoria|-3782|14500|T|
+sRickmansworth||GB||5164|-48|T|
+sRidgecrest||US||3562|-11767|T|
+sRidgewood||US|New Jersey|4098|-7412|T|
+sRiesa||DE||5131|1329|T|
+sRiihimäki||FI||6074|2478|T|
+sRijssen||NL||5231|652|T|
+sRillieux-la-Pape||FR||4582|490|T|
+sRincón de Romos||MX||2223|-10232|T|
+sRinteln||DE||5219|908|T|
+sRio Pardo de Minas||BR||-1561|-4254|T|
+sRio Preto da Eva||BR||-270|-5970|T|
+sRios Rosas||ES||4044|-370|T|
+sRivas||NI||1144|-8583|T|
+sRiyad al Khabra||SA||2607|4355|T|
+sRizal||PH|Nueva Ecija|1571|12111|T|
+sRocha||UY||-3448|-5433|T|
+sRochefort||FR||4594|-97|T|
+sRochester||GB||5139|51|T|
+sRochester||US|New Hampshire|4330|-7098|T|
+sRodez||FR||4435|257|T|
+sRodniki||RU||5711|4174|T|
+sRoldanillo||CO||441|-7615|T|
+sRomano Banco||IT||4542|911|T|
+sRon Phibun||TH||818|9985|T|
+sRosario de Lerma||AR||-2499|-6558|T|
+sRosario de la Frontera||AR||-2580|-6497|T|
+sRosedale||US|New York|4066|-7374|T|
+sRoslindale||US||4229|-7112|T|
+sRota||ES||3662|-636|T|
+sRottweil||DE||4817|863|T|
+sRound Lake Beach||US||4237|-8809|T|
+sRoșiorii de Vede||RO||4412|2498|T|
+sRudehen||IR||3573|5191|T|
+sRufa'a||SD||1476|3337|T|
+sRugeley||GB||5276|-194|T|
+sRuidian||CN||2553|9841|T|
+sRummelsburg||DE||5250|1349|T|
+sRumoi||JP||4393|14164|T|
+sRusanivka||UA||5044|3060|T|
+sRusera||IN||2575|8603|T|
+sRussellville||US|Arkansas|3528|-9313|T|
+sRustaq||AF||3713|6983|T|
+sRuy Barbosa||BR||-1228|-4049|T|
+sRužomberok||SK||4907|1931|T|
+sRyde||AU||-3382|15111|T|
+sRío Abajo||PA||902|-7949|T|
+sRío Guayabal de Yateras||CU||2037|-7502|T|
+sRío de Teapa||MX||1777|-9290|T|
+sRösrath||DE||5090|718|T|
+sSonbong|rason|KP||4235|13038|T|
+sRaahe||FI||6468|2448|S|
+sRadcliff||US||3784|-8595|S|
+sRadevormwald||DE||5120|736|S|
+sRadovis||MK||4164|2246|S|
+sRaghunathpur||IN|Batı Bengal|2354|8667|S|
+sRahad al Bardi||SD||1130|2388|S|
+sRahata||IN||1972|7448|S|
+sRainville||SR||583|-5514|S|
+sRajakheri||IN||2386|7879|S|
+sRajgurunagar||IN||1887|7390|S|
+sRajmahal||IN||2505|8783|S|
+sRaman||IN||2995|7498|S|
+sRamavarappadu||IN||1652|8068|S|
+sRampachodavaram||IN||1744|8178|S|
+sRamshir||IR||3089|4941|S|
+sRamtek||IN||2140|7933|S|
+sRania||IN||2952|7484|S|
+sRanong||TH||997|9863|S|
+sRaqo||ET||642|4585|S|
+sRas el Ma||MA||3397|-510|S|
+sRatanpur||IN||2229|8217|S|
+sRatu||IN||2342|8521|S|
+sRaul Soares||BR||-2010|-4245|S|
+sRavansar||IR||3472|4665|S|
+sRawicz||PL||5161|1686|S|
+sRawtenstall||GB||5370|-228|S|
+sRaychikhinsk||RU||4980|12940|S|
+sReading||US|Massachusetts|4253|-7110|S|
+sRedhill||ZA||-2626|3083|S|
+sRees||DE||5176|640|S|
+sReguiba||DZ||3356|670|S|
+sReichenbach/Vogtland||DE||5062|1230|S|
+sReigate||GB||5124|-21|S|
+sReinbek||DE||5352|1025|S|
+sReitz||ZA||-2780|2843|S|
+sRembertów||PL||5226|2116|S|
+sRenfrew||GB||5587|-439|S|
+sRenhe||CN||2642|10102|S|
+sRenxian||CN||3066|10768|S|
+sReoti||IN||2585|8438|S|
+sReserva||BR||-2465|-5085|S|
+sRetford||GB||5332|-94|S|
+sReyes Acozac||MX||1978|-9898|S|
+sRiachão||BR||-736|-4662|S|
+sRiachão das Neves||BR||-1175|-4491|S|
+sRibarroja del Turia||ES||3955|-57|S|
+sRibas do Rio Pardo||BR||-2044|-5376|S|
+sRichmond||GB|Richmond upon Thames|5146|-31|S|
+sRidgeland||US||3243|-9013|S|
+sRiedstadt||DE||4983|850|S|
+sRiley Park||CA||4924|-12309|S|
+sRimavská Sobota||SK||4838|2002|S|
+sRingsted||DK||5544|1179|S|
+sRio Tinto||BR||-680|-3508|S|
+sRioja||PE||-606|-7717|S|
+sRis-Orangis||FR||4865|241|S|
+sRittenhouse||US||3995|-7517|S|
+sRivera||CO||278|-7526|S|
+sRiverbank||US||3774|-12094|S|
+sRiverside||US|Ohio|3978|-8412|S|
+sRixensart||BE||5071|453|S|
+sRobina||AU||-2807|15339|S|
+sRocinha||BR||-2299|-4325|S|
+sRock Springs||US||4159|-10920|S|
+sRockcliffe-Smythe||CA||4367|-7949|S|
+sRockledge||US||2835|-8073|S|
+sRockville Centre||US||4066|-7364|S|
+sRodolfo Sánchez Taboada||MX||3172|-11657|S|
+sRojas||AR||-3420|-6073|S|
+sRolante||BR||-2965|-5058|S|
+sRolling Meadows||US||4208|-8801|S|
+sRomainville||FR||4889|243|S|
+sRomulus||US||4222|-8340|S|
+sRon||IN||1570|7573|S|
+sRonnenberg||DE||5232|966|S|
+sRonse||BE||5075|360|S|
+sRoseburg||US||4322|-12334|S|
+sRoselle||US|Illinois|4198|-8808|S|
+sRoselle||US|New Jersey|4065|-7426|S|
+sRosemont||US||3855|-12136|S|
+sRosemount||US||4474|-9313|S|
+sRoshal||RU||5567|3987|S|
+sRossano Stazione||IT||3960|1663|S|
+sRotenburg||DE||5311|940|S|
+sRoth||DE||4925|1109|S|
+sRottingdean||GB||5081|-6|S|
+sRouyn-Noranda||CA||4824|-7902|S|
+sRoxburgh Park||AU||-3763|14493|S|
+sRoyton||GB||5357|-212|S|
+sRuaha||TZ||-766|3698|S|
+sRubanda||UG||-119|2985|S|
+sRudolstadt||DE||5072|1134|S|
+sRuhango||RW||-222|2979|S|
+sRulenge||TZ||-272|3063|S|
+sRumah||SA||2556|4716|S|
+sRumphi||MW||-1102|3386|S|
+sRuston||US||3252|-9264|S|
+sRuvo di Puglia||IT||4112|1648|S|
+sRuwandiz||IQ||3661|4452|S|
+sRyazhsk||RU||5371|4008|S|
+sRyde||GB||5073|-116|S|
+sRydułtowy||PL||5006|1842|S|
+sRákoskeresztúr||HU||4747|1926|S|
+sRákosszentmihály||HU||4752|1916|S|
+sRío Cauto||CU||2056|-7692|S|
+sRío Chico||VE||1032|-6598|S|
+sRío Segundo||AR||-3165|-6391|S|
+sRădăuți||RO||4785|2592|S|
+sŘepy||CZ||5007|1430|S|
+sRaalte||NL||5239|628|R|
+sRadeberg||DE||5111|1391|R|
+sRafael Jambeiro||BR||-1241|-3950|R|
+sRahat||IL||3140|3476|R|
+sRaipur Domana||IN||3280|7478|R|
+sRaja Pur Khurd||IN||2864|7703|R|
+sRajpur||IN||2194|7514|R|
+sRakkiyapalaiyam||IN||1111|7694|R|
+sRama||NI||1216|-8422|R|
+sRameswaram||IN|Andhra Pradeş|1474|7854|R|
+sRamjibanpur||IN||2283|8761|R|
+sRamona||US||3304|-11687|R|
+sRampura||IN|Madhya Pradeş|2447|7544|R|
+sRanau||MY||595|11666|R|
+sRancho Mirage||US||3374|-11641|R|
+sRancho San Diego||US||3275|-11694|R|
+sRangapara||IN||2684|9267|R|
+sRangiora||NZ||-4330|17258|R|
+sRangiro||RW||-240|2916|R|
+sRanikhet||IN||2964|7943|R|
+sRanipur||IN||2525|7906|R|
+sRano||NG||1156|858|R|
+sRanot||TH||778|10032|R|
+sRanzan||JP||3606|13932|R|
+sRastede||DE||5325|820|R|
+sRaval||IN||2192|6948|R|
+sRawmarsh||GB||5346|-134|R|
+sRaya||IN|Uttar Pradeş|2756|7779|R|
+sRaybag||IN||1649|7477|R|
+sRayevskiy|rayevsky|RU||5406|5493|R|
+sRaymore||US||3880|-9445|R|
+sRealeza||BR||-2577|-5353|R|
+sRecani||MA||3128|-427|R|
+sReda||PL||5461|1835|R|
+sRedbank Plains||AU||-2765|15286|R|
+sReethapuram||IN||818|7725|R|
+sRegente Feijó||BR||-2222|-5130|R|
+sReinach||CH|Basel-Landschaft|4750|759|R|
+sRejon ulicy Traugutta||PL||5110|1705|R|
+sRelau||MY||533|10028|R|
+sRemígio||BR||-697|-3580|R|
+sRenens||CH||4654|659|R|
+sRenfrew Heights||CA||4925|-12303|R|
+sReni||UA||4545|2828|R|
+sRensha||CN||3005|10759|R|
+sRequena||ES||3949|-110|R|
+sReriutaba||BR||-414|-4058|R|
+sResubelpara||IN||2590|9061|R|
+sRetiro||CO||606|-7550|R|
+sReykjanesbær||IS||6400|-2256|R|
+sRezvanshahr||IR||3755|4914|R|
+sRhede||DE||5184|670|R|
+sRheinstetten||DE||4897|831|R|
+sRhenen||NL||5196|557|R|
+sRhoon||NL||5186|442|R|
+sRiacho das Almas||BR||-813|-3586|R|
+sRiachão do Dantas||BR||-1107|-3772|R|
+sRibat Al Khayr||MA||3382|-441|R|
+sRibeirão Branco||BR||-2422|-4877|R|
+sRibeirão da Ilha||BR||-2770|-4853|R|
+sRichha||IN||2869|7952|R|
+sRichmond||NZ||-4133|17318|R|
+sRiehen||CH||4758|765|R|
+sRijokri||IN||2851|7712|R|
+sRikuzen-Takata||JP||3902|14165|R|
+sRingwood||AU||-3782|14523|R|
+sRinkeby||SE||5939|1793|R|
+sRio Bananal||BR||-1926|-4033|R|
+sRio Claro||BR|Rio de Janeiro|-2272|-4414|R|
+sRio Formoso||BR||-867|-3516|R|
+sRio Maria||BR||-731|-5005|R|
+sRio Rico||US||3147|-11098|R|
+sRio Verde de Mato Grosso||BR||-1892|-5484|R|
+sRioblanco||CO||353|-7565|R|
+sRiom||FR||4589|311|R|
+sRiosucio||CO|Caldas|542|-7570|R|
+sRipley||GB||5303|-140|R|
+sRisca||GB||5161|-310|R|
+sRiversdale||ZA||-3409|2126|R|
+sRiverview||CA||4605|-6482|R|
+sRivière-du-Loup||CA||4783|-6954|R|
+sRobit||ET|Amhara Bölgesi|1202|3963|R|
+sRockland||US|Massachusetts|4213|-7092|R|
+sRocky River||US||4148|-8184|R|
+sRodas||CU||2234|-8056|R|
+sRodeo del Medio||AR||-3299|-6869|R|
+sRoissy-en-Brie||FR||4879|265|R|
+sRojales||ES||3809|-73|R|
+sRokugo||JP||3942|14055|R|
+sRolla||US||3795|-9177|R|
+sRomita||MX||2087|-10152|R|
+sRomorantin-Lanthenay||FR||4737|175|R|
+sRonchin||FR||5060|309|R|
+sRongo||KE||-76|3460|R|
+sRongxi||CN||2852|10888|R|
+sRonkonkoma||US||4082|-7314|R|
+sRosamond||US||3486|-11816|R|
+sRose Hill||US||3879|-7711|R|
+sRosedale||US|Maryland|3932|-7652|R|
+sRosedale-Moore Park||CA||4368|-7938|R|
+sRoses||ES||4226|318|R|
+sRosignano Solvay-Castiglioncello||IT||4339|1044|R|
+sRosolini||IT||3682|1495|R|
+sRossville||US|New York|4055|-7421|R|
+sRotterdam||US||4279|-7397|R|
+sRound Lake||US||4235|-8809|R|
+sRovira||CO||424|-7524|R|
+sRoyan||FR||4563|-103|R|
+sRrashbull||AL||4132|1951|R|
+sRuangwa||TZ||-1007|3893|R|
+sRubiataba||BR||-1516|-4980|R|
+sRubino||CI||607|-431|R|
+sRublevo||RU||5579|3735|R|
+sRufino||AR||-3426|-6271|R|
+sRutherford||US||4083|-7411|R|
+sRwiimi||UG||38|3023|R|
+sRybnoye||RU||5473|3951|R|
+sRémire-Montjoly||GF||492|-5227|R|
+sRío Grande||DO||1967|-7077|R|
+sR.S. Pora||IN||3261|7473|Q|
+sRa-ngae||TH||630|10173|Q|
+sRabinal||GT||1509|-9049|Q|
+sRadford||US||3713|-8058|Q|
+sRadlin||PL||5005|1848|Q|
+sRadomyshl||UA||5050|2923|Q|
+sRaduzhnyy||RU|Vladimir Oblastı|5600|4034|Q|
+sRadviliskis||LT||5582|2353|Q|
+sRadzionków||PL||5040|1890|Q|
+sRadzyń Podlaski||PL||5178|2262|Q|
+sRahden||DE||5243|861|Q|
+sRahimatpur||IN||1759|7420|Q|
+sRahon||IN||3105|7612|Q|
+sRaipur||IN|Racasthan|2604|7402|Q|
+sRajgarh||IN|Madhya Pradeş|2268|7494|Q|
+sRakhiv||UA||4805|2420|Q|
+sRakivka||UA||4902|3346|Q|
+sRakove||UA||4940|2706|Q|
+sRakovník||CZ||5010|1373|Q|
+sRakovski||BG||4229|2497|Q|
+sRamachandrapuran||IN||1751|7829|Q|
+sRamachettipalaiyam||IN||1096|7692|Q|
+sRamada||PT||3880|-919|Q|
+sRamos||PH||1567|12064|Q|
+sRampur||IN|Orissa|2107|8434|Q|
+sRamsbottom||GB||5365|-232|Q|
+sRamsey||US|New Jersey|4106|-7414|Q|
+sRani Khera||IN||2871|7703|Q|
+sRanpur||IN||2235|7171|Q|
+sRansiki||ID||-151|13417|Q|
+sRanst||BE||5119|457|Q|
+sRaposos||BR||-1997|-4380|Q|
+sRatekau||DE||5395|1073|Q|
+sRathfarnham||IE||5330|-628|Q|
+sRawa Mazowiecka||PL||5176|2025|Q|
+sRazumnoye||RU||5053|3668|Q|
+sRecoletos||ES||4042|-369|Q|
+sRed Wing||US||4456|-9253|Q|
+sRedland||US||3915|-7714|Q|
+sReftinskiy||RU||5709|6168|Q|
+sRegeneração||BR||-623|-4269|Q|
+sReinheim||DE||4983|884|Q|
+sRejas||ES||4045|-357|Q|
+sRemagen||DE||5058|723|Q|
+sRenningen||DE||4877|894|Q|
+sRepublic||US||3712|-9348|Q|
+sResen||MK||4109|2101|Q|
+sResplendor||BR||-1933|-4126|Q|
+sRestrepo||CO|Meta|426|-7356|Q|
+sRibeira de Frades||PT||4021|-848|Q|
+sRibeirópolis||BR||-1054|-3742|Q|
+sRibera||IT||3750|1327|Q|
+sRibnitz-Damgarten||DE||5424|1246|Q|
+sRiegelsberg||DE||4930|693|Q|
+sRiemst||BE||5081|560|Q|
+sRijau||NG||1110|526|Q|
+sRijen||NL||5159|492|Q|
+sRio Linda||US||3869|-12145|Q|
+sRio Pomba||BR||-2127|-4318|Q|
+sRipon||GB||5414|-153|Q|
+sRipon||US|Kaliforniya|3774|-12112|Q|
+sRissen||DE||5358|976|Q|
+sRiva del Garda||IT||4589|1084|Q|
+sRiver Atuwara||NG||668|314|Q|
+sRiver Falls||US||4486|-9262|Q|
+sRiverdale||US|Georgia|3357|-8441|Q|
+sRoanoke Rapids||US||3646|-7765|Q|
+sRocca di Papa||IT||4177|1270|Q|
+sRochedale South||AU||-2760|15312|Q|
+sRochford||GB||5158|71|Q|
+sRockdale||AU||-3395|15113|Q|
+sRockingham||AU||-3228|11573|Q|
+sRoehampton||GB||5145|-24|Q|
+sRomano di Lombardia||IT||4552|975|Q|
+sRomblon||PH||1258|12227|Q|
+sRomsey||GB||5099|-150|Q|
+sRondebosch||ZA||-3396|1848|Q|
+sRoosevelt||US|New York|4068|-7359|Q|
+sRopczyce||PL||5005|2161|Q|
+sRosana||BR||-2258|-5306|Q|
+sRoseau||DM||1530|-6139|Q|
+sRoseto degli Abruzzi||IT||4267|1401|Q|
+sRosso||MR||1651|-1581|Q|
+sRossville||US|Maryland|3934|-7648|Q|
+sRosário Oeste||BR||-1484|-5643|Q|
+sRotherbaum||DE||5357|998|Q|
+sRoxas||PH|Isabela|1712|12162|Q|
+sRoxas||PH|Palawan|1032|11935|Q|
+sRoxbury Crossing||US||4233|-7109|Q|
+sRoyston||GB|Cambridgeshire|5205|-2|Q|
+sRozdilna||UA||4685|3007|Q|
+sRožnov pod Radhoštěm||CZ||4946|1814|Q|
+sRožňava||SK||4866|2054|Q|
+sRura||IN||2649|7990|Q|
+sRuskin||US||2772|-8243|Q|
+sRutigliano||IT||4101|1701|Q|
+sRutland||US||4361|-7297|Q|
+sRye||US|New York|4098|-7368|Q|
+sRyl'sk||RU||5157|3468|Q|
+sRyotsu-minato||JP||3808|13844|Q|
+sRypin||PL||5307|1941|Q|
+sRyton||GB||5262|-235|Q|
+sRâşnov||RO||4558|2545|Q|
+sRåsunda||SE||5937|1800|Q|
+sRío Blanco||NI||1293|-8522|Q|
+sRío Ceballos||AR||-3117|-6432|Q|
+sRío Colorado||AR||-3899|-6410|Q|
+sRóżanka-Polanka||PL||5114|1702|Q|
+sŘíčany||CZ||4999|1465|Q|
+sRabka-Zdrój||PL||4961|1997|P|
+sRabor||IR||2929|5691|P|
+sRabupura||IN||2825|7760|P|
+sRach Goc||VN||861|10501|P|
+sRadaur||IN||3003|7715|P|
+sRadhakishorenagar||IN||2387|9134|P|
+sRadnevo||BG||4230|2593|P|
+sRadomir||BG||4255|2297|P|
+sRaghudebbati||IN||2253|8820|P|
+sRaismes||FR||5038|348|P|
+sRaja Sansi||IN||3172|7480|P|
+sRajapur||IN|Uttar Pradeş|2539|8114|P|
+sRajasingamangalam||IN||964|7885|P|
+sRajim||IN||2096|8188|P|
+sRajnagar||IN||2489|7991|P|
+sRajopatti urf Kota Bazar||IN||2658|8551|P|
+sRakvere||EE||5935|2636|P|
+sRamkola||IN||2690|8384|P|
+sRamnagar||IN|Uttar Pradeş|2708|8141|P|
+sRampur||IN|Madhya Pradeş|2450|8106|P|
+sRani||IN||2535|7331|P|
+sRanir Bazar||IN||2383|9137|P|
+sRantoul||US||4031|-8816|P|
+sRasulnagar||PK||3233|7378|P|
+sRatannagar||IN||2821|7496|P|
+sRatzeburg||DE||5370|1077|P|
+sRauch||AR||-3677|-5909|P|
+sRaunheim||DE||5001|845|P|
+sRavels||BE||5137|499|P|
+sRawah||IQ||3448|4192|P|
+sRawai||TH||778|9833|P|
+sRaya||IN|Pencap|3154|7524|P|
+sRaynham||US||4195|-7107|P|
+sRayside-Balfour||CA||4661|-8121|P|
+sRazan||IR||3539|4903|P|
+sRazole||IN||1648|8184|P|
+sReal del Valle (El Paraíso) [Fraccionamiento]||MX||2055|-10337|P|
+sRebouças||BR||-2562|-5069|P|
+sRecanati||IT||4340|1355|P|
+sReclamation Areas||GI||3614|-536|P|
+sRecreo||AR|Santa Fe eyaleti|-3149|-6073|P|
+sRecreo||AR|Catamarca eyaleti|-2928|-6506|P|
+sRed Bluff||US||4018|-12224|P|
+sRed Hill||US|Güney Karolina|3400|-7926|P|
+sRed Hill||US|Güney Karolina|3382|-7902|P|
+sRedfern||AU||-3389|15120|P|
+sRedland Bay||AU||-2761|15330|P|
+sReeuwijk||NL||5205|472|P|
+sRegenstauf||DE||4912|1213|P|
+sReidsville||US||3635|-7966|P|
+sRekhasim||IL||3275|3510|P|
+sReliance Complex||IN||2234|6986|P|
+sRellingen||DE||5365|983|P|
+sRescaldina||IT||4562|895|P|
+sRestinga Sêca||BR||-2981|-5338|P|
+sRethabiseng||ZA||-2572|2872|P|
+sRetirolândia||BR||-1150|-3943|P|
+sRevesby||AU||-3395|15102|P|
+sRezzato||IT||4551|1032|P|
+sRibeira do Amparo||BR||-1105|-3843|P|
+sRibeirão do Pinhal||BR||-2341|-5036|P|
+sRichton Park||US||4148|-8770|P|
+sRicklingen||DE||5235|973|P|
+sRidge||US||4089|-7290|P|
+sRidgefield Park||US||4086|-7402|P|
+sRiedisheim||FR||4775|737|P|
+sRingim||NG||1215|916|P|
+sRingwood||GB||5085|-179|P|
+sRio Azul||BR||-2573|-5080|P|
+sRio Bonito do Iguaçu||BR||-2549|-5253|P|
+sRio Casca||BR||-2023|-4265|P|
+sRio Grande City||US||2638|-9882|P|
+sRio Paranaíba||BR||-1919|-4625|P|
+sRio Piracicaba||BR||-1993|-4317|P|
+sRio Vermelho||BR||-1829|-4301|P|
+sRio de Contas||BR||-1359|-4182|P|
+sRio do Antônio||BR||-1441|-4208|P|
+sRionero in Vulture||IT||4092|1567|P|
+sRitterhude||DE||5318|874|P|
+sRive-de-Gier||FR||4553|462|P|
+sRiver Ridge||US||2996|-9022|P|
+sRiverdale||US|Illinois|4163|-8763|P|
+sRiverhead||US||4092|-7266|P|
+sRiviera Beach||US|Maryland|3917|-7651|P|
+sRivière-Pilote||MQ||1449|-6090|P|
+sRixheim||FR||4775|740|P|
+sRobbinsdale||US||4503|-9334|P|
+sRochester||US|Michigan|4268|-8313|P|
+sRochor||SG||130|10385|P|
+sRockingham city centre||AU||-3228|11574|P|
+sRocky Point||US||4095|-7293|P|
+sRodrigues Alves||BR||-774|-7265|P|
+sRojhan||PK||2869|6995|P|
+sRokupr||SL||867|-1238|P|
+sRokycany||CZ||4974|1359|P|
+sRoma||LS||-2945|2771|P|
+sRomano d'Ezzelino||IT||4578|1177|P|
+sRomilly-sur-Seine||FR||4851|373|P|
+sRomitan Shahri||UZ||3993|6438|P|
+sRoncesvalles||CA||4365|-7945|P|
+sRoncq||FR||5075|312|P|
+sRooty Hill||AU||-3377|15083|P|
+sRoppongi||JP||3566|13973|P|
+sRosa||IT|Pordenone ili|4593|1287|P|
+sRosario del Tala||AR||-3230|-5914|P|
+sRosarno||IT||3849|1598|P|
+sRosebud||AU||-3836|14491|P|
+sRosedale||US|Kaliforniya|3538|-11915|P|
+sRoselle Park||US||4066|-7426|P|
+sRosemère||CA||4563|-7380|P|
+sRostamabad||IR||3690|4950|P|
+sRosyth||GB||5604|-344|P|
+sRotenburg an der Fulda||DE||5100|973|P|
+sRotherhithe||GB||5150|-5|P|
+sRotselaar||BE||5095|472|P|
+sRoudnice nad Labem||CZ||5043|1426|P|
+sRoxas||PH|Oriental Mindoro|1258|12152|P|
+sRoxborough||US||4004|-7522|P|
+sRoyal Kunia||US||2139|-15803|P|
+sRoza||RU||5492|6146|P|
+sRozhyshche||UA||5092|2527|P|
+sRubaare||UG||-108|3020|P|
+sRuiz||MX||2195|-10514|P|
+sRumbeke||BE||5093|317|P|
+sRumilly||FR||4586|595|P|
+sRumst||BE||5108|442|P|
+sRumuruti||KE||27|3654|P|
+sRuncorn||AU||-2760|15308|P|
+sRunka||NG||1245|731|P|
+sRustington||GB||5081|-51|P|
+sRuza||RU||5570|3619|P|
+sRyhope||GB||5487|-137|P|
+sRyonggang-up||KP||3886|12542|P|
+sRákoscsaba||HU||4749|1930|P|
+sRákoshegy||HU||4746|1924|P|
+sRío||GR||3830|2179|P|
+sRío Branco||UY||-3260|-5339|P|
+sRío Grande||MX|Oaxaca|1601|-9744|P|
+sRío Grande||PR||1838|-6583|P|
+sRío de Oro||CO||829|-7338|P|
+sRîşcani||MD||4795|2757|P|
+sRómaifürdő||HU||4758|1907|P|
+sRödental||DE||5030|1104|P|
+sRønne||DK||5510|1471|P|
+sŘečkovice||CZ||4925|1658|P|
+sR'kiz||MR||1692|-1524|O|
+sRabat||MT||3588|1440|O|
+sRaduzhnyy||RU|Kirov Oblastı|5850|4964|O|
+sRaesfeld||DE||5177|685|O|
+sRaffadali||IT||3740|1353|O|
+sRafína||GR||3802|2401|O|
+sRaha||IN||2623|9252|O|
+sRahanal||IN||1927|7303|O|
+sRaia||IN||1530|7397|O|
+sRainham||GB|Havering|5152|19|O|
+sRainhill||GB||5342|-277|O|
+sRaj Pur Khurd||IN||2849|7719|O|
+sRajapur||IN|Maharaştra|1666|7352|O|
+sRajgamar||IN||2238|8283|O|
+sRajur||IN||2011|7889|O|
+sRamanuj Ganj||IN||2381|8370|O|
+sRambha||IN||1952|8510|O|
+sRamonville-Saint-Agne||FR||4355|147|O|
+sRampur||IN|Madhya Pradeş|2434|8148|O|
+sRampura||IN|Uttar Pradeş|2635|7918|O|
+sRanapur||IN||2265|7452|O|
+sRangdu||CN||3059|10831|O|
+sRankweil||AT||4727|964|O|
+sRanoli||IN||2240|7314|O|
+sRaposa||BR|Maranhão|-652|-4418|O|
+sRasht||TJ||3903|7037|O|
+sRastrick||GB||5369|-179|O|
+sRath||DE||5092|709|O|
+sRathmines||IE||5332|-626|O|
+sRaubling||DE||4779|1211|O|
+sRavanusa||IT||3727|1397|O|
+sRavapara||IN||2280|7083|O|
+sRavenna||US||4116|-8124|O|
+sRayagiri||IN||930|7745|O|
+sRaymond Terrace||AU||-3276|15175|O|
+sRaymondville||US||2648|-9778|O|
+sRazlog||BG||4189|2347|O|
+sReal||PT||4156|-844|O|
+sRebordosa||PT||4122|-841|O|
+sRecke||DE||5237|772|O|
+sRecreio||BR||-2152|-4247|O|
+sRed Bank||US|Tennessee|3511|-8529|O|
+sRed Bank||US|New Jersey|4035|-7406|O|
+sRed Oak||US|Teksas|3252|-9680|O|
+sRedkino||RU||5665|3630|O|
+sRedwoodtown||NZ||-4153|17395|O|
+sRegen||DE||4897|1313|O|
+sRegent Park||CA||4366|-7936|O|
+sRegent's Park||GB||5153|-16|O|
+sRegents Park||AU||-2768|15304|O|
+sRehburg-Loccum||DE||5247|920|O|
+sRehoboth||US||4184|-7125|O|
+sRehti||IN||2274|7743|O|
+sReiskirchen||DE||5060|883|O|
+sRejiche||TN||3547|1104|O|
+sRendon||US||3258|-9724|O|
+sRengali||IN|Orissa|2165|8405|O|
+sRengit||MY||168|10315|O|
+sRequínoa||CL||-3429|-7082|O|
+sRerma||IN||2404|8408|O|
+sResende Costa||BR||-2092|-4424|O|
+sRessaca Pacoval||BR||5|-5106|O|
+sRessaca do Muca||BR||1|-5108|O|
+sRevúca||SK||4868|2012|O|
+sRey Bouba||CM||867|1418|O|
+sRheinau||DE|Baden-Württemberg|4887|819|O|
+sRheinau||DE|Baden-Württemberg|4867|794|O|
+sRheinfelden||CH||4755|779|O|
+sRhiwbina||GB||5153|-321|O|
+sRhodes||AU||-3383|15109|O|
+sRialma||BR||-1532|-4958|O|
+sRianxo||ES||4265|-882|O|
+sRibeirão Bonito||BR||-2207|-4818|O|
+sRibeirão Claro||BR||-2319|-4976|O|
+sRicaurte||CO||428|-7476|O|
+sRiccarton||NZ||-4353|17259|O|
+sRichfield||US|Wisconsin|4326|-8819|O|
+sRichmond||US|Teksas|2958|-9576|O|
+sRichmond Hill||US|Georgia|3194|-8130|O|
+sRidgefield||US|New Jersey|4083|-7401|O|
+sRied im Innkreis||AT||4821|1349|O|
+sRiehl||DE||5097|698|O|
+sRielasingen-Worblingen||DE||4773|884|O|
+sRiesi||IT||3728|1408|O|
+sRingwood||US||4111|-7425|O|
+sRingwood East||AU||-3782|14525|O|
+sRio Maior||PT||3934|-894|O|
+sRio Novo do Sul||BR||-2086|-4094|O|
+sRio do Fogo||BR||-527|-3538|O|
+sRio dos Cedros||BR||-2674|-4927|O|
+sRiorges||FR||4604|404|O|
+sRipanj||RS||4464|2052|O|
+sRipoll||ES||4220|219|O|
+sRiposto||IT||3773|1521|O|
+sRiquier||FR||4371|729|O|
+sRivarolo Canavese||IT||4533|772|O|
+sRiver Edge||US||4093|-7404|O|
+sRiver Forest||US||4190|-8781|O|
+sRiverton||US|Wyoming|4302|-10838|O|
+sRivervale||AU||-3196|11591|O|
+sRiverview||US|Michigan|4217|-8318|O|
+sRiverwood||AU||-3395|15105|O|
+sRivière du Rempart||MU||-2010|5768|O|
+sRobertsville||US||4035|-7429|O|
+sRobinson||US|Teksas|3147|-9711|O|
+sRobstown||US||2779|-9767|O|
+sRochefort||BE||5016|522|O|
+sRodenbach||DE||5015|903|O|
+sRoding||DE||4919|1252|O|
+sRoessleville||US||4270|-7381|O|
+sRogers||US|Minnesota|4519|-9355|O|
+sRognac||FR||4349|523|O|
+sRogoźno||PL||5275|1699|O|
+sRoing||IN||2814|9584|O|
+sRokiškis||LT||5596|2559|O|
+sRoldán||AR||-3290|-6091|O|
+sRombas||FR||4925|609|O|
+sRoncador||BR||-2460|-5227|O|
+sRonchi dei Legionari||IT||4583|1350|O|
+sRong Kwang||TH||1834|10032|O|
+sRonneby||SE||5621|1528|O|
+sRoque Pérez||AR||-3540|-5933|O|
+sRoquebrune-Cap-Martin||FR||4376|748|O|
+sRoquebrune-sur-Argens||FR||4344|664|O|
+sRosaryville||US||3876|-7681|O|
+sRosbach vor der Höhe||DE||5030|869|O|
+sRoschinskiy||RU||5305|5050|O|
+sRosdorf||DE||5150|990|O|
+sRose Belle||MU||-2040|5760|O|
+sRoseira||BR||-2290|-4531|O|
+sRoselands||AU||-3393|15107|O|
+sRoss-Bétio||SN||1627|-1614|O|
+sRostam Kola||IR||3668|5343|O|
+sRosà||IT|Vicenza ili|4570|1176|O|
+sRothenburg ob der Tauber||DE||4938|1019|O|
+sRothesay||CA||4538|-6597|O|
+sRouet||FR||4328|539|O|
+sRouge Terre||MU||-2004|5757|O|
+sRovato||IT||4556|1000|O|
+sRoven'ki||RU||4992|3891|O|
+sRovinari||RO||4492|2318|O|
+sRovinj||HR||4508|1363|O|
+sRoyal Oak||CA|Alberta|5114|-11422|O|
+sRoyal Wootton Bassett||GB||5154|-190|O|
+sRoyse City||US||3298|-9633|O|
+sRozenburg||NL||5190|425|O|
+sRoßdorf||DE||4986|876|O|
+sRoßlau||DE||5189|1224|O|
+sRubiera||IT||4465|1078|O|
+sRudbar||AF||3015|6260|O|
+sRudersberg||DE||4889|953|O|
+sRuislip Manor||GB||5157|-41|O|
+sRumburk||CZ||5095|1456|O|
+sRunaway Bay||JM||1846|-7734|O|
+sRuppichteroth||DE||5084|748|O|
+sRurrenabaque||BO||-1444|-6753|O|
+sRutherford||AU||-3272|15153|O|
+sRuyigi||BI||-348|3025|O|
+sRychnov nad Kněžnou||CZ||5016|1627|O|
+sRyuo||JP|Shiga|3506|13612|O|
+sRákoscsaba-Újtelep||HU||4750|1929|O|
+sRío Primero||AR||-3133|-6362|O|
+sRöthenbach an der Pegnitz||DE||4948|1124|O|
+sRüthen||DE||5149|844|O|
+sRacale||IT||3996|1809|N|
+sRacconigi||IT||4477|768|N|
+sRaceland||US||2973|-9060|N|
+sRaceview||AU||-2763|15278|N|
+sRadekhiv||UA||5028|2464|N|
+sRadhakishorepur||IN||2354|9149|N|
+sRadishani||MK||4206|2145|N|
+sRaduzhnyy||RU|Komi Cumhuriyeti|5948|4965|N|
+sRadyvyliv||UA||5013|2525|N|
+sRaeren||BE||5067|612|N|
+sRafael Delgado||MX||1881|-9707|N|
+sRafard||BR||-2301|-4753|N|
+sRafraf||TN||3719|1018|N|
+sRagay||PH||1382|12279|N|
+sRahnsdorf||DE||5244|1369|N|
+sRainbow City||US||3395|-8604|N|
+sRaipur Rani||IN||3059|7702|N|
+sRaja Ranapur||IN||2006|8534|N|
+sRajal Norte||PH||1544|12086|N|
+sRakhabh Dev||IN||2408|7369|N|
+sRakitnoye||RU||5084|3585|N|
+sRamacca||IT||3739|1469|N|
+sRamamangalam||IN||993|7650|N|
+sRamanapeta||IN||1729|7909|N|
+sRandazzo||IT||3788|1495|N|
+sRangpo||IN||2718|8853|N|
+sRangsdorf||DE||5229|1342|N|
+sRas||IN||2631|7420|N|
+sRas el-Barr||EG||3151|3183|N|
+sRasak||IR||2624|6140|N|
+sRaseiniai||LT||5538|2312|N|
+sRasos||LT||5468|2531|N|
+sRatne||UA||5167|2453|N|
+sRatoath||IE||5351|-646|N|
+sRauco||CL||-3493|-7132|N|
+sRawlins||US||4179|-10724|N|
+sRayen||IR||2960|5744|N|
+sReading||US|Ohio|3922|-8444|N|
+sReal||PH||1466|12160|N|
+sReam||KH||1059|10365|N|
+sRebecq-Rognon||BE||5065|411|N|
+sRecco||IT||4436|914|N|
+sRed Bank||US|Güney Karolina|3393|-8124|N|
+sRedentora||BR||-2766|-5364|N|
+sRedlynch||AU||-1693|14570|N|
+sRedon||FR||4765|-208|N|
+sRedstone||CA||5117|-11396|N|
+sRedwood Shores||US||3753|-12225|N|
+sReedsburg||US||4353|-9000|N|
+sRegio Parco||IT||4510|771|N|
+sRehab||JO||3232|3609|N|
+sRehau||DE||5025|1203|N|
+sReichelsheim||DE|Hessen|4971|884|N|
+sReinhausen||DE||4903|1211|N|
+sReinosa||ES||4300|-414|N|
+sRembaza||UA||5042|3070|N|
+sRemiremont||FR||4802|659|N|
+sRengte||IN||2448|9276|N|
+sRenkum||NL||5198|573|N|
+sRensselaer||US|New York|4264|-7374|N|
+sReque||PE||-687|-7982|N|
+sReserve||US||3005|-9055|N|
+sReshetylivka||UA||4956|3408|N|
+sResidencia Moacir PU5BHV||BR||-2691|-4937|N|
+sRestrepo||CO|Valle del Cauca|382|-7652|N|
+sRevadanda||IN||1855|7293|N|
+sRevda||RU|Murmansk Oblastı|6794|3456|N|
+sRexdale-Kipling||CA||4372|-7957|N|
+sRezina||MD||4775|2897|N|
+sRhar el Melah||TN||3717|1019|N|
+sRheinsberg||DE||5310|1290|N|
+sRhythm Garden||HK||2234|11420|N|
+sRibadeo||ES||4354|-704|N|
+sRibeirão Cascalheira||BR||-1294|-5182|N|
+sRibeirão do Largo||BR||-1546|-4074|N|
+sRichelieu||MU||-2019|5746|N|
+sRichmond Heights||US|Ohio|4155|-8151|N|
+sRichterswil||CH||4721|870|N|
+sRiedlingen||DE||4815|948|N|
+sRifle||US||3953|-10778|N|
+sRiggs Park||US||3895|-7699|N|
+sRijkevorsel||BE||5135|476|N|
+sRincon||US||3230|-8124|N|
+sRincão||BR||-2159|-4807|N|
+sRincón de Tamayo||MX||2042|-10076|N|
+sRingkøbing||DK||5609|824|N|
+sRingwood North||AU||-3780|14523|N|
+sRinópolis||BR||-2173|-5072|N|
+sRio Acima||BR||-2009|-4379|N|
+sRio Del Mar||US||3697|-12190|N|
+sRio Tuba||PH||851|11743|N|
+sRio das Flores||BR||-2217|-4359|N|
+sRio de Loba||PT||4067|-788|N|
+sRio do Pires||BR||-1313|-4229|N|
+sRiofrío||CO||416|-7629|N|
+sRiolândia||BR||-1998|-4968|N|
+sRipa-Pozzi-Querceta-Ponterosso||IT||4398|1020|N|
+sRitchie||ZA||-2904|2460|N|
+sRivalta di Torino||IT||4503|752|N|
+sRiver Grove||US||4193|-8784|N|
+sRiver Vale||US||4100|-7401|N|
+sRiver Valley||SG||130|10384|N|
+sRiverbend||CA||5098|-11401|N|
+sRiverdale||US|New York|4090|-7391|N|
+sRiverwood||CA||4926|-12274|N|
+sRivière des Anguilles||MU||-2049|5756|N|
+sRoberval||CA||4852|-7223|N|
+sRoboré||BO||-1833|-5976|N|
+sRoca Sales||BR||-2928|-5187|N|
+sRocafuerte||EC||-92|-8045|N|
+sRocca Priora||IT||4177|1277|N|
+sRoche-la-Molière||FR||4543|433|N|
+sRochelle||US||4192|-8907|N|
+sRock Falls||US||4178|-8969|N|
+sRockcreek||US||4555|-12288|N|
+sRockingham||CA||4467|-6364|N|
+sRockingham||US|Kuzey Karolina|3494|-7977|N|
+sRockport||US||2802|-9706|N|
+sRodelas||BR||-885|-3877|N|
+sRodino||RU||5250|8020|N|
+sRodynske||UA||4835|3721|N|
+sRoma||US||2641|-9902|N|
+sRoma-Los Saenz||US||2641|-9902|N|
+sRomanshorn||CH||4757|938|N|
+sRomodanovo||RU||5442|4534|N|
+sRonda Alta||BR||-2777|-5280|N|
+sRondon||BR||-2341|-5276|N|
+sRorschach||CH||4748|949|N|
+sRosario||UY||-3432|-5735|N|
+sRosas||CO||226|-7674|N|
+sRoscoe||US||4241|-8901|N|
+sRose Bay||AU||-3387|15127|N|
+sRosebank||ZA||-3396|1847|N|
+sRosenthal||DE||5260|1338|N|
+sRoseville||AU||-3378|15118|N|
+sRoshchino||RU|Sankt Petersburg|6025|2961|N|
+sRoss on Wye||GB||5192|-257|N|
+sRosslyn||US||3890|-7707|N|
+sRossmoor||US|Kaliforniya|3379|-11809|N|
+sRosso||SN||1642|-1580|N|
+sRostusa||MK||4161|2060|N|
+sRosário do Catete||BR||-1070|-3703|N|
+sRothenburg||DE|Aşağı Saksonya|5224|1048|N|
+sRothenburgsort||DE||5354|1004|N|
+sRotkreuz||CH||4714|843|N|
+sRouvroy||FR||5039|290|N|
+sRoux||BE||5044|439|N|
+sRoxborough Park||US||3947|-10509|N|
+sRoxel||DE||5195|754|N|
+sRoyston||GB|Barnsley|5360|-145|N|
+sRozsoshentsi||UA||4954|3451|N|
+sRoztoky||CZ||5016|1440|N|
+sRoßtal||DE||4940|1089|N|
+sRožaje||ME||4283|2017|N|
+sRubim||BR||-1637|-4054|N|
+sRubirizi||UG||-30|3013|N|
+sRudnya||RU|Smolensk Oblastı|5495|3109|N|
+sRuffano||IT||3998|1825|N|
+sRum||AT||4728|1145|N|
+sRun||IN||2684|7379|N|
+sRunaway Bay||AU||-2791|15340|N|
+sRundle||CA||5107|-11397|N|
+sRung||KH||1173|10621|N|
+sRunkel||DE||5041|815|N|
+sRunnymede-Bloor West Village||CA||4366|-7949|N|
+sRunosmäki||FI||6049|2225|N|
+sRunxi||CN||2908|10792|N|
+sRuoqiang||CN||3902|8817|N|
+sRurki||IN||3037|7647|N|
+sRussellville||US|Alabama|3451|-8773|N|
+sRustam||PK||2797|6880|N|
+sRustic||CA||4371|-7950|N|
+sRutana||BI||-393|2999|N|
+sRute||ES||3733|-437|N|
+sRutesheim||DE||4881|895|N|
+sRuwaished||JO||3250|3820|N|
+sRye||AU||-3839|14481|N|
+sRye||GB||5095|73|N|
+sRye Brook||US||4102|-7368|N|
+sRyki||PL||5163|2193|N|
+sRáckeve||HU||4716|1894|N|
+sRákoskert||HU||4746|1930|N|
+sRío San Juan||DO||1964|-7008|N|
+sRío Segundo||CR||1024|-8432|N|
+sRödinghausen||DE||5225|848|N|
+sRüdesheim am Rhein||DE||4998|792|N|
+sRüti||CH||4726|886|N|
+sRýmařov||CZ||4993|1727|N|
+sCoxen Hole|roatan|HN||1632|-8654|M|
+sRabah||NG||1312|551|M|
+sRabaul||PG||-420|15216|M|
+sRabo de Peixe||PT||3781|-2558|M|
+sRadeburg||DE||5122|1373|M|
+sRadlett||GB||5169|-32|M|
+sRadotín||CZ||4999|1437|M|
+sRadzymin||PL||5242|2118|M|
+sRaghunandanpur||IN||2465|8797|M|
+sRail||IN||3100|7647|M|
+sRain||DE||4869|1092|M|
+sRainworth||GB||5312|-112|M|
+sRaisdorf||DE||5428|1025|M|
+sRajabhita||IN||2387|8633|M|
+sRajcë||AL||4109|2058|M|
+sRajo Khanani||PK||2498|6885|M|
+sRakh Gadi Garh||IN||3267|7484|M|
+sRakholi||IN||2022|7303|M|
+sRakitovo||BG||4199|2409|M|
+sRama||IL||3294|3537|M|
+sRamana||AZ||4044|4998|M|
+sRamat Yishay||IL||3270|3516|M|
+sRamgarh||IN|Bihar|2529|8365|M|
+sRamgarh||IN|Madhya Pradeş|2589|7833|M|
+sRamnagar||IN|Cemmu ve Keşmir|3281|7531|M|
+sRamon||RU||5191|3934|M|
+sRampur||IN|Orissa|2020|8352|M|
+sRamsey||GB||5245|-11|M|
+sRamsey||IM||5432|-439|M|
+sRamstein-Miesenbach||DE||4944|756|M|
+sRan||IN||2218|6933|M|
+sRanai Kota||ID||394|10838|M|
+sRanch Park||CA||4926|-12281|M|
+sRancho Alegre [Fraccionamiento]||MX||2047|-10326|M|
+sRangeville||AU||-2758|15198|M|
+sRansart||BE||5046|448|M|
+sRapid Valley||US||4406|-10315|M|
+sRaritan||US||4057|-7463|M|
+sRas Kebdana||MA||3514|-242|M|
+sRasikpur||IN||2429|8725|M|
+sRasulabad||IN||2674|8049|M|
+sRatangarh||IN|Madhya Pradeş|2482|7512|M|
+sRathdrum||US||4781|-11690|M|
+sRathgar||IE||5331|-628|M|
+sRaufoss||NO||6073|1061|M|
+sRaunds||GB||5234|-54|M|
+sRava-Ruska||UA||5023|2362|M|
+sRaviart||CI||740|-489|M|
+sRayevskaya||RU||4484|3756|M|
+sRayne||US||3023|-9227|M|
+sRazdol'noye||RU||4354|13190|M|
+sRazvilka||RU||5559|3774|M|
+sRealicó||AR||-3504|-6425|M|
+sRebrikha||RU||5308|8234|M|
+sRecale||IT||4106|1430|M|
+sRecaş||RO||4580|2150|M|
+sRed Bay Estate||KY||1929|-8134|M|
+sRedenção do Gurguéia||BR||-949|-4458|M|
+sRedlands||US|Colorado|3908|-10864|M|
+sReduto||BR||-2022|-4198|M|
+sRedwood||NZ||-4347|17261|M|
+sRees||IN||1890|7320|M|
+sRegensdorf||CH||4743|847|M|
+sReginópolis||BR||-2189|-4923|M|
+sReichenbach an der Fils||DE||4871|946|M|
+sReinach||CH|Aargau|4726|818|M|
+sReinfeld||DE||5383|1049|M|
+sReinsdorf||DE||5070|1256|M|
+sReis Magos||IN||1551|7381|M|
+sReisbach||DE||4857|1263|M|
+sRekurti||IN||1847|7911|M|
+sReligara||IN||2371|8536|M|
+sRemolino||CO||1070|-7472|M|
+sRenfrew||CA|Ontario|4547|-7668|M|
+sReodhar||IN||2462|7253|M|
+sResidence Bel-air||HK||2225|11413|M|
+sRethel||FR||4951|437|M|
+sRetie||BE||5127|508|M|
+sRevel||FR||4346|200|M|
+sRevelstoke||CA||5100|-11820|M|
+sRevin||FR||4994|464|M|
+sRevolución Mexicana||MX||1617|-9308|M|
+sRhinelander||US||4564|-8941|M|
+sRhymney||GB||5176|-329|M|
+sRiacho dos Cavalos||BR||-644|-3765|M|
+sRiacho dos Machados||BR||-1601|-4305|M|
+sRiachuelo||BR|Sergipe|-1073|-3719|M|
+sRiasi||IN||3308|7483|M|
+sRibe||DK||5533|877|M|
+sRibeirinha||CV||1689|-2498|M|
+sRibeirão||PT||4136|-857|M|
+sRice Lake||US||4551|-9174|M|
+sRichfield||US|Utah|3877|-11208|M|
+sRichland Hills||US||3282|-9723|M|
+sRichmond||GB|North Yorkshire|5440|-173|M|
+sRichmond Heights||US|Florida|2563|-8037|M|
+sRichmond Heights||US|Missouri|3863|-9032|M|
+sRichmond West||CA||4978|-9717|M|
+sRidgefield||US|Connecticut|4128|-7350|M|
+sRijnsburg||NL||5219|444|M|
+sRimbach||DE||4962|876|M|
+sRimpar||DE||4986|996|M|
+sRinconada||MX||1936|-9657|M|
+sRinconada de Los Andes||CL||-3283|-7069|M|
+sRinglet||MY||442|10138|M|
+sRingsend||IE||5334|-623|M|
+sRio Novo||BR||-2148|-4313|M|
+sRio Vista||US||3816|-12170|M|
+sRio do Oeste||BR||-2719|-4980|M|
+sRipley||US|Tennessee|3575|-8953|M|
+sRipon||US|Wisconsin|4384|-8884|M|
+sRiver Oaks||US||3278|-9739|M|
+sRiver Rouge||US||4227|-8313|M|
+sRiverdale||US|Utah|4118|-11200|M|
+sRiverside||US|Connecticut|4103|-7358|M|
+sRiverside||US|Illinois|4184|-8782|M|
+sRivesaltes||FR||4277|287|M|
+sRizal||PH|Sorsogon|1298|12391|M|
+sRoad Town||VG||1843|-6462|M|
+sRoata de Jos||RO||4441|2554|M|
+sRobinson||US|Illinois|3901|-8774|M|
+sRockton||US||4245|-8907|M|
+sRocky Ridge||CA||5114|-11424|M|
+sRodalben||DE||4924|764|M|
+sRodange||LU||4955|584|M|
+sRodeiro||BR||-2120|-4286|M|
+sRodeo||US||3803|-12227|M|
+sRodewisch||DE||5053|1241|M|
+sRodi||KE||-62|3450|M|
+sRodnikovskaya||RU||4476|4067|M|
+sRoetgen||DE||5065|620|M|
+sRoghun||TJ||3878|6987|M|
+sRogovskaya||RU||4573|3874|M|
+sRoha||IN|Gucerat|2320|6927|M|
+sRohatyn||UA||4941|2461|M|
+sRohr||DE||4872|909|M|
+sRohru||IN||3120|7775|M|
+sRoihuvuori||FI||6020|2506|M|
+sRoka Khnaor||KH||1225|10576|M|
+sRolling Hills Estates||US||3379|-11836|M|
+sRomagnat||FR||4573|310|M|
+sRomanovka||RU|Saratov Oblastı|5174|4275|M|
+sRomeral||CL||-3496|-7112|M|
+sRoncadelle||IT||4553|1015|M|
+sRoquevaire||FR||4335|560|M|
+sRosanna||AU||-3774|14507|M|
+sRose Hall||GY||626|-5736|M|
+sRosedale||NZ||-4639|16836|M|
+sRosemeadow||AU||-3410|15079|M|
+sRosemont-Mount Royal||CA||5046|-10466|M|
+sRosewood||CA||5209|-10655|M|
+sRoslyakovo||RU||6904|3320|M|
+sRossano Veneto||IT||4570|1180|M|
+sRossmoor||US|Maryland|3910|-7707|M|
+sRosto de Cão||PT||3774|-2564|M|
+sRostrevor||AU||-3489|13869|M|
+sRothwell||GB||5242|-80|M|
+sRotonda West||US||2688|-8229|M|
+sRottenburg an der Laaber||DE||4870|1203|M|
+sRouse Hill||AU||-3368|15092|M|
+sRoussillon||FR||4537|481|M|
+sRouxville||ZA||-3042|2684|M|
+sRovellasca||IT||4567|905|M|
+sRoxboro||US||3639|-7898|M|
+sRoyal Oak||CA|Britanya Kolumbiyası|4848|-12338|M|
+sRozelle||AU||-3386|15117|M|
+sRoznov||RO||4683|2652|M|
+sRoßwein||DE||5107|1318|M|
+sRudnya||RU|Volgograd Oblastı|5081|4456|M|
+sRuelle-sur-Touvre||FR||4568|23|M|
+sRuidoso||US||3333|-10567|M|
+sRuma||NG||1286|723|M|
+sRunnemede||US||3985|-7507|M|
+sRupahi Town||IN||2642|9275|M|
+sRuska Poliana||UA||4942|3192|M|
+sRutherford||CA||5342|-11353|M|
+sRuyan||IR||3657|5196|M|
+sRuzyně||CZ||5009|1431|M|
+sRychvald||CZ||4987|1838|M|
+sRyers||US||4006|-7509|M|
+sRyumaicho||JP||3628|13942|M|
+sRyzdvyanyy||RU||4527|4184|M|
+sRzhyshchiv||UA||4997|3104|M|
+sRåholt||NO||6028|1118|M|
+sRío Bravo||GT||1440|-9132|M|
+sRío Viejo||CO||859|-7384|M|
+sRülzheim||DE||4915|829|M|
+sRăcăciuni||RO||4633|2698|M|
+sRăducăneni||RO||4695|2793|M|
+sRăuceşti||RO||4725|2642|M|
+sRăzvad||RO||4493|2553|M|
+sRaamsdonksveer||NL||5170|487|L|
+sRacalmuto||IT||3740|1373|L|
+sRadcliffe on Trent||GB||5295|-104|L|
+sRadhakund||IN||2752|7749|L|
+sRaghunathpur||IN|Bihar|2564|8792|L|
+sRaheny||IE||5339|-618|L|
+sRahm||DE||5152|739|L|
+sRainham||GB|medway|5136|61|L|
+sRakszawa||PL||5016|2224|L|
+sRam Das||IN||3197|7491|L|
+sRamalde do Meio||PT||4118|-864|L|
+sRamapuram||IN|Andhra Pradeş|1514|7812|L|
+sRamban||IN||3324|7524|L|
+sRancheria Payau||PH||785|12316|L|
+sRanchlands||CA||5112|-11418|L|
+sRandenbroek||NL||5215|540|L|
+sRangapahar||IN||2586|9371|L|
+sRansbach-Baumbach||DE||5046|773|L|
+sRaon-l'Étape||FR||4840|684|L|
+sRaszyn||PL||5216|2092|L|
+sRathian||IN||3290|7513|L|
+sRaudales Malpaso||MX||1719|-9361|L|
+sRauenberg||DE||4927|870|L|
+sRavne na Koroškem||SI||4654|1497|L|
+sRay||IN||2368|8505|L|
+sRed Lion||US|Pensilvanya|3990|-7661|L|
+sRediu||RO|Yaș ili|4722|2750|L|
+sRednitzhembach||DE||4930|1108|L|
+sRedován||ES||3812|-91|L|
+sReedy Creek||AU||-2811|15340|L|
+sReet||BE||5110|441|L|
+sRegalbuto||IT||3765|1464|L|
+sReggiolo||IT||4492|1081|L|
+sReguengos de Monsaraz||PT||3843|-753|L|
+sRehambal||IN||3290|7507|L|
+sReichelsheim||DE|Hessen|5036|887|L|
+sReichertshofen||DE||4866|1147|L|
+sReilingen||DE||4929|857|L|
+sRejon ulicy Mieleckiej||PL||5109|1700|L|
+sRemedios||CO||703|-7469|L|
+sRemontnoye||RU||4656|4365|L|
+sRenaico||CL||-3767|-7258|L|
+sRenascença||BR||-2616|-5297|L|
+sRenchen||DE||4859|801|L|
+sRenfrew||CA|Alberta|5106|-11404|L|
+sRengali||IN|Orissa|2125|8503|L|
+sRenon||IT||4654|1146|L|
+sReocín||ES||4334|-409|L|
+sRepatriación||PY||-2554|-5599|L|
+sReppenstedt||DE||5325|1035|L|
+sReserva do Iguaçu||BR||-2584|-5203|L|
+sReshetikha||RU||5622|4329|L|
+sRessaca Beirol||BR||1|-5107|L|
+sRestelo||PT||3870|-921|L|
+sRestinga||BR||-2060|-4748|L|
+sReusel||NL||5136|517|L|
+sReutte||AT||4748|1072|L|
+sReyes||BO||-1430|-6734|L|
+sRheden||NL||5200|603|L|
+sRheurdt||DE||5147|647|L|
+sRiachinho||BR||-1623|-4599|L|
+sRiachuelo||BR|Rio Grande do Norte|-582|-3583|L|
+sRiano||IT||4209|1251|L|
+sRibamar Fiquene||BR||-593|-4738|L|
+sRibeirão Grande||BR||-2410|-4837|L|
+sRichboro||US||4022|-7501|L|
+sRichland||US|Mississippi|3224|-9016|L|
+sRidgefield||US|Vaşington|4582|-12274|L|
+sRidley Park||US||3988|-7532|L|
+sRiedenberg||DE||4874|921|L|
+sRignano Flaminio||IT||4221|1248|L|
+sRimiez||FR||4374|727|L|
+sRimus||PH||1688|12040|L|
+sRinge||DK||5524|1048|L|
+sRinkan||JP||3550|13945|L|
+sRio do Campo||BR||-2695|-5014|L|
+sRiosucio||CO|Chocó|744|-7712|L|
+sRipky||UA||5180|3109|L|
+sRisama||IN||2136|8037|L|
+sRishton||GB||5377|-241|L|
+sRiti||NG||791|962|L|
+sRittman||US||4098|-8178|L|
+sRiver Gbeh||LR||521|-767|L|
+sRiverdale Park||US||3896|-7693|L|
+sRiverside||US|Maryland|3947|-7624|L|
+sRiverside||US|Maryland|3917|-7689|L|
+sRiverside||US|Maryland|3927|-7661|L|
+sRiverstone||AU||-3368|15087|L|
+sRiverton||US|Vaşington|4748|-12229|L|
+sRivière-Salée||NC||-2223|16646|L|
+sRivolta d'Adda||IT||4547|951|L|
+sRoanoke||US|Teksas|3300|-9723|L|
+sRoban||MY||192|11133|L|
+sRobinwood||US|Maryland|3964|-7766|L|
+sRoccapiemonte||IT||4076|1469|L|
+sRoccarainola||IT||4097|1454|L|
+sRochlitz||DE||5105|1280|L|
+sRock Hole||KY||1930|-8138|L|
+sRockaway||US||4090|-7451|L|
+sRockland||US|Maine|4410|-6911|L|
+sRockville||US|Connecticut|4187|-7245|L|
+sRocky Mountain House||CA||5237|-11492|L|
+sRocourt||BE||5068|555|L|
+sRodeio Bonito||BR||-2747|-5317|L|
+sRoden||NL||5314|642|L|
+sRodengo-Saiano||IT||4560|1011|L|
+sRoeland Park||US||3904|-9463|L|
+sRokucho||JP||3578|13982|L|
+sRokytne||UA||5128|2722|L|
+sRoleystone||AU||-3211|11607|L|
+sRoma||AU||-2657|14879|L|
+sRomaniv||UA||5015|2793|L|
+sRomanovskaya||RU||4754|4202|L|
+sRoncade||IT||4562|1238|L|
+sRoncesvalles||CO||401|-7560|L|
+sRonciglione||IT||4229|1221|L|
+sRoosevelt||US|Utah|4030|-10999|L|
+sRoque Gonzales||BR||-2813|-5503|L|
+sRos Comain|roscommon|IE||5363|-818|L|
+sRoseland||US|Kaliforniya|3842|-12273|L|
+sRosenfeld||DE||4829|872|L|
+sRosera||IN|Madhya Pradeş|2294|7921|L|
+sRosh Pinah||NA||-2797|1676|L|
+sRosice||CZ||4918|1639|L|
+sRoskovec||AL||4074|1970|L|
+sRoslyn Heights||US||4079|-7365|L|
+sRosporden||FR||4796|-383|L|
+sRossford||US||4161|-8356|L|
+sRot||DE||4926|863|L|
+sRoteiro||BR||-983|-3598|L|
+sRothrist||CH||4731|789|L|
+sRothwell||AU||-2721|15305|L|
+sRound Lake Park||US||4236|-8808|L|
+sRoye||FR||4970|279|L|
+sRozdolne||UA||4577|3349|L|
+sRrogozhinë||AL||4108|1967|L|
+sRrëshen||AL||4177|1988|L|
+sRuddington||GB||5289|-115|L|
+sRudne||UA||4983|2390|L|
+sRudnik nad Sanem||PL||5044|2225|L|
+sRudravati||IN||1087|7741|L|
+sRuhla||DE||5089|1037|L|
+sRuhpolding||DE||4777|1265|L|
+sRuhstorf||DE||4854|1268|L|
+sRuisbroek||BE||5079|430|L|
+sRumson||US||4037|-7400|L|
+sRumyantsevo||RU||5597|3653|L|
+sRuskeasuo||FI||6020|2491|L|
+sRusko||FI||6053|2222|L|
+sRussellville||US|Kentucky|3685|-8689|L|
+sRussi||IT||4438|1203|L|
+sRusskaya Polyana||RU||5378|7388|L|
+sRuswil||CH||4708|813|L|
+sRy||DK||5609|977|L|
+sRybnaya Sloboda||RU||5546|5014|L|
+sRydalmere||AU||-3381|15104|L|
+sRzepin||PL||5235|1483|L|
+sRío Turbio||AR||-5154|-7234|L|
+sRío Viejo Primera Sección||MX||1794|-9298|L|
+sRăcari||RO||4463|2573|L|
+sRabbittown||CA||4757|-5272|K|
+sRaby||AU||-3402|15082|K|
+sRada Tilly||AR||-4592|-6755|K|
+sRadaskovicy||BY||5416|2724|K|
+sRadovljica||SI||4634|1418|K|
+sRadymno||PL||4995|2282|K|
+sRadziejów||PL||5262|1853|K|
+sRafael Fernandes||BR||-619|-3823|K|
+sRahud||IN||2181|8251|K|
+sRaighar||IN||1989|8207|K|
+sRainford||GB||5350|-279|K|
+sRajec||SK||4909|1864|K|
+sRakaw||BY||5397|2706|K|
+sRaková||SK||4944|1874|K|
+sRaleigh Hills||US||4548|-12276|K|
+sRalston||US||4121|-9604|K|
+sRamapuram||IN|Andhra Pradeş|1529|7787|K|
+sRambervillers||FR||4834|664|K|
+sRamblewood||US||3993|-7494|K|
+sRamgarh||IN|Cemmu ve Keşmir|3251|7496|K|
+sRamillies||BE||5063|490|K|
+sRamotswa Station/Taung||BW||-2498|2568|K|
+sRampur||IN|Himaçhal Pradeş|3145|7763|K|
+sRampura||IN|Haryana|2819|7660|K|
+sRamtown||US||4012|-7414|K|
+sRamón Castilla||PE||-426|-6996|K|
+sRanchettes||US||4122|-10479|K|
+sRancho Murieta||US||3850|-12109|K|
+sRandalstown||GB||5475|-630|K|
+sRanica||IT||4572|971|K|
+sRanohira||MG||-2248|4540|K|
+sRasesa||BW||-2437|2607|K|
+sRasshevatskaya||RU||4557|4103|K|
+sRaton||US||3690|-10444|K|
+sRaumanga||NZ||-3574|17431|K|
+sRaumati Beach||NZ||-4092|17498|K|
+sRaureka||NZ||-3964|17682|K|
+sRausu||JP||4402|14519|K|
+sRavenshead||GB||5309|-116|K|
+sRaymun||JO||3228|3583|K|
+sRayón||MX|San Luis Potosí|2184|-9964|K|
+sRayón||MX|Chiapas|1720|-9301|K|
+sRazkan||IR||3563|5110|K|
+sReal del Sol||MX||2594|-10018|K|
+sRebola||GQ||372|883|K|
+sRecea||RO||4763|2352|K|
+sRechberghausen||DE||4873|964|K|
+sRed Chute||US||3256|-9361|K|
+sRed Hill||AU|Queensland|-2032|14850|K|
+sRed Hill||AU|Queensland|-2745|15300|K|
+sRed Lion||US|Pensilvanya|4048|-7562|K|
+sRed Oak||US|Iowa|4101|-9523|K|
+sRedcliff||CA||5008|-11078|K|
+sReddersburg||ZA||-2965|2617|K|
+sRedondo||PT||3865|-755|K|
+sRefahiye||TR|Erzincan|3989|3877|K|
+sRegidor||CO||867|-7382|K|
+sReichshoffen||FR||4893|767|K|
+sReignier-Ésery||FR||4613|627|K|
+sReina Mercedes||PH||1699|12183|K|
+sRejon ulicy Klęczkowskiej||PL||5113|1703|K|
+sRemada||TN||3232|1040|K|
+sRembia||MY||233|10221|K|
+sRemetea||RO||4678|2545|K|
+sRensselaer||US|Indiana|4094|-8715|K|
+sReservoir||US||4233|-7115|K|
+sRetiro||CL||-3605|-7176|K|
+sReuver||NL||5128|608|K|
+sRhade||DE||5175|694|K|
+sRhenok||IN||2718|8865|K|
+sRhoose||GB||5139|-335|K|
+sRiachos||PT||3944|-851|K|
+sRiañu||ES||4333|-572|K|
+sRib Mountain||US||4491|-8968|K|
+sRibadesella||ES||4346|-506|K|
+sRibeira Brava||PT||3267|-1706|K|
+sRibeira de Pena||PT||4152|-780|K|
+sRibeiro Gonçalves||BR||-756|-4524|K|
+sRichland||US|New York|4357|-7605|K|
+sRichlands||US||3709|-8179|K|
+sRichmond||AU|Yeni Güney Galler|-3360|15075|K|
+sRichmond||US|Missouri|3928|-9398|K|
+sRichmond||US|Michigan|4281|-8276|K|
+sRiebeek-Kasteel||ZA||-3338|1890|K|
+sRiedenburg||DE||4896|1169|K|
+sRiedering||DE||4784|1221|K|
+sRies||AT||4708|1548|K|
+sRijmenam||BE||5100|458|K|
+sRillaar||BE||5097|489|K|
+sRincón||DO||1912|-7041|K|
+sRincón Chamula||MX||1721|-9294|K|
+sRincón de Nicolás Romero (Cedros Tercera Manzana)||MX||1941|-10030|K|
+sRindge||US||4275|-7201|K|
+sRio Espera||BR||-2086|-4347|K|
+sRio Grande do Piauí||BR||-778|-4314|K|
+sRio Manso||BR||-2027|-4431|K|
+sRio das Antas||BR||-2690|-5107|K|
+sRipley||US|Mississippi|3473|-8895|K|
+sRironi||KE||-115|3664|K|
+sRisaralda||CO||517|-7577|K|
+sRiudoms||ES||4113|105|K|
+sRiverside||AU||-4142|14705|K|
+sRiversul||BR||-2383|-4943|K|
+sRiverton||AU||-3203|11590|K|
+sRives||FR||4535|550|K|
+sRiviersonderend||ZA||-3415|1991|K|
+sRoanoke||US|Alabama|3315|-8537|K|
+sRobbiate||IT||4569|944|K|
+sRobbins||US||4164|-8770|K|
+sRobbio||IT||4529|859|K|
+sRobertsdale||US||3055|-8771|K|
+sRocafort||ES||3953|-40|K|
+sRoccella Ionica||IT||3832|1640|K|
+sRochefort-du-Gard||FR||4397|469|K|
+sRochelle Park||US||4091|-7408|K|
+sRoches Noire||MU||-2011|5771|K|
+sRochester||US|Indiana|4106|-8622|K|
+sRockdale||US||3066|-9700|K|
+sRockenhausen||DE||4963|782|K|
+sRockford||US|Michigan|4312|-8556|K|
+sRockwood||US||3587|-8468|K|
+sRodakove||UA||4856|3903|K|
+sRodenberg||DE||5231|936|K|
+sRodionovo-Nesvetaiskoye||RU||4760|3970|K|
+sRodionovo-Nesvetayskaya||RU||4761|3971|K|
+sRodna||RO||4742|2482|K|
+sRoggiano Gravina||IT||3962|1616|K|
+sRogongon||PH||823|12433|K|
+sRohrbach||DE|Bavyera|4862|1157|K|
+sRohrbach||DE|Bavyera|4829|1256|K|
+sRohrdorf||DE||4780|1217|K|
+sRolesville||US||3592|-7846|K|
+sRomanovka||RU|Leningrad eyaleti|6004|3071|K|
+sRomanovo||RU||5262|8123|K|
+sRombergpark-Lücklemberg||DE||5146|747|K|
+sRong'an||CN||2612|11913|K|
+sRonneburg||DE||5086|1219|K|
+sRoost-Warendin||FR||5042|310|K|
+sRopes Crossing||AU||-3373|15079|K|
+sRoques||FR||4350|137|K|
+sRosario||PH|Quezon|1386|12227|K|
+sRoscrea||IE||5295|-780|K|
+sRoseburg North||US||4327|-12335|K|
+sRosedale||CA||4918|-12180|K|
+sRoseland||US|New Jersey|4082|-7429|K|
+sRosemount||CA||4346|-8046|K|
+sRoseți||RO||4421|2745|K|
+sRosignol||GY||627|-5754|K|
+sRoss||BY||5328|2441|K|
+sRossony||BY||5591|2881|K|
+sRostovka||RU||5538|7189|K|
+sRosário do Ivaí||BR||-2426|-5125|K|
+sRothenburg||DE|Aşağı Silezya Voyvodalığı|5133|1497|K|
+sRothschild||US||4489|-8962|K|
+sRousínov||CZ||4920|1688|K|
+sRovello Porro||IT||4565|904|K|
+sRoveredo in Piano||IT||4601|1262|K|
+sRovinka||SK||4810|1724|K|
+sRowlands Gill||GB||5492|-174|K|
+sRoxboro||CA||4551|-7381|K|
+sRoyal Oak||NZ||-3691|17477|K|
+sRozavlea||RO||4773|2422|K|
+sRozhdestvenskiy||RU||5430|3757|K|
+sRozhniv||UA||4837|2523|K|
+sRozkishne||UA||4849|3928|K|
+sRoßleben||DE||5130|1143|K|
+sRubelita||BR||-1641|-4226|K|
+sRucăr||RO||4540|2517|K|
+sRuddervoorde||BE||5110|321|K|
+sRudiano||IT||4549|989|K|
+sRudnichnyy||RU||5962|5247|K|
+sRudná||CZ||5004|1423|K|
+sRuginoasa||RO||4725|2685|K|
+sRuhuha||RW||-230|3005|K|
+sRuncu||RO||4512|2313|K|
+sRungis||FR||4875|235|K|
+sRuniz||IR||2919|5377|K|
+sRupea||RO||4603|2522|K|
+sRupert||US||4262|-11368|K|
+sRuse||AU||-3407|15084|K|
+sRushville||US||3961|-8545|K|
+sRusk||US||3180|-9515|K|
+sRuske Pole||UA||4806|2354|K|
+sRuskington||GB||5305|-39|K|
+sRussell||CA||4525|-7537|K|
+sRuthin||GB||5311|-332|K|
+sRuurlo||NL||5209|645|K|
+sRydebäck||SE||5597|1277|K|
+sRzhaksa||RU||5214|4203|K|
+sRákóczifalva||HU||4708|2023|K|
+sRâfov||RO||4487|2613|K|
+sRío Frío de Juárez||MX||1935|-9867|K|
+sRío Hato||PA||838|-8017|K|
+sRío Hondo||GT||1505|-8959|K|
+sRöbel||DE||5338|1260|K|
+sRöhrmoos||DE||4833|1145|K|
+sRöttgen||DE||5068|707|K|
+sRødekro||DK||5507|934|K|
+sRøros||NO||6257|1138|K|
+sRăşinari||RO||4570|2407|K|
+sRaasiku||EE||5937|2518|J|
+sRabenau||DE||5068|886|J|
+sRabča||SK||4949|1948|J|
+sRadenci||SI||4664|1604|J|
+sRadeče||SI||4607|1518|J|
+sRadlje ob Dravi||SI||4662|1522|J|
+sRadovanu||RO||4420|2652|J|
+sRadstock||GB||5129|-244|J|
+sRainsville||US||3449|-8585|J|
+sRaiwala Bara||IN||3002|7823|J|
+sRakamaz||HU||4812|2146|J|
+sRamiriquí||CO||540|-7334|J|
+sRamnagar||IN|Batı Bengal|2278|8825|J|
+sRangapuram||IN||1314|7940|J|
+sRangendingen||DE||4838|889|J|
+sRankovce||MK||4217|2212|J|
+sRanstadt||DE||5036|898|J|
+sRapla||EE||5901|2479|J|
+sRastignano-Carteria di Sesto||IT||4444|1136|J|
+sRatnu Chak||IN||3267|7493|J|
+sRawan||IN||2168|8209|J|
+sRawdon||CA||4605|-7372|J|
+sRazkrižje||SI||4652|1628|J|
+sRače||SI||4645|1568|J|
+sReadville||US||4224|-7114|J|
+sRechka-Vydrino||RU||5149|10485|J|
+sRed Cliffs||AU||-3431|14219|J|
+sRedange-sur-Attert||LU||4976|589|J|
+sRedbourn||GB||5180|-40|J|
+sRediu||RO|Neamț ili|4676|2656|J|
+sRedwood Falls||US||4454|-9512|J|
+sRedwood Park||AU||-3481|13871|J|
+sRefojos de Basto||PT||4151|-800|J|
+sReichenau||DE||4769|906|J|
+sReichstett||FR||4865|775|J|
+sReken||DE||5183|705|J|
+sRemicourt||BE||5068|533|J|
+sRenedo||ES||4335|-395|J|
+sRennertshofen||DE||4876|1105|J|
+sReservoir Hill||US||3931|-7663|J|
+sReszel||PL||5405|2115|J|
+sRečica ob Savinji||SI||4632|1492|J|
+sRibadavia||ES||4229|-814|J|
+sRibadumia||ES||4252|-875|J|
+sRibeira Brava||CV||1662|-2430|J|
+sRibeira Grande||PT||3852|-2870|J|
+sRibnica||SI||4574|1473|J|
+sRibnica na Pohorju||SI||4654|1527|J|
+sRichelieu||CA||4544|-7325|J|
+sRichland Center||US||4333|-9039|J|
+sRichmond||CA|Alberta|5103|-11411|J|
+sRiebeek West||ZA||-3335|1887|J|
+sRincón||PR||1834|-6725|J|
+sRio Preto||BR||-2209|-4383|J|
+sRio Saliceto||IT||4481|1080|J|
+sRistiina||FI||6151|2725|J|
+sRiver Cess||LR||546|-958|J|
+sRiver Park||US||2731|-8035|J|
+sRivne||UA|Kirovograd Oblastı|4824|3176|J|
+sRizokárpaso||XN||3560|3438|J|
+sRobertsport||LR||675|-1137|J|
+sRobinson Heights||US||2138|-15803|J|
+sRobinwood||US|Maryland|3895|-7651|J|
+sRochedo||BR||-1995|-5489|J|
+sRockingham||US|Vermont|4319|-7249|J|
+sRodoč||BA||4331|1780|J|
+sRogatec||SI||4623|1570|J|
+sRogaška Slatina||SI||4624|1564|J|
+sRogašovci||SI||4680|1604|J|
+sRoka Kandal||KH||1246|10603|J|
+sRomankivtsi||UA||4848|2721|J|
+sRomentino||IT||4546|872|J|
+sRommerskirchen||DE||5103|668|J|
+sRomont||CH||4670|692|J|
+sRongelap||MH||1116|16689|J|
+sRoquemaure||FR||4405|478|J|
+sRosalie||DM||1537|-6127|J|
+sRosario de Mora||SV||1358|-8921|J|
+sRosate||IT||4535|902|J|
+sRoshchino||RU|Çelyabinsk Oblastı|5531|6126|J|
+sRosolina||IT||4508|1223|J|
+sRosoman||MK||4152|2195|J|
+sRossano||IT||3958|1663|J|
+sRot am See||DE||4925|1002|J|
+sRottach-Egern||DE||4769|1177|J|
+sRottendorf||DE||4979|1003|J|
+sRotthalmünster||DE||4836|1320|J|
+sRovnoye||RU||5078|4605|J|
+sRozhdestveno||RU||5324|5006|J|
+sRudky||UA||4965|2349|J|
+sRue de France||FR||4369|725|J|
+sRuggell||LI||4724|953|J|
+sRuiselede||BE||5104|339|J|
+sRural Saanich||CA||4850|-12343|J|
+sRuscova||RO||4779|2429|J|
+sRuska Lozova||UA||5014|3629|J|
+sRusskiy||RU||4302|13186|J|
+sRusskiy Kameshkir||RU||5286|4609|J|
+sRuše||SI||4654|1552|J|
+sRyazanskaya||RU||4496|3959|J|
+sRye||US|New Hampshire|4301|-7077|J|
+sRyhill||GB||5362|-141|J|
+sRzhanitsa||RU||5343|3392|J|
+sRättvik||SE||6089|1512|J|
+sRümlang||CH||4745|853|J|
+sRăchitoasa||RO||4643|2737|J|

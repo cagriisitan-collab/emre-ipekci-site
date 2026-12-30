@@ -3,7 +3,8 @@ import { kacir } from '../js/parca/metin.js';
 import { DURAKLAR } from '../veri/duraklar.mjs';
 import { saha } from './_saha.mjs';
 import { r } from '../veri/renk.mjs';
-import { tezgah } from './_araclar.mjs';
+import { tezgah, rotaKutu } from './_araclar.mjs';
+import { hocaFoto } from './hakkimda.mjs';
 import { manset, mansetBol, haberIzgara } from './_haber.mjs';
 import { TERCIH } from '../veri/site.mjs';
 
@@ -61,9 +62,10 @@ ${k.length ? haberIzgara(k, 'h3', { sinif: 'uclu' }) : ''}
 `;
 };
 
-/** Canlı gemi haritasına götüren kutu */
-const gemi = (v) => `<section class="gemi-bolum" aria-labelledby="gemi-b"><div class="orta">
+/** Canlı gemi haritasına götüren kutu, sağında rota hesabı */
+const haritalar = (v) => `<section class="gemi-bolum" aria-labelledby="gemi-b rota-b"><div class="orta harita-cift">
 <a class="gemi-kutu" href="gemi-haritasi.html" style="${r('D')}"><img data-canli src="varlik/gorsel/dunya.svg" alt="" width="1080" height="500" loading="lazy"><h2 id="gemi-b">${v.metin('gemib')}</h2><p>${v.metin('gemip')}</p><span class="dugme sari">Gemi haritasını açın</span></a>
+${rotaKutu(v)}
 </div></section>
 
 `;
@@ -105,7 +107,7 @@ ${tezgah()}
 </div>
 </section>
 
-${gemi(v)}<section class="saha-bolum" aria-labelledby="saha-b">
+${haritalar(v)}<section class="saha-bolum" aria-labelledby="saha-b">
 <div class="orta">
 <header class="bolum-bas"><h2 id="saha-b">${v.metin('sahab')}</h2><p>${v.metin('sahap')}</p></header>
 ${saha(v)}
@@ -124,7 +126,7 @@ ${saha(v)}
 <section class="hoca" aria-labelledby="hoca-b">
 <div class="orta">
 <div class="hoca-ic">
-<h2 id="hoca-b">${v.metin('hocab')}</h2>
+${v.hoca.foto?.ana ? hocaFoto(v.hoca, 'ana-foto') : ''}<h2 id="hoca-b">${v.metin('hocab')}</h2>
 <p>${v.metin('hocap')}</p>
 <p><a class="dugme petrol" href="hakkimda.html">Hikâyesi ve yayınları</a></p>
 </div>

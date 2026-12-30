@@ -78,8 +78,8 @@ export function gorunumKisa(d) {
 /* ---------- renk takımı ---------- */
 /** css/temel.css'teki özgün değerler: açık ve koyu görünüm */
 const TEMEL = [
-  { zemin: '#ffffff', yuzey: '#ffffff', yazi: '#10242b', ikinci: '#40565e', soluk: '#5d7077', cizgi: '#bccdd0', sis: '#e4eeee', 'sis-koyu': '#cfdedf', saha: '#d5e6e7', sahne: '#dfecec', su: '#cfe5e8', komsu: '#dde9e6', kara: '#ffffff', secim: '#10242b', 'secim-y': '#ffffff', secili: '#fdf3d9', cubuk: '#0b3f47', 'cubuk-yol': 'rgb(11 63 71 / .16)', 'petrol-dugme': '#0b3f47', 'dugme-y': '#ffffff' },
-  { zemin: '#0b181c', yuzey: '#14272d', yazi: '#e8f1f2', ikinci: '#a6babf', soluk: '#90a6ac', cizgi: '#2d464d', sis: '#14282e', 'sis-koyu': '#1f3b43', saha: '#0e2329', sahne: '#10272d', su: '#0e242a', komsu: '#14303a', kara: '#26474f', secim: '#cf3a21', 'secim-y': '#ffffff', secili: '#2c2b18', cubuk: '#83bcc2', 'cubuk-yol': 'rgb(131 188 194 / .2)', 'petrol-dugme': '#14606b', 'dugme-y': '#ffffff' },
+  { zemin: '#ffffff', yuzey: '#ffffff', yazi: '#10242b', ikinci: '#40565e', soluk: '#5d7077', cizgi: '#bccdd0', sis: '#e4eeee', 'sis-koyu': '#cfdedf', saha: '#d5e6e7', sahne: '#dfecec', su: '#cfe5e8', komsu: '#dde9e6', kara: '#ffffff', secim: '#10242b', 'secim-y': '#ffffff', secili: '#fdf3d9', cubuk: '#0b3f47', 'cubuk-yol': 'rgb(11 63 71 / .16)', 'petrol-dugme': '#0b3f47', 'dugme-y': '#ffffff', 'yol-deniz': '#1f63a8', 'yol-demir': '#2f7d52', 'yol-kara': '#cf3a21', 'yol-hava': '#c78300' },
+  { zemin: '#0b181c', yuzey: '#14272d', yazi: '#e8f1f2', ikinci: '#a6babf', soluk: '#90a6ac', cizgi: '#2d464d', sis: '#14282e', 'sis-koyu': '#1f3b43', saha: '#0e2329', sahne: '#10272d', su: '#0e242a', komsu: '#14303a', kara: '#26474f', secim: '#cf3a21', 'secim-y': '#ffffff', secili: '#2c2b18', cubuk: '#83bcc2', 'cubuk-yol': 'rgb(131 188 194 / .2)', 'petrol-dugme': '#14606b', 'dugme-y': '#ffffff', 'yol-deniz': '#62a8ec', 'yol-demir': '#58b986', 'yol-kara': '#f2694d', 'yol-hava': '#efb32a' },
 ];
 const ALAN = { petrol: '#0b3f47', kirmizi: '#cf3a21', sari: '#efb32a', alt: '#072d34' };
 // zeminden uzaklaşma payları: aydınlık ve karanlık zemin için
@@ -106,6 +106,7 @@ export function renkTakimi(g, m) {
   } else if (A.petrol[1]) P['dugme-y'] = A.petrol[1];
   P.secim = karanlik ? kirmizi : A.petrol[0] && isik(petrol) < 0.18 ? petrol : isik(y) < 0.2 ? y : ALAN.petrol; P['secim-y'] = ustYazi(P.secim);
   if (zs || A.sari[0]) P.secili = karis(z, sari, 0.17);
+  if (zs) for (const k of ['deniz', 'demir', 'kara', 'hava']) P[`yol-${k}`] = TEMEL[karanlik ? 1 : 0][`yol-${k}`]; // taşıma türlerinin renkleri zeminin açıklığına uyar
   // yazı rolleri: seçilmediyse hiç yazılmaz, bulunduğu yerin rengini alır
   const us = R.ust[m] || (m && R.ust[0] && isik(R.ust[0]) < 0.2 ? R.ust[0] : ''), u = us || z, uy = us ? ustYazi(us) : '';
   const bas = turet('baslik', 7);

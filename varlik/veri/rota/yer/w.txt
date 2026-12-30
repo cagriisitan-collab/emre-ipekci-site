@@ -1,0 +1,1911 @@
+sWuhan||CN||3058|11427|1|
+sWuzhong||CN||3799|10620|z|
+sWuxi|wuxi jiangsu|CN|Jiangsu|3157|12029|w|
+lWalvis Bay Limanı||NA||-2295|1450|u|NAWVB
+sWenzhou||CN||2800|12067|t|
+sWeifang||CN||3671|11910|s|
+sVarşova|warsaw;warszawa|PL||5223|2101|r|
+sViyana|vienna;wien|AT||4821|1637|r|
+lOran Limanı|wahran|DZ||3570|-63|q|DZORN
+lWakayama-Shimotsu Limanı|wakayama shimotsu ko;osaka|JP||3420|13513|q|JPWAK
+sWanzhou||CN||3076|10840|q|
+lWellington Limanı||NZ||-4128|17478|q|NZWLG
+sWuhu|wuhu anhui|CN||3135|11843|q|
+sWeinan||CN||3450|10951|p|
+sWuwei||CN||3793|10263|o|
+sWanxian|wanzhou|CN||3082|10837|n|
+sWarri||NG||552|575|n|
+sWeihai||CN||3751|12211|n|
+sOran|wahran|DZ||3570|-64|m|
+sWarangal||IN||1800|7958|m|
+sWashington|washington d c|US||3890|-7704|m|
+lWeihai Limanı|yantai|CN||3750|12210|m|CNWEG
+lWenzhou Limanı||CN||2802|12065|m|CNWZO
+lWilmington Limanı|philadelphia|US||3973|-7555|m|USILG
+lWilmington Limanı||US||3423|-7795|m|USILM
+sWinnipeg||CA||4988|-9715|m|
+lWuhan (Hankou) Limanı|hankow|CN||3058|11428|m|CNHNK
+sWuzhou||CN||2348|11129|m|
+sWrocław||PL||5110|1703|l|
+sLeeds|west yorkshire|GB||5380|-155|k|
+sWanning||CN||1880|11038|k|
+sWenchang||CN||1955|11080|k|
+sWafangdian||CN||3962|12201|j|
+sWandsbek||DE||5358|1008|j|
+sWarder||ET||697|4534|j|
+sWelkom||ZA||-2798|2674|j|
+sWenshan City||CN||2336|10425|j|
+sWong Tai Sin||HK||2235|11418|j|
+hBari Karol Wojtyła Havalimanı|karol;wojtyla|IT||4114|1676|i|BRI
+hChuuk Havalimanı|weno island|FM|Weno Island|746|15184|i|TKK
+hCocos Islands Havalimanı|islands;west island|CC|West Island|-1219|9683|i|CCK
+hCopernicus Wrocław Havalimanı|wroclaw|PL||5110|1688|i|WRO
+hDetroit Wayne County Havalimanı|county;wayne|US||4221|-8335|i|DTW
+hErfurt-Weimar Havalimanı|weimar|DE||5098|1096|i|ERF
+hGdańsk Lech Wałęsa Havalimanı|walesa;lech|PL||5438|1847|i|GDN
+hGerad Wilwal Havalimanı|jijiga;wilwal|ET|Jijiga|933|4291|i|JIJ
+hHato Havalimanı|willemstad|CW|Willemstad|1219|-6896|i|CUR
+hHihifo Havalimanı|wallis island|WF|Wallis Island|-1324|-17620|i|WLS
+hHosea Kutako Havalimanı|kutako;windhoek|NA|Windhoek|-2248|1747|i|WDH
+hJohn Wayne Orange County Havalimanı|county;santa ana;orange;wayne|US|Santa Ana|3368|-11787|i|SNA
+hJorge Wilsterman Havalimanı|cochabamba;wilsterman|BO|Cochabamba|-1742|-6618|i|CBB
+hKatowice Wojciech Korfanty Havalimanı|korfanty;wojciech|PL||5048|1908|i|KTW
+hL.F. Wade Havalimanı|hamilton;wade|BM|Hamilton|3236|-6468|i|BDA
+hNanning Wuxu Havalimanı|wuxu|CN||2260|10818|i|NNG
+hNewcastle Havalimanı|williamtown|AU|Williamtown|-3280|15184|i|NTL
+hOKC Will Rogers World Havalimanı|oklahoma city;world;will;rogers|US|Oklahoma City|3539|-9760|i|OKC
+hPresident Donald J. Trump Havalimanı|west palm beach;donald;trump|US|West Palm Beach|2668|-8010|i|DJT
+hRonald Reagan Washington National Havalimanı|reagan;national;washington|US||3885|-7704|i|DCA
+hSunan Shuofang Havalimanı|wuxi;shuofang|CN|Wuxi|3150|12043|i|WUX
+hTaiyuan Wusu Havalimanı|wusu|CN||3775|11263|i|TYN
+hToowoomba Wellcamp Havalimanı|wellcamp|AU||-2756|15179|i|WTB
+hVarşova Chopin Havalimanı|chopin;warsaw|PL||5217|2097|i|WAW
+hVarşova Modlin Havalimanı|modlin;nowy dwor mazowiecki|PL|Nowy Dwór Mazowiecki|5245|2065|i|WMI
+lWadi Feiran Limanı||EG||2875|3320|i|EGWAF
+sWah Cantt||PK||3377|7275|i|
+sWakayama||JP||3423|13517|i|
+lWakkanai Limanı||JP||4342|14168|i|JPWKJ
+hWalvis Bay Havalimanı||NA||-2298|1465|i|WVB
+hWashington Dulles Havalimanı|dulles|US||3894|-7746|i|IAD
+lWashington Limanı|washington d c|US||3887|-7703|i|USWAS
+hWattay Havalimanı|vientiane|LA|Vientiane|1799|10257|i|VTE
+lWeehawken Limanı||US||4077|-7402|i|USWJQ
+hWeeze Havalimanı||DE||5160|614|i|NRN
+sWellington||NZ||-4129|17478|i|
+hWellington Havalimanı||NZ||-4133|17481|i|WLG
+hWenzhou Longwan Havalimanı|longwan|CN||2791|12085|i|WNZ
+sWest Jerusalem||IL||3178|3522|i|
+hWestern Sydney Havalimanı|sidney;sydney|AU|Sidney|-3388|15071|i|WSI
+lWewak Limanı|wewak harbor|PG||-357|14363|i|PGWWK
+lWhangarei Limanı||NZ||-3580|17443|i|NZWRE
+lWhitby Limanı||GB||5448|-62|i|GBWTB
+lWhitstable Limanı||GB||5137|103|i|GBWTS
+lWhyalla Limanı||AU||-3303|13758|i|AUWYA
+sWichita||US||3769|-9734|i|
+lWick Limanı||GB||5843|-308|i|GBWIC
+lWilhelmshaven Limanı||DE||5353|817|i|DEWVN
+hWilliam P. Hobby Havalimanı|houston;hobby|US|Houston|2965|-9528|i|HOU
+sWindhoek||NA||-2256|1708|i|
+hWindsor Havalimanı||CA||4228|-8296|i|YQG
+hWinnipeg Havalimanı||CA||4991|-9724|i|YWG
+lWisbech Limanı||GB||5267|15|i|GBWIS
+lWismar Limanı||DE||5390|1147|i|DEWIS
+lWonsan Limanı||KP||3917|12745|i|KPWON
+lWrangell Limanı||US||5647|-13238|i|USWRG
+lWrightsville Limanı||US||3422|-7782|i|USWGC
+hWuhan Tianhe Havalimanı|tianhe|CN||3077|11421|i|WUH
+lWuhu Limanı|wu hu;wuhu anhui|CN||3133|11837|i|
+sWuppertal||DE||5126|715|i|
+hZhanjiang Wuchuan Havalimanı|wuchuan|CN||2148|11059|i|ZHA
+hŁódź Władysław Reymont Havalimanı|wladyslaw;reymont|PL||5172|1940|i|LCJ
+sVad Medeni|wad medani;wad madani|SD||1440|3352|h|
+sWest Raleigh||US||3579|-7866|h|
+sWiesbaden||DE||5009|824|h|
+sWinejok||SS||901|2757|h|
+sWonju||KR||3735|12795|h|
+sWonsan||KP||3915|12744|h|
+sWinston-Salem||US||3610|-8024|g|
+sWollongong||AU||-3442|15089|g|
+sWolverhampton||GB||5259|-212|g|
+sWoodlands||SG||144|10379|g|
+sWangsa Maju||MY||320|10174|f|
+sWindsor||CA|Ontario|4230|-8302|f|
+sWorcester||US||4226|-7180|f|
+sWuhai||CN||3968|10682|f|
+sWuxue||CN||2985|11555|f|
+sWadi as Sir||JO||3195|3582|e|
+sWalsall||GB||5259|-198|e|
+sWarrington||GB||5339|-258|e|
+sWatthana||TH||1373|10059|e|
+sWigan||GB||5354|-264|e|
+sWan Chai||HK||2228|11417|d|
+sWashington Heights||US||4085|-7394|d|
+sWatampone||ID||-454|12033|d|
+sWazirabad||PK||3244|7412|d|
+sWestonaria||ZA||-2632|2765|d|
+sWujiaqu||CN||4416|8752|d|
+sWaco||US||3155|-9715|c|
+sWarren||US|Michigan|4249|-8301|c|
+sWatford||GB||5166|-40|c|
+sWau||SS||770|2799|c|
+sWałbrzych||PL||5077|1628|c|
+sWeru||ID||-671|10850|c|
+sWest Palm Beach||US||2672|-8005|c|
+sWest Valley City||US||4069|-11200|c|
+sWhitby||CA||4388|-7893|c|
+sWillemstad||CW||1212|-6889|c|
+sWola||PL|Mazovya Voyvodalığı|5223|2096|c|
+sWolfsburg||DE||5242|1078|c|
+sWorcester||ZA||-3365|1945|c|
+sWuda||CN||3950|10671|c|
+sWugang||CN||2673|11063|c|
+sWuyishan||CN||2776|11803|c|
+sWürzburg||DE||4979|995|c|
+sWłocławek||PL||5265|1907|c|
+sWakefield||GB||5368|-150|b|
+sWalthamstow||GB||5159|-2|b|
+sWang Thonglang||TH||1379|10061|b|
+sWansheng||CN||2896|10693|b|
+sWardha||IN||2074|7860|b|
+sWarisan||AE||2517|5541|b|
+sWaterbury||US||4156|-7305|b|
+sWaterloo||CA||4347|-8052|b|
+sWayaobu||CN||3714|10966|b|
+sWeldiya||ET||1183|3959|b|
+sWest Bromwich||GB||5252|-199|b|
+sWest Covina||US||3407|-11794|b|
+sWest Jordan||US||4061|-11194|b|
+sWestminster||US|Colorado|3984|-10504|b|
+sWhalley||CA||4918|-12287|b|
+sWichita Falls||US||3391|-9849|b|
+sWilmersdorf||DE||5248|1332|b|
+sWilmington||US|Kuzey Karolina|3424|-7795|b|
+sWinterthur||CH||4751|872|b|
+sWoking||GB||5132|-56|b|
+sWorcester||GB||5219|-222|b|
+sWorthing||GB||5082|-38|b|
+sWuchuan||CN||2146|11077|b|
+sWushan||CN|Çongçing|3108|10988|b|
+sWuzhishan||CN||1878|10950|b|
+sWabu||KR||3759|12722|a|
+sWajir||KE||175|4006|a|
+sWakiso||UG||40|3246|a|
+sWangkui||CN||4683|12648|a|
+sWangqing||CN||4331|12976|a|
+sWaukegan||US||4236|-8784|a|
+sWedding||DE||5255|1336|a|
+sWembley||GB||5155|-30|a|
+sWest Albany||US||4268|-7378|a|
+sWest Town||US||4189|-8767|a|
+sWestminster||US|Kaliforniya|3376|-11801|a|
+sWhittier||US||3398|-11803|a|
+sWitten||DE||5144|735|a|
+sWonosari||ID||-797|11060|a|
+sWonosobo||ID||-736|10990|a|
+sWuchang||CN||4493|12716|a|
+sWukari||NG||787|978|a|
+sWa||GH||1006|-250|Z|
+sWako||JP||3579|13962|Z|
+sWaliso||ET||853|3797|Z|
+sWalvis Bay||NA||-2296|1451|Z|
+sWanju||KR||3585|12715|Z|
+sWarabi||JP||3582|13969|Z|
+sWarner Robins||US||3262|-8363|Z|
+sWarwick||US|Rhode Island|4170|-7142|Z|
+sWashim||IN||2011|7713|Z|
+sWaterford||US|Michigan|4269|-8341|Z|
+sWattenscheid||DE||5148|714|Z|
+sWaukesha||US||4301|-8823|Z|
+sWawer||PL||5220|2118|Z|
+sWelk'it'e||ET||828|3778|Z|
+sWensu||CN||4128|8024|Z|
+sWest Ridge||US||4200|-8769|Z|
+sWestland||US||4232|-8340|Z|
+sWeston-super-Mare||GB||5135|-298|Z|
+sWilhelmshaven||DE||5355|810|Z|
+sWillowdale||CA|Ontario|4377|-7940|Z|
+sWorms||DE||4963|836|Z|
+sWulong||CN|Çongçing|2932|10776|Z|
+sWusu||CN||4443|8468|Z|
+sWuyang||CN||3199|11625|Z|
+sWyoming||US|Michigan|4291|-8571|Z|
+sKaihua|wenshan city|CN||2337|10428|Y|
+sWacheng Neighborhood||CN||3378|11452|Y|
+sWadgaon Kolhati||IN||1984|7524|Y|
+sWaldorf||US||3862|-7694|Y|
+sWalnut Creek||US||3791|-12206|Y|
+sWaltham||US||4238|-7124|Y|
+sWamena||ID||-410|13895|Y|
+sWanggou||CN||3467|11649|Y|
+sWanparti||IN||1637|7807|Y|
+sWashington||GB||5490|-152|Y|
+sWaterfront Communities-The Island||CA||4363|-7938|Y|
+sWaterloo||US|Iowa|4249|-9234|Y|
+sWaterlooville||GB||5088|-103|Y|
+sWeimar||DE||5098|1133|Y|
+sWellington||US|Florida|2666|-8024|Y|
+sWenjiang||CN||2839|10456|Y|
+sWenling||CN||2838|12138|Y|
+sWesel||DE||5167|662|Y|
+sWest Allis||US||4302|-8801|Y|
+sWest Bloomfield Township||US||4257|-8338|Y|
+sWest Coon Rapids||US||4516|-9335|Y|
+sWest Des Moines||US||4158|-9371|Y|
+sWest Gulfport||US||3040|-8909|Y|
+sWest Hartford||US||4176|-7274|Y|
+sWest Hollywood||US|Florida|2602|-8018|Y|
+sWest Lynchburg||US||3740|-7918|Y|
+sWeston||US|Florida|2610|-8040|Y|
+sWidnes||GB||5336|-273|Y|
+sWik'ro||ET||1380|3960|Y|
+sWilmington||US|Delaware|3975|-7555|Y|
+sWimbledon||GB||5142|-21|Y|
+sWinneba||GH||535|-62|Y|
+sWoodbury||US|Minnesota|4492|-9296|Y|
+sWoodland Hills||US||3417|-11861|Y|
+sWrexham||GB||5305|-299|Y|
+sWrzeszcz||PL||5438|1861|Y|
+sWucheng||CN||2960|11817|Y|
+sWufeng||TW||2406|12070|Y|
+sWujing||CN||3645|11840|Y|
+sWushan||CN|Kansu|3472|10489|Y|
+sWuxi||CN|Hunan|2658|11186|Y|
+sWaiblingen||DE||4883|932|X|
+sWakefield||US|New York|4090|-7385|X|
+sWallasey||GB||5342|-306|X|
+sWanchaq||PE||-1352|-7197|X|
+sWangji||CN||3398|11775|X|
+sWanguru||KE||-68|3736|X|
+sWani||IN||2006|7895|X|
+sWari||IN||2115|7901|X|
+sWat Tha Phra||TH||1373|10048|X|
+sWaterford||IE||5226|-711|X|
+sWaterloo||SL||834|-1307|X|
+sWatsonville||US||3691|-12176|X|
+sWayne||US|New Jersey|4093|-7428|X|
+sWedi||ID||-774|11058|X|
+sWeimiao||CN||3458|11707|X|
+sWeining||CN||2685|10423|X|
+sWeleri||ID||-697|11007|X|
+sWelland||CA||4298|-7925|X|
+sWellingborough||GB||5230|-69|X|
+sWellington||ZA||-3364|1901|X|
+sWelwyn Garden City||GB||5180|-21|X|
+sWendo||ET||660|3842|X|
+sWenshang||CN||3573|11650|X|
+sWenxing||CN||2868|11288|X|
+sWest Haven||US|Connecticut|4127|-7295|X|
+sWest New York||US||4079|-7401|X|
+sWest Sacramento||US||3858|-12153|X|
+sWetzlar||DE||5056|850|X|
+sWeymouth||GB||5061|-246|X|
+sWeymouth||US||4222|-7094|X|
+sWhangarei||NZ||-3573|17432|X|
+sWheaton||US|Illinois|4187|-8811|X|
+sWhite Plains||US||4103|-7376|X|
+sWilhelmsburg||DE||5349|1001|X|
+sWillich||DE||5126|655|X|
+sWilmington||US|Kaliforniya|3378|-11826|X|
+sWinterhude||DE||5359|1001|X|
+sWoburn||CA||4377|-7923|X|
+sWokha||IN||2610|9426|X|
+sWolfenbüttel||DE||5216|1054|X|
+sWoluwe-Saint-Lambert||BE||5084|443|X|
+sWoodland||US|Kaliforniya|3868|-12177|X|
+sWulingyuan||CN||2935|11054|X|
+sWuzhen||CN||3075|12049|X|
+sWähring||AT||4823|1634|X|
+hAl Wajh Havalimanı|wajh|SA||2620|3648|W|EJH
+hAleknagik Havalimanı||US||5928|-15862|W|WKK
+hCangyuan Washan Havalimanı|lincang;washan|CN|Lincang|2328|9937|W|CWJ
+hCentral Wisconsin Havalimanı|wisconsin;mosinee|US|Mosinee|4478|-8967|W|CWA
+hCentral Wyoming Havalimanı|wyoming;riverton|US|Riverton|4306|-10846|W|RIW
+hCharles Kirkconnell Havalimanı|kirkconnell;west end|KY|West End|1969|-7988|W|CYB
+hChongqing Xiannüshan Havalimanı|xiannushan;wulong|CN|Wulong|2947|10769|W|CQW
+hDestin-Fort Walton Beach Havalimanı|valparaiso;beach;walton;fort|US|Valparaiso|3048|-8652|W|VPS
+hEros Havalimanı|windhoek|NA|Windhoek|-2260|1708|W|ERS
+hFort Wayne Havalimanı|wayne|US||4098|-8519|W|FWA
+hFort Worth Meacham Havalimanı|worth;meacham|US||3282|-9736|W|FTW
+hGeneral Wayne A. Downing Peoria Havalimanı|peoria;downing;wayne|US||4066|-8969|W|PIA
+hGlasgow Valley County Wokal Field Havalimanı|valley;county;wokal;field|US||4821|-10661|W|GGW
+hGuardia Marina Zañartu Havalimanı|puerto williams;marina;zanartu|CL|Puerto Williams|-5493|-6763|W|WPU
+hInia William Tuuta Memorial Havalimanı|tuuta;memorial;te one;william|NZ|Te One|-4381|-17647|W|CHT
+hJackson-Medgar Wiley Evers Havalimanı|wiley;medgar;evers|US||3231|-9008|W|JAN
+hL M Clayton Havalimanı|clayton;wolf point|US|Wolf Point|4809|-10557|W|OLF
+hMaroantsetra Havalimanı||MG||-1544|4969|W|WMN
+hMatahora Havalimanı|wangi wangi island|ID|Wangi-wangi Island|-529|12364|W|WNI
+hMineral Wells Havalimanı|wells|US||3278|-9806|W|MWL
+hMorgantown Walter L. Hart Field Havalimanı|field;walter;hart|US||3964|-7992|W|MGW
+hNaga Havalimanı||PH||1358|12327|W|WNP
+hNairobi Wilson Havalimanı|wilson|KE||-132|3681|W|WIL
+hNanping Wuyishan Havalimanı|wuyishan|CN||2770|11800|W|WUS
+hNewport News Williamsburg Havalimanı|williamsburg;news|US||3713|-7649|W|PHF
+hNorman Wells Havalimanı|wells|CA||6528|-12680|W|YVQ
+hNortheast Wyoming Havalimanı|wyoming;gillette|US|Gillette|4435|-10554|W|GCC
+hNoto Satoyama Havalimanı|wajima;satoyama|JP|Wajima|3729|13696|W|NTQ
+hOkinoerabu Havalimanı|wadomari|JP|Wadomari|2743|12871|W|OKE
+hPangborn Memorial Havalimanı|wenatchee;memorial|US|Wenatchee|4740|-12021|W|EAT
+hProserpine Whitsunday Coast Havalimanı|coast;whitsunday|AU||-2049|14855|W|PPP
+hPurdue University Havalimanı|west lafayette;university|US|West Lafayette|4041|-8694|W|LAF
+hQianjiang Wulingshan Havalimanı|wulingshan|CN||2951|10883|W|JIQ
+hRalph Wien Memorial Havalimanı|memorial;wien;kotzebue|US|Kotzebue|6688|-16260|W|OTZ
+hRegion of Waterloo Havalimanı|breslau;waterloo|CA|Breslau|4346|-8038|W|YKF
+hSalem-Willamette Valley Havalimanı|valley;willamette|US||4491|-12300|W|SLE
+hSalisbury Ocean City Wicomico Havalimanı|wicomico;ocean|US||3834|-7551|W|SBY
+hSantarém - Maestro Wilson Fonseca Havalimanı|maestro;fonseca;wilson|BR||-242|-5479|W|STM
+hSea- Cuxhaven Havalimanı|wurster nordseekuste;cuxhaven|DE|Wurster Nordseeküste|5377|866|W|FCN
+hShaheed Benazirabad Havalimanı|benazirabad;nawabashah|PK|Nawabashah|2622|6839|W|WNS
+hShaoyang Wugang Havalimanı|wugang|CN||2681|11064|W|WGN
+hShenandoah Valley Havalimanı|valley;weyers cave|US|Weyers Cave|3826|-7890|W|SHD
+hShiyan Wudangshan Havalimanı|wudangshan|CN||3259|11091|W|WDS
+hSouthwest Wyoming Havalimanı|wyoming;rock springs|US|Rock Springs|4159|-10907|W|RKS
+hTunggul Wulung Havalimanı|wulung;cilacap|ID|Cilacap|-765|10903|W|CXP
+hUniversity of Illinois Willard Havalimanı|savoy;illinois;willard|US|Savoy|4004|-8828|W|CMI
+sWaalwijk||NL||5168|507|W|
+hWabush Havalimanı||CA||5292|-6686|W|YWK
+hWaco Havalimanı||US||3161|-9723|W|ACT
+hWadi Al Dawasir Havalimanı|dawasir|SA||2050|4520|W|WAE
+hWagga Wagga Havalimanı|forest hill|AU|Forest Hill|-3516|14747|W|WGA
+sWaiau-Pacific Palisades||US||2140|-15795|W|
+hWaimea Kohala Havalimanı|kohala|US||2000|-15567|W|MUE
+hWainwright Havalimanı||US||7064|-15999|W|AIN
+hWajir Havalimanı||KE||173|4009|W|WJR
+sWakasugi||JP||3361|13053|W|
+hWake Island Havalimanı|island|UM||1928|16664|W|AWK
+sWakema||MM||1660|9518|W|
+hWakkanai Havalimanı||JP||4540|14180|W|WKJ
+sWalajapet||IN||1293|7937|W|
+hWalgett Havalimanı||AU||-3003|14813|W|WGE
+hWalla Walla Havalimanı||US||4609|-11829|W|ALW
+sWallsend||GB||5499|-153|W|
+hWamena Havalimanı||ID||-410|13895|W|WMX
+hWanaka Havalimanı||NZ||-4472|16925|W|WKA
+hWanganui Havalimanı||NZ||-3996|17502|W|WAG
+sWangfen||CN||3655|11838|W|
+sWankaner||IN||2261|7094|W|
+sWankyi||GH||774|-210|W|
+hWapenamanda Havalimanı||PG||-564|14389|W|WBM
+sWarin Chamrap||TH||1519|10486|W|
+sWarora||IN||2023|7900|W|
+hWarri Havalimanı|okpe|NG|Okpe|560|582|W|QRW
+sWarud||IN||2147|7827|W|
+hWarukin Havalimanı|tanta tabalong|ID|Tanta-Tabalong|-222|11544|W|TJG
+hWaterloo Havalimanı||US||4256|-9240|W|ALO
+hWatertown Havalimanı||US||4399|-7602|W|ART
+hWatertown Havalimanı||US||4491|-9715|W|ATY
+sWatsa||CD||304|2954|W|
+hWatson Lake Havalimanı|lake|CA||6012|-12882|W|YQH
+sWattrelos||FR||5070|322|W|
+hWau Havalimanı||SS||773|2798|W|WUU
+sWauwatosa||US||4305|-8801|W|
+hWaynesville-St. Robert-Forney Field Havalimanı|fort leonard wood;forney;robert;field|US|Fort Leonard Wood|3774|-9214|W|TBN
+sWebuye||KE||60|3477|W|
+sWeert||NL||5125|571|W|
+sWeiden||DE||4968|1216|W|
+hWeifang Nanyuan Havalimanı|nanyuan|CN||3665|11912|W|WEF
+hWeihai Dashuibo Havalimanı|dashuibo|CN||3719|12223|W|WEH
+sWeiji||CN||3403|11795|W|
+sWeinheim||DE||4955|867|W|
+hWeipa Havalimanı||AU||-1268|14192|W|WEI
+sWeißensee||DE||5256|1347|W|
+sWejherowo||PL||5461|1824|W|
+hWelwitschia Mirabilis Havalimanı|mocamedes;mossamedes;mirabilis|AO|Mossamedes|-1526|1215|W|MSZ
+sWerota||ET||1192|3770|W|
+sWerribee||AU||-3790|14467|W|
+sWesley Chapel||US|Florida|2824|-8233|W|
+sWesselsbron||ZA||-2785|2637|W|
+sWest Babylon||US||4072|-7335|W|
+sWest End||CA||4928|-12313|W|
+sWest Lafayette||US||4043|-8691|W|
+sWest Orange||US||4080|-7424|W|
+sWest Seneca||US||4285|-7880|W|
+sWest Vancouver||CA||4933|-12316|W|
+hWestchester County Havalimanı|county;white plains|US|White Plains|4107|-7371|W|HPN
+hWesterland Sylt Havalimanı|sylt|DE||5491|834|W|GWT
+hWesterly State Havalimanı|state|US||4135|-7180|W|WST
+hWestern Neb. Rgnl Havalimanı|rgnl;scottsbluff|US|Scottsbluff|4187|-10360|W|BFF
+hWestport Havalimanı||NZ||-4174|17158|W|WSZ
+hWewak Havalimanı||PG||-358|14367|W|WWK
+hWhakatāne Havalimanı||NZ||-3792|17692|W|WHK
+sWhanganui|wanganui|NZ||-3993|17505|W|
+hWhangarei Havalimanı||NZ||-3577|17436|W|WRE
+sWharton||US|Pensilvanya|3993|-7516|W|
+sWheaton||US|Maryland|3904|-7706|W|
+sWhitchurch-Stouffville||CA||4400|-7932|W|
+hWhitecourt Havalimanı||CA||5414|-11579|W|YZU
+hWhitegrass Havalimanı|tanna island|VU|Tanna Island|-1946|16922|W|TAH
+hWhitehorse Havalimanı||CA||6071|-13507|W|YXY
+sWhitman||US|Pensilvanya|3992|-7516|W|
+hWhyalla Havalimanı||AU||-3306|13751|W|WYA
+hWiarton Havalimanı||CA||4475|-8111|W|YVV
+hWichita Dwight D. Eisenhower National Havalimanı|national;dwight;eisenhower|US||3765|-9743|W|ICT
+hWichita Falls Havalimanı|falls|US||3399|-9849|W|SPS
+hWick John O'Groats Havalimanı|groats|GB||5846|-309|W|WIC
+sWiener Neustadt||AT||4780|1623|W|
+hWiley Post Will Rogers Memorial Havalimanı|post;utqiagvik;memorial;will;rogers|US|Utqiaġvik|7129|-15677|W|BRW
+hWilkes-Barre Havalimanı|wilkes barre scranton;barre|US|Wilkes-Barre/Scranton|4134|-7572|W|AVP
+sWillenhall||GB||5259|-206|W|
+sWillesden||GB||5153|-23|W|
+hWilliams Lake Havalimanı|lake|CA||5218|-12205|W|YWL
+hWilliamsport Havalimanı||US||4124|-7692|W|IPT
+hWilliston Basin Havalimanı|basin|US||4826|-10375|W|XWA
+sWillowdale East||CA||4377|-7940|W|
+hWilmington Havalimanı||US||3968|-7561|W|ILG
+hWilmington Havalimanı||US||3427|-7791|W|ILM
+sWilson||US|Kuzey Karolina|3572|-7792|W|
+hWiluna Havalimanı||AU||-2663|12022|W|WUN
+sWinchester||GB||5107|-132|W|
+hWindorah Havalimanı||AU||-2541|14267|W|WNR
+sWinnetka||US|Kaliforniya|3421|-11857|W|
+hWinton Havalimanı||AU||-2236|14309|W|WIN
+sWismar||DE||5389|1146|W|
+sWodzisław Śląski||PL||5000|1847|W|
+sWoerden||NL||5208|488|W|
+sWolmaransstad||ZA||-2720|2598|W|
+sWong Sawang||TH||1382|10052|W|
+hWonju Havalimanı||KR||3744|12796|W|WJU
+hWonsan Kalma Havalimanı|kalma|KP||3917|12749|W|WOS
+hWoodbourne Havalimanı|blenheim|NZ|Blenheim|-4152|17387|W|BHE
+hWorcester Havalimanı||US||4227|-7188|W|ORH
+sWorksop||GB||5330|-112|W|
+hWrangell Havalimanı||US||5648|-13237|W|WRG
+hWudalianchi Dedu Havalimanı|dedu;heihe|CN|Heihe|4844|12613|W|DTU
+hWuhai Havalimanı||CN||3979|10680|W|WUA
+hWuhu Xuanzhou Havalimanı|xuanzhou|CN||3110|11867|W|WHA
+hWuzhou Xijiang Havalimanı|xijiang;tangbu|CN|Tangbu|2340|11109|W|WUZ
+sWylie||US||3302|-9654|W|
+hWynyard Havalimanı|burnie|AU|Burnie|-4100|14573|W|BWT
+hXingyi Wanfenglin Havalimanı|wanfenglin|CN||2508|10496|W|ACX
+hYellowstone Havalimanı|west yellowstone|US|West Yellowstone|4469|-11112|W|WYS
+hYibin Wuliangye Havalimanı|wuliangye|CN||2886|10453|W|YBP
+hZunyi Maotai Havalimanı|maotai|CN||2796|10644|W|WMT
+sWadi||IN||1705|7699|V|
+sWai||IN||1795|7389|V|
+sWaingapu|kota waingapu|ID||-966|12026|V|
+sWaipahu||US||2139|-15801|V|
+sWake Forest||US||3598|-7851|V|
+sWanadongri||IN||2109|7897|V|
+sWangyuan||CN||3838|10627|V|
+sWaregem||BE||5089|343|V|
+sWarendorf||DE||5195|799|V|
+sWarren||US|Ohio|4124|-8082|V|
+sWarwick||GB||5228|-158|V|
+sWashinomiya||JP||3610|13966|V|
+sWashuk||PK||2773|6481|V|
+sWausau||US||4496|-8963|V|
+sWayao||CN||3438|11823|V|
+sWeituo||CN||3004|10615|V|
+sWeixinghu||CN||2924|10588|V|
+sWeißenfels||DE||5120|1197|V|
+sWelisara||LK||703|7990|V|
+sWelling||GB||5146|11|V|
+sWenquan||CN|Çongçing|3136|10852|V|
+sWermelskirchen||DE||5114|722|V|
+sWeslaco||US||2616|-9799|V|
+sWest Bridgford||GB||5293|-113|V|
+sWest Hills||US|Kaliforniya|3420|-11864|V|
+sWest Hollywood||US|Kaliforniya|3409|-11836|V|
+sWest Oak Lane||US||4007|-7517|V|
+sWest Torrington||US||4182|-7314|V|
+sWestend||DE||5252|1328|V|
+sWesterville||US||4013|-8293|V|
+sWestfield||US|Indiana|4004|-8613|V|
+sWestfield||US|Massachusetts|4213|-7275|V|
+sWete||TZ||-506|3973|V|
+sWhampoa||HK||2231|11419|V|
+sWheeling||US|Illinois|4214|-8793|V|
+sWhitestone||US||4079|-7382|V|
+sWhitley Bay||GB||5504|-145|V|
+sWhitney||US||3610|-11504|V|
+sWichian Buri||TH||1566|10111|V|
+sWichit||TH||789|9839|V|
+sWigston Magna||GB||5258|-109|V|
+sWildwood||US|Missouri|3858|-9066|V|
+sWilhelmstadt||DE||5252|1319|V|
+sWilkes-Barre||US||4125|-7588|V|
+sWillowbrook||US|Kaliforniya|3392|-11826|V|
+sWilrijk||BE||5117|440|V|
+sWinter Garden||US||2857|-8159|V|
+sWinter Haven||US||2802|-8173|V|
+sWiradesa||ID||-689|10962|V|
+sWoburn||US||4248|-7115|V|
+sWodonga||AU||-3612|14689|V|
+sWokingham||GB||5141|-84|V|
+sWonopringgo||ID||-698|10962|V|
+sWoodhaven||US|New York|4069|-7386|V|
+sWoodlawn||US|Maryland|3932|-7673|V|
+sWoodside||US|New York|4075|-7391|V|
+sWoodstock||CA|Ontario|4313|-8075|V|
+sWoonsocket||US||4200|-7151|V|
+sWołomin||PL||5234|2124|V|
+sWuduan||CN||3457|11710|V|
+sWum||CM||638|1007|V|
+sWunstorf||DE||5242|944|V|
+sWürselen||DE||5082|613|V|
+sWłochy||PL||5218|2095|V|
+sWageningen||NL||5197|567|U|
+sWakkanai||JP||4541|14167|U|
+sWalkden||GB||5352|-240|U|
+sWalla Walla||US||4606|-11834|U|
+sWalnut||US||3402|-11787|U|
+sWaltrop||DE||5162|740|U|
+sWanghong||CN||3821|10622|U|
+sWangon||ID||-752|10905|U|
+sWaris Aliganj||IN||2502|8564|U|
+sWarrnambool||AU||-3838|14249|U|
+sWashwood Heath||GB||5250|-183|U|
+sWatari||JP||3803|14085|U|
+sWatertown||US|Massachusetts|4237|-7118|U|
+sWattala||LK||699|7989|U|
+sWavre||BE||5072|460|U|
+sWaxahachie||US||3239|-9685|U|
+sWayne||US|Pensilvanya|4004|-7539|U|
+sWedel||DE||5358|970|U|
+sWednesfield||GB||5260|-209|U|
+sWeil am Rhein||DE||4759|762|U|
+sWelench'iti||ET||867|3943|U|
+sWembesi||ZA||-2905|2978|U|
+sWenatchee||US||4742|-12031|U|
+sWenfeng||CN||3140|10923|U|
+sWentzville||US||3881|-9085|U|
+sWenxian Chengguanzhen||CN||3295|10468|U|
+sWerl||DE||5155|791|U|
+sWerne||DE||5166|763|U|
+sWernigerode||DE||5184|1078|U|
+sWesseling||DE||5083|697|U|
+sWest Bend||US||4343|-8818|U|
+sWest Englewood||US||4178|-8767|U|
+sWest Fargo||US||4687|-9690|U|
+sWest Humber-Clairville||CA||4372|-7960|U|
+sWest Lake Sammamish||US||4758|-12210|U|
+sWest Lawn||US||4177|-8772|U|
+sWest Little River||US||2586|-8024|U|
+sWest Roxbury||US||4228|-7115|U|
+sWest Village||US||4073|-7401|U|
+sWest Warwick||US||4170|-7152|U|
+sWestfield||US|New Jersey|4066|-7435|U|
+sWestlake||US||4146|-8192|U|
+sWestmont||US|Kaliforniya|3394|-11830|U|
+sWevelgem||BE||5080|317|U|
+sWheat Ridge||US||3977|-10508|U|
+sWhitstable||GB||5136|103|U|
+sWhittlesea||ZA||-3218|2682|U|
+sWijchen||NL||5181|572|U|
+sWildomar||US||3360|-11728|U|
+sWilliamsburg||US|New York|4071|-7395|U|
+sWillingboro||US||4003|-7487|U|
+sWilloughby||CA||4913|-12268|U|
+sWindsor||GB||5148|-60|U|
+sWindsor||US|Colorado|4048|-10490|U|
+sWinsen||DE|Aşağı Saksonya|5336|1021|U|
+sWinsford||GB||5319|-252|U|
+sWinter Springs||US||2870|-8131|U|
+sWisbech||GB||5267|16|U|
+sWishaw||GB||5577|-392|U|
+sWobulenzi||UG||73|3251|U|
+sWoodridge||US|Illinois|4175|-8805|U|
+sWudalike||CN||3836|7713|U|
+sWuhe||CN||2486|9867|U|
+sWujia||CN|Çongçing|2963|10539|U|
+sWundwin||MM||2109|9603|U|
+sWushan||CN|Şantung|3625|11884|U|
+sWuying||CN||3501|10590|U|
+sWacha||ET||715|3582|T|
+sWadayama||JP||3532|13487|T|
+sWaddinxveen||NL||5204|465|T|
+sWadgaon||IN|Maharaştra|1684|7431|T|
+sWaegwan||KR||3599|12840|T|
+sWah Fu||HK||2225|11414|T|
+sWaka||ET||707|3717|T|
+sWalnut Grove||CA||4916|-12264|T|
+sWalwadi||IN||2092|7476|T|
+sWamba||NG||894|860|T|
+sWanaraja||ID||-717|10798|T|
+sWangaratta||AU||-3636|14632|T|
+sWangen||DE||4769|983|T|
+sWangu||CN||2968|10594|T|
+sWaraseoni||IN||2176|8004|T|
+sWarstein||DE||5144|835|T|
+sWasco||US|Kaliforniya|3559|-11934|T|
+sWassenaar||NL||5215|440|T|
+sWatamu||KE||-335|4002|T|
+sWaterloo||BE||5071|440|T|
+sWatertown||US|New York|4397|-7591|T|
+sWałcz||PL||5328|1647|T|
+sWeatherford||US|Teksas|3276|-9780|T|
+sWegberg||DE||5114|628|T|
+sWeidian||CN||3510|10557|T|
+sWeinstadt-Endersbach||DE||4881|936|T|
+sWeiterstadt||DE||4990|859|T|
+sWelahan||ID||-680|11072|T|
+sWelingara||GM||1340|-1667|T|
+sWellesley||US||4230|-7129|T|
+sWersten||DE||5118|681|T|
+sWest Chicago||US||4188|-8820|T|
+sWest Elkridge||US||3921|-7673|T|
+sWest Falls Church||US||3886|-7719|T|
+sWest Hill||CA||4377|-7918|T|
+sWest Islip||US||4071|-7331|T|
+sWest Kelowna||CA||4986|-11958|T|
+sWest Linn||US||4537|-12261|T|
+sWest Milford||US||4113|-7437|T|
+sWest Scarborough||US||4357|-7039|T|
+sWest Springfield||US|Massachusetts|4211|-7262|T|
+sWest Whittier-Los Nietos||US||3398|-11807|T|
+sWestchester||US|Florida|2575|-8033|T|
+sWesthoughton||GB||5355|-252|T|
+sWestminster-Branson||CA||4378|-7945|T|
+sWestport||US||4114|-7336|T|
+sWethersfield||US||4171|-7265|T|
+sWetter||DE|Kuzey Ren-Vestfalya|5139|739|T|
+sWexford/Maryvale||CA||4375|-7930|T|
+sWhampoa Garden||HK||2231|11419|T|
+sWheeling||US|Batı Virginia|4006|-8072|T|
+sWhite River||ZA||-2533|3101|T|
+sWhitehorse||CA||6072|-13505|T|
+sWickford||GB||5161|52|T|
+sWiehl||DE||5095|755|T|
+sWierden||NL||5236|659|T|
+sWiesloch||DE||4930|870|T|
+sWilliamsport||US||4124|-7700|T|
+sWilliston||US|Kuzey Dakota|4815|-10362|T|
+sWilmette||US||4207|-8772|T|
+sWilmslow||GB||5333|-223|T|
+sWinchester||US|Virjinya|3919|-7816|T|
+sWinchester||US|Nevada|3613|-11512|T|
+sWindsor||US|Connecticut|4185|-7264|T|
+sWindsor||US|Kaliforniya|3855|-12282|T|
+sWinnenden||DE||4888|940|T|
+sWinona||US||4405|-9164|T|
+sWinter Park||US||2860|-8134|T|
+sWinterswijk||NL||5197|672|T|
+sWitham||GB||5180|64|T|
+sWitney||GB||5178|-149|T|
+sWittenberg||DE||5187|1265|T|
+sWongsorejo||ID||-799|11440|T|
+sWonji||ET||845|3922|T|
+sWood Green||GB||5160|-12|T|
+sWoodstock||US|Georgia|3410|-8452|T|
+sWooster||US||4081|-8194|T|
+sWorabe||ET||785|3819|T|
+sWrześnia||PL||5233|1757|T|
+sWuma||CN|Çongçing|3085|10938|T|
+sWutan||CN||2926|10606|T|
+sWyszków||PL||5259|2146|T|
+sWągrowiec||PL||5281|1720|T|
+sWaal||ET||689|4622|S|
+sWadsworth||US||4103|-8173|S|
+sWahiawā-Whitmore||US||2151|-15803|S|
+sWaisai||ID||-24|13051|S|
+sWajima||JP||3740|13690|S|
+sWakefield||US|Massachusetts|4251|-7107|S|
+sWaldkraiburg||DE||4821|1240|S|
+sWaldshut-Tiengen||DE||4762|822|S|
+sWalin||NP||2798|8376|S|
+sWalker||US|Michigan|4300|-8577|S|
+sWallenhorst||DE||5235|802|S|
+sWalsrode||DE||5286|959|S|
+sWaltham Abbey||GB||5169|0|S|
+sWalton-on-Thames||GB||5139|-41|S|
+sWangpu||CN||3506|10544|S|
+sWangwu||CN||1966|10929|S|
+sWangyin||CN||3483|10576|S|
+sWanlaweyn||SO||262|4489|S|
+sWanshun||CN||3004|10697|S|
+sWarburg||DE||5149|915|S|
+sWaren||DE||5352|1268|S|
+sWarnes||BO||-1752|-6317|S|
+sWasco||US|Illinois|4194|-8840|S|
+sWashington||US|Utah|3713|-11351|S|
+sWatauga||US||3286|-9725|S|
+sWaterdown||CA||4333|-7988|S|
+sWatermael-Boitsfort||BE||5080|441|S|
+sWatertown||US|Güney Dakota|4490|-9712|S|
+sWatertown||US|Wisconsin|4319|-8873|S|
+sWaverly||US|Michigan|4274|-8462|S|
+sWaw||MM||1748|9668|S|
+sWaynesboro||US|Virjinya|3807|-7889|S|
+sWebster Groves||US||3859|-9036|S|
+sWegeda||ET||1122|3836|S|
+sWeilheim||DE||4784|1115|S|
+sWeingarten||DE|Baden-Württemberg|4781|964|S|
+sWekiwa Springs||US||2870|-8143|S|
+sWeligama||LK||598|8043|S|
+sWellington||GB||5270|-252|S|
+sWenago||ET||632|3827|S|
+sWenceslau Guimarães||BR||-1369|-3948|S|
+sWendou Borou||GN||1143|-1388|S|
+sWerder||DE||5238|1293|S|
+sWertheim||DE||4976|951|S|
+sWest Carson||US||3382|-11829|S|
+sWest Memphis||US||3515|-9018|S|
+sWest Odessa||US||3184|-10250|S|
+sWest Pensacola||US||3043|-8728|S|
+sWest Puente Valley||US||3405|-11797|S|
+sWest Springfield||US|Virjinya|3877|-7722|S|
+sWest and East Lealman||US||2782|-8269|S|
+sWestchase||US||2806|-8261|S|
+sWesterlo||BE||5109|492|S|
+sWesterstede||DE||5326|793|S|
+sWestford||US||4258|-7144|S|
+sWestmont||US|Illinois|4180|-8798|S|
+sWestpark||US||3369|-11781|S|
+sWetteren||BE||5101|388|S|
+sWetzikon||CH||4733|880|S|
+sWexford||IE||5233|-646|S|
+sWhite Bear Lake||US||4508|-9301|S|
+sWhite Rock||CA||4902|-12280|S|
+sWhitefield||GB||5355|-230|S|
+sWhitehall Township||US||4067|-7550|S|
+sWhitehaven||GB||5455|-358|S|
+sWieluń||PL||5122|1857|S|
+sWil||CH||4746|905|S|
+sWillebroek||BE||5106|436|S|
+sWilliamnagar||IN||2550|9062|S|
+sWilloughby||US||4164|-8141|S|
+sWillowridge-Martingrove-Richview||CA||4368|-7955|S|
+sWilmington||US|Massachusetts|4255|-7117|S|
+sWilnsdorf||DE||5082|810|S|
+sWilsonville||US||4530|-12277|S|
+sWinchester||US|Massachusetts|4245|-7114|S|
+sWindham||US|Connecticut|4170|-7216|S|
+sWipperfürth||DE||5112|740|S|
+sWissinoming||US||4002|-7506|S|
+sWittenau||DE||5259|1332|S|
+sWittmund||DE||5358|778|S|
+sWofo||CN||2991|10579|S|
+sWolfen||DE||5166|1227|S|
+sWolfsberg||AT||4684|1484|S|
+sWollert||AU||-3758|14503|S|
+sWondelgem||BE||5109|371|S|
+sWoodbridge||US|Kaliforniya|3368|-11779|S|
+sWoodburn||US|Oregon|4514|-12286|S|
+sWoodford Green||GB||5161|2|S|
+sWoodlawn||US|Illinois|4178|-8760|S|
+sWoodstock||US|Illinois|4231|-8845|S|
+sWorkington||GB||5464|-354|S|
+sWright||US||3046|-8664|S|
+sWrzeszcz Dolny||PL||5438|1861|S|
+sWu Kai Sha||HK||2243|11424|S|
+sWudil||NG||1181|884|S|
+sWuling||CN||3051|10826|S|
+sWyandotte||US||4221|-8315|S|
+sWachtberg||DE||5063|710|R|
+sWade Hampton||US||3490|-8233|R|
+sWadgassen||DE||4927|678|R|
+sWadowice||PL||4988|1949|R|
+sWaghäusel||DE||4925|851|R|
+sWaikīkī||US||2129|-15784|R|
+sWaina||CN||3321|10505|R|
+sWainuiomata||NZ||-4127|17495|R|
+sWakabayashi||JP||3565|13966|R|
+sWaldbröl||DE||5088|762|R|
+sWaldkirch||DE||4810|796|R|
+sWallingford Center||US||4145|-7282|R|
+sWallington||GB||5136|-15|R|
+sWaluj Buzurg||IN||1980|7523|R|
+sWandlitz||DE||5274|1346|R|
+sWangyao||CN|Kansu|3488|10554|R|
+sWanqiao Zhen||CN||2579|10012|R|
+sWantagh||US||4068|-7351|R|
+sWantirna South||AU||-3788|14522|R|
+sWarah||PK||2745|6780|R|
+sWarragul||AU||-3816|14593|R|
+sWarrensburg||US||3876|-9374|R|
+sWarrenton||ZA||-2811|2485|R|
+sWasaga Beach||CA||4452|-8002|R|
+sWasquehal||FR||5067|313|R|
+sWaterford||US|Connecticut|4134|-7214|R|
+sWatté||CI||494|-678|R|
+sWaukee||US||4161|-9389|R|
+sWazirganj||IN||2821|7906|R|
+sWealdstone||GB||5160|-34|R|
+sWednesbury||GB||5255|-202|R|
+sWeil der Stadt||DE||4875|887|R|
+sWeir||IN||2702|7718|R|
+sWeirton||US||4042|-8059|R|
+sWeirton Heights||US||4041|-8054|R|
+sWeiwu'eryuqiwen||CN||4376|8186|R|
+sWeißenburg in Bayern||DE||4903|1097|R|
+sWelgelegen||SR||584|-5522|R|
+sWellington||IN||1137|7678|R|
+sWenceslau Braz||BR||-2387|-4980|R|
+sWenheng||CN||2567|11675|R|
+sWenquan||CN|Kansu|3465|10505|R|
+sWerdau||DE||5074|1238|R|
+sWerdohl||DE||5126|777|R|
+sWere Ilu||ET||1059|3944|R|
+sWesoła||PL||5225|2122|R|
+sWest Chester||US||3996|-7561|R|
+sWest Elsdon||US||4179|-8772|R|
+sWest Hempstead||US||4070|-7365|R|
+sWest Lake Stevens||US||4799|-12210|R|
+sWest Melbourne||US||2807|-8065|R|
+sWest Mifflin||US||4036|-7987|R|
+sWest Molesey||GB||5140|-38|R|
+sWest Saint Paul||US||4492|-9310|R|
+sWestbrook||US||4368|-7037|R|
+sWesterly||US||4138|-7183|R|
+sWestminster||US|Maryland|3958|-7700|R|
+sWestmount||CA|Québec|4548|-7360|R|
+sWeston||CA||4370|-7952|R|
+sWestwood Plateau||CA||4930|-12279|R|
+sWettingen||CH||4747|833|R|
+sWewak||PG||-355|14363|R|
+sWeybridge||GB||5137|-46|R|
+sWhakatane||NZ||-3796|17699|R|
+sWheelers Hill||AU||-3790|14518|R|
+sWhite Oak||US|Ohio|3921|-8460|R|
+sWhitehall||US|Ohio|3997|-8289|R|
+sWhyalla||AU||-3303|13756|R|
+sWieliczka||PL||4999|2006|R|
+sWildeshausen||DE||5289|843|R|
+sWilletton||AU||-3205|11589|R|
+sWillmar||US||4512|-9504|R|
+sWilten||AT||4726|1139|R|
+sWilton||US|Connecticut|4120|-7344|R|
+sWinchester||US|Kentucky|3799|-8418|R|
+sWinschoten||NL||5314|703|R|
+sWinter Gardens||US||3283|-11693|R|
+sWisch||NL||5193|642|R|
+sWisconsin Rapids||US||4438|-8982|R|
+sWiset Chaichan||TH||1460|10034|R|
+sWittenberge||DE||5300|1175|R|
+sWittlich||DE||4999|689|R|
+sWollongong city centre||AU||-3443|15089|R|
+sWoodbridge||US|New Jersey|4056|-7428|R|
+sWoodlawn||CA||4468|-6353|R|
+sWoodlawn||US|Virjinya|3872|-7713|R|
+sWoodrow||US||4054|-7419|R|
+sWote||KE||-178|3763|R|
+sWrzeszcz Górny||PL||5438|1860|R|
+sWujian||CN||2918|10583|R|
+sWuqiao||CN||3078|10846|R|
+sWushan||CN|Çongçing|3094|10795|R|
+sWushipai||CN||2252|11391|R|
+sWutongshu||CN||3818|10628|R|
+sWyndham Vale||AU||-3789|14462|R|
+sWîhkwêntôwin||CA||5354|-11352|R|
+sWülfrath||DE||5128|704|R|
+sWadern||DE||4954|689|Q|
+sWadi Utbah||LY||2610|1356|Q|
+sWahiawā||US||2150|-15802|Q|
+sWahroonga||AU||-3372|15112|Q|
+sWailuku||US||2089|-15651|Q|
+sWakaf Baharu||MY||612|10220|Q|
+sWakimachi||JP||3407|13415|Q|
+sWakuya||JP||3854|14113|Q|
+sWalcourt||BE||5025|444|Q|
+sWallingford||US||4146|-7282|Q|
+sWalnut Park||US||3397|-11823|Q|
+sWalton-on-the-Naze||GB||5185|127|Q|
+sWamba|wamba territory|CD||215|2799|Q|
+sWang Nam Yen||TH||1350|10218|Q|
+sWang Noi||TH||1423|10072|Q|
+sWang Saphung||TH||1730|10177|Q|
+sWang Tau Hom||HK||2234|11419|Q|
+sWang Tau Hom Estate||HK||2234|11419|Q|
+sWangjia||CN|Çongçing|2977|10670|Q|
+sWanmu||CN||2863|10850|Q|
+sWanshui||CN||2674|10799|Q|
+sWao||PH||768|12467|Q|
+sWardenburg||DE||5306|820|Q|
+sWare||GB||5181|-3|Q|
+sWarichaphum||TH||1729|10364|Q|
+sWarminster||GB||5120|-218|Q|
+sWarren Township||US||4061|-7452|Q|
+sWarwick||AU||-2822|15203|Q|
+sWashington||US|Illinois|4070|-8941|Q|
+sWashougal||US||4558|-12235|Q|
+sWassenberg||DE||5110|615|Q|
+sWaterville||US|Maine|4455|-6963|Q|
+sWath upon Dearne||GB||5350|-135|Q|
+sWayne||US|Michigan|4228|-8339|Q|
+sWeener||DE||5317|735|Q|
+sWeesp||NL||5231|504|Q|
+sWeg naar Zee||SR||587|-5521|Q|
+sWeilerswist||DE||5075|685|Q|
+sWels||AT||4817|1403|Q|
+sWendelstein||DE||4935|1115|Q|
+sWendlingen am Neckar||DE||4867|938|Q|
+sWenji||ET||845|3928|Q|
+sWervik||BE||5078|304|Q|
+sWest Bay||KY||1938|-8139|Q|
+sWest Columbia||US||3399|-8107|Q|
+sWest Ealing||GB||5151|-32|Q|
+sWest Garfield Park||US||4188|-8773|Q|
+sWest Ham||GB||5153|2|Q|
+sWest Park||US||2598|-8020|Q|
+sWest Pennant Hills||AU||-3375|15105|Q|
+sWest University Place||US||2972|-9543|Q|
+sWestbury||GB||5126|-219|Q|
+sWestbury||US||4076|-7359|Q|
+sWestchester||US|Illinois|4185|-8788|Q|
+sWestmead||AU||-3380|15099|Q|
+sWeston||US|Wisconsin|4489|-8955|Q|
+sWetzelsdorf||AT||4705|1540|Q|
+sWhickham||GB||5495|-168|Q|
+sWhite Oak||US|Maryland|3904|-7699|Q|
+sWhite Settlement||US||3276|-9746|Q|
+sWickede||DE|Kuzey Ren-Vestfalya|5153|762|Q|
+sWijk bij Duurstede||NL||5197|534|Q|
+sWilkinsburg||US||4044|-7988|Q|
+sWilliamsburg||US|Virjinya|3727|-7671|Q|
+sWilliamstown||US||3969|-7500|Q|
+sWillimantic||US||4171|-7221|Q|
+sWillow Grove||US||4014|-7512|Q|
+sWillowdale West||CA||4377|-7943|Q|
+sWilmington Island||US||3200|-8097|Q|
+sWilton||US|New York|4318|-7374|Q|
+sWimborne Minster||GB||5078|-198|Q|
+sWinburg||ZA||-2852|2701|Q|
+sWinder||US||3399|-8372|Q|
+sWinnie Mandela|brandfort|ZA||-2870|2646|Q|
+sWinthrop||US||4238|-7098|Q|
+sWittenheim||FR||4781|733|Q|
+sWittstock||DE||5316|1248|Q|
+sWitzenhausen||DE||5134|986|Q|
+sWo Che||HK||2239|11419|Q|
+sWolcott||US||4160|-7299|Q|
+sWolf Trap||US||3894|-7729|Q|
+sWolfratshausen||DE||4791|1142|Q|
+sWombwell||GB||5352|-140|Q|
+sWong Chuk Hang||HK||2224|11417|Q|
+sWoodmere||US|New York|4063|-7371|Q|
+sWorcester Park||GB||5138|-24|Q|
+sWu'erqi||CN||3732|7956|Q|
+sWudong||CN||3021|10734|Q|
+sWujia||CN|Guangxi Zhuang Özerk Bölgesi|2177|10903|Q|
+sWurzen||DE||5137|1274|Q|
+sWyckoff||US||4101|-7417|Q|
+sWörth am Rhein||DE||4905|826|Q|
+sWadgaon||IN|Maharaştra|1874|7364|P|
+sWadi Halfa||SD||2180|3137|P|
+sWadi Musa||JO||3032|3548|P|
+sWadi al-Joz||PS||3179|3524|P|
+sWaeng||TH||1630|10398|P|
+sWah Kwai||HK||2225|11414|P|
+sWaianae||US||2144|-15819|P|
+sWaikanae||NZ||-4088|17507|P|
+sWaimalu||US||2139|-15794|P|
+sWake||JP||3481|13414|P|
+sWalajabad||IN||1279|7982|P|
+sWallan||AU||-3742|14498|P|
+sWalldorf||DE||4931|864|P|
+sWalsh Acres-Lakeridge-Garden Ridge||CA||5050|-10466|P|
+sWalébo||CI||558|-683|P|
+sWanaka||NZ||-4470|16915|P|
+sWanderley||BR||-1212|-4389|P|
+sWangoi||IN||2467|9390|P|
+sWanseko||UG||218|3138|P|
+sWantage||GB||5159|-143|P|
+sWantirna||AU||-3785|14522|P|
+sWanze||BE||5054|521|P|
+sWarden||ZA||-2785|2897|P|
+sWaremme||BE||5070|526|P|
+sWarrensville Heights||US||4144|-8154|P|
+sWarrenville||US||4182|-8817|P|
+sWarrington||US||3038|-8727|P|
+sWarsaw||US||4124|-8585|P|
+sWashington||US|Missouri|3856|-9101|P|
+sWashington||US|Pensilvanya|4017|-8025|P|
+sWashington Court House||US||3954|-8344|P|
+sWashington Square||US||3995|-7516|P|
+sWat Arun||TH||1374|10049|P|
+sWattignies||FR||5059|304|P|
+sWau||PG||-734|14672|P|
+sWauconda||US||4226|-8814|P|
+sWaunakee||US||4319|-8946|P|
+sWavertree||GB||5340|-292|P|
+sWawarsing||US||4176|-7436|P|
+sWaxhaw||US||3492|-8074|P|
+sWaycross||US||3121|-8236|P|
+sWayland||US||4236|-7136|P|
+sWeehawken||US||4077|-7402|P|
+sWehr||DE||4763|790|P|
+sWeigelstown||US||3998|-7682|P|
+sWeilburg||DE||5048|826|P|
+sWeilong||CN||2962|10601|P|
+sWeißenhorn||DE||4831|1016|P|
+sWeißwasser||DE||5150|1464|P|
+sWelby||US||3984|-10496|P|
+sWemmel||BE||5091|431|P|
+sWendong||CN||2317|9990|P|
+sWendouree||AU||-3753|14383|P|
+sWennigsen||DE||5227|957|P|
+sWeno||FM||745|15184|P|
+sWest Carrollton City||US||3967|-8425|P|
+sWest Clayton||CA||4913|-12272|P|
+sWest Derby||GB||5343|-291|P|
+sWest Drayton||GB||5150|-47|P|
+sWest End||BS||2669|-7898|P|
+sWest Freehold||US||4024|-7430|P|
+sWest Monroe||US||3252|-9215|P|
+sWest Mount Airy||US||4005|-7520|P|
+sWest Nipissing||CA||4637|-7992|P|
+sWest Norriton||US||4013|-7538|P|
+sWest Point Grey||CA||4927|-12320|P|
+sWest Richland||US||4630|-11936|P|
+sWest Ryde||AU||-3381|15107|P|
+sWest Valley||US||4659|-12061|P|
+sWest Watford||GB||5166|-42|P|
+sWest Wickham||GB||5137|-2|P|
+sWest Wodonga||AU||-3612|14685|P|
+sWestern Springs||US||4181|-8790|P|
+sWestwood||US|Massachusetts|4221|-7122|P|
+sWetherby||GB||5393|-139|P|
+sWettbergen||DE||5233|969|P|
+sWezembeek-Oppem||BE||5084|449|P|
+sWezep||NL||5246|600|P|
+sWhiston||GB||5342|-279|P|
+sWhitby||GB||5449|-61|P|
+sWhitchurch||GB|Cardiff|5151|-322|P|
+sWhite Center||US||4752|-12235|P|
+sWhitechapel||GB||5151|-7|P|
+sWhitefish Bay||US||4311|-8790|P|
+sWhitehall||US|Pensilvanya|4036|-7999|P|
+sWhitewater||US||4283|-8873|P|
+sWhitman||US|Massachusetts|4208|-7094|P|
+sWhittlesey||GB||5256|-13|P|
+sWicklow||IE||5298|-605|P|
+sWiefelstede||DE||5326|812|P|
+sWiesmoor||DE||5342|774|P|
+sWilanów||PL||5216|2109|P|
+sWilliams Lake||CA|Britanya Kolumbiyası|5214|-12214|P|
+sWilliamstown||AU||-3786|14490|P|
+sWillowick||US||4163|-8147|P|
+sWilsdruff||DE||5105|1354|P|
+sWindham||US|New Hampshire|4280|-7130|P|
+sWingene||BE||5106|327|P|
+sWinkler||CA||4918|-9794|P|
+sWinsen||DE|Aşağı Saksonya|5268|991|P|
+sWinterberg||DE||5119|853|P|
+sWixom||US||4252|-8354|P|
+sWohlen||CH|Aargau|4735|828|P|
+sWoippy||FR||4915|615|P|
+sWolfhagen||DE||5133|917|P|
+sWolgast||DE||5405|1377|P|
+sWolseley||ZA||-3341|1920|P|
+sWolsztyn||PL||5212|1612|P|
+sWolvega||NL||5288|600|P|
+sWombourne||GB||5253|-218|P|
+sWood Dale||US||4196|-8798|P|
+sWoodcrest||US||3388|-11736|P|
+sWoodward||US||3643|-9939|P|
+sWoolston||GB||5089|-138|P|
+sWoolton||GB||5337|-287|P|
+sWorld's End||GB||5166|-11|P|
+sWormer||NL||5250|481|P|
+sWorthi||IN||2124|7964|P|
+sWorthington||US|Minnesota|4362|-9560|P|
+sWorthington||US|Ohio|4009|-8302|P|
+sWschowa||PL||5181|1632|P|
+sWu King||HK||2238|11397|P|
+sWujiahe||CN||3467|10524|P|
+sWurno||NG||1329|542|P|
+sWuustwezel||BE||5139|460|P|
+sWychwood||CA||4368|-7942|P|
+sWykagyl||US||4094|-7380|P|
+sWynnum||AU||-2745|15316|P|
+sWädenswil||CH||4723|867|P|
+sWörgl||AT||4749|1206|P|
+sWąbrzeźno||PL||5328|1895|P|
+sWładysławowo||PL||5479|1840|P|
+sWłodawa||PL||5155|2355|P|
+sWaconia||US||4485|-9379|O|
+sWagar||SD||1615|3620|O|
+sWaidmannslust||DE||5261|1332|O|
+sWaikiki||AU||-3232|11575|O|
+sWaipio||US||2142|-15800|O|
+sWakasu||JP||3260|13064|O|
+sWaku Kungo||AO||-1136|1512|O|
+sWald-Michelbach||DE||4957|883|O|
+sWaldkirchen||DE||4873|1360|O|
+sWalker Mill||US||3888|-7689|O|
+sWalldürn||DE||4958|937|O|
+sWallingford||GB||5160|-112|O|
+sWallington||US||4085|-7411|O|
+sWallisellen||CH||4741|860|O|
+sWallsend||AU||-3290|15166|O|
+sWaltendorf||AT||4707|1547|O|
+sWaltershausen||DE||5090|1056|O|
+sWanaque||US||4104|-7429|O|
+sWanchao||CN|Guizhou|2660|10785|O|
+sWanchao||CN|Çongçing|3019|10815|O|
+sWanderlândia||BR||-685|-4796|O|
+sWanfeng||CN||2272|11383|O|
+sWanghe||CN||3490|10595|O|
+sWangqi||CN||3468|10385|O|
+sWanling||CN||2949|10565|O|
+sWanneroo||AU||-3175|11580|O|
+sWanstead||GB||5158|2|O|
+sWardamah||LY||3280|2179|O|
+sWarka||PL||5178|2119|O|
+sWarman||CA||5232|-10657|O|
+sWarnbro||AU||-3234|11575|O|
+sWarner||AU||-2731|15295|O|
+sWarren||US|Rhode Island|4173|-7128|O|
+sWashington||US|Indiana|3866|-8717|O|
+sWasmes||BE||5041|385|O|
+sWasserburg am Inn||DE||4805|1222|O|
+sWaupun||US||4363|-8873|O|
+sWaynesboro||US|Pensilvanya|3976|-7758|O|
+sWeatherford||US|Oklahoma|3553|-9871|O|
+sWebb City||US||3715|-9446|O|
+sWebster||US|Teksas|2954|-9512|O|
+sWebster||US|Massachusetts|4205|-7188|O|
+sWeinsberg||DE||4915|929|O|
+sWeixin||CN||3005|10589|O|
+sWekerletelep||HU||4746|1913|O|
+sWellingsbüttel||DE||5364|1008|O|
+sWellington Point||AU||-2748|15325|O|
+sWells||GB||5121|-265|O|
+sWells Branch||US||3045|-9768|O|
+sWelzheim||DE||4888|963|O|
+sWembley||AU||-3193|11582|O|
+sWenhua||CN||3081|10777|O|
+sWentorf bei Hamburg||DE||5350|1025|O|
+sWentworthville||AU||-3381|15097|O|
+sWepener||ZA||-2973|2704|O|
+sWerkendam||NL||5181|489|O|
+sWernau||DE||4869|942|O|
+sWerther||DE||5208|842|O|
+sWest Cambie||CA||4918|-12312|O|
+sWest End||GB||5151|-14|O|
+sWest Footscray||AU||-3780|14488|O|
+sWest Harbour||NZ||-3682|17461|O|
+sWest Haven||US|Utah|4120|-11205|O|
+sWest Henrietta||US||4304|-7766|O|
+sWest Kensington||US||3999|-7514|O|
+sWest Plains||US||3673|-9185|O|
+sWest Point||US|Mississippi|3361|-8865|O|
+sWest Sedona||US||3487|-11181|O|
+sWest Springs||CA||5106|-11420|O|
+sWestbourne||GB||5152|-19|O|
+sWesterkappeln||DE||5232|788|O|
+sWesterland||DE||5491|830|O|
+sWesthill||GB|Aberdeenshire|5715|-228|O|
+sWeston||US|Massachusetts|4237|-7130|O|
+sWeston-Pellam Park||CA||4367|-7946|O|
+sWeststadt||DE||5363|1140|O|
+sWestsyde||CA||5077|-12035|O|
+sWestwood||US|New Jersey|4099|-7403|O|
+sWestwood Lake||US||2573|-8037|O|
+sWetaskiwin||CA||5297|-11337|O|
+sWeyburn||CA||4967|-10385|O|
+sWhitburn||GB|Batı Lothian|5587|-368|O|
+sWhitby||NZ||-4111|17489|O|
+sWhite House||US||3647|-8665|O|
+sWhitehall Estates||KY||1931|-8138|O|
+sWhitehorn||CA||5108|-11397|O|
+sWiang Sa||TH||864|9937|O|
+sWichelen||BE||5101|398|O|
+sWickede||DE|Kuzey Ren-Vestfalya|5150|787|O|
+sWickliffe||US||4161|-8145|O|
+sWietmarschen||DE||5252|713|O|
+sWigram||NZ||-4355|17255|O|
+sWilkau-Haßlau||DE||5068|1251|O|
+sWillingdon Heights||CA||4928|-12301|O|
+sWilmington||US|Ohio|3945|-8383|O|
+sWilton Manors||US||2616|-8014|O|
+sWimbledon Park||GB||5143|-20|O|
+sWinchester Center||US||4190|-7313|O|
+sWindsor Locks||US||4193|-7263|O|
+sWinfield||US|Kansas|3724|-9700|O|
+sWinnetka||US|Illinois|4211|-8774|O|
+sWinston Hills||AU||-3378|15098|O|
+sWinter Hill||US||4240|-7110|O|
+sWisła||PL||4966|1886|O|
+sWittingen||DE||5273|1074|O|
+sWolin||PL||5384|1461|O|
+sWolmirstedt||DE||5225|1163|O|
+sWolnzach||DE||4860|1163|O|
+sWommelgem||BE||5120|452|O|
+sWoodbine Corridor||CA||4368|-7932|O|
+sWoodbridge||GB||5209|132|O|
+sWoodbury||US|New York|4136|-7411|O|
+sWoodcroft||AU|Güney Avustralya|-3510|13856|O|
+sWoodhaven||US|Michigan|4214|-8324|O|
+sWoodinville||US||4775|-12216|O|
+sWoodland Park||US|New Jersey|4089|-7419|O|
+sWoodlands North Coast||SG||145|10378|O|
+sWoodmere||US|Louisiana|2986|-9008|O|
+sWoodridge||AU||-2763|15310|O|
+sWoods Cross||US||4087|-11189|O|
+sWoonona||AU||-3435|15091|O|
+sWorb||CH||4693|756|O|
+sWorth||US||4169|-8780|O|
+sWoudenberg||NL||5208|542|O|
+sWoy Woy||AU||-3348|15132|O|
+sWołów||PL||5134|1664|O|
+sWrentham||US||4207|-7133|O|
+sWronki||PL||5271|1638|O|
+sWuku||CN||3303|10501|O|
+sWundanyi||KE||-340|3836|O|
+sWuping||CN|Çongçing|2980|10809|O|
+sWyandanch||US||4075|-7336|O|
+sWynnum West||AU||-2746|15315|O|
+sWächtersbach||DE||5026|930|O|
+sWülflingen (Kreis 6)||CH||4751|868|O|
+sWęgorzewo||PL||5422|2174|O|
+sWęgrów||PL||5240|2202|O|
+sWłoszczowa||PL||5085|1997|O|
+sWaasmunster||BE||5111|409|N|
+sWabash||US||4080|-8582|N|
+sWad Rawah||SD||1516|3314|N|
+sWad az Zaki||SD||1446|3221|N|
+sWaddan||LY||2916|1614|N|
+sWadhraf||TN||3398|997|N|
+sWagana||CI||558|-537|N|
+sWaggaman||US||2992|-9021|N|
+sWagini||NG||1269|720|N|
+sWagner||BR||-1229|-4117|N|
+sWah Kwai Estate||HK||2225|11414|N|
+sWahlstedt||DE||5395|1021|N|
+sWaimea||US||2002|-15567|N|
+sWaiuku||NZ||-3725|17473|N|
+sWajegaon||IN||1914|7735|N|
+sWaldfeucht||DE||5107|599|N|
+sWaldheim||DE||5107|1302|N|
+sWaldwick||US||4101|-7412|N|
+sWallaceburg||CA||4259|-8239|N|
+sWallerfangen||DE||4933|671|N|
+sWalni||IN||2132|7909|N|
+sWalnut Grove||US||4567|-12260|N|
+sWaltenhofen||DE||4767|1031|N|
+sWaltham Cross||GB||5169|-4|N|
+sWan Tsui Estate||HK||2226|11424|N|
+sWangba||CN|Kansu|3374|10501|N|
+sWangchang||CN||3032|10818|N|
+sWangdue Phodrang||BT||2749|8990|N|
+sWannsee||DE||5242|1316|N|
+sWanouchi||JP||3529|13664|N|
+sWapakoneta||US||4057|-8419|N|
+sWapi Pathum||TH||1585|10338|N|
+sWapienica||PL||4982|1898|N|
+sWar Net Kone||MM||1713|9627|N|
+sWard 1||MM||1691|9619|N|
+sWarnsveld||NL||5214|623|N|
+sWarr Acres||US||3552|-9762|N|
+sWarren||US|Pensilvanya|4184|-7915|N|
+sWarrenton||US|Virjinya|3871|-7780|N|
+sWarsop||GB||5321|-115|N|
+sWasa||JP||3390|13521|N|
+sWaseca||US||4408|-9351|N|
+sWashington||US|Kuzey Karolina|3555|-7705|N|
+sWashington Terrace||US||4117|-11198|N|
+sWasilków||PL||5320|2321|N|
+sWasilla||US||6158|-14944|N|
+sWaterloo||US|Illinois|3834|-9015|N|
+sWatervliet||US||4273|-7370|N|
+sWattle Downs||NZ||-3704|17489|N|
+sWatton||GB|Norfolk|5257|83|N|
+sWavell Heights||AU||-2739|15305|N|
+sWaverly||US|Iowa|4273|-9248|N|
+sWawa||NG||990|441|N|
+sWaynesville||US|Kuzey Karolina|3549|-8299|N|
+sWeddington||US||3502|-8076|N|
+sWeeze||DE||5163|620|N|
+sWehrheim||DE||5030|857|N|
+sWeil im Schönbuch||DE||4862|906|N|
+sWeilheim an der Teck||DE||4862|954|N|
+sWeinböhla||DE||5117|1357|N|
+sWeinfelden||CH||4757|910|N|
+sWeingarten||DE|Baden-Württemberg|4905|853|N|
+sWeiz||AT||4722|1562|N|
+sWelkenraedt||BE||5066|597|N|
+sWellawaya||LK||674|8110|N|
+sWells Beach Station||US||4332|-7059|N|
+sWendeburg||DE||5233|1039|N|
+sWerlte||DE||5285|767|N|
+sWerneck||DE||4998|1010|N|
+sWertingen||DE||4856|1068|N|
+sWest End||AU||-2748|15301|N|
+sWest End of London||GB||5151|-16|N|
+sWest Haverstraw||US||4121|-7399|N|
+sWest Hoxton||AU||-3393|15083|N|
+sWest Newton||US||4235|-7123|N|
+sWest Perrine||US||2561|-8036|N|
+sWest Point||US|Utah|4112|-11208|N|
+sWestergate||GB||5084|-67|N|
+sWestern Heights||NZ||-3688|17461|N|
+sWesthagen||DE||5240|1074|N|
+sWestview||US||2588|-8024|N|
+sWhatcom||CA||4904|-12224|N|
+sWhitchurch||GB|Shropshire|5297|-268|N|
+sWhite Horse||US||4019|-7470|N|
+sWhite Marsh||US||3938|-7643|N|
+sWideopen||GB||5505|-162|N|
+sWielki Kack||PL||5447|1849|N|
+sWiener Neudorf||AT||4808|1631|N|
+sWieseck||DE||5061|870|N|
+sWildberg||DE||4862|875|N|
+sWiley Park||AU||-3392|15107|N|
+sWilloughby Hills||US||4160|-8142|N|
+sWillowgrove||CA||5215|-10655|N|
+sWillowmore||ZA||-3329|2349|N|
+sWillstätt||DE||4854|789|N|
+sWilsele||BE||5089|470|N|
+sWinfield||US|Illinois|4186|-8816|N|
+sWinslow||US|Arizona|3502|-11070|N|
+sWinston||US|Florida|2803|-8201|N|
+sWinterville||US||3553|-7740|N|
+sWinton||US||3739|-12061|N|
+sWishart||AU||-2755|15310|N|
+sWittelsheim||FR||4781|724|N|
+sWivenhoe||GB||5186|96|N|
+sWohlen||CH|Bern|4697|736|N|
+sWolbrom||PL||5038|1976|N|
+sWood River||US||3886|-9010|N|
+sWoodbridge||US|Connecticut|4135|-7301|N|
+sWoodbury||US|New Jersey|3984|-7515|N|
+sWoodbury||US|Connecticut|4154|-7321|N|
+sWoodfield||US||3406|-8093|N|
+sWoodley Park||US||3893|-7706|N|
+sWoodlyn||US||3987|-7534|N|
+sWoodvale||AU||-3179|11580|N|
+sWorpswede||DE||5322|893|N|
+sWorringen||DE||5106|686|N|
+sWunsiedel||DE||5004|1200|N|
+sWuyo||NG||1039|1170|N|
+sWyndham||US||3770|-7761|N|
+sWyoming||AU||-3340|15136|N|
+sWyomissing||US||4033|-7597|N|
+sWysokie Mazowieckie||PL||5292|2252|N|
+sWé||NC||-2092|16726|N|
+sWölfersheim||DE||5040|882|N|
+sWaarschoot||BE||5115|360|M|
+sWabern||DE||5110|935|M|
+sWachtendonk||DE||5141|634|M|
+sWada||JP||3504|14002|M|
+sWading River||US||4095|-7284|M|
+sWagga Wagga||AU||-3513|14735|M|
+sWaghoda||IN||2137|7893|M|
+sWagoner||US||3596|-9537|M|
+sWahn-Heide||DE||5086|711|M|
+sWahpeton||US||4627|-9661|M|
+sWaihee-Waiehu||US||2093|-15650|M|
+sWail||IN||3427|7480|M|
+sWaitara||NZ||-3900|17424|M|
+sWaite Park||US||4556|-9422|M|
+sWakefield-Peacedale||US||4145|-7150|M|
+sWakerley||AU||-2748|15316|M|
+sWakkerstroom||ZA||-2735|3014|M|
+sWalbersdorf||AT||4774|1642|M|
+sWaldeck||DE||5121|906|M|
+sWalden||CA||5087|-11403|M|
+sWaldenbuch||DE||4864|913|M|
+sWalferdange||LU||4966|613|M|
+sWali Djantang||MR||1533|-1287|M|
+sWalkerville||ZA||-2642|2795|M|
+sWaller||US||4720|-12237|M|
+sWalnut Village||US||3371|-11780|M|
+sWambel||DE||5152|753|M|
+sWambrechies||FR||5068|305|M|
+sWang Sai Phun||TH||1639|10054|M|
+sWangan||PH||716|12545|M|
+sWangba||CN|Kansu|3334|10569|M|
+sWangjing||IN||2459|9406|M|
+sWangmo||CN||3385|10568|M|
+sWaoundé||SN||1526|-1287|M|
+sWard 5||MM||1689|9620|M|
+sWareham||GB||5069|-211|M|
+sWarlingham||GB||5131|-6|M|
+sWarnemünde||DE||5418|1208|M|
+sWarrenpoint||GB||5410|-626|M|
+sWarrenton||US|Missouri|3881|-9114|M|
+sWarwick Parish||BM||3227|-6481|M|
+sWasagu||NG||1138|580|M|
+sWater Eaton||GB||5199|-72|M|
+sWaterboro||US||4354|-7072|M|
+sWaterford||US|Kaliforniya|3764|-12076|M|
+sWattegama||LK||680|8148|M|
+sWattens||AT||4729|1159|M|
+sWattle Grove||AU|Yeni Güney Galler|-3395|15094|M|
+sWatton||GB|East Riding Yorkshire|5393|-45|M|
+sWattwil||CH||4730|909|M|
+sWavrin||FR||5057|294|M|
+sWeare||US||4309|-7173|M|
+sWebster City||US||4247|-9382|M|
+sWeenen||ZA||-2885|3008|M|
+sWeida||DE||5077|1206|M|
+sWeikersheim||DE||4948|990|M|
+sWeilmünster||DE||5043|838|M|
+sWeinberg||DE||5226|1047|M|
+sWeissach||DE||4885|893|M|
+sWeißenthurm||DE||5042|745|M|
+sWellard||AU||-3227|11583|M|
+sWellington||US|Kansas|3727|-9737|M|
+sWellington||US|Colorado|4070|-10501|M|
+sWelverdiend||ZA||-2458|3133|M|
+sWendover||GB||5176|-74|M|
+sWenzenbach||DE||4908|1220|M|
+sWerneuchen||DE||5263|1373|M|
+sWesley Chapel||US|Kuzey Karolina|3501|-8067|M|
+sWest Athens||US||3392|-11830|M|
+sWest Boylston||US||4237|-7179|M|
+sWest Busselton||AU||-3366|11532|M|
+sWest Cambridge/Harvard Square||US||4237|-7112|M|
+sWest Frankfort||US||3790|-8893|M|
+sWest Gate||US|Florida|2670|-8010|M|
+sWest Gate||US|Virjinya|3878|-7750|M|
+sWest Haven-Sylvan||US||4552|-12277|M|
+sWest Helena||US||3455|-9064|M|
+sWest Kirby||GB||5337|-318|M|
+sWest Livingston||US||3070|-9500|M|
+sWest Long Branch||US||4029|-7402|M|
+sWest Thurrock||GB||5148|28|M|
+sWesterleigh||US||4062|-7413|M|
+sWestfort||CA||4837|-8929|M|
+sWestlake Village||US||3415|-11881|M|
+sWestmalle||BE||5130|469|M|
+sWestwego||US||2991|-9014|M|
+sWestwood||US|Michigan|4230|-8563|M|
+sWetter||DE|Hessen|5090|872|M|
+sWettringen||DE||5221|732|M|
+sWetumpka||US||3254|-8621|M|
+sWetzendorf||DE||4947|1104|M|
+sWharton||US|Teksas|2931|-9610|M|
+sWhippany||US||4082|-7442|M|
+sWhistler||CA||5012|-12295|M|
+sWhite City||US|Oregon|4244|-12283|M|
+sWhite Meadow Lake||US||4092|-7451|M|
+sWhite Oak||US|Pensilvanya|4034|-7981|M|
+sWhitecourt||CA||5415|-11569|M|
+sWhitehouse||US||3223|-9523|M|
+sWielsbeke||BE||5090|337|M|
+sWieruszów||PL||5129|1816|M|
+sWietze||DE||5265|985|M|
+sWijnegem||BE||5123|452|M|
+sWild Rose||CA||5347|-11338|M|
+sWildwood||CA||5211|-10659|M|
+sWilhelmitor - Süd||DE||5225|1051|M|
+sWilhelmsruh||DE||5259|1337|M|
+sWillebadessen||DE||5163|904|M|
+sWilliamsburg||US|Florida|2841|-8144|M|
+sWillisau||CH||4712|799|M|
+sWilliston||US|Vermont|4444|-7307|M|
+sWillow Street||US||3998|-7628|M|
+sWillowbrook||US|Illinois|4177|-8794|M|
+sWillowdale||CA|Ontario|4348|-8050|M|
+sWilmington Manor||US||3969|-7558|M|
+sWilson||US|Pensilvanya|4031|-7989|M|
+sWilson||US|Pensilvanya|4068|-7524|M|
+sWimereux||FR||5077|161|M|
+sWinchester||US|Tennessee|3519|-8611|M|
+sWindermere||GB||5438|-291|M|
+sWingles||FR||5049|286|M|
+sWinnemucca||US||4097|-11774|M|
+sWinslow||US|Maine|4455|-6962|M|
+sWinsted||US||4192|-7306|M|
+sWinterbach||DE||4880|948|M|
+sWintzenheim||FR||4807|729|M|
+sWissembourg||FR||4904|795|M|
+sWissen||DE||5078|773|M|
+sWitkowo||PL||5244|1777|M|
+sWittenbach||CH||4746|939|M|
+sWojkowice||PL||5037|1904|M|
+sWola||PL|Silezya Voyvodalığı|5002|1912|M|
+sWolfurt||AT||4747|975|M|
+sWollstonecraft||AU||-3383|15119|M|
+sWoltersdorf||DE||5246|1375|M|
+sWolvertem||BE||5095|431|M|
+sWonséaly||CI||617|-704|M|
+sWood-Ridge||US||4085|-7409|M|
+sWoodbine||CA||5094|-11413|M|
+sWoodbine-Lumsden||CA||4369|-7931|M|
+sWoodburn||US|Virjinya|3885|-7724|M|
+sWoodbury||US|New York|4083|-7347|M|
+sWoodlake||US|Kaliforniya|3641|-11910|M|
+sWoodmoor||US||3910|-10485|M|
+sWoodside||CA||4465|-6355|M|
+sWoodside||GB||5169|-40|M|
+sWoodwards||CA||4915|-12315|M|
+sWoodway||US||3151|-9721|M|
+sWriezen||DE||5272|1413|M|
+sWufu||CN||2912|10912|M|
+sWugui||CN||2982|10576|M|
+sWuli||CN||2936|10888|M|
+sWustermark||DE||5255|1295|M|
+sWynn Vale||AU||-3480|13869|M|
+sWynne||US||3522|-9079|M|
+sWynnefield Heights||US||4000|-7520|M|
+sWyoming||US|Ohio|3923|-8447|M|
+sWyoming||US|Minnesota|4534|-9300|M|
+sWytheville||US||3695|-8108|M|
+sWörrstadt||DE||4985|812|M|
+sWaajid||SO||381|4325|L|
+sWaalre||NL||5139|544|L|
+sWachtebeke||BE||5117|387|L|
+sWadebridge||GB||5052|-484|L|
+sWadomari||JP||2738|12865|L|
+sWagenfeld||DE||5255|859|L|
+sWaghai||IN||2077|7350|L|
+sWaimes||BE||5041|611|L|
+sWalden||US||4156|-7419|L|
+sWaldmünchen||DE||4938|1271|L|
+sWaldsassen||DE||5000|1230|L|
+sWaldstetten||DE||4877|982|L|
+sWalker||US|Louisiana|3049|-9086|L|
+sWalkinstown||IE||5333|-634|L|
+sWalled Lake||US||4254|-8348|L|
+sWallersdorf||DE||4874|1275|L|
+sWalnut Hills||US||3913|-8448|L|
+sWaltham||GB||5352|-10|L|
+sWamberal||AU||-3342|15145|L|
+sWanfercée-Baulet||BE||5047|459|L|
+sWangzang||CN||3395|10360|L|
+sWanniassa||AU||-3540|14909|L|
+sWanéwa||CI||582|-611|L|
+sWardle||GB||5365|-213|L|
+sWarilla||AU||-3455|15086|L|
+sWarkworth||NZ||-3640|17467|L|
+sWarmbad||NA||-2845|1874|L|
+sWarners Bay||AU||-3297|15165|L|
+sWarriewood||AU||-3369|15130|L|
+sWarwick||US|New York|4126|-7436|L|
+sWashingborough||GB||5322|-47|L|
+sWashington||US|Iowa|4130|-9169|L|
+sWashington||US|New Jersey|4076|-7498|L|
+sWaslala||NI||1334|-8537|L|
+sWaspán||NI||1474|-8397|L|
+sWatargam||IN||3432|7437|L|
+sWaterford West||AU||-2769|15313|L|
+sWatford City||US||4780|-10328|L|
+sWathlingen||DE||5254|1015|L|
+sWauseon||US||4155|-8414|L|
+sWaveland||US||3029|-8938|L|
+sWaziers||FR||5039|311|L|
+sWedgefield||US||2849|-8108|L|
+sWehl||NL||5196|621|L|
+sWeiler-Simmerberg||DE||4758|991|L|
+sWelcome||US||3483|-8244|L|
+sWellen||BE||5084|534|L|
+sWellinghofen||DE||5147|749|L|
+sWelshpool||GB||5266|-315|L|
+sWenfu||CN||2928|10795|L|
+sWentworth Point||AU||-3383|15107|L|
+sWest Bridgewater||US||4202|-7101|L|
+sWest Coast Village||SG||132|10375|L|
+sWest Dundee||US||4210|-8828|L|
+sWest Fens||US||4234|-7110|L|
+sWest Glens Falls||US||4330|-7368|L|
+sWest Hillhurst||CA||5105|-11412|L|
+sWest Mackay||AU||-2115|14916|L|
+sWest Mersea||GB||5178|92|L|
+sWest Point||US|New York|4139|-7396|L|
+sWest Slope||US||4550|-12276|L|
+sWest Somerville/Davis Square||US||4240|-7112|L|
+sWest St. Paul||CA||5001|-9714|L|
+sWest Vero Corridor||US||2764|-8049|L|
+sWest View||US||4052|-8003|L|
+sWesterfilde||DE||5154|737|L|
+sWestgate on Sea||GB||5138|134|L|
+sWestmere||US||4269|-7387|L|
+sWestminster||US|Massachusetts|4255|-7191|L|
+sWestmount||CA|Yeni İskoçya|4465|-6361|L|
+sWestphalia||US||3885|-7681|L|
+sWestvale||CA||4344|-8056|L|
+sWhampoa Estate||HK||2231|11419|L|
+sWharton||US|New Jersey|4089|-7458|L|
+sWheelersburg||US||3873|-8286|L|
+sWhetstone||GB||5257|-118|L|
+sWhite Oak||US|Teksas|3253|-9486|L|
+sWhitefish||US||4841|-11434|L|
+sWhitemarsh Island||US||3203|-8102|L|
+sWhitinsville||US||4211|-7167|L|
+sWhitmore Lake||US||4244|-8375|L|
+sWhitmore Park||CA||5040|-10461|L|
+sWhyalla Norrie||AU||-3303|13754|L|
+sWhyalla Stuart||AU||-3302|13752|L|
+sWick||GB||5844|-309|L|
+sWickenburg||US||3397|-11273|L|
+sWiernsheim||DE||4888|885|L|
+sWilderness||ZA||-3399|2258|L|
+sWildwood||US|Florida|2887|-8204|L|
+sWilhelmsburg||AT||4811|1561|L|
+sWilkowice||PL||4976|1909|L|
+sWilliams Landing||AU||-3786|14474|L|
+sWillington||GB||5472|-170|L|
+sWilliston Park||US||4076|-7364|L|
+sWilloughby||AU||-3380|15120|L|
+sWillow Oak||US||2792|-8202|L|
+sWimauma||US||2771|-8230|L|
+sWindisch||CH||4748|822|L|
+sWindsor||AU|Victoria|-3785|14499|L|
+sWindsor||AU|Queensland|-2744|15303|L|
+sWingerworth||GB||5320|-143|L|
+sWinooski||US||4449|-7319|L|
+sWinterlingen||DE||4818|912|L|
+sWinters||US||3852|-12197|L|
+sWinterton||ZA||-2881|2954|L|
+sWinthrop Harbor||US||4248|-8782|L|
+sWiri||NZ||-3700|17486|L|
+sWithamsville||US||3906|-8429|L|
+sWitley||GB||5115|-65|L|
+sWitnica||PL||5267|1490|L|
+sWiwilí||NI||1363|-8583|L|
+sWixhausen||DE||4993|865|L|
+sWojszyce||PL||5106|1705|L|
+sWollerau||CH||4719|872|L|
+sWolli Creek||AU||-3393|15115|L|
+sWollmatingen||DE||4769|915|L|
+sWollochet||US||4727|-12258|L|
+sWongé||CI||833|-657|L|
+sWoodcroft||AU|Yeni Güney Galler|-3376|15088|L|
+sWoodfin||US||3563|-8258|L|
+sWoodlake||US|Virjinya|3742|-7768|L|
+sWoodland Park||US|Colorado|3899|-10506|L|
+sWoodlawn||US|Maryland|3895|-7689|L|
+sWoodlawn||US|New York|4090|-7387|L|
+sWoodridge||US|Washington|3893|-7697|L|
+sWoollahra||AU||-3389|15124|L|
+sWoolloongabba||AU||-2749|15304|L|
+sWora||CI||1008|-633|L|
+sWoudhuis||NL||5221|601|L|
+sWroughton||GB||5152|-180|L|
+sWulingshan||CN||2953|10756|L|
+sWuma||CN|Kansu|3306|10544|L|
+sWusterhausen||DE||5289|1246|L|
+sWutöschingen||DE||4766|837|L|
+sWépion||BE||5042|486|L|
+sWüstenrot||DE||4908|946|L|
+sWaakirchen||DE||4777|1167|K|
+sWadesboro||US||3497|-8008|K|
+sWadrupnagar||IN||2377|8321|K|
+sWaging am See||DE||4793|1273|K|
+sWaibstadt||DE||4930|892|K|
+sWaikowhai||NZ||-4345|16988|K|
+sWailea||US||2069|-15644|K|
+sWailea-Makena||US||2066|-15643|K|
+sWaimanalo||US||2135|-15772|K|
+sWainwright||CA||5283|-11085|K|
+sWaipi'o Acres||US||2146|-15801|K|
+sWaitara||AU||-3371|15110|K|
+sWake Village||US||3343|-9411|K|
+sWaki||JP||3420|13222|K|
+sWaldbrunn||DE||5052|811|K|
+sWaldems||DE||5025|833|K|
+sWaldmohr||DE||4938|733|K|
+sWaldon||US||3793|-12206|K|
+sWaldsee||DE||4940|844|K|
+sWales||GB||5334|-128|K|
+sWalhain-Saint-Paul||BE||5063|470|K|
+sWalkersville||US||3949|-7735|K|
+sWallers||FR||5037|339|K|
+sWalluf||DE||5004|816|K|
+sWalpole||US||4214|-7125|K|
+sWaltherson||US||3935|-7656|K|
+sWandre||BE||5067|566|K|
+sWangguan||CN||3346|10536|K|
+sWangjia||CN|Çongçing|3035|10831|K|
+sWangyao||CN|Guangdong|2291|11570|K|
+sWanzleben||DE||5206|1144|K|
+sWappingers Falls||US||4160|-7391|K|
+sWaqqas||JO||3254|3561|K|
+sWaranyéné||CI||942|-567|K|
+sWardhamna||IN||2113|7895|K|
+sWare||US||4226|-7224|K|
+sWarmenhuizen||NL||5272|474|K|
+sWarrandyte||AU||-3775|14523|K|
+sWarren||US|Arkansas|3361|-9206|K|
+sWarwick Farm||AU||-3391|15094|K|
+sWaseda-tsurumakicho||JP||3571|13972|K|
+sWashingtonville||US||4143|-7417|K|
+sWasselonne||FR||4864|745|K|
+sWassertrüdingen||DE||4904|1060|K|
+sWataradougou||CI||867|-582|K|
+sWatchung||US||4064|-7445|K|
+sWaterbeach||GB||5227|19|K|
+sWaterford||US|Wisconsin|4276|-8821|K|
+sWaterloo||NZ||-4122|17493|K|
+sWatertown Square||US||4237|-7118|K|
+sWaterville||US|Ohio|4150|-8372|K|
+sWatson||AU||-3524|14915|K|
+sWatsonia||AU||-3772|14508|K|
+sWattle Grove||AU|Batı Avustralya|-3201|11600|K|
+sWauchope||AU||-3146|15273|K|
+sWaupaca||US||4436|-8909|K|
+sWaxxari||CN||3869|8737|K|
+sWayne||US|Nebraska|4223|-9702|K|
+sWaynesboro||US|Georgia|3309|-8202|K|
+sWaynesville||US|Missouri|3783|-9220|K|
+sWeaverham||GB||5326|-257|K|
+sWebster||US|New York|4321|-7743|K|
+sWegscheid||DE||4860|1379|K|
+sWehrda||DE||5084|876|K|
+sWeisendorf||DE||4962|1083|K|
+sWeiser||US||4425|-11697|K|
+sWeiskirchen||DE||4955|682|K|
+sWeldon Spring||US||3871|-9069|K|
+sWellesbourne||GB||5220|-159|K|
+sWellesbourne Mountford||GB||5219|-161|K|
+sWellston||US||3912|-8253|K|
+sWem||GB||5286|-272|K|
+sWembley Downs||AU||-3191|11577|K|
+sWemding||DE||4887|1072|K|
+sWendell||US||3578|-7837|K|
+sWenshui||CN||2845|10653|K|
+sWentworth Falls||AU||-3371|15038|K|
+sWermsdorf||DE||5128|1295|K|
+sWernberg-Köblitz||DE||4954|1216|K|
+sWescosville||US||4057|-7555|K|
+sWesley Hills||US||4116|-7407|K|
+sWest Bountiful||US||4089|-11190|K|
+sWest Clandon||GB||5126|-50|K|
+sWest Concord||US||4246|-7140|K|
+sWest End||NZ||-4037|17560|K|
+sWest Greenwich||US||4164|-7166|K|
+sWest Hallam||GB||5297|-136|K|
+sWest Hattiesburg||US||3132|-8938|K|
+sWest Haven||US|Oregon|4552|-12277|K|
+sWest Hills||US|New York|4082|-7343|K|
+sWest Hobart||AU||-4288|14731|K|
+sWest Kingsdown||GB||5134|26|K|
+sWest Lakes||AU||-3487|13849|K|
+sWest Loch Estates||US||2137|-15802|K|
+sWest Melbourne||AU||-3781|14495|K|
+sWest Miami||US||2576|-8030|K|
+sWest Modesto||US||3762|-12104|K|
+sWest Perth||AU||-3195|11584|K|
+sWest Rancho Dominguez||US||3389|-11827|K|
+sWest Samoset||US||2747|-8256|K|
+sWest Side Highway||US||4618|-12292|K|
+sWest Yarmouth||US||4165|-7024|K|
+sWestende||BE||5116|277|K|
+sWesterburg||DE||5056|797|K|
+sWestervoort||NL||5196|597|K|
+sWesthausen||DE||4888|1018|K|
+sWesthill||GB|Highland|5747|-415|K|
+sWestmeadows||AU||-3768|14489|K|
+sWestminster||AU||-3187|11584|K|
+sWestmount||CA|Alberta|5355|-11354|K|
+sWestport||IE||5380|-952|K|
+sWestville||US||4154|-8690|K|
+sWetherill Park||AU||-3384|15090|K|
+sWhalan||AU||-3376|15080|K|
+sWheatley||GB||5175|-114|K|
+sWhitburn||GB|Güney Tyneside|5495|-137|K|
+sWhite City||US|Utah|4057|-11186|K|
+sWhite Rock||US||3583|-10620|K|
+sWhitestown||US||4000|-8635|K|
+sWhiteville||US||3434|-7870|K|
+sWhitianga||NZ||-3683|17570|K|
+sWhittlesea||AU||-3751|14512|K|
+sWhitworth||GB||5366|-218|K|
+sWieleń||PL||5289|1617|K|
+sWiesenburg||DE||5211|1246|K|
+sWigton||GB||5482|-316|K|
+sWijhe||NL||5239|613|K|
+sWilhelmitor - Nord||DE||5226|1050|K|
+sWillard||US|Missouri|3731|-9343|K|
+sWillard||US|Ohio|4105|-8273|K|
+sWilliams Lake||CA|Yeni İskoçya|4462|-6361|K|
+sWilliamson||US||3469|-11254|K|
+sWilliamston||US||3585|-7706|K|
+sWillingen||DE||5129|861|K|
+sWillingshausen||DE||5085|920|K|
+sWillis||US||3042|-9548|K|
+sWillow Springs||US||4174|-8786|K|
+sWillowdale||CA|Yeni İskoçya|4465|-6348|K|
+sWillows||US||3952|-12219|K|
+sWilmington||US|Illinois|4131|-8815|K|
+sWilmore||US||3786|-8466|K|
+sWilnis||NL||5220|490|K|
+sWilsden||GB||5382|-186|K|
+sWilson||AU||-3202|11591|K|
+sWilsonton||AU||-2754|15192|K|
+sWilthen||DE||5110|1439|K|
+sWilton||US|Kaliforniya|3841|-12127|K|
+sWimpassing||AT||4817|1398|K|
+sWincanton||GB||5106|-241|K|
+sWind Lake||US||4283|-8816|K|
+sWindcrest||US||2952|-9838|K|
+sWindischeschenbach||DE||4980|1216|K|
+sWindsbach||DE||4925|1083|K|
+sWindsor||CA|Québec|4557|-7200|K|
+sWinfield||US|Indiana|4141|-8728|K|
+sWingham||AU||-3187|15237|K|
+sWinmalee||AU||-3368|15061|K|
+sWinston||US|Oregon|4312|-12341|K|
+sWinthrop||AU||-3205|11583|K|
+sWitherlea||NZ||-4153|17395|K|
+sWithernsea||GB||5373|3|K|
+sWittichenau||DE||5138|1424|K|
+sWittorf||DE||5406|997|K|
+sWitu||KE||-239|4044|K|
+sWięcbork||PL||5335|1749|K|
+sWolfach||DE||4829|822|K|
+sWolfschlugen||DE||4865|928|K|
+sWoodcliff Lake||US||4102|-7407|K|
+sWoodend||AU||-3735|14453|K|
+sWoodend||NZ||-4332|17267|K|
+sWoodland||US|Vaşington|4590|-12274|K|
+sWoodlands||CA||5094|-11411|K|
+sWoods Creek||US||4788|-12190|K|
+sWoodside||US|Kaliforniya|3743|-12225|K|
+sWoodstock||CA|New Brunswick|4616|-6758|K|
+sWoolgoolga||AU||-3011|15320|K|
+sWorbis||DE||5142|1036|K|
+sWoree||AU||-1695|14575|K|
+sWorland||US||4402|-10796|K|
+sWorongary||AU||-2805|15335|K|
+sWotton-under-Edge||GB||5163|-235|K|
+sWołczyn||PL||5102|1805|K|
+sWulai||TW||2486|12155|K|
+sWulong||CN|Çongçing|3165|10943|K|
+sWuping||CN|Kansu|3363|10434|K|
+sWurtulla||AU||-2676|15313|K|
+sWutong||CN||3089|10806|K|
+sWuwu||CN||2255|11396|K|
+sWyndmoor||US||4008|-7519|K|
+sWynyard||AU||-4099|14573|K|
+sWölfnitz||AT||4667|1426|K|
+sWürenlos||CH||4744|836|K|
+sWabag||PG||-549|14372|J|
+sWadersloh||DE||5173|825|J|
+sWahneta||US||2795|-8173|J|
+sWailua Homesteads||US||2207|-15938|J|
+sWaitangi||NZ||-4395|-17656|J|
+sWaldbüttelbrunn||DE||4979|985|J|
+sWaldfischbach-Burgalben||DE||4928|767|J|
+sWaldkappel||DE||5114|988|J|
+sWalheim - Hahn||DE||5071|618|J|
+sWallisellen / Wallisellen-Ost||CH||4741|860|J|
+sWalterboro||US||3291|-8067|J|
+sWannweil||DE||4852|915|J|
+sWanzu||CN||2921|10821|J|
+sWapato||US||4645|-12042|J|
+sWarm Mineral Springs||US||2706|-8226|J|
+sWarradale||AU||-3500|13853|J|
+sWarrenton||US|Oregon|4617|-12392|J|
+sWaspik||NL||5169|494|J|
+sWaterloo||US|New York|4290|-7686|J|
+sWatseka||US||4078|-8774|J|
+sWaurn Ponds||AU||-3822|14428|J|
+sWaverley Heights||CA||4981|-9717|J|
+sWeitnau||DE||4764|1013|J|
+sWeitramsdorf||DE||5026|1088|J|
+sWelchman Hall||BB||1319|-5958|J|
+sWelver||DE||5162|797|J|
+sWenden||DE||5097|787|J|
+sWesley||DM||1557|-6132|J|
+sWest Byfleet||GB||5134|-51|J|
+sWest Clarkston-Highland||US||4640|-11706|J|
+sWest End Village||AI||1817|-6315|J|
+sWest Ilsley||GB||5154|-132|J|
+sWest Island||CC||-1216|9682|J|
+sWest Pymble||AU||-3377|15113|J|
+sWest Salem||US||4390|-9108|J|
+sWest Sayville||US||4073|-7310|J|
+sWest Tamworth||AU||-3110|15091|J|
+sWesterrönfeld||DE||5428|965|J|
+sWesthofen||DE||5142|753|J|
+sWeßling||DE||4807|1125|J|
+sWhaley Bridge||GB||5333|-198|J|
+sWheatley Heights||US||4076|-7337|J|
+sWhite Hall||US||3427|-9209|J|
+sWhite Hill||BB||1321|-5958|J|
+sWieprz||PL||4989|1936|J|
+sWiggensbach||DE||4775|1023|J|
+sWildwood||US|New Jersey|3899|-7481|J|
+sWilhermsdorf||DE||4948|1072|J|
+sWilliams||US||3915|-12215|J|
+sWilliamsburg||US|Kentucky|3674|-8416|J|
+sWilliamsville||US||4296|-7874|J|
+sWillow Park||CA||5096|-11406|J|
+sWiltz||LU||4997|593|J|
+sWindsor Gardens||AU||-3487|13865|J|
+sWingate||GB||5473|-138|J|
+sWinterset||US||4133|-9401|J|
+sWirges||DE||5047|780|J|
+sWirksworth||GB||5308|-157|J|
+sWittenburg||DE||5351|1108|J|
+sWoburn Sands||GB||5202|-65|J|
+sWoenselse Heide||NL||5148|547|J|
+sWoodstock||US|Virjinya|3888|-7851|J|
+sWoongarrah||AU||-3324|15148|J|
+sWormhout||FR||5088|247|J|
+sWotho||MH||1017|16601|J|
+sWotje||MH||945|17024|J|
+sWyrzysk||PL||5315|1727|J|

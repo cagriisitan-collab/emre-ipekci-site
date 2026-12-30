@@ -1,0 +1,1682 @@
+sİstanbul||TR||4101|2895|4|
+lCakarta Limanı|jakarta|ID||-610|10688|y|IDJKT
+lCenova Limanı|genova;genoa|IT||4441|886|y|ITGOA
+lChennai Limanı||IN||1310|8030|y|INMAA
+lGioia Tauro Limanı||IT||3844|1589|y|ITGIT
+lKalküta Limanı||IN||2254|8830|y|INCCU
+lLa Spezia Limanı||IT||4410|983|y|ITSPE
+lLivorno Limanı||IT||4354|1029|y|ITLIV
+lNapoli Limanı|naples|IT||4083|1428|y|ITNAP
+lTrieste Limanı||IT||4565|1375|y|ITTRS
+lVenedik Limanı||IT||4542|1243|y|ITVCE
+lİncheon Limanı|inch on;seul|KR||3747|12662|y|KRINC
+lİskenderiye Limanı|alexandria;al iskandariyah|EG||3117|2983|y|EGALY
+lİzmir Limanı||TR||3845|2715|y|TRIZM
+sİskenderiye|alexandria;al iskandariyah|EG||3120|2992|x|
+sIbadan||NG||738|391|v|
+lAliağa Limanı|izmir|TR||3880|2693|u|TRALI
+lAmbarlı Limanı|istanbul|TR||4096|2868|u|TRAMR
+lAncona Limanı||IT||4363|1349|u|ITAOI
+lAşdod Limanı|kudus|IL||3182|3465|u|ILASH
+lBari Limanı||IT||4115|1685|u|ITBRI
+lBelawan Limanı|medan|ID||378|9868|u|IDBLW
+lBender Abbas Limanı|bandar abbas;bandar e abbas|IR||2715|5620|u|IRBND
+lBender Enzeli Limanı|rest|IR||3747|4947|u|IRBAZ
+lDublin Limanı||IE||5335|-620|u|IEDUB
+lEmirabad Limanı||IR||3686|5337|u|IRAMD
+lGebze Limanı|istanbul|TR||4077|2952|u|TRGEB
+lHayfa Limanı|hefa;haifa|IL||3282|3500|u|ILHFA
+lItajaí Limanı|blumenau|BR||-2692|-4863|u|BRITJ
+lKochi (Cochin) Limanı|cochin;kanayannur|IN||997|7626|u|INCOK
+lMundra Limanı|jamnagar|IN||2273|6971|u|INMUN
+lNhava Sheva Limanı|mumbai|IN||1895|7295|u|INNSA
+lPipavav Limanı||IN||2092|7152|u|INPAV
+lRavenna Limanı||IT||4449|1228|u|ITRAN
+lReykjavík Limanı||IS||6415|-2193|u|ISREY
+lSurabaya Limanı|surabaja|ID||-720|11273|u|IDSUB
+lUmm Kasr Limanı|basra|IQ||3003|4795|u|IQUQR
+lVisakhapatnam Limanı|rasapudipalem|IN||1769|8329|u|INVTZ
+sİncheon|inch on|KR||3746|12671|u|
+lİskenderun Limanı|antakya|TR||3660|3618|u|TRISK
+sİzmir||TR||3841|2714|u|
+sIndore||IN||2272|7583|s|
+sIztapalapa||MX||1936|-9906|r|
+lBrindisi Limanı||IT||4065|1798|q|ITBDS
+lCilacap Limanı||ID||-773|10900|q|IDCXP
+lCivitavecchia Limanı|roma|IT||4210|1177|q|ITCVV
+lFoynes Limanı||IE||5262|-912|q|IEFOV
+lSiraküza Limanı|syracuse;siracusa;katanya|IT||3705|1528|q|ITSIR
+lTaranto Limanı||IT||4047|1720|q|ITTAR
+lÇornomorsk Limanı|illichivsk;odessa|UA||4630|3065|q|UAILK
+sİsfahan|esfahan|IR||3265|5167|q|
+sIlorin||NG||850|454|o|
+sIndianapolis||US||3977|-8616|n|
+lAbadan Limanı|basra|IR||3033|4828|m|IRABD
+lAugusta Limanı|katanya|IT||3722|1523|m|ITAUG
+lBasra Limanı|al basrah;al basrah al qadimah|IQ||3052|4783|m|IQBSR
+lBuşehr Limanı|bushehr|IR||2898|5083|m|IRBUZ
+lCagliari Limanı||IT||3919|910|m|ITCAG
+lCobh Limanı||IE||5185|-830|m|IECOB
+lDumai Limanı||ID||168|10145|m|IDDUM
+lGallipoli Limanı||IT||4006|1798|m|ITGAL
+lGrundartangi Limanı||IS||6427|-2200|m|ISGRT
+lHürremşehr Limanı|khorramshahr;basra|IR||3043|4818|m|IRKHO
+sIbb||YE||1397|4418|m|
+sIpoh||MY||458|10108|m|
+lIreland Island Limanı||BM||3232|-6483|m|BMFPT
+lIshikari Limanı|ishikari bay new;ishikari bay new port;sapporo|JP||4322|14128|m|JPISI
+lIwakuni Limanı|iwakuni ko;hirosima|JP||3418|13225|m|JPIWK
+lKandiye Limanı|heraklion;iraklion;irakleion|GR||3535|2515|m|GRHER
+lKatanya Limanı|catania|IT||3750|1510|m|ITCTA
+lMakassar Limanı|ujung pandang;kota makassar ujung pandang|ID||-513|11940|m|IDUPG
+lMarmagao Limanı||IN||1542|7380|m|INMRM
+lMilazzo Limanı||IT||3822|1525|m|ITMLZ
+lMonfalcone Limanı||IT||4578|1355|m|ITMNF
+lNew Mangalore Limanı|mangaluru|IN||1292|7482|m|INNML
+lVado Ligure Limanı|di vado;rada di vado;cenova|IT||4426|845|m|ITVDL
+sIskandar Puteri||MY||139|10362|l|
+sIslamabad||PK||3372|7304|l|
+sItabashi||JP||3575|13971|l|
+sİjevsk|izhevsk;izevsk|RU||5685|5320|l|
+sİrkutsk||RU||5230|10429|l|
+sIbagué||CO||444|-7520|k|
+sIchikawa||JP||3573|13991|k|
+sIle-Ife||NG||748|456|k|
+sImus||PH||1443|12094|k|
+sİrbid||JO||3256|3585|k|
+sIkare||NG||753|575|j|
+sIloilo|iloilo city|PH||1070|12256|j|
+sİsmailiye|ismailia|EG||3060|3227|j|
+sİvanovo||RU||5700|4097|j|
+hAkanu Ibiam Havalimanı|enegu;ibiam|NG|Enegu|647|756|i|ENU
+lAlghero Limanı||IT||4057|831|i|ITAHO
+hAllama Iqbal Havalimanı|lahor;iqbal;lahore|PK|Lahor|3152|7440|i|LHE
+lAmamapare Limanı||ID||-482|13697|i|IDAMA
+lAmbon Limanı||ID||-368|12817|i|IDAMQ
+hAvram Iancu Cluj Havalimanı|cluj napoca;cluj;iancu|RO|Cluj-Napoca|4679|2369|i|CLJ
+hBagdogra Havalimanı|siliguri|IN|Siliguri|2668|8833|i|IXB
+lBalikpapan Limanı||ID||-125|11682|i|IDBPN
+lBhavnagar Limanı||IN||2177|7223|i|INBHU
+hBir Tikendrajit Havalimanı|imphal;tikendrajit|IN|Imphal|2476|9390|i|IMF
+lBlanglancang Limanı||ID||523|9710|i|IDBLL
+lCastellammare del Golfo Limanı||IT||3803|1288|i|ITCTR
+hCataratas Havalimanı|foz do iguacu|BR|Foz do Iguaçu|-2559|-5449|i|IGU
+lCelukan Bawang Limanı||ID||-818|11483|i|IDCEB
+lCesenatico Limanı||IT||4421|1241|i|ITCNT
+lCiro Marina Limanı||IT||3937|1714|i|ITMRM
+lCivitanova Marche Limanı||IT||4332|1373|i|ITIOA
+hCocos Islands Havalimanı|islands;west island|CC|West Island|-1219|9683|i|CCK
+hCorfu Ioannis Kapodistrias Havalimanı|ioannis;kerkyra;kapodistrias|GR|Kerkyra|3960|1991|i|CFU
+lCorigliano Calabro Limanı||IT||3967|1653|i|ITCGC
+hCoronel FAP Francisco Secada Vignetta Havalimanı|vignetta;francisco;iquitos;secada|PE|Iquitos|-378|-7331|i|IQT
+lCrotone Limanı||IT||3908|1714|i|ITCRV
+hDaniel K. Inouye Havalimanı|honolulu;inouye|US|Honolulu|2132|-15793|i|HNL
+hDel Caribe Santiago Mariño Havalimanı|isla margarita;santiago;marino;caribe|VE|Isla Margarita|1091|-6397|i|PMV
+hDevi Ahilya Bai Holkar Havalimanı|ahilya;holkar;indore|IN|Indore|2272|7580|i|IDR
+hDiego Aracena Havalimanı|aracena;iquique|CL|Iquique|-2054|-7018|i|IQQ
+lDouglas Limanı||IM||5415|-447|i|IMDGS
+hEdinburgh Havalimanı|ingliston|GB|Ingliston|5595|-337|i|EDI
+lEylat Limanı|elat|IL||2955|3495|i|ILETH
+lFano Limanı||IT||4386|1302|i|ITFAO
+lFiumicino Limanı||IT||4177|1221|i|ITFCO
+lForio Limanı||IT||4074|1386|i|ITFRD
+lGaeta Limanı||IT||4122|1358|i|ITGAE
+hGeneral Ignacio L. Pesqueira Havalimanı|hermosillo;pesqueira;ignacio|MX|Hermosillo|2909|-11105|i|HMO
+hGeneral Tunde Idiagbon Havalimanı|ilorin;idiagbon;tunde;ilorin ogbomosho|NG|Ilorin|844|449|i|ILR
+hGeorge Bush Intercontinental Havalimanı|houston;bush;intercontinental|US|Houston|2998|-9534|i|IAH
+lGiglio Porto Limanı||IT||4236|1092|i|ITGPR
+lGiulianova Limanı||IT||4276|1398|i|ITGUI
+hGolden Ring Yaroslavl Havalimanı|ring;yaroslavl;tunoshna|RU|Tunoshna|5756|4016|i|IAR
+lGolfo Aranci Limanı||IT||4099|962|i|ITGAI
+lGopalpur Limanı||IN||1930|8497|i|INGPR
+lGrado Limanı||IT||4570|1330|i|ITGRD
+lHazira Limanı||IN||2108|7263|i|INHZA
+lIJmuiden Limanı||NL||5247|458|i|NLIJM
+sIaşi||RO||4717|2760|i|
+hIaşi Havalimanı||RO||4718|2762|i|IAS
+hIbaraki Havalimanı|omitama|JP|Omitama|3618|14041|i|IBR
+hIbiza Havalimanı||ES||3887|137|i|IBZ
+sIchinomiya||JP|Aichi|3530|13680|i|
+hIgnacio Agramonte Havalimanı|agramonte;camaguey|CU|Camagüey|2142|-7785|i|CMW
+sIjebu Ode||NG||682|392|i|
+hIl Caravaggio Havalimanı|caravaggio;orio al serio|IT|Orio al Serio|4567|971|i|BGY
+lIlhéus Limanı|port of ilheus|BR||-1478|-3902|i|BRIOS
+sIligan||PH||823|12424|i|
+lIllulissat (Jakobshavn) Limanı||GL||6922|-5110|i|GLJAV
+hIloilo Havalimanı|cabatuan|PH|Cabatuan|1083|12249|i|ILO
+hIlulissat Havalimanı||GL||6925|-5105|i|JAV
+lImabari Limanı|imabari ko|JP||3407|13302|i|JPIMB
+hImam Khomeini Havalimanı|tehran;tahran;khomeini|IR|Tahran|3542|5115|i|IKA
+lImperia Limanı||IT||4388|803|i|ITIMP
+hInca Manco Capac Havalimanı|manco;capac;juliaca|PE|Juliaca|-1547|-7016|i|JUL
+hIncheon Havalimanı|seul;seoul|KR|Seul|3747|12645|i|ICN
+hIndianapolis Havalimanı||US||3972|-8629|i|IND
+hIndira Gandhi Havalimanı|gandhi;new delhi;yeni delhi|IN|Yeni Delhi|2856|7710|i|DEL
+hIngeniero Aeronáutico Ambrosio L.V. Taravella Havalimanı|cordoba;taravella;ambrosio;aeronautico|AR|Córdoba|-3131|-6421|i|COR
+lInhambane Limanı||MZ||-2392|3540|i|MZINH
+hInnsbruck Havalimanı||AT||4726|1134|i|INN
+lInverness Limanı||GB||5748|-423|i|GBINV
+lIpswich Limanı||GB||5205|117|i|GBIPS
+lIquique Limanı||CL||-2020|-7017|i|CLIQQ
+sIquitos||PE||-375|-7325|i|
+sIrapuato||MX||2067|-10136|i|
+hIreland West Knock Havalimanı|knock;charlestown|IE|Charlestown|5391|-882|i|NOC
+hIrkutsk Havalimanı||RU||5227|10440|i|IKT
+lIsabela de Sagua Limanı||CU||2295|-8000|i|CUIDS
+sIseyin||NG||797|360|i|
+hIsfahan Shahid Beheshti Havalimanı|beheshti;shahid|IR||3276|5188|i|IFN
+hIslamabad Havalimanı|attock;attock city|PK|Attock City|3355|7283|i|ISB
+lIsle of Grain Limanı||GB||5143|70|i|GBIOG
+hIsle of Man Havalimanı|castletown|IM|Castletown|5408|-462|i|IOM
+hIssyk-Kul Havalimanı|tamchy|KG|Tamchy|4259|7670|i|IKU
+sItaquaquecetuba||BR||-2349|-4635|i|
+lItaqui Limanı||BR||-257|-4437|i|BRIQI
+hIvalo Havalimanı||FI||6861|2741|i|IVL
+hIvato Havalimanı|antananarivo|MG|Antananarivo|-1880|4748|i|TNR
+sIwaki||JP||3705|14088|i|
+hIxtapa-Zihuatanejo Havalimanı|zihuatanejo|MX||1760|-10146|i|ZIH
+sIztacalco||MX||1940|-9910|i|
+lKamarajar Port Limanı|kamarajar|IN||1326|8034|i|INENR
+lKandla Limanı||IN||2303|7022|i|INIXY
+hKos "Ippokratis" Havalimanı|ippokratis;kos island|GR|Kos Island|3679|2709|i|KGS
+lKupang Limanı||ID||-1017|12358|i|IDKOE
+lLampedusa Limanı||IT||3549|1260|i|ITLMP
+lLevanzo Limanı||IT||3799|1234|i|ITLEV
+lLicata Limanı||IT||3709|1394|i|ITLIC
+lMaddalena Limanı||IT||4121|940|i|ITMDA
+lMahşehr Limanı|bandar e mahshahr|IR||3047|4918|i|IRMRX
+lManado Limanı||ID||150|12483|i|IDMDC
+lManfredonia Limanı||IT||4162|1592|i|ITMFR
+hMangaluru Havalimanı||IN||1295|7489|i|IXE
+lMarettimo Limanı||IT||3797|1208|i|ITMMO
+lMarsala Limanı||IT||3778|1243|i|ITMRA
+hMarshall Islands Havalimanı|islands;majuro atoll|MH|Majuro Atoll|707|17127|i|MAJ
+hMataveri Havalimanı|isla de pascua|CL|Isla De Pascua|-2717|-10942|i|IPC
+lMazara del Vallo Limanı||IT||3764|1259|i|ITMAZ
+lMola di Bari Limanı||IT||4106|1710|i|ITODB
+lMolfetta Limanı||IT||4122|1660|i|ITMOL
+lMonopoli Limanı||IT||4096|1731|i|ITMNP
+lNagappattinam Limanı||IN||1077|7985|i|INNPT
+hNashik Havalimanı||IN||2012|7391|i|ISK
+lNew Ross Limanı||IE||5238|-695|i|IENRS
+hNiš Constantine the Great Havalimanı|constantine;great|RS||4334|2186|i|INI
+lNogaro Limanı||IT||4576|1317|i|ITPNG
+lOristano Limanı|porto di oristano|IT||3987|855|i|ITQOS
+lOrtona Limanı||IT||4235|1442|i|ITOTN
+hOsaka Itami Havalimanı|itami|JP||3478|13544|i|ITM
+lPalermo Limanı|porto di palermo|IT||3812|1338|i|ITPMO
+lPantelleria Limanı||IT||3684|1194|i|ITPNL
+lParadip Limanı||IN||2027|8668|i|INPPT
+lPesaro Limanı||IT||4393|1290|i|ITPES
+lPescara Limanı||IT||4246|1424|i|ITPSR
+lPonza Limanı||IT||4090|1296|i|ITPNZ
+lPort Blair Limanı||IN||1168|9273|i|INIXZ
+lPorto Cervo Limanı||IT||4114|953|i|ITPCE
+lPorto Ercole Limanı||IT||4240|1121|i|ITPTH
+lPorto Garibaldi Limanı||IT||4468|1225|i|ITPGA
+lPorto Torres Limanı||IT||4085|840|i|ITPTO
+lPortoferraio Limanı||IT||4282|1033|i|ITPFE
+hPresident Carlos Ibáñez Havalimanı|ibanez;punta arenas;carlos|CL|Punta Arenas|-5300|-7085|i|PUQ
+lProcida Limanı||IT||4077|1403|i|ITPRO
+lPulau Sambu Limanı||ID||117|10390|i|IDPSS
+lRamsey Limanı||IM||5432|-437|i|IMRAM
+lReggio di Calabria Limanı||IT||3813|1565|i|ITREG
+hRhode Island T. F. Green Havalimanı|providence warwick;green;providence;island|US|Providence|4173|-7143|i|PVD
+lRimini Limanı||IT||4408|1257|i|ITRMI
+lRiposto Limanı|riposta|IT||3774|1521|i|ITRPT
+hRosario Islas Malvinas Havalimanı|islas;malvinas|AR||-3290|-6078|i|ROS
+lRosslare Limanı||IE||5225|-633|i|IEROE
+lSalawati Limanı||ID||-135|13098|i|IDSWT
+lSalerno Limanı||IT||4067|1475|i|ITSAL
+lSan Benedetto del Tronto Limanı||IT||4296|1389|i|ITSDB
+lSan Felice Circeo Limanı||IT||4123|1310|i|ITSFE
+lSan Vito Lo Capo Limanı||IT||3818|1274|i|ITSVC
+lSant'Antioco Limanı||IT||3907|846|i|ITSAT
+hSantiago de Querétaro Intercontinental Havalimanı|intercontinental;queretaro|MX||2062|-10019|i|QRO
+lSciacca Limanı||IT||3750|1308|i|ITSCK
+lSemarang Limanı||ID||-695|11042|i|IDSRG
+lSenigallia Limanı||IT||4372|1322|i|ITSEG
+lSeyðisfjörður Limanı|seydhisfjordhur|IS||6527|-1400|i|ISSEY
+hShaheed Bhagat Singh Havalimanı|chandigarh;singh;bhagat|IN|Chandigarh|3067|7679|i|IXC
+lSirri Adası Limanı|jazireh ye sirri|IR||2590|5455|i|IRSXI
+hSultan Azlan Shah Havalimanı|azlan;shah;ipoh|MY|Ipoh|457|10109|i|IPH
+hSultan Iskandar Muda Havalimanı|iskandar;muda;banda aceh|ID|Banda Aceh|553|9542|i|BTJ
+lSungaipakning Limanı||ID||135|10217|i|IDSEQ
+lTerracina Limanı||IT||4128|1326|i|ITTRC
+lTorre Annunziata Limanı||IT||4075|1445|i|ITTOA
+lTrani Limanı||IT||4128|1642|i|ITTNI
+lTuticorin Limanı||IN||880|7817|i|INTUT
+hVeer Savarkar Havalimanı|savarkar;port blair|IN|Port Blair|1164|9273|i|IXZ
+lVestmannaeyjar Limanı||IS||6343|-2028|i|ISVES
+lViareggio Limanı||IT||4386|1023|i|ITVIA
+hWashington Dulles Havalimanı|dulles|US||3894|-7746|i|IAD
+hYinchuan Hedong Havalimanı|hedong|CN||3832|10639|i|INC
+hÜsküp Havalimanı|ilinden|MK|Ilinden|4196|2162|i|SKP
+lİnebolu Limanı||TR||4198|3376|i|TRINE
+hİskenderiye Havalimanı|alexandria|EG||3093|2970|i|HBE
+lİsmailiye Limanı|ismailia;el ismailiya|EG||3058|3228|i|EGISM
+hİstanbul Havalimanı||TR||4127|2873|i|IST
+hİstanbul Sabiha Gökçen Havalimanı|sabiha;pendik;gokcen|TR|Pendik|4090|2931|i|SAW
+lŞehit Recai Limanı|bandar e shahid rejaie|IR||2710|5607|i|IRBSR
+sIbaraki||JP||3482|13557|h|
+sIchalkaranji||IN||1669|7446|h|
+sIkeja||NG||660|334|h|
+sIksan||KR||3594|12695|h|
+sIlesa||NG||763|474|h|
+sIligan|iligan city|PH||825|12440|h|
+sIslington||GB||5154|-10|h|
+sIxtapaluca||MX||1932|-9888|h|
+sIca||PE||-1408|-7573|g|
+sIchihara||JP||3552|14008|g|
+sIkot Ekpene||NG||518|771|g|
+sImphal||IN||2481|9394|g|
+sIndaiatuba||BR||-2309|-4721|g|
+sInsein||MM||1689|9610|g|
+sIrvine||US||3367|-11782|g|
+sIsfara||TJ||4013|7063|g|
+sIsiro||CD||277|2762|g|
+sIstarawshan|istaravshan|TJ||3991|6900|g|
+sItagüí||CO||618|-7560|g|
+sItapevi||BR||-2355|-4693|g|
+sIwo||NG||764|418|g|
+sİskenderun||TR|Hatay|3659|3617|g|
+sIbarra||EC||35|-7812|f|
+sIfakara||TZ||-813|3668|f|
+sIkire||NG||737|419|f|
+sImperatriz||BR||-553|-4749|f|
+sIpatinga||BR||-1947|-4254|f|
+sIringa||TZ||-777|3570|f|
+sIrving||US||3281|-9695|f|
+sIsesaki||JP||3632|13920|f|
+sItaboraí||BR||-2274|-4286|f|
+sItabuna||BR||-1479|-3928|f|
+sItaim Paulista||BR||-2350|-4639|f|
+sItaquera||BR||-2353|-4644|f|
+sİvano-Frankivsk|ivano frankivs k|UA||4892|2471|f|
+sIbirité||BR||-2002|-4406|e|
+sIcheon|icheon si|KR||3728|12744|e|
+sIdku||EG||3131|3030|e|
+sIla Orangun||NG||802|490|e|
+sImabari||JP||3407|13300|e|
+sIpswich||GB||5206|116|e|
+sIquique||CL||-2021|-7015|e|
+sIse-Ekiti||NG||746|542|e|
+sIsparta||TR||3776|3055|e|
+sItami||JP||3478|13540|e|
+sIvory Park||ZA||-2600|2820|e|
+sIzumi||JP|Osaka ili|3448|13543|e|
+sIzumo||JP||3537|13277|e|
+sİzmit|kocaeli|TR|Kocaeli|4076|2993|e|
+sIbri||OM||2323|5652|d|
+sIguatemi||BR|São Paulo|-2361|-4643|d|
+sIjero-Ekiti||NG||782|507|d|
+sIlagan||PH||1715|12189|d|
+sIlford||GB||5156|7|d|
+sIlhéus||BR||-1480|-3903|d|
+sIngombota||AO||-882|1323|d|
+sInisa||NG||785|433|d|
+sIruma||JP||3582|13937|d|
+sItajaí||BR||-2691|-4866|d|
+sItapecerica da Serra||BR||-2372|-4685|d|
+sItapetininga||BR||-2359|-4805|d|
+sItuzaingó||AR||-2759|-5669|d|
+sIwata||JP||3470|13785|d|
+sIgarassu||BR||-783|-3491|c|
+sIgboho||NG||884|376|c|
+sIizuka||JP||3364|13069|c|
+sIkirun||NG||791|467|c|
+sIkoma||JP||3468|13570|c|
+sInazawa||JP||3525|13678|c|
+sIndramayu||ID||-633|10832|c|
+sInezgane||MA||3036|-954|c|
+sIngolstadt||DE||4877|1142|c|
+sIranshahr||IR||2720|6068|c|
+sIrewe||NG||642|314|c|
+sIsahaya||JP||3284|13004|c|
+sIse||JP||3448|13670|c|
+sIshinomaki||JP||3842|14130|c|
+sIsidro Casanova||AR||-3470|-5859|c|
+sItaguaí||BR||-2285|-4378|c|
+sItaituba||BR||-428|-5598|c|
+sItapipoca||BR||-349|-3958|c|
+sItatiba||BR||-2301|-4684|c|
+sItu||BR||-2326|-4730|c|
+sIvanovskoye||RU|Moskova|5577|3783|c|
+sIwakuni||JP||3416|13222|c|
+sKandiye|irakleion;heraklion;iraklion|GR||3533|2514|c|
+sİdlip|idlib|SY||3593|3663|c|
+sİlam||IR||3364|4642|c|
+sİnegöl||TR|Bursa|4008|2951|c|
+sİnnsbruck||AT||4726|1139|c|
+sIbanda||UG||-13|3050|b|
+sIchinoseki||JP||3892|14113|b|
+sIguala de la Independencia|iguala|MX||1835|-9954|b|
+sIida||JP||3552|13782|b|
+sIjebu-Igbo||NG||697|400|b|
+sIkeda||JP|Hyōgo ili|3482|13543|b|
+sIkere-Ekiti||NG||750|523|b|
+sIlebo||CD||-433|2059|b|
+sIlobu||NG||784|449|b|
+sIndependence||US|Missouri|3909|-9442|b|
+sInglewood||US||3396|-11835|b|
+sInkisi||CD||-513|1505|b|
+sInternational|international city|AE||2516|5541|b|
+sInzai||JP||3583|14016|b|
+sIpiranga||BR|São Paulo|-2360|-4662|b|
+sIpojuca||BR||-840|-3506|b|
+sIriga|iriga city|PH||1343|12341|b|
+sIsehara||JP||3540|13931|b|
+sIsulan||PH||663|12460|b|
+sItabaiana||BR|Sergipe|-1068|-3743|b|
+sItabira||BR||-1962|-4323|b|
+sItacoatiara||BR||-314|-5844|b|
+sItaim Bibi||BR||-2359|-4668|b|
+sItanhaém||BR||-2418|-4679|b|
+sItaperuna||BR||-2120|-4189|b|
+sItuiutaba||BR||-1897|-4946|b|
+sIwatsuki||JP||3596|13970|b|
+sIzeh||IR||3183|4987|b|
+sIzmaylovo||RU||5580|3778|b|
+sIğdır||TR||3992|4404|b|
+sIbshaway||EG||2936|3068|a|
+sIdanre||NG||711|512|a|
+sIdiofa||CD||-497|1959|a|
+sIfo||NG||681|320|a|
+sIga||JP||3476|13613|a|
+sIgbo-Ora||NG||743|329|a|
+sIgede-Ekiti||NG||767|513|a|
+sIguatu||BR||-636|-3930|a|
+sIjok||MY||332|10140|a|
+sImizu||JP||3677|13713|a|
+sInagi||JP||3563|13950|a|
+sInda Silase||ET||1410|3828|a|
+sIndio||US||3372|-11622|a|
+sInhambane||MZ||-2386|3538|a|
+sIserlohn||DE||5138|770|a|
+sIsieke||NG||638|804|a|
+sItajubá||BR||-2243|-4545|a|
+sItapeva||BR|São Paulo|-2398|-4888|a|
+sItarsi||IN||2261|7776|a|
+sItaúna||BR||-2008|-4458|a|
+sItoshima||JP||3354|13018|a|
+sIwamizawa||JP||4320|14176|a|
+sIxelles||BE||5083|437|a|
+sIzumisano||JP||3442|13532|a|
+sİşkodra|shkoder|AL||4207|1951|a|
+sIbiúna||BR||-2366|-4722|Z|
+sIdaiyarpalaiyam||IN||1104|7692|Z|
+sIfrane||MA|Meknès-Tafilalet|3353|-511|Z|
+sIgbara-Odo||NG||750|506|Z|
+sIgbo-Ukwu||NG||602|702|Z|
+sIhiala||NG||585|686|Z|
+sIjuí||BR||-2839|-5391|Z|
+sIkom||NG||597|871|Z|
+sIlioúpoli||GR||3793|2377|Z|
+sImerintsiatosika||MG||-1898|4732|Z|
+sIndaial||BR||-2690|-4923|Z|
+sInowrocław||PL||5280|1826|Z|
+sInuyama||JP||3538|13694|Z|
+sIowa City||US||4166|-9153|Z|
+sIpiales||CO||83|-7764|Z|
+sIpoti||NG||787|508|Z|
+sIrecê||BR||-1130|-4186|Z|
+sIshioka||JP||3618|14027|Z|
+sIshwardi||BD||2413|8907|Z|
+sIsiolo||KE||35|3758|Z|
+sItapema||BR||-2709|-4861|Z|
+sItapira||BR||-2244|-4682|Z|
+sItay al Barud||EG||3089|3067|Z|
+sItsa||EG||2924|3079|Z|
+sItumbiara||BR||-1842|-4922|Z|
+sIzumiotsu||JP||3450|13540|Z|
+sYirga Alem|irgalem|ET||675|3842|Z|
+sÍlion||GR||3803|2370|Z|
+sİslimiye|sliven|BG||4269|2633|Z|
+sAz'ez|i zaz;azaz|SY||3659|3705|Y|
+sIcó||BR||-640|-3886|Y|
+sIdah||NG||711|674|Y|
+sIganga||UG||61|3347|Y|
+sIgarapé Miri||BR||-198|-4896|Y|
+sIhnasiyah||EG||2909|3102|Y|
+sIhnasya al Madinah||EG||2909|3094|Y|
+sIlidža||BA||4383|1831|Y|
+sIlkal||IN||1596|7611|Y|
+sImaichi||JP||3672|13968|Y|
+sImola||IT||4436|1171|Y|
+sIna||JP||3583|13795|Y|
+sInaruwa||NP||2661|8715|Y|
+sIndang||PH||1420|12088|Y|
+sInhulets||UA||4773|3325|Y|
+sInongo||CD||-193|1829|Y|
+sIranduba||BR||-328|-6019|Y|
+sIrpin||UA||5052|3024|Y|
+sIrun||ES||4334|-179|Y|
+sIrvington||US|New Jersey|4073|-7423|Y|
+sIshimbay||RU||5345|5604|Y|
+sIssia||CI||649|-659|Y|
+sIssy-les-Moulineaux||FR||4882|228|Y|
+sItaberaba||BR||-1253|-4031|Y|
+sItaitinga||BR||-397|-3853|Y|
+sItapecuru Mirim||BR||-339|-4436|Y|
+sItapetinga||BR||-1525|-4025|Y|
+sItapoã||BR|Federal Bölge|-1575|-4777|Y|
+sItauguá||PY||-2539|-5735|Y|
+sIto||JP||3497|13908|Y|
+sItoman||JP||2613|12767|Y|
+sIxtapa-Zihuatanejo||MX||1764|-10155|Y|
+sYanya|ioannina|GR||3966|2085|Y|
+sİskitim||RU||5464|8330|Y|
+sİzmail|izmayil|UA||4535|2884|Y|
+sİşim|ishim|RU||5611|6949|Y|
+sIbbenbueren||DE||5228|771|X|
+sIbiporã||BR||-2327|-5105|X|
+sIbitinga||BR||-2176|-4883|X|
+sIdaho Falls||US||4347|-11203|X|
+sIdappadi||IN||1159|7784|X|
+sIjebu-Jesa||NG||768|482|X|
+sIllichivsk|chornomors k;chornomorsk|UA||4630|3066|X|
+sIlo||PE||-1763|-7134|X|
+sImara Daima Estate||KE||-132|3688|X|
+sImaricho-ko||JP||3327|12988|X|
+sImbituba||BR||-2824|-4867|X|
+sImpasugong||PH||831|12500|X|
+sInada||JP||3643|14052|X|
+sInhumas||BR||-1636|-4950|X|
+sInvercargill||NZ||-4640|16835|X|
+sIpirá||BR||-1216|-3974|X|
+sIrati||BR||-2547|-5065|X|
+sIrondequoit||US||4321|-7758|X|
+sIrving Park||US||4195|-8774|X|
+sIshikari||JP||4324|14135|X|
+sIslampur||IN|Batı Bengal|2627|8819|X|
+sItabirito||BR||-2025|-4380|X|
+sItamaraju||BR||-1704|-3953|X|
+sItanagar||IN||2709|9361|X|
+sItogon||PH||1636|12068|X|
+sIvanteyevka||RU|Moskova Oblastı|5597|3792|X|
+sIvato||MG|Analamanga|-1880|4748|X|
+sIvry-sur-Seine||FR||4882|238|X|
+sIwade||JP||3425|13532|X|
+sIzbat Ali as Sayyid||EG||3116|3015|X|
+sIzumi||JP|Kagoşima ili|3208|13037|X|
+sIçara||BR||-2871|-4930|X|
+sMozambique|island of mozambique|MZ||-1503|4073|X|
+hAbu Musa Island Havalimanı|island;musa|IR||2588|5503|W|AEU
+hAgartala - Maharaja Bir Bikram Havalimanı|bikram;maharaja|IN||2389|9124|W|IXA
+hAkwa Ibom Havalimanı|uyo;ibom|NG|Uyo|487|809|W|QUO
+hAltamira Interstate Havalimanı|interstate|BR||-325|-5225|W|ATM
+hAurangabad Havalimanı||IN||1986|7540|W|IXU
+hBahia - Jorge Amado Havalimanı|amado;jorge;ilheus|BR|Ilhéus|-1482|-3903|W|IOS
+hBarter Island Long Range Radar Station Havalimanı|range;long;radar;station;island|US||7013|-14358|W|BTI
+hBelagavi Havalimanı|belgaum|IN||1586|7462|W|IXG
+hBirsa Munda Havalimanı|ranchi;munda|IN|Ranchi|2331|8532|W|IXR
+hBob Baker Memorial Havalimanı|memorial;baker;kiana|US|Kiana|6698|-16044|W|IAN
+hBocas del Toro "Isla Colón" Havalimanı|toro;isla;colon;isla colon|PA||934|-8225|W|BOC
+hBrownsville South Padre Island Havalimanı|island;padre|US||2591|-9743|W|BRO
+hBrunswick Golden Isles Havalimanı|isles;golden|US||3126|-8147|W|BQK
+hCapitan V A Almonacid Havalimanı|almonacid;la rioja|AR|La Rioja|-2938|-6680|W|IRJ
+hCataratas Del Iguazú Havalimanı|puerto iguazu;iguazu|AR|Puerto Iguazu|-2574|-5447|W|IGR
+hCentral Illinois at Bloomington-Normal Havalimanı|bloomington;bloomington normal;normal;illinois|US||4048|-8892|W|BMI
+hCherif Al Idrissi Havalimanı|al hoceima;idrissi|MA|Al Hoceima|3518|-384|W|AHU
+hChios Island National Havalimanı|island;national|GR||3834|2614|W|JKH
+hChristmas Island Havalimanı|island;flying fish cove|CX|Flying Fish Cove|-1045|10569|W|XCH
+hCrotone Sant'Anna Pythagoras Havalimanı|sant;isola di capo rizzuto;anna;pythagoras|IT|Isola di Capo Rizzuto|3900|1708|W|CRV
+hElcho Island Havalimanı|island|AU||-1202|13557|W|ELC
+hFalls Havalimanı|international falls|US|International Falls|4857|-9340|W|INL
+hFord Havalimanı|kingsford|US|Kingsford|4582|-8811|W|IMT
+hGeneral Antonio Cárdenas Rodríguez National Havalimanı|rodriguez;cardenas;antonio;national;ixtepec|MX|Ixtepec|1645|-9509|W|IZT
+hGeneral Jorge Fernandez Maldon Havalimanı|ilo;jorge;fernandez;maldon|PE|Ilo|-1770|-7134|W|ILQ
+hGrenoble Alpes Isère Havalimanı|alpes;isere|FR||4536|533|W|GNB
+hHamilton Island Havalimanı|island|AU||-2036|14895|W|HTI
+hHassi Messaoud-Oued Irara Krim Belkacem Havalimanı|irara;messaoud;oued;krim;belkacem|DZ||3167|614|W|HME
+hHilo Havalimanı||US||1972|-15505|W|ITO
+hHorn Island Havalimanı|island|AU||-1059|14229|W|HID
+hIan Fleming Havalimanı|fleming;boscobel|JM|Boscobel|1840|-7697|W|OCJ
+hIbadan Havalimanı||NG||736|398|W|IBA
+sIbiza||ES|Balear Adaları|3891|143|W|
+hIdaho Falls Havalimanı|falls|US||4351|-11207|W|IDA
+sIdo-dong||KR||3350|12653|W|
+sIgarapé||BR||-2007|-4430|W|
+hIgarka Havalimanı||RU||6744|8662|W|IAA
+hIgnacy Jan Paderewski Bydgoszcz Havalimanı|paderewski;bydgoszcz|PL||5310|1798|W|BZG
+hIgnatyevo Havalimanı|blagoveschensk|RU|Blagoveschensk|5043|12742|W|BQS
+sIgunga||TZ||-428|3388|W|
+hIki Havalimanı||JP||3375|12979|W|IKI
+sIkwiriri||TZ||-796|3897|W|
+sIlaro||NG||689|301|W|
+hIli Yining Havalimanı|yining|CN||4396|8133|W|YIN
+hIliamna Havalimanı||US||5975|-15491|W|ILI
+hIllizi Takhamalt Havalimanı|takhamalt|DZ||2672|862|W|VVZ
+hIlopango Havalimanı|san salvador|SV|San Salvador|1370|-8912|W|ILS
+hImperial County Havalimanı|county|US||3284|-11557|W|IPL
+sImpfondo||CG||162|1806|W|
+hIn Salah Havalimanı|salah|DZ||2725|251|W|INZ
+sInabanga||PH||1003|12407|W|
+sInabe||JP||3511|13657|W|
+hInagua Havalimanı|matthew town|BS|Matthew Town|2098|-7367|W|IGA
+sInashiki||JP||3596|14032|W|
+hIndian Mountain LRRS Havalimanı|lrrs;utopia creek;mountain|US|Utopia Creek|6599|-15370|W|UTO
+sIndralaya||ID||-325|10468|W|
+hIngeniero Alberto Acuña Ongay Havalimanı|acuna;alberto;campeche;ongay|MX|Campeche|1982|-9050|W|CPE
+hInhambane Havalimanı||MZ||-2388|3541|W|INH
+hInia William Tuuta Memorial Havalimanı|tuuta;memorial;te one;william|NZ|Te One|-4381|-17647|W|CHT
+sInjibara||ET||1100|3692|W|
+sInnisfil||CA||4430|-7965|W|
+hInuvik Mike Zubko Havalimanı|mike;zubko|CA||6830|-13348|W|YEV
+hInvercargill Havalimanı||NZ||-4641|16831|W|IVC
+sInverness||GB||5748|-422|W|
+hInverness Havalimanı||GB||5754|-405|W|INV
+hIqaluit Havalimanı||CA||6376|-6856|W|YFB
+sIriba||TD||1512|2225|W|
+sIrákleio||GR||3805|2377|W|
+sIshaka||UG||-54|3014|W|
+sIshigaki||JP||2434|12416|W|
+hIsland Lake Havalimanı|lake|CA||5386|-9465|W|YIV
+hIslay Havalimanı|isle of islay|GB|Isle of Islay|5568|-626|W|ILY
+sIslington-City Centre West||CA||4363|-7954|W|
+sIstgah-e Rah Ahan-e Garmsar||IR||3523|5231|W|
+sIstres||FR||4351|499|W|
+sItaberaí||BR||-1602|-4981|W|
+sItahari||NP||2666|8727|W|
+hItaituba Havalimanı||BR||-424|-5600|W|ITB
+hItanagar Donyi Polo Hollongi Havalimanı|polo;hollongi;donyi|IN||2697|9364|W|HGI
+sItapagé||BR||-369|-3959|W|
+sItararé||BR||-2411|-4933|W|
+sItarema||BR||-292|-3992|W|
+hIthaca Tompkins Havalimanı|tompkins|US||4249|-7646|W|ITH
+sItupiranga||BR||-513|-4933|W|
+hIvanovo South Havalimanı||RU||5694|4094|W|IWA
+sIwai||JP|Ibaraki|3605|13990|W|
+hIwakuni Kintaikyo Havalimanı|kintaikyo|JP||3415|13225|W|IWK
+sIwakura||JP||3528|13687|W|
+hIwami Havalimanı|masuda|JP|Masuda|3468|13179|W|IWJ
+sIwanuma||JP||3810|14086|W|
+hIwate Hanamaki Havalimanı|hanamaki|JP||3943|14113|W|HNA
+hIzumo Enmusubi Havalimanı|enmusubi|JP||3541|13289|W|IZO
+sIzunokuni||JP||3504|13895|W|
+sIzyum||UA||4921|3728|W|
+sIzúcar de Matamoros||MX||1860|-9846|W|
+hIğdır Havalimanı||TR||3998|4388|W|IGD
+hJalal Talabani Havalimanı|sulaymaniyah;talabani;suleymaniye|IQ|Süleymaniye|3556|4532|W|ISU
+hJammu Havalimanı||IN||3269|7484|W|IXJ
+hKandla Havalimanı||IN||2311|7010|W|IXY
+hKarakol Havalimanı||KG||4251|7841|W|IKG
+hKazi Nazrul Islam Havalimanı|durgapur;islam;nazrul|IN|Durgapur|2362|8724|W|RDP
+hKeshod Havalimanı||IN||2132|7027|W|IXK
+hKing Island Havalimanı|island|AU||-3988|14388|W|KNS
+hKirksville Havalimanı||US||4009|-9254|W|IRK
+hLa Isabela Havalimanı|isabela|DO||1857|-6999|W|JBQ
+hLeh Kushok Bakula Rimpochee Havalimanı|rimpochee;kushok;bakula|IN||3414|7755|W|IXL
+hLifuka Island Havalimanı|island|TO||-1978|-17434|W|HPA
+hLilabari North Lakhimpur Havalimanı|lakhimpur|IN||2730|9410|W|IXI
+hLleida-Alguaire Havalimanı|alguaire|ES||4173|54|W|ILD
+hLockhart River Havalimanı|river|AU||-1279|14330|W|IRG
+hLong Island MacArthur Havalimanı|island;macarthur;islip|US|Islip|4080|-7310|W|ISP
+hMadurai Havalimanı||IN||983|7809|W|IXM
+hMagas Havalimanı|sunzha|RU|Sunzha|4332|4501|W|IGT
+hMatari Havalimanı|isiro|CD|Isiro|283|2759|W|IRP
+hMayor General FAP Armando Revoredo Iglesias Havalimanı|armando;revoredo;iglesias;cajamarca|PE|Cajamarca|-714|-7849|W|CJA
+hMount Isa Havalimanı||AU||-2067|13949|W|ISA
+hMykonos Island National Havalimanı|island;national|GR||3744|2535|W|JMK
+hNauru Havalimanı|yaren|NR|Yaren|-55|16692|W|INU
+hNeerlerit Inaat Havalimanı|inaat|GL||7074|-2265|W|CNP
+hNew Ishigaki Havalimanı|ishigaki|JP||2440|12424|W|ISG
+hNiagara Falls Havalimanı|falls|US||4311|-7895|W|IAG
+hNiue Havalimanı|alofi|NU|Alofi|-1908|-16992|W|IUE
+hNorfolk Island Havalimanı|island;burnt pine|NF|Burnt Pine|-2904|16794|W|NLK
+hOrcas Island Havalimanı|island;eastsound|US|Eastsound|4871|-12291|W|ESD
+hOshima Havalimanı|izu oshima|JP|Izu Oshima|3478|13936|W|OIM
+hPAF Captain Guillermo Concha Iberico Havalimanı|captain;guillermo;piura;iberico;concha|PE|Piura|-521|-8062|W|PIU
+hPathankot Havalimanı||IN||3223|7563|W|IXP
+hPerales Havalimanı|ibague|CO|Ibagué|442|-7513|W|IBE
+hPraslin Island Havalimanı|island|SC||-432|5569|W|PRI
+hPrayagraj Havalimanı|allahabad|IN||2544|8173|W|IXD
+hPrefeito Renato Moreira Havalimanı|renato;imperatriz;moreira|BR|Imperatriz|-553|-4746|W|IMP
+hPresidente Itamar Franco Havalimanı|franco;itamar;juiz de fora|BR|Juiz de Fora|-2151|-4317|W|IZA
+hPresque Isle Havalimanı|isle|US||4669|-6804|W|PQI
+hPrince Said Ibrahim Havalimanı|moroni;ibrahim;said|KM|Moroni|-1153|4327|W|HAH
+hQiemo Yudu Havalimanı|yudu|CN||3823|8547|W|IQM
+hQingyang Xifeng Havalimanı|xifeng|CN||3580|10760|W|IQN
+hRAF Ascension Island Havalimanı|island;ascension;cat hill|SH|Cat Hill|-797|-1439|W|ASI
+hRadin Inten II Havalimanı|inten;bandar lampung|ID|Bandar Lampung|-525|10518|W|TKG
+hRankin Inlet Havalimanı|inlet|CA||6281|-9212|W|YRT
+hSaipan Havalimanı|i fadang|MP|I Fadang|1512|14573|W|SPN
+hSan Luis Havalimanı|ipiales;luis|CO|Ipiales|86|-7767|W|IPI
+hSept-Îles Havalimanı|iles|CA||5022|-6627|W|YZV
+hSeymour Galapagos Ecological Havalimanı|isla baltra;ecological;galapagos|EC|Isla Baltra|-45|-9027|W|GPS
+hSilchar Havalimanı||IN||2491|9298|W|IXS
+hSkiathos Island National Havalimanı|island;national|GR||3918|2350|W|JSI
+hSoutheast Iowa Havalimanı|iowa;burlington|US|Burlington|4078|-9113|W|BRL
+hSt Paul Island Havalimanı|island;paul|US||5717|-17022|W|SNP
+hSultan Ismail Petra Havalimanı|kota baharu;ismail;petra|MY|Kota Baharu|617|10229|W|KBR
+hSüleyman Demirel Havalimanı|demirel;isparta|TR|Isparta|3786|3037|W|ISE
+hTermas de Río Hondo international Havalimanı|international;hondo|AR||-2750|-6494|W|RHD
+hThe Eastern Iowa Havalimanı|iowa;cedar rapids;eastern|US|Cedar Rapids|4188|-9171|W|CID
+hTiksi Havalimanı||RU||7170|12890|W|IKS
+hUnion Island Havalimanı|island|VC||1260|-6141|W|UNI
+hUniversity of Illinois Willard Havalimanı|savoy;illinois;willard|US|Savoy|4004|-8828|W|CMI
+hUruapan - Licenciado y General Ignacio Lopez Rayon Havalimanı|rayon;ignacio;licenciado;lopez|MX||1940|-10204|W|UPN
+hUsiminas Havalimanı|ipatinga|BR|Ipatinga|-1947|-4249|W|IPN
+hVeterans of Southern Illinois Havalimanı|marion;illinois;southern|US|Marion|3775|-8902|W|MWA
+hWake Island Havalimanı|island|UM||1928|16664|W|AWK
+hWichita Dwight D. Eisenhower National Havalimanı|national;dwight;eisenhower|US||3765|-9743|W|ICT
+hWilliamsport Havalimanı||US||4124|-7692|W|IPT
+hWilmington Havalimanı||US||3968|-7561|W|ILG
+hWilmington Havalimanı||US||3427|-7791|W|ILM
+hYanya King Pyrrhus National Havalimanı|national;ioannina;pyrrhus|GR||3970|2082|W|IOA
+hZarzaitine - In Aménas Havalimanı|in amenas;amenas|DZ||2805|964|W|IAM
+hZielona Góra-Babimost Havalimanı|nowe kramsko;babimost;gora|PL|Nowe Kramsko|5214|1580|W|IEG
+hÍsafjörður Havalimanı||IS||6606|-2314|W|IFJ
+hÎle des Pins Havalimanı|pins|NC||-2259|16746|W|ILP
+hÎles-de-la-Madeleine Havalimanı|les iles de la madeleine;madeleine|CA|Les Îles-de-la-Madeleine|4743|-6178|W|YGR
+hİjevsk Havalimanı|izhevsk|RU||5683|5346|W|IJK
+sİpek|peje|XK||4266|2029|W|
+sİskeçe|xanthi|GR||4113|2489|W|
+sİvraca|vratsa|BG||4321|2356|W|
+sIbara||JP||3460|13347|V|
+sIbusuki||JP||3123|13065|V|
+sIcchannur||IN||1136|7578|V|
+sIchchapuram||IN||1911|8469|V|
+sIdar||IN||2384|7300|V|
+sIgangan||NG||768|318|V|
+sIgarapé-Açu||BR||-113|-4762|V|
+sIgualada||ES||4158|162|V|
+sIhosy||MG||-2240|4613|V|
+sIkongo||MG||-2188|4743|V|
+sIlkeston||GB||5297|-131|V|
+sIlmenau||DE||5068|1092|V|
+sIlopango||SV||1370|-8911|V|
+sImperia||IT||4389|804|V|
+sImzouren||MA||3515|-385|V|
+sIndi||IN||1718|7595|V|
+sIndian Trail||US||3508|-8067|V|
+sIngeniero Pablo Nogués||AR||-3448|-5871|V|
+sIpanema||BR|Rio de Janeiro|-2298|-4320|V|
+sIperó||BR||-2335|-4769|V|
+sIpiaú||BR||-1413|-3974|V|
+sIpu||BR||-432|-4071|V|
+sIpueiras||BR|Ceará|-454|-4072|V|
+sIrbin||SY||3354|3637|V|
+sIrbit||RU||5767|6307|V|
+sIrqah||SA||2468|4661|V|
+sIssaquah||US||4753|-12203|V|
+sIstalif||AF||3483|6908|V|
+sIstok||XK||4278|2049|V|
+sItabaianinha||BR||-1127|-3779|V|
+sItambé||BR|Pernambuco|-741|-3511|V|
+sItapemirim||BR||-2101|-4083|V|
+sItaqui||BR||-2913|-5655|V|
+sIten||KE||67|3551|V|
+sItoigawa||JP||3703|13785|V|
+sItu||NG||520|798|V|
+sIturama||BR||-1973|-5020|V|
+sItuverava||BR||-2034|-4778|V|
+sItápolis||BR||-2160|-4881|V|
+sIwase||JP||3635|14010|V|
+sIzbat al Burj||EG||3151|3184|V|
+sIzberbash||RU||4257|4788|V|
+sIzki||OM||2293|5777|V|
+sIzobil'nyy||RU||4537|4171|V|
+sIJmuiden||NL||5246|461|U|
+sIJsselstein||NL||5202|504|U|
+sIbaté||BR||-2195|-4800|U|
+sIchikikushikino||JP||3173|13029|U|
+sIdangansalai||IN||1163|7799|U|
+sIeper||BE||5085|289|U|
+sIgatpuri||IN||1970|7356|U|
+sIgrejinha||BR||-2957|-5079|U|
+sIkaruga||JP||3483|13458|U|
+sIkegami||JP||3558|13971|U|
+sIki||JP||3378|12972|U|
+sIlhabela||BR||-2378|-4536|U|
+sIllela||NE||1446|524|U|
+sImishli||AZ||3987|4806|U|
+sImperial||PE||-1306|-7635|U|
+sIn Salah||DZ||2720|248|U|
+sInami||JP|Hyōgo ili|3475|13491|U|
+sInhambupe||BR||-1178|-3835|U|
+sInseno||ET||807|3847|U|
+sInver Grove Heights||US||4485|-9304|U|
+sIpixuna do Pará||BR||-256|-4750|U|
+sIporá||BR|Goiás|-1644|-5112|U|
+sIpubi||BR||-765|-4015|U|
+sIramallur||IN||1006|7657|U|
+sIrimbiliyam||IN||1086|7609|U|
+sIrituia||BR||-177|-4744|U|
+sIrvine||GB||5562|-466|U|
+sIshigami||JP||3625|13915|U|
+sIsingiro||UG||-87|3083|U|
+sIslampur||IN|Bihar|2514|8521|U|
+sIsoka||ZM||-1016|3263|U|
+sIstra||RU||5592|3687|U|
+sIsumi||JP||3523|14040|U|
+sIsık|esik|KZ||4336|7745|U|
+sItamarandiba||BR||-1786|-4286|U|
+sItampolo||MG||-2468|4395|U|
+sItaperuçu||BR||-2522|-4935|U|
+sItapicuru||BR||-1132|-3823|U|
+sItaporanga d'Ajuda||BR||-1100|-3731|U|
+sItapoá||BR|Santa Catarina|-2612|-4862|U|
+sItatiaia||BR||-2250|-4456|U|
+sItaíba||BR||-895|-3742|U|
+sIteya||ET||813|3923|U|
+sIthaca||US||4244|-7650|U|
+sItiúba||BR||-1069|-3985|U|
+sItzehoe||DE||5392|952|U|
+sIvaiporã||BR||-2425|-5168|U|
+sIxmiquilpan||MX||2048|-9922|U|
+sIyo||JP||3375|13270|U|
+sIzu||JP||3497|13895|U|
+sIława||PL||5360|1957|U|
+sİmamoğlu||TR|Adana|3727|3566|U|
+sİncirli||TR|Ankara|3998|3284|U|
+sİnta||RU||6603|6017|U|
+sIba||PH||1533|11998|T|
+sIbaiti||BR||-2385|-5019|T|
+sIbatiba||BR||-2023|-4151|T|
+sIbimirim||BR||-854|-3769|T|
+sIbirapitanga||BR||-1416|-3937|T|
+sIbnat||ET||1213|3805|T|
+sIbo Town||GM||1344|-1668|T|
+sIbotirama||BR||-1219|-4322|T|
+sIbrahimpatnam||IN||1658|8051|T|
+sIdaga Hamus||ET||1419|3956|T|
+sIdar-Oberstein||DE||4971|731|T|
+sIdstein||DE||5022|827|T|
+sIgarapava||BR||-2004|-4775|T|
+sIguaba Grande||BR||-2284|-4223|T|
+sIguape||BR||-2471|-4756|T|
+sIlgın||TR|Konya|3828|3191|T|
+sIlha Solteira||BR||-2043|-5134|T|
+sIlha de Itamaracá||BR||-775|-3483|T|
+sIllkirch-Graffenstaden||FR||4853|772|T|
+sIlula||TZ||-768|3604|T|
+sImbituva||BR||-2523|-5060|T|
+sImbé||BR||-2998|-5013|T|
+sImperial Beach||US||3258|-11711|T|
+sImsil||KR||3561|12728|T|
+sInajá||BR||-890|-3782|T|
+sInca||ES||3972|291|T|
+sIndapur||IN|Maharaştra|1830|7325|T|
+sIndapur||IN|Maharaştra|1812|7503|T|
+sIndependence||US|Kentucky|3894|-8454|T|
+sIndre By||DK||5568|1257|T|
+sInfernetto||IT||4173|1236|T|
+sIngenio||ES||2792|-1543|T|
+sInkhil||SY||3302|3613|T|
+sInner Huai Khwang||TH||1378|10058|T|
+sInnoshima||JP||3428|13318|T|
+sInozemtsevo||RU||4409|4309|T|
+sIpameri||BR||-1772|-4816|T|
+sIpatovo||RU||4572|4291|T|
+sIpixuna||BR||-705|-7169|T|
+sIppy||CF||627|2122|T|
+sIpís||CR||997|-8402|T|
+sIradan||KG||4027|7210|T|
+sIrará||BR||-1205|-3877|T|
+sIringal||IN||1156|7562|T|
+sIrinjalakuda||IN||1034|7621|T|
+sIrugur||IN||1102|7706|T|
+sIsakogorka||RU||6445|4065|T|
+sIsawa||JP||3565|13863|T|
+sIshqoshim||TJ||3672|7161|T|
+sIskandar||UZ||4155|6970|T|
+sIsla||MX||1803|-9553|T|
+sIslamnagar||IN||2833|7873|T|
+sIsmayilli||AZ||4078|4815|T|
+sItabela||BR||-1658|-3955|T|
+sItacaré||BR||-1428|-3900|T|
+sItako||JP||3593|14055|T|
+sItapissuma||BR||-778|-3489|T|
+sItapuranga||BR||-1556|-4995|T|
+sItuporanga||BR||-2741|-4960|T|
+sIwon-up||KP||4032|12866|T|
+sIxtaczoquitlán||MX||1885|-9706|T|
+sIxtapa||MX|Jalisco|2072|-10521|T|
+sIxtepec||MX||1656|-9510|T|
+sIzegem||BE||5091|321|T|
+sIúna||BR||-2035|-4154|T|
+sI-n-Tillit||ML||1555|-46|S|
+sIaçu||BR||-1277|-4021|S|
+sIbi||ES||3863|-57|S|
+sIbi||NG||818|974|S|
+sIbiapina||BR||-392|-4089|S|
+sIbicaraí||BR||-1486|-3959|S|
+sIbirubá||BR||-2863|-5309|S|
+sIbiza||ES|Madrid|4042|-367|S|
+sIbiá||BR||-1948|-4654|S|
+sIbra||OM||2269|5853|S|
+sIcapuí||BR||-471|-3736|S|
+sIcatu||BR||-278|-4407|S|
+sIcod de los Vinos||ES||2837|-1671|S|
+sIgaci||BR||-954|-3663|S|
+sIgaraçu do Tietê||BR||-2251|-4856|S|
+sIgbeti||NG||875|413|S|
+sIglesias||IT||3931|854|S|
+sIgra||RU||5755|5305|S|
+sIgreja Nova||BR||-1013|-3666|S|
+sIguaí||BR||-1476|-4009|S|
+sIgugunu||TZ||-457|3463|S|
+sIgurusi||TZ||-885|3385|S|
+sIharan̈a||MG||-1335|5000|S|
+sIhren||UA||4848|3516|S|
+sIjuin||JP||3162|13040|S|
+sIkedacho||JP||3403|13381|S|
+sIkeno||JP||3543|13658|S|
+sIl'skiy||RU||4484|3857|S|
+sIlaiyankudi||IN||963|7862|S|
+sIlave||PE||-1608|-6967|S|
+sIlchester||US||3925|-7676|S|
+sIllapel||CL||-3163|-7117|S|
+sIllescas||ES||4012|-385|S|
+sImatra||FI||6117|2875|S|
+sImi-n-Tanout||MA||3117|-885|S|
+sImmokalee||US||2642|-8142|S|
+sImperial||ES||4041|-372|S|
+sIndabaguna||ET||1395|3818|S|
+sIndargarh||IN|Madhya Pradeş|2591|7856|S|
+sIndependência||BR|Ceará|-540|-4031|S|
+sIndija||RS||4505|2008|S|
+sIngelheim am Rhein||DE||4997|806|S|
+sInglewood-Finn Hill||US||4772|-12223|S|
+sInhapim||BR||-1955|-4212|S|
+sInjambakkam||IN||1292|8025|S|
+sInkster||US||4229|-8331|S|
+sIno||JP||3355|13343|S|
+sInopacan||PH||1050|12474|S|
+sIntich'o||ET||1428|3915|S|
+sIracemápolis||BR||-2258|-4752|S|
+sIraquara||BR||-1225|-4162|S|
+sIrauçuba||BR||-375|-3978|S|
+sIroopara||IN||861|7691|S|
+sIsa||JP||3207|13061|S|
+sIsebania||KE||-123|3446|S|
+sIsernhagen Farster Bauerschaft||DE||5247|984|S|
+sIshige||JP||3612|13997|S|
+sIshii||JP||3407|13444|S|
+sIshikawa||JP|Okinawa|2642|12782|S|
+sIshiki||JP||3480|13702|S|
+sIsla Cristina||ES||3720|-732|S|
+sIsla Vista||US||3441|-11986|S|
+sIsleworth||GB||5148|-34|S|
+sIsnos||CO||194|-7624|S|
+sItabaiana||BR|Paraíba|-733|-3533|S|
+sItaiópolis||BR||-2634|-4991|S|
+sItambé||BR|Bahia|-1524|-4062|S|
+sItaocara||BR||-2167|-4208|S|
+sItaporanga||BR|Paraíba|-730|-3815|S|
+sItaporã||BR||-2208|-5479|S|
+sItaí||BR||-2342|-4909|S|
+sItezhi-Tezhi||ZM||-1574|2604|S|
+sItigi||TZ||-570|3448|S|
+sItinga do Maranhão||BR||-445|-4753|S|
+sItogawa||JP||3403|13525|S|
+sItsoseng||ZA||-2608|2588|S|
+sItsukaichi||JP||3573|13922|S|
+sItuango||CO||717|-7576|S|
+sItuberá||BR||-1374|-3915|S|
+sIturrama||ES||4281|-166|S|
+sIvatsevichi||BY||5271|2534|S|
+sIvohibe||MG||-2248|4688|S|
+sIvoti||BR||-2959|-5116|S|
+sIvrea||IT||4547|788|S|
+sIxtlán del Río||MX||2104|-10437|S|
+sIzra||JO||3116|3569|S|
+sİdil||TR|Şırnak|3733|4189|S|
+sİznik||TR|Bursa|4043|2972|S|
+sIapala||MZ||-1502|3804|R|
+sIbi||JP||3548|13657|R|
+sIbicoara||BR||-1341|-4129|R|
+sIbirama||BR||-2706|-4952|R|
+sIbirataia||BR||-1407|-3964|R|
+sIchinoe||JP||3569|13988|R|
+sIdhna||PS||3156|3497|R|
+sIgusa||JP|Saitama ili|3597|13947|R|
+sIijima||JP|Fukui|3609|13636|R|
+sIisalmi||FI||6356|2719|R|
+sIiyama||JP||3685|13837|R|
+sIkebukuro||JP||3574|13971|R|
+sIkungi||TZ||-513|3477|R|
+sIle-des-Soeurs||CA||4546|-7355|R|
+sIlembula||TZ||-890|3458|R|
+sIllingen||DE|Saarland|4937|705|R|
+sImouzzer Kandar||MA||3373|-501|R|
+sInak||SA||2652|5003|R|
+sInam Maniyachi||IN||917|7785|R|
+sIngabu||MM||1781|9527|R|
+sInza||RU||5385|4635|R|
+sIpanema||BR|Minas Gerais|-1980|-4171|R|
+sIpil||PH||778|12259|R|
+sIriona||HN||1597|-8509|R|
+sIrlam||GB||5344|-242|R|
+sIrosin||PH||1270|12403|R|
+sIryango||UG||-97|3060|R|
+sIsaka||TZ||-390|3293|R|
+sIschia||IT||4074|1395|R|
+sIschia Porto||IT||4074|1395|R|
+sIselin||US||4058|-7432|R|
+sIshikawa||JP|Fukuşima Prefektörlüğü|3715|14045|R|
+sIshitsuka||JP||3648|14038|R|
+sIshøj||DK||5562|1235|R|
+sIsle of Lewis||GB||5822|-639|R|
+sIslip||US||4073|-7321|R|
+sItaberá||BR||-2386|-4914|R|
+sItajuípe||BR||-1468|-3938|R|
+sItambacuri||BR||-1803|-4168|R|
+sItaobim||BR||-1656|-4150|R|
+sItapaci||BR||-1495|-4955|R|
+sItaparica||BR||-1289|-3868|R|
+sItapecerica||BR||-2047|-4513|R|
+sItapororoca||BR||-683|-3525|R|
+sItaquiraí||BR||-2347|-5418|R|
+sItatinga||BR||-2310|-4862|R|
+sItatira||BR||-453|-3962|R|
+sItuaçu||BR||-1381|-4130|R|
+sItupeva||BR||-2315|-4706|R|
+sItá||PY||-2550|-5737|R|
+sIves Estates||US||2596|-8018|R|
+sIzalco||SV||1374|-8967|R|
+sIzazi||TZ||-720|3573|R|
+sIzluchinsk||RU||6098|7692|R|
+sİcevan|ijevan|AM||4088|4515|R|
+sİncirliova||TR|Aydın|3785|2772|R|
+sİsilkul|isil kul|RU||5491|7127|R|
+sİskilip||TR|Çorum|4074|3447|R|
+sİstanköy|kos|GR||3689|2729|R|
+sİvdel||RU||6069|6042|R|
+sIati||BR||-905|-3685|Q|
+sIbeto||NG||1049|515|Q|
+sIbipeba||BR||-1164|-4201|Q|
+sIbititá||BR||-1155|-4198|Q|
+sIchhawar||IN||2303|7702|Q|
+sIdylwood||US||3890|-7721|Q|
+sIfanadiana||MG||-2130|4763|Q|
+sIgaporã||BR||-1377|-4271|Q|
+sIgbor||NG||745|861|Q|
+sIghram||DZ||3646|451|Q|
+sIgusa||JP|Tokyo|3573|13962|Q|
+sIjoko||NG||674|326|Q|
+sIkalamavony||MG||-2115|4658|Q|
+sIlam||NP||2691|8793|Q|
+sIlanskiy||RU||5624|9607|Q|
+sIlhota||BR||-2690|-4883|Q|
+sIlinden||MK||4199|2158|Q|
+sIlkhchi||IR||3794|4598|Q|
+sIllela||NG||1373|530|Q|
+sIllertissen||DE||4822|1010|Q|
+sIllzach||FR||4777|735|Q|
+sIlongero||TZ||-467|3487|Q|
+sIlovays'k||UA||4792|3820|Q|
+sImerimandroso||MG||-1743|4858|Q|
+sImperial||US||3285|-11557|Q|
+sIndergarh||IN||2694|7967|Q|
+sIndianola||US|Iowa|4136|-9356|Q|
+sIndiara||BR||-1714|-4999|Q|
+sIndiaroba||BR||-1152|-3751|Q|
+sIndri||IN||2988|7706|Q|
+sIngá||BR||-728|-3560|Q|
+sInhapi||BR||-922|-3775|Q|
+sInnere Stadt||AT||4821|1637|Q|
+sInokashira||JP||3569|13958|Q|
+sInokura||JP||3380|13068|Q|
+sIona||US||2652|-8196|Q|
+sIpaba||BR||-1941|-4242|Q|
+sIperu||NG||691|367|Q|
+sIpinda||TZ||-948|3390|Q|
+sIporã||BR|Paraná|-2400|-5370|Q|
+sIpueiras||BR|Ceará|-703|-4045|Q|
+sIriveri||IN||1186|7547|Q|
+sIsabela||PH||1020|12299|Q|
+sIsanlu-Itedoijowa||NG||827|584|Q|
+sIsernia||IT||4160|1423|Q|
+sIshinari||JP||3336|13040|Q|
+sIslamgarh||PK||3319|7384|Q|
+sIsogo||JP||3541|13962|Q|
+sIssoire||FR||4554|325|Q|
+sIstiqlol||TJ||4057|6964|Q|
+sIt Ong||VN||2152|10403|Q|
+sItacarambi||BR||-1510|-4409|Q|
+sItagibá||BR||-1428|-3984|Q|
+sItajobi||BR||-2132|-4905|Q|
+sItanhandu||BR||-2230|-4493|Q|
+sItanhém||BR||-1717|-4033|Q|
+sItapiranga||BR|Santa Catarina|-2717|-5371|Q|
+sItapiúna||BR||-456|-3892|Q|
+sItaquitinga||BR||-767|-3510|Q|
+sItarantim||BR||-1566|-4007|Q|
+sItariri||BR||-2429|-4717|Q|
+sItatim||BR||-1271|-3970|Q|
+sItirapina||BR||-2225|-4782|Q|
+sItororó||BR||-1512|-4007|Q|
+sIvanovka||KG||4289|7508|Q|
+sIvanovo||BY||5215|2553|Q|
+sIwai||JP|Tokyo|3575|13923|Q|
+sIxtapan de la Sal||MX||1884|-9968|Q|
+sIyesi||NG||666|318|Q|
+sIzamal||MX||2093|-8902|Q|
+sIziaslav||UA||5012|2682|Q|
+sÍlhavo||PT||4060|-867|Q|
+sİstinye||TR|İstanbul|4111|2905|Q|
+sI'billin||IL||3282|3519|P|
+sIJsselmuiden||NL||5256|593|P|
+sIaloveni||MD||4694|2878|P|
+sIalysós||GR||3641|2816|P|
+sIbateguara||BR||-897|-3594|P|
+sIbenga||ZM||-1337|2843|P|
+sIbicuí||BR||-1484|-3999|P|
+sIbipitanga||BR||-1288|-4249|P|
+sIbitiara||BR||-1265|-4222|P|
+sIcheu||NG||771|677|P|
+sIchikawadaimon||JP||3557|13850|P|
+sIchtegem||BE||5110|302|P|
+sIckenham||GB||5156|-44|P|
+sIfatsy||MG||-2240|4775|P|
+sIfrane||MA|Tadla-Azilal|3170|-635|P|
+sIgarapé do Meio||BR||-364|-4519|P|
+sIgarra||NG||729|610|P|
+sIglas||IN||2771|7794|P|
+sIglino||RU||5483|5641|P|
+sIgrapiúna||BR||-1383|-3914|P|
+sIguatemi||BR|Mato Grosso do Sul|-2368|-5456|P|
+sIhtiman||BG||4244|2382|P|
+sIkang||NG||479|853|P|
+sIkast||DK||5614|916|P|
+sIkauna||IN||2753|8197|P|
+sIksal||IL||3268|3532|P|
+sIlgaz||TR|Çankırı|4093|3363|P|
+sIlha Comprida||BR||-2474|-4754|P|
+sIlicínea||BR||-2094|-4583|P|
+sIlinge||ZA||-3198|2704|P|
+sIlkley||GB||5392|-182|P|
+sIllizi||DZ||2648|847|P|
+sIluppur||IN||1051|7862|P|
+sIlıca||TR|Erzurum|3995|4110|P|
+sImanshahr||IR||3247|5148|P|
+sImbaú||BR||-2444|-5076|P|
+sImmenstadt im Allgäu||DE||4756|1021|P|
+sImsida||MT||3589|1448|P|
+sInala||AU||-2760|15297|P|
+sInawashiro||JP||3757|14012|P|
+sInba||JP||3578|14020|P|
+sInderbor||KZ||4855|5178|P|
+sIndiana||US||4062|-7915|P|
+sIngersoll||CA||4303|-8088|P|
+sIngleburn||AU||-3400|15087|P|
+sIngleby Greenhow||GB||5445|-111|P|
+sInhassoro||MZ||-2153|3520|P|
+sInhuma||BR||-667|-4171|P|
+sInskoy||RU||5443|8644|P|
+sIntibucá||HN||1431|-8818|P|
+sInverurie||GB||5728|-238|P|
+sIonview||CA||4374|-7927|P|
+sIpanguaçu||BR||-551|-3686|P|
+sIpaussu||BR||-2306|-4963|P|
+sIpecaetá||BR||-1232|-3931|P|
+sIpiranga||BR|Paraná|-2502|-5058|P|
+sIpuã||BR||-2044|-4801|P|
+sIracema||BR|Ceará|-581|-3831|P|
+sIrikkur||IN||1199|7555|P|
+sIrupi||BR||-2035|-4164|P|
+sIshtixon Shahri||UZ||3997|6649|P|
+sIsinya||KE||-168|3685|P|
+sIsla Mujeres|municipio de isla mujeres|MX||2123|-8673|P|
+sIsla de Maipo||CL||-3375|-7090|P|
+sIsmailabad||IN||3012|7667|P|
+sIsmaning||DE||4823|1168|P|
+sIsny||DE||4769|1004|P|
+sIspica||IT||3679|1491|P|
+sIssoudun||FR||4695|199|P|
+sIstmina||CO||516|-7668|P|
+sItaeté||BR||-1299|-4097|P|
+sItagi||BR||-1416|-4001|P|
+sItaguara||BR||-2039|-4449|P|
+sItaguaçu||BR||-1980|-4086|P|
+sItakura||JP||3622|13961|P|
+sItalva||BR||-2142|-4169|P|
+sItamonte||BR||-2228|-4487|P|
+sItapagipe||BR||-1991|-4938|P|
+sItapetim||BR||-738|-3719|P|
+sItapeva||BR|Minas Gerais|-2277|-4622|P|
+sItaporanga||BR|São Paulo|-2371|-4949|P|
+sItapuí||BR||-2223|-4872|P|
+sItatiaiuçu||BR||-2020|-4442|P|
+sItayanagi||JP||4070|14046|P|
+sItaú de Minas||BR||-2074|-4675|P|
+sItinga||BR||-1661|-4177|P|
+sItumba||TZ||-940|3318|P|
+sIvaí||BR||-2501|-5086|P|
+sIwanai||JP||4297|14051|P|
+sIxopo||ZA||-3015|3008|P|
+sIzra||SY||3287|3625|P|
+sİspir||TR|Erzurum|4048|4099|P|
+sIanca||RO||4513|2745|O|
+sIapu||BR||-1944|-4222|O|
+sIbaretama||BR||-482|-3882|O|
+sIbicuitinga||BR||-497|-3864|O|
+sIbiraci||BR||-2046|-4712|O|
+sIbiraçu||BR||-1983|-4037|O|
+sIbirá||BR||-2108|-4924|O|
+sIbrahimpatan||IN||1720|7865|O|
+sIcaraí de Minas||BR||-1622|-4490|O|
+sIchchhapor||IN||2119|7274|O|
+sIchikai||JP||3654|14010|O|
+sIchinohe||JP||4022|14129|O|
+sIchinomiya||JP|Chiba ili|3537|14038|O|
+sIchora||IN||1943|7845|O|
+sIconha||BR||-2079|-4081|O|
+sIcononzo||CO||418|-7453|O|
+sIdukki||IN||985|7697|O|
+sIelmo Marinho||BR||-582|-3555|O|
+sIerápetra||GR||3501|2574|O|
+sIgaratinga||BR||-1996|-4471|O|
+sIguaraci||BR||-784|-3752|O|
+sIitomi||JP||3543|13843|O|
+sIjaji||ET||900|3732|O|
+sIjara||KE||-160|4051|O|
+sIlampillai||IN||1161|7801|O|
+sIlfracombe||GB||5121|-411|O|
+sIllintsi||UA||4911|2921|O|
+sIlmajoki||FI||6273|2257|O|
+sIlovlya||RU||4930|4398|O|
+sIlsede||DE||5226|1020|O|
+sImaruí||BR||-2834|-4882|O|
+sImmingham||GB||5361|-22|O|
+sInatori||JP||3478|13904|O|
+sInbawhkon||MM||2045|9690|O|
+sInce-in-Makerfield||GB||5353|-262|O|
+sIndaw||MM||2422|9614|O|
+sIndooroopilly||AU||-2750|15298|O|
+sInhaminga||MZ||-1842|3502|O|
+sInn Taing||MM||1712|9632|O|
+sInverell||AU||-2977|15111|O|
+sInyonga||TZ||-672|3207|O|
+sIonia||US||4299|-8507|O|
+sIpaporanga||BR||-490|-4076|O|
+sIpaumirim||BR||-679|-3872|O|
+sIramaia||BR||-1329|-4095|O|
+sIretama||BR||-2442|-5211|O|
+sIringappuram||IN||1061|7605|O|
+sIrmo||US||3409|-8118|O|
+sIrondale||US|Alabama|3354|-8671|O|
+sIronton||US||3854|-8268|O|
+sIsabela||PR||1850|-6702|O|
+sIsagarh||IN||2484|7788|O|
+sIsaszeg||HU||4753|1940|O|
+sIsfiya||IL||3272|3507|O|
+sIslamey||RU||4368|4346|O|
+sIslamkot||PK||2470|7018|O|
+sIsola del Liri||IT||4169|1360|O|
+sIsola di Capo Rizzuto||IT||3896|1709|O|
+sIsselburg||DE||5183|646|O|
+sIstvánmező||HU||4750|1910|O|
+sItacorubi||BR||-2758|-4850|O|
+sItaguaçu da Bahia||BR||-1101|-4240|O|
+sItainópolis||BR||-745|-4148|O|
+sItaipulândia||BR||-2514|-5430|O|
+sItamarati||BR||-642|-6825|O|
+sItamogi||BR||-2108|-4705|O|
+sItanhomi||BR||-1917|-4187|O|
+sItapejara d'Oeste||BR||-2597|-5282|O|
+sItapiranga||BR|Amazonas|-275|-5802|O|
+sItiquira||BR||-1721|-5415|O|
+sItiruçu||BR||-1353|-4015|O|
+sIttigen||CH||4697|748|O|
+sIuiu||BR||-1441|-4355|O|
+sIvangorod||RU||5937|2822|O|
+sIvanhoe||AU||-3777|14504|O|
+sIvybridge||GB||5039|-392|O|
+sIwai||JP|Tottori|3556|13436|O|
+sIzola||SI||4554|1366|O|
+sİkizce||TR|Ordu|4106|3708|O|
+sİmrahor||TR|İstanbul|4122|2874|O|
+sİscehisar||TR|Afyonkarahisar|3886|3075|O|
+sErtis|irtyshsk|KZ||5333|7546|N|
+sI-n-Gall||NE||1679|693|N|
+sIacanga||BR||-2189|-4902|N|
+sIaciara||BR||-1410|-4663|N|
+sIbaan||PH||1382|12113|N|
+sIbiassucê||BR||-1426|-4226|N|
+sIbitirama||BR||-2054|-4167|N|
+sIbrahimpur||IN||2878|7718|N|
+sIbresi||RU||5530|4704|N|
+sIcaraíma||BR||-2340|-5361|N|
+sIchki||UA||4534|3492|N|
+sIchnia||UA||5086|3239|N|
+sIernut||RO||4645|2425|N|
+sIfaki||NG||779|525|N|
+sIfs||FR||4914|-35|N|
+sIgarapé Grande||BR||-466|-4486|N|
+sIgaratá||BR||-2320|-4616|N|
+sIghram Laalam||MA||3252|-615|N|
+sIgny||FR||4874|222|N|
+sIgoumenítsa||GR||3950|2027|N|
+sIgrim||RU||6319|6442|N|
+sIgurubi||TZ||-400|3370|N|
+sIi||FI||6532|2537|N|
+sIijima||JP|Nagano|3567|13793|N|
+sIkeda||JP|Nagano|3642|13788|N|
+sIklehra||IN||2315|7639|N|
+sIkryanoye||RU||4609|4773|N|
+sIlabaya||PE||-1742|-7051|N|
+sIlam||NZ||-4352|17257|N|
+sIlanji||IN||896|7728|N|
+sIlek||RU||5153|5338|N|
+sIlha Grande||BR||-285|-4182|N|
+sIlitha||ZA||-3289|2753|N|
+sIllora||ES||3729|-388|N|
+sIlnytsia||UA||4836|2308|N|
+sImaculada||BR||-739|-3751|N|
+sImam Sahib||AF||3719|6894|N|
+sImeni Morozova||RU||5998|3104|N|
+sImeni Sverdlova||RU||5980|3067|N|
+sImst||AT||4725|1074|N|
+sInanda||ZA||-2961|3093|N|
+sInayauan||PH||990|12243|N|
+sIndependence||US|Kansas|3722|-9571|N|
+sIndependence||US|Oregon|4485|-12319|N|
+sIndianola||US|Mississippi|3345|-9066|N|
+sInduno Olona||IT||4585|884|N|
+sIndwe||ZA||-3147|2733|N|
+sIneu||RO||4643|2184|N|
+sIngelmunster||BE||5092|326|N|
+sIngeniero Guillermo N. Juárez|asentamiento;ingeniero juarez|AR||-2390|-6186|N|
+sIngleside||US||2788|-9721|N|
+sIngoré||GW||1241|-1580|N|
+sInhangapi||BR||-143|-4792|N|
+sInharrime||MZ||-2448|3503|N|
+sInitao||PH||850|12430|N|
+sInkerman||UA||4461|3361|N|
+sInwood||US|New York|4062|-7375|N|
+sInwood||US|New York|4087|-7393|N|
+sInzari||PK||3467|7139|N|
+sInzhavino||RU||5232|4249|N|
+sInácio Martins||BR||-2557|-5108|N|
+sIpiranga do Piauí||BR||-683|-4174|N|
+sIpouagui||CI||552|-684|N|
+sIpuiúna||BR||-2210|-4619|N|
+sIpupiara||BR||-1182|-4261|N|
+sIracema||BR|Roraima|218|-6104|N|
+sIrani||BR||-2702|-5190|N|
+sIrineópolis||BR||-2624|-5080|N|
+sIrino||JP||3302|13300|N|
+sIrmino||UA||4860|3859|N|
+sIrshava||UA||4831|2304|N|
+sIsabel Segunda||PR||1815|-6544|N|
+sIsapur||IN||1988|7933|N|
+sIsbergues||FR||5062|246|N|
+sIsheyevka||RU||5443|4827|N|
+sIslampur||IN|Racasthan|2815|7554|N|
+sIsland Resort||HK||2227|11425|N|
+sIsperih||BG||4372|2683|N|
+sIsri||IN||2399|8603|N|
+sItabirinha||BR||-1857|-4123|N|
+sItaipé||BR||-1740|-4167|N|
+sItamati||IN||2014|8515|N|
+sItapebi||BR||-1597|-3953|N|
+sItapitanga||BR||-1442|-3956|N|
+sItapé||BR||-1490|-3942|N|
+sItarana||BR||-1987|-4088|N|
+sItatuba||BR||-738|-3563|N|
+sItaueira||BR||-760|-4303|N|
+sIvankiv||UA||5094|2990|N|
+sIvanovskaya||RU||4528|3846|N|
+sIvančice||CZ||4910|1638|N|
+sIveşti||RO||4568|2752|N|
+sIwaizumi||JP||3985|14180|N|
+sIwashita||JP||3265|13081|N|
+sIxhuatlán del Sureste||MX||1802|-9439|N|
+sIxtapa||MX|Guerrero|1767|-10164|N|
+sÍquira||CO||265|-7563|N|
+sÎntorsura Buzăului||RO||4568|2603|N|
+sİhsaniye||TR|Kocaeli|4069|2983|N|
+sİnebolu||TR|Kastamonu|4198|3376|N|
+sİçmeler||TR|Muğla|3680|2823|N|
+sI kaupunginosa||FI||6045|2228|M|
+sIaras||BR||-2287|-4916|M|
+sIawar||IN||2301|7650|M|
+sIbarreta||AR||-2521|-5986|M|
+sIbirapuã||BR||-1769|-4011|M|
+sIch Hau||VN||1845|10585|M|
+sIchenhausen||DE||4837|1031|M|
+sIcém||BR||-2034|-4920|M|
+sIde||JP||3480|13581|M|
+sIdigarai||IN||1112|7697|M|
+sIduvay||IN||1108|7729|M|
+sIepê||BR||-2266|-5108|M|
+sIesolo||IT||4553|1264|M|
+sIfon||NG||693|577|M|
+sIgabi||NG||1081|771|M|
+sIho||NG||558|710|M|
+sIkatagoshi||JP||3350|13234|M|
+sIl||KE||-210|3679|M|
+sIl'inskiy||RU||5562|3812|M|
+sIlare||NG||735|511|M|
+sIlha das Flores||BR||-1044|-3654|M|
+sIlion||US||4302|-7504|M|
+sIlsfeld||DE||4906|925|M|
+sIlut||IL||3272|3526|M|
+sIlvesheim||DE||4947|857|M|
+sImbert||DO||1975|-7083|M|
+sImeko||NG||745|284|M|
+sImeni Karla Libknekhta||RU||5162|3548|M|
+sImielin||PL||5015|1919|M|
+sIn Buri||TH||1501|10033|M|
+sInakadate||JP||4063|14055|M|
+sInami||JP|Wakayama|3381|13522|M|
+sIncline Village||US||3925|-11997|M|
+sInden||DE||5084|636|M|
+sIndian Harbour Beach||US||2815|-8059|M|
+sInekar||ML||1596|314|M|
+sIngenbohl||CH||4700|862|M|
+sIngeniero Jacobacci||AR||-4133|-6955|M|
+sIngle Farm||AU||-3483|13863|M|
+sIngré||FR||4792|183|M|
+sInnaloo||AU||-3189|11580|M|
+sInnisfail||CA||5203|-11395|M|
+sInocência||BR||-1973|-5193|M|
+sInsar||RU||5387|4437|M|
+sIntendente Alvear||AR||-3523|-6359|M|
+sInverigo||IT||4574|922|M|
+sInverness||US|Illinois|4212|-8810|M|
+sInyati||ZW||-1968|2885|M|
+sInzago||IT||4554|948|M|
+sIpiranga do Norte||BR||-1224|-5615|M|
+sIpuaçu||BR||-2663|-5246|M|
+sIpumirim||BR||-2708|-5214|M|
+sIrigny||FR||4567|482|M|
+sIrongmara||IN||2469|9274|M|
+sIrvine Health and Science Complex||US||3366|-11777|M|
+sIrymple||AU||-3424|14217|M|
+sIsabel||PH||1093|12443|M|
+sIsale||BI||-335|2948|M|
+sIsamba||CD||-403|2198|M|
+sIsara||NG||699|368|M|
+sIsaías Coelho||BR||-774|-4168|M|
+sIsla Soyaltepec||MX||1820|-9648|M|
+sIsland Lake||US||4228|-8819|M|
+sIsle||FR||4580|123|M|
+sIsle of Normandy||US||2585|-8014|M|
+sIsnapuram||IN||1754|7820|M|
+sIsola della Scala||IT||4527|1101|M|
+sIssenye||TZ||-200|3433|M|
+sItaiçaba||BR||-467|-3782|M|
+sItapirapuã||BR||-1582|-5061|M|
+sItapuã do Oeste||BR||-919|-6319|M|
+sItaquara||BR||-1345|-3994|M|
+sItasca||US||4198|-8801|M|
+sItatí||AR||-2727|-5824|M|
+sItauçu||BR||-1620|-4961|M|
+sItobi||BR||-2174|-4698|M|
+sItri||IT||4129|1353|M|
+sIttiri||IT||4059|857|M|
+sIvanić-Grad||HR||4571|1640|M|
+sIvato||MG|Atsimo-Atsinanana|-2242|4727|M|
+sIver Heath||GB||5154|-52|M|
+sIvins||US||3717|-11368|M|
+sIvnya||RU||5106|3615|M|
+sİbradı||TR|Antalya|3710|3160|M|
+sİnönü||TR|İzmir|3853|2706|M|
+sİpsala||TR|Edirne|4092|2638|M|
+sIalibu||PG||-628|14399|L|
+sIbiraiaras||BR||-2837|-5164|L|
+sIbirajuba||BR||-858|-3618|L|
+sIbirarema||BR||-2282|-5007|L|
+sIboguhé||CI||655|-684|L|
+sIbrány||HU||4812|2171|L|
+sIchiba||JP||3555|13790|L|
+sIdabel||US||3390|-9483|L|
+sIdiroko||NG||663|275|L|
+sIgis||CH||4695|957|L|
+sIgnacio Zaragoza||MX||1929|-9792|L|
+sIguatama||BR||-2017|-4571|L|
+sIitti||FI||6089|2634|L|
+sIjaci||BR||-2117|-4493|L|
+sIkaalinen||FI||6177|2307|L|
+sIkeda||JP|Hokkaidō|4292|14345|L|
+sIkem||NG||678|771|L|
+sIkšķile||LV||5683|2450|L|
+sIl'inka||RU||4624|4790|L|
+sIllar||PS||3237|3511|L|
+sIllawong||AU||-3400|15103|L|
+sIllingen||DE|Baden-Württemberg|4896|892|L|
+sIllushi||NG||667|663|L|
+sIlog||PH||1003|12277|L|
+sIlsenburg||DE||5187|1068|L|
+sIlyinogorsk||RU||5623|4295|L|
+sImbé de Minas||BR||-1960|-4197|L|
+sImmenhausen||DE||5143|948|L|
+sImuris||MX||3079|-11085|L|
+sIn Guezzam||DZ||1957|577|L|
+sInari||FI||6891|2703|L|
+sInayagan||PH||1023|12377|L|
+sInconfidentes||BR||-2232|-4633|L|
+sInda Chhoi||IN||2964|7579|L|
+sIndaiabira||BR||-1549|-4220|L|
+sIndaparapeo||MX||1979|-10097|L|
+sIndargarh||IN|Racasthan|2573|7619|L|
+sIndependence||US|Ohio|4137|-8164|L|
+sIndependencia||MX||1888|-9912|L|
+sIndependent Hill||US||3864|-7744|L|
+sIndependência||BR|Rio Grande do Sul|-2783|-5419|L|
+sIndre Arna||NO||6042|547|L|
+sIngeniero Luis A. Huergo||AR||-3907|-6724|L|
+sInimutaba||BR||-1873|-4436|L|
+sInlet Centre||CA||4928|-12285|L|
+sInsaca||MZ||-1520|3587|L|
+sInterlaken||US||3695|-12173|L|
+sInverness||US|Florida|2884|-8233|L|
+sInverness Highlands South||US||2880|-8234|L|
+sInveruno||IT||4551|885|L|
+sInwood||US|Florida|2804|-8177|L|
+sInírida|obando puerto inirida|CO||387|-6792|L|
+sIone||US||3835|-12093|L|
+sIowa Park||US||3395|-9867|L|
+sIpeúna||BR||-2244|-4772|L|
+sIpiguá||BR||-2066|-4939|L|
+sIqaluit||CA||6375|-6852|L|
+sIrapuru||BR||-2157|-5134|L|
+sIrapuã||BR||-2128|-4941|L|
+sIraí||BR||-2719|-5325|L|
+sIraí de Minas||BR||-1898|-4746|L|
+sIron Mountain||US||4582|-8807|L|
+sIrondale||US|Georgia|3348|-8436|L|
+sIrshansk||UA||5075|2872|L|
+sIrthlingborough||GB||5233|-61|L|
+sIrvington||US|New York|4104|-7387|L|
+sIscar||ES||4136|-453|L|
+sIsen||JP||2768|12894|L|
+sIsetskoye||RU||5648|6532|L|
+sIshpeming||US||4649|-8767|L|
+sIskateley||RU||6768|5315|L|
+sIslamorada||US||2492|-8063|L|
+sIsland Bay||NZ||-4134|17477|L|
+sIsle of Bute||GB||5584|-506|L|
+sIslyam-Terek||UA||4523|3520|L|
+sIsola delle Femmine||IT||3819|1325|L|
+sIsyangulovo||RU||5219|5659|L|
+sItacajá||BR||-839|-4777|L|
+sItagimirim||BR||-1609|-3962|L|
+sItajá||BR||-564|-3687|L|
+sItamari||BR||-1378|-3968|L|
+sItaunja||IN||2708|8090|L|
+sItekeng||ZA||-2636|2591|L|
+sItumirim||BR||-2132|-4487|L|
+sItzer||MA||3288|-505|L|
+sItá||BR||-2728|-5233|L|
+sIvanivka||UA||4824|3894|L|
+sIvanka pri Dunaji||SK||4819|1726|L|
+sIvanovskoye||RU|Stavropol Krayı|4458|4188|L|
+sIvaté||BR||-2341|-5337|L|
+sIver||GB||5150|-50|L|
+sIvolginsk||RU||5175|10728|L|
+sIwye||BY||5393|2578|L|
+sIxhuatlán del Café||MX||1905|-9698|L|
+sIxtenco||MX||1925|-9789|L|
+sIxtlahuaca de Rayón||MX||1957|-9977|L|
+sIzad Shahr||IR||3660|5213|L|
+sIzboskan||UZ||4104|7234|L|
+sIznalloz||ES||3739|-353|L|
+sIzvoarele||RO||4503|2527|L|
+sIşıklar||TR|Afyonkarahisar|3867|3074|L|
+sÎnsurăței||RO||4492|2760|L|
+sİgarka||RU||6747|8660|L|
+sİmranlı||TR|Sivas|3988|3811|L|
+sIacri||BR||-2186|-5069|K|
+sIargara||MD||4643|2843|K|
+sIbema||BR||-2512|-5301|K|
+sIbiara||BR||-750|-3840|K|
+sIbiaí||BR||-1686|-4491|K|
+sIbo||MZ||-1234|4059|K|
+sIbstock||GB||5269|-140|K|
+sIchu||BR||-1175|-3919|K|
+sIdlewood||CA||4345|-8043|K|
+sIdrija||SI||4600|1403|K|
+sIdrinskoye||RU||5437|9214|K|
+sIdritsa||RU||5633|2890|K|
+sIgaracy||BR||-718|-3815|K|
+sIgbessa||NG||653|313|K|
+sIgersheim||DE||4949|982|K|
+sIghiu||RO||4615|2352|K|
+sIgpit||PH||851|12459|K|
+sIguaraçu||BR||-2320|-5183|K|
+sIhringen||DE||4804|765|K|
+sIizakamachi||JP||3783|14045|K|
+sIj||IR||2902|5425|K|
+sIjebu-Ife||NG||678|403|K|
+sIkoni||KM||-1174|4324|K|
+sIlava||SK||4900|1824|K|
+sIlijaš||BA||4395|1827|K|
+sIlle-sur-Têt||FR||4267|262|K|
+sIlminster||GB||5093|-291|K|
+sIlshofen||DE||4917|992|K|
+sImbuia||BR||-2749|-4942|K|
+sImelda||PH||765|12295|K|
+sImmendingen||DE||4793|873|K|
+sImmenstaad am Bodensee||DE||4767|937|K|
+sInaciolândia||BR||-1849|-4999|K|
+sInahiri||CI||514|-621|K|
+sInawayan||PH||696|12547|K|
+sIndependence||US|Iowa|4247|-9189|K|
+sIndian Hills||US||3909|-11978|K|
+sIndian River Estates||US||2736|-8031|K|
+sIndiantown||US||2703|-8049|K|
+sIndianópolis||BR||-1904|-4792|K|
+sInfanta||PH||1474|12165|K|
+sInfantes||ES||3874|-301|K|
+sIngatestone||GB||5167|38|K|
+sIngelfingen||DE||4930|965|K|
+sIngenio||PR||1844|-6623|K|
+sInglewood||AU||-3192|11588|K|
+sInglewood||CA||5356|-11354|K|
+sIngå||FI||6005|2400|K|
+sInhaúma||BR||-1949|-4439|K|
+sInniswold||US||3040|-9108|K|
+sIntendente||PT||3872|-914|K|
+sInternational Falls||US||4860|-9341|K|
+sIola||US||3792|-9540|K|
+sIpê||BR||-2882|-5128|K|
+sIra||CI||535|-466|K|
+sIrajuba||BR||-1325|-4008|K|
+sIriya||JP||3572|13979|K|
+sIrobo||CI||529|-480|K|
+sIronwood||CA||4913|-12310|K|
+sIrámuco||MX||1996|-10092|K|
+sIsaccea||RO||4527|2847|K|
+sIsanti||US||4549|-9325|K|
+sIsenbüttel||DE||5243|1058|K|
+sIskushuban||SO||1028|5023|K|
+sIsla Aguada||MX||1879|-9149|K|
+sIsla del Bosque||MX||2273|-10585|K|
+sIsland Harbourview||HK||2232|11416|K|
+sIslaz||RO||4372|2476|K|
+sIslip Terrace||US||4074|-7319|K|
+sIsniq||XK||4256|2030|K|
+sIspas||UA||4830|2527|K|
+sIspringen||DE||4892|867|K|
+sIssa||RU||5387|4486|K|
+sIssum||DE||5153|643|K|
+sIstok||RU||5679|6078|K|
+sItaara||BR||-2961|-5376|K|
+sItaju do Colônia||BR||-1514|-3972|K|
+sItambaracá||BR||-2302|-5041|K|
+sItambé||BR|Paraná|-2366|-5199|K|
+sItanagra||BR||-1226|-3804|K|
+sItarumã||BR||-1877|-5135|K|
+sItaubal||BR||71|-5080|K|
+sItaverava||BR||-2068|-4361|K|
+sItaú||BR||-584|-3799|K|
+sItegem||BE||5110|473|K|
+sItirapuã||BR||-2064|-4722|K|
+sItteville||FR||4852|234|K|
+sIttre||BE||5064|426|K|
+sItueta||BR||-1940|-4123|K|
+sItéa||GR||3843|2242|K|
+sIvano-Frankove||UA||4992|2372|K|
+sIvanteyevka||RU|Saratov Oblastı|5227|4911|K|
+sIvot||RU||5367|3419|K|
+sIvoz-Ramet||BE||5059|547|K|
+sIxiamas||BO||-1377|-6813|K|
+sIxtapa||MX|Chiapas|1680|-9291|K|
+sIxtlahuacán de los Membrillos||MX||2035|-10319|K|
+sIxtlahuacán del Río||MX||2086|-10324|K|
+sIzad Khvast||IR||3152|5213|K|
+sIzhmorskiy||RU||5619|8664|K|
+sIzsák||HU||4680|1935|K|
+sIzumizaki||JP||3716|14030|K|
+sÎle-de-Lamèque||CA||4785|-6460|K|
+sİhsaniye||TR|Afyonkarahisar|3903|3042|K|
+sİncek||TR|Ankara|3981|3270|K|
+sİnönü||TR|Karaman|3732|3377|K|
+sİvrindi||TR|Balıkesir|3958|2749|K|
+sİzkent||TR|İzmir|3851|2706|K|
+sIbabang Tayuman||PH||1340|12252|J|
+sIbertioga||BR||-2143|-4396|J|
+sIbiracatu||BR||-1566|-4416|J|
+sIdri||LY||2745|1305|J|
+sIg||SI||4596|1453|J|
+sIgnalina||LT||5534|2616|J|
+sIgreja||CV||1503|-2433|J|
+sIjuw||NR||-52|16696|J|
+sIkovka||RU||5561|6494|J|
+sIlirska Bistrica||SI||4557|1425|J|
+sIlla de Arousa||ES||4256|-887|J|
+sIluka||AU||-3174|11573|J|
+sIlulissat||GL||6922|-5110|J|
+sImagane||JP||4242|14001|J|
+sImdina||MT||3589|1440|J|
+sImeni Vorovskogo||RU||5573|3832|J|
+sImeong Hamlet||PW||753|13453|J|
+sImota||NG||666|367|J|
+sImperoyal||CA||4464|-6353|J|
+sImtarfa||MT||3589|1440|J|
+sImġarr||MT||3592|1436|J|
+sInarajan Village||GU||1327|14475|J|
+sIndian Wells||US||3372|-11634|J|
+sIndiana||BR||-2217|-5125|J|
+sInterlaken||CH||4668|787|J|
+sInverkeithing||GB||5603|-340|J|
+sInverloch||AU||-3863|14572|J|
+sIowa Falls||US||4252|-9325|J|
+sIpala||GT||1462|-8962|J|
+sIpilan||PH||884|11790|J|
+sIpnari||GE||4323|4033|J|
+sIrba||IN||2346|8544|J|
+sIronwood||US||4645|-9017|J|
+sIsangel||VU||-1954|16928|J|
+sIsen||DE||4821|1206|J|
+sIseo||IT||4566|1005|J|
+sIshëm||AL||4155|1960|J|
+sIsland Harbour||AI||1826|-6301|J|
+sIsle of Arran||GB||5558|-521|J|
+sItaguatins||BR||-577|-4748|J|
+sItaúba||BR||-1101|-5524|J|
+sIvankovo||HR||4529|1868|J|
+sIvančna Gorica||SI||4594|1481|J|
+sIvisan||PH||1152|12269|J|
+sIvy City||US||3891|-7698|J|
+sIza||UA||4822|2333|J|
+sIzbiceni||RO||4382|2466|J|
+sIłża||PL||5116|2124|J|
+sÍsafjörður||IS||6607|-2313|J|
+sİliç||TR|Erzincan|3946|3856|J|
+sİyidere||TR|Rize|4101|4036|J|

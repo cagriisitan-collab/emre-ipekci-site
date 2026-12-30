@@ -1,0 +1,164 @@
+/* Ders notundan çıkan araçlar: parsiyel yük, liman masrafları, gemideki yer, terminal planı */
+.pr, .lm, .gy, .tp { padding-block: clamp(1.6rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem); display: grid; gap: clamp(1.5rem, 3vw, 2.2rem); grid-template-columns: minmax(0, 1fr); }
+.pr form, .lm form, .tp form { display: grid; gap: clamp(1.4rem, 3vw, 2rem); grid-template-columns: minmax(0, 1fr); }
+:is(.pr, .lm, .gy, .tp) canvas { width: 100%; border-radius: var(--kose); }
+:is(.pr, .lm, .tp) label { display: grid; gap: .3rem; line-height: 1.3; align-content: end; }
+:is(.pr, .lm, .gy, .tp) :is(.tik, .sec, .inco-sec) { display: flex; }
+:is(.pr, .lm, .gy, .tp) .sec span { flex: 1; }
+
+/* ---------- parsiyel ---------- */
+.pr-masraf ol { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem; }
+.pr-masraf li { display: grid; grid-template-rows: 1fr auto; gap: .5rem; padding-bottom: .1rem; }
+.pr-masraf li span { display: flex; align-items: center; gap: .5rem; font-weight: 650; }
+.pr-masraf li span::before { content: ""; flex: 1; height: .8rem; background: var(--pay); }
+.pr-masraf .S { --pay: #cf3a21; } .pr-masraf .A { --pay: #efb32a; }
+.pr-not { margin-top: .7rem; color: var(--ikinci); }
+.pr-not:empty { display: none; }
+.pr-yuk { display: grid; grid-template-columns: 3rem 1.5fr repeat(5, minmax(0, 1fr)) auto auto; gap: .7rem; align-items: end; padding-block: .8rem; border-top: 1px solid var(--cizgi); }
+.pr-yuk .tik { padding-inline: .3rem; }
+.pr-harf { display: grid; place-items: center; width: 3rem; height: 3rem; background: var(--r, #1f63a8); color: #fff; font: 1.4rem/1 Konteyner, var(--bas); }
+.pr-dugme { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; padding-top: 1rem; border-top: 1px solid var(--cizgi); }
+.pr-dugme span { margin-left: .6rem; }
+.pr-ornek { min-height: 2.75rem; padding: 0; background: none; border: 0; font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
+.pr-kont { display: flex; flex-wrap: wrap; gap: .5rem; }
+.pr-kont legend { float: left; margin: .7rem 1rem 0 0; }
+.pr-cizim canvas { height: clamp(13rem, 24vw, 19rem); }
+.pr-cizim p { margin-top: .6rem; font-size: 1.1rem; }
+.pr-sonuc { display: grid; grid-template-columns: 1.55fr 1fr; gap: 2rem clamp(1.6rem, 4vw, 3.4rem); align-items: start; }
+.pr-tablo { width: 100%; }
+.pr-tablo :is(th, td) { padding: .6rem .9rem .6rem 0; border-bottom: 1px solid var(--cizgi); text-align: left; line-height: 1.3; }
+.pr-tablo :is(th, td):nth-child(n+4) { text-align: right; }
+.pr-tablo :is(th, td):last-child { padding-right: .5rem; }
+.pr-tablo thead th { border-bottom: 2px solid var(--yazi); vertical-align: bottom; }
+.pr-tablo tbody tr { cursor: pointer; }
+.pr-tablo tbody tr:hover, .pr-tablo .secili { background: var(--sis); }
+.pr-tablo tbody th { font-weight: 550; white-space: nowrap; }
+.pr-tablo tbody button { width: 2.4rem; height: 2.4rem; margin-right: .5rem; padding: 0; background: var(--r); color: #fff; border: 0; font: 1.1rem/1 Konteyner, var(--bas); }
+.pr-tablo .agir { font-weight: 750; }
+.pr-tablo tfoot :is(th, td) { font-weight: 750; border-bottom: 0; }
+.pr-cozum { padding: 1.3rem 1.4rem 1.4rem; background: var(--sis); border-radius: var(--kose); }
+.pr-cozum h2 { font: var(--aw, 820) calc(1.35rem * var(--ab, 1))/1.2 var(--ara); font-stretch: var(--as, 106%); margin-bottom: .7rem; }
+.pr-cozum li { padding-block: .45rem; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.pr-cozum li + li { border-top: 1px solid var(--cizgi); }
+.pr-cozum li > b { display: block; }
+.pr-cozum small { display: block; font-size: .97rem; color: var(--ikinci); }
+
+/* ---------- liman masrafları ---------- */
+.lm-genel { display: grid; grid-template-columns: repeat(4, minmax(0, 12rem)); gap: 1rem 1.2rem; }
+.lm-iki { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.6rem, 4vw, 3.4rem); align-items: start; }
+.lm h2 { font-size: calc(clamp(1.5rem, 2.6vw, 2.1rem) * var(--bb, 1)); }
+.lm-fis ul { margin-top: .9rem; border-top: 2px solid var(--yazi); }
+.lm-fis li { display: grid; grid-template-columns: minmax(0, 1fr) 5.6rem 7.4rem 5.4rem; grid-template-areas: "ad tutar carp ara" "ad tutar kdv ara"; gap: 0 .8rem; align-items: center; padding-block: .55rem; border-bottom: 1px solid var(--cizgi); line-height: 1.3; }
+.lm-ad { grid-area: ad; } .lm-tutar { grid-area: tutar; } .lm-carp { grid-area: carp; align-self: end; } .lm-kdv { grid-area: kdv; align-self: start; font-size: .93rem; color: var(--ikinci); } .lm-ara { grid-area: ara; text-align: right; font-variant-numeric: tabular-nums; }
+.lm-fis li[data-gun] { grid-template-areas: "ad gun gun ara" "ad kdv kdv ara"; } .lm-gun { grid-area: gun; align-self: end; }
+.lm-ad small { display: block; font-size: .93rem; color: var(--ikinci); }
+.lm-ad .tik { min-height: 1.6rem; font-weight: 700; }
+.lm-fis input:not([type=checkbox]) { min-height: 2.75rem; padding: .3rem .6rem; }
+.lm-fis .kapali :is(.lm-carp, .lm-ara, .lm-gun) { color: var(--ikinci); font-weight: 450; }
+.lm-top { margin-top: .6rem; }
+.lm-top div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .3rem; font-variant-numeric: tabular-nums; }
+.lm-top .lm-son { margin-block: .3rem; padding-block: .55rem; border-block: 2px solid var(--yazi); font: var(--aw, 820) calc(1.3rem * var(--ab, 1))/1.2 var(--ara); }
+.lm-not { font-weight: 600; }
+.lm-sure { display: grid; gap: 1.2rem; padding-top: clamp(1.4rem, 3vw, 2rem); border-top: 1px solid var(--cizgi); }
+.lm-tarih { display: grid; grid-template-columns: repeat(3, minmax(0, 14rem)); gap: 1rem 1.2rem; }
+.lm-cizelge { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .5rem 1rem; align-items: center; }
+.lm-cizelge > span:not(.lm-eksen) { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 2px; height: 2.1rem; }
+.lm-cizelge i { background: transparent; border-radius: 1px; }
+.lm-cizelge .serbest { background: var(--sis-koyu); }
+.lm-cizelge .ucretli { background: linear-gradient(90deg, transparent 40%, rgb(0 0 0 / .2) 0 62%, transparent 0) 0 0 / 7px 100%, #cf3a21; }
+.lm-eksen { position: relative; height: 3rem; line-height: 1.25; }
+.lm-eksen em { position: absolute; left: var(--y); font-style: normal; font-weight: 650; }
+.lm-eksen em:nth-child(2) { translate: -50% 0; text-align: center; }
+.lm-eksen .son { left: auto; right: 0; text-align: right; }
+.lm-eksen small { display: block; font-size: .93rem; font-weight: 450; color: var(--ikinci); }
+.lm-eksen .sikisik { visibility: hidden; }
+.lm-gunler { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem clamp(1.4rem, 3vw, 2.6rem); }
+.lm-gunler li { display: grid; gap: .7rem; align-content: start; }
+.lm-gunler div { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.lm .hata, .gy .hata { color: var(--kirmizi); font-weight: 650; }
+@media (prefers-color-scheme: dark) { .lm .hata, .gy .hata { color: #ff8b75; } }
+.lm .hata:empty, .gy .hata:empty { display: none; }
+
+/* ---------- gemideki yer ---------- */
+.gy-gir { display: grid; grid-template-columns: minmax(0, 17rem) auto minmax(0, 1fr); gap: .4rem 1.4rem; align-items: center; }
+.gy-gir > label { grid-column: 1 / -1; font-weight: 650; }
+.gy-gir .no-gir { font: 1.9rem/1.2 Konteyner, var(--bas); letter-spacing: .05em; min-height: 3.9rem; }
+.gy-boy { display: flex; gap: .5rem; }
+.gy-boy .sec span { min-width: 5.4rem; min-height: 3.9rem; }
+.gy-gir.gizle { display: none; }
+.oyunda :is(.gy-boy, .gy-dene, .uc-giris) { display: none; }
+.gy-gir .dugme { justify-self: start; min-height: 3.9rem; }
+.gy-soru { display: grid; gap: .35rem; padding: 1.1rem 1.4rem 1.3rem; background: var(--sis); border-radius: var(--kose); }
+.gy-no { font-weight: 650; color: var(--ikinci); }
+.gy-metin { font: var(--aw, 820) calc(clamp(1.3rem, 2.6vw, 1.8rem) * var(--ab, 1))/1.25 var(--ara); font-stretch: var(--as, 106%); }
+.gy-metin b { font-family: Konteyner, var(--bas); font-weight: 400; letter-spacing: .04em; white-space: nowrap; }
+.gy-dugme { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .6rem; }
+.gy-yan { overflow-x: auto; }
+.gy-yan canvas { height: clamp(15rem, 23vw, 18.5rem); min-width: 46rem; }
+.gy-alt { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2rem clamp(1.6rem, 4vw, 3.4rem); align-items: start; }
+.gy-kesit canvas { height: clamp(22rem, 38vw, 29rem); }
+.gy-bilgi { display: grid; gap: 1.8rem; }
+.gy-bilgi dl { display: grid; }
+.gy-bilgi dl > div { padding-block: .9rem; border-top: 2px solid var(--yazi); }
+.gy-bilgi dt { display: flex; align-items: baseline; gap: .8rem; font-weight: 650; }
+.gy-bilgi dt b { font: 1.9rem/1 Konteyner, var(--bas); }
+.gy-bilgi dd { margin-top: .4rem; }
+.gy-bilgi .yanlis dt b { color: var(--kirmizi); }
+.gy-dene { display: grid; gap: .7rem; justify-items: start; }
+.gy-dene h2 { font-size: calc(1.6rem * var(--bb, 1)); }
+
+/* ---------- terminal planı ---------- */
+.tp form { grid-template-columns: 1.7fr 1fr; align-items: start; }
+.tp-rihtim { display: grid; grid-template-columns: 1.4fr .8fr 1.4fr; gap: 1rem 1.2rem; align-items: end; }
+.tp-tur { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.tp-hiz output { font-weight: 750; font-variant-numeric: tabular-nums; }
+.tp-hiz input { width: 100%; height: 3rem; margin: 0; accent-color: var(--kirmizi); }
+.tp-saha { display: grid; gap: .7rem; }
+.tp-saha p { color: var(--ikinci); }
+.tp-sis, .tp-kat { grid-column: 1 / -1; }
+.tp-sis { display: grid; }
+.tp .tp-sec { display: block; cursor: pointer; }
+.tp-sec input { position: absolute; opacity: 0; pointer-events: none; }
+.tp-sec span { display: grid; grid-template-columns: minmax(0, 21rem) 7.6rem minmax(0, 1fr) 13rem; gap: .2rem 1rem; align-items: center; min-height: 3.2rem; padding: .4rem .9rem; border-top: 1px solid var(--cizgi); line-height: 1.3; }
+.tp-sec:hover span { background: var(--sis); }
+.tp-sec b { font-weight: 650; }
+.tp-sec em { font-style: normal; font-weight: 750; }
+.tp-sec i { height: 1.1rem; background: linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .18) 0 66%, transparent 0) 0 0 / 11px 100%, linear-gradient(var(--cubuk), var(--cubuk)) 0 0 / var(--p) 100% no-repeat; clip-path: inset(0 calc(100% - var(--p)) 0 0); transition: clip-path .35s; }
+.tp-sec small { font-size: 1rem; font-variant-numeric: tabular-nums; }
+.tp-sec input:checked + span { background: var(--secim); color: var(--secim-y); border-radius: var(--kose); }
+.tp-sec input:checked + span i { background: linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .18) 0 66%, transparent 0) 0 0 / 11px 100%, #efb32a; }
+.tp-sec input:focus-visible + span { outline: 3px solid var(--sari); outline-offset: 2px; }
+.tp-kat div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tp-kat .sec span { min-width: 5.6rem; }
+.tp-cizim canvas { height: clamp(19rem, 40vw, 31rem); }
+.tp-sonuc { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.4rem 2rem; }
+.tp-sonuc div { padding-top: .7rem; border-top: 2px solid var(--yazi); }
+.tp-sonuc dt { font-weight: 650; }
+.tp-sonuc b { display: block; font: var(--aw, 840) calc(clamp(1.6rem, 2.7vw, 2.2rem) * var(--ab, 1))/1.2 var(--ara); font-stretch: var(--as, 104%); }
+.tp-sonuc span { line-height: 1.4; }
+.tp-yorum { max-width: 74ch; font-size: 1.1rem; }
+.arac-tablo .tp-tablo :is(td, tbody th) { white-space: normal; vertical-align: top; line-height: 1.4; }
+@media (min-width: 44.01rem) { .arac-tablo .tp-tablo { min-width: 62rem; } }
+
+@media (max-width: 72rem) { .pr-yuk { grid-template-columns: 3rem 1.4fr repeat(3, minmax(0, 1fr)); } .pr-yuk label:nth-of-type(5) { grid-column: 2; } .pr-yuk .tik { grid-column: span 2; } .pr-sonuc { grid-template-columns: minmax(0, 1fr); } .lm-iki { grid-template-columns: minmax(0, 1fr); } .tp-sec span { grid-template-columns: minmax(0, 1fr) auto; } .tp-sec i { grid-column: 1 / -1; order: 3; } .tp-sec small { grid-column: 1 / -1; } }
+@media (max-width: 52rem) {
+  .tp form, .gy-alt { grid-template-columns: minmax(0, 1fr); }
+  .lm-gunler { grid-template-columns: minmax(0, 1fr); }
+  .tp-rihtim { grid-template-columns: 1fr 1fr; } .tp-hiz { grid-column: 1 / -1; }
+  .pr-masraf ol { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .pr-masraf li { grid-template: auto / minmax(0, 1fr) 7.4rem; align-items: end; }
+  .pr-masraf li span { min-height: 3rem; }
+  .pr-yuk { grid-template-columns: 3rem repeat(3, minmax(0, 1fr)); grid-template-areas: "harf kap kap adet" ". boy en yuk" "sil kg tek tek"; gap: .6rem; padding-block: 1.1rem; }
+  .pr-yuk label, .pr-yuk label:nth-of-type(5) { grid-column: auto; } .pr-yuk .pr-harf { grid-area: harf; } .pr-yuk .pr-kap { grid-area: kap; } .pr-yuk label:nth-of-type(2) { grid-area: adet; } .pr-yuk label:nth-of-type(3) { grid-area: boy; } .pr-yuk label:nth-of-type(4) { grid-area: en; } .pr-yuk label:nth-of-type(5) { grid-area: yuk; } .pr-yuk label:nth-of-type(6) { grid-area: kg; } .pr-yuk .tik { grid-area: tek; } .pr-yuk .kalem-sil { grid-area: sil; justify-self: center; align-self: end; }
+}
+@media (max-width: 44rem) {
+  .lm-genel { grid-template-columns: 1fr 1fr; } .lm-tarih { grid-template-columns: minmax(0, 1fr); }
+  .lm-fis li { grid-template-columns: 6.4rem minmax(0, 1fr) auto; grid-template-areas: "ad ad ara" "tutar carp kdv"; gap: .35rem .8rem; } .lm-carp, .lm-kdv { align-self: center; } .lm-kdv { justify-self: end; }
+  .lm-fis li[data-gun] { grid-template-areas: "ad ad ara" "gun gun kdv"; }
+  .lm-cizelge { grid-template-columns: minmax(0, 1fr); gap: .3rem; } .lm-cizelge > b:first-child { display: none; } .lm-cizelge > span:not(.lm-eksen) { gap: 1px; margin-bottom: .5rem; }
+  .gy-kesit canvas { height: min(22rem, 80vw); }
+  .gy-gir { grid-template-columns: minmax(0, 1fr) auto; } .gy-gir .no-gir { font-size: 1.45rem; } .gy-boy .sec span { min-width: 3.9rem; padding-inline: .4rem; } .gy-gir .hata { grid-column: 1 / -1; }
+  .pr-tablo :is(table, tbody, tfoot, tr) { display: block; } .pr-tablo { display: block; } .pr-tablo thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .pr-tablo tr { padding: .7rem .6rem; border-top: 2px solid var(--yazi); } .pr-tablo :is(th, td), .pr-tablo :is(th, td):nth-child(n+4) { display: flex; justify-content: space-between; gap: 1rem; padding: .22rem 0; border: 0; text-align: left; } .pr-tablo tbody th { justify-content: flex-start; align-items: center; gap: 0; padding-bottom: .4rem; font-weight: 700; } .pr-tablo td::before { content: attr(data-ad); font-weight: 450; color: var(--ikinci); }
+  .tp-tur { grid-template-columns: minmax(0, 1fr); }
+}

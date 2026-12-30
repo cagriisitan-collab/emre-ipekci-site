@@ -1,0 +1,2044 @@
+lNorfolk Limanı|virginia beach|US||3685|-7630|y|USORF
+lVancouver Limanı||CA||4928|-12312|y|CAVAN
+lVarna Limanı||BG||4318|2797|y|BGVAR
+lVenedik Limanı||IT||4542|1243|y|ITVCE
+lVladivostok Limanı||RU||4311|13189|y|RUVVO
+lDa Nang Limanı||VN||1610|10822|u|VNDAD
+lHaiphong Limanı|hai phong;hai phnng|VN||2092|10668|u|VNHPH
+lHo Chi Minh Limanı|ho chi minh city|VN||1076|10676|u|VNSGN
+lLa Guaira Limanı|caracas|VE||1062|-6693|u|VELAG
+lValensiya Limanı|valencia|ES||3945|-32|u|ESVLC
+lValparaíso Limanı|vina del mar|CL||-3303|-7162|u|CLVAP
+lVeracruz Limanı||MX||1920|-9613|u|MXVER
+lVisakhapatnam Limanı|rasapudipalem|IN||1769|8329|u|INVTZ
+lVung Tau Limanı||VN||1035|10707|u|VNVUT
+sVadodara|baroda|IN||2230|7321|r|
+sValencia||VE||1016|-6800|r|
+sVarşova|warsaw;warszawa|PL||5223|2101|r|
+sViyana|vienna;wien|AT||4821|1637|r|
+lPuerto La Cruz Limanı|barcelona|VE||1025|-6463|q|VEPCZ
+sVaranasi|benares|IN||2532|8301|p|
+sVirar||IN||1946|7281|p|
+sVijayawada|bezwada bezawada|IN||1651|8065|o|
+sVisakhapatnam||IN||1768|8320|o|
+sVolgograd||RU||4871|4450|o|
+sVoronej|voronezh|RU||5167|3919|o|
+sValensiya|valencia|ES||3947|-38|n|
+sViana||AO||-891|1337|n|
+sVictoria||HK||2229|11414|n|
+sVientiane||LA||1797|10260|n|
+lMaracaibo Limanı||VE||1063|-7160|m|VEMAR
+lNew Westminster Limanı|vancouver|CA||4920|-12292|m|CANWE
+lNewport News Limanı|virginia beach|US||3697|-7643|m|USNNS
+lPuerto Cabello Limanı|valencia|VE||1048|-6800|m|VEPBL
+lRoad Town Limanı|road harbor;road|VG||1842|-6462|m|VGRAD
+lVaasa Limanı||FI||6310|2158|m|FIVAA
+lVado Ligure Limanı|di vado;rada di vado;cenova|IT||4426|845|m|ITVDL
+sValenzuela||PH||1470|12097|m|
+lVancouver Limanı|portland|US||4563|-12268|m|USVAN
+lVarberg Limanı||SE||5711|1223|m|SEVAG
+lVentspils Limanı||LV||5740|2153|m|LVVNT
+lVictoria Limanı|victoria harbor|CA||4843|-12338|m|CAVIC
+lVigo Limanı||ES||4223|-872|m|ESVGO
+sVinh||VN||1867|10569|m|
+lVitória Limanı|serra|BR||-2032|-4033|m|BRVIX
+lVlissingen Limanı|anvers|NL||5145|360|m|NLVLI
+lVolos Limanı||GR||3935|2294|m|GRVOL
+lVostoçnıy Limanı|vostochnyy|RU||4275|13308|m|RUVYP
+lVıborg Limanı|vyborg|RU||6072|2875|m|RUVYG
+sVancouver||CA||4925|-12312|l|
+sVilla Nueva||GT||1453|-9059|l|
+sVladivostok||RU||4311|13187|l|
+sKirov|vyatka|RU|Kirov Oblastı|5860|4966|k|
+sValledupar||CO||1047|-7325|k|
+sVan||TR||3849|4338|k|
+sVellore||IN||1292|7913|k|
+sVictoria de Durango|durango|MX||2402|-10466|k|
+sVilnius||LT||5469|2528|k|
+sVenustiano Carranza||MX|Meksiko|1944|-9910|j|
+sVeracruz||MX||1918|-9614|j|
+sVereeniging||ZA||-2667|2793|j|
+sViet Tri||VN||2132|10540|j|
+sVinnitsya|vinnytsya;vinnytsia|UA||4923|2847|j|
+sVirginia Beach||US||3685|-7598|j|
+sVung Tau||VN||1035|10708|j|
+hAlejandro Velasco Astete Havalimanı|cusco;astete;velasco|PE|Cusco|-1354|-7194|i|CUZ
+hAlluri Sitarama Raju Havalimanı|raju;visakhapatnam;sitarama|IN|Visakhapatnam|1797|8350|i|VTZ
+lAmuay Limanı|amuay bahia de amuay|VE||1175|-7023|i|VEAMY
+hArturo Michelena Havalimanı|michelena;valencia|VE|Valencia|1015|-6793|i|VLN
+hAtina Eleftherios Venizelos Havalimanı|eleftherios;venizelos;spata artemida|GR|Spata-Artemida|3794|2394|i|ATH
+hBauerfield Havalimanı|port vila|VU|Port Vila|-1770|16832|i|VLI
+hBükreş Băneasa Aurel Vlaicu Havalimanı|baneasa;aurel;bucharest;vlaicu|RO||4450|2610|i|BBU
+lCam Ranh Limanı|vinh cam ranh|VN||1188|10917|i|VNBNO
+hCan Tho Havalimanı||VN||1008|10571|i|VCA
+hCarlos Rovirosa Pérez Havalimanı|perez;rovirosa;villahermosa|MX|Villahermosa|1799|-9282|i|VSA
+hCesaria Evora Havalimanı|sao pedro;evora|CV|São Pedro|1683|-2506|i|VXE
+lCharlotte Amalie Limanı||VI||1835|-6493|i|VICHA
+hCoronel FAP Francisco Secada Vignetta Havalimanı|vignetta;francisco;iquitos;secada|PE|Iquitos|-378|-7331|i|IQT
+lCruz Bay Limanı||VI||1833|-6480|i|VICZB
+hDakhla Havalimanı||EH||2372|-1593|i|VIL
+hEurico de Aguiar Salles Havalimanı|vitoria;aguiar;salles|BR|Vitória|-2026|-4028|i|VIX
+lFrederiksted Limanı||VI||1772|-6488|i|VIFRD
+hGeneral Heriberto Jara Havalimanı|veracruz;heriberto;jara|MX|Veracruz|1914|-9619|i|VER
+hGeneral Roberto Fierro Villalobos Havalimanı|chihuahua;villalobos;roberto;fierro|MX|Chihuahua|2870|-10596|i|CUU
+hGoa Dabolim Havalimanı|dabolim;vasco da gama|IN|Vasco da Gama|1538|7383|i|GOI
+hHelsinki Vantaa Havalimanı|vantaa|FI||6032|2496|i|HEL
+hHewanorra Havalimanı|vieux fort|LC|Vieux Fort|1373|-6095|i|UVF
+hJuan Gualberto Gomez Havalimanı|gualberto;matanzas;gomez|CU|Matanzas|2303|-8144|i|VRA
+lKingstown Limanı||VC||1315|-6123|i|VCKTN
+lLa Salina Limanı||VE||1037|-7147|i|VELSV
+hLal Bahadur Shastri Havalimanı|varanasi;bahadur;shastri|IN|Varanasi|2545|8286|i|VNS
+lLuganville Limanı||VU||-1552|16717|i|VULUG
+hMalta Havalimanı|valletta|MT|Valletta|3585|1449|i|MLA
+hMineralnye Vody Havalimanı|mineralnyye vody;vody|RU|Mineralnyye Vody|4423|4308|i|MRV
+hMinistro Victor Konder Havalimanı|navegantes;victor;konder|BR|Navegantes|-2688|-4865|i|NVT
+lNghe Tinh Limanı||VN||1877|10577|i|VNNGT
+lNha Trang Limanı||VN||1225|10923|i|VNNHA
+hOsvaldo Vieira Havalimanı|vieira;bissau|GW|Bissau|1189|-1565|i|OXB
+lPuerto Miranda Limanı||VE||1077|-7157|i|VEMIV
+hPuerto Vallarta Havalimanı|vallarta|MX||2068|-10525|i|PVR
+lPuerto de Hierro Limanı|hierro|VE||1063|-6210|i|VEPHO
+lPunta Cardón Limanı||VE||1163|-7023|i|VEPCN
+hRamón Villeda Morales Havalimanı|san pedro sula;villeda;morales|HN|San Pedro Sula|1545|-8792|i|SAP
+hRoma–Fiumicino Leonardo da Vinci Havalimanı|vinci;fiumicino;rome;leonardo|IT||4180|1225|i|FCO
+hSardar Vallabh Patel Havalimanı|vallabh;ahmedabad;patel|IN|Ahmedabad|2308|7263|i|AMD
+hSeychelles Havalimanı|victoria|SC|Victoria|-467|5552|i|SEZ
+hStockholm Västerås Havalimanı|vasteras|SE||5959|1663|i|VST
+hTemeşvar Traian Vuia Havalimanı|timisoara;vuia;traian|RO||4581|2134|i|TSR
+hTrondheim, Værnes Havalimanı|vaernes|NO||6346|1092|i|TRD
+hV. C. Bird Havalimanı|bird;osbourn|AG|Osbourn|1714|-6179|i|ANU
+hVaasa Havalimanı||FI||6305|2176|i|VAA
+hVadodara Havalimanı||IN||2234|7323|i|BDQ
+lVadsø Limanı||NO||7007|2974|i|NOVDS
+lVaksdal Limanı||NO||6048|573|i|NOVAK
+hVal de Cans Havalimanı|belem;cans|BR|Belém|-138|-4848|i|BEL
+lValdivia Limanı|bahia de valdivia|CL||-3980|-7325|i|CLZAL
+hValensiya Havalimanı|valencia|ES||3949|-48|i|VLC
+lVallvik Limanı||SE||6118|1717|i|SEVAL
+hVancouver Havalimanı||CA||4919|-12318|i|YVR
+lVanimo Limanı||PG||-268|14113|i|PGVAI
+lVardø Limanı||NO||7038|3111|i|NOVAO
+hVarna Havalimanı||BG||4323|2783|i|VAR
+hVarşova Chopin Havalimanı|chopin;warsaw|PL||5217|2097|i|WAW
+hVarşova Modlin Havalimanı|modlin;nowy dwor mazowiecki|PL|Nowy Dwór Mazowiecki|5245|2065|i|WMI
+hVava'u Havalimanı|vava u island|TO|Vava'u Island|-1859|-17396|i|VAV
+hVeer Savarkar Havalimanı|savarkar;port blair|IN|Port Blair|1164|9273|i|IXZ
+lVejle Limanı||DK||5572|955|i|DKVEJ
+hVelana Havalimanı|male|MV|Male|419|7353|i|MLE
+hVenice Marco Polo Havalimanı|polo;venezia;marco|IT|Venezia|4551|1235|i|VCE
+hVerona Villafranca Valerio Catullo Havalimanı|caselle;valerio;villafranca;catullo|IT|Caselle|4539|1089|i|VRN
+lVestmannaeyjar Limanı||IS||6343|-2028|i|ISVES
+lViana do Castelo Limanı||PT||4170|-883|i|PTVDC
+lViareggio Limanı||IT||4386|1023|i|ITVIA
+hVictoria Falls Havalimanı|falls|ZW||-1810|2584|i|VFA
+hVictoria Havalimanı||CA||4865|-12343|i|YYJ
+lVictoria Limanı||SC||-462|5546|i|SCPOV
+lVictoria Limanı||MY||528|11523|i|
+hVijayawada Havalimanı||IN||1653|8080|i|VGA
+sVila Velha||BR||-2033|-4029|i|
+sVillahermosa||MX||1799|-9294|i|
+hVilnius Havalimanı||LT||5463|2529|i|VNO
+hViracopos Havalimanı|campinas|BR|Campinas|-2301|-4713|i|VCP
+hViru Viru Havalimanı|santa cruz de la sierra;santa cruz|BO|Santa Cruz de la Sierra|-1764|-6314|i|VVI
+hVisby Havalimanı||SE||5766|1835|i|VBY
+lVisby Limanı||SE||5763|1828|i|SEVBY
+sVitebsk||BY||5519|3020|i|
+hViyana Havalimanı|vienna|AT||4811|1657|i|VIE
+sVladimir||RU||5614|4040|i|
+hVladislav Ardzinba Sukhum Havalimanı|sukhumi;ardzinba;sukhum;sohum|GE|Sohum|4286|4113|i|SUI
+hVladivostok Havalimanı|artyom|RU|Artyom|4340|13215|i|VVO
+hVnukovo Havalimanı|moskova;moscow|RU|Moskova|5559|3726|i|VKO
+hVolgograd Havalimanı||RU||4878|4434|i|VOG
+hVáclav Havel Prague Havalimanı|havel;prague|CZ||5010|1426|i|PRG
+hVágar Havalimanı||FO||6206|-728|i|FAE
+hVárzea Grande–Marechal Rondon Havalimanı|cuiaba;rondon;marechal;grande|BR|Cuiabá|-1565|-5612|i|CGB
+lVästervik Limanı||SE||5777|1665|i|SEVVK
+lVısotsk Limanı|gavan vysotsk|RU||6062|2857|i|RUVYS
+hWattay Havalimanı|vientiane|LA|Vientiane|1799|10257|i|VTE
+hZagreb Franjo Tuđman Havalimanı|velika gorica;tudman;franjo|HR|Velika Gorica|4574|1607|i|ZAG
+sVad Medeni|wad medani;wad madani|SD||1440|3352|h|
+sValladolid||ES||4166|-472|h|
+sVarna||BG||4322|2791|h|
+sVaughan||CA||4384|-7950|h|
+sVictoria||CA||4844|-12335|h|
+sVigo||ES||4223|-872|h|
+sVijayapura||IN|Karnataka|1682|7572|h|
+sVillavicencio||CO||413|-7363|h|
+sVitória||BR||-2032|-4034|h|
+sViña del Mar||CL||-3302|-7155|h|
+sVladikavkaz||RU||4304|4467|h|
+sVoljskiy|volzhsky|RU||4879|4478|h|
+sVologda||RU||5922|3988|h|
+sVárzea Grande||BR||-1565|-5613|h|
+sValera||VE||932|-7060|g|
+sValparaíso||CL||-3304|-7163|g|
+sVanderbijlpark||ZA||-2671|2784|g|
+sVantaa||FI||6029|2504|g|
+sVerona||IT||4544|1099|g|
+sViamão||BR||-3008|-5102|g|
+sVila Flor||AO||-898|1331|g|
+sVitoria-Gasteiz|gasteiz vitoria;vitoria;grande vitpria|ES||4285|-267|g|
+sVitória da Conquista||BR||-1487|-4084|g|
+sVolta Redonda||BR||-2252|-4410|g|
+sLas Tunas|victoria de las tunas|CU||2096|-7695|f|
+sVasyl'evsky Ostrov||RU||5994|3025|f|
+sVeliki Novgorod|velikiy novgorod;veliky novgorod;novgorod nizhniy novgorod|RU||5852|3127|f|
+sVeramin|varamin|IR||3532|5165|f|
+sViet Yen||VN||2127|10613|f|
+sVizianagaram||IN||1812|8341|f|
+sVyhurivshchyna-Troyeshchyna||UA||5051|3060|f|
+sVykhino-Zhulebino||RU||5570|3781|f|
+sValparaíso de Goiás||BR||-1607|-4798|e|
+sVancouver||US||4564|-12266|e|
+sVeraval||IN||2091|7037|e|
+sVerhunskyi||UA||4859|3937|e|
+sVinh Chau||VN||932|10598|e|
+sValencia||US||3444|-11861|d|
+sValle de La Pascua||VE||922|-6601|d|
+sVapi||IN||2037|7290|d|
+sVidisha||IN||2353|7781|d|
+sVila Andrade||BR||-2363|-4673|d|
+sVilla Canales||GT||1448|-9053|d|
+sVilleray–Saint-Michel–Parc-Extension||CA||4556|-7361|d|
+sViranşehir||TR|Şanlıurfa|3722|3976|d|
+sVolgodonsk||RU||4751|4215|d|
+sVryheid||ZA||-2777|3079|d|
+sValdivia||CL||-3981|-7325|c|
+sValinhos||BR||-2297|-4700|c|
+sVallejo||US||3810|-12226|c|
+sValsad||IN||2061|7293|c|
+sVan Nuys||US||3419|-11845|c|
+sVarginha||BR||-2155|-4543|c|
+sVejalpur||IN||2269|7356|c|
+sVeshnyaki||RU||5572|3782|c|
+sVespasiano||BR||-1969|-4392|c|
+sVictorville||US||3454|-11729|c|
+sVila Curuca||BR||-2351|-4642|c|
+sVila Jacui||BR||-2350|-4646|c|
+sVila Mariana||BR||-2359|-4663|c|
+sVilkhivskyi||UA||4854|3928|c|
+sVilla Mercedes||CL||-3740|-7198|c|
+sVillaverde||ES||4035|-370|c|
+sVilleurbanne||FR||4577|488|c|
+sVinh Long||VN||1025|10597|c|
+sVirginia||ZA||-2810|2687|c|
+sVisalia||US||3633|-11929|c|
+sVitória de Santo Antão||BR||-812|-3529|c|
+sVotorantim||BR||-2355|-4744|c|
+sVästerås||SE||5962|1655|c|
+sAvlonya|vlore|AL||4047|1948|b|
+sVacoas||MU||-2030|5748|b|
+sVedado||CU||2314|-8239|b|
+sVelikiye Luki||RU||5634|3054|b|
+sVenlo||NL||5137|617|b|
+sVicenza||IT||4555|1155|b|
+sVihari||PK||3004|7236|b|
+sVila Maria||BR||-2351|-4659|b|
+sVila Matilde||BR||-2354|-4652|b|
+sVila Medeiros||BR||-2349|-4658|b|
+sVila Prudente||BR||-2359|-4657|b|
+sVilla Lugano||AR||-3468|-5847|b|
+sVille-Marie||CA||4550|-7357|b|
+sVinh Yen||VN||2131|10560|b|
+sViseu||PT||4066|-791|b|
+sVárzea Paulista||BR||-2321|-4683|b|
+sVacaville||US||3836|-12199|a|
+sVal Dor||MY||525|10049|a|
+sValença||BR|Bahia|-1337|-3907|a|
+sValparai||IN||1033|7695|a|
+sVaniyambadi||IN||1268|7862|a|
+sVasco da Gama||IN||1540|7382|a|
+sVavoua||CI||738|-648|a|
+sVelampalaiyam||IN||1114|7731|a|
+sVelbert||DE||5134|704|a|
+sVentura||US||3428|-11929|a|
+sVersailles||FR||4880|213|a|
+sViacha||BO||-1665|-6830|a|
+sVicente Pires||BR||-1581|-4803|a|
+sVictorias||PH||1090|12307|a|
+sVila Formosa||BR||-2357|-4655|a|
+sVilhena||BR||-1274|-6015|a|
+sVilla Alemana||CL||-3305|-7137|a|
+sVilla María||AR||-3241|-6324|a|
+sVilla Mercedes||AR||-3368|-6546|a|
+sVilla de Cura||VE||1004|-6749|a|
+sVillupuram||IN||1194|7949|a|
+sVinh Thanh||VN||1022|10540|a|
+sVinh Tuy||VN||2100|10588|a|
+sVista||US||3320|-11724|a|
+sVolos||GR||3937|2295|a|
+sVostochnoe Degunino||RU||5588|3756|a|
+sVotkinsk||RU||5705|5399|a|
+sVoznesenskyi||UA||4793|3763|a|
+sVwawa||TZ||-911|3293|a|
+sValdemoro||ES||4019|-368|Z|
+sValvedditturai||LK||982|8017|Z|
+sVanadzor||AM||4081|4450|Z|
+sVarese||IT||4582|883|Z|
+sVedado del Cotorro||CU||2305|-8225|Z|
+sVenado Tuerto||AR||-3375|-6197|Z|
+sViana||BR|Espírito Santo|-2039|-4050|Z|
+sViersen||DE||5125|639|Z|
+sVijalpor||IN||2092|7291|Z|
+sVillingen-Schwenningen||DE||4806|849|Z|
+sVinhedo||BR||-2303|-4698|Z|
+sVirac||PH||1358|12424|Z|
+sVirappanchathiram||IN||1135|7771|Z|
+sVirudhachalam||IN||1151|7933|Z|
+sVirudunagar||IN||959|7796|Z|
+sVisnagar||IN||2370|7255|Z|
+sVitry-sur-Seine||FR||4879|240|Z|
+sViçosa||BR|Minas Gerais|-2075|-4288|Z|
+sVlaardingen||NL||5191|434|Z|
+sVorkuta||RU||6751|6407|Z|
+sVoskresenka||UA||5048|3060|Z|
+sVoskresensk||RU||5531|3869|Z|
+sVélez-Málaga||ES||3678|-410|Z|
+sVıborg|vyborg|RU||6071|2875|Z|
+sVaasa||FI||6310|2162|Y|
+sVacaria||BR||-2851|-5093|Y|
+sValdefuentes||ES||4049|-364|Y|
+sValence||FR|Drôme|4493|491|Y|
+sValença||BR|Rio de Janeiro|-2225|-4370|Y|
+sValjevo||RS||4428|1990|Y|
+sValle de Santiago||MX||2039|-10119|Y|
+sValverde||ES||4050|-368|Y|
+sVaslui||RO||4663|2773|Y|
+sVavuniya||LK||875|8050|Y|
+sVeenendaal||NL||5203|556|Y|
+sVejle||DK||5571|954|Y|
+sVelsen-Zuid||NL||5246|465|Y|
+sVenâncio Aires||BR||-2961|-5219|Y|
+sVerdun||CA||4546|-7357|Y|
+sViareggio||IT||4387|1025|Y|
+sVictoria||US|Teksas|2881|-9700|Y|
+sVicálvaro||ES||4040|-360|Y|
+sVidradnyi||UA||5043|3042|Y|
+sVikindu||TZ||-701|3930|Y|
+sVila Nova de Gaia||PT||4112|-861|Y|
+sViladecans||ES||4131|201|Y|
+sVilanova i la Geltrú||ES||4122|173|Y|
+sVilla Carlos Paz||AR||-3142|-6449|Y|
+sVilla Elisa||PY||-2537|-5759|Y|
+sVilla Poeta José Gálvez Barrenechea||PE||-1221|-7691|Y|
+sVilla de Vallecas||ES||4037|-360|Y|
+sVilla del Rosario||CO||783|-7247|Y|
+sVillasis||PH||1590|12059|Y|
+sVilleneuve-d'Ascq||FR||5062|317|Y|
+sVineland||US||3949|-7503|Y|
+sVinukonda||IN||1605|7974|Y|
+sViraraghavapuram||IN||1307|8011|Y|
+sVolsk|vol sk|RU||5204|4738|Y|
+sVotuporanga||BR||-2042|-4997|Y|
+sVriddhachalam||IN||1152|7932|Y|
+sVrindavan||IN||2758|7770|Y|
+sVäxjö||SE||5688|1481|Y|
+sVýronas||GR||3796|2375|Y|
+sVıksa|vyksa|RU||5532|4217|Y|
+sValdosta||US||3083|-8328|X|
+sVallecas||ES||4038|-362|X|
+sValley Glen||US||3419|-11842|X|
+sVannes||FR||4766|-276|X|
+sVasastaden||SE||5935|1803|X|
+sVazhakkala||IN||1001|7633|X|
+sVeles||MK||4172|2177|X|
+sVeliko Turnovo||BG||4308|2563|X|
+sVelletri||IT||4169|1278|X|
+sVenedik|venice;venezia|IT||4544|1233|X|
+sVenkatagiri||IN||1396|7958|X|
+sVerkhnyaya Pyshma||RU||5697|6058|X|
+sVerviers||BE||5059|586|X|
+sVeszprém||HU||4709|1791|X|
+sViana||BR|Maranhão|-322|-4500|X|
+sVictoria||PH|Oriental Mindoro|1318|12128|X|
+sVideira||BR||-2701|-5115|X|
+sVidnoye||RU||5555|3771|X|
+sVigevano||IT||4531|885|X|
+sVigia||BR||-86|-4814|X|
+sVikarabad||IN||1734|7790|X|
+sVila Guilherme||BR||-2351|-4661|X|
+sVila-real||ES||3994|-10|X|
+sViljoenskroon||ZA||-2721|2695|X|
+sVilla Bruzual||VE||933|-6912|X|
+sVilla Hayes||PY||-2509|-5753|X|
+sVilla Vicente Guerrero||MX||1912|-9817|X|
+sVillach||AT||4661|1386|X|
+sVinhomes Ocean Park||VN||2099|10595|X|
+sVinto||BO||-1739|-6632|X|
+sViramgam||IN||2313|7205|X|
+sViseu||BR||-120|-4614|X|
+sVittoria||IT||3695|1453|X|
+sViçosa do Ceará||BR||-356|-4109|X|
+sVoi||KE||-340|3856|X|
+sVolzhsk||RU||5587|4836|X|
+sVranje||RS||4255|2190|X|
+sVryburg||ZA||-2696|2473|X|
+sVyazma|vyaz ma|RU||5521|3430|X|
+sVynohradar||UA||5051|3042|X|
+sVénissieux||FR||4570|489|X|
+sVışni Voloçyok|vyshniy volochek;vyshny volochyok|RU||5759|3457|X|
+hAerodromo Goncalves Lobato Havalimanı|goncalves;lobato;viseu|PT|Viseu|4073|-789|W|VSE
+hAlfonso López Pumarejo Havalimanı|pumarejo;lopez;valledupar|CO|Valledupar|1044|-7325|W|VUP
+hAlfredo Vásquez Cobo Havalimanı|vasquez;cobo;leticia|CO|Leticia|-419|-6994|W|LET
+hAlonso Valderrama Havalimanı|valderrama;chitre|PA|Chitré|799|-8041|W|CTD
+hAntonio Rivera Rodriguez Havalimanı|vieques;rodriguez;rivera|PR|Vieques|1813|-6549|W|VQS
+hArctic Village Havalimanı|village|US||6811|-14558|W|ARC
+hBaimuru Havalimanı||PG||-750|14482|W|VMU
+hBrescia Gabriele d'Annunzio Havalimanı|gabriele;montichiari;annunzio|IT|Montichiari|4543|1033|W|VBS
+hBrigadeiro Camarão Havalimanı|camarao;vilhena|BR|Vilhena|-1269|-6010|W|BVH
+hBéziers Vias airport Havalimanı|vias|FR||4332|335|W|BZR
+hCaptain Victor Montes Arias Havalimanı|victor;montes;talara;arias|PE|Talara|-458|-8125|W|TYL
+hChalons Vatry airport Havalimanı|chalons en champagne;vatry|FR|Chalons en Champagne|4877|421|W|XCR
+hChimoio Havalimanı||MZ||-1915|3343|W|VPY
+hChippewa Valley Havalimanı|eau claire;valley|US|Eau Claire|4487|-9148|W|EAU
+hComox Valley Havalimanı|valley|CA||4971|-12489|W|YQQ
+hCon Dao Havalimanı||VN||873|10663|W|VCS
+hCoronel Felipe Varela Havalimanı|felipe;varela;catamarca|AR|Catamarca|-2859|-6575|W|CTC
+hDestin-Fort Walton Beach Havalimanı|valparaiso;beach;walton;fort|US|Valparaiso|3048|-8652|W|VPS
+hDong Hoi Havalimanı||VN||1752|10659|W|VDH
+hDr. Antonio Nicolás Briceño Havalimanı|nicolas;briceno;valera;antonio|VE|Valera|934|-7058|W|VLV
+hEl Hierro Havalimanı|el hierro island;hierro|ES|El Hierro Island|2781|-1789|W|VDE
+hGeneral Guadalupe Victoria Havalimanı|durango;victoria;victoria de durango;guadalupe|MX|Victoria de Durango|2413|-10453|W|DGO
+hGlasgow Valley County Wokal Field Havalimanı|valley;county;wokal;field|US||4821|-10661|W|GGW
+hGlauber de Andrade Rocha Havalimanı|vitoria da conquista;rocha;andrade|BR|Vitória da Conquista|-1491|-4091|W|VDC
+hGobernador Castello Havalimanı|castello;viedma carmen de patagones|AR|Viedma / Carmen de Patagones|-4087|-6300|W|VDM
+hGreenbrier Valley Havalimanı|valley;lewisburg|US|Lewisburg|3786|-8040|W|LWB
+hGuillermo León Valencia Havalimanı|popayan;leon;valencia|CO|Popayán|245|-7661|W|PPN
+hGustavo Vargas Havalimanı|vargas;tame|CO|Tame|645|-7176|W|TME
+hHermanos Ameijeiras Havalimanı|ameijeiras;las tunas|CU|Las Tunas|2099|-7694|W|VTU
+hHonningsvåg, Valan Havalimanı|valan|NO||7101|2598|W|HVG
+hIllizi Takhamalt Havalimanı|takhamalt|DZ||2672|862|W|VVZ
+hJoslin Field Magic Valley Havalimanı|twin falls;valley;magic;field|US|Twin Falls|4248|-11449|W|TWF
+hJuan Pablo Pérez Alfonso Havalimanı|perez;pablo;el vigia;alfonso|VE|El Vigía|862|-7167|W|VIG
+hJuan Vicente Gómez Havalimanı|gomez;san antonio del tachira;vicente|VE|San Antonio del Táchira|784|-7244|W|SVZ
+hKarlovy Vary Havalimanı|vary|CZ||5020|1292|W|KLV
+hLehigh Valley Havalimanı|valley;allentown;allentown bethlehem|US|Allentown|4065|-7544|W|ABE
+hLichinga Havalimanı||MZ||-1327|3527|W|VXC
+hM'Vengue El Hadj Omar Bongo Ondimba Havalimanı|vengue;franceville;ondimba;omar;hadj;bongo|GA|Franceville|-166|1344|W|MVB
+hMaharshi Valmiki Havalimanı|valmiki;faizabad;fyzabad|IN|Fyzabad|2675|8216|W|AYJ
+hMaio Havalimanı|vila do maio|CV|Vila do Maio|1516|-2321|W|MMO
+hMayor Buenaventura Vivas Havalimanı|buenaventura;vivas;santo domingo|VE|Santo Domingo|757|-7204|W|STD
+hMid Ohio Valley Havalimanı|parkersburg;valley;ohio|US|Parkersburg|3935|-8144|W|PKB
+hNea Anchialos National Havalimanı|national;anchialos|GR||3922|2279|W|VOL
+hNgjiva Pereira Havalimanı|ngiva;pereira|AO|Ngiva|-1704|1568|W|VPE
+hNorth Central West Virginia Havalimanı|central;virginia;bridgeport|US|Bridgeport|3930|-8023|W|CKB
+hPichoy Havalimanı|valdivia|CL|Valdivia|-3965|-7309|W|ZAL
+hPorto Santo Havalimanı|santo;vila baleira|PT|Vila Baleira|3307|-1635|W|PXO
+hRach Gia Havalimanı||VN||996|10513|W|VKG
+hRogue Valley-Medford Havalimanı|valley;medford|US||4237|-12287|W|MFR
+hRutland - Southern Vermont Havalimanı|vermont;southern|US||4353|-7295|W|RUT
+hSainte Marie Havalimanı|vohilava;marie|MG|Vohilava|-1709|4982|W|SMS
+hSalem-Willamette Valley Havalimanı|valley;willamette|US||4491|-12300|W|SLE
+hSan Luis Valley Havalimanı|luis;valley;alamosa|US|Alamosa|3743|-10587|W|ALS
+hSanta Maria Havalimanı|vila do porto;maria|PT|Vila do Porto|3697|-2517|W|SMA
+hSanta Rosa - Artillery Colonel Victor Larrea Havalimanı|victor;larrea;colonel;artillery;rosa|EC||-344|-8000|W|ETR
+hSauce Viejo Havalimanı|santa fe;viejo|AR|Santa Fe|-3171|-6081|W|SFN
+hSevero-Yeniseysk Havalimanı|yeniseysk|RU||6037|9301|W|VEO
+hShenandoah Valley Havalimanı|valley;weyers cave|US|Weyers Cave|3826|-7890|W|SHD
+hSivas Nuri Demirağ Havalimanı|demirag;nuri|TR||3981|3690|W|VAS
+hSwami Vivekananda Havalimanı|vivekananda;raipur|IN|Raipur|2118|8174|W|RPR
+hSão Jorge Havalimanı|jorge;velas|PT|Velas|3867|-2818|W|SJZ
+hTrollhättan-Vänersborg Havalimanı|vanersborg|SE||5832|1235|W|THN
+hUlyanovsk Vostochny Havalimanı|cherdakly;vostochny|RU|Cherdakly|5440|4880|W|ULY
+hVadsø Havalimanı||NO||7007|2984|W|VDS
+sVagharshapat||AM||4017|4429|W|
+sVagonoremont||RU||5590|3755|W|
+sVahdat||TJ|Karategin|3856|6901|W|
+hVal-d'Or Havalimanı||CA||4805|-7778|W|YVO
+sValasaravakkam||IN||1304|8017|W|
+sValby||DK||5567|1251|W|
+hValdez Pioneer Field Havalimanı|pioneer;field|US||6113|-14625|W|VDZ
+hValdosta Havalimanı||US||3078|-8328|W|VLD
+sValenciennes||FR||5036|353|W|
+sValladolid||MX||2069|-8820|W|
+hValladolid Havalimanı||ES||4171|-485|W|VLL
+sValle Hermoso||MX||2567|-9781|W|
+hValle del Fuerte Havalimanı|los mochis;fuerte|MX|Los Mochis|2569|-10908|W|LMM
+sVallenar|trehuaco|CL||-2858|-7076|W|
+hValley Havalimanı|harlingen|US|Harlingen|2623|-9765|W|HRL
+hVan Don Havalimanı||VN||2112|10742|W|VDO
+hVan Ferit Melen Havalimanı|melen;ferit|TR||3847|4333|W|VAN
+hVanavara Havalimanı||RU||6036|10231|W|VAQ
+hVance W. Amory Havalimanı|charlestown;amory|KN|Charlestown|1721|-6259|W|NEV
+hVanguardia Havalimanı|villavicencio|CO|Villavicencio|417|-7361|W|VVC
+hVanimo Havalimanı||PG||-269|14130|W|VAI
+sVarangaon||IN||2102|7591|W|
+hVardø, Svartnes Havalimanı|svartnes|NO||7036|3104|W|VAW
+sVargem Grande||BR||-354|-4392|W|
+sVargem Grande Paulista||BR||-2360|-4703|W|
+sVarkala||IN||873|7672|W|
+hVarşova Radom Havalimanı|radom|PL||5139|2121|W|RDO
+sVattiyurkavu||IN||852|7699|W|
+sVatutino||RU||5588|3769|W|
+hVelikiy Ustyug Havalimanı|ustyug|RU||6079|4626|W|VUS
+sVengara||IN||1105|7598|W|
+sVentas||ES||4042|-365|W|
+sVera Cruz||BR|Bahia|-1296|-3861|W|
+sVercelli||IT||4532|842|W|
+sVerhnyaya Salda|verkhnyaya salda|RU||5804|6055|W|
+sVermont Square||US||3400|-11830|W|
+hVernal Havalimanı||US||4044|-10951|W|VEL
+hVero Beach Havalimanı|beach|US||2766|-8042|W|VRB
+sVerrettes||HT||1905|-7247|W|
+hVeterans of Southern Illinois Havalimanı|marion;illinois;southern|US|Marion|3775|-8902|W|MWA
+hVicecomodoro Angel D. La Paz Aragonés Havalimanı|santiago del estero;angel;aragones|AR|Santiago del Estero|-2777|-6431|W|SDE
+hVictoria Havalimanı||US||2885|-9692|W|VCT
+sVictoria-Downtown||CA||4843|-12336|W|
+sViedma||AR||-4082|-6300|W|
+sVigan||PH||1757|12039|W|
+hVigo Havalimanı||ES||4223|-863|W|VGO
+sVikramasingapuram||IN||871|7739|W|
+sVila Leopoldina||BR||-2353|-4673|W|
+hVila Real Havalimanı|real|PT||4127|-772|W|VRL
+sVilankulo||MZ||-2200|3532|W|
+hVilankulo Havalimanı|vilanculo|MZ|Vilanculo|-2202|3531|W|VNX
+hVilhelmina South Lapland Havalimanı|lapland|SE||6458|1683|W|VHM
+sVilla Constitución|villa constitucion putetes|AR||-3323|-6033|W|
+sVilla Francisca||DO||1848|-6989|W|
+hVilla Maamigili Havalimanı|maamigili|MV||347|7283|W|VAM
+sVilla de Mayo||AR||-3451|-5868|W|
+sVilla Ángela||AR||-2758|-6071|W|
+sVillarrica||CL||-3929|-7223|W|
+sVillejuif||FR||4879|236|W|
+hVilo Acuña Havalimanı|acuna;cayo largo del sur|CU|Cayo Largo del Sur|2162|-8155|W|CYO
+hVilyuisk Havalimanı||RU||6376|12169|W|VYI
+sVincennes||FR||4885|244|W|
+hVincenzo Florio Trapani-Birgi Havalimanı|birgi;florio;trapani|IT||3791|1249|W|TPS
+hVinh Havalimanı||VN||1874|10567|W|VII
+sVinhomes Smart City||VN||2100|10574|W|
+sVinhomes Times City||VN||2099|10587|W|
+sVinzons||PH||1417|12291|W|
+hVirac Havalimanı||PH||1358|12421|W|VRC
+sVirapandi||IN||1106|7735|W|
+sVirei||AO||-1573|1295|W|
+hVirgin Gorda Havalimanı|spanish town;gorda|VG|Spanish Town|1845|-6443|W|VIJ
+sVisharam||IN||1292|7928|W|
+sVista Alegre||ES||4038|-375|W|
+sVite||IN||1727|7454|W|
+sViterbo||IT||4242|1211|W|
+sVitina||XK||4232|2136|W|
+hVitoria-Gasteiz Havalimanı|gasteiz;alava|ES|Alava|4288|-272|W|VIT
+hVladikavkaz Beslan Havalimanı|beslan|RU||4321|4461|W|OGZ
+sVlissingen||NL||5144|357|W|
+sVolhov|volkhov|RU||5992|3234|W|
+sVolksrust||ZA||-2737|2988|W|
+sVomero||IT||4084|1423|W|
+hVopnafjörður Havalimanı||IS||6572|-1485|W|VPN
+hVorkuta Havalimanı||RU||6749|6399|W|VKT
+hVoronej Havalimanı|voronezh|RU||5181|3923|W|VOZ
+sVredenburg||ZA||-3291|1799|W|
+sVsevolozhsk||RU||6002|3067|W|
+sVyshneve||UA||5039|3037|W|
+hVäxjö Kronoberg Havalimanı|kronoberg|SE||5693|1473|W|VXO
+sVélingara||SN||1315|-1412|W|
+sVéroia||GR||4052|2220|W|
+hYampa Valley Havalimanı|hayden;valley|US|Hayden|4048|-10722|W|HDN
+hØrsta-Volda, Hovden Havalimanı|volda;hovden|NO||6218|607|W|HOV
+sİvraca|vratsa|BG||4321|2356|W|
+sVadasinor||IN||2296|7334|V|
+sVadavalli||IN||1102|7690|V|
+sVadgaon||IN||2038|7811|V|
+sVaijapur||IN||1993|7473|V|
+sVakfıkebir||TR|Trabzon|4105|3928|V|
+sVal-des-Arbres||CA||4560|-7368|V|
+sValentín Alsina||AR||-3467|-5841|V|
+sValley Stream||US||4066|-7371|V|
+sValuyki||RU||5020|3812|V|
+sVangaindrano||MG||-2335|4760|V|
+sVanløse||DK||5568|1249|V|
+sVarash||UA||5134|2586|V|
+sVaraždin||HR||4630|1634|V|
+sVargem Grande do Sul||BR||-2183|-4689|V|
+sVassouras||BR||-2240|-4366|V|
+sVasto||IT||4211|1471|V|
+sVasylkiv||UA||5018|3031|V|
+sVaukavysk||BY||5316|2445|V|
+sVaulx-en-Velin||FR||4579|493|V|
+sVavatenina||MG||-1747|4920|V|
+sVazhayur||IN||1122|7590|V|
+sVellakkovil||IN||1095|7771|V|
+sVenganoor||IN||840|7700|V|
+sVenice||US|Kaliforniya|3399|-11846|V|
+sVenray||NL||5152|598|V|
+sVentanas||EC||-144|-7946|V|
+sVernon||CA||5027|-11927|V|
+sVetapalem||IN||1579|8031|V|
+sVettur||IN||872|7673|V|
+sViana do Castelo||PT||4169|-883|V|
+sViborg||DK||5645|940|V|
+sVic||ES||4193|225|V|
+sVilafranca del Penedès||ES||4135|170|V|
+sVilagarcía de Arousa||ES||4260|-876|V|
+sVilappil||IN||852|7704|V|
+sVilla Altagracia||DO||1867|-7017|V|
+sVillaflores||MX||1623|-9327|V|
+sVillamontes||BO||-2126|-6347|V|
+sVillarrica||PY||-2575|-5644|V|
+sVillepinte||FR||4896|253|V|
+sVilvoorde||BE||5093|443|V|
+sVisconde do Rio Branco||BR||-2101|-4284|V|
+sVitrolles||FR||4346|525|V|
+sViçuga|vichuga|RU||5721|4193|V|
+sVoghera||IT||4499|901|V|
+sVolodymyr-Volynskyi||UA||5085|2432|V|
+sVoorburg||NL||5207|436|V|
+sVrsac||RS||4512|2130|V|
+sVršovice||CZ||5007|1446|V|
+sVuosaari||FI||6021|2514|V|
+sVuyyuru||IN||1636|8084|V|
+sVyara||IN||2111|7339|V|
+sVyatskiye Polyany||RU||5623|5106|V|
+sVyazniki||RU||5624|4215|V|
+sVárzea Alegre||BR|Ceará|-679|-3930|V|
+sVölklingen||DE||4925|686|V|
+sTırnova|gorna oryahovitsa;veliko tarnovo|BG||4313|2570|U|
+sVadanappally||IN||1047|7608|U|
+sVagholi||IN||1858|7398|U|
+sVahidiyeh||IR|Tahran Eyaleti|3571|5147|U|
+sVahidiyeh||IR|Tahran Eyaleti|3561|5103|U|
+sValdepeñas||ES||3876|-338|U|
+sValdezarza||ES||4047|-372|U|
+sValkenswaard||NL||5135|546|U|
+sVallabh Vidyanagar||IN||2253|7290|U|
+sVallentuna||SE||5953|1808|U|
+sValparaiso||US|Indiana|4147|-8706|U|
+sValrico||US||2794|-8224|U|
+sVandavasi||IN||1250|7961|U|
+sVandœuvre-lès-Nancy||FR||4866|617|U|
+sVapi INA||IN||2036|7293|U|
+sVarberg||SE||5711|1225|U|
+sVartiokylä||FI||6022|2510|U|
+sVedaraniyam||IN||1037|7985|U|
+sVegesack||DE||5318|862|U|
+sVeliki Ustyug|velikiy ustyug;veliky ustyug|RU||6076|4631|U|
+sVemalwada||IN||1847|7887|U|
+sVenaria Reale||IT||4513|763|U|
+sVengola Kizhakkumbagam||IN||1006|7648|U|
+sVentspils||LV||5739|2156|U|
+sVera Cruz||BR|Bahia|-1263|-4103|U|
+sVerbania||IT||4592|855|U|
+sVerhni Ufaley|verkhniy ufaley;verkhny ufaley|RU||5605|6023|U|
+sVernier||CH||4622|608|U|
+sVestavia Hills||US||3345|-8679|U|
+sViby||DK||5612|1015|U|
+sVictoria||CL||-3823|-7233|U|
+sVictoria||HN||1494|-8739|U|
+sVictoria Falls||ZW||-1793|2583|U|
+sVictoria-Fraserview||CA||4922|-12307|U|
+sVictoriaville||CA||4605|-7197|U|
+sVidin||BG||4399|2288|U|
+sVienne||FR||4553|487|U|
+sViernheim||DE||4954|858|U|
+sVijapur||IN||2356|7275|U|
+sVijayapura||IN|Karnataka|1330|7780|U|
+sVilangudi||IN||995|7809|U|
+sVilavoorkkal||IN||848|7702|U|
+sVilla Bisonó||DO||1956|-7088|U|
+sVilla Regina||AR||-3910|-6708|U|
+sVilla Santa Rita||AR||-3461|-5848|U|
+sVilla de San Antonio||HN||1433|-8761|U|
+sVillaguay||AR||-3187|-5903|U|
+sVillajoyosa||ES||3851|-23|U|
+sVillamaría||CO||505|-7551|U|
+sVillanueva||CO|Casanare|528|-7197|U|
+sVillanueva||HN||1531|-8799|U|
+sVillazón||BO||-2209|-6559|U|
+sVille-Émard||CA||4545|-7360|U|
+sVillefranche-sur-Saône||FR||4599|472|U|
+sVillena||ES||3864|-87|U|
+sVillenave-d'Ornon||FR||4478|-57|U|
+sVilleneuve-Saint-Georges||FR||4873|245|U|
+sVillianur||IN||1191|7976|U|
+sVilliappally||IN||1162|7563|U|
+sVilliers-sur-Marne||FR||4883|255|U|
+sVinces||EC||-156|-7975|U|
+sViry-Châtillon||FR||4867|239|U|
+sVitorino Freire||BR||-429|-4525|U|
+sVitória do Mearim||BR||-346|-4487|U|
+sVoerde||DE||5160|669|U|
+sVoluntari||RO||4449|2617|U|
+sVoznesensk||UA||4756|3134|U|
+sVrilissia||GR||3803|2383|U|
+sVushtrri||XK||4282|2097|U|
+sVyshhorod||UA||5058|3049|U|
+sVyshhorodskyi Masyv||UA||5051|3045|U|
+sVác||HU||4778|1914|U|
+sVárzea da Palma||BR||-1760|-4473|U|
+sVíctor Rosales||MX||2295|-10270|U|
+sVadakku Valliyur||IN||838|7761|T|
+sVadipatti||IN||1008|7796|T|
+sVadnagar||IN||2379|7264|T|
+sVaihingen an der Enz||DE||4894|896|T|
+sVal-d'Or||CA||4810|-7780|T|
+sValašské Meziříčí||CZ||4947|1797|T|
+sValdeacederas||ES||4047|-370|T|
+sValente Diaz||MX||1916|-9622|T|
+sVallauris||FR||4358|705|T|
+sValle de Bravo||MX||1920|-10013|T|
+sVanchiglia||IT||4507|770|T|
+sVandiyur||IN||991|7816|T|
+sVanves||FR||4882|229|T|
+sVarappuzha||IN||1008|7627|T|
+sVaudreuil-Dorion||CA||4540|-7403|T|
+sVechta||DE||5273|829|T|
+sVeendam||NL||5311|688|T|
+sVega Baja||PR||1844|-6639|T|
+sVeghel||NL||5162|555|T|
+sVelika Gorica||HR||4571|1608|T|
+sVentersdorp||ZA||-2631|2682|T|
+sVepagunta||IN||1778|8322|T|
+sVera Cruz||BR|Rio Grande do Sul|-2972|-5250|T|
+sVerden||DE||5292|924|T|
+sVernon||FR||4909|146|T|
+sVernon Hills||US||4222|-8798|T|
+sVertientes||CU||2126|-7815|T|
+sVestal||US||4209|-7605|T|
+sVettanad||IN||861|7694|T|
+sVichy||FR||4613|343|T|
+sVicuña||CL||-3004|-7071|T|
+sVicência||BR||-766|-3533|T|
+sVierzon||FR||4722|207|T|
+sVigneux-sur-Seine||FR||4870|241|T|
+sVihti||FI||6042|2432|T|
+sVijayapuram||IN||959|7656|T|
+sVila Galvão||BR||-2347|-4658|T|
+sVila do Conde||PT||4135|-875|T|
+sVilapicina i la Torre Llobeta||ES||4143|217|T|
+sVileyka||BY||5449|2691|T|
+sVilla Consuelo||DO||1848|-6990|T|
+sVilla Dolores||AR||-3195|-6519|T|
+sVilla General San Martín||AR||-3144|-6852|T|
+sVilla Nueva||AR||-3243|-6325|T|
+sVillagrán||MX||2051|-10100|T|
+sVillanueva de la Serena||ES||3898|-580|T|
+sVillarrobledo||ES||3927|-260|T|
+sVillaviciosa de Odón||ES||4036|-390|T|
+sVillemomble||FR||4888|250|T|
+sVilleneuve-sur-Lot||FR||4441|70|T|
+sVilliers-le-Bel||FR||4901|240|T|
+sVinaròs||ES||4047|48|T|
+sVinkovci||HR||4529|1880|T|
+sViswanatham||IN||943|7780|T|
+sViñales||CU||2262|-8371|T|
+sVohibinany||MG||-1735|4903|T|
+sVohipaho||MG||-2355|4750|T|
+sVorob'yovo||RU||5572|3753|T|
+sVostryakovo||RU|Moskova|5567|3745|T|
+sVoúla||GR||3784|2378|T|
+sVrbas||RS||4557|1964|T|
+sVyanda||BI||-410|2961|T|
+sVynohradiv||UA||4814|2304|T|
+sVadakkanandal||IN||1178|7884|S|
+sVaikam||IN||975|7640|S|
+sValadares||PT|Porto|4109|-863|S|
+sValdagno||IT||4564|1130|S|
+sVale of Leven||GB||5597|-458|S|
+sValente||BR||-1141|-3946|S|
+sValença do Piauí||BR||-641|-4175|S|
+sValinda||US||3405|-11794|S|
+sValley Station||US||3811|-8587|S|
+sValls||ES||4129|125|S|
+sValmiera||LV||5754|2543|S|
+sValongo||PT|Porto|4119|-850|S|
+sValparaíso||BR||-2123|-5087|S|
+sVan Buren||US||3544|-9435|S|
+sVan Nest||US||4085|-7386|S|
+sVang Vieng||LA||1892|10245|S|
+sVarel||DE||5340|814|S|
+sVasudevanallur||IN||924|7741|S|
+sVattalkundu||IN||1016|7776|S|
+sVayalar||IN||971|7634|S|
+sVedder Crossing||CA||4910|-12197|S|
+sVeinticinco de Mayo|25 de mayo|AR|Buenos Aires eyaleti|-3543|-6017|S|
+sVelenje||SI||4636|1511|S|
+sVellalur||IN||1098|7703|S|
+sVellur||IN||863|7683|S|
+sVelsk|vel sk|RU||6107|4210|S|
+sVelur||IN||1111|7800|S|
+sVengattur||IN||1310|7993|S|
+sVenice||US|Florida|2710|-8245|S|
+sVentimiglia||IT||4379|761|S|
+sVeranópolis||BR||-2894|-5155|S|
+sVerdun||FR||4916|538|S|
+sVerena||ZA||-2548|2903|S|
+sVereshchagino||RU||5808|5466|S|
+sVerl||DE||5188|852|S|
+sVero Beach South||US||2762|-8041|S|
+sVertentes||BR||-790|-3599|S|
+sVertou||FR||4717|-147|S|
+sVezirköprü||TR|Samsun|4114|3545|S|
+sVi Thanh||VN||978|10547|S|
+sVicksburg||US||3235|-9088|S|
+sVictoria||AR||-3262|-6015|S|
+sVictoria||PH|Laguna|1423|12133|S|
+sVictoria||SC||-462|5546|S|
+sVignola||IT||4448|1101|S|
+sVikhorevka||RU||5612|10118|S|
+sVilankurichi||IN||1107|7702|S|
+sVilcún||CL||-3867|-7223|S|
+sVilkpėdė||LT||5467|2525|S|
+sVilla Allende||AR||-3129|-6430|S|
+sVilla Gesell||AR||-3726|-5697|S|
+sVilla Ortúzar||AR||-3458|-5847|S|
+sVilla Park||US|Illinois|4189|-8799|S|
+sVillaricca||IT||4092|1419|S|
+sVilleneuve-la-Garenne||FR||4894|231|S|
+sVilleparisis||FR||4894|261|S|
+sVilnohirsk||UA||4848|3402|S|
+sVilyuchinsk||RU||5293|15841|S|
+sVimercate||IT||4562|937|S|
+sVincentown||US||3993|-7475|S|
+sVineyard||US||3846|-12135|S|
+sVirakeralam||IN||1101|7691|S|
+sVirugambakkam||IN||1305|8019|S|
+sVisby||SE||5764|1830|S|
+sVisitacion Valley||US||3772|-12240|S|
+sVittorio Veneto||IT||4598|1230|S|
+sViçosa||BR|Alagoas|-937|-3624|S|
+sVoinjama||LR||842|-975|S|
+sVoiron||FR||4536|559|S|
+sVolendam||NL||5250|507|S|
+sVolla||IT||4087|1434|S|
+sVolokolamsk||RU||5603|3597|S|
+sVoorschoten||NL||5213|445|S|
+sVreden||DE||5204|683|S|
+sVredendal||ZA||-3167|1850|S|
+sVsetín||CZ||4934|1800|S|
+sVught||NL||5165|529|S|
+sVukovar||HR||4535|1900|S|
+sVypin||IN||997|7625|S|
+sVárpalota||HU||4720|1814|S|
+sVárzea Alegre||BR|Ceará|-535|-4038|S|
+sVänersborg||SE||5838|1232|S|
+sVélizy-Villacoublay||FR||4878|219|S|
+sVíbora||CU||2309|-8237|S|
+sVíbora Park||CU||2308|-8235|S|
+sVícar||ES||3683|-264|S|
+sVaalbank||ZA||-2515|2886|R|
+sVaalwater||ZA||-2430|2811|R|
+sVadakakarai||IN||1017|7620|R|
+sVadakarai Kil Pidagai||IN||904|7727|R|
+sVadakku Viravanallur||IN||870|7752|R|
+sVadali||IN||2394|7304|R|
+sVadamadurai||IN||1044|7810|R|
+sVadlapudi||IN||1431|7980|R|
+sVakarai||LK||813|8143|R|
+sVakkam||IN||868|7677|R|
+sValabhipur||IN||2189|7188|R|
+sValday||RU||5798|3325|R|
+sValencia||EC||-95|-7936|R|
+sValkeakoski||FI||6126|2403|R|
+sVallehermoso||ES||4044|-371|R|
+sVanchiglietta||IT||4507|772|R|
+sVanino||RU||4910|14025|R|
+sVaradero||CU||2316|-8124|R|
+sVarennes||CA||4568|-7343|R|
+sVargem Alta||BR||-2067|-4101|R|
+sVarjota||BR||-419|-4048|R|
+sVarkaus||FI||6232|2787|R|
+sVarnamkhvast||IR||3236|5138|R|
+sVarto||TR|Muş|3917|4145|R|
+sVarzelândia||BR||-1570|-4403|R|
+sVasind||IN||1941|7326|R|
+sVaterstetten||DE||4811|1177|R|
+sVauréal||FR||4903|203|R|
+sVazante||BR||-1799|-4691|R|
+sVazhakulam||IN||1009|7642|R|
+sVecsés||HU||4741|1929|R|
+sVelika Kladuša||BA||4518|1581|R|
+sVelingrad||BG||4203|2399|R|
+sVellmar||DE||5136|948|R|
+sVence||FR||4372|711|R|
+sVendôme||FR||4779|107|R|
+sVengikkal||IN||1226|7907|R|
+sVera||AR||-2946|-6021|R|
+sVeresegyház||HU||4765|1930|R|
+sVersmold||DE||5204|815|R|
+sVeruela||PH||807|12596|R|
+sVerukulambu||IN||830|7729|R|
+sVesoul||FR||4763|614|R|
+sVettaikkaranpudur||IN||1056|7691|R|
+sVevey||CH||4646|684|R|
+sViadana||IT||4494|1052|R|
+sVianen||NL||5199|509|R|
+sVibo Valentia||IT||3868|1610|R|
+sVila Franca de Xira||PT||3896|-899|R|
+sVila Rica||BR||-1001|-5112|R|
+sVila-seca||ES||4111|115|R|
+sVilar||PT||4063|-863|R|
+sVilar de Andorinho||PT||4111|-859|R|
+sVilassar de Mar||ES||4151|239|R|
+sVilla Ocampo||AR||-2849|-5935|R|
+sVilla Paula de Sarmiento||AR||-3149|-6854|R|
+sVilla Rica||CO||251|-7685|R|
+sVilla Yapacaní||BO||-1740|-6383|R|
+sVilla de San Diego de Ubaté||CO||531|-7382|R|
+sVilla del Prado 2da Sección||MX||3242|-11697|R|
+sVillabate||IT||3808|1344|R|
+sVillanueva||CO|La Guajira|1061|-7298|R|
+sVillefontaine||FR||4561|515|R|
+sVilleta||CO||501|-7447|R|
+sVilliers||ZA||-2703|2860|R|
+sVincennes||US||3868|-8753|R|
+sVinhomes Royal City||VN||2100|10582|R|
+sVinica||MK||4188|2251|R|
+sVinnamala||IN||1391|7991|R|
+sViratnagar||IN||2744|7618|R|
+sVirú||PE||-842|-7875|R|
+sVisaginas||LT||5560|2644|R|
+sVisavadar||IN||2134|7075|R|
+sVisoko||BA||4399|1818|R|
+sVitryani Hory||UA||5051|3044|R|
+sVlotho||DE||5217|886|R|
+sVnukovo||RU||5561|3730|R|
+sVogan||TG||633|153|R|
+sVolksdorf||DE||5365|1018|R|
+sVolnovakha||UA||4760|3749|R|
+sVolochysk||UA||4954|2621|R|
+sVondrozo||MG||-2282|4728|R|
+sVordingborg||DK||5501|1191|R|
+sVorgashor||RU||6758|6379|R|
+sVrakuňa||SK||4814|1721|R|
+sVrangel||RU||4273|13308|R|
+sVranov nad Topľou||SK||4889|2168|R|
+sVrede||ZA||-2743|2917|R|
+sVulcan||RO|Hunedoara ili|4538|2327|R|
+sVura||SB||-944|15999|R|
+sVynnyky||UA||4982|2414|R|
+sVyselki||RU||4558|3966|R|
+sVyškov||CZ||4928|1700|R|
+sVärnamo||SE||5719|1404|R|
+sVästervik||SE||5776|1664|R|
+sVélez||CO||601|-7367|R|
+sV.S.K.Valasai (Dindigul-Dist.)||IN||1032|7815|Q|
+sVada||IN||1965|7315|Q|
+sVadakancheri||IN||1066|7625|Q|
+sVadakkekkad||IN||1066|7600|Q|
+sVaghodia||IN||2231|7340|Q|
+sVakhsh||TJ||3771|6883|Q|
+sValavanur||IN||1192|7958|Q|
+sValdebernardo||ES||4040|-362|Q|
+sValenza||IT||4501|864|Q|
+sValenzano||IT||4104|1688|Q|
+sVallam||IN||1072|7906|Q|
+sVallcarca||ES||4141|214|Q|
+sVallensbæk||DK||5562|1239|Q|
+sValley East||CA||4664|-8100|Q|
+sValvachatottam||IN||828|7726|Q|
+sVammala||FI||6133|2290|Q|
+sVandalia||US|Ohio|3989|-8420|Q|
+sVandalur||IN||1289|8008|Q|
+sVanier||CA|Ontario|4544|-7566|Q|
+sVanier||CA|Ontario|4343|-8045|Q|
+sVaniyamkulam||IN||1078|7633|Q|
+sVaram||IN||1190|7541|Q|
+sVasil'yevo||RU||5583|4872|Q|
+sVaso||IN||2266|7276|Q|
+sVathirairuppu||IN||964|7764|Q|
+sVatomandry||MG||-1933|4898|Q|
+sVatra Dornei||RO||4735|2537|Q|
+sVazhapadi||IN||1166|7840|Q|
+sVechelde||DE||5226|1036|Q|
+sVellakkinar||IN||1107|7696|Q|
+sVelp||NL||5200|597|Q|
+sVelserbroek||NL||5243|466|Q|
+sVenceremos||MX||2055|-10040|Q|
+sVenev||RU||5435|3826|Q|
+sVenezuela||CU||2174|-7879|Q|
+sVenilale||TL||-864|12638|Q|
+sVenturosa||BR||-857|-3687|Q|
+sVenustiano Carranza||MX|Chiapas|1634|-9256|Q|
+sVeracruz||PA||889|-7962|Q|
+sVerkhnodniprovsk||UA||4866|3433|Q|
+sVermoim||PT||4124|-861|Q|
+sVerneuil-sur-Seine||FR||4897|196|Q|
+sVero Beach||US||2764|-8040|Q|
+sVerrières-le-Buisson||FR||4875|227|Q|
+sVettavalam||IN||1211|7925|Q|
+sVeys||IR||3149|4888|Q|
+sVialonga||PT||3887|-908|Q|
+sVicaria||IT||4086|1427|Q|
+sVicente Guerrero||MX|Durango|2373|-10398|Q|
+sVictoria Village||CA||4373|-7931|Q|
+sVidigal||BR||-2299|-4324|Q|
+sVidyavihar||IN||2837|7558|Q|
+sVienna||US|Virjinya|3890|-7727|Q|
+sViewpark||GB||5583|-406|Q|
+sViikki||FI||6022|2502|Q|
+sVijayapuri North||IN||1659|7932|Q|
+sVila Bela da Santíssima Trindade||BR||-1501|-5995|Q|
+sVila Real||PT||4130|-774|Q|
+sVilaseca||ES||4206|226|Q|
+sVilattikulam||IN||913|7817|Q|
+sViljandi||EE||5836|2559|Q|
+sVilla Hidalgo||MX|Jalisco|2168|-10259|Q|
+sVilla Independencia||MX||2006|-9705|Q|
+sVilla Sarmiento||AR||-3463|-5857|Q|
+sVilla del Rosario||AR||-3155|-6354|Q|
+sVillafranca di Verona||IT||4535|1084|Q|
+sVillanova||IT||4196|1276|Q|
+sVillanueva de la Cañada||ES||4045|-400|Q|
+sVillanueva del Pardillo||ES||4049|-396|Q|
+sVillaquilambre||ES||4265|-556|Q|
+sVilleneuve-le-Roi||FR||4874|240|Q|
+sVillers-lès-Nancy||FR||4867|615|Q|
+sVillukuri||IN||822|7737|Q|
+sVilnyansk||UA||4795|3544|Q|
+sVilshofen||DE||4863|1319|Q|
+sVimodrone||IT||4551|929|Q|
+sVinateros||ES||4041|-364|Q|
+sVincent||US|Kaliforniya|3450|-11812|Q|
+sVincent||US|Kaliforniya|3410|-11792|Q|
+sViradouro||BR||-2087|-4830|Q|
+sVirajpet||IN||1220|7581|Q|
+sVirnur||IN||1184|7785|Q|
+sViroflay||FR||4880|216|Q|
+sVisé||BE||5074|570|Q|
+sVitry-le-François||FR||4872|458|Q|
+sVitré||FR||4812|-121|Q|
+sVittal||IN||1276|7510|Q|
+sVitória do Xingu||BR||-288|-5201|Q|
+sViveiro||ES||4366|-759|Q|
+sVişeu de Sus||RO||4771|2443|Q|
+sVobkent Shahri||UZ||4000|6450|Q|
+sVohipeno||MG||-2235|4783|Q|
+sVolgorechensk||RU||5744|4116|Q|
+sVostryakovo||RU|Moskova Oblastı|5540|3781|Q|
+sVovchansk||UA||5029|3694|Q|
+sVoznesenivka||UA||4808|3980|Q|
+sVredefort||ZA||-2701|2736|Q|
+sVrouo||CI||770|-655|Q|
+sVyazemski|vyazemskiy;vyazemsky|RU||4753|13476|Q|
+sVysočany||CZ||5011|1452|Q|
+sVári||GR||3783|2380|Q|
+sVästra Frölunda||SE||5765|1193|Q|
+sVäståboland||FI||6030|2230|Q|
+sVaassen||NL||5229|597|P|
+sVadnais Heights||US||4506|-9307|P|
+sVadugappatti||IN||1010|7757|P|
+sVagator||IN||1560|7374|P|
+sVaghapur||IN||2040|7811|P|
+sVal-de-Reuil||FR||4927|121|P|
+sValayam||IN||1173|7565|P|
+sValbom||PT||4113|-856|P|
+sValdés||ES||3676|-424|P|
+sValentim Gentil||BR||-2042|-5009|P|
+sValenza||PT||4202|-863|P|
+sValfin-lès-Saint-Claude||FR||4644|586|P|
+sVallachira||IN||1044|7623|P|
+sValle Vista||US||3375|-11689|P|
+sValle de Guanape||VE||991|-6567|P|
+sVallirana||ES||4139|193|P|
+sValmontone||IT||4177|1292|P|
+sValparaíso||MX||2277|-10357|P|
+sValtierrilla||MX||2053|-10113|P|
+sValverde del Camino||ES||3758|-675|P|
+sVansada||IN||2076|7336|P|
+sVanthli||IN||2148|7033|P|
+sVarde||DK||5562|848|P|
+sVardenis||AM||4018|4573|P|
+sVaredo||IT||4560|916|P|
+sVarenikovskaya||RU||4512|3764|P|
+sVarnsdorf||CZ||5091|1462|P|
+sVarsity Lakes||AU||-2809|15341|P|
+sVarzaneh||IR||3354|5050|P|
+sVasyurinskaya||RU||4512|3942|P|
+sVeal Sbov||KH||1154|10498|P|
+sVecindario||ES||2785|-1544|P|
+sVeglie||IT||4033|1796|P|
+sVeillyachi||IN||815|7734|P|
+sVeintidós de Febrero||MX||1961|-9935|P|
+sVejer de la Frontera||ES||3625|-597|P|
+sVelddrif||ZA||-3279|1818|P|
+sVeldhuizen||NL|Gelderland|5204|564|P|
+sVelen||DE||5189|699|P|
+sVelykodolynske||UA||4635|3058|P|
+sVengavasal||IN||1290|8017|P|
+sVennandur||IN||1152|7809|P|
+sVennesla||NO||5827|797|P|
+sVentersburg||ZA||-2809|2714|P|
+sVera||BR||-1231|-5532|P|
+sVera||ES||3724|-186|P|
+sVerkhnedneprovskiy||RU||5498|3335|P|
+sVerkhnya Telychka||UA||5040|3057|P|
+sVerona||US|New Jersey|4083|-7424|P|
+sVerwood||GB||5088|-187|P|
+sVerín||ES||4194|-744|P|
+sVetlanda||SE||5743|1508|P|
+sVetluzhskiy||RU|Kostroma Oblastı|5839|4547|P|
+sVianópolis||BR||-1674|-4852|P|
+sVice||PE||-542|-8078|P|
+sVicente Guerrero||MX|Oaxaca|1693|-9670|P|
+sVico Equense||IT||4066|1443|P|
+sVicovu de Sus||RO||4793|2568|P|
+sVictoria Park||HK||2228|11419|P|
+sVictoria Point||AU||-2758|15331|P|
+sVigonza||IT||4543|1197|P|
+sVikasnagar||IN||3047|7777|P|
+sVila Valério||BR||-1900|-4039|P|
+sVilalba||ES||4330|-768|P|
+sVilanova del Camí||ES||4157|164|P|
+sVilar do Paraíso||PT||4109|-862|P|
+sVilavur||IN||827|7731|P|
+sVilla Alegre||CL||-3567|-7174|P|
+sVilla Juárez||MX|Sonora|2713|-10984|P|
+sVilla La Tesoriera||IT||4508|764|P|
+sVilla Presidente Frei||CL||-3346|-7058|P|
+sVilla Rica||US||3373|-8492|P|
+sVilla San Giovanni||IT||3822|1564|P|
+sVilla Unida||PA||919|-7962|P|
+sVilla Unión||MX|Sinaloa|2319|-10622|P|
+sVilla de El Carmen Tequexquitla||MX||1932|-9765|P|
+sVilla de Zaachila||MX||1695|-9675|P|
+sVilla del Campo||MX||3251|-11674|P|
+sVillacidro||IT||3946|874|P|
+sVillafranca de los Barros||ES||3856|-634|P|
+sVillage of Campton Hills||US||4194|-8840|P|
+sVillanueva||CO|Bolívar|1044|-7527|P|
+sVillasanta||IT||4561|931|P|
+sVillaviciosa||ES||4348|-544|P|
+sVillefranche-de-Rouergue||FR||4435|204|P|
+sVilleneuve-Loubet||FR||4366|712|P|
+sVilleneuve-lès-Avignon||FR||4397|479|P|
+sVire||FR||4884|-89|P|
+sVirovitica||HR||4583|1739|P|
+sVoisins-le-Bretonneux||FR||4876|205|P|
+sVolpiano||IT||4520|778|P|
+sVostochnyy||RU|Moskova Oblastı|5582|3787|P|
+sVrchlabí||CZ||5063|1561|P|
+sVreewijk||NL||5188|452|P|
+sVuhledar||UA||4778|3725|P|
+sVuktyl||RU||6385|5731|P|
+sVulcăneşti||MD||4568|2841|P|
+sVychegodskiy||RU||6125|4690|P|
+sVárzea Nova||BR||-1126|-4095|P|
+sVárzea da Roça||BR||-1161|-4014|P|
+sVærløse||DK||5578|1237|P|
+sVöhringen||DE||4828|1008|P|
+sVadakkumbagam||IN||1014|7642|O|
+sVadapadam||IN||1027|7627|O|
+sVaddu||IN||1519|7663|O|
+sVahdattiyeh||IR||2948|5123|O|
+sVaires-sur-Marne||FR||4888|264|O|
+sValangaiman||IN||1089|7939|O|
+sValavilcheleri||IN||1195|7540|O|
+sValbonne||FR||4363|700|O|
+sValdemorillo||ES||4050|-407|O|
+sValdez||EC||125|-7898|O|
+sValdivia||CO||729|-7539|O|
+sVale da Amoreira||PT||3907|-770|O|
+sVale do Anari||BR||-986|-6218|O|
+sValencia||CO||826|-7615|O|
+sValentigney||FR||4746|683|O|
+sValenton||FR||4875|246|O|
+sValga||EE||5778|2605|O|
+sValley Falls||US|Rhode Island|4191|-7139|O|
+sValmadrera-Caserta||IT||4585|936|O|
+sVan Ness||US||3894|-7706|O|
+sVan Wert||US||4087|-8458|O|
+sVangani||IN||1909|7330|O|
+sVanimo||PG||-268|14130|O|
+sVaou||CI||744|-699|O|
+sVarazze||IT||4436|860|O|
+sVarsak||TR|Antalya|3699|3072|O|
+sVarsity||CA||5109|-11416|O|
+sVarsoli||IN||1867|7287|O|
+sVartej||IN||2174|7207|O|
+sVashon||US||4745|-12246|O|
+sVasilevo||MK||4147|2265|O|
+sVaskelovo||RU||6040|3035|O|
+sVassala||MR||1556|-552|O|
+sVasylivka||UA||4744|3528|O|
+sVauvert||FR||4369|428|O|
+sVaux-le-Pénil||FR||4853|269|O|
+sVav||IN||2436|7151|O|
+sVavaea||SB||-944|15996|O|
+sVavol||IN||2323|7262|O|
+sVedappatti||IN||1100|7690|O|
+sVedasandur||IN||1053|7795|O|
+sVedi||AM||3991|4472|O|
+sVeeraganur||IN||1148|7874|O|
+sVega Alta||PR||1841|-6633|O|
+sVelankanni||IN||1068|7983|O|
+sVelilla de San Antonio||ES||4037|-348|O|
+sVelké Meziříčí||CZ||4936|1601|O|
+sVelloorkunnam||IN||1000|7655|O|
+sVelten||DE||5269|1318|O|
+sVeluthur||IN||1054|7622|O|
+sVenadillo||CO||472|-7493|O|
+sVendas Novas||PT||3868|-846|O|
+sVengurla||IN||1586|7363|O|
+sVenkidanga||IN||1052|7609|O|
+sVenosa||IT||4096|1581|O|
+sVera Cruz||BR|Rio Grande do Norte|-604|-3543|O|
+sVerde Village||US||3471|-11201|O|
+sVerdun||ES||4144|218|O|
+sVerkhniy Tagil||RU||5737|5995|O|
+sVerkhnyaya Sinyachikha||RU||5798|6167|O|
+sVermilion-on-the-Lake||US||4143|-8232|O|
+sVermillion||US||4278|-9693|O|
+sVermont||AU||-3784|14519|O|
+sVermont South||AU||-3786|14518|O|
+sVernal||US||4046|-10953|O|
+sVernouillet||FR|Eure-et-Loir|4872|137|O|
+sVerona||US|Wisconsin|4299|-8953|O|
+sVersoix||CH||4628|616|O|
+sVeselí nad Moravou||CZ||4895|1738|O|
+sVetralla||IT||4232|1207|O|
+sVeurne||BE||5107|267|O|
+sVicente Guerrero||MX|Aşağı Kaliforniya|3073|-11599|O|
+sVicente Noble||DO||1838|-7118|O|
+sVidalia||US||3222|-8241|O|
+sVidele||RO||4428|2552|O|
+sVidor||US||3013|-9402|O|
+sVienenburg||DE||5195|1056|O|
+sViera East||US||2826|-8071|O|
+sVieste||IT||4188|1617|O|
+sVieux-Condé||FR||5046|357|O|
+sView Park-Windsor Hills||US||3400|-11835|O|
+sView Royal||CA||4846|-12345|O|
+sVikravandi||IN||1204|7955|O|
+sVila Real de Santo António||PT||3720|-742|O|
+sVilanova de Arousa||ES||4256|-883|O|
+sVilla Adriana||IT||4195|1277|O|
+sVilla Berthet||AR||-2729|-6042|O|
+sVilla Carcina||IT||4563|1020|O|
+sVilla Corzo||MX||1618|-9327|O|
+sVilla Cuauhtémoc||MX||1942|-9956|O|
+sVilla Lázaro Cárdenas||MX||2046|-9770|O|
+sVilla Media Agua||AR||-3198|-6842|O|
+sVilla Tulumaya||AR||-3272|-6860|O|
+sVilla Unión||MX|Durango|2398|-10404|O|
+sVilla Vásquez||DO||1974|-7145|O|
+sVilla de San Francisco||HN||1417|-8697|O|
+sVilla del Totoral||AR|Córdoba eyaleti|-3070|-6407|O|
+sVillacarrillo||ES||3812|-308|O|
+sVillacañas||ES||3962|-334|O|
+sVillage Park||US||2140|-15803|O|
+sVillamartín||ES||3686|-564|O|
+sVillanueva||MX|Zacatecas|2235|-10288|O|
+sVillarrubia de los Ojos||ES||3922|-361|O|
+sVillas||US|Florida|2655|-8187|O|
+sVillas de la Hacienda [Fraccionamiento]||MX||2053|-10338|O|
+sVille-d'Avray||FR||4882|219|O|
+sVilletaneuse||FR||4896|234|O|
+sVilliersdorp||ZA||-3399|1929|O|
+sVilsbiburg||DE||4845|1236|O|
+sVinchia||IN||2221|7138|O|
+sVinohrady||CZ||4921|1666|O|
+sVinzili||RU||5696|6577|O|
+sViotá||CO||444|-7452|O|
+sVipingo||KE||-381|3981|O|
+sViraganur||IN|Tamil Nadu|1148|7874|O|
+sViralimalai||IN||1060|7855|O|
+sVirgem da Lapa||BR||-1680|-4234|O|
+sVirton||BE||4957|553|O|
+sVisselhövede||DE||5299|958|O|
+sVista Hermosa de Negrete||MX||2027|-10247|O|
+sViterbo||CO||506|-7587|O|
+sVitka||UA||4804|3779|O|
+sVitória do Jari||BR||-81|-5245|O|
+sVize||TR|Kırklareli|4158|2777|O|
+sVlašim||CZ||4971|1490|O|
+sVokovice||CZ||5010|1434|O|
+sVolchikha||RU||5202|8036|O|
+sVolda||NO||6215|607|O|
+sVolodarsk||RU||5623|4318|O|
+sVolokonovka||RU||5049|3786|O|
+sVolosovo||RU||5945|2949|O|
+sVom||NG||973|879|O|
+sVorotynsk||RU||5443|3605|O|
+sVorsma||RU||5599|4327|O|
+sVriezenveen||NL||5241|662|O|
+sVubatalai||IN||1136|7676|O|
+sVurnary||RU||5549|4696|O|
+sVyritsa||RU||5941|3035|O|
+sVysokovsk||RU||5632|3655|O|
+sVysokyi||UA||4989|3612|O|
+sVysoké Mýto||CZ||4995|1616|O|
+sVytegra||RU||6101|3645|O|
+sVõru||EE||5783|2702|O|
+sVălenii de Munte||RO||4518|2603|O|
+sVadakkankulam||IN||826|7761|N|
+sVadakkumkara||IN||1030|7622|N|
+sVadu Paşii||RO||4517|2690|N|
+sVahrenheide||DE||5242|975|N|
+sVail||US|Arizona|3205|-11071|N|
+sVaittilingapuram||IN||948|7761|N|
+sVakhrushi||RU||5868|5003|N|
+sVal-des-Monts||CA||4565|-7567|N|
+sValadares||PT|Porto|4115|-798|N|
+sValaiyampattu||IN||1269|7863|N|
+sValavandankottai||IN||1076|7884|N|
+sVale Parish||GG||4949|-252|N|
+sVale do Sol||BR||-2961|-5268|N|
+sValea Călugărească||RO||4497|2615|N|
+sValea lui Mihai||RO||4752|2215|N|
+sValencia West||US||3213|-11111|N|
+sValky||UA||4984|3561|N|
+sValle Dorado Inn||MX||2052|-10336|N|
+sValle del Guamuez||CO||45|-7692|N|
+sVallehermoso||PH||1033|12333|N|
+sVallendar||DE||5040|762|N|
+sValley||US||3282|-8518|N|
+sValley Center||US|Kaliforniya|3322|-11703|N|
+sValley Cottage||US||4112|-7396|N|
+sVallila||FI||6019|2496|N|
+sValréas||FR||4438|499|N|
+sVanha munkkiniemi||FI||6020|2488|N|
+sVareli||IN||2118|7295|N|
+sVarennes-Vauzelles||FR||4702|314|N|
+sVargashi||RU||5536|6585|N|
+sVargem||BR||-2289|-4641|N|
+sVarna||RU||5338|6097|N|
+sVarre-Sai||BR||-2093|-4187|N|
+sVarzedo||BR||-1297|-3939|N|
+sVasiliká||GR||4048|2314|N|
+sVatakemuri||IN||1042|7615|N|
+sVatutinki||RU||5550|3733|N|
+sVaucluse||AU||-3386|15128|N|
+sVavdi Bujarg||IN||2278|7364|N|
+sVayilathur||IN||1064|7602|N|
+sVedia||AR||-3450|-6154|N|
+sVedène||FR||4398|490|N|
+sVegachí||CO||676|-7479|N|
+sVegarai||IN||1109|7797|N|
+sVeinticinco de Mayo|25 de mayo|AR|Río Negro eyaleti|-3777|-6771|N|
+sVeitshöchheim||DE||4983|988|N|
+sVeldhuizen||NL|Utrecht|5208|501|N|
+sVeliki Preslav||BG||4317|2682|N|
+sVelyka Dymerka||UA||5059|3090|N|
+sVelyka Znamianka||UA||4745|3435|N|
+sVelyki Luchky||UA||4842|2257|N|
+sVelykyy Bychkiv||UA||4797|2401|N|
+sVenafro||IT||4148|1405|N|
+sVenda do Pinheiro||PT||3892|-923|N|
+sVenecia||CO||596|-7574|N|
+sVenkatachalapuram||IN||937|7791|N|
+sVentania||BR||-2425|-5024|N|
+sVentnor City||US||3934|-7448|N|
+sVenturina||IT||4303|1060|N|
+sVera Cruz||BR|São Paulo|-2222|-4982|N|
+sVeradale||US||4765|-11721|N|
+sVerano Brianza||IT||4569|922|N|
+sVerdejante||BR||-793|-3897|N|
+sVerkhivtseve||UA||4848|3424|N|
+sVerkhneural'sk||RU||5388|5922|N|
+sVerkhneyarkeyevo||RU||5545|5431|N|
+sVerkhniye Achaluki||RU||4335|4470|N|
+sVerkhnyaya Tura||RU||5836|5981|N|
+sVermilion||US||4142|-8236|N|
+sVernier||FR||4371|726|N|
+sVernon||US||3416|-9927|N|
+sVernouillet||FR|Yvelines|4897|198|N|
+sVersailles||US||3805|-8473|N|
+sVesele||UA||4701|3492|N|
+sVeshenskaya||RU||4963|4173|N|
+sVeternik||RS||4525|1976|N|
+sVetschau||DE||5179|1408|N|
+sVettweiß||DE||5073|660|N|
+sVeyrier||CH||4617|618|N|
+sVeľký Krtíš||SK||4821|1935|N|
+sViale||AR||-3187|-6001|N|
+sVictoria||RO||4573|2470|N|
+sVictoria Hills||CA||4344|-8052|N|
+sVicuña Mackenna||AR||-3392|-6439|N|
+sVienna||US|Batı Virginia|3933|-8155|N|
+sViktring||AT||4659|1427|N|
+sVila Eduardo Mondlane||MZ||-2208|3168|N|
+sVila Nova de Famalicão||PT||4141|-852|N|
+sVila Nova dos Martírios||BR||-518|-4814|N|
+sVilar||IN||1073|7916|N|
+sVilkaviskis||LT||5465|2303|N|
+sVilla Cañás||AR||-3400|-6161|N|
+sVilla Elisa||AR||-3216|-5840|N|
+sVilla González||DO||1954|-7079|N|
+sVilla Guerrero||MX||1896|-9964|N|
+sVilla Hidalgo||MX|Nayarit|2174|-10523|N|
+sVilla Jaragua||DO||1849|-7148|N|
+sVilla Literno||IT||4101|1408|N|
+sVilla Zaragoza||MX||2204|-10073|N|
+sVilla Zempoala||MX||1944|-9641|N|
+sVilla de Reyes||MX||2180|-10093|N|
+sVillanueva de Córdoba||ES||3832|-463|N|
+sVillars-sur-Glâne||CH||4679|712|N|
+sVillas||US|New Jersey|3903|-7494|N|
+sVillebon-sur-Yvette||FR||4871|224|N|
+sVillecresnes||FR||4872|254|N|
+sVilleneuve-Tolosane||FR||4352|134|N|
+sVillepreux||FR||4883|200|N|
+sVillers-Cotterêts||FR||4925|309|N|
+sVillers-la-Ville||BE||5058|453|N|
+sVillerupt||FR||4947|593|N|
+sVilyuysk||RU||6375|12163|N|
+sVincent Square||GB||5149|-13|N|
+sVinhais||PT||4184|-701|N|
+sVinings||US||3386|-8446|N|
+sVinogradovo||RU||5595|3754|N|
+sVinovo||IT||4495|763|N|
+sVinsady||RU||4408|4297|N|
+sVirginópolis||BR||-1882|-4270|N|
+sVirpur||IN||2319|7348|N|
+sVisbek||DE||5284|831|N|
+sVisrampuree||IN||2008|8177|N|
+sVitali||PH||737|12229|N|
+sVitorino||BR||-2627|-5278|N|
+sVladimirescu||RO||4617|2140|N|
+sVoitsberg||AT||4704|1515|N|
+sVolchansk||RU||5994|6008|N|
+sVolcán||PA||878|-8264|N|
+sVolkach||DE||4986|1023|N|
+sVolodarskiy||RU||4640|4854|N|
+sVolodymyrets||UA||5142|2614|N|
+sVolozhin||BY||5409|2653|N|
+sVoorthuizen||NL||5219|561|N|
+sVoreppe||FR||4529|563|N|
+sVosselaar||BE||5131|489|N|
+sVrcin||RS||4467|2059|N|
+sVrnjacka Banja||RS||4363|2090|N|
+sVu Ban||VN||2046|10544|N|
+sVásárosnamény||HU||4813|2231|N|
+sVårby||SE||5927|1788|N|
+svadlamuru||IN||1710|8217|N|
+sVaafla||CI||742|-665|M|
+sVado Ligure||IT||4427|843|M|
+sVaiano||IT||4397|1112|M|
+sVaitele||WS||-1383|-17181|M|
+sVaithisvarankoil||IN||1120|7971|M|
+sVale de Cambra||PT||4085|-839|M|
+sValeggio sul Mincio||IT||4535|1074|M|
+sVallalappatti||IN||1006|7829|M|
+sValle de Banderas||MX||2081|-10525|M|
+sVallegrande||BO||-1849|-6411|M|
+sVallée des Colons||NC||-2228|16646|M|
+sValognes||FR||4951|-147|M|
+sValpoi||IN||1553|7414|M|
+sValsequillo de Gran Canaria||ES||2799|-1550|M|
+sValu lui Traian||RO||4417|2847|M|
+sVan Tung||VN||2243|10600|M|
+sVanmenad||IN||1056|7606|M|
+sVanrhynsdorp||ZA||-3161|1874|M|
+sVaprio d'Adda||IT||4558|952|M|
+sVaradarajampettai||IN||1136|7942|M|
+sVardenik||AM||4014|4543|M|
+sVarissuo||FI||6045|2236|M|
+sVarjão||BR||-1571|-4788|M|
+sVarva||UA||5050|3272|M|
+sVarėna||LT||5422|2458|M|
+sVasilați||RO||4429|2645|M|
+sVattuniemi||FI||6015|2488|M|
+sVaucresson||FR||4884|216|M|
+sVavarai||IN||829|7716|M|
+sVeauche||FR||4556|429|M|
+sVega de Alatorre||MX||2003|-9665|M|
+sVega de San Mateo||ES||2801|-1553|M|
+sVehicle Factory Area Jabalpur||IN||2323|7998|M|
+sVejen||DK||5548|914|M|
+sVelabisht||AL||4070|1993|M|
+sVelappakkam||IN||1285|7930|M|
+sVelaux||FR||4353|526|M|
+sVelesta||MK||4124|2064|M|
+sVelimeşe||TR|Tekirdağ|4125|2788|M|
+sVelizh||RU||5560|3120|M|
+sVellavadanparappu||IN||1119|7784|M|
+sVellookkara||IN||1032|7622|M|
+sVeltheim (Kreis 5)||CH||4751|872|M|
+sVelyka Berezovytsya||UA||4950|2561|M|
+sVelyka Lepetykha||UA||4717|3393|M|
+sVelykyi Dalnyk||UA||4647|3056|M|
+sVelykyy Bereznyy||UA||4889|2246|M|
+sVenelles||FR||4360|548|M|
+sVeppathur||IN||1102|7944|M|
+sVera Cruz do Oeste||BR||-2506|-5388|M|
+sVerdal||NO||6379|1148|M|
+sVerdellino||IT||4560|961|M|
+sVerdelândia||BR||-1559|-4360|M|
+sVerduron||FR||4337|535|M|
+sVerkhniy Baskunchak||RU||4823|4672|M|
+sVerkhniy Mamon||RU||5016|4039|M|
+sVerkhnyaya Khava||RU||5184|3994|M|
+sVerkhotur'ye||RU||5886|6081|M|
+sVerkhov'ye||RU||5281|3724|M|
+sVern-sur-Seiche||FR||4805|-160|M|
+sVerneşti||RO||4522|2673|M|
+sVert-Saint-Denis||FR||4857|262|M|
+sVertente do Lério||BR||-777|-3585|M|
+sVerê||BR||-2588|-5291|M|
+sVes'yegonsk||RU||5867|3726|M|
+sVesala||FI||6024|2510|M|
+sVeselyy||RU||4709|4074|M|
+sVetluga||RU||5786|4578|M|
+sVeľké Kapušany||SK||4855|2208|M|
+sVeľký Meder||SK||4786|1777|M|
+sVicam||MX||2764|-11029|M|
+sVicente Guerrero||MX|Tabasco|1839|-9290|M|
+sVicentinópolis||BR||-1774|-4980|M|
+sVictor Raul||PE||-840|-7882|M|
+sVictoria||US|Minnesota|4486|-9366|M|
+sVictoria Park||AU||-3198|11591|M|
+sVictoria West||CA||4843|-12338|M|
+sVictoria West||ZA||-3140|2311|M|
+sVidauban||FR||4343|643|M|
+sVidra||RO|Ilfov ili|4426|2617|M|
+sViechtach||DE||4908|1289|M|
+sVieille Chapelle||FR||4325|538|M|
+sViertola||FI||6029|2501|M|
+sVieux-Habitants||GP||1606|-6177|M|
+sVigerslev||DK||5566|1248|M|
+sVigliano Biellese||IT||4556|811|M|
+sVignate||IT||4550|938|M|
+sVigonovo-Fontanafredda||IT||4599|1255|M|
+sVijaypur||IN||3257|7502|M|
+sVila Pavão||BR||-1861|-4061|M|
+sVila Viçosa||PT||3878|-742|M|
+sVilachcheri||IN||989|7806|M|
+sVilavancode||IN||831|7720|M|
+sVilla Avila Camacho||MX||2039|-9788|M|
+sVilla Corona||MX||2042|-10366|M|
+sVilla La Angostura||AR||-4076|-7165|M|
+sVilla Luvianos||MX||1892|-10030|M|
+sVilla Sandino||NI||1205|-8499|M|
+sVilla de Arista||MX||2264|-10085|M|
+sVilla del Carbón||MX||1973|-9946|M|
+sVillablino||ES||4294|-632|M|
+sVillach-Innere Stadt||AT||4661|1385|M|
+sVillacher Vorstadt||AT||4662|1429|M|
+sVillafranca Tirrena||IT||3824|1544|M|
+sVillage Green-Green Ridge||US||3986|-7543|M|
+sVillalba||IT||4195|1273|M|
+sVillalbilla||ES||4043|-330|M|
+sVillanueva del Arzobispo||ES||3817|-301|M|
+sVillars||FR||4547|436|M|
+sVilleneuve-lès-Maguelone||FR||4353|386|M|
+sVimmerby||SE||5767|1586|M|
+sVimperk||CZ||4906|1378|M|
+sVinton||US|Virjinya|3728|-7990|M|
+sVirginia||US||4752|-9254|M|
+sVirgínia||BR||-2233|-4509|M|
+sVirinchipuram||IN||1292|7902|M|
+sVirudampattu||IN||1296|7914|M|
+sVisp||CH||4629|788|M|
+sVista Alegre||PA||893|-7970|M|
+sVista Alegre do Alto||BR||-2117|-4863|M|
+sVitez||BA||4415|1779|M|
+sVittuone||IT||4549|895|M|
+sVizille||FR||4508|577|M|
+sVkhodnoy||RU||5495|7317|M|
+sVlasivka||UA||4912|3328|M|
+sVniissok||RU||5566|3721|M|
+sVogošća||BA||4390|1834|M|
+sVohenstrauß||DE||4962|1234|M|
+sVolya||RU||5177|3954|M|
+sVorona Teodoru||RO||4755|2660|M|
+sVostochnyy||RU|Kirov Oblastı|5879|5225|M|
+sVradiyivka||UA||4786|3059|M|
+sVrapciste||MK||4183|2089|M|
+sVrhnika||SI||4596|1429|M|
+sVroomshoop||NL||5246|657|M|
+sVráble||SK||4824|1831|M|
+sVuong Loc||VN||1848|10573|M|
+sVyetka||BY||5255|3118|M|
+sVylkove||UA||4540|2959|M|
+sVypasne||UA||4619|3026|M|
+sVyshkovo||UA||4805|2342|M|
+sVysokaya Gora||RU||5591|4931|M|
+sVyyezdnoye||RU||5538|4379|M|
+sVárzea do Poço||BR||-1153|-4032|M|
+sVăcăreşti||RO||4485|2548|M|
+sVI kaupunginosa||FI||6045|2227|L|
+sVaals||NL||5077|602|L|
+sVacha||RU||5580|4277|L|
+sVad||RU||5553|4421|L|
+sVadghar||IN||1898|7310|L|
+sVadu Moldovei||RO||4738|2637|L|
+sVahdat||TJ|Karategin|3922|7119|L|
+sVaihingen-Mitte||DE||4873|911|L|
+sVal-des-Sources||CA||4577|-7193|L|
+sValantaravai||IN||934|7889|L|
+sValbo||SE||6065|1703|L|
+sValdemarín||ES||4047|-378|L|
+sValderice||IT||3804|1262|L|
+sValdoviño||ES||4360|-813|L|
+sValdragone||SM||4394|1246|L|
+sVale do Paraíso||BR||-1045|-6213|L|
+sValencina de la Concepción||ES||3742|-607|L|
+sValguarnera Caropepe||IT||3750|1439|L|
+sVallet||FR||4716|-127|L|
+sValletta||MT||3590|1451|L|
+sValley Center||US|Kansas|3783|-9737|L|
+sValley City||US||4692|-9800|L|
+sValley Park||US||3855|-9049|L|
+sVallo della Lucania||IT||4023|1527|L|
+sValpovo||HR||4566|1842|L|
+sVanavasi||IN||1175|7788|L|
+sVandalia||US|Illinois|3896|-8909|L|
+sVandenberg Village||US||3471|-12047|L|
+sVanganur||IN||1318|7946|L|
+sVanzago||IT||4553|899|L|
+sVapnyarka||UA||4853|2875|L|
+sVaqueros||AR||-2470|-6541|L|
+sVaramballi||IN||1336|7476|L|
+sVareš||BA||4416|1833|L|
+sVarjão de Minas||BR||-1838|-4603|L|
+sVaroška Rijeka||BA||4509|1602|L|
+sVarshets||BG||4319|2329|L|
+sVasilikón||GR||3843|2367|L|
+sVaux-sous-Chèvremont||BE||5060|563|L|
+sVecchiano-Nodica||IT||4378|1038|L|
+sVedano Olona||IT||4578|889|L|
+sVedano al Lambro||IT||4561|927|L|
+sVedrin||BE||5050|488|L|
+sVelden||DE||4837|1226|L|
+sVeleslavín||CZ||5009|1436|L|
+sVelez Rubio||ES||3765|-208|L|
+sVellinge||SE||5547|1302|L|
+sVelyka Oleksandrivka||UA||4732|3329|L|
+sVelyki Komiaty||UA||4824|2298|L|
+sVembadithalam||IN||1157|7801|L|
+sVendin-le-Vieil||FR||5047|287|L|
+sVenegono Superiore||IT||4575|890|L|
+sVengambur||IN||1111|7788|L|
+sVengerovo||RU||5568|7675|L|
+sVenice Gardens||US||2707|-8241|L|
+sVenkatapura||IN||1403|7453|L|
+sVenkatapuram||IN||1253|7820|L|
+sVeparala||IN||1486|7835|L|
+sVerbilki||RU||5653|3760|L|
+sVerdello||IT||4560|963|L|
+sVereşti||RO||4760|2643|L|
+sVerkhnebakanskiy||RU||4485|3766|L|
+sVerkhnedvinsk||BY||5578|2794|L|
+sVerkhnevilyuysk||RU||6345|12031|L|
+sVerkhneye Kazanishche||RU||4274|4714|L|
+sVerkhniye Kigi||RU||5541|5860|L|
+sVerkhniye Sergi||RU||5665|5956|L|
+sVerkhniye Tatyshly||RU||5629|5586|L|
+sVerna||IN||1535|7392|L|
+sVerneuil-sur-Avre||FR||4874|93|L|
+sVerolanuova||IT||4533|1008|L|
+sVershino-Darasunskiy||RU||5237|11553|L|
+sVeselí nad Lužnicí||CZ||4918|1470|L|
+sVeshkayma||RU||5405|4712|L|
+sVeydelevka||RU||5015|3845|L|
+sVeľký Šariš||SK||4904|2120|L|
+sViagrande||IT||3761|1510|L|
+sVicente Camalote||MX||1851|-9653|L|
+sVicentina||BR||-2241|-5444|L|
+sVico del Gargano||IT||4190|1596|L|
+sVictoria||MT||3604|1424|L|
+sVictorica||AR||-3622|-6544|L|
+sVida Mejor I||MX||1487|-9231|L|
+sVidra||RO|Vrancea ili|4592|2690|L|
+sVidyayevo||RU||6932|3280|L|
+sVieille Ville||FR||4370|728|L|
+sVielsalm||BE||5028|592|L|
+sViera West||US||2825|-8073|L|
+sViewbank||AU||-3774|14509|L|
+sVif||FR||4506|567|L|
+sViganello||CH||4601|897|L|
+sVigasio||IT||4532|1094|L|
+sVijayapuri||IN||1125|7750|L|
+sVikulovo||RU||5682|7061|L|
+sVila Nova da Barquinha||PT||3946|-844|L|
+sVila Nova de Foz Côa||PT||4108|-714|L|
+sVilamarxant||ES||3957|-62|L|
+sVilholi||IN||1992|7372|L|
+sVilino||UA||4485|3367|L|
+sVilla Alberto Andrés Alvarado Arámburo||MX||2764|-11338|L|
+sVilla Azueta||MX||1807|-9571|L|
+sVilla Borjas||AR||-3181|-6833|L|
+sVilla Castelli||IT||4058|1747|L|
+sVilla Comaltitlán||MX||1521|-9258|L|
+sVilla García||MX||2216|-10195|L|
+sVilla Guardia||IT||4578|902|L|
+sVilla Hills||US||3906|-8459|L|
+sVilla Juárez||MX|Durango|2549|-10359|L|
+sVilla Madero||MX||1939|-10128|L|
+sVilla Mariano Matamoros||MX||1933|-9838|L|
+sVilla Rica||PE||-1074|-7527|L|
+sVilla Santa Rosa||AR||-3174|-6831|L|
+sVilla Verucchio||IT||4401|1244|L|
+sVilla de Etla||MX||1721|-9680|L|
+sVilla de Soto||AR||-3086|-6498|L|
+sVilla del Prado||ES||4028|-431|L|
+sVilla del Río||ES||3798|-429|L|
+sVilla del Totoral||AR|Córdoba eyaleti|-3082|-6372|L|
+sVilla di Serio||IT||4572|974|L|
+sVilladossola||IT||4607|827|L|
+sVillagarzón||CO||104|-7663|L|
+sVillage Saint George||US||3036|-9107|L|
+sVillanueva||MX|Puebla|1906|-9772|L|
+sVillanueva||PH||859|12478|L|
+sVillanueva de Castellón||ES||3908|-51|L|
+sVillard-Bonnot||FR||4523|588|L|
+sVillarejo de Salvanés||ES||4017|-327|L|
+sVillasor||IT||3938|894|L|
+sVillaverde del Río||ES||3759|-587|L|
+sVille Platte||US||3069|-9227|L|
+sVille-la-Grand||FR||4620|625|L|
+sVillefranche-sur-Mer||FR||4370|731|L|
+sVillemandeur||FR||4799|272|L|
+sVillemoisson-sur-Orge||FR||4867|234|L|
+sVillmar||DE||5039|819|L|
+sVillongo||IT||4567|993|L|
+sVilseck||DE||4961|1180|L|
+sVilshany||UA||5005|3588|L|
+sVinca||RS||4476|2062|L|
+sVineuil||FR||4758|138|L|
+sVinnytski Khutory||UA||4921|2855|L|
+sViola||US||4114|-7408|L|
+sViraganur||IN|Tamil Nadu|990|7816|L|
+sVishnyeva||BY||5471|2652|L|
+sVista Hermosa||MX||1952|-9922|L|
+sVitulazio||IT||4116|1421|L|
+sVizinga||RU||6107|5008|L|
+sVişina||RO||4458|2533|L|
+sVladimirskaya||RU||4455|4079|L|
+sVleuten||NL||5211|502|L|
+sVlăhița||RO||4634|2553|L|
+sVodice||HR||4376|1578|L|
+sVodňany||CZ||4915|1418|L|
+sVohburg an der Donau||DE||4877|1162|L|
+sVojens||DK||5525|931|L|
+sVokhtoga||RU||5881|4106|L|
+sVol'no-Nadezhdinskoye||RU||4337|13200|L|
+sVolkmarsen||DE||5141|912|L|
+sVolodarka||UA||4953|2991|L|
+sVolovăț||RO||4782|2590|L|
+sVolterra||IT||4340|1086|L|
+sVolzhskiy||RU||5343|5012|L|
+sVorchdorf||AT||4800|1392|L|
+sVoronizh||UA||5178|3346|L|
+sVoronovytsya||UA||4911|2869|L|
+sVorozhba||UA||5117|3423|L|
+sVorst||BE||5108|502|L|
+sVorzel||UA||5054|3015|L|
+sVottem||BE||5067|558|L|
+sVozdvizhenka||RU||4389|13195|L|
+sVozhega||RU||6047|4022|L|
+sVoznesenskaya||RU|Krasnodar Krayı|4455|4103|L|
+sVoznesenskaya||RU|İnguşetya|4354|4475|L|
+sVratimov||CZ||4977|1831|L|
+sVrnograč||BA||4516|1595|L|
+sVrútky||SK||4911|1892|L|
+sVuhlehirsk||UA||4831|3827|L|
+sVuores||FI||6143|2381|L|
+sVysokiy||RU||6814|3342|L|
+sVysokiy Mys||RU||6123|7214|L|
+sVálega||PT||4084|-858|L|
+sVânju-Mare||RO||4443|2287|L|
+sVânători-Neamț||RO||4720|2632|L|
+sVésztő||HU||4692|2127|L|
+sVöls||AT||4725|1133|L|
+sVösendorf||AT||4812|1634|L|
+sVăleni||RO||4659|2806|L|
+sVărbilău||RO||4518|2595|L|
+sVărăşti||RO||4424|2625|L|
+sVA Boston Healthcare System, Brockton Campus||US||4237|-7106|K|
+sVaddeswaram||IN||1645|8061|K|
+sVadstena||SE||5845|1489|K|
+sVahibé||YT||-1279|4518|K|
+sVail||US|Colorado|3964|-10637|K|
+sVaileka||FJ||-1738|17815|K|
+sVaison-la-Romaine||FR||4424|507|K|
+sVaitoare||PF||-1668|-15146|K|
+sValashahr||IR||2929|5194|K|
+sValathoor||IN||1289|7885|K|
+sValdobbiadene||IT||4590|1198|K|
+sVale Real||BR||-2940|-5125|K|
+sValea Moldovei||RO||4747|2603|K|
+sValea Stanciului||RO||4398|2387|K|
+sValencia de Alcántara||ES||3941|-724|K|
+sValentine||AU||-3302|15164|K|
+sValentín Gómez Farías||MX||2936|-10774|K|
+sValerik||RU||4318|4541|K|
+sValga||ES||4270|-864|K|
+sValle Aurina - Ahrntal||IT||4700|1198|K|
+sValle Hermoso||AR||-3111|-6448|K|
+sValle de Lincoln||MX||2579|-10048|K|
+sVallecrosia||IT||4379|764|K|
+sValley Falls||US|Güney Karolina|3502|-8197|K|
+sValley Ridge||CA||5110|-11426|K|
+sValley View||AU||-3484|13866|K|
+sValparaíso||CO||119|-7571|K|
+sVama||RO||4757|2568|K|
+sVanapadi||IN||1296|7933|K|
+sVancleave||US||3054|-8869|K|
+sVarallo||IT||4581|826|K|
+sVarca||IN||1523|7394|K|
+sVargem Alegre||BR||-1961|-4230|K|
+sVariaş||RO||4602|2095|K|
+sVarphalia||IN||2183|7422|K|
+sVarsseveld||NL||5194|646|K|
+sVartholomió||GR||3786|2121|K|
+sVartioharju||FI||6022|2511|K|
+sVashkivtsi||UA||4838|2552|K|
+sVasyshcheve||UA||4983|3633|K|
+sVatukoula||FJ||-1750|17785|K|
+sVaujours||FR||4893|257|K|
+sVavozh||RU||5678|5193|K|
+sVayk||AM||3969|4547|K|
+sVedea||RO||4378|2578|K|
+sVeerle||BE||5107|499|K|
+sVeggia-Villalunga||IT||4456|1076|K|
+sVegreville||CA||5350|-11205|K|
+sVeigné||FR||4729|74|K|
+sVeinticinco de Mayo||AR|Misiones eyaleti|-2738|-5475|K|
+sVeitsbronn||DE||4951|1089|K|
+sVelburg||DE||4923|1167|K|
+sVelden||NL||5141|617|K|
+sVeldhoven||NL||5142|540|K|
+sVelikovechnoye||RU||4493|3975|K|
+sVelká Bíteš||CZ||4929|1623|K|
+sVellakkalpatty||IN||1170|7810|K|
+sVellanikkara||IN||1055|7626|K|
+sVellanur||IN||1316|8011|K|
+sVelyka Bahachka||UA||4980|3372|K|
+sVelyka Bilozerka||UA||4728|3468|K|
+sVelyka Dobron||UA||4842|2239|K|
+sVelyka Verhunka||UA||4861|3938|K|
+sVelyki Kopani||UA||4649|3297|K|
+sVelyki Mosty||UA||5024|2414|K|
+sVenado||MX||2293|-10110|K|
+sVendargues||FR||4366|397|K|
+sVendenheim||FR||4867|771|K|
+sVenegono Inferiore||IT||4574|890|K|
+sVenginissery||IN||1047|7620|K|
+sVenta de Baños||ES||4192|-449|K|
+sVenterstad||ZA||-3078|2580|K|
+sVentnor||GB||5059|-121|K|
+sVenustiano Carranza||MX|Puebla|2051|-9767|K|
+sVeragua Arriba||DO||1958|-7033|K|
+sVereda||BR||-1722|-4008|K|
+sVergiate||IT||4572|870|K|
+sVerkh-Tula||RU||5488|8278|K|
+sVerkhniy Rohachyk||UA||4725|3434|K|
+sVerkhovyna||UA||4816|2483|K|
+sVernio||IT||4405|1115|K|
+sVerstatobud||UA||4876|3759|K|
+sVeselynove||UA||4736|3123|K|
+sVestby||NO||5961|1075|K|
+sVetluzhskiy||RU|Nijniy Novgorod Oblastı|5717|4512|K|
+sVi||SE||6243|1742|K|
+sVic-en-Bigorre||FR||4339|5|K|
+sVicopisano||IT||4369|1058|K|
+sVicovu de Jos||RO||4790|2573|K|
+sVidal Ramos||BR||-2739|-4936|K|
+sVidigueira||PT||3821|-780|K|
+sVieira de Leiria||PT||3987|-893|K|
+sVielha||ES||4270|80|K|
+sVieux-Montréal||CA||4551|-7354|K|
+sVigodarzere||IT||4546|1189|K|
+sVigía del Fuerte||CO||659|-7690|K|
+sViiala||FI||6121|2377|K|
+sViitasaari||FI||6307|2587|K|
+sViişoara||RO|Cluj|4655|2392|K|
+sVijayanagar||IN||2400|7329|K|
+sViken||SE||5615|1257|K|
+sVikramgad||IN||1980|7309|K|
+sVila Cova||PT||4132|-816|K|
+sVila Nova da Telha||PT|Porto|4126|-867|K|
+sVila Nova da Telha||PT|Porto|4107|-864|K|
+sVila Propício||BR||-1546|-4889|K|
+sVila da Lixa||PT||4132|-815|K|
+sVila do Bispo||PT||3708|-891|K|
+sVilela||PT||4123|-760|K|
+sVill'Albese||IT||4580|919|K|
+sVilla Alta||MX||1929|-9840|K|
+sVilla Cortese||IT||4557|889|K|
+sVilla El Salvador||AR||-3145|-6840|K|
+sVilla Emilio Carranza||MX||1997|-9661|K|
+sVilla General Belgrano||AR||-3198|-6456|K|
+sVilla González Ortega||MX||2251|-10191|K|
+sVilla Hernandarias||AR||-3123|-5998|K|
+sVilla Minetti||AR||-2862|-6163|K|
+sVilla Ojo de Agua||AR||-2950|-6369|K|
+sVilla Park||US|Kaliforniya|3381|-11781|K|
+sVilla Progreso||MX||2064|-9984|K|
+sVilla Riva||DO||1918|-6991|K|
+sVilla San Agustín||AR||-3063|-6747|K|
+sVilla Unión||MX|Coahuila|2822|-10073|K|
+sVilla d'Almè||IT||4575|962|K|
+sVilla de Arriaga||MX||2191|-10138|K|
+sVilla de Cos||MX||2329|-10235|K|
+sVilla de María||AR||-2991|-6372|K|
+sVilla di Briano||IT||4100|1416|K|
+sVillabona||ES||4319|-205|K|
+sVillage of Oak Creek (Big Park)||US||3478|-11176|K|
+sVillalonga||AR||-3992|-6262|K|
+sVillamuriel de Cerrato||ES||4195|-452|K|
+sVillanueva del Ariscal||ES||3740|-614|K|
+sVillapinzón||CO||522|-7359|K|
+sVillas de Alcalá||MX||2592|-10019|K|
+sVillaseta||IT||3730|1356|K|
+sVillatora||IT||4539|1197|K|
+sVillawood||AU||-3388|15098|K|
+sVillemur-sur-Tarn||FR||4387|150|K|
+sVilleneuve-sur-Yonne||FR||4808|330|K|
+sVillers-Saint-Paul||FR||4929|249|K|
+sVillers-le-Bouillet||BE||5058|526|K|
+sVillmergen||CH||4735|825|K|
+sVilne||UA||4764|3482|K|
+sVilppula||FI||6202|2450|K|
+sVine Grove||US||3781|-8598|K|
+sVinga||RO||4602|2120|K|
+sVinh Tuong||VN||2122|10551|K|
+sVinita||US||3664|-9515|K|
+sVinkivtsi||UA||4903|2723|K|
+sVipiteno||IT||4689|1143|K|
+sViqueque||TL||-886|12636|K|
+sVirapandiyanpattanam||IN||852|7812|K|
+sViriat||FR||4625|522|K|
+sVirrat||FI||6225|2378|K|
+sViscount Alexander Park||CA||4545|-7563|K|
+sVishnevogorsk||RU||5599|6066|K|
+sVitinia||IT||4179|1241|K|
+sVito||PH||1090|12352|K|
+sVitor Meireles||BR||-2688|-4983|K|
+sVittel||FR||4820|595|K|
+sVityazevo||RU||4500|3728|K|
+sViziru||RO||4502|2770|K|
+sVizzini||IT||3716|1476|K|
+sVišegrad||BA||4378|1929|K|
+sVišnjevac||HR||4557|1861|K|
+sVladimiro-Aleksandrovskoye||RU||4289|13308|K|
+sVoat Angk Khang Tboung||KH||1072|10453|K|
+sVobarno||IT||4564|1050|K|
+sVodiane||UA||4749|3450|K|
+sVodnyy||RU||6350|5341|K|
+sVogeltown||NZ||-3908|17408|K|
+sVogtsburg||DE||4810|764|K|
+sVohimanitra||MG||-2170|4770|K|
+sVoineşti||RO|Yaș ili|4707|2742|K|
+sVoineşti||RO|Dâmbovița ili|4507|2525|K|
+sVol'ginskiy||RU||5595|3924|K|
+sVolney||US||4334|-7636|K|
+sVolodymyrivka||UA||4773|3739|K|
+sVolvera||IT||4495|751|K|
+sVoronovo||BY||5415|2531|K|
+sVorotynets||RU||5606|4587|K|
+sVorst||DE||5121|658|K|
+sVoskresenskoye||RU||5684|4543|K|
+sVossavangen|voss;vossevangen|NO||6063|641|K|
+sVostochnyy||RU|Sverdlovsk Oblastı|5880|6181|K|
+sVoznesenskoye||RU||5489|4276|K|
+sVrbno pod Pradědem||CZ||5012|1738|K|
+sVrbové||SK||4862|1772|K|
+sVrutok||MK||4177|2084|K|
+sVulcan||RO|Brașov ili|4563|2542|K|
+sVuokatti||FI||6414|2828|K|
+sVyalikaya Byerastavitsa||BY||5320|2402|K|
+sVámospércs||HU||4753|2190|K|
+sVárzea||CV||1492|-2351|K|
+sVânători||RO||4573|2725|K|
+sVårgårda||SE||5804|1281|K|
+sVégueta||PE||-1102|-7764|K|
+sVétraz-Monthoux||FR||4617|626|K|
+sVítkov||CZ||4977|1775|K|
+sVöhl||DE||5121|895|K|
+sVölkendorf||AT||4661|1383|K|
+sVörå||FI||6314|2225|K|
+sVaartbroek||NL||5148|550|J|
+sVado Centro||IT||4427|843|J|
+sVadsø||NO||7007|2975|J|
+sVadul lui Vodă||MD||4709|2908|J|
+sVaduz||LI||4714|952|J|
+sVaggeryd||SE||5750|1415|J|
+sVailoa||WS||-1376|-17231|J|
+sVal-David||CA||4603|-7422|J|
+sValandovo||MK||4132|2256|J|
+sValašské Klobouky||CZ||4914|1801|J|
+sValchedram||BG||4369|2345|J|
+sValdahon||FR||4715|635|J|
+sValdetorres de Jarama||ES||4069|-351|J|
+sValdoie||FR||4767|684|J|
+sValence||FR|Tarn-et-Garonne|4411|89|J|
+sValencia||PH||1014|12361|J|
+sValka||LV||5778|2601|J|
+sVallejuelo||DO||1865|-7133|J|
+sValongo||PT|Aveiro|4062|-845|J|
+sValoua||CI||593|-610|J|
+sValparaiso||US|Florida|3051|-8650|J|
+sVandergrift||US||4060|-7956|J|
+sVanhatulli||FI||6501|2547|J|
+sVanzaghello||IT||4558|878|J|
+sVarakļāni||LV||5661|2675|J|
+sVarsenare||BE||5119|314|J|
+sVathí||GR||3840|2360|J|
+sVatican City||VA||4190|1245|J|
+sVazzola||IT||4584|1241|J|
+sVedra||ES||4278|-848|J|
+sVeldegem||BE||5110|316|J|
+sVelika Polana||SI||4657|1635|J|
+sVelike Lašče||SI||4583|1464|J|
+sVellarivalli||IN||1127|7746|J|
+sVelyka Mykhaylivka||UA||4708|2985|J|
+sVelyka Novosilka||UA||4784|3684|J|
+sVelyka Pysarivka||UA||5042|3548|J|
+sVeneux-les-Sablons||FR||4838|279|J|
+sVentosa||PT||3913|-908|J|
+sVenustiano Carranza||MX|Chiapas|1619|-9193|J|
+sVeredinha||BR||-1740|-4274|J|
+sVerkh-Chebula||RU||5603|8762|J|
+sVerkh-Neyvinskiy||RU||5727|6014|J|
+sVerkhnye Vodyane||UA||4800|2396|J|
+sVerkhovazh'ye||RU||6075|4205|J|
+sVeržej||SI||4658|1616|J|
+sVeseloyarsk||RU||5129|8111|J|
+sVetovo||BG||4370|2627|J|
+sVevcani||MK||4124|2059|J|
+sVeymandoo||MV||219|7310|J|
+sVictoria||GD||1219|-6171|J|
+sVidago||PT||4164|-757|J|
+sVidem||SI||4585|1469|J|
+sVidem pri Ptuju||SI||4637|1591|J|
+sVieux Fort||LC||1372|-6095|J|
+sVigneux-de-Bretagne||FR||4733|-174|J|
+sViherlaakso||FI||6023|2474|J|
+sViişoara||RO|Neamț ili|4693|2623|J|
+sVila Franca do Campo||PT||3772|-2543|J|
+sVila Nova de Paiva||PT||4085|-773|J|
+sVila do Maio||CV||1514|-2321|J|
+sViligili||MV||76|7343|J|
+sVilla El Carmen||NI||1198|-8651|J|
+sVilla Huidobro||AR||-3484|-6459|J|
+sVilla Pigna||IT||4283|1363|J|
+sVilla Raspa||IT||4246|1418|J|
+sVilla Union||MX|Coahuila|2822|-10072|J|
+sVilla de Leyva||CO||563|-7352|J|
+sVillabé||FR||4859|245|J|
+sVilladose||IT||4507|1190|J|
+sVillafranca de los Caballeros||ES||3943|-336|J|
+sVillalba||PR||1813|-6649|J|
+sVillanueva del Río y Minas||ES||3766|-571|J|
+sVillanueva del Trabuco||ES||3703|-434|J|
+sVillanuova sul Clisi||IT||4560|1045|J|
+sVillas de Irapuato||MX||2069|-10141|J|
+sVillennes-sur-Seine||FR||4894|199|J|
+sVingt Cinq||MU||-1039|5662|J|
+sVintar||PH||1823|12065|J|
+sVinton||US|Iowa|4217|-9202|J|
+sVipava||SI||4585|1396|J|
+sVitanje||SI||4638|1530|J|
+sVithal Udyognagar INA||IN||2253|7293|J|
+sVitomarci||SI||4653|1594|J|
+sVittoriosa||MT||3589|1452|J|
+sVişeu de Jos||RO||4773|2437|J|
+sVladimirovac||RS||4503|2087|J|
+sVoat Angk Khang Cheung||KH||1074|10452|J|
+sVodice||SI||4619|1449|J|
+sVogelwijk||NL||5208|425|J|
+sVojnik||SI||4629|1530|J|
+sVolovets||UA||4871|2319|J|
+sVomp||AT||4733|1168|J|
+sVorontsovka||RU||5061|4035|J|
+sVosketap||AM||3988|4465|J|
+sVransko||SI||4624|1495|J|
+sVreed-en-Hoop||GY||681|-5819|J|
+sVrontádos||GR||3841|2613|J|
+sVurpăr||RO||4600|2347|J|
+sVuzenica||SI||4660|1516|J|
+sVydrino||RU||5146|10464|J|
+sVygonichi||RU||5310|3407|J|
+sVárzea||BR||-635|-3538|J|
+sVárzea Branca||BR||-924|-4296|J|

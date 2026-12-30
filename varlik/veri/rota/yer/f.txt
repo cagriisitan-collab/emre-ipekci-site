@@ -1,0 +1,1774 @@
+sFoshan||CN||2303|11313|0|
+lFremantle Limanı|perth|AU||-3205|11575|y|AUFRE
+lHelsinki Limanı||FI||6017|2497|y|FIHEL
+lKotka Limanı||FI||6047|2697|y|FIKTK
+lLe Havre Limanı||FR||4948|12|y|FRLEH
+sFaysalabad|faisalabad|PK||3142|7309|v|
+sFuzhou|fuzhou fujian|CN|Fujian|2606|11931|v|
+lFelixstowe Limanı||GB||5195|132|u|GBFXT
+lFos Limanı|marsilya|FR||4342|488|u|FRFOS
+lFreeport Limanı||BS||2652|-7878|u|BSFPO
+lFuzhou Limanı||CN||2598|11945|u|CNFOC
+lFüceyre Limanı|fujairad;fujairah|AE||2517|5636|u|AEFJR
+lHakata Limanı|fukuoka|JP||3360|13040|u|JPHKT
+lMarsilya Limanı|marseille aix en provence;marseille|FR||4332|537|u|FRMRS
+sFortaleza||BR||-372|-3854|t|
+sFuyang||CN|Anhui|3290|11582|r|
+lBordeaux Limanı||FR||4487|-57|q|FRBOD
+lBrest Limanı|rade de brest|FR||4838|-450|q|FRBES
+lCherbourg Limanı|rade de cherbourg|FR||4965|-163|q|FRCER
+sFaridabad||IN||2841|7731|q|
+lFoynes Limanı||IE||5262|-912|q|IEFOV
+sFukuoka|fukuoka kitakyushu|JP||3360|13042|q|
+lFunchal Limanı||PT||3263|-1692|q|PTFNC
+sFushun|fushun liaoning|CN||4189|12394|q|
+lKokkola Limanı||FI||6385|2302|q|FIKOK
+lOulu Limanı||FI||6502|2540|q|FIOUL
+lPori Limanı||FI||6148|2180|q|FIPOR
+lRouen Limanı|port of rouen|FR||4945|107|q|FRURO
+lToulon Limanı|marsilya|FR||4310|592|q|FRTLN
+sFes|fez;fes f s|MA||3403|-500|p|
+sFengxiang||CN|Şanghay|3086|12147|o|
+sFort Worth||US||3273|-9732|o|
+sFuzhou||CN|Jiangxi|2796|11633|o|
+lBayonne Limanı||FR||4350|-147|m|FRBAY
+lBoulogne-Sur-Mer Limanı||FR||5073|160|m|FRBOL
+lDunkerque Limanı|dunkerque port est|FR||5105|238|m|FRDKK
+lFalkenberg Limanı||SE||5688|1247|m|SEFAG
+lFalmouth Limanı|falmouth harbour|GB||5015|-507|m|GBFAL
+lFangchenggang Limanı|fang cheng;qinzhou|CN||2175|10835|m|CNFAN
+lFerrol Limanı||ES||4348|-823|m|ESFRO
+lFlying Fish Cove Limanı||CX||-1042|10570|m|CXFFC
+lFort-de-France Limanı||MQ||1460|-6107|m|MQFDF
+sFreetown||SL||849|-1324|m|
+lFukui Limanı|fukui ko;kanazawa|JP||3618|13610|m|JPFKJ
+lFukuyama Limanı|okayama|JP||3443|13343|m|JPFYM
+sFuxin||CN||4202|12166|m|
+lKaskinen Limanı||FI||6238|2123|m|FIKAS
+lKristinestad Limanı||FI||6228|2140|m|FIKRS
+lLa Pallice Limanı||FR||4617|-122|m|FRLPE
+lLes Sables-d'Olonne Limanı||FR||4650|-180|m|FRLSO
+lLorient Limanı||FR||4775|-335|m|FRLRT
+lMäntyluoto Limanı||FI||6160|2148|m|FIMTY
+lNantes Limanı||FR||4720|-157|m|FRNTE
+lPietarsaari Limanı||FI||6368|2267|m|FIPRS
+lRauma Limanı||FI||6112|2145|m|FIRAU
+lRochefort Limanı||FR||4593|-95|m|FRRCO
+lSaint-Nazaire Limanı|st nazaire;nantes|FR||4728|-220|m|FRSNR
+lSasebo Limanı|fukuoka|JP||3317|12972|m|JPSSB
+lStanley Limanı||FK||-5170|-5783|m|FKPSY
+lTurku Limanı||FI||6045|2223|m|FITKU
+lUbe Limanı|ube ko;fukuoka|JP||3393|13123|m|JPUBJ
+lVaasa Limanı||FI||6310|2158|m|FIVAA
+sFeira de Santana||BR||-1227|-3897|l|
+sFrankfurt|frankfurt am main|DE||5012|868|l|
+sFeyyum|al fayyum;faiyum|EG||2931|3084|k|
+sFlorianópolis||BR||-2760|-4855|k|
+sFresno||US|Kaliforniya|3675|-11977|k|
+sFujisawa||JP||3535|13948|j|
+sFukuyama||JP||3448|13337|j|
+lAjaccio Limanı|port d ajaccio|FR||4192|875|i|FRAJA
+lAmbes Limanı||FR||4502|-53|i|FRAMS
+hBachigualato Federal Havalimanı|federal;culiacan|MX|Culiacán|2477|-10748|i|CUL
+hBangoka Havalimanı|kisangani|CD|Kisangani|48|2534|i|FKI
+hBergen, Flesland Havalimanı|flesland|NO||6029|522|i|BGO
+hBodensee Friedrichshafen Havalimanı|friedrichshafen|DE||4767|951|i|FDH
+hBram Fischer Havalimanı|bloemfontein;fischer|ZA|Bloemfontein|-2909|2630|i|BFN
+hBudapeşte Liszt Ferenc Havalimanı|ferenc;liszt|HU||4743|1926|i|BUD
+lCaen Limanı|port de caen|FR||4918|-35|i|FRCFR
+lCalais Limanı||FR||5097|185|i|FRCQF
+lCannes Limanı||FR||4355|702|i|FRCEQ
+hCataratas Havalimanı|foz do iguacu|BR|Foz do Iguaçu|-2559|-5449|i|IGU
+hCayenne – Félix Eboué Havalimanı|felix;eboue;matoury|GF|Matoury|482|-5236|i|CAY
+hClermont-Ferrand Auvergne airport Havalimanı|auvergne;ferrand|FR||4579|317|i|CFE
+hCongonhas–Deputado Freitas Nobre Havalimanı|sao paulo;nobre;freitas;deputado|BR|São Paulo|-2363|-4665|i|CGH
+hCoronel FAP Francisco Secada Vignetta Havalimanı|vignetta;francisco;iquitos;secada|PE|Iquitos|-378|-7331|i|IQT
+hCristiano Ronaldo Havalimanı|ronaldo;funchal|PT|Funchal|3270|-1677|i|FNC
+hDallas Love Field Havalimanı|field;love|US||3284|-9685|i|DAL
+lDieppe Limanı||FR||4993|108|i|FRDPE
+lEkenäs Limanı||FI||5998|2343|i|FITAI
+hEuroAirport Basel–Mulhouse–Freiburg Havalimanı|freiburg;mulhouse;basel;bale mulhouse|FR|Bâle / Mulhouse|4760|752|i|BSL
+hFa'a'ā Havalimanı|papeete|PF|Papeete|-1755|-14961|i|PPT
+lFaaborg Limanı|faborg|DK||5510|1025|i|DKFAA
+lFagerstrand Limanı||NO||5973|1058|i|NOFAX
+hFalcone–Borsellino Havalimanı|borsellino;palermo|IT|Palermo|3818|1309|i|PMO
+hFaleolo Havalimanı|apia|WS|Apia|-1383|-17201|i|APW
+lFano Limanı||IT||4386|1302|i|ITFAO
+hFaro - Gago Coutinho Havalimanı|gago;coutinho|PT||3702|-797|i|FAO
+lFaslane Limanı||GB||5606|-482|i|GBFAS
+sFatih||TR|İstanbul|4102|2894|i|
+lFatsa Limanı||TR||4104|3750|i|TRFAS
+hFaysalabad Havalimanı|faisalabad|PK||3136|7300|i|LYP
+hFederico Fellini Havalimanı|fellini;rimini|IT|Rimini|4402|1261|i|RMI
+hFelipe Carrillo Puerto Tulum Havalimanı|carrillo;puerto;tulum|MX||2017|-8766|i|TQO
+hFelipe Ángeles Havalimanı|meksiko;mexico city;angeles|MX|Meksiko|1974|-9902|i|NLU
+lFelton Limanı||CU||2073|-7560|i|CUFEL
+sFenghuang||CN|Hunan|2794|10960|i|
+sFengshan||TW||2263|12036|i|
+lFernandina Beach Limanı||US||3068|-8147|i|USFEB
+hFes Saïss Havalimanı|saiss|MA||3393|-498|i|FEZ
+lFethiye Limanı||TR||3662|2910|i|TRFET
+hFigari Sud-Corse Havalimanı|corse|FR||4150|910|i|FSC
+hFilibe Havalimanı|plovdiv|BG||4207|2485|i|PDV
+lFilyos Limanı||TR||4159|3206|i|TRFIL
+lFinike Limanı||TR||3629|3015|i|TRFIN
+lFishguard Limanı||GB||5202|-498|i|GBFIS
+lFiumicino Limanı||IT||4177|1221|i|ITFCO
+hFlamingo Havalimanı|kralendijk|BQ|Kralendijk|1213|-6827|i|BON
+lFleetwood Limanı||GB||5392|-302|i|GBFLE
+lFlekkefjord Limanı|flekkefjorden|NO||5826|666|i|NOFFD
+lFlensburg Limanı||DE||5480|943|i|DEFLF
+sFloransa|florence;firenze|IT||4378|1125|i|
+hFloransa, Peretola Havalimanı|firenze;peretola|IT||4381|1120|i|FLR
+lFolkestone Limanı|folkestone harbour|GB||5108|120|i|GBFOL
+lForio Limanı||IT||4074|1386|i|ITFRD
+hFort Lauderdale Hollywood Havalimanı|lauderdale;hollywood|US||2607|-8015|i|FLL
+lFortaleza (Mucuripe) Limanı|porto de mucuripe;mucuripe|BR||-372|-3848|i|
+lFowey Limanı|fowey harbour|GB||5033|-463|i|GBFOY
+sFranca||BR||-2054|-4740|i|
+hFrancisco Bangoy Havalimanı|davao;bangoy|PH|Davao|713|12565|i|DVO
+hFrancisco de Sá Carneiro Havalimanı|carneiro;porto|PT|Porto|4125|-868|i|OPO
+hFrank Pais Havalimanı|holguin;pais|CU|Holguín|2079|-7632|i|HOG
+hFrankfurt Main Havalimanı|main;frankfurt am main|DE||5003|856|i|FRA
+hFrankfurt-Hahn Havalimanı|frankfurt am main;hahn|DE||4995|726|i|HHN
+lFraserburgh Limanı|fraserburgh harbor|GB||5768|-200|i|GBFRB
+hFrederick Douglass Greater Rochester Havalimanı|rochester;greater;douglass|US||4312|-7767|i|ROC
+hFrederick W. Smith Havalimanı|memphis;smith|US|Memphis|3504|-8998|i|MEM
+lFrederikshavn Limanı||DK||5743|1055|i|DKFDH
+lFrederiksted Limanı||VI||1772|-6488|i|VIFRD
+lFredrikstad Limanı||NO||5918|1095|i|NOFRK
+lFreetown Limanı||SL||850|-1323|i|SLFNA
+hFresno Yosemite Havalimanı|yosemite|US||3678|-11972|i|FAT
+hFua'amotu Havalimanı|nuku alofa;amotu|TO|Nuku'alofa|-2124|-17515|i|TBU
+hFuerteventura Havalimanı|el matorral|ES|El Matorral|2845|-1386|i|FUE
+hFukuoka Havalimanı||JP||3359|13045|i|FUK
+lFushiki-Toyama Limanı||JP||3677|13713|i|JPFTX
+hFuzhou Changle Havalimanı|changle|CN||2593|11967|i|FOC
+lFårösund Limanı||SE||5792|1905|i|SEFSD
+lFécamp Limanı||FR||4977|37|i|FRFEC
+hFélix-Houphouët-Boigny Havalimanı|abidjan;houphouet;boigny|CI|Abidjan|526|-393|i|ABJ
+hFüceyre Havalimanı|fujairah|AE||2511|5633|i|FJR
+hGeneral Francisco J. Mujica Havalimanı|morelia;francisco;mujica|MX|Morelia|1985|-10103|i|MLM
+hGeneral Roberto Fierro Villalobos Havalimanı|chihuahua;villalobos;roberto;fierro|MX|Chihuahua|2870|-10596|i|CUU
+hGerald R. Ford Havalimanı|grand rapids;ford|US|Grand Rapids|4288|-8552|i|GRR
+hGovernor Francisco Gabrielli Havalimanı|francisco;gabrielli;mendoza|AR|Mendoza|-3283|-6879|i|MDZ
+hGrand Bahama Havalimanı|freeport;bahama|BS|Freeport|2656|-7870|i|FPO
+hGraz Havalimanı|feldkirchen bei graz|AT|Feldkirchen bei Graz|4699|1544|i|GRZ
+lHamina Limanı||FI||6057|2720|i|FIHMN
+lHanko Limanı||FI||5982|2295|i|FIHKO
+hHercílio Luz Havalimanı|florianopolis|BR|Florianópolis|-2767|-4855|i|FLN
+lHimanka Limanı||FI||6400|2365|i|FIHIM
+hJijel Ferhat Abbas Havalimanı|ferhat;abbas;tahir|DZ|Tahir|3679|587|i|GJL
+hKarlsruhe Baden-Baden Havalimanı|rheinmunster;baden|DE|Rheinmünster|4878|808|i|FKB
+hKatanya-Fontanarossa Havalimanı|catania;fontanarossa|IT||3747|1507|i|CTA
+lKefe Limanı|feodosiya|UA||4502|3543|i|UAFEO
+lKemi Limanı||FI||6573|2457|i|FIKEM
+hKing Fahd Havalimanı|fahd;ad dammam|SA|Ad Dammam|2647|4980|i|DMM
+lLe Verdon Limanı||FR||4555|-105|i|FRLVE
+hLubumbashi Havalimanı||CD||-1159|2753|i|FBM
+hLungi Havalimanı|freetown|SL|Freetown|862|-1320|i|FNA
+hLuxembourg-Findel Havalimanı|findel|LU||4963|621|i|LUX
+lMariehamn Limanı||FI||6010|1992|i|FIMHQ
+hMartinique Aimé Césaire Havalimanı|aime;fort de france;cesaire|MQ|Fort-de-France|1459|-6100|i|FDF
+hMemmingen Allgau Havalimanı|allgau|DE||4799|1024|i|FMM
+hMilano Malpensa Havalimanı|malpensa;ferno|IT|Ferno|4563|873|i|MXP
+lMorlaix Limanı||FR||4858|-383|i|FRMXN
+hMount Fuji Shizuoka Havalimanı|fuji;makinohara shimada;shizuoka|JP|Makinohara / Shimada|3480|13819|i|FSZ
+hMünster Osnabrück Havalimanı|osnabruck;greven|DE|Greven|5213|769|i|FMO
+hNdjili Havalimanı|kinsasa;kinshasa|CD|Kinşasa|-439|1544|i|FIH
+lNice Limanı|nice cannes|FR||4370|728|i|FRNCE
+hOakland San Francisco Bay Havalimanı|francisco|US||3772|-12222|i|OAK
+lPauillac Limanı||FR||4520|-75|i|FRPAP
+hPerugia San Francesco d'Assisi – Umbria Havalimanı|assisi;umbria;francesco|IT||4310|1251|i|PEG
+hPhillip Gaonwe Matante Havalimanı|gaonwe;matante;francistown|BW|Francistown|-2116|2747|i|FRW
+hPiloto Norberto Fernández Havalimanı|fernandez;norberto;rio gallegos|AR|Río Gallegos|-5161|-6931|i|RGL
+hPinto Martins Havalimanı|fortaleza;martins|BR|Fortaleza|-378|-3853|i|FOR
+lPohnpei Limanı|pohnpei harbor|FM||698|15820|i|FMPNI
+lPort-La-Nouvelle Limanı||FR||4302|307|i|FRNOU
+lPort-Vendres Limanı||FR||4252|312|i|FRPOV
+hPorto Alegre-Salgado Filho Havalimanı|filho;alegre;salgado|BR||-2999|-5117|i|POA
+hPyongyang Sunan Havalimanı|sunan|KP||3922|12567|i|FNJ
+hQuatro de Fevereiro Havalimanı|luanda;fevereiro|AO|Luanda|-886|1323|i|LAD
+lRaahe Limanı||FI||6468|2442|i|FIRAA
+hRoma–Fiumicino Leonardo da Vinci Havalimanı|vinci;fiumicino;rome;leonardo|IT||4180|1225|i|FCO
+lSaint-Malo Limanı||FR||4865|-202|i|FRSML
+hSan Francisco Havalimanı|francisco|US||3762|-12237|i|SFO
+hSouthwest Florida Havalimanı|fort myers;florida|US|Fort Myers|2653|-8175|i|RSW
+lSuva Limanı|suva harbor|FJ||-1813|17842|i|FJSUV
+lSète Limanı||FR||4340|370|i|FRSET
+lTornio Limanı||FI||6577|2417|i|FITOR
+lUtö Limanı||FI||5978|2137|i|FIUTO
+lUusikaupunki Limanı||FI||6080|2140|i|FIUKI
+hVictoria Falls Havalimanı|falls|ZW||-1810|2584|i|VFA
+hVágar Havalimanı||FO||6206|-728|i|FAE
+hZagreb Franjo Tuđman Havalimanı|velika gorica;tudman;franjo|HR|Velika Gorica|4574|1607|i|ZAG
+sFergana||UZ||4038|7178|h|
+sFilibe|plovdiv|BG||4215|2475|h|
+sFirozabad||IN||2715|7840|h|
+sFoz do Iguaçu||BR||-2555|-5459|h|
+sFukuşima|fukushima|JP||3775|14047|h|
+sFangchenggang||CN||2177|10836|g|
+sFanling||HK||2249|11414|g|
+sFarrukhabad||IN||2739|7958|g|
+sFloridablanca||CO||706|-7309|g|
+sFort Wayne||US||4113|-8513|g|
+sFuchu||JP|Tokyo|3567|13948|g|
+sFuji||JP||3517|13868|g|
+sFukui|fukui shi|JP||3606|13622|g|
+sFuling||CN||2971|10739|g|
+sHulan Ergi|fularji|CN||4720|12363|g|
+sFendou||CN||4664|12486|f|
+sFianarantsoa||MG||-2145|4709|f|
+sFontana||US||3409|-11744|f|
+sFormosa||AR||-2618|-5817|f|
+sFreiburg|freiburg im breisgau|DE||4800|785|f|
+sFremont||US|Kaliforniya|3755|-12199|f|
+sFuencarral||ES||4050|-368|f|
+sFuencarral-El Pardo||ES||4050|-373|f|
+sFardis||IR||3576|5100|e|
+sFavoriten||AT||4816|1638|e|
+sFayetteville||US|Kuzey Karolina|3505|-7888|e|
+sFelluce|al fallujah;fallujah|IQ||3335|4379|e|
+sFengcheng||CN|Çongçing|2983|10706|e|
+sFerraz de Vasconcelos||BR||-2354|-4637|e|
+sFontanar||CU||2302|-8241|e|
+sFort Collins||US||4059|-10508|e|
+sFort Lauderdale||US||2612|-8014|e|
+sFuding||CN||2733|12021|e|
+sFuenlabrada||ES||4028|-379|e|
+sFatehpur||IN|Uttar Pradeş|2593|8081|d|
+sFazenda Rio Grande||BR||-2566|-4931|d|
+sFengcheng||CN|Jiangsu|3470|11659|d|
+sFes al Bali||MA||3407|-495|d|
+sFlorencia||CO||162|-7560|d|
+sFloridsdorf||AT||4825|1640|d|
+sFortechnyi||UA||4850|3225|d|
+sFrancisco Morato||BR||-2328|-4675|d|
+sFranco da Rocha||BR||-2332|-4673|d|
+sFresnillo||MX||2317|-10287|d|
+sFrisco||US||3315|-9682|d|
+sFu'an||CN||2709|11964|d|
+sFujieda||JP||3487|13827|d|
+sFyzabad|faizabad|IN||2678|8215|d|
+sFacatativá||CO||481|-7435|c|
+sFengcheng||CN|Liaoning|4045|12407|c|
+sFerrara||IT||4484|1162|c|
+sFoggia||IT||4146|1555|c|
+sFoumban||CM||573|1090|c|
+sFranceville|masuku|GA||-163|1358|c|
+sFreguesia do Ó||BR||-2350|-4670|c|
+sFuji||CN||2915|10537|c|
+sFujinomiya||JP||3522|13862|c|
+sFukayacho||JP||3620|13928|c|
+sFullerton||US|Kaliforniya|3387|-11793|c|
+sFuntua||NG||1152|731|c|
+sFuyu|songyuan|CN|Jilin|4518|12482|c|
+sFürth||DE|Bavyera|4948|1099|c|
+sFairfield||US|Kaliforniya|3825|-12204|b|
+sFaqus||EG||3073|3180|b|
+sFargo||US||4688|-9679|b|
+sFaridpur||BD||2361|8984|b|
+sFernando de la Mora||PY||-2534|-5752|b|
+sFirozpur||IN||3093|7461|b|
+sForlì||IT||4422|1204|b|
+sFormosa||BR||-1554|-4733|b|
+sFrancistown||BW||-2117|2751|b|
+sFriedrichshain||DE||5252|1345|b|
+sFujimino||JP||3590|13952|b|
+sFunchal||PT||3267|-1693|b|
+sFunza||CO||472|-7421|b|
+sFüceyre|fujairah;fujairad|AE||2512|5634|b|
+sFall River||US||4170|-7116|a|
+sFangcheng||CN||3326|11300|a|
+sFangshan||CN||3969|11600|a|
+sFaridkot||IN||3067|7476|a|
+sFatehpur||IN|Racasthan|2799|7496|a|
+sFederal Way||US||4732|-12231|a|
+sFesa|fasa|IR||2894|5365|a|
+sFlatbush||US||4065|-7396|a|
+sFlensburg||DE||5479|944|a|
+sFlint||US||4301|-8369|a|
+sFordham||US||4086|-7390|a|
+sFort Smith||US||3539|-9440|a|
+sFort-de-France||MQ||1460|-6107|a|
+sFrancisco Beltrão||BR||-2608|-5306|a|
+sFrederiksberg||DK||5568|1253|a|
+sFujin||CN||4725|13203|a|
+sFukuroi||JP||3475|13792|a|
+sFulad Shahr||IR||3249|5140|a|
+sFulham||GB||5148|-20|a|
+sFusagasugá||CO||434|-7436|a|
+sFuwwah||EG||3120|3055|a|
+sBeichengqu|fengzhen|CN||4044|11315|Z|
+sFada N'gourma||BF||1206|36|Z|
+sFaridpur||IN||2821|7954|Z|
+sFarmington Hills||US||4249|-8338|Z|
+sFatehjang||PK||3356|7264|Z|
+sFatsa||TR|Ordu|4103|3750|Z|
+sFayetteville||US|Arkansas|3606|-9416|Z|
+sFazilka||IN||3040|7403|Z|
+sFeicheng||CN|Şantung|3625|11677|Z|
+sFeicheng||CN|Şantung|3526|11797|Z|
+sFenghua||CN||2966|12141|Z|
+sFeni||BD||2301|9140|Z|
+sFeriana||TN||3495|857|Z|
+sFerkessédougou||CI||959|-519|Z|
+sFili||RU||5575|3749|Z|
+sFinlyandskiy||RU||5997|3036|Z|
+sFishers||US||3996|-8601|Z|
+sFnidek||MA||3585|-536|Z|
+sFolsom||US|Kaliforniya|3868|-12118|Z|
+sFort Abbas||PK||2919|7286|Z|
+sFort Myers||US||2662|-8184|Z|
+sFoumbot||CM||551|1063|Z|
+sFranklin||US|Tennessee|3593|-8687|Z|
+sFredrikstad||NO||5922|1093|Z|
+sFuengirola||ES||3654|-462|Z|
+sFuentes del Valle||MX||1963|-9914|Z|
+sFukuchiyama||JP||3530|13512|Z|
+sFuorigrotta||IT||4083|1420|Z|
+sFurukawa||JP|Miyagi|3857|14096|Z|
+sFuyu||CN|Heilongjiang|4779|12446|Z|
+sFylde||GB||5383|-292|Z|
+sFünfhaus||AT||4820|1632|Z|
+sFanlou||CN||3448|11685|Y|
+sFano||IT||4384|1302|Y|
+sFaqirwali||PK||2947|7303|Y|
+sFaranah||GN||1004|-1074|Y|
+sFarnborough||GB|Hampshire|5129|-76|Y|
+sFaro||PT||3702|-793|Y|
+sFarroupilha||BR||-2922|-5135|Y|
+sFarshut||EG||2606|3216|Y|
+sFatehabad||IN|Haryana|2952|7546|Y|
+sFelege Neway||ET||630|3688|Y|
+sFeltham||GB||5145|-41|Y|
+sFenggang||CN||2755|11621|Y|
+sFengkou||CN||3008|11333|Y|
+sFengping||CN|Yünnan|2440|9852|Y|
+sFengrun||CN||3983|11814|Y|
+sFengyi||CN||2558|10031|Y|
+sFenshui||CN||3072|10808|Y|
+sFeodosiya||UA||4503|3538|Y|
+sFernandópolis||BR||-2028|-5025|Y|
+sFerrol||ES||4348|-823|Y|
+sFethiye||TR|Muğla|3664|2913|Y|
+sFiditi||NG||771|392|Y|
+sFier-Çifçi||AL||4072|1957|Y|
+sFinancial District||US||4071|-7401|Y|
+sFinchley||GB||5160|-20|Y|
+sFiruzabad||IR|Fars Eyaleti|2884|5257|Y|
+sFlagstaff||US||3520|-11165|Y|
+sFlatlands||US||4062|-7393|Y|
+sFleetwood||CA||4917|-12280|Y|
+sFlorence-Graham||US||3397|-11824|Y|
+sFloriano||BR||-677|-4302|Y|
+sFlorida||CU||2153|-7823|Y|
+sFlower Mound||US||3301|-9710|Y|
+sFochville||ZA||-2649|2749|Y|
+sFocşani||RO||4570|2718|Y|
+sFolkestone||GB||5108|117|Y|
+sFordon||PL||5315|1817|Y|
+sForest Hills||US|New York|4072|-7385|Y|
+sFormiga||BR||-2046|-4543|Y|
+sFort Garry South||CA||4979|-9716|Y|
+sFort McMurray||CA||5673|-11138|Y|
+sFort Portal||UG||66|3027|Y|
+sFramingham||US||4228|-7142|Y|
+sFramingham Center||US||4230|-7144|Y|
+sFrederick||US|Maryland|3941|-7741|Y|
+sFredericton||CA||4595|-6667|Y|
+sFria||GN||1037|-1358|Y|
+sFrontera||MX|Coahuila|2693|-10145|Y|
+sFuefuki||JP||3564|13864|Y|
+sFujiidera||JP||3457|13560|Y|
+sFujioka||JP|Gunma|3625|13907|Y|
+sFukutsu||JP||3378|13049|Y|
+sFulda||DE||5055|968|Y|
+sFuqing||CN||2573|11937|Y|
+sFuyang||CN|Zhejiang|3005|11995|Y|
+sJianguang|fengcheng|CN||2819|11578|Y|
+sFairfield||US|Connecticut|4114|-7326|X|
+sFana||ML||1278|-696|X|
+sFangcun||CN||3409|11747|X|
+sFaruka||PK||3189|7241|X|
+sFatwa||IN||2551|8531|X|
+sFelgueiras||PT||4137|-819|X|
+sFenyi||CN||2781|11467|X|
+sFerencváros||HU||4748|1909|X|
+sFerizaj||XK||4237|2116|X|
+sFiche||ET||980|3873|X|
+sFier||AL||4073|1956|X|
+sFinote Selam||ET||1070|3727|X|
+sFlagami||US||2576|-8032|X|
+sFlorissant||US||3879|-9032|X|
+sFoligno||IT||4295|1270|X|
+sFontenay-sous-Bois||FR||4885|248|X|
+sForest||BE||5082|433|X|
+sFort Beaufort||ZA||-3277|2663|X|
+sFountain Valley||US||3371|-11795|X|
+sFountainebleau||US||2577|-8035|X|
+sFraijanes||GT||1447|-9044|X|
+sFrankfurt (Oder)||DE||5235|1455|X|
+sFrechen||DE||5091|681|X|
+sFriedrichsfelde||DE||5251|1351|X|
+sFriedrichshafen||DE||4766|948|X|
+sFrutal||BR||-2002|-4894|X|
+sFryazevo||RU||5573|3846|X|
+sFryazino||RU||5596|3805|X|
+sFréjus||FR||4343|674|X|
+sFrýdek-Místek||CZ||4968|1835|X|
+sFuchu||JP|Hiroşima|3439|13251|X|
+sFuchucho||JP||3457|13324|X|
+sFundación||CO||1052|-7419|X|
+sFussa||JP||3574|13932|X|
+sFuttsu||JP||3531|13982|X|
+hAir Force Colonel Alfredo Mendivil Duarte Havalimanı|alfredo;colonel;mendivil;duarte;force;ayacucho|PE|Ayacucho|-1315|-7420|W|AYP
+hAl-Fashir Havalimanı|fashir;el fasher|SD||1361|2532|W|ELF
+hAlferez Fap David Figueroa Fernandini Havalimanı|fernandini;huanuco;david;figueroa|PE|Huánuco|-988|-7620|W|HUU
+hAlghero-Fertilia Havalimanı|fertilia|IT||4063|829|W|AHO
+hAugusta At Bush Field Havalimanı|field;bush|US||3337|-8196|W|AGS
+hBandundu Province Havalimanı|province|CD||-331|1738|W|FDU
+hBareilly Air Force Station Havalimanı|station;force|IN||2842|7945|W|BEK
+hBeihai Fucheng Havalimanı|fucheng|CN||2154|10929|W|BHY
+hBijie Feixiong Havalimanı|feixiong|CN||2727|10547|W|BFJ
+hBishop Havalimanı|flint|US|Flint|4297|-8374|W|FNT
+hBuchanan Field Havalimanı|field;concord|US|Concord|3799|-12206|W|CCR
+hCheyenne Jerry Olson Field Havalimanı|olson;jerry;field|US||4116|-10481|W|CYS
+hChristmas Island Havalimanı|island;flying fish cove|CX|Flying Fish Cove|-1045|10569|W|XCH
+hCincinnati Lunken Field Havalimanı|field;lunken|US||3910|-8442|W|LUK
+hCommander in Chief of FALINTIL, Kay Rala Xanana Gusmão, Havalimanı|gusmao;xanana;falintil;chief;rala;suai|TL|Suai|-930|12529|W|UAI
+hCoronel Felipe Varela Havalimanı|felipe;varela;catamarca|AR|Catamarca|-2859|-6575|W|CTC
+hDali Fengyi Havalimanı|fengyi|CN||2565|10032|W|DLU
+hDane County Truax Field Havalimanı|truax;madison;county;field|US|Madison|4314|-8934|W|MSN
+hDestin-Fort Walton Beach Havalimanı|valparaiso;beach;walton;fort|US|Valparaiso|3048|-8652|W|VPS
+hDomingo Faustino Sarmiento Havalimanı|faustino;san juan;sarmiento|AR|San Juan|-3157|-6842|W|UAQ
+hDr. Ferdinand Lumban Tobing Havalimanı|ferdinand;sibolga;lumban;tobing|ID|Sibolga|156|9889|W|FLZ
+hEasterwood Field Havalimanı|field;college station|US|College Station|3059|-9636|W|CLL
+hEduardo Falla Solano Havalimanı|solano;falla;san vicente del caguan|CO|San Vicente Del Caguán|215|-7477|W|SVI
+hEl Calafate - Commander Armando Tola Havalimanı|tola;armando;calafate;commander|AR||-5028|-7205|W|FTE
+hErie Tom Ridge Field Havalimanı|ridge;field|US||4208|-8017|W|ERI
+hF. D. Roosevelt Havalimanı|roosevelt;oranjestad|BQ|Oranjestad|1750|-6298|W|EUX
+hF.G.L. Granada-Jaén Havalimanı|granada;jaen|ES||3719|-378|W|GRX
+hFAP Lieutenant Jaime Andres de Montreuil Morales Havalimanı|lieutenant;montreuil;jaime;morales;andres;chimbote|PE|Chimbote|-915|-7852|W|CHM
+hFabio Alberto Leon Bentley Havalimanı|alberto;leon;bentley;mitu|CO|Mitú|125|-7023|W|MVP
+hFairbanks Havalimanı||US||6482|-14786|W|FAI
+sFairfield||US|Ohio|3935|-8456|W|
+sFaji Kunda||GM||1342|-1667|W|
+hFakarava Havalimanı||PF||-1605|-14566|W|FAV
+hFakfak Havalimanı||ID||-292|13227|W|FKQ
+sFalavarjan||IR||3256|5151|W|
+hFalls Havalimanı|international falls|US|International Falls|4857|-9340|W|INL
+hFangatau Havalimanı||PF||-1582|-14089|W|FGU
+sFaraskur||EG||3133|3172|W|
+sFarmington||US|New Mexico|3673|-10822|W|
+sFarrukhnagar||IN|Telangana|1708|7820|W|
+sFastiv||UA||5008|2992|W|
+sFatehpur||PK|Pencap Eyaleti|3118|7120|W|
+hFatmawati Soekarno Havalimanı|bengkulu;soekarno|ID|Bengkulu|-386|10234|W|BKS
+sFaya-Largeau|faya|TD||1793|1910|W|
+hFayetteville - Grannis Field Havalimanı|grannis;field|US||3499|-7888|W|FAY
+sFellbach||DE||4881|928|W|
+sFenoarivo Atsinanana||MG||-1738|4941|W|
+sFerah|farah|AF||3237|6212|W|
+hFergana Havalimanı||UZ||4036|7175|W|FEG
+hFernando Luis Ribas Dominicci Havalimanı|luis;san juan;dominicci;ribas|PR|San Juan|1846|-6610|W|SIG
+hFernando de Noronha Havalimanı|noronha|BR||-385|-3242|W|FEN
+sFeyzabad|fayzabad|AF||3712|7058|W|
+sFicksburg||ZA||-2887|2788|W|
+sFigueira da Foz||PT||4015|-886|W|
+sFigueres||ES||4227|296|W|
+sFiladelfia||IT||4502|764|W|
+sFilderstadt||DE||4866|922|W|
+hFitzroy Crossing Havalimanı|crossing|AU||-1818|12556|W|FIZ
+hFlagstaff Pulliam Havalimanı|pulliam|US||3514|-11167|W|FLG
+hFlorence Havalimanı||US||3419|-7972|W|FLO
+hFlores Havalimanı|santa cruz das flores|PT|Santa Cruz das Flores|3946|-3113|W|FLW
+sFlorida||CO||332|-7623|W|
+sFlorin||US||3850|-12141|W|
+hFlorø Havalimanı||NO||6158|502|W|FRO
+hFoggia Gino Lisa Havalimanı|gino;lisa|IT||4143|1553|W|FOG
+sFond du Lac||US||4378|-8844|W|
+sFontem||CM||547|988|W|
+sForbesganj||IN||2630|8727|W|
+hFord Havalimanı|kingsford|US|Kingsford|4582|-8811|W|IMT
+hForlì-Luigi Ridolfi Havalimanı|luigi;ridolfi|IT||4419|1207|W|FRL
+hFormosa National Havalimanı|national|AR||-2621|-5823|W|FMA
+hFort Chipewyan Havalimanı|chipewyan|CA||5877|-11112|W|YPY
+hFort Dodge Havalimanı|dodge|US||4255|-9419|W|FOD
+hFort Frances Havalimanı|frances|CA||4866|-9344|W|YAG
+hFort McMurray Havalimanı|mcmurray|CA||5665|-11122|W|YMM
+hFort Nelson Havalimanı|nelson|CA||5884|-12260|W|YYE
+sFort Pierce||US||2745|-8033|W|
+hFort Simpson Havalimanı|simpson|CA||6176|-12124|W|YFS
+hFort Smith Havalimanı|smith|CA||6002|-11196|W|YSM
+hFort Smith Havalimanı|smith|US||3534|-9437|W|FSM
+hFort St John Havalimanı|fort saint john|CA|Fort Saint John|5624|-12074|W|YXJ
+hFort Wayne Havalimanı|wayne|US||4098|-8519|W|FWA
+hFort Worth Meacham Havalimanı|worth;meacham|US||3282|-9736|W|FTW
+hFort Yukon Havalimanı|yukon|US||6657|-14525|W|FYU
+hFoshan Shadi Havalimanı|shadi|CN||2308|11307|W|FUO
+sFouchana||TN||3670|1017|W|
+hFrancisco B. Reyes Havalimanı|coron;reyes|PH|Coron|1212|12010|W|USU
+hFrancisco Carle Havalimanı|carle;jauja|PE|Jauja|-1178|-7547|W|JAU
+hFrancisco Manglona Borja Havalimanı|tinian island;manglona;borja|MP|Tinian Island|1500|14562|W|TIQ
+hFrancisco Sarabia Tinoco Havalimanı|torreon;tinoco;sarabia|MX|Torreón|2556|-10340|W|TRC
+hFrancisco de Assis Havalimanı|assis;juiz de fora|BR|Juiz de Fora|-2179|-4339|W|JDF
+hFrancisco de Orellana Havalimanı|orellana;coca|EC|Coca|-46|-7699|W|OCC
+hFrank Miloye Milenkowichi–Marília State Havalimanı|marilia;milenkowichi;miloye;state|BR||-2220|-4993|W|MII
+sFrankenthal||DE||4953|835|W|
+hFrans Kaisiepo Havalimanı|biak;kaisiepo|ID|Biak|-119|13611|W|BIK
+hFredericton Havalimanı||CA||4587|-6653|W|YFC
+sFreeport||US|New York|4066|-7358|W|
+sFreiberg||DE||5091|1334|W|
+sFreising||DE||4840|1175|W|
+sFrenda||DZ||3507|105|W|
+hFriday Harbor Havalimanı|harbor|US||4852|-12302|W|FRD
+hFriedman Memorial Havalimanı|memorial;hailey|US|Hailey|4350|-11430|W|SUN
+sFrosinone||IT||4164|1334|W|
+sFujiyoshida||JP||3544|13880|W|
+hFukue Havalimanı|goto|JP|Goto|3267|12883|W|FUJ
+hFukuşima Havalimanı|sukagawa|JP|Sukagawa|3723|14043|W|FKS
+hFunafuti Havalimanı||TV||-852|17920|W|FUN
+sFundong||CM||628|1028|W|
+sFungurume||CD||-1062|2632|W|
+hFuyang Xiguan Havalimanı|xiguan;yingzhou|CN|Yingzhou|3288|11573|W|FUG
+hFuyu Chaganhu Havalimanı|qian gorlos mongol autonomous county;chaganhu|CN|Qian Gorlos Mongol Autonomous County|4493|12455|W|YSQ
+hFuyuan Dongji Havalimanı|dongji|CN||4820|13436|W|FYJ
+hFuyun Koktokay Havalimanı|koktokay|CN||4680|8951|W|FYN
+sFylí||GR||3810|2367|W|
+sGazimağusa|famagusta|XN||3512|3394|W|
+hGeneral Francisco Bermúdez Havalimanı|carupano;francisco;bermudez|VE|Carúpano|1066|-6326|W|CUP
+hGeneral Francisco Javier Mina Havalimanı|javier;ciudad madero;francisco;tampico;mina|MX|Tampico|2229|-9787|W|TAM
+hGeneral Jorge Fernandez Maldon Havalimanı|ilo;jorge;fernandez;maldon|PE|Ilo|-1770|-7134|W|ILQ
+hGlacier Park Havalimanı|park;kalispell|US|Kalispell|4831|-11426|W|FCA
+hGlasgow Valley County Wokal Field Havalimanı|valley;county;wokal;field|US||4821|-10661|W|GGW
+hGrand Forks Havalimanı|forks|US||4795|-9718|W|GFK
+hGreat Falls Havalimanı|falls|US||4748|-11137|W|GTF
+hGustavo Artunduaga Paredes Havalimanı|florencia;artunduaga;paredes|CO|Florencia|159|-7556|W|FLA
+hHagerstown Richard A Henson Field Havalimanı|field;henson;richard|US||3971|-7773|W|HGR
+hHector Havalimanı|fargo|US|Fargo|4692|-9682|W|FAR
+hHuahine-Fare Havalimanı|fare|PF||-1669|-15102|W|HUH
+hIan Fleming Havalimanı|fleming;boscobel|JM|Boscobel|1840|-7697|W|OCJ
+hIdaho Falls Havalimanı|falls|US||4351|-11207|W|IDA
+hJack Mc Namara Field Havalimanı|namara;crescent city;field|US|Crescent City|4178|-12424|W|CEC
+hJack Northrop Field Hawthorne Havalimanı|northrop;field;hawthorne|US||3392|-11833|W|HHR
+hJoslin Field Magic Valley Havalimanı|twin falls;valley;magic;field|US|Twin Falls|4248|-11449|W|TWF
+hKalemie Havalimanı||CD||-588|2925|W|FMI
+hKamloops John Moose Fulton Field Havalimanı|field;moose;fulton|CA||5070|-12045|W|YKA
+hKerry Havalimanı|farranfore|IE|Farranfore|5218|-952|W|KIR
+hKey Field Havalimanı|field;meridian|US|Meridian|3233|-8875|W|MEI
+hKilleen Havalimanı|fort cavazos|US|Fort Cavazos|3107|-9783|W|GRK
+hKing County - Boeing Field Havalimanı|seattle;county;boeing;field|US|Seattle|4753|-12230|W|BFI
+hKozani National Filippos Havalimanı|national;filippos|GR||4029|2184|W|KZI
+hLa Florida Havalimanı|la serena coquimbo;florida|CL|La Serena-Coquimbo|-2992|-7120|W|LSC
+hLa Florida Havalimanı|tumaco;florida|CO|Tumaco|181|-7875|W|TCO
+hLa Fortuna Arenal Havalimanı|fortuna;arenal|CR||1047|-8458|W|FON
+hLaurence G Hanscom Field Havalimanı|bedford;field;hanscom|US|Bedford|4247|-7129|W|BED
+hLawton Fort Sill Havalimanı|sill;fort|US||3457|-9842|W|LAW
+hLynchburg - Preston Glenn Field Havalimanı|field;preston;glenn|US||3733|-7920|W|LYH
+hM'Vengue El Hadj Omar Bongo Ondimba Havalimanı|vengue;franceville;ondimba;omar;hadj;bongo|GA|Franceville|-166|1344|W|MVB
+hMBS Havalimanı|freeland|US|Freeland|4353|-8408|W|MBS
+hMaestro Marinho Franco Havalimanı|franco;marinho;rondonopolis|BR|Rondonópolis|-1658|-5472|W|ROO
+hMaharshi Valmiki Havalimanı|valmiki;faizabad;fyzabad|IN|Fyzabad|2675|8216|W|AYJ
+hMarche Havalimanı|falconara marittima|IT|Falconara Marittima|4362|1336|W|AOI
+hMassena Richards Field Havalimanı|field;richards|US||4494|-7484|W|MSS
+hMeadows Field Havalimanı|field;bakersfield|US|Bakersfield|3543|-11906|W|BFL
+hMemorial Field Havalimanı|field;hot springs|US|Hot Springs|3448|-9310|W|HOT
+hMerced Macready Field Havalimanı|field;macready|US||3728|-12051|W|MCE
+hMerrill Field Havalimanı|field;anchorage|US|Anchorage|6121|-14984|W|MRI
+hMorgantown Walter L. Hart Field Havalimanı|field;walter;hart|US||3964|-7992|W|MGW
+hMundo Maya Havalimanı|maya;san benito|GT|San Benito|1691|-8987|W|FRS
+hMário de Almeida Franco Havalimanı|franco;uberaba;almeida|BR|Uberaba|-1977|-4796|W|UBA
+hNiagara Falls Havalimanı|falls|US||4311|-7895|W|IAG
+hNorth Platte Lee Bird Field Havalimanı|field;platte;bird|US||4113|-10068|W|LBF
+hNortheast Florida Havalimanı|st augustine;florida|US|St Augustine|2996|-8134|W|UST
+hNorthwest Arkansas National Havalimanı|fayetteville;fayetteville springdale rogers;arkansas;national|US|Fayetteville|3628|-9431|W|XNA
+hNorthwest Florida Beaches Havalimanı|panama city beach;florida;beaches|US|Panama City Beach|3036|-8580|W|ECP
+hNîmes-Arles-Camargue Havalimanı|arles;camargue;nimes garons|FR||4376|442|W|FNI
+hParnaíba - Prefeito Doutor João Silva Filho Havalimanı|filho;doutor;joao;prefeito;silva|BR||-289|-4173|W|PHB
+hPrescott - Ernest A. Love Field Havalimanı|field;love;ernest|US||3465|-11242|W|PRC
+hPresidente Itamar Franco Havalimanı|franco;itamar;juiz de fora|BR|Juiz de Fora|-2151|-4317|W|IZA
+hPrince Albert Glass Field Havalimanı|glass;albert;field|CA||5321|-10567|W|YPA
+hQuincy Baldwin Field Havalimanı|field;baldwin|US||3994|-9119|W|UIN
+hRaja Haji Fisabilillah Havalimanı|haji;tanjung pinang bintan island;fisabilillah|ID|Tanjung Pinang-Bintan Island|92|10453|W|TNJ
+hRoberts Field Havalimanı|field;redmond|US|Redmond|4425|-12115|W|RDM
+hSaint-Pierre Pointe-Blanche Havalimanı|blanche;pierre;pointe|PM||4676|-5617|W|FSP
+hSan Angelo Mathis Field Havalimanı|field;angelo;mathis|US||3136|-10050|W|SJT
+hSanta Maria Public Captain G Allan Hancock Field Havalimanı|captain;hancock;public;allan;maria;field|US||3490|-12046|W|SMX
+hSantarém - Maestro Wilson Fonseca Havalimanı|maestro;fonseca;wilson|BR||-242|-5479|W|STM
+hSea- Cuxhaven Havalimanı|wurster nordseekuste;cuxhaven|DE|Wurster Nordseeküste|5377|866|W|FCN
+hSeattle Paine Field Havalimanı|everett;field;paine|US|Everett|4791|-12228|W|PAE
+hSioux Falls Havalimanı|falls|US||4359|-9674|W|FSD
+hSouth Arkansas at Goodwin Field Havalimanı|field;el dorado;arkansas;goodwin|US|El Dorado|3322|-9281|W|ELD
+hThief River Falls Havalimanı|river;falls|US||4807|-9618|W|TVF
+hTongren Fenghuang Havalimanı|fenghuang|CN||2788|10931|W|TEN
+hTôlanaro Havalimanı||MG||-2504|4696|W|FTU
+hValdez Pioneer Field Havalimanı|pioneer;field|US||6113|-14625|W|VDZ
+hValle del Fuerte Havalimanı|los mochis;fuerte|MX|Los Mochis|2569|-10908|W|LMM
+hVan Ferit Melen Havalimanı|melen;ferit|TR||3847|4333|W|VAN
+hVincenzo Florio Trapani-Birgi Havalimanı|birgi;florio;trapani|IT||3791|1249|W|TPS
+hWagga Wagga Havalimanı|forest hill|AU|Forest Hill|-3516|14747|W|WGA
+hWaynesville-St. Robert-Forney Field Havalimanı|fort leonard wood;forney;robert;field|US|Fort Leonard Wood|3774|-9214|W|TBN
+hWichita Falls Havalimanı|falls|US||3399|-9849|W|SPS
+hYakima Air Terminal McAllister Field Havalimanı|terminal;mcallister;field|US||4657|-12054|W|YKM
+hYulin Fumian Havalimanı|fumian|CN||2243|11012|W|YLX
+hZhob Havalimanı|fort sandeman|PK|Fort Sandeman|3136|6946|W|PZH
+sFabijoniškės||LT||5473|2524|V|
+sFaenza||IT||4429|1188|V|
+sFalkenhagener Feld||DE||5255|1317|V|
+sFalkensee||DE||5256|1309|V|
+sFalun||SE||6060|1563|V|
+sFar Rockaway||US||4061|-7376|V|
+sFarafangana||MG||-2282|4783|V|
+sFaratsiho||MG||-1940|4695|V|
+sFareham||GB||5085|-118|V|
+sFarnham||GB||5121|-80|V|
+sFate||CN||4448|12650|V|
+sFatick||SN||1433|-1641|V|
+sFengolo||CI||679|-739|V|
+sFenway/Kenmore||US||4234|-7110|V|
+sFindlay||US||4104|-8365|V|
+sFitchburg||US|Massachusetts|4258|-7180|V|
+sFleet||GB||5128|-83|V|
+sFlorence||US|Alabama|3480|-8768|V|
+sFlorence||US|Güney Karolina|3420|-7976|V|
+sFlorida||UY||-3410|-5621|V|
+sFolweni||ZA||-3000|3081|V|
+sFondi||IT||4136|1343|V|
+sFort Lee||US|New Jersey|4085|-7397|V|
+sFranklin||US|Wisconsin|4289|-8804|V|
+sFrankston||AU||-3814|14512|V|
+sFredericia||DK||5557|975|V|
+sFreital||DE||5100|1365|V|
+sFribourg|freiburg im uechtland|CH||4680|715|V|
+sFriendswood||US||2953|-9520|V|
+sFrolovo||RU||4977|4365|V|
+sFuman||IR||3722|4931|V|
+sFurmanov||RU||5725|4111|V|
+sFadhigaradle||ET||618|4530|U|
+sFair Lawn||US||4094|-7413|U|
+sFair Oaks||US|Kaliforniya|3864|-12127|U|
+sFairbanks||US||6484|-14772|U|
+sFairborn||US||3982|-8402|U|
+sFairview||CA|Britanya Kolumbiyası|4926|-12313|U|
+sFajardo||PR||1833|-6565|U|
+sFalkirk||GB||5600|-379|U|
+sFallbrook||US||3338|-11725|U|
+sFalmouth||GB||5015|-507|U|
+sFamaillá||AR||-2705|-6540|U|
+sFandriana||MG||-2023|4738|U|
+sFarafenni||GM||1357|-1560|U|
+sFarij Kulayb||QA||2531|5149|U|
+sFarij al Amir||QA||2529|5147|U|
+sFarmers Branch||US||3293|-9690|U|
+sFarmsen-Berne||DE||5361|1012|U|
+sFarrokh Shahr||IR||3227|5098|U|
+sFarsan||IR||3226|5056|U|
+sFatehpur||IN|Uttar Pradeş|2717|8121|U|
+sFavara||IT||3732|1366|U|
+sFayid||EG||3031|3231|U|
+sFeijó||BR||-817|-7035|U|
+sFeldkirch||AT||4724|960|U|
+sFelling||GB||5495|-157|U|
+sFenggao||CN||2943|10568|U|
+sFenhe||CN||3114|10952|U|
+sFennpfuhl||DE||5253|1347|U|
+sFerdowsiyeh||IR||3560|5106|U|
+sFereydun Kenar||IR||3668|5252|U|
+sFerokh||IN||1118|7584|U|
+sFerreñafe||PE||-664|-7979|U|
+sFeteşti||RO||4438|2783|U|
+sFianga||TD||991|1514|U|
+sFiguil||CM||976|1396|U|
+sFiumicino||IT||4177|1224|U|
+sFlorence||US|Kentucky|3900|-8463|U|
+sFlorence||US|Arizona|3303|-11139|U|
+sFlores da Cunha||BR||-2903|-5118|U|
+sFloresta||BR|Pernambuco|-860|-3857|U|
+sFolie Méricourt||FR||4887|237|U|
+sFonseca||CO||1089|-7285|U|
+sFoothill Farms||US||3868|-12135|U|
+sForchheim||DE||4972|1106|U|
+sFormigine||IT||4457|1085|U|
+sForquilhinha||BR||-2875|-4947|U|
+sFort Erie||CA||4290|-7893|U|
+sFort Pienc||ES||4139|218|U|
+sFoster City||US||3756|-12227|U|
+sFoya Kamara||LR||836|-1021|U|
+sFraccionamiento Real Palmas||MX||2590|-10016|U|
+sFraiburgo||BR||-2703|-5092|U|
+sFrancavilla Fontana||IT||4053|1759|U|
+sFranconville||FR||4898|223|U|
+sFrankfort||ZA||-2728|2850|U|
+sFranklin||US|Massachusetts|4208|-7140|U|
+sFrankston East||AU||-3813|14513|U|
+sFrederico Westphalen||BR||-2736|-5339|U|
+sFreha||DZ||3675|432|U|
+sFujishiro||JP||3592|14012|U|
+sFunaishikawa||JP||3647|14057|U|
+sFushimi||JP||3511|13890|U|
+sFuso||JP||3536|13691|U|
+sFutian||CN|Çongçing|3122|10971|U|
+sFuxing||CN||2982|10656|U|
+sFürstenfeldbruck||DE||4818|1125|U|
+sFürstenwalde||DE||5236|1406|U|
+sFăgăraș||RO||4585|2497|U|
+sFaaa||PF||-1756|-14960|T|
+sFaizpur||IN||2117|7586|T|
+sFajar||SG||138|10377|T|
+sFalconara Marittima||IT||4363|1340|T|
+sFarnworth||GB||5355|-240|T|
+sFatehpur Sikri||IN||2709|7766|T|
+sFayfa||SA||1728|4314|T|
+sFazilpur||PK||3218|7507|T|
+sFedj M'Zala||DZ||3641|594|T|
+sFeidh el Botma||DZ||3450|377|T|
+sFelana||ET||946|4218|T|
+sFelipe Carrillo Puerto||MX|Quintana Roo|1958|-8805|T|
+sFerdows||IR||3402|5817|T|
+sFerntree Gully||AU||-3788|14530|T|
+sFerry Pass||US||3051|-8721|T|
+sFilakit||ET||1167|3880|T|
+sFischeln||DE||5130|659|T|
+sFitchburg||US|Wisconsin|4296|-8947|T|
+sFlandes||CO||429|-7482|T|
+sFleetwood||GB||5393|-301|T|
+sFleming Island||US||3009|-8172|T|
+sFlint||GB||5324|-313|T|
+sFokino||RU||4297|13241|T|
+sFontana||AR||-2742|-5904|T|
+sForest Hills||US|Michigan|4296|-8549|T|
+sFormia||IT||4126|1361|T|
+sFormosa do Rio Preto||BR||-1105|-4519|T|
+sFort Bragg||US|Kuzey Karolina|3514|-7901|T|
+sFort Cavazos||US||3113|-9778|T|
+sFort Hamilton||US||4062|-7403|T|
+sFortuna Foothills||US||3266|-11441|T|
+sFountain||US||3868|-10470|T|
+sFour Corners||US|Florida|2833|-8165|T|
+sFoça||TR|İzmir|3867|2676|T|
+sFrancisco I. Madero||MX|Coahuila|2577|-10327|T|
+sFrankfort||US|Kentucky|3820|-8487|T|
+sFranklin Square||US||4071|-7368|T|
+sFrattamaggiore||IT||4094|1428|T|
+sFrauenfeld||CH||4756|890|T|
+sFray Bentos||UY||-3312|-5831|T|
+sFredericksburg||US|Virjinya|3830|-7746|T|
+sFredericton Northside||CA||4598|-6664|T|
+sFreeport||BS||2653|-7870|T|
+sFremont||US|Nebraska|4143|-9650|T|
+sFresh Meadows||US||4073|-7379|T|
+sFridley||US||4509|-9326|T|
+sFriedberg||DE|Hessen|5034|876|T|
+sFriedberg||DE|Bavyera|4836|1098|T|
+sFriedenau||DE||5247|1333|T|
+sFrome||GB||5123|-232|T|
+sFruit Cove||US||3011|-8164|T|
+sFujikawaguchiko||JP||3549|13869|T|
+sFukagawa||JP||4371|14204|T|
+sFukiage-fujimi||JP||3610|13945|T|
+sFukuecho||JP||3270|12885|T|
+sFunabori||JP||3568|13987|T|
+sFuyuan||CN||4836|13430|T|
+sFălticeni||RO||4745|2630|T|
+sFabriano||IT||4334|1290|S|
+sFairfax||US|Virjinya|3885|-7731|S|
+sFairfield Heights||US||3983|-8638|S|
+sFairland||US||3908|-7696|S|
+sFalkenberg||SE||5691|1249|S|
+sFallingbrook||CA||4548|-7548|S|
+sFalna||IN||2527|7324|S|
+sFarakka||IN||2482|8790|S|
+sFaribault||US||4429|-9327|S|
+sFarkhor||TJ||3749|6940|S|
+sFarmington||US|Connecticut|4172|-7283|S|
+sFarmington||US|Minnesota|4464|-9314|S|
+sFarmington||US|Utah|4098|-11189|S|
+sFarragut||US||3588|-8415|S|
+sFasano||IT||4084|1736|S|
+sFatehabad||IN|Uttar Pradeş|2703|7830|S|
+sFatehganj West||IN||2847|7931|S|
+sFatehnagar||IN||2481|7410|S|
+sFaversham||GB||5131|89|S|
+sFedorovskiy||RU||6161|7371|S|
+sFeira Grande||BR||-990|-3668|S|
+sFeira Nova||BR|Pernambuco|-795|-3539|S|
+sFelixstowe||GB||5196|135|S|
+sFengjia||CN||2939|10878|S|
+sFeraoun||DZ||3656|485|S|
+sFerizli||TR|Sakarya|4094|3049|S|
+sFerunabad||IR||3552|5162|S|
+sFetești-Gară||RO||4442|2783|S|
+sFidenza||IT||4487|1006|S|
+sFinnkolo||ML||1127|-551|S|
+sFirozpur Jhirka||IN||2779|7694|S|
+sFlemingdon Park||CA||4372|-7933|S|
+sFleurus||BE||5048|455|S|
+sFloridia||IT||3708|1515|S|
+sFlémalle-Haute||BE||5060|544|S|
+sFo Tan||HK||2240|11419|S|
+sFoggy Bottom||US||3890|-7706|S|
+sFontaine||FR||4519|569|S|
+sFontenay-aux-Roses||FR||4879|229|S|
+sForbach||FR||4919|689|S|
+sForest Grove||US||4552|-12311|S|
+sForest Lake||AU||-2763|15297|S|
+sFormby||GB||5356|-307|S|
+sForquilha||BR||-380|-4026|S|
+sForst||DE|Brandenburg|5174|1464|S|
+sFort Dodge||US||4250|-9417|S|
+sFort St. John||CA||5625|-12085|S|
+sFort Walton Beach||US||3042|-8662|S|
+sFort Washington||US|Maryland|3871|-7702|S|
+sFortín de las Flores||MX||1891|-9700|S|
+sForécariah||GN||943|-1309|S|
+sFougères||FR||4835|-120|S|
+sFountain Hills||US||3361|-11172|S|
+sFrancisco Sá||BR||-1648|-4349|S|
+sFrankford||US|Pensilvanya|4001|-7508|S|
+sFranklin||US|Indiana|3948|-8605|S|
+sFranzösisch Buchholz||DE||5260|1343|S|
+sFraser Heights||CA||4920|-12278|S|
+sFrederikshavn||DK||5744|1054|S|
+sFreeport||US|Illinois|4230|-8962|S|
+sFreire||CL||-3895|-7263|S|
+sFresnes||FR||4876|232|S|
+sFreudenstadt||DE||4847|841|S|
+sFriedrichsdorf||DE|Hessen|5025|864|S|
+sFronan||CI||821|-513|S|
+sFrontera||MX|Tabasco|1854|-9265|S|
+sFrontignan||FR||4345|376|S|
+sFubang||CN||2290|9980|S|
+sFuhuan||CN||2883|10676|S|
+sFujia||CN||3382|10595|S|
+sFunehikimachi-funehiki||JP||3745|14058|S|
+sFunyan Bira||ET||940|4232|S|
+sFuquay-Varina||US||3558|-7880|S|
+sFurukawa||JP|Gifu|3623|13718|S|
+sFuzuli||AZ||3960|4715|S|
+sFânzeres||PT||4117|-853|S|
+sFécamp||FR||4976|37|S|
+sFELDA Chini||MY||337|10294|R|
+sFailsworth||GB||5350|-217|R|
+sFairfield||AU|Yeni Güney Galler|-3387|15095|R|
+sFairhope||US||3052|-8790|R|
+sFairmont||US|Batı Virginia|3949|-8014|R|
+sFairview Park||HK||2247|11405|R|
+sFairwood||US|Vaşington|4745|-12216|R|
+sFakfak||ID||-292|13230|R|
+sFalagueira||PT||3876|-923|R|
+sFalakata||IN||2652|8920|R|
+sFanipol||BY||5375|2733|R|
+sFara Department||BF||1153|-277|R|
+sFarias Brito||BR||-693|-3957|R|
+sFarmington||US|Missouri|3778|-9042|R|
+sFarrashband||IR||2886|5209|R|
+sFarum||DK||5581|1236|R|
+sFatehgarh Churian||IN||3186|7496|R|
+sFazelabad||IR||3690|5475|R|
+sFelanitx||ES||3947|315|R|
+sFengle||CN||3119|10841|R|
+sFenoarivo Be||MG||-1843|4657|R|
+sFergus||CA||4371|-8038|R|
+sFerguson||US||3874|-9031|R|
+sFermo||IT||4316|1372|R|
+sFern Creek||US||3816|-8559|R|
+sFerndale||US|Michigan|4246|-8313|R|
+sFernley||US||3961|-11925|R|
+sFiladelfia||PY||-2234|-6003|R|
+sFiladélfia||BR|Bahia|-1074|-4013|R|
+sFiliaşi||RO||4455|2352|R|
+sFinglas||IE||5339|-630|R|
+sFinsterwalde||DE||5163|1371|R|
+sFirmat||AR||-3346|-6148|R|
+sFirminy||FR||4539|429|R|
+sFive Corners||US||4568|-12258|R|
+sFleury-les-Aubrais||FR||4793|192|R|
+sFlora||SR||580|-5520|R|
+sFlorencia||CU||2215|-7897|R|
+sFlores||BR||-787|-3797|R|
+sFlores||GT||1692|-8990|R|
+sFloresta do Araguaia||BR||-755|-4971|R|
+sFlorida Ridge||US||2758|-8039|R|
+sFlörsheim||DE||5001|843|R|
+sFollonica||IT||4293|1076|R|
+sFomento||CU||2210|-7972|R|
+sFond Parisien||HT||1851|-7198|R|
+sFontainebleau||FR||4841|270|R|
+sForest Lake||US||4528|-9299|R|
+sForest Park||US|Georgia|3362|-8437|R|
+sForest Park||US|Ohio|3929|-8450|R|
+sFormoso do Araguaia||BR||-1180|-4953|R|
+sForney||US||3275|-9647|R|
+sFort Gloster||IN||2250|8818|R|
+sFoso||GH||570|-129|R|
+sFossano||IT||4455|772|R|
+sFox Chase||US||4008|-7508|R|
+sFrameries||BE||5041|390|R|
+sFrancavilla al Mare||IT||4242|1428|R|
+sFranconia||US||3878|-7715|R|
+sFrankfort||US|Illinois|4150|-8785|R|
+sFranklin Park||US|Illinois|4194|-8787|R|
+sFrankston South||AU||-3817|14514|R|
+sFranschhoek||ZA||-3391|1912|R|
+sFrascati||IT||4181|1268|R|
+sFrederickson||US||4710|-12236|R|
+sFredonia||CO||593|-7567|R|
+sFreguesia do Ribeirao da Ilha||BR||-2772|-4856|R|
+sFrench Rocks||IN||1250|7667|R|
+sFresno||US|Teksas|2954|-9545|R|
+sFreudenberg||DE||5090|787|R|
+sFriedrichshagen||DE||5245|1362|R|
+sFriesoythe||DE||5302|786|R|
+sFrontino||CO||677|-7613|R|
+sFröndenberg||DE||5148|777|R|
+sFuente del Berro||ES||4042|-366|R|
+sFujioka||JP|Tochigi|3625|13965|R|
+sFuki||JP||3463|13570|R|
+sFukumitsu||JP||3656|13687|R|
+sFukura||JP||3426|13472|R|
+sFulu||CN|Çongçing|3065|10797|R|
+sFulwood||GB||5335|-155|R|
+sFundão||BR||-1993|-4040|R|
+sFurano||JP||4335|14238|R|
+sFushë-Krujë||AL||4148|1972|R|
+sFutog||RS||4524|1971|R|
+sFuyun||CN||4699|8952|R|
+sFátima||BR||-1060|-3822|R|
+sFátima do Sul||BR||-2237|-5451|R|
+sFaches-Thumesnil||FR||5058|307|Q|
+sFada||TD||1719|2158|Q|
+sFafe||PT||4145|-817|Q|
+sFairhaven||US||4164|-7090|Q|
+sFairview Heights||US||3859|-8999|Q|
+sFairview Park||US||4144|-8186|Q|
+sFalköping||SE||5817|1355|Q|
+sFarmingville||US||4083|-7303|Q|
+sFartura||BR||-2339|-4951|Q|
+sFaxinal||BR||-2400|-5132|Q|
+sFayetteville||US|Georgia|3345|-8445|Q|
+sFazakerley||GB||5346|-293|Q|
+sFazhanhe||CN||2233|10017|Q|
+sFederal||AR||-3096|-5878|Q|
+sFeira||PT||4093|-854|Q|
+sFengling||CN||3132|10955|Q|
+sFengping||CN|Çongçing|3083|10950|Q|
+sFerndale||US|Maryland|3918|-7664|Q|
+sFerndown||GB||5081|-190|Q|
+sFernie||ZA||-2639|3079|Q|
+sFerreiros||BR||-745|-3524|Q|
+sFiddlesticks||CA||4339|-8029|Q|
+sFilingue||NE||1435|332|Q|
+sFillmore||US||3440|-11892|Q|
+sFiorano||IT||4454|1081|Q|
+sFiruzkuh||IR||3576|5277|Q|
+sFishtown||US||3997|-7514|Q|
+sFlakièdougou||CI||848|-313|Q|
+sFlers||FR||4874|-57|Q|
+sFloirac||FR||4483|-53|Q|
+sFloral Park||US||4072|-7370|Q|
+sFloreşti||MD||4789|2829|Q|
+sFlowing Wells||US||3229|-11101|Q|
+sFléron||BE||5062|568|Q|
+sFlórina||GR||4078|2141|Q|
+sFoley||US||3041|-8768|Q|
+sFomboni||KM||-1229|4374|Q|
+sFontarrón||ES||4040|-365|Q|
+sFonte Boa||BR||-251|-6609|Q|
+sFontenay-le-Comte||FR||4647|-81|Q|
+sFootscray||AU||-3780|14490|Q|
+sFords||US||4053|-7432|Q|
+sForest Heights||CA|Ontario|4342|-8052|Q|
+sForio||IT||4074|1386|Q|
+sFormosa da Serra Negra||BR||-644|-4619|Q|
+sFornacelle||IT||4392|1104|Q|
+sForssa||FI||6081|2362|Q|
+sFort Hunt||US||3873|-7706|Q|
+sFort Leonard Wood||US||3771|-9216|Q|
+sFort Thomas||US||3908|-8445|Q|
+sFort William||GB||5682|-511|Q|
+sFortim||BR||-445|-3780|Q|
+sFortress Hill||HK||2229|11419|Q|
+sFortuna||BR||-573|-4416|Q|
+sFos-sur-Mer||FR||4344|494|Q|
+sFour Corners||US|Oregon|4493|-12298|Q|
+sFouriesburg||ZA||-2862|2821|Q|
+sFraccionamiento Ciudad Olmeca||MX||1815|-9455|Q|
+sFrankenberg||DE|Hessen|5106|880|Q|
+sFrankford||US|Maryland|3933|-7654|Q|
+sFrankfort||US|Indiana|4028|-8651|Q|
+sFrattaminore||IT||4096|1427|Q|
+sFrecheirinha||BR||-376|-4082|Q|
+sFrederikssund||DK||5584|1207|Q|
+sFreiberg am Neckar||DE||4893|920|Q|
+sFreilassing||DE||4784|1298|Q|
+sFremont||US|Ohio|4135|-8312|Q|
+sFresno||CO||515|-7504|Q|
+sFriern Barnet||GB||5161|-16|Q|
+sFrinton-on-Sea||GB||5183|124|Q|
+sFrischgewaagd||ZA||-2739|3095|Q|
+sFrohnau||DE||5263|1329|Q|
+sFront Royal||US||3892|-7819|Q|
+sFrutillar||CL||-4112|-7306|Q|
+sFu Cheong Estate||HK||2233|11415|Q|
+sFudong||CN||2312|10000|Q|
+sFukawa||JP||3585|14015|Q|
+sFurzedown||GB||5142|-15|Q|
+sFuyong||CN||2267|11382|Q|
+sFót||HU||4762|1919|Q|
+sFüssen||DE||4757|1070|Q|
+sFairburn||US||3357|-8458|P|
+sFairview||US|New Jersey|4081|-7400|P|
+sFalchera||IT||4512|770|P|
+sFallowfield||GB||5344|-222|P|
+sFalls Church||US||3888|-7717|P|
+sFallsburg||US||4173|-7460|P|
+sFamenin||IR||3512|4897|P|
+sFannuj||IR||2658|5964|P|
+sFaradonbeh||IR||3201|5121|P|
+sFarap||TM||3917|6361|P|
+sFarato||GM||1340|-1422|P|
+sFarrukhnagar||IN|Haryana|2845|7682|P|
+sFatehgarh||IN||2736|7963|P|
+sFawkner||AU||-3772|14497|P|
+sFayroz Koh||AF||3452|6525|P|
+sFeatherstone||GB|Staffordshire|5264|-209|P|
+sFederación||AR||-3099|-5792|P|
+sFehmarn||DE||5444|1119|P|
+sFelixlândia||BR||-1876|-4490|P|
+sFeliz||BR||-2945|-5131|P|
+sFeltre||IT||4602|1190|P|
+sFene||ES||4345|-815|P|
+sFenghuang||CN|Çongçing|3140|10951|P|
+sFengsheng||CN||2953|10693|P|
+sFereydunshahr||IR||3294|5012|P|
+sFergus Falls||US||4628|-9608|P|
+sFerndale||US|Vaşington|4885|-12259|P|
+sFeucht||DE||4938|1121|P|
+sFgura||MT||3587|1451|P|
+sFigline Valdarno||IT||4362|1147|P|
+sFilomeno Mata||MX||2020|-9770|P|
+sFinneytown||US||3920|-8452|P|
+sFinspång||SE||5871|1577|P|
+sFiorenzuola d'Arda||IT||4492|991|P|
+sFisantekraal||ZA||-3379|1871|P|
+sFish Hawk||US||2785|-8221|P|
+sFitzroy North||AU||-3779|14498|P|
+sFive Forks||US||3480|-8223|P|
+sFlitwick||GB||5200|-49|P|
+sFlores de Goiás||BR||-1446|-4704|P|
+sFlorida City||US||2545|-8048|P|
+sFlémalle-Grande||BE||5061|548|P|
+sFlórida Paulista||BR||-2161|-5117|P|
+sForest City||US|Florida|2867|-8144|P|
+sForest Hill||GB||5145|-4|P|
+sForest Hill||US||3267|-9727|P|
+sForest Hill North||CA||4370|-7943|P|
+sForest Park||US|Illinois|4188|-8781|P|
+sForfar||GB||5664|-289|P|
+sForrest City||US||3501|-9079|P|
+sForrestfield||AU||-3198|11601|P|
+sForster||AU||-3218|15252|P|
+sFort Campbell North||US||3665|-8746|P|
+sFort Carson||US||3874|-10479|P|
+sFort Drum||US||4406|-7576|P|
+sFort Mill||US||3501|-8095|P|
+sFort Payne||US||3444|-8572|P|
+sFort Saskatchewan||CA||5370|-11321|P|
+sFortaleza dos Nogueiras||BR||-696|-4618|P|
+sFostoria||US||4116|-8342|P|
+sFourmies||FR||5002|405|P|
+sFoxrock||IE||5327|-617|P|
+sFoča||BA||4351|1878|P|
+sFraccionamiento Geovillas los Pinos||MX||1922|-9623|P|
+sFraga||ES||4152|35|P|
+sFraile Pintado||AR||-2394|-6480|P|
+sFrancofonte||IT||3722|1487|P|
+sFraneker||NL||5319|554|P|
+sFrankenberg||DE|Saksonya|5091|1304|P|
+sFranklin Park||US|New Jersey|4044|-7454|P|
+sFranklin Park||US|Pensilvanya|4058|-8009|P|
+sFraser||US||4254|-8295|P|
+sFray Luis A. Beltrán||AR||-3279|-6073|P|
+sFrederiksværk||DK||5597|1202|P|
+sFrei Miguelinho||BR||-794|-3591|P|
+sFrei Paulo||BR||-1055|-3753|P|
+sFreienbach||CH||4721|876|P|
+sFrenchs Forest||AU||-3375|15122|P|
+sFreyming-Merlebach||FR||4915|678|P|
+sFrimley||GB||5132|-75|P|
+sFritzlar||DE||5113|928|P|
+sFronteira||BR||-2027|-4920|P|
+sFruita||US||3916|-10873|P|
+sFruitville||US||2733|-8246|P|
+sFucecchio||IT||4373|1080|P|
+sFuhlsbüttel||DE||5363|1002|P|
+sFujimi||JP||3590|13825|P|
+sFujisaki||JP||4065|14050|P|
+sFuk Loi||HK||2237|11411|P|
+sFuke||JP||3432|13515|P|
+sFullerton||US|Pensilvanya|4063|-7547|P|
+sFulton||US|Missouri|3885|-9195|P|
+sFulu||CN|Çongçing|2961|10613|P|
+sFunes||AR||-3292|-6081|P|
+sFuraydis||IL||3260|3495|P|
+sFurukawamen||JP||3324|12965|P|
+sFutrono||CL||-4013|-7239|P|
+sFălești||MD||4758|2771|P|
+sFagersta||SE||6000|1579|O|
+sFagnano Olona-Bergoro||IT||4567|886|O|
+sFagundes||BR||-736|-3578|O|
+sFairfax Station||US||3880|-7733|O|
+sFairfield||CA|Britanya Kolumbiyası|4842|-12335|O|
+sFairfield||CA|Britanya Kolumbiyası|4907|-12232|O|
+sFairfield||US|Alabama|3349|-8691|O|
+sFairfield West||AU||-3387|15092|O|
+sFall River||CA||4482|-6362|O|
+sFameck||FR||4930|611|O|
+sFangda Town||CN||2256|11397|O|
+sFarciennes||BE||5043|454|O|
+sFaridnagar||IN||2877|7763|O|
+sFarmersville||US||3630|-11921|O|
+sFarnham||CA||4528|-7298|O|
+sFaruj||IR||3723|5822|O|
+sFavona||NZ||-3693|17480|O|
+sFaxinal dos Guedes||BR||-2685|-5226|O|
+sFeatherstone||GB|Wakefield|5368|-136|O|
+sFederal Heights||US||3985|-10500|O|
+sFelsberg||DE||5114|942|O|
+sFengdie||CN||3381|10425|O|
+sFenglai||CN||2940|10730|O|
+sFengxiang||CN|Kansu|3290|10531|O|
+sFenton||US||4280|-8370|O|
+sFerentino||IT||4169|1326|O|
+sFernandina Beach||US||3067|-8146|O|
+sFernando Falcão||BR||-615|-4490|O|
+sFernway||US||4069|-8013|O|
+sFestus||US||3822|-9040|O|
+sFeuchtwangen||DE||4916|1034|O|
+sFiano Romano||IT||4216|1259|O|
+sFicarazzi||IT||3809|1346|O|
+sFigeac||FR||4461|203|O|
+sFigtree||AU|Yeni Güney Galler|-3444|15086|O|
+sFigtree||AU|Yeni Güney Galler|-2846|15289|O|
+sFiguig||MA||3211|-123|O|
+sFinkenwerder||DE||5353|986|O|
+sFirestone||US||4011|-10494|O|
+sFlagstaff||ZA||-3108|2950|O|
+sFlaxmere||NZ||-3962|17678|O|
+sFlorange||FR||4932|612|O|
+sFlorennes||BE||5025|461|O|
+sFlores Costa Cuca||GT||1463|-9186|O|
+sFloresta Azul||BR||-1486|-3966|O|
+sFlorestópolis||BR||-2286|-5139|O|
+sFlorham Park||US||4079|-7439|O|
+sFlöha||DE||5086|1307|O|
+sFløng||DK||5566|1219|O|
+sFontenay-le-Fleury||FR||4881|205|O|
+sFoothill Ranch||US||3369|-11766|O|
+sForest Hill||AU||-3783|14518|O|
+sForest Hill South||CA||4369|-7941|O|
+sForestville||US|Maryland|3885|-7687|O|
+sForrest Hill||NZ||-3676|17475|O|
+sFort Atkinson||US||4293|-8884|O|
+sFort Liberté||HT||1966|-7184|O|
+sFort Madison||US||4063|-9132|O|
+sFort Morgan||US||4025|-10380|O|
+sFort Richmond||CA||4979|-9714|O|
+sFortuna||US||4060|-12416|O|
+sFour Corners||US|Teksas|2967|-9566|O|
+sFoya||CN||3344|10527|O|
+sFoz do Douro||PT||4115|-867|O|
+sFrancheville||FR||4574|476|O|
+sFrank Sound||KY||1930|-8118|O|
+sFranklin||US|Ohio|3956|-8430|O|
+sFranklin Lakes||US||4102|-7421|O|
+sFraserburgh||GB||5769|-202|O|
+sFrasnes-lez-Buissenal||BE||5067|362|O|
+sFrederick||US|Colorado|4010|-10494|O|
+sFredericksburg||US|Teksas|3028|-9887|O|
+sFredonia||US||4244|-7933|O|
+sFreehold||US||4026|-7427|O|
+sFreelandgunj||IN||2284|7424|O|
+sFreeport||US|Teksas|2895|-9536|O|
+sFresia||CL||-4115|-7342|O|
+sFriedland||DE|Aşağı Saksonya|5142|992|O|
+sFriedrichsthal||DE||4933|710|O|
+sFryanovo||RU||5613|3845|O|
+sFuensalida||ES||4005|-421|O|
+sFuente Palmera||ES||3770|-510|O|
+sFuguo||CN||2970|10605|O|
+sFuldatal||DE||5138|957|O|
+sFulkumari||IN||2352|9150|O|
+sFulton||US|New York|4332|-7642|O|
+sFung Tak Estate||HK||2234|11420|O|
+sFurther Ground||KY||1934|-8120|O|
+sFutaba||JP||3560|13972|O|
+sFutian||CN|Guangdong|2252|11406|O|
+sFuvahmulah||MV||-30|7342|O|
+sFátima||PT||3962|-865|O|
+sFürth||DE|Hessen|4965|878|O|
+sFair Oak||GB||5096|-130|N|
+sFairfield||US|Iowa|4101|-9196|N|
+sFairmont||US|Minnesota|4365|-9446|N|
+sFairmount||US|Pensilvanya|3997|-7518|N|
+sFairmount||US|New York|4305|-7624|N|
+sFairview||US|Teksas|3316|-9663|N|
+sFairview||US|Kaliforniya|3768|-12205|N|
+sFairview||US|Oregon|4554|-12243|N|
+sFairview Shores||US||2859|-8139|N|
+sFalaise||FR||4889|-20|N|
+sFalan||CO||512|-7495|N|
+sFalconridge||CA||5110|-11394|N|
+sFalkenstein||DE||5048|1237|N|
+sFallston||US||3951|-7641|N|
+sFamões||PT||3879|-921|N|
+sFanba||CN||3273|10511|N|
+sFandrandava||MG||-2152|4725|N|
+sFantino||DO||1912|-7030|N|
+sFarah||IN||2732|7776|N|
+sFarakhpur||IN||3013|7724|N|
+sFarasan||SA||1670|4212|N|
+sFarim||GW||1248|-1522|N|
+sFarkhar||AF||3657|6986|N|
+sFarmington||US|Michigan|4246|-8338|N|
+sFarnborough||GB|Bromley|5136|7|N|
+sFate||US||3294|-9638|N|
+sFavaro Veneto||IT||4550|1228|N|
+sFehrbellin||DE||5281|1276|N|
+sFehérgyarmat||HU||4798|2252|N|
+sFeldkirchen-Westerham||DE||4791|1184|N|
+sFelipe Carrillo Puerto||MX|Michoacán|1916|-10271|N|
+sFeliz Natal||BR||-1239|-5492|N|
+sFengmu||CN||3025|10848|N|
+sFercal||BR||-1559|-4788|N|
+sFernwood||CA||4843|-12334|N|
+sFernán-Núñez||ES||3767|-473|N|
+sFerros||BR||-1923|-4302|N|
+sFerryhill||GB||5468|-155|N|
+sFervedouro||BR||-2073|-4228|N|
+sFeyzin||FR||4567|486|N|
+sFiassé||CI||616|-364|N|
+sFife||US||4724|-12236|N|
+sFiladelfia||CO||530|-7556|N|
+sFilipeştii de Pădure||RO||4500|2575|N|
+sFinale Emilia||IT||4483|1129|N|
+sFinale Ligure||IT||4417|834|N|
+sFingeshwar||IN||2097|8204|N|
+sFinike||TR|Antalya|3630|3014|N|
+sFirminópolis||BR||-1658|-5030|N|
+sFiruraq||IR||3858|4484|N|
+sFitzgerald||US||3171|-8325|N|
+sFitzroy||AU||-3780|14498|N|
+sFiuggi||IT||4180|1322|N|
+sFiume Veneto||IT||4593|1274|N|
+sFiumefreddo Sicilia||IT||3779|1521|N|
+sFive Dock||AU||-3387|15113|N|
+sFiľakovo||SK||4827|1982|N|
+sFlagstaff Hill||AU||-3505|13858|N|
+sFlat Rock||US||4210|-8329|N|
+sFlawil||CH||4741|918|N|
+sFlekkefjord||NO||5830|666|N|
+sFleury-Mérogis||FR||4864|236|N|
+sFlexeiras||BR|Alagoas|-1033|-3631|N|
+sFloleu||CI||684|-813|N|
+sFlorentino Ameghino||AR||-3484|-6247|N|
+sFloresta||BR|Paraná|-2361|-5208|N|
+sFlorânia||BR||-613|-3682|N|
+sFlorø||NO||6160|503|N|
+sFlossmoor||US||4154|-8768|N|
+sFoix||FR||4297|161|N|
+sFondettes||FR||4740|60|N|
+sFontaine-lès-Dijon||FR||4734|502|N|
+sFontoura Xavier||BR||-2898|-5235|N|
+sForest||US|Virjinya|3736|-7929|N|
+sForest Acres||US||3402|-8099|N|
+sForestdale||US||3357|-8690|N|
+sForestville||US|Ohio|3908|-8434|N|
+sForlimpopoli||IT||4419|1213|N|
+sForres||GB||5761|-362|N|
+sFort George G Mead Junction||US||3913|-7679|N|
+sFort Knox||US||3789|-8596|N|
+sFort Lee||US|Virjinya|3725|-7733|N|
+sFort Meade||US|Maryland|3911|-7674|N|
+sFort Oglethorpe||US||3495|-8526|N|
+sFort Polk South||US||3105|-9322|N|
+sFort Salonga||US||4091|-7330|N|
+sFortitude Valley||AU||-2746|15303|N|
+sFosses||FR||4910|251|N|
+sFosses-la-Ville||BE||5040|470|N|
+sFoum Zguid||MA||3009|-687|N|
+sFox Lake||US||4240|-8818|N|
+sFoz||ES||4357|-725|N|
+sFraccionamiento Lomas de Ahuatlán||MX||1895|-9926|N|
+sFraccionamiento la Trinidad||MX||1983|-9908|N|
+sFrancos||PT||4117|-864|N|
+sFrankfort Square||US||4152|-8780|N|
+sFredensborg||DK||5598|1240|N|
+sFrenštát pod Radhoštěm||CZ||4955|1821|N|
+sFriedeburg||DE||5345|783|N|
+sFriedrichstadt||DE|Saksonya|5106|1371|N|
+sFriendly||US||3875|-7698|N|
+sFrodsham||GB||5329|-273|N|
+sFronteiras||BR||-709|-4062|N|
+sFrýdlant nad Ostravicí||CZ||4959|1836|N|
+sFuente-Álamo de Murcia||ES||3772|-117|N|
+sFullview Garden||HK||2226|11425|N|
+sFultondale||US||3360|-8679|N|
+sFunado||JP||3579|13968|N|
+sFundão||PT||4014|-750|N|
+sFurth im Wald||DE||4931|1284|N|
+sFurtwangen||DE||4805|821|N|
+sFuzeta||PT||3705|-775|N|
+sFársala||GR||3929|2238|N|
+sFørde||NO||6145|586|N|
+sFürstenau||DE||5252|768|N|
+sFabens||US||3150|-10616|M|
+sFair Oaks||US|Georgia|3392|-8454|M|
+sFair Plain||US||4209|-8646|M|
+sFairdale||US||3811|-8576|M|
+sFairfax||US|Kaliforniya|3799|-12259|M|
+sFairless Hills||US||4018|-7486|M|
+sFairview||CA|Yeni İskoçya|4465|-6364|M|
+sFairview||US|Tennessee|3598|-8712|M|
+sFairwood||US|Vaşington|4777|-11742|M|
+sFakenham||GB||5283|85|M|
+sFaldera||DE||5406|995|M|
+sFalkenberg||DE||5159|1324|M|
+sFallon||US||3947|-11878|M|
+sFalmey||NE||1260|285|M|
+sFalmouth||JM||1849|-7766|M|
+sFang||TH||1992|9921|M|
+sFanwood||US||4064|-7438|M|
+sFaraba||CI||865|-625|M|
+sFariq al Hitmi||QA||2529|5153|M|
+sFarmingdale||US||4073|-7345|M|
+sFarmville||US||3730|-7839|M|
+sFaro||BR||-217|-5674|M|
+sFarra di Soligo||IT||4591|1212|M|
+sFastovetskaya||RU||4592|4016|M|
+sFateh Nangal||IN||3195|7532|M|
+sFateh Pur Beri||IN||2846|7718|M|
+sFazeley||GB||5261|-170|M|
+sFeira Nova do Maranhão||BR||-696|-4669|M|
+sFelsőrákos||HU||4750|1916|M|
+sFengwang||CN||3464|10599|M|
+sFern Park||US||2865|-8135|M|
+sFerney-Voltaire||FR||4626|611|M|
+sFerny Hills||AU||-2740|15294|M|
+sFerrandina||IT||4050|1645|M|
+sFerreiros||PT||4135|-855|M|
+sFetcham||GB||5129|-36|M|
+sFeurs||FR||4573|423|M|
+sFieni||RO||4513|2542|M|
+sFigueira||BR||-2385|-5040|M|
+sFiladélfia||BR|Tocantins|-734|-4749|M|
+sFilipeştii de Târg||RO||4498|2578|M|
+sFinkenstein am Faaker See||AT||4656|1387|M|
+sFino Mornasco||IT||4574|905|M|
+sFirebaugh||US||3686|-12046|M|
+sFiruzabad||IR|Tahran Eyaleti|3555|5148|M|
+sFisksätra||SE||5929|1825|M|
+sFiães||PT||4099|-853|M|
+sFleetville||GB||5175|-31|M|
+sFlemington||AU||-3779|14493|M|
+sFletcher||US||3543|-8250|M|
+sFlexeiras||BR|Alagoas|-920|-3578|M|
+sFlieden||DE||5042|957|M|
+sFloreat||AU||-3194|11579|M|
+sFlorence||US|Oregon|4398|-12410|M|
+sFlorestal||BR||-1989|-4443|M|
+sFlorida||CL||-3682|-7266|M|
+sFloris||US||3894|-7741|M|
+sFlorstadt||DE||5032|887|M|
+sFlowood||US||3231|-9014|M|
+sFlushing||US||4306|-8385|M|
+sFojnica||BA||4396|1790|M|
+sFolsom||US|Pensilvanya|3989|-7533|M|
+sFonde Elimane||MR||1632|-1392|M|
+sFonsorbes||FR||4354|123|M|
+sFontaine-l'Évêque||BE||5041|432|M|
+sForbes||AU||-3338|14801|M|
+sFord Island||US||2135|-15796|M|
+sForest Hills||CA|Yeni İskoçya|4468|-6349|M|
+sForestville||AU||-3377|15121|M|
+sFormosa do Oeste||BR||-2429|-5331|M|
+sFormoso||BR||-1495|-4623|M|
+sForst||DE|Baden-Württemberg|4916|858|M|
+sFort Bliss||US||3181|-10641|M|
+sFort Dix||US||4003|-7462|M|
+sFort Frances||CA||4862|-9340|M|
+sFort Irwin||US||3526|-11668|M|
+sFort Lee||US|Virjinya|3750|-7734|M|
+sFort Lupton||US||4008|-10481|M|
+sFort Mitchell||US||3906|-8455|M|
+sFort Riley North||US||3911|-9681|M|
+sFort Scott||US||3784|-9471|M|
+sFort Stockton||US||3089|-10288|M|
+sFort Valley||US||3255|-8389|M|
+sForte dei Marmi||IT||4396|1017|M|
+sFortuna||ES||3818|-113|M|
+sFouesnant||FR||4789|-401|M|
+sFougamou||GA||-122|1058|M|
+sFountain Inn||US||3469|-8220|M|
+sFour Corners||US|Maryland|3902|-7701|M|
+sFraccionamiento Misión del Valle||MX||1977|-10112|M|
+sFrancisco Alves||BR||-2407|-5385|M|
+sFrancisco Santos||BR||-699|-4114|M|
+sFrancisville||US||3911|-8472|M|
+sFranklin||US|Kentucky|3672|-8658|M|
+sFranklin||US|Virjinya|3668|-7692|M|
+sFranklin||US|New Hampshire|4344|-7165|M|
+sFrankton Junction||NZ||-3780|17527|M|
+sFray Luis Beltrán||AR|Mendoza eyaleti|-3301|-6866|M|
+sFreamunde||PT||4129|-834|M|
+sFreckleton||GB||5375|-286|M|
+sFreetown||US||4177|-7103|M|
+sFrei Inocêncio||BR||-1856|-4191|M|
+sFreisen||DE||4955|725|M|
+sFreistadt||AT||4851|1450|M|
+sFremantle||AU||-3206|11575|M|
+sFrenchville||AU||-2335|15054|M|
+sFreshwater||AU||-3378|15129|M|
+sFreshwater||GB||5068|-153|M|
+sFresnes-sur-Escaut||FR||5043|358|M|
+sFreyre||AR||-3116|-6210|M|
+sFreystadt||DE||4920|1133|M|
+sFrickenhausen||DE||4859|936|M|
+sFriedrichstadt||DE|Saksonya-Anhalt|5189|1267|M|
+sFrielendorf||DE||5097|932|M|
+sFriesdorf||DE||5070|713|M|
+sFrignano||IT||4100|1418|M|
+sFrohburg||DE||5106|1256|M|
+sFrostburg||US||3966|-7893|M|
+sFruitvale||US||3908|-10850|M|
+sFujita||JP||3788|14055|M|
+sFukaura||JP||4064|13993|M|
+sFuller Heights||US||2791|-8200|M|
+sFurze Platt||GB||5154|-74|M|
+sFushou||CN||2927|10707|M|
+sFutian Residential District||CN||2252|11406|M|
+sFuveau||FR||4346|556|M|
+sFuyugi||JP||3610|13975|M|
+sFyodorov||KZ||5364|6270|M|
+sFürstenzell||DE||4852|1332|M|
+sFüzesabony||HU||4775|2042|M|
+sFaaborg||DK||5510|1024|L|
+sFabrègues||FR||4355|378|L|
+sFaina||BR||-1545|-5036|L|
+sFair Oaks Ranch||US||2975|-9864|L|
+sFairfield||AU|Victoria|-3778|14502|L|
+sFairfield||US|New Jersey|4088|-7431|L|
+sFairfield Glade||US||3600|-8489|L|
+sFairfield Heights||AU||-3386|15094|L|
+sFairlawn||US||4113|-8161|L|
+sFairview||US|Georgia|3495|-8528|L|
+sFairy Meadow||AU||-3439|15089|L|
+sFam El Hisn||MA||2902|-889|L|
+sFanzhuang||CN||3919|11734|L|
+sFara Gera d'Adda||IT||4556|954|L|
+sFaringdon||GB||5166|-159|L|
+sFarmington||US|Arkansas|3604|-9425|L|
+sFarr West||US||4130|-11203|L|
+sFarébersviller||FR||4912|687|L|
+sFasham||IR||3593|5153|L|
+sFaverges||FR||4575|629|L|
+sFaxinal do Soturno||BR||-2957|-5344|L|
+sFayetteville||US|Tennessee|3515|-8657|L|
+sFazendas de Almeirim||PT||3918|-857|L|
+sFaßberg||DE||5290|1017|L|
+sFegyvernek||HU||4727|2053|L|
+sFeignies||FR||5030|392|L|
+sFeijenoord||NL||5191|451|L|
+sFelda Gugusan Adela||MY||148|10418|L|
+sFeldru||RO||4728|2460|L|
+sFelida||US||4571|-12271|L|
+sFelisburgo||BR||-1664|-4076|L|
+sFelsőzsolca||HU||4810|2087|L|
+sFengtai||CN||3956|11775|L|
+sFengyan||CN||2930|10715|L|
+sFengzhou||CN||2496|11853|L|
+sFermignano||IT||4369|1265|L|
+sFermoy||IE||5214|-828|L|
+sFerndale||GB||5166|-345|L|
+sFerreira Gomes||BR||86|-5118|L|
+sFerreiras||PT||3713|-824|L|
+sFetsund||NO||5992|1116|L|
+sFiesso||IT||4542|1203|L|
+sFilandia||CO||467|-7566|L|
+sFiley||GB||5421|-29|L|
+sFilothéi||GR||3803|2378|L|
+sFircrest||US||4724|-12252|L|
+sFirgas||ES||2811|-1556|L|
+sFirhouse||IE||5328|-634|L|
+sFishersville||US||3810|-7897|L|
+sFittja||SE||5925|1786|L|
+sFlatwoods||US||3852|-8272|L|
+sFlein||DE||4910|921|L|
+sFlen||SE||5906|1659|L|
+sFlero||IT||4548|1018|L|
+sFleurance||FR||4385|66|L|
+sFlinders||AU||-3458|15086|L|
+sFlintbek||DE||5425|1007|L|
+sFlogsta||SE||5985|1760|L|
+sFloreffe||BE||5043|476|L|
+sFloresville||US||2913|-9816|L|
+sFloreşti||RO|Cluj|4675|2349|L|
+sFloreşti||RO|Prahova ili|4505|2578|L|
+sFlowery Branch||US||3419|-8393|L|
+sFockbek||DE||5431|960|L|
+sFolcroft||US||3989|-7528|L|
+sFolha Fede||ST||28|668|L|
+sFonavi||PE||-1403|-7574|L|
+sFontaines-sur-Saône||FR||4584|484|L|
+sForest City||US|Kuzey Karolina|3533|-8187|L|
+sForest Glen||US||3901|-7705|L|
+sForest Hills||US|Pensilvanya|4042|-7985|L|
+sForest Lawn||CA||5104|-11397|L|
+sFormigueiro||BR||-3000|-5350|L|
+sForshaga||SE||5953|1348|L|
+sFort Belvoir||US||3871|-7715|L|
+sFort Bragg||US|Kaliforniya|3945|-12381|L|
+sFort Lincoln||US||3892|-7696|L|
+sFort Myers Beach||US||2645|-8195|L|
+sFort Pierce North||US||2747|-8036|L|
+sFossombrone||IT||4369|1281|L|
+sFouillard||FR||4816|-158|L|
+sFoum Jam'a||MA||3196|-698|L|
+sFoundiougne||SN||1412|-1647|L|
+sFouquières-lès-Lens||FR||5043|291|L|
+sFox Point||US||4316|-8790|L|
+sFraccionamiento Colinas del Sol||MX||1937|-9974|L|
+sFrancisco Badaró||BR||-1699|-4235|L|
+sFrancisco I. Madero||MX|Nayarit|2158|-10482|L|
+sFranklin||AU||-3520|14914|L|
+sFranklin||US|Louisiana|2980|-9150|L|
+sFrasin||RO||4753|2580|L|
+sFrastanz||AT||4722|963|L|
+sFreeland||US||4353|-8412|L|
+sFregene||IT||4185|1220|L|
+sFreyung||DE||4881|1355|L|
+sFriedland||DE|Mecklenburg-Vorpommern|5367|1355|L|
+sFriedrichroda||DE||5086|1057|L|
+sFrouard||FR||4876|613|L|
+sFrouzins||FR||4351|133|L|
+sFrutigen||CH||4659|765|L|
+sFrýdlant||CZ||5092|1508|L|
+sFubao||CN||2252|11405|L|
+sFuente del Maestre||ES||3853|-645|L|
+sFuentes de Andalucía||ES||3746|-535|L|
+sFuhua||CN||2259|11389|L|
+sFunafuti||TV||-852|17919|L|
+sFundulea||RO||4447|2652|L|
+sFurnace Green||GB||5111|-17|L|
+sFéres||GR||4089|2617|L|
+sFürstenberg||DE||5319|1315|L|
+sFürstenfeld||AT||4705|1608|L|
+sFüzesgyarmat||HU||4710|2122|L|
+sFăget||RO||4585|2218|L|
+sFELDA Maokil||MY||230|10297|K|
+sFELDA Soeharto||MY||368|10139|K|
+sFabbrico||IT||4487|1081|K|
+sFaber Hills||SG||132|10376|K|
+sFacobly||CI||739|-738|K|
+sFadiadougou||CI||870|-662|K|
+sFair Haven||US||4036|-7404|K|
+sFairhaven||CA||5212|-10673|K|
+sFairlight||AU||-3380|15127|K|
+sFairmount||US|Massachusetts|4225|-7111|K|
+sFairport||US||4310|-7744|K|
+sFairview||US|New York|4172|-7392|K|
+sFalam||MM||2291|9368|K|
+sFalcon Heights||US||4499|-9317|K|
+sFaliraki||GR||3634|2820|K|
+sFarmahin||IR||3450|4968|K|
+sFarnham Royal||GB||5154|-62|K|
+sFarrokhabad||IR||3572|5091|K|
+sFaruq||IR||2996|5305|K|
+sFarward Kahuta||IN||3388|7411|K|
+sFatehpur||PK|Azad Keşmir|3349|7411|K|
+sFatehpur Chaurasi||IN||2679|8027|K|
+sFatezh||RU||5209|3586|K|
+sFatikrai||IN||2418|9202|K|
+sFaulquemont||FR||4905|660|K|
+sFauske||NO||6726|1539|K|
+sFayt-lez-Manage||BE||5049|423|K|
+sFazenda Nova||BR||-1618|-5078|K|
+sFeira Nova||BR|Sergipe|-1026|-3731|K|
+sFeira da Mata||BR||-1421|-4428|K|
+sFelahiye||TR|Kayseri|3909|3557|K|
+sFeldioara||RO||4582|2560|K|
+sFeldkirchen||DE||4815|1173|K|
+sFelipe Guerra||BR||-560|-3770|K|
+sFellsmere||US||2777|-8060|K|
+sFenain||FR||5037|330|K|
+sFernandes Pinheiro||BR||-2541|-5055|K|
+sFernando Prestes||BR||-2126|-4869|K|
+sFerno||IT||4561|876|K|
+sFerny Grove||AU||-2740|15293|K|
+sFerrière-la-Grande||FR||5026|399|K|
+sFeytiat||FR||4581|133|K|
+sFiambalá||AR||-2767|-6762|K|
+sFiesso d'Artico||IT||4542|1203|K|
+sFigueirópolis||BR||-1213|-4917|K|
+sFiliatrá||GR||3716|2159|K|
+sFilipstad||SE||5971|1417|K|
+sFilmski Grad||RS||4476|2044|K|
+sFilottrano||IT||4344|1335|K|
+sFinderne||US||4056|-7458|K|
+sFindon||AU||-3490|13853|K|
+sFinley||US||4615|-11903|K|
+sFiruzeh||IR||3760|5879|K|
+sFischamend||AT||4812|1661|K|
+sFischbachau||DE||4772|1195|K|
+sFish Town||LR||520|-788|K|
+sFishvar||IR||2780|5368|K|
+sFismes||FR||4931|369|K|
+sFitzgibbon||AU||-2734|15303|K|
+sFiékon||CI||710|-685|K|
+sFlackwell Heath||GB||5160|-71|K|
+sFlers-en-Escrebieux||FR||5040|306|K|
+sFlin Flon||CA||5477|-10187|K|
+sFlinders View||AU||-2765|15277|K|
+sFlines-lez-Raches||FR||5042|318|K|
+sFlorenville||BE||4970|531|K|
+sFlorida||HN||1503|-8884|K|
+sFlorida||PR||1836|-6656|K|
+sFlénu||BE||5044|389|K|
+sFocuri||RO||4735|2722|K|
+sFoiano della Chiana||IT||4325|1182|K|
+sFoindu||SL||741|-1154|K|
+sFoios||ES||3953|-35|K|
+sFond du Sac||MU||-2005|5758|K|
+sFontanelas||PT||3885|-944|K|
+sFontaniva||IT||4564|1175|K|
+sFontanka||UA||4657|3086|K|
+sFonte Inês||CV||1689|-2498|K|
+sForbach||DE||4868|835|K|
+sForchies-la-Marche||BE||5044|432|K|
+sFordingbridge||GB||5093|-179|K|
+sForest||US|Mississippi|3236|-8947|K|
+sForest Grove||CA||5214|-10659|K|
+sForest Heights||CA|Alberta|5105|-11397|K|
+sForest Hills||CA|Ontario|4343|-8051|K|
+sForest Village Lakhipathar||IN||2745|9558|K|
+sFornacette||IT||4367|1059|K|
+sFort Meade||US|Florida|2775|-8180|K|
+sFort Myers Shores||US||2671|-8175|K|
+sFort Washington||US|Pensilvanya|4014|-7521|K|
+sFort Wright||US||3905|-8453|K|
+sFountainhead-Orchard Hills||US||3969|-7772|K|
+sFour Marks||GB||5111|-105|K|
+sFowler||US||3663|-11968|K|
+sFox Chapel||US||4051|-7988|K|
+sFoxborough||US||4207|-7125|K|
+sFoz do Sousa||PT||4110|-850|K|
+sFraccionamiento Arboledas San Ramón||MX||1909|-9616|K|
+sFraccionamiento Galaxia Tarímbaro||MX||1976|-10119|K|
+sFraccionamiento Metrópolis II||MX||1976|-10120|K|
+sFraccionamiento los Ángeles||MX||2319|-10633|K|
+sFrancisco Javier Mina||MX||2746|-11011|K|
+sFranck||AR||-3159|-6094|K|
+sFrankhuis||NL||5252|607|K|
+sFranklin||US|Pensilvanya|4140|-7983|K|
+sFrankston North||AU||-3812|14515|K|
+sFrantiškovy Lázně||CZ||5012|1235|K|
+sFraureuth||DE||5070|1235|K|
+sFray Luis Beltrán||AR|Río Negro eyaleti|-3931|-6576|K|
+sFrei Gaspar||BR||-1807|-4143|K|
+sFreirina||CL||-2851|-7108|K|
+sFrenkendorf||CH||4751|772|K|
+sFrescada||IT||4563|1224|K|
+sFriedrichsdorf||DE|Kuzey Ren-Vestfalya|5194|849|K|
+sFrimley Green||GB||5131|-73|K|
+sFristad||SE||5782|1301|K|
+sFruit Heights||US||4103|-11190|K|
+sFruitridge Pocket||US||3853|-12146|K|
+sFrumuşica||RO||4753|2690|K|
+sFrăteşti||RO||4397|2597|K|
+sFrătăuții Noi||RO||4794|2584|K|
+sFu Shan Estate||HK||2234|11421|K|
+sFuente Obejuna||ES||3827|-542|K|
+sFuente el Saz||ES||4063|-351|K|
+sFujisato||JP||3506|13674|K|
+sFulchur||IN||2144|8020|K|
+sFulham Gardens||AU||-3491|13851|K|
+sFully||CH||4614|711|K|
+sFulnek||CZ||4971|1790|K|
+sFulshear||US||2969|-9590|K|
+sFumel||FR||4450|97|K|
+sFundeni||RO||4438|2635|K|
+sFundy Albert||CA||4580|-6466|K|
+sFuping||CN||3077|10788|K|
+sFusignano||IT||4447|1196|K|
+sFussels Corner||US||2805|-8186|K|
+sFântânele||RO||4612|2138|K|
+sFärjestaden||SE||5665|1647|K|
+sFíliro||GR||4069|2300|K|
+sFómeque||CO||449|-7390|K|
+sFăcăeni||RO||4457|2790|K|
+sFălciu||RO||4630|2814|K|
+sFabero||ES||4277|-663|J|
+sFabrica di Roma||IT||4233|1230|J|
+sFaetano||SM||4393|1250|J|
+sFaifley||GB||5593|-439|J|
+sFairfield||US|Illinois|3838|-8836|J|
+sFairfield||US|Illinois|4222|-8806|J|
+sFairfield East||AU||-3387|15097|J|
+sFairvale||CA||4540|-6597|J|
+sFairwood||US|Maryland|3896|-7678|J|
+sFale old settlement||TK||-939|-17125|J|
+sFalmouth||AG||1703|-6178|J|
+sFalyonki||RU||5836|5159|J|
+sFaraoaní||RO||4643|2690|J|
+sFarrington||AI||1822|-6302|J|
+sFarrington||US||2133|-15787|J|
+sFartura do Piauí||BR||-948|-4279|J|
+sFelidhoo||MV||347|7355|J|
+sFells Point||US||3928|-7659|J|
+sFelnac||RO||4612|2115|J|
+sFelício dos Santos||BR||-1808|-4325|J|
+sFernie||CA||4950|-11507|J|
+sFig Tree||KN||1713|-6260|J|
+sFindimanou||CI||683|-408|J|
+sFiorentino||SM||4391|1246|J|
+sFiruzan||IR||3436|4812|J|
+sFisterra||ES||4290|-926|J|
+sFlat River||US||3785|-9052|J|
+sFletcher||AU||-3287|15164|J|
+sFloral City||US||2875|-8230|J|
+sFloriana||MT||3590|1451|J|
+sFlying Fish Cove||CX||-1042|10568|J|
+sFolkston||US||3083|-8201|J|
+sFonadhoo||MV||183|7350|J|
+sFontana||MT||3604|1424|J|
+sFontenay-Trésigny||FR||4871|287|J|
+sFonyód||HU||4674|1756|J|
+sForchtenberg||DE||4929|956|J|
+sForest Hills||US|Tennessee|3607|-8684|J|
+sForest Parish||GG||4943|-260|J|
+sForked River||US||3984|-7419|J|
+sFormello||IT||4206|1239|J|
+sFort Pierce South||US||2741|-8035|J|
+sFort Wellington||GY||639|-5760|J|
+sFort-Shevchenko||KZ||4451|5026|J|
+sForêt||BE||5058|570|J|
+sFossò||IT||4539|1205|J|
+sFoulayronnes||FR||4424|65|J|
+sFour Cross Roads||BB||1317|-5952|J|
+sFragagnano||IT||4043|1748|J|
+sFranciscópolis||BR||-1796|-4201|J|
+sFrankenmuth||US||4333|-8374|J|
+sFreren||DE||5249|754|J|
+sFrontera Corozal||MX||1681|-9088|J|
+sFruitland||US|Maryland|3832|-7562|J|
+sFruitland||US|Idaho|4401|-11692|J|
+sFrumuşani||RO||4430|2633|J|
+sFrumuşița||RO||4567|2807|J|
+sFudaba||JP||3345|13320|J|
+sFuerte Olimpo||PY||-2104|-5787|J|
+sFuglafjørður||FO||6224|-681|J|
+sFunadhoo||MV||615|7329|J|
+sFunagata||JP||3869|14032|J|
+sFundy-St. Martins||CA||4541|-6544|J|
+sFărcaşele||RO||4415|2443|J|

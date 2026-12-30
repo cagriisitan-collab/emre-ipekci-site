@@ -53,6 +53,7 @@ const ana = '--renk:var(--kirmizi);--kyz:var(--kirmizi-y);--c:url(#r-kirmizi)';
 const terimAdresi = (t) => `sozluk.html#${sade(t[0]).replace(/[^a-z0-9]+/g, '-')}`;
 const SIRA = ['D', 'K', 'H', 'R', 'M', 'P', 'T', 'Y', 'U', 'N', 'O', 'Q'];
 
+const YUKLE = ARACLAR.find((a) => a.dosya === 'konteyner-yukleme.html');
 const MENU = {
   yazilar: (v, L, ad, konu) => L.length && { boy: 50 + L.length * 84, html: kutu('ilgili', ad, konu ? konuKutu(konu) : kutuRenk('yazilar'), `<ul class="yan-liste">${L.map((y) => `<li><a ${v.git(v.adres(y[1]))} style="${r(y[2][0])}"><b>${kacir(y[0])}</b><time datetime="${y[3]}">${tarih(y[3])}</time></a></li>`).join('')}</ul>`, { koyu: !!konu && koyuYazi(v.gorunum?.konu?.[konu] || KONULAR[konu][2]) }) },
   haberler: (v, L, ad) => L.length && { boy: 50 + L.length * 92, html: kutu('haberler', ad, kutuRenk('haberler'), `<ul class="yan-liste yan-haber">${L.map((h) => `<li><a href="/haber/${h.kisa}/">${h.gorsel ? `<img src="${kacir(h.gorsel)}" alt="" loading="lazy" decoding="async" width="72" height="72">` : ''}<span><b>${kacir(h.baslik)}</b><time datetime="${h.tarih}">${tarih(h.tarih)}</time></span></a></li>`).join('')}</ul>`) },
@@ -62,7 +63,7 @@ const MENU = {
     const T = L.slice(0, 7); return { boy: 80 + Math.ceil(T.length / 1.7) * 44, html: kutu('terim', 'Geçen terimler', kutuRenk('sozluk'), `<ul class="yan-konu">${T.map((t) => `<li><a href="${terimAdresi(t)}" style="${r(t[3])}">${kacir(t[0])}</a></li>`).join('')}</ul>`) };
   },
   tercih: (v, simdi) => { const L = TERCIH.filter(([s]) => s !== simdi && v.yazi(s)).slice(0, 5); return L.length > 1 && { boy: 75 + L.length * 52, html: kutu('tercih', v.metin('ogrencib'), ana, `<ul class="yan-liste">${L.map(([s, ad]) => `<li><a ${v.git(v.adres(s))} style="${r('O')}"><b>${ad}</b></a></li>`).join('')}</ul>`) }; },
-  araclar: () => ({ boy: 455, html: kutu('araclar', 'Araçlar', kutuRenk('araclar'), `<a class="yan-arac" href="${ARACLAR[0].dosya}"><img src="varlik/gorsel/yukleme.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"><b>${ARACLAR[0].ad}</b><span>${ARACLAR[0].kisa}</span></a><ul class="yan-liste">${ARACLAR.slice(1).map((a) => `<li><a href="${a.dosya}"><b>${a.ad}</b></a></li>`).join('')}</ul>`) }),
+  araclar: () => ({ boy: 455, html: kutu('araclar', 'Araçlar', kutuRenk('araclar'), `<a class="yan-arac" href="${YUKLE.dosya}"><img src="varlik/gorsel/yukleme.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"><b>${YUKLE.ad}</b><span>${YUKLE.kisa}</span></a><ul class="yan-liste">${ARACLAR.filter((a) => a !== YUKLE).slice(0, 3).map((a) => `<li><a href="${a.dosya}"><b>${a.ad}</b></a></li>`).join('')}<li><a href="araclar.html"><b>Bütün araçlar</b></a></li></ul>`) }),
   konular: (v, tercihVar) => ({ boy: 380, html: kutu('konular', 'Konular', tercihVar ? kutuRenk('yazilar') : ana, `<ul class="yan-konu">${SIRA.map((k) => [k, v.konuSay(k)]).filter((x) => x[1]).map(([k, n]) => `<li><a href="yazilar.html#${KONULAR[k][1]}" style="${r(k)}">${KONULAR[k][0]} <span>${n}</span></a></li>`).join('')}</ul>`) }),
   sor: () => ({ boy: 180, html: kutu('sor', 'Soru sor', kutuRenk('soru'), '<div class="yan-ic"><p>Aklınıza takılan bir şey mi var?</p><p><a class="dugme petrol" href="soru-sor.html">Emre Hoca’ya sorun</a></p></div>', { etiket: 'section' }) }),
 };

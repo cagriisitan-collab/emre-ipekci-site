@@ -1,0 +1,1041 @@
+lYokohama Limanı|tokyo|JP||3545|13958|y|JPYOK
+sYangon||MM||1681|9616|w|
+sYokohama||JP||3543|13965|v|
+lAden Limanı||YE||1278|4495|u|YEADE
+lYangon Limanı||MM||1677|9617|u|MMRGN
+lYantai Limanı||CN||3755|12139|u|CNYNT
+lYingkou Limanı|anshan|CN||4068|12223|u|CNYIK
+sYunfu||CN||2293|11204|t|
+sYantai||CN|Şantung|3748|12144|s|
+sYancheng|yancheng jiangsu|CN||3336|12016|q|
+sYangzhou||CN|Jiangsu|3240|11944|q|
+sYekaterinburg|sverdlovsk|RU||5686|6062|q|
+sYinchuan||CN||3847|10627|q|
+sYiwu||CN||2932|12008|q|
+sErivan|yerevan|AM||4018|4451|p|
+sHeshan|yiyang;yiyang hunan|CN|Hunan|2857|11235|p|
+sYangjiang||CN||2186|11196|p|
+sYangpu||CN||3126|12152|p|
+sYaoundé||CM||387|1152|p|
+sYichang||CN||3071|11128|p|
+sYixing||CN||3136|11982|p|
+sYichun|yichun jiangxi|CN|Jiangxi|2783|11440|o|
+sYongzhou||CN||2642|11161|o|
+sYueyang||CN||2937|11309|o|
+sYulin|yulin guangxi|CN|Guangxi Zhuang Özerk Bölgesi|2263|11015|o|
+sYibin||CN||2876|10464|n|
+lMoha Limanı|al mukha|YE||1332|4325|m|YEMOK
+lWeihai Limanı|yantai|CN||3750|12210|m|CNWEG
+sYangquan||CN||3786|11356|m|
+lYokkaichi Limanı|nagoya|JP||3497|13663|m|JPYKK
+lYokosuka Limanı|yokosuka ko;yokohama|JP||3528|13967|m|JPYOS
+sYuncheng||CN||3502|11099|m|
+sYa'an||CN||2999|10300|l|
+sYaroslavl||RU||5763|3987|l|
+sYingkou||CN||4066|12223|l|
+sYan'an||CN||3660|10949|j|
+sYezd|yazd|IR||3190|5437|j|
+sYokosuka||JP||3528|13967|j|
+sYola||NG||921|1248|j|
+sYongji||CN||3487|11044|j|
+hAba Tenna Dejazmach Yilma Havalimanı|yilma;tenna;dejazmach;dire dawa|ET|Dire Dawa|962|4186|i|DIR
+hCalgary Havalimanı||CA||5112|-11401|i|YYC
+hDatong Yungang Havalimanı|yungang|CN||4006|11348|i|DAT
+hEdmonton Havalimanı||CA||5331|-11358|i|YEG
+lEl-Mukelle Limanı|al mukalla;mukalla|YE||1452|4912|i|YEZAM
+hFresno Yosemite Havalimanı|yosemite|US||3678|-11972|i|FAT
+hGolden Ring Yaroslavl Havalimanı|ring;yaroslavl;tunoshna|RU|Tunoshna|5756|4016|i|IAR
+hHalifax Havalimanı||CA||4488|-6351|i|YHZ
+lHudeyde Limanı|al ahmadi|YE||1483|4297|i|YEHOD
+hIndira Gandhi Havalimanı|gandhi;new delhi;yeni delhi|IN|Yeni Delhi|2856|7710|i|DEL
+hJenderal Ahmad Yani Havalimanı|ahmad;yani;semarang|ID|Semarang|-697|11037|i|SRG
+hJinan Yaoqiang Havalimanı|yaoqiang|CN||3686|11722|i|TNA
+hJohn C. Munro Hamilton Havalimanı|hamilton;munro|CA||4317|-7993|i|YHM
+hKelowna Havalimanı||CA||4996|-11938|i|YLW
+hKoltsovo Havalimanı|yekaterinburg|RU|Yekaterinburg|5674|6080|i|SVX
+hMontreal Havalimanı||CA||4547|-7374|i|YUL
+hNew York Stewart Havalimanı|newburgh;stewart;york|US|Newburgh|4150|-7411|i|SWF
+hOttawa Macdonald-Cartier Havalimanı|cartier;macdonald|CA||4532|-7567|i|YOW
+lPivdennıy Limanı|yuzhnyy|UA||4660|3102|i|UAYZE
+hPlaton Oyunsky Yakutsk Havalimanı|oyunsky;yakutsk|RU||6209|12977|i|YKS
+hPrince Abdulmohsen Bin Abdulaziz Havalimanı|yenbu;abdulmohsen;abdulaziz;yanbu|SA|Yenbu|2414|3806|i|YNB
+hQuebec Jean Lesage Havalimanı|jean;lesage|CA||4679|-7139|i|YQB
+hSaskatoon John G. Diefenbaker Havalimanı|diefenbaker|CA||5217|-10670|i|YXE
+hSt. John's Havalimanı||CA||4762|-5275|i|YYT
+hToronto Pearson Havalimanı|pearson|CA||4368|-7963|i|YYZ
+hVancouver Havalimanı||CA||4919|-12318|i|YVR
+hVictoria Havalimanı||CA||4865|-12343|i|YYJ
+hWindsor Havalimanı||CA||4228|-8296|i|YQG
+hWinnipeg Havalimanı||CA||4991|-9724|i|YWG
+lYahata Limanı||JP||3387|13082|i|JPYWT
+hYakubu Tali Havalimanı|tali;tamale|GH|Tamale|955|-87|i|TML
+hYancheng Nanyang Havalimanı|nanyang|CN||3343|12021|i|YNZ
+hYangon Havalimanı||MM||1691|9613|i|RGN
+sYangsan||KR||3534|12903|i|
+hYangyang Havalimanı|gonghang ro|KR|Gonghang-ro|3806|12867|i|YNY
+lYangzhou Limanı||CN||3227|11943|i|CNYZH
+hYantai Penglai Havalimanı|penglai|CN||3766|12098|i|YNT
+hYaoundé Nsimalen Havalimanı|nsimalen|CM||372|1155|i|NSI
+hYap Havalimanı|yap island|FM|Yap Island|950|13808|i|YAP
+lYarmouth Limanı|yarmouth harbour|GB||5070|-150|i|GBYMO
+lYatsushiro Limanı|yatsushiro ko|JP||3250|13053|i|JPYAT
+hYelizovo Havalimanı|petropavlovsk kamchatsky;petropavlovsk kamcatski|RU|Petropavlovsk-Kamçatski|5317|15845|i|PKC
+sYenagoa||NG||493|627|i|
+hYinchuan Hedong Havalimanı|hedong|CN||3832|10639|i|INC
+hYiwu Havalimanı|yiwu jinhua|CN||2934|12003|i|YIW
+sYogyakarta|yogyakarta city;kota yogyakarta|ID||-780|11036|i|
+hYogyakarta Havalimanı||ID||-791|11006|i|YIA
+lYonkers Limanı||US||4093|-7390|i|USYON
+lYstad Limanı||SE||5542|1382|i|SEYST
+hYujno-Sahalinsk Havalimanı|sahalinsk;yuzhno sakhalinsk|RU||4689|14272|i|UUS
+lYumurtalık (Ceyhan) Limanı||TR||3677|3579|i|TRYUM
+hYuncheng Yanhu Havalimanı|yanhu|CN||3512|11103|i|YCU
+sYunlong||CN|Jiangsu|3425|11725|i|
+sYunusobod||UZ||4137|6928|i|
+hZvartnots Havalimanı|erivan;yerevan|AM|Erivan|4015|4440|i|EVN
+sYangshuo||CN||2478|11049|h|
+sYanji||CN||4289|12950|h|
+sYeni Delhi|new delhi|IN||2862|7721|h|
+sYokkaichi||JP|Mie ili|3497|13662|h|
+sHami|yizhou|CN||4283|9351|g|
+sYamagata||JP||3823|14037|g|
+sYamato||JP||3547|13945|g|
+sYamoussoukro||CI||682|-528|g|
+sYanzhou||CN||3555|11683|g|
+sYao||JP||3462|13560|g|
+sYei||SS||409|3068|g|
+sYeosu||KR||3476|12766|g|
+sYoşkar-Ola|yoshkar ola;yaskar ola|RU||5664|4789|g|
+sYakutsk||RU||6203|12972|f|
+sYamuna Nagar||IN||3013|7728|f|
+sYanghang||CN||3137|12144|f|
+sYingtan||CN||2823|11700|f|
+sYintai||CN||3512|10910|f|
+sYishun New Town||SG||143|10383|f|
+sYongkang||TW||2302|12026|f|
+sYuci||CN||3768|11273|f|
+sYachiyo||JP|Chiba ili|3574|14012|e|
+sYamaguchi||JP||3418|13147|e|
+sYangcheng||CN||3000|10626|e|
+sYangju||KR||3783|12706|e|
+sYasenevo||RU||5561|3752|e|
+sYawnghwe||MM||2066|9693|e|
+sYenbu|yanbu;yanbu governorate|SA||2409|3806|e|
+sYongchuan||CN||2935|10589|e|
+sYonkers||US||4093|-7390|e|
+sYuen Long||HK||2245|11403|e|
+sYuen Long San Hui||HK||2243|11403|e|
+sYujno-Sahalinsk|yuzhno sakhalinsk|RU||4695|14274|e|
+sYangchun||CN||2217|11178|d|
+sYichun|yichun heilongjiang|CN|Heilongjiang|4772|12888|d|
+sYizhou||CN||2450|10867|d|
+sYonago||JP||3543|13333|d|
+sYong'an||CN|Çongçing|3102|10946|d|
+sYopal||CO||534|-7239|d|
+sYork||GB||5396|-108|d|
+sYuen Long Kau Hui||HK||2245|11403|d|
+sShache|yarkant county|CN||3842|7724|c|
+sYaizu||JP||3487|13832|c|
+sYavatmal||IN||2039|7813|c|
+sYevlah|yevlakh|AZ||4062|4715|c|
+sYuanlin||TW||2396|12058|c|
+sYuepu||CN||3143|12142|c|
+sYushu|gyegu|CN|Çinghay|3300|9701|c|
+sYushu||CN|Jilin|4483|12654|c|
+sEvpatorya|yevpatoriya;yevpatoria|UA||4520|3337|b|
+sYakeshi||CN||4928|12073|b|
+sYaritagua||VE||1008|-6912|b|
+sYautepec||MX||1888|-9907|b|
+sYelahanka||IN||1310|7760|b|
+sYelets||RU||5261|3851|b|
+sYen Vinh||VN||1867|10567|b|
+sYenangyaung||MM||2047|9487|b|
+sYeoju||KR||3730|12763|b|
+sYezhou||CN||3060|10972|b|
+sYidu||CN||3677|11842|b|
+sYono||JP|Saitama ili|3588|13963|b|
+sYoukaichi||JP||3512|13620|b|
+sYuxi||CN|Yünnan|2436|10254|b|
+sYuyao||CN||3005|12115|b|
+sYakima||US||4660|-12051|a|
+sYala||TH||654|10128|a|
+sYaroslavskiy||RU|Moskova Oblastı|5588|3772|a|
+sYashio||JP||3582|13984|a|
+sYasuj||IR||3067|5159|a|
+sYatou||CN||3716|12244|a|
+sYegoryevsk|yegor yevsk|RU||5538|3904|a|
+sYen Bai||VN||2172|10491|a|
+sYeysk||RU||4669|3828|a|
+sYeyuan||CN||3642|11850|a|
+sYilan|yilan city|TW||2476|12175|a|
+sYingge||TW||2496|12135|a|
+sYingqiu||CN||3653|11899|a|
+sYishui|yishui county|CN||3578|11863|a|
+sYokote||JP||3932|14055|a|
+sYonezawa||JP||3791|14012|a|
+sYotsukaido||JP||3565|14017|a|
+sYozgat||TR||3982|3480|a|
+sYulinshi|yulin|CN||3829|10974|a|
+sYuma||US||3273|-11462|a|
+sYunnanyi||CN||2542|10069|a|
+sYuzhou||CN||3415|11347|a|
+sYuzivskyi||UA||4800|3780|a|
+sYacuiba||BO||-2202|-6368|Z|
+sYadgir||IN||1677|7714|Z|
+sYalta||UA|Kırım Özerk Cumhuriyeti|4450|3417|Z|
+sYamatokoriyama||JP||3461|13577|Z|
+sYan Nawa||TH||1370|10054|Z|
+sYanggu||CN||3611|11578|Z|
+sYangliuqing||CN||3914|11700|Z|
+sYangp'yong||KR||3749|12749|Z|
+sYanjia||CN|Çongçing|2983|10700|Z|
+sYanta||CN||3624|11567|Z|
+sYawata||JP||3487|13570|Z|
+sYaxing||CN||1945|10926|Z|
+sYelabuga||RU||5576|5204|Z|
+sYen Hoa||VN||2102|10579|Z|
+sYenakiyeve||UA||4824|3820|Z|
+sYeongju||KR||3682|12863|Z|
+sYessentuki||RU||4405|4286|Z|
+sYima||CN||3474|11188|Z|
+sYingjiang||CN||2471|9794|Z|
+sYinma||CN||3666|11946|Z|
+sYinzhu||CN||3588|11998|Z|
+sYirga Alem|irgalem|ET||675|3842|Z|
+sYishan||CN||3622|11870|Z|
+sYoshikawa||JP||3589|13984|Z|
+sYotsuya||JP||3569|13972|Z|
+sYouhao||CN||4785|12884|Z|
+sYoussoufia||MA||3225|-853|Z|
+sYuanping||CN||3872|11276|Z|
+sYuanshang||CN||3677|12035|Z|
+sYudong||CN||2938|10652|Z|
+sYuktae-dong||KP||4002|12816|Z|
+sYunyang||CN||3345|11271|Z|
+sYurga||RU||5572|8489|Z|
+sYurihonjo||JP||3939|14006|Z|
+sYüksekova||TR|Hakkâri|3757|4429|Z|
+sYachimata||JP||3565|14032|Y|
+sYalova||TR||4066|2928|Y|
+sYamato-Takada||JP||3452|13575|Y|
+sYambol||BG||4248|2650|Y|
+sYame||JP||3323|13065|Y|
+sYan Besar||MY||580|10037|Y|
+sYanagawa||JP||3317|13040|Y|
+sYangambi||CD||77|2444|Y|
+sYangcun||CN||3936|11706|Y|
+sYanghe||CN|Ningxia Huizu Özerk Bölgesi|3828|10625|Y|
+sYangiyul||UZ||4111|6905|Y|
+sYangzhou||CN|Şensi|3322|10754|Y|
+sYanliang||CN||3466|10923|Y|
+sYanya|ioannina|GR||3966|2085|Y|
+sYaoji||CN||3407|11782|Y|
+sYaowan||CN||3418|11807|Y|
+sYazman||PK||2912|7174|Y|
+sYebaishou||CN||4140|11964|Y|
+sYendi||GH||944|-1|Y|
+sYicheng||CN||3170|11226|Y|
+sYilan||CN||4632|12956|Y|
+sYingshang Chengguanzhen||CN||3263|11627|Y|
+sYokota||JP||3575|13938|Y|
+sYongbei||CN||2665|10078|Y|
+sYongfeng||CN||2745|11217|Y|
+sYongning||CN|Guangxi Zhuang Özerk Bölgesi|2276|10848|Y|
+sYorba Linda||US||3389|-11781|Y|
+sYoungstown||US||4110|-8065|Y|
+sYouxi||CN||2921|10614|Y|
+sYuba City||US||3914|-12162|Y|
+sYucheng||CN||3493|11647|Y|
+sYukuhashi||JP||3373|13098|Y|
+sYumbo||CO||358|-7649|Y|
+sYunmen||CN||3008|10632|Y|
+sYunmeng Chengguanzhen||CN||3106|11377|Y|
+sYuxia||CN||3406|10863|Y|
+sYagoua||CM||1034|1523|X|
+sYamethin||MM||2043|9614|X|
+sYanam||IN||1673|8221|X|
+sYangtun||CN||3488|11688|X|
+sYantongshan||CN||4329|12601|X|
+sYartsevo||RU||5506|3270|X|
+sYashan||CN||2220|10994|X|
+sYasu||JP||3510|13602|X|
+sYecheon||KR||3666|12846|X|
+sYeongam||KR||3480|12670|X|
+sYeonggwang||KR||3528|12651|X|
+sYerba Buena||AR||-2681|-6530|X|
+sYergöğü|giurgiu|RO||4389|2596|X|
+sYigou||CN||3581|11432|X|
+sYingli||CN||3706|11881|X|
+sYokkaichi||JP|Ōita|3354|13133|X|
+sYongjian||CN||2543|10021|X|
+sYongqing||CN||3475|10613|X|
+sYousuo||CN||2603|10007|X|
+sYucaipa||US||3403|-11704|X|
+sYuki||JP||3630|13988|X|
+sYunjin||CN||2908|10564|X|
+sYunshan||CN|Şantung|3682|12023|X|
+sYutan||CN||2826|11256|X|
+hAbbotsford Havalimanı||CA||4903|-12236|W|YXX
+hAdisutjipto Havalimanı|yogyakarta|ID|Yogyakarta|-779|11043|W|JOG
+hAnahim Lake Havalimanı|lake|CA||5245|-12530|W|YAA
+hArxan Yi'ershi Havalimanı|ershi|CN||4731|11991|W|YIE
+hAyers Rock Connellan Havalimanı|connellan;rock;yulara|AU|Yulara|-2519|13098|W|AYQ
+hBaie-Comeau Havalimanı|comeau|CA||4913|-6820|W|YBC
+hBaker Lake Havalimanı|lake|CA||6430|-9608|W|YBK
+hBaoshan Yunrui Havalimanı|yunrui|CN||2505|9917|W|BSD
+hBarrie-Lake Simcoe Havalimanı|lake;simcoe|CA||4449|-7955|W|YLK
+hBilly Bishop Toronto City Havalimanı|bishop;toronto|CA||4363|-7940|W|YTZ
+hBonaventure Havalimanı||CA||4807|-6546|W|YVB
+hBonnyville Havalimanı||CA||5430|-11074|W|YBY
+hBozeman Yellowstone Havalimanı|yellowstone|US||4578|-11115|W|BZN
+hBrandon Havalimanı||CA||4991|-9995|W|YBR
+hBurns Lake Havalimanı|lake|CA||5438|-12595|W|YPZ
+hBursa Yenişehir Havalimanı|yenisehir|TR||4026|2956|W|YEI
+hCambridge Bay Havalimanı||CA||6911|-10514|W|YCB
+hCampbell River Havalimanı|river|CA||4995|-12527|W|YBL
+hCastlegar Havalimanı||CA||4930|-11763|W|YCG
+hChapais Havalimanı|chibougamau|CA|Chibougamau|4977|-7453|W|YMT
+hCharlottetown Havalimanı||CA||4629|-6313|W|YYG
+hChifeng Yulong Havalimanı|yulong|CN||4216|11884|W|CIF
+hChurchill Havalimanı||CA||5874|-9407|W|YYQ
+hComox Valley Havalimanı|valley|CA||4971|-12489|W|YQQ
+hCoral Harbour Havalimanı|harbour|CA||6419|-8336|W|YZS
+hCranbrook Havalimanı||CA||4961|-11578|W|YXC
+hDaocheng Yading Havalimanı|garze;yading|CN|Garzê|2932|10006|W|DCY
+hDauphin Barker Havalimanı|barker|CA||5110|-10005|W|YDN
+hDawson City Havalimanı||CA||6404|-13913|W|YDA
+hDeer Lake Havalimanı|lake|CA||4921|-5740|W|YDF
+hEl Alcaravan - Yopal Havalimanı|alcaravan;yopal|CO||532|-7238|W|EYP
+hFort Chipewyan Havalimanı|chipewyan|CA||5877|-11112|W|YPY
+hFort Frances Havalimanı|frances|CA||4866|-9344|W|YAG
+hFort McMurray Havalimanı|mcmurray|CA||5665|-11122|W|YMM
+hFort Nelson Havalimanı|nelson|CA||5884|-12260|W|YYE
+hFort Simpson Havalimanı|simpson|CA||6176|-12124|W|YFS
+hFort Smith Havalimanı|smith|CA||6002|-11196|W|YSM
+hFort St John Havalimanı|fort saint john|CA|Fort Saint John|5624|-12074|W|YXJ
+hFort Yukon Havalimanı|yukon|US||6657|-14525|W|FYU
+hFredericton Havalimanı||CA||4587|-6653|W|YFC
+hFuyang Xiguan Havalimanı|xiguan;yingzhou|CN|Yingzhou|3288|11573|W|FUG
+hFuyu Chaganhu Havalimanı|qian gorlos mongol autonomous county;chaganhu|CN|Qian Gorlos Mongol Autonomous County|4493|12455|W|YSQ
+hGander Havalimanı||CA||4894|-5457|W|YQX
+hGeneral José María Yáñez Havalimanı|maria;yanez;heroica guaymas;guaymas|MX|Heroica Guaymas|2797|-11093|W|GYM
+hGoose Bay Havalimanı||CA||5332|-6043|W|YYR
+hGrande Prairie Havalimanı|prairie|CA||5518|-11889|W|YQU
+hGreater Moncton Roméo LeBlanc Havalimanı|leblanc;romeo;moncton|CA||4611|-6468|W|YQM
+hHakkari Yüksekova Havalimanı|yuksekova|TR||3755|4424|W|YKO
+hHall Beach Havalimanı|sanirajak;beach|CA|Sanirajak|6878|-8124|W|YUX
+hHavre-Saint-Pierre Havalimanı|pierre|CA||5028|-6361|W|YGV
+hHay River Havalimanı|river|CA||6084|-11578|W|YHY
+hHigh Level Havalimanı|level|CA||5862|-11717|W|YOJ
+hIli Yining Havalimanı|yining|CN||4396|8133|W|YIN
+hInuvik Mike Zubko Havalimanı|mike;zubko|CA||6830|-13348|W|YEV
+hIqaluit Havalimanı||CA||6376|-6856|W|YFB
+hIsland Lake Havalimanı|lake|CA||5386|-9465|W|YIV
+hJuancho E. Yrausquin Havalimanı|zion s hill;yrausquin|BQ|Zion's Hill|1765|-6322|W|SAB
+hKamloops John Moose Fulton Field Havalimanı|field;moose;fulton|CA||5070|-12045|W|YKA
+hKenora Havalimanı||CA||4979|-9436|W|YQK
+hKuujjuaq Havalimanı||CA||5810|-6843|W|YVP
+hKuujjuarapik Havalimanı||CA||5528|-7777|W|YGW
+hLa Grande Rivière Havalimanı|grande;riviere|CA||5363|-7770|W|YGL
+hLa Ronge Havalimanı|ronge|CA||5515|-10526|W|YVC
+hLethbridge County Havalimanı|county|CA||4963|-11280|W|YQL
+hLinfen Yaodu Havalimanı|yaodu|CN||3613|11164|W|LFQ
+hLiupanshui Yuezhao Havalimanı|yuezhao|CN||2661|10498|W|LPF
+hLloydminster Havalimanı||CA||5331|-11007|W|YLL
+hLondon Havalimanı||CA||4303|-8115|W|YXU
+hLourdes-de-Blanc-Sablon Havalimanı|blanc;blanc sablon;sablon|CA||5144|-5719|W|YBX
+hLuzhou Yunlong Havalimanı|yunlong|CN||2903|10547|W|LZO
+hLynn Lake Havalimanı|lake|CA||5686|-10108|W|YYL
+hMammoth Yosemite Havalimanı|mammoth lakes;yosemite|US|Mammoth Lakes|3763|-11884|W|MMH
+hMedicine Hat Havalimanı||CA||5002|-11072|W|YXH
+hMichel-Pouliot Gaspé Havalimanı|gaspe;pouliot|CA||4877|-6448|W|YGP
+hMoises Benzaquen Rengifo Havalimanı|rengifo;yurimaguas;benzaquen|PE|Yurimaguas|-589|-7612|W|YMS
+hMont Joli Havalimanı|joli|CA||4861|-6821|W|YYY
+hMontreal Mirabel Havalimanı|mirabel|CA||4568|-7404|W|YMX
+hMontréal Havalimanı||CA||4552|-7342|W|YHU
+hMoosonee Havalimanı||CA||5129|-8061|W|YMO
+hMuskoka Havalimanı|gravenhurst|CA|Gravenhurst|4498|-7931|W|YQA
+hNakina Havalimanı||CA||5018|-8670|W|YQN
+hNanaimo Havalimanı||CA||4905|-12387|W|YCD
+hNatashquan Havalimanı||CA||5019|-6179|W|YNA
+hNauru Havalimanı|yaren|NR|Yaren|-55|16692|W|INU
+hNiagara District Havalimanı|district;niagara on the lake|CA|Niagara-on-the-Lake|4319|-7917|W|YCM
+hNorman Wells Havalimanı|wells|CA||6528|-12680|W|YVQ
+hNorth Bay Jack Garland Havalimanı|jack;garland|CA||4636|-7942|W|YYB
+hNorthwest Terrace-Kitimat Havalimanı|terrace;kitimat|CA||5447|-12858|W|YXT
+hOttawa Havalimanı|gatineau|CA|Gatineau|4552|-7556|W|YND
+hPeace River Havalimanı|river|CA||5623|-11745|W|YPE
+hPenticton Havalimanı||CA||4946|-11960|W|YYF
+hPeterborough Havalimanı||CA||4423|-7836|W|YPQ
+hPickle Lake Havalimanı|lake|CA||5145|-9021|W|YPL
+hPoints North Landing Havalimanı|landing|CA||5828|-10408|W|YNL
+hPolyarny Havalimanı|yakutia|RU|Yakutia|6640|11203|W|PYJ
+hPort Hardy Havalimanı|hardy|CA||5068|-12737|W|YZT
+hPort-Menier Havalimanı|menier|CA||4984|-6429|W|YPN
+hPowell River Havalimanı|river|CA||4983|-12450|W|YPW
+hPrince Albert Glass Field Havalimanı|glass;albert;field|CA||5321|-10567|W|YPA
+hPrince George Havalimanı|george|CA||5388|-12267|W|YXS
+hPrince Rupert Havalimanı|rupert|CA||5429|-13045|W|YPR
+hPuvirnituq Havalimanı||CA||6005|-7729|W|YPX
+hQiemo Yudu Havalimanı|yudu|CN||3823|8547|W|IQM
+hQuesnel Havalimanı||CA||5303|-12251|W|YQZ
+hRankin Inlet Havalimanı|inlet|CA||6281|-9212|W|YRT
+hRed Lake Havalimanı|lake|CA||5107|-9379|W|YRL
+hRegina Havalimanı||CA||5043|-10466|W|YQR
+hRegion of Waterloo Havalimanı|breslau;waterloo|CA|Breslau|4346|-8038|W|YKF
+hResolute Bay Havalimanı||CA||7472|-9497|W|YRB
+hRoberval Havalimanı||CA||4852|-7227|W|YRJ
+hRouyn Noranda Havalimanı|noranda|CA||4821|-7884|W|YUY
+hSaguenay-Bagotville Havalimanı|bagotville|CA||4833|-7099|W|YBG
+hSaint John Havalimanı||CA||4532|-6589|W|YSJ
+hSandspit Havalimanı||CA||5325|-13181|W|YZP
+hSault Ste Marie Havalimanı|marie|CA||4648|-8451|W|YAM
+hSchefferville Havalimanı||CA||5481|-6681|W|YKL
+hSept-Îles Havalimanı|iles|CA||5022|-6627|W|YZV
+hSevero-Yeniseysk Havalimanı|yeniseysk|RU||6037|9301|W|VEO
+hShahid Sadooghi Havalimanı|sadooghi;yazd;yezd|IR|Yezd|3190|5428|W|AZD
+hSioux Lookout Havalimanı|lookout|CA||5011|-9191|W|YXL
+hSmithers Havalimanı||CA||5482|-12718|W|YYD
+hSt Augustin Havalimanı|augustin|CA||5121|-5866|W|YIF
+hSt. Anthony Havalimanı|anthony|CA||5139|-5608|W|YAY
+hStony Rapids Havalimanı|rapids|CA||5925|-10584|W|YSF
+hSudbury Havalimanı||CA||4662|-8080|W|YSB
+hSydney Havalimanı||CA||4616|-6005|W|YQY
+hThe Pas Havalimanı||CA||5397|-10109|W|YQD
+hThompson Havalimanı||CA||5580|-9786|W|YTH
+hThunder Bay Havalimanı||CA||4837|-8932|W|YQT
+hTimmins Havalimanı||CA||4857|-8138|W|YTS
+hTofino Havalimanı||CA||4908|-12578|W|YAZ
+hUgolny Yuri Ryktheu Havalimanı|ryktheu;yuri;anadyr|RU|Anadyr|6473|17774|W|DYR
+hVal-d'Or Havalimanı||CA||4805|-7778|W|YVO
+hWabush Havalimanı||CA||5292|-6686|W|YWK
+hWatson Lake Havalimanı|lake|CA||6012|-12882|W|YQH
+hWhitecourt Havalimanı||CA||5414|-11579|W|YZU
+hWhitehorse Havalimanı||CA||6071|-13507|W|YXY
+hWiarton Havalimanı||CA||4475|-8111|W|YVV
+hWilliams Lake Havalimanı|lake|CA||5218|-12205|W|YWL
+hYakima Air Terminal McAllister Field Havalimanı|terminal;mcallister;field|US||4657|-12054|W|YKM
+hYakubu Gowon Havalimanı|gowon;jos|NG|Jos|964|887|W|JOS
+hYakushima Havalimanı||JP||3039|13066|W|KUM
+hYakutat Havalimanı||US||5951|-13966|W|YAK
+sYamaga||JP||3302|13069|W|
+hYamagata Havalimanı|higashine|JP|Higashine|3841|14037|W|GAJ
+hYamaguchi Ube Havalimanı|ube|JP||3393|13128|W|UBJ
+hYampa Valley Havalimanı|hayden;valley|US|Hayden|4048|-10722|W|HDN
+hYan'an Nanniwan Havalimanı|nanniwan|CN||3648|10946|W|ENY
+sYanghe||CN|Şantung|3614|11991|W|
+sYangiyer||UZ||4028|6882|W|
+sYanguan||CN||3426|10546|W|
+hYangzhou Taizhou Havalimanı|taizhou|CN||3256|11972|W|YTY
+hYanji Chaoyangchuan Havalimanı|chaoyangchuan|CN||4288|12945|W|YNJ
+hYanya King Pyrrhus National Havalimanı|national;ioannina;pyrrhus|GR||3970|2082|W|IOA
+hYariguíes Havalimanı|barrancabermeja|CO|Barrancabermeja|702|-7381|W|EJA
+sYatomi||JP||3511|13673|W|
+sYavne||IL||3188|3474|W|
+hYeager Havalimanı|charleston|US|Charleston|3837|-8159|W|CRW
+sYefremov||RU||5314|3812|W|
+sYellandu||IN||1759|8032|W|
+hYellowknife Havalimanı||CA||6246|-11444|W|YZF
+hYellowstone Havalimanı|cody|US|Cody|4452|-10902|W|COD
+hYellowstone Havalimanı|west yellowstone|US|West Yellowstone|4469|-11112|W|WYS
+hYeniseysk Havalimanı||RU||5847|9211|W|EIE
+sYeola||IN||2004|7449|W|
+sYeongdong||KR||3617|12778|W|
+hYeosu Havalimanı||KR||3484|12762|W|RSU
+sYeovil||GB||5094|-263|W|
+hYibin Wuliangye Havalimanı|wuliangye|CN||2886|10453|W|YBP
+hYichang Sanxia Havalimanı|sanxia|CN||3055|11148|W|YIH
+hYichun Lindu Havalimanı|lindu|CN||4775|12902|W|LDS
+hYichun Mingyueshan Havalimanı|mingyueshan|CN||2780|11431|W|YIC
+hYingkou Lanqi Havalimanı|lanqi|CN||4054|12236|W|YKH
+sYoch'im-dong||KP||4036|12666|W|
+hYola Havalimanı||NG||926|1243|W|YOL
+hYonago Kitaro Havalimanı|kitaro|JP||3549|13324|W|YGJ
+hYonaguni Havalimanı||JP||2447|12298|W|OGN
+sYongxin||CN||2897|10653|W|
+hYongzhou Lingling Havalimanı|lingling|CN||2634|11161|W|LLF
+sYork||US|Pensilvanya|3996|-7673|W|
+hYoron Havalimanı||JP||2704|12840|W|RNJ
+sYouting||CN||2943|10574|W|
+sYuexi||CN||3091|10816|W|
+hYueyang Sanhe Havalimanı|sanhe|CN||2931|11328|W|YYA
+hYulin Fumian Havalimanı|fumian|CN||2243|11012|W|YLX
+hYulinshi Yuyang Havalimanı|yuyang|CN||3836|10959|W|UYN
+hYuma Havalimanı||US||3265|-11461|W|YUM
+sYumbe||UG||347|3125|W|
+sYuqunweng||CN||4387|8162|W|
+hYushu Batang Havalimanı|batang|CN||3284|9704|W|YUS
+sYuzawa||JP|Akita|3917|14050|W|
+hZhangye Ganzhou Havalimanı|ganzhou|CN||3880|10068|W|YZY
+hÎles-de-la-Madeleine Havalimanı|les iles de la madeleine;madeleine|CA|Les Îles-de-la-Madeleine|4743|-6178|W|YGR
+sYabelo||ET||488|3808|V|
+sYabrud||SY||3397|3666|V|
+sYagry||RU||6459|3981|V|
+sYaguajay||CU||2233|-7924|V|
+sYaita||JP||3680|13993|V|
+sYako||BF||1296|-226|V|
+sYalutorovsk||RU||5665|6630|V|
+sYalvaç||TR|Isparta|3830|3118|V|
+sYamarugley||ET||681|4608|V|
+sYambio||SS||457|2839|V|
+sYasugicho||JP||3542|13324|V|
+sYasynuvata||UA||4813|3786|V|
+sYatta||PS||3145|3509|V|
+sYaval||IN||2117|7570|V|
+sYeadon||GB||5386|-169|V|
+sYelizovo||RU||5319|15838|V|
+sYesan||KR||3668|12684|V|
+sYew Tee||SG||140|10375|V|
+sYihe||CN|Çongçing|2974|10722|V|
+sYinggen||CN||1904|10984|V|
+sYingpan||CN||2645|9915|V|
+sYirga Ch'efe||ET||617|3820|V|
+sYoloten||TM||3730|6236|V|
+sYomitan||JP||2640|12775|V|
+sYonsa-up||KP||4191|12901|V|
+sYoshinogawa||JP||3404|13429|V|
+sYuanyang||CN|Çongçing|2967|10656|V|
+sYuntai||CN|Çongçing|3014|10720|V|
+sYurimaguas||PE||-590|-7612|V|
+sYuzhnoural'sk||RU||5445|6126|V|
+sYylanly||TM||4183|5965|V|
+sYablonovskiy||RU||4499|3894|U|
+sYaese||JP||2613|12774|U|
+sYakami||JP||3414|13450|U|
+sYamanashi||JP||3567|13870|U|
+sYamashita||JP||3357|13370|U|
+sYamoto||JP||3843|14121|U|
+sYanai||JP||3397|13212|U|
+sYanamalakuduru||IN||1649|8067|U|
+sYanwo||CN||3033|10607|U|
+sYany Kapu||UA||4596|3379|U|
+sYarim||YE||1430|4438|U|
+sYaring||TH||687|10137|U|
+sYau Tong||HK||2230|11424|U|
+sYawa||CN||3741|7951|U|
+sYawatahama||JP||3346|13243|U|
+sYby Yaú||PY||-2297|-5654|U|
+sYe||MM||1525|9786|U|
+sYebao||CN||3494|10565|U|
+sYecla||ES||3861|-111|U|
+sYegyi||GH||823|-65|U|
+sYengisar||CN||3893|7617|U|
+sYeonil||KR||3600|12932|U|
+sYepocapa||GT||1450|-9095|U|
+sYerköy||TR|Yozgat|3964|3447|U|
+sYeşilli||TR|Mardin|3734|4082|U|
+sYizhuang||CN||3416|11759|U|
+sYlöjärvi||FI||6156|2360|U|
+sYokadouma||CM||352|1505|U|
+sYokaichiba||JP||3570|14055|U|
+sYongjing||TW||2392|12055|U|
+sYongxing||CN|Çongçing|2899|10618|U|
+sYorii||JP||3612|13919|U|
+sYouri Kourtere||NE||1333|225|U|
+sYubileyny||RU||5593|3783|U|
+sYufu||JP||3320|13138|U|
+sYugorsk||RU||6131|6333|U|
+sYujia||CN||3081|10795|U|
+sYurigaoka||JP|Fukuoka|3385|13063|U|
+sYushan||CN||2953|10843|U|
+sYverdon-les-Bains||CH||4678|664|U|
+sYwar Ma West||MM||1690|9609|U|
+sYabayo||CI||594|-660|T|
+sYaguachi Nuevo||EC||-210|-7969|T|
+sYahaba||JP||3961|14115|T|
+sYakuplu||TR|İstanbul|4099|2868|T|
+sYalgo||BF||1293|-85|T|
+sYamagata||JP|Gifu|3548|13677|T|
+sYamaguma||JP||3342|13061|T|
+sYanaul||RU||5627|5493|T|
+sYangiqo'rg'on||UZ||4119|7172|T|
+sYantai||CN|Çongçing|3015|10732|T|
+sYanzibu||CN||3451|11770|T|
+sYara||CU||2027|-7695|T|
+sYau Ma Tei||HK||2231|11417|T|
+sYehud||IL||3203|3489|T|
+sYehud-Monosson||IL||3203|3488|T|
+sYemanjelinsk|yemanzhelinsk|RU||5475|6132|T|
+sYenişehir||TR|Bursa|4026|2965|T|
+sYerres||FR||4872|249|T|
+sYigai'erqi||CN||3834|7747|T|
+sYihe||CN|Çongçing|3116|10808|T|
+sYinqiao Zhen||CN||2575|10012|T|
+sYio Chu Kang||SG||139|10385|T|
+sYishikuli||CN||3849|7720|T|
+sYitang||CN||3426|11789|T|
+sYong Peng||MY||201|10307|T|
+sYong'an||CN|Çongçing|3035|10751|T|
+sYork University Heights||CA||4377|-7949|T|
+sYoshida-kasugacho||JP||3768|13888|T|
+sYoshii||JP||3625|13898|T|
+sYoshioka||JP||3844|14088|T|
+sYpenburg||NL||5204|437|T|
+sYuanyang||CN|Kansu|3479|10478|T|
+sYukon||US||3551|-9776|T|
+sYunji||CN||2992|10734|T|
+sYunlong||CN|Çongçing|3052|10764|T|
+sYushkovo||RU||5556|3697|T|
+sYabu||JP||3540|13477|S|
+sYafran||LY||3206|1253|S|
+sYahyalı||TR|Kayseri|3810|3536|S|
+sYakınca||TR|Malatya|3831|3824|S|
+sYaloké||CF||532|1710|S|
+sYamaranguila||HN||1428|-8824|S|
+sYamazakicho-nakabirose||JP||3500|13455|S|
+sYanacancha||PE|Huanuco|-1024|-7665|S|
+sYanacancha||PE|Pasco Bölgesi|-1067|-7626|S|
+sYanfolila||ML||1118|-815|S|
+sYanggu||KR||3811|12799|S|
+sYangiobod||UZ||4112|7009|S|
+sYanjing||CN||2994|10635|S|
+sYarmouth||US|Massachusetts|4171|-7023|S|
+sYarumal||CO||696|-7542|S|
+sYashiro||JP||3492|13497|S|
+sYasothon||TH||1579|10415|S|
+sYate||GB||5154|-242|S|
+sYatsuomachi-higashikumisaka||JP||3657|13713|S|
+sYauri||PE||-1479|-7141|S|
+sYaypan||UZ||4038|7082|S|
+sYedashe||MM||1916|9635|S|
+sYen Phu||VN||2103|10583|S|
+sYengitam||CN||4375|8166|S|
+sYershov||RU||5136|4827|S|
+sYesagyo||MM||2163|9525|S|
+sYing'awati||CN||3730|7983|S|
+sYokoshiba||JP||3565|14048|S|
+sYonan-up||KP||3791|12616|S|
+sYonggwang-up||KP||4002|12745|S|
+sYongjia||CN||2957|10600|S|
+sYongle||CN||3101|10950|S|
+sYongxing||CN|Kansu|3421|10533|S|
+sYonmu||KR||3613|12710|S|
+sYoqne'am Illit||IL||3265|3509|S|
+sYoyogi||JP||3568|13969|S|
+sYtrebygda||NO||6031|528|S|
+sYucca Valley||US||3411|-11643|S|
+sYufengshan||CN||2972|10672|S|
+sYugawara||JP||3515|13907|S|
+sYuriria||MX||2021|-10113|S|
+sYurécuaro||MX||2034|-10228|S|
+sYusuf as-Siddiq||EG||2938|3056|S|
+sYachiyo||JP|Ibaraki|3618|13989|R|
+sYafa||IL||3269|3528|R|
+sYagoona||AU||-3390|15102|R|
+sYahotyn||UA||5028|3176|R|
+sYajiang||CN|Çongçing|2945|10737|R|
+sYamata||JP||3608|13937|R|
+sYanagawamachi-saiwaicho||JP||3785|14060|R|
+sYaransk||RU||5730|4787|R|
+sYarm||GB||5450|-136|R|
+sYarovoye||RU||5293|7858|R|
+sYasnogorsk||RU|Tula Oblastı|5448|3770|R|
+sYatağan||TR|Muğla|3734|2814|R|
+sYateley||GB||5134|-83|R|
+sYauco||PR||1803|-6685|R|
+sYe-u||MM||2277|9543|R|
+sYegorlykskaya||RU||4657|4066|R|
+sYelizavetinskaya||RU||4505|3879|R|
+sYellapur||IN||1496|7471|R|
+sYellowknife||CA||6245|-11437|R|
+sYende Millimou||GN||889|-1017|R|
+sYeniseysk||RU||5845|9217|R|
+sYessentukskaya||RU||4403|4287|R|
+sYigo Village||GU||1354|14489|R|
+sYinping||CN||3054|10758|R|
+sYisilamu'awati||CN||3758|8018|R|
+sYoichi||JP||4320|14077|R|
+sYomra||TR|Trabzon|4095|3986|R|
+sYonabaru||JP||2620|12775|R|
+sYongning||CN|Yünnan|2783|10067|R|
+sYongping||CN|Kansu|3429|10527|R|
+sYono||JP|Osaka ili|3492|13550|R|
+sYorito||HN||1507|-8728|R|
+sYorkville||US||4164|-8845|R|
+sYotsutsuji||JP||3553|13510|R|
+sYpsilanti||US||4224|-8361|R|
+sYstad||SE||5543|1382|R|
+sYur'yev-Pol'skiy||RU||5650|3968|R|
+sYuzhnyy||RU||5325|8369|R|
+sYabase||JP||3550|13368|Q|
+sYabuki||JP||3720|14032|Q|
+sYachi||JP||3842|14031|Q|
+sYadagirigutta||IN||1759|7894|Q|
+sYae||JP||3468|13253|Q|
+sYaiza||ES||2896|-1377|Q|
+sYajalón||MX||1717|-9233|Q|
+sYakumo||JP||4225|14027|Q|
+sYamada||JP|Iwate|3947|14195|Q|
+sYamjal||IN||1727|7858|Q|
+sYangirabot||UZ||4003|6596|Q|
+sYangjiaying||CN||3948|11169|Q|
+sYanqul||OM||2359|5654|Q|
+sYarraville||AU||-3782|14490|Q|
+sYashkino||RU||5587|8543|Q|
+sYasnyy||RU||5104|5987|Q|
+sYeang||KH||1355|10361|Q|
+sYecapixtla||MX||1888|-9886|Q|
+sYelan||RU||5095|4374|Q|
+sYemva||RU||6259|5086|Q|
+sYeni Suraxanı||AZ||4043|5004|Q|
+sYerkhera||IN||2122|7919|Q|
+sYeung Uk Tsuen||HK||2245|11402|Q|
+sYeşilova||TR|Adana|3816|3626|Q|
+sYirka||IL||3295|3521|Q|
+sYiu Tung Estate||HK||2228|11422|Q|
+sYlivieska||FI||6408|2455|Q|
+sYoga||JP||3563|13964|Q|
+sYondó||CO||701|-7391|Q|
+sYongcheng||CN||2902|10682|Q|
+sYongxi||CN||2974|10598|Q|
+sYorkton||CA||5122|-10247|Q|
+sYoro||HN||1514|-8713|Q|
+sYorosso||ML||1236|-478|Q|
+sYouchou||CN||2896|10914|Q|
+sYoung||UY||-3270|-5763|Q|
+sYovon||TJ||3831|6904|Q|
+sYujing||TW||2312|12046|Q|
+sYulong||CN|Kansu|3351|10518|Q|
+sYulong||CN|Çongçing|2955|10581|Q|
+sYumare||VE||1060|-6867|Q|
+sYumen||CN||4029|9705|Q|
+sYunshan||CN|Kansu|3476|10579|Q|
+sYutz||FR||4936|619|Q|
+sYuxi||CN|Çongçing|3032|10578|Q|
+sYwar Ma East||MM||1690|9610|Q|
+sErymentau|yereymentau;ereymentau|KZ||5162|7310|P|
+sYa'bad||PS||3245|3517|P|
+sYaguaraparo||VE||1057|-6283|P|
+sYahualica de González Gallo||MX||2118|-10289|P|
+sYakage||JP||3463|13359|P|
+sYakassé-Attobrou||CI||618|-365|P|
+sYakassémé||CI||581|-395|P|
+sYakhroma||RU||5630|3746|P|
+sYaletown||CA||4928|-12312|P|
+sYamabuki||JP||3558|13790|P|
+sYamada||JP|Kumamoto|3270|13096|P|
+sYamanobe||JP||3829|14027|P|
+sYan'anxiang||CN||3446|10492|P|
+sYang Talat||TH||1640|10337|P|
+sYanghe||CN|Kansu|3452|10501|P|
+sYangi Marg'ilon||UZ||4043|7172|P|
+sYangjiao||CN||2940|10761|P|
+sYankton||US||4287|-9740|P|
+sYanxi||CN||3030|10813|P|
+sYaoudé||CI||656|-745|P|
+sYashikira||NG||977|340|P|
+sYau Yat Chuen||HK||2233|11417|P|
+sYavoriv||UA||4994|2338|P|
+sYaya||RU||5620|8643|P|
+sYeghvard||AM||4032|4448|P|
+sYelbarga||IN||1562|7601|P|
+sYellareddi||IN||1819|7802|P|
+sYelwa||NG||883|963|P|
+sYen Vien||VN||2108|10592|P|
+sYengema||SL||871|-1117|P|
+sYeniköy||TR|İstanbul|4112|2907|P|
+sYeşilhisar||TR|Kayseri|3835|3509|P|
+sYeşilyurt||TR|Malatya|3830|3825|P|
+sYiju||CN||2888|10859|P|
+sYinxingshu||CN||3380|10604|P|
+sYliskylä||FI||6018|2505|P|
+sYokine||AU||-3190|11585|P|
+sYongcong||CN||2604|10913|P|
+sYongrong||CN||2934|10566|P|
+sYork Beach||US||4317|-7061|P|
+sYorkdale-Glen Park||CA||4371|-7946|P|
+sYu Chui||HK||2238|11421|P|
+sYunak||TR|Konya|3881|3173|P|
+sYundum||GM||1335|-1667|P|
+sYupan||CN||3492|10492|P|
+sYura||JP||3548|13375|P|
+sYuryuzan||RU||5486|5842|P|
+sYuza||JP||3902|13993|P|
+sYuzha||RU||5658|4201|P|
+sYzeure||FR||4657|335|P|
+sYıldızlı||TR|Trabzon|4100|3961|P|
+sYabe||JP||3557|13939|O|
+sYacopí||CO||546|-7434|O|
+sYadrin||RU||5594|4621|O|
+sYagoori||SO||875|4696|O|
+sYajiang||CN|Guizhou|2846|10918|O|
+sYakymivka||UA||4670|3516|O|
+sYalıkavak||TR|Muğla|3711|2730|O|
+sYamakiya||JP||3761|14066|O|
+sYamasá||DO||1877|-7003|O|
+sYampil||UA|Vinnitsa Oblastı|4824|2828|O|
+sYangba||CN||3301|10577|O|
+sYangi Qal'ah||AF||3747|6961|O|
+sYaotsu||JP||3547|13715|O|
+sYaripur||IN||3372|7502|O|
+sYazoo City||US||3286|-9041|O|
+sYeadon||US||3994|-7526|O|
+sYelur||IN||1578|7452|O|
+sYemel'yanovo||RU||5617|9267|O|
+sYemetsk||RU||6347|4178|O|
+sYenifakılı||TR|Yozgat|3921|3500|O|
+sYercaud||IN||1178|7821|O|
+sYingye'er||CN||3737|7978|O|
+sYirol||SS||655|3050|O|
+sYmittos||GR||3795|2375|O|
+sYocón||HN||1502|-8670|O|
+sYol||IN||3216|7620|O|
+sYol Cantonment||IN||3218|7638|O|
+sYonge-Eglinton||CA||4370|-7940|O|
+sYonge-St.Clair||CA||4369|-7940|O|
+sYongsan-dong||KR||3754|12698|O|
+sYorktown||US|Indiana|4017|-8549|O|
+sYoungsville||US||3010|-9199|O|
+sYuasa||JP||3404|13518|O|
+sYuelai||CN|Çongçing|3021|10827|O|
+sYuelai||CN|Çongçing|2973|10654|O|
+sYuet Wu||HK||2238|11397|O|
+sYulee||US||3063|-8161|O|
+sYumbel||CL||-3710|-7256|O|
+sYungay||CL||-3712|-7202|O|
+sYunguyo||PE||-1625|-6908|O|
+sYuntai||CN|Kansu|3345|10567|O|
+sYur'yevets||RU||5731|4310|O|
+sYuzhno-Sukhokumsk||RU||4466|4565|O|
+sYvetot||FR||4962|76|O|
+sYwar Ma Middle||MM||1690|9610|O|
+sYacheng||CN||3432|10514|N|
+sYacoéoua||CI||598|-649|N|
+sYacuanquer||CO||112|-7740|N|
+sYagtyyol||TM||3780|6202|N|
+sYairipok||IN||2468|9405|N|
+sYak'airike||CN||3820|7697|N|
+sYakakent||TR|İzmir|3851|2707|N|
+sYakassé-Feyassé||CI||696|-341|N|
+sYamada||JP|Fukuoka|3366|13049|N|
+sYamakita||JP||3536|13908|N|
+sYamchi||IR||3852|4564|N|
+sYamuna Vihar||IN||2870|7727|N|
+sYandong||CN|Guizhou|2610|10897|N|
+sYangliujie||CN||2637|10750|N|
+sYangri||CN||3174|11081|N|
+sYangshi||CN||3081|10905|N|
+sYanhanshan||CN||2254|11398|N|
+sYanshan||CN||3055|10831|N|
+sYantzaza||EC||-383|-7876|N|
+sYaou||CI||580|-314|N|
+sYaroslavskiy||RU|Primorskiy Krayı|4419|13223|N|
+sYarula||HN||1412|-8808|N|
+sYatton||GB||5139|-282|N|
+sYauya||PE||-899|-7729|N|
+sYaxley||GB||5252|-26|N|
+sYayva||RU||5933|5726|N|
+sYekaterinoslavka||RU||5037|12911|N|
+sYel'nya||RU||5458|3318|N|
+sYeliguan||CN||3496|10366|N|
+sYengibag||CN||3697|8168|N|
+sYenugonda||IN||1676|7804|N|
+sYenumalapalle||IN||1414|7782|N|
+sYermolino||RU||5519|3660|N|
+sYeroham||IL||3099|3493|N|
+sYershovo||RU||5577|3686|N|
+sYing'airike||CN||3725|7990|N|
+sYingwusitang||CN||3831|7723|N|
+sYomju||KP||3989|12460|N|
+sYongbyon||KP||3981|12580|N|
+sYongning||CN|Kansu|3384|10619|N|
+sYongping||CN|Çongçing|3015|10743|N|
+sYoung||AU||-3431|14830|N|
+sYpacarai||PY||-2541|-5729|N|
+sYstalyfera||GB||5177|-378|N|
+sYuanjue||CN||2956|10532|N|
+sYuanmen||CN||3480|10589|N|
+sYuchi||CN||3027|10822|N|
+sYuehai Residential||CN||2251|11393|N|
+sYuli||NG||970|1027|N|
+sYunoo||JP||3579|13620|N|
+sYurigaoka||JP|Kanagawa ili|3560|13952|N|
+sYushima||JP||3571|13977|N|
+sYuye shequ||CN||2257|11387|N|
+sYabassi||CM||446|997|M|
+sYachigoya||JP||3788|14091|M|
+sYagunovskiy||RU||5528|8598|M|
+sYahiko||JP||3770|13883|M|
+sYallahs||JM||1787|-7656|M|
+sYanchep||AU||-3155|11563|M|
+sYandev||NG||736|904|M|
+sYangala||TM||3812|5795|M|
+sYangyong||CN||3465|10347|M|
+sYanjia||CN|Kansu|3492|10637|M|
+sYanwan||CN||3120|10953|M|
+sYao||TD||1285|1756|M|
+sYapleu||CI||709|-771|M|
+sYardımlı||AZ||3891|4824|M|
+sYarega||RU||6344|5358|M|
+sYaremche||UA||4845|2455|M|
+sYarrawonga||AU||-3602|14600|M|
+sYasinya||UA||4827|2436|M|
+sYaslyk||TM||3778|5889|M|
+sYasnaya||RU||5083|11580|M|
+sYasnogorsk||RU|Zabaykalskiy Krayı|5087|11570|M|
+sYasnohirka||UA||4877|3755|M|
+sYavas||RU||5442|4285|M|
+sYavornytske||UA||4840|3528|M|
+sYavuzeli||TR|Gaziantep|3732|3757|M|
+sYaycı||AZ||3894|4573|M|
+sYayladağı||TR|Hatay|3590|3606|M|
+sYe Su||MM||1706|9613|M|
+sYeang Dangkum||KH||1375|10276|M|
+sYeed||SO||455|4303|M|
+sYel'sk||BY||5181|2915|M|
+sYelandur||IN||1205|7703|M|
+sYelanskiy||RU||5684|6250|M|
+sYelm||US||4694|-12261|M|
+sYenotayevka||RU||4724|4703|M|
+sYerbabuena||MX||2096|-10127|M|
+sYermakovskoye||RU||5328|9240|M|
+sYerrabalem||IN||1370|8002|M|
+sYokokawa||JP||3570|13982|M|
+sYokoze||JP||3598|13909|M|
+sYomou||GN||757|-926|M|
+sYongdong||CN||2861|10912|M|
+sYongning||CN|Fujian|2468|11869|M|
+sYork||US|Güney Karolina|3499|-8124|M|
+sYork||US|Nebraska|4087|-9759|M|
+sYorkshire||US||3879|-7745|M|
+sYoshino-cho||JP||3440|13586|M|
+sYotoco||CO||386|-7638|M|
+sYoughal||IE||5195|-785|M|
+sYoukounkoun||GN||1253|-1312|M|
+sYreka||US||4174|-12263|M|
+sYue Wan Estate||HK||2227|11424|M|
+sYuehai||CN||2255|11395|M|
+sYugo-Kamskiy||RU||5770|5559|M|
+sYuhuang||CN||3329|10522|M|
+sYukhnov||RU||5474|3523|M|
+sYurgamysh||RU||5537|6446|M|
+sYuto||AR||-2364|-6447|M|
+sYutsa||RU||4396|4301|M|
+sYuzaki||JP||3459|13578|M|
+sYuzawa||JP|Niigata|3694|13881|M|
+sYuzhno-Kurilsk||RU||4403|14586|M|
+sYvoir||BE||5033|488|M|
+sYabucoa||PR||1805|-6588|L|
+sYacimientos Río Turbio||AR||-5154|-7234|L|
+sYaguarón||PY||-2556|-5729|L|
+sYajiwa||NG||1139|1272|L|
+sYamba||AU||-2944|15336|L|
+sYampil||UA|Sumi Oblastı|5195|3379|L|
+sYamrat||NG||1011|983|L|
+sYandong||CN|Çongçing|2929|10824|L|
+sYangebup||AU||-3212|11582|L|
+sYanuah Jat||IL||3298|3524|L|
+sYanuh-Jat||IL||3299|3525|L|
+sYapraklı||TR|Çankırı|4076|3378|L|
+sYar||RU||5825|5211|L|
+sYardville||US||4018|-7466|L|
+sYarkovo||RU|Tümen Oblastı|5740|6707|L|
+sYarmolyntsi||UA||4919|2683|L|
+sYarmouth||CA||4383|-6612|L|
+sYashkul||RU||4617|4534|L|
+sYass||AU||-3484|14891|L|
+sYechagam||IN||3399|7475|L|
+sYedy-Kuyu||UA||4530|3578|L|
+sYehualtepec||MX||1880|-9766|L|
+sYekaterinovka||RU||5205|4435|L|
+sYenipazar||TR|Aydın|3782|2820|L|
+sYeniçağa||TR|Bolu|4077|3203|L|
+sYennadon||CA||4923|-12259|L|
+sYeppoon||AU||-2313|15074|L|
+sYeppoon city centre||AU||-2313|15074|L|
+sYermolayevo||RU||5270|5582|L|
+sYeronga||AU||-2752|15302|L|
+sYerseke||NL||5149|405|L|
+sYeğegnadzor|yeghegnadzor|AM||3976|4533|L|
+sYeşilova||TR|Burdur|3751|2975|L|
+sYeşilyurt||TR|Tokat|4033|3635|L|
+sYingkiong||IN||2861|9505|L|
+sYlä-Malmi||FI||6025|2501|L|
+sYokoboué||CI||527|-511|L|
+sYona Village||GU||1341|14478|L|
+sYorketown||US||4031|-7434|L|
+sYoshitomi||JP||3360|13118|L|
+sYoungtown||US||3359|-11230|L|
+sYssingeaux||FR||4514|412|L|
+sYtterby||AX||6017|2002|L|
+sYtyk-Kyuyel||RU||6236|13356|L|
+sYubari||JP||4304|14196|L|
+sYusufeli||TR|Artvin|4082|4154|L|
+sYuvacık||TR|Kocaeli|4069|2997|L|
+sYuzaixue||CN||2250|11387|L|
+sYzgant||TM||3818|5811|L|
+sYıldızeli||TR|Sivas|3987|3660|L|
+sÝpsonas||CY||3469|3296|L|
+sYaguará||CO||266|-7552|K|
+sYaguate||DO||1834|-7018|K|
+sYakoruda||BG||4203|2368|K|
+sYala||CI||738|-683|K|
+sYalga||RU||5413|4513|K|
+sYalta||UA|Donetsk Oblastı|4696|3727|K|
+sYalıhüyük||TR|Konya|3730|3209|K|
+sYalıntaş||TR|Bursa|4002|2840|K|
+sYanahuanca||PE||-1052|-7650|K|
+sYanda Bayo||NG||1151|1075|K|
+sYanga||MX||1883|-9680|K|
+sYangsha||CN||3483|10367|K|
+sYanhe||CN||3206|10840|K|
+sYantarnyy||RU||5487|1994|K|
+sYaobou||CI||571|-441|K|
+sYaphank||US||4084|-7292|K|
+sYapton||GB||5082|-61|K|
+sYarmouth||US|Maine|4380|-7019|K|
+sYarmouth Port||US||4170|-7025|K|
+sYaroslavskaya||RU||4461|4046|K|
+sYayas de Viajama||DO||1861|-7093|K|
+sYazykovo||RU||5522|5614|K|
+sYelovo||RU||5705|5492|K|
+sYemilchyne||UA||5087|2780|K|
+sYeranos||AM||4020|4519|K|
+sYerofey Pavlovich||RU||5396|12196|K|
+sYerzovka||RU||4894|4465|K|
+sYetkul||RU||5482|6158|K|
+sYingwusitangcun||CN||3818|8542|K|
+sYizhivtsi||UA||4803|2565|K|
+sYlästö||FI||6028|2491|K|
+sYoakum||US||2929|-9715|K|
+sYolbaşı||TR|Mardin|3739|4132|K|
+sYolombó||CO||660|-7501|K|
+sYomala||AX||6017|1993|K|
+sYonedacho Sendo||JP||3478|13483|K|
+sYorktown||US|Pensilvanya|3997|-7515|K|
+sYorobodi||CI||812|-368|K|
+sYorodougou||CI||778|-788|K|
+sYoshino||JP||3332|13313|K|
+sYougu||PK||3518|7616|K|
+sYrozon||CI||684|-722|K|
+sYudi||CN||2900|10892|K|
+sYuguan||CN||3364|10617|K|
+sYulin||CN|Çongçing|3168|10949|K|
+sYumaguzino||RU||5290|5639|K|
+sYuncos||ES||4009|-387|K|
+sYung Shue Wan||HK||2223|11411|K|
+sYuni||JP||4301|14178|K|
+sYuni||PH||1341|12248|K|
+sYura||PE||-1625|-7168|K|
+sYurty||RU||5605|9763|K|
+sYushu||CN|Kansu|3396|10601|K|
+sYıldız||TR|İstanbul|4105|2902|K|
+sYagoshima||JP||3727|13989|J|
+sYakakent||TR|Samsun|4163|3553|J|
+sYamanaka||JP||3542|13884|J|
+sYangor||NR||-54|16691|J|
+sYaren||NR||-55|16693|J|
+sYarkovo||RU|Novosibirsk Oblastı|5481|8260|J|
+sYasnaya Polyana||RU||4402|4275|J|
+sYazıhan||TR|Malatya|3859|3817|J|
+sYe Mun||MM||1714|9628|J|
+sYelan-Koleno||RU||5115|4123|J|
+sYenişarbademli||TR|Isparta|3771|3139|J|
+sYoko||CM||553|1232|J|
+sYopohua||CI||640|-583|J|
+sYu'hu Bay||CN||2257|11385|J|
+sYue On Court||HK||2224|11416|J|
+sYungay||PE||-914|-7774|J|
+sYuquanying||CN||3814|10598|J|
+sYuscarán||HN||1394|-8685|J|
+sYusefabad||IR||3558|5105|J|

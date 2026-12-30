@@ -1,0 +1,1 @@
+import{a}from"./p-NAJTHKPA.js";var e=["#1f63a8","#2f7d52","#b93a78","#17808a","#8a5f3c","#b4531c","#56728f","#6f7d35"],o=r=>`--r:var(--t-${r},${a[r][2]});--c:url(#t-${r})`,n=r=>`--r:var(--${r});--c:url(#r-${r})`;export{e as a,o as b,n as c};

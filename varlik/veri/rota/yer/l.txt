@@ -1,0 +1,3880 @@
+sLagos||NG||645|339|4|
+sLahor|lahore|PK||3156|7435|3|
+sLima||PE||-1204|-7703|0|
+sLondra|london|GB||5151|-13|0|
+lBeyrut Limanı|bayrut;beirut|LB||3390|3550|y|LBBEY
+lLa Spezia Limanı||IT||4410|983|y|ITSPE
+lLagos Limanı||NG||640|340|y|NGLOS
+lLe Havre Limanı||FR||4948|12|y|FRLEH
+lLiverpool Limanı|manchester|GB||5342|-300|y|GBLIV
+lLivorno Limanı||IT||4354|1029|y|ITLIV
+lLizbon Limanı|lisboa;lisbon|PT||3871|-912|y|PTLIS
+lLos Angeles Limanı||US||3375|-11825|y|USLAX
+lRiga Limanı||LV||5695|2410|y|LVRIX
+sLos Angeles|los angeles long beach santa ana|US||3405|-11824|v|
+sLuliang||CN||3752|11114|v|
+lBingazi Limanı|benghazi|LY||3212|2005|u|LYBEN
+lCallao Limanı|lima|PE||-1205|-7715|u|PECLL
+lChancay Limanı|lima|PE||-1158|-7725|u|PECHY
+lKlaipėda Limanı||LT||5572|2112|u|LTKLJ
+lKolombo Limanı|colombo|LK||695|7985|u|LKCMB
+lLa Guaira Limanı|caracas|VE||1062|-6693|u|VELAG
+lLaem Chabang Limanı||TH||1308|10088|u|THLCH
+sLanzhou||CN||3606|10384|u|
+lLazkiye Limanı|latakia;al ladhiqiyah|SY||3552|3577|u|SYLTK
+lLeixões Limanı||PT||4118|-870|u|PTLEI
+lLekki Limanı|lagos|NG||642|401|u|NGLKK
+lLianyungang Limanı||CN||3473|11945|u|CNLYG
+lLimasol Limanı|lemesos;limassol|CY||3465|3302|u|CYLMS
+sLinyi|linyi shandong|CN||3506|11834|u|
+lLomé Limanı||TG||613|128|u|TGLFW
+lLondra (Gateway) Limanı||GB||5150|48|u|GBLGP
+lLong Beach Limanı|los angeles|US||3377|-11818|u|USLGB
+sLuanda||AO||-884|1323|u|
+lLuanda Limanı||AO||-880|1325|u|AOLAD
+lLyttelton Limanı|christchurch|NZ||-4361|17272|u|NZLYT
+lLázaro Cárdenas Limanı||MX||1793|-10217|u|MXLZC
+lMisrata Limanı|misurata|LY||3237|1522|u|LYMRA
+sLucknow||IN||2684|8092|t|
+sHavana|la habana|CU||2313|-8238|s|
+sLa Paz||BO||-1650|-6815|s|
+sLianyungang||CN||3460|11922|s|
+sLomé||TG||613|122|s|
+sLubumbashi|lumumbashi|CD||-1166|2748|s|
+sLusaka||ZM||-1541|2829|s|
+sLu'an|liuan|CN||3174|11652|r|
+sLudhiana||IN||3091|7585|r|
+lBaniyas Limanı|lazkiye|SY||3519|3594|q|SYBAN
+lLagos Limanı||PT||3710|-862|q|PTLOS
+lLas Palmas Limanı|las palmas de gran canaria|ES||2815|-1542|q|ESLPA
+sLeón de los Aldama|leon de los aldamas|MX||2112|-10168|q|
+sLiuzhou||CN||2432|10941|q|
+lLondra Limanı|london|GB||5150|-8|q|GBLON
+sLuoyang||CN|Henan|3467|11244|q|
+sLiaocheng||CN||3645|11600|p|
+sLiupanshui||CN||2659|10483|p|
+sLuohe||CN||3357|11403|p|
+sLuohu District||CN||2255|11413|p|
+sLaiwu||CN||3619|11766|o|
+sLilongwe||MW||-1397|3379|o|
+sLongyan||CN||2507|11702|o|
+sLuzhou||CN||2889|10543|o|
+sLaibin||CN||2375|10922|n|
+sLangfang||CN||3952|11671|n|
+sLibreville||GA||39|945|n|
+sLinfen||CN||3609|11152|n|
+lHambantota Limanı||LK||612|8113|m|LKHBA
+lLa Pallice Limanı||FR||4617|-122|m|FRLPE
+lLa Plata Limanı|buenos aires|AR||-3483|-5788|m|ARLPG
+sLazkiye|latakia;al ladhiqiyah|SY||3553|3579|m|
+lLeith Limanı|glasgow|GB||5598|-318|m|GBLEI
+lLerwick Limanı||GB||6017|-115|m|GBLER
+lLes Sables-d'Olonne Limanı||FR||4650|-180|m|FRLSO
+sLiaoyang||CN||4127|12317|m|
+lLibreville Limanı||GA||38|945|m|GALBV
+lLiepāja Limanı||LV||5652|2102|m|LVLPX
+lLondonderry Limanı||GB||5500|-732|m|GBLDY
+lLorient Limanı||FR||4775|-335|m|FRLRT
+lLuleå Limanı||SE||6558|2217|m|SELLA
+sLviv|l viv|UA||4984|2402|m|
+lLyness Limanı||GB||5883|-320|m|GBLYS
+lLübeck Limanı|hamburg|DE||5388|1070|m|DELBC
+lTrablus Limanı|tripoli;tarabulus tripoli;mina tarabulus tripoli|LY||3290|1318|m|LYTIP
+lTrablusşam Limanı|tarabulus;beyrut|LB||3445|3583|m|LBKYE
+lTrincomalee Limanı|trincomalee harbor|LK||855|8122|m|LKTRR
+lVentspils Limanı||LV||5740|2153|m|LVVNT
+sLas Pinas||PH||1445|12098|l|
+sLas Vegas||US|Nevada|3617|-11514|l|
+sLeshan||CN||2956|10376|l|
+sLikasi||CD||-1098|2674|l|
+sLondrina||BR||-2331|-5116|l|
+sLouisville||US|Kentucky|3825|-8576|l|
+sLuancheng||CN||3788|11465|l|
+sLubango||AO||-1492|1349|l|
+sŁódź||PL||5177|1947|l|
+sLapu-Lapu|lapu lapu city|PH||1031|12395|k|
+sLeeds|west yorkshire|GB||5380|-155|k|
+sLeipzig||DE||5134|1237|k|
+sLipetsk||RU||5259|3955|k|
+sLiverpool||GB||5341|-298|k|
+sLizbon|lisbon;lisboa|PT||3873|-915|k|
+sLoni||IN||2875|7729|k|
+sLoudi||CN||2773|11199|k|
+sLyon||FR||4575|485|k|
+sLahey|the hague;den haag|NL||5208|430|j|
+sLaval||CA||4557|-7369|j|
+sLishui||CN|Zhejiang|2846|11991|j|
+sLondon||CA||4298|-8123|j|
+sLong Beach||US|Kaliforniya|3377|-11819|j|
+sLongshan|liaoyuan|CN|Jilin|4289|12514|j|
+sLuksor|luxor|EG||2570|3264|j|
+lA Coruña Limanı|la coruna|ES||4337|-840|i|ESLCG
+hAdolfo López Mateos Havalimanı|toluca;mateos;lopez|MX|Toluca|1934|-9957|i|TLC
+hAl Abraq Havalimanı|al albraq;abraq|LY|Al Albraq|3279|2195|i|LAQ
+hAlexei Leonov Kemerovo Havalimanı|kemerovo;leonov|RU||5527|8611|i|KEJ
+hAllama Iqbal Havalimanı|lahor;iqbal;lahore|PK|Lahor|3152|7440|i|LHE
+hBanya Luka Havalimanı|mahovljani;luka|BA|Mahovljani|4494|1730|i|BNX
+hBicol Havalimanı|legazpi|PH|Legazpi|1311|12368|i|DRP
+hBoston Logan Havalimanı|logan|US||4236|-7101|i|BOS
+lBrega Limanı|al burayqah|LY||3042|1960|i|LYMBR
+hBudapeşte Liszt Ferenc Havalimanı|ferenc;liszt|HU||4743|1926|i|BUD
+hCasa De Campo Havalimanı|campo;la romana|DO|La Romana|1845|-6891|i|LRM
+hChangchun Longjia Havalimanı|longjia|CN||4400|12568|i|CGQ
+hChaudhary Charan Singh Havalimanı|charan;singh;lucknow|IN|Lucknow|2676|8089|i|LKO
+hCésar Manrique-Lanzarote Havalimanı|manrique;lanzarote;san bartolome|ES|San Bartolomé|2895|-1361|i|ACE
+hDallas Love Field Havalimanı|field;love|US||3284|-9685|i|DAL
+hDaniel Oduber Quirós Havalimanı|liberia;quiros;oduber|CR|Liberia|1059|-8554|i|LIR
+hDeputado Luiz Eduardo Magalhães Havalimanı|salvador;eduardo;luiz;magalhaes|BR|Salvador|-1291|-3832|i|SSA
+hDr. Antonio Agostinho Neto Havalimanı|neto;luanda;antonio;agostinho|AO|Luanda|-905|1350|i|NBJ
+hEl Alto Havalimanı|alto;la paz el alto|BO|La Paz / El Alto|-1651|-6819|i|LPB
+hFaysalabad Havalimanı|faisalabad|PK||3136|7300|i|LYP
+hFort Lauderdale Hollywood Havalimanı|lauderdale;hollywood|US||2607|-8015|i|FLL
+lGalle Limanı|galle harbor|LK||603|8023|i|LKGAL
+hGdańsk Lech Wałęsa Havalimanı|walesa;lech|PL||5438|1847|i|GDN
+hGran Canaria Havalimanı|gran canaria island;canaria|ES|Gran Canaria Island|2793|-1539|i|LPA
+lGrand Cul de Sac Bay Limanı||LC||1398|-6102|i|LCCDS
+hGuilin Liangjiang Havalimanı|liangjiang|CN||2522|11004|i|KWL
+hGuiyang Longdongbao Havalimanı|longdongbao|CN||2654|10680|i|KWE
+hGöteborg Landvetter Havalimanı|landvetter|SE||5766|1228|i|GOT
+hHarry Mwanga Nkumbula Havalimanı|mwanga;livingstone;nkumbula|ZM|Livingstone|-1782|2582|i|LVI
+hHarry Reid Havalimanı|reid;las vegas|US|Las Vegas|3608|-11515|i|LAS
+hHuai'an Lianshui Havalimanı|lianshui|CN||3379|11913|i|HIA
+hJacinto Lara Havalimanı|barquisimeto;lara|VE|Barquisimeto|1004|-6936|i|BRM
+hJorge Chávez Havalimanı|chavez;lima|PE|Lima|-1202|-7711|i|LIM
+hKamuzu Havalimanı|lumbadzi|MW|Lumbadzi|-1379|3378|i|LLW
+hKaşgar Laining Havalimanı|laining;kashgar|CN||3954|7602|i|KHG
+hKenneth Kaunda Havalimanı|kaunda;lusaka|ZM|Lusaka|-1533|2845|i|LUN
+hKocand Havalimanı|khujand|TJ||4022|6969|i|LBD
+hKuala Lumpur Havalimanı|sepang;lumpur|MY|Sepang|275|10171|i|KUL
+hL.F. Wade Havalimanı|hamilton;wade|BM|Hamilton|3236|-6468|i|BDA
+hLa Araucanía Havalimanı|araucania;temuco|CL|Temuco|-3893|-7265|i|ZCO
+hLa Aurora Havalimanı|aurora;guatemala;guatemala city|GT|Guatemala|1458|-9053|i|GUA
+hLa Chinita Havalimanı|maracaibo;chinita|VE|Maracaibo|1056|-7173|i|MAR
+lLa Salina Limanı||VE||1037|-7147|i|VELSV
+hLa Tontouta Havalimanı|noumea;tontouta|NC|Nouméa|-2201|16621|i|NOU
+hLaGuardia Havalimanı|new york|US|New York|4078|-7387|i|LGA
+hLaayoune Hassan I Havalimanı|hassan;el aaiun|EH|El Aaiún|2714|-1322|i|EUN
+hLaguindingan Havalimanı||PH||861|12446|i|CGY
+sLaixi||CN||3686|12053|i|
+lLake Charles Limanı||US||3022|-9325|i|USLCH
+lLakselv Limanı||NO||6736|1559|i|NOLVG
+hLal Bahadur Shastri Havalimanı|varanasi;bahadur;shastri|IN|Varanasi|2545|8286|i|VNS
+hLamezia Terme Sant'Eufemia Havalimanı|sant;eufemia;terme|IT||3891|1625|i|SUF
+lLampedusa Limanı||IT||3549|1260|i|ITLMP
+lLamu Limanı||KE||-227|4090|i|KELAU
+lLancaster Limanı||GB||5405|-278|i|GBLAN
+lLandskrona Limanı||SE||5586|1283|i|SELAA
+hLangkawi Havalimanı||MY||633|9973|i|LGK
+hLanseria Havalimanı|johannesburg|ZA|Johannesburg|-2594|2793|i|HLA
+hLanzhou Zhongchuan Havalimanı|zhongchuan|CN||3652|10362|i|LHW
+hLaoag Havalimanı|laoag city|PH||1818|12053|i|LAO
+hLappeenranta Havalimanı||FI||6104|2814|i|LPP
+sLarkana||PK||2756|6821|i|
+hLarnaka Havalimanı|larnaca|CY||3488|3362|i|LCA
+lLarnaka Limanı|larnaca|CY||3492|3365|i|CYLCA
+lLarne Limanı||GB||5485|-580|i|GBLAR
+lLarvik Limanı||NO||5904|1003|i|NOLAR
+hLas Américas Havalimanı|santo domingo;americas|DO|Santo Domingo|1843|-6967|i|SDQ
+lLas Calderas Limanı||DO||1822|-7052|i|DOLCS
+sLas Palmas de Gran Canaria||ES||2810|-1542|i|
+sLatur||IN||1840|7657|i|
+lLaunceston Limanı||AU||-4145|14712|i|AULST
+lLazarev Limanı||RU||5222|14152|i|RULAZ
+lLe Havre-Antifer Limanı|port du havre antifer|FR||4965|15|i|
+lLe Verdon Limanı||FR||4555|-105|i|FRLVE
+hLeeds Bradford Havalimanı|bradford|GB||5387|-166|i|LBA
+sLeicester||GB||5264|-113|i|
+hLeipzig Havalimanı|schkeuditz|DE|Schkeuditz|5142|1223|i|LEJ
+sLekki||NG||645|348|i|
+hLennart Meri Tallinn Havalimanı|tallinn;meri|EE||5941|2483|i|TLL
+lLeonardo Limanı||US||4043|-7407|i|USDOJ
+hLeoš Janáček Ostrava Havalimanı|ostrava;mosnov;janacek|CZ|Mošnov|4970|1811|i|OSR
+lLevanzo Limanı||IT||3799|1234|i|ITLEV
+lLevuka Limanı||FJ||-1768|17883|i|
+hLhasa Gonggar Havalimanı|shannan;gonggar|CN|Shannan|2930|9091|i|LXA
+sLhoka||CN||2924|9177|i|
+hLianyungang Huaguoshan Havalimanı|huaguoshan|CN||3441|11918|i|LYG
+hLibreville Leon M'ba Havalimanı|leon|GA||46|941|i|LBV
+lLicata Limanı||IT||3709|1394|i|ITLIC
+hLiepāja Havalimanı||LV||5652|2110|i|LPX
+hLihue Havalimanı||US||2197|-15934|i|LIH
+hLijiang Sanyi Havalimanı|sanyi|CN||2668|10024|i|LJG
+hLille Havalimanı|lesquin|FR|Lesquin|5057|310|i|LIL
+lLingkas Limanı||ID||328|11760|i|
+hLinköping City Havalimanı||SE||5840|1568|i|LPI
+hLinz-Hörsching Havalimanı|horsching|AT||4824|1419|i|LNZ
+lLiverpool (Nova Scotia) Limanı|liverpool brooklyn|CA||4403|-6465|i|CABKN
+hLiverpool John Lennon Havalimanı|lennon|GB||5333|-285|i|LPL
+hLizbon Humberto Delgado Havalimanı|humberto;delgado;lisbon|PT||3878|-914|i|LIS
+hLjubljana Jože Pučnik Havalimanı|joze;zgornji brnik;pucnik|SI|Zgornji Brnik|4622|1446|i|LJU
+sLobito||AO||-1236|1354|i|
+lLobito Limanı||AO||-1233|1357|i|AOLOB
+sLogan City||AU||-2764|15311|i|
+hLokpriya Gopinath Bordoloi Havalimanı|guwahati;bordoloi;gopinath|IN|Guwahati|2611|9159|i|GAU
+hLombok Havalimanı|mataram|ID|Mataram|-876|11628|i|LOP
+hLomé–Tokoin Havalimanı|tokoin|TG||617|125|i|LFW
+hLondra Gatwick Havalimanı|gatwick;london|GB||5115|-19|i|LGW
+hLondra Heathrow Havalimanı|heathrow;london|GB||5147|-46|i|LHR
+hLondra Luton Havalimanı|luton|GB||5187|-37|i|LTN
+hLondra Stansted Havalimanı|stansted;london|GB||5188|24|i|STN
+hLong Beach Havalimanı|beach|US||3382|-11815|i|LGB
+sLong Bien||VN||2103|10590|i|
+hLong Thanh Havalimanı|thanh;ho chi minh city|VN|Ho Chi Minh City|1077|10704|i|LTH
+lLongkou Limanı|longkou gang|CN||3763|12028|i|CNLKU
+lLongview Limanı||US||4613|-12293|i|USLOG
+hLoreto Havalimanı||MX||2599|-11135|i|LTO
+hLos Angeles Havalimanı|angeles|US||3394|-11841|i|LAX
+hLos Cabos Havalimanı|cabos;san jose del cabo|MX|San José del Cabo|2315|-10972|i|SJD
+hLouis Armstrong New Orleans Havalimanı|armstrong;orleans;new orleans|US||2999|-9026|i|MSY
+hLouisville Muhammad Ali Havalimanı|muhammad|US||3817|-8574|i|SDF
+lLowestoft Limanı||GB||5248|175|i|GBLOW
+hLuang Phabang Havalimanı|phabang|LA||1990|10217|i|LPQ
+hLublin Havalimanı||PL||5124|2271|i|LUZ
+hLubumbashi Havalimanı||CD||-1159|2753|i|FBM
+lLuderitz Bay Limanı||NA||-2665|1515|i|NALUD
+lLuganville Limanı||VU||-1552|16717|i|VULUG
+sLuhansk|luhans k|UA||4857|3931|i|
+hLuis Munoz Marin Havalimanı|marin;san juan;munoz|PR|San Juan|1844|-6600|i|SJU
+hLuksor Havalimanı|luxor|EG||2567|3271|i|LXR
+hLuleå Havalimanı||SE||6554|2212|i|LLA
+hLungi Havalimanı|freetown|SL|Freetown|862|-1320|i|FNA
+hLuoyang Beijiao Havalimanı|beijiao|CN||3474|11239|i|LYA
+hLuxembourg-Findel Havalimanı|findel|LU||4963|621|i|LUX
+hLviv Havalimanı||UA||4981|2396|i|LWO
+hLynden Pindling Havalimanı|pindling;nassau|BS|Nassau|2504|-7747|i|NAS
+hLyon Saint-Exupéry Havalimanı|exupery;colombier saugnieu|FR|Colombier-Saugnieu|4573|509|i|LYS
+hLéopold Sédar Senghor Havalimanı|senghor;sedar;dakar|SN|Dakar|1474|-1748|i|DKR
+lLübeck-Travemünde Limanı||DE||5397|1088|i|DETRV
+hMae Fah Luang - Chiang Rai Havalimanı|chiang rai;chiang;luang|TH||1995|9988|i|CEI
+hMilano Linate Havalimanı|linate;segrate|IT|Segrate|4545|928|i|LIN
+lMonrovia Limanı||LR||632|-1082|i|LRMLW
+hMurtala Muhammed Havalimanı|muhammed;lagos|NG|Lagos|658|332|i|LOS
+hNadzab Tomodachi Havalimanı|lae;tomodachi|PG|Lae|-657|14673|i|LAE
+hNanjing Lukou Havalimanı|lukou|CN||3174|11887|i|NKG
+hNewark Liberty Havalimanı|liberty|US||4069|-7417|i|EWR
+hNiamtougou Havalimanı||TG||977|109|i|LRL
+hNingbo Lishe Havalimanı|lishe|CN||2983|12146|i|NGB
+hPaderborn Lippstadt Havalimanı|lippstadt;buren|DE|Büren|5161|862|i|PAD
+hParis-Le Bourget Havalimanı|bourget|FR||4896|244|i|LBG
+hPoznań-Ławica Havalimanı|lawica|PL||5242|1682|i|POZ
+hPresidente Nicolau Lobato Havalimanı|lobato;dili;nicolau|TL|Dili|-855|12552|i|DIL
+hPulkovo Havalimanı|st petersburg|RU|St. Petersburg|5980|3026|i|LED
+hQuatro de Fevereiro Havalimanı|luanda;fevereiro|AO|Luanda|-886|1323|i|LAD
+hQuebec Jean Lesage Havalimanı|jean;lesage|CA||4679|-7139|i|YQB
+hRoma–Fiumicino Leonardo da Vinci Havalimanı|vinci;fiumicino;rome;leonardo|IT||4180|1225|i|FCO
+hSalt Lake City Havalimanı|lake|US||4079|-11198|i|SLC
+hShirak Havalimanı|gumru;gyumri|AM|Gümrü|4075|4386|i|LWN
+hSt. Louis Lambert Havalimanı|louis;lambert|US||3875|-9037|i|STL
+hTenerife Norte-Ciudad de La Laguna Havalimanı|ciudad;laguna;norte|ES||2848|-1634|i|TFN
+hTeniente Luis Candelaria Havalimanı|san carlos de bariloche;candelaria;luis|AR|San Carlos de Bariloche|-4115|-7116|i|BRC
+hTerrance B. Lettsome Havalimanı|lettsome;beef island|VG|Beef Island|1845|-6454|i|EIS
+lTobruk Limanı|mersa tobruq|LY||3208|2398|i|LYTOB
+hToussaint Louverture Havalimanı|louverture;port au prince|HT|Port-au-Prince|1858|-7229|i|PAP
+hWenzhou Longwan Havalimanı|longwan|CN||2791|12085|i|WNZ
+lZaviye Limanı|az zawiya|LY||3280|1272|i|LYZAW
+hŁódź Władysław Reymont Havalimanı|wladyslaw;reymont|PL||5172|1940|i|LCJ
+sLexington||US|Kentucky|3799|-8448|h|
+sLexington-Fayette||US||3805|-8446|h|
+sLianshan|jinxi liaoning|CN||4076|12085|h|
+sLimeira||BR||-2256|-4740|h|
+sLincang||CN||2388|10009|h|
+sLincoln||US|Nebraska|4080|-9667|h|
+sLinqu||CN||3652|11854|h|
+sLong Xuyen||VN||1039|10544|h|
+sLublin||PL||5125|2257|h|
+sA Coruña|la coruna|ES||4337|-840|g|
+sL'Hospitalet de Llobregat||ES||4136|210|g|
+sLa Paz||MX||2414|-11031|g|
+sLal Bahadur Nagar||IN||1735|7856|g|
+sLaohekou||CN||3239|11167|g|
+sLaredo||US||2751|-9951|g|
+sLatina||ES||4039|-375|g|
+sLibertad||PH|Butuan|894|12550|g|
+sLichinga||MZ||-1331|3524|g|
+sLinxia Chengguanzhen|linxia city|CN||3560|10321|g|
+sLjubljana||SI||4605|1451|g|
+sLoja||EC||-399|-7920|g|
+sLongling County||CN||2459|9869|g|
+sLos Mochis||MX||2579|-10900|g|
+sLos Teques||VE||1035|-6704|g|
+sLubbock||US||3358|-10186|g|
+sLuena||AO||-1178|1992|g|
+sHangu|lunan|CN||3925|11779|f|
+sLa Ceiba||HN|Atlántida Departmanı|1576|-8678|f|
+sLa Ceiba||HN|Atlántida Departmanı|1577|-8683|f|
+sLa Romana||DO||1842|-6897|f|
+sLanús||AR||-3471|-5839|f|
+sLas Tunas|victoria de las tunas|CU||2096|-7695|f|
+sLatacunga|la tacunga|EC||-93|-7862|f|
+sLauro de Freitas||BR||-1289|-3833|f|
+sLijiang||CN||2687|10022|f|
+sLille||FR||5063|306|f|
+sLinz||AT||4831|1429|f|
+sLipa|lipa city|PH||1394|12116|f|
+sLittle Rock||US||3475|-9229|f|
+sLoa Janan||ID||-58|11710|f|
+sLonggang||CN|Guangdong|2272|11426|f|
+sLongueuil||CA||4552|-7347|f|
+sLubuklinggau||ID||-329|10286|f|
+sLucena||PH||1393|12162|f|
+sLuojiang||CN||3130|10450|f|
+sLuton||GB||5188|-42|f|
+sLutsk|kovel|UA||5076|2535|f|
+sLuziânia||BR||-1625|-4795|f|
+sLübeck||DE||5387|1069|f|
+sCiudad Lázaro Cárdenas|lazaro cardenas|MX||1796|-10220|e|
+sLa Pintana||CL||-3358|-7063|e|
+sLa Plata||AR||-3492|-5795|e|
+sLa Rioja||AR||-2941|-6686|e|
+sLaayoune||EH||2714|-1319|e|
+sLabuan Bajo||ID||-850|11989|e|
+sLaizhou||CN||3718|11994|e|
+sLander||VE||1018|-6670|e|
+sLang Son||VN||2185|10676|e|
+sLang'ata||KE||-137|3673|e|
+sLangsa||ID||447|9797|e|
+sLatkrabang||TH||1373|10075|e|
+sLe Havre||FR||4949|11|e|
+sLefkoşa|nicosia|XN||3517|3335|e|
+sLeganés||ES||4033|-376|e|
+sLegaspi||PH||1314|12374|e|
+sLembang||ID||-681|10762|e|
+sLhokseumawe||ID||518|9715|e|
+sLicheng||CN|Guangdong|2330|11382|e|
+sLivingstone||ZM||-1784|2585|e|
+sLiège|luik|BE||5063|557|e|
+sLong Khanh||VN||1093|10725|e|
+sLuanshya||ZM||-1314|2842|e|
+sLusail||QA||2542|5151|e|
+sLushui||CN||2582|9886|e|
+sLyublino||RU||5568|3776|e|
+sLa Gi||VN||1066|10777|d|
+sLa Laguna||ES||2849|-1632|d|
+sLa Serena||CL||-2991|-7125|d|
+sLadysmith||ZA||-2856|2978|d|
+sLages||BR||-2782|-5033|d|
+sLaiyang||CN||3698|12071|d|
+sLajeado||BR|São Paulo|-2353|-4641|d|
+sLakewood||US|Colorado|3970|-10508|d|
+sLampang||TH||1829|9949|d|
+sLancaster||US|Kaliforniya|3470|-11814|d|
+sLarissa|larisa|GR||3963|2242|d|
+sLat Krabang||TH||1372|10078|d|
+sLayyah||PK||3096|7094|d|
+sLe Mans||FR||4800|20|d|
+sLeverkusen||DE||5103|698|d|
+sLeón||NI||1244|-8688|d|
+sLianghu||CN||2999|12090|d|
+sLimasol|limassol;lemesos|CY||3468|3304|d|
+sLimuru||KE||-111|3664|d|
+sLinhares||BR||-1939|-4007|d|
+sLinköping||SE||5841|1562|d|
+sLivorno||IT||4354|1033|d|
+sLizhi||CN||2970|10740|d|
+sLodhran||PK||2953|7163|d|
+sLogroño||ES||4247|-245|d|
+sLongfeng||CN|Heilongjiang|4653|12510|d|
+sLudwigshafen am Rhein||DE||4948|845|d|
+sLyubertsy||RU||5568|3789|d|
+sLévis||CA||4680|-7118|d|
+sLa Concepción||VE||1062|-7184|c|
+sLa Trinidad||PH||1645|12059|c|
+sLa Victoria||VE||1023|-6733|c|
+sLafayette||US|Louisiana|3022|-9202|c|
+sLafia||NG||849|852|c|
+sLaghouat||DZ||3380|287|c|
+sLahti||FI||6098|2566|c|
+sLakhimpur||IN||2795|8078|c|
+sLalitpur||IN||2469|7842|c|
+sLambaré||PY||-2535|-5761|c|
+sLangley||CA||4910|-12266|c|
+sLao Cai||VN||2249|10397|c|
+sLarache||MA||3519|-616|c|
+sLashio||MM||2294|9775|c|
+sLat Phrao||TH||1380|10061|c|
+sLe Vieux-Longueuil||CA||4554|-7351|c|
+sLecheng||CN||2513|11335|c|
+sLeeuwarden||NL||5320|581|c|
+sLeiria||PT||3974|-881|c|
+sLeiyang||CN||2640|11286|c|
+sLes Cayes||HT||1819|-7375|c|
+sLeón||ES||4260|-557|c|
+sLiangping||CN|Çongçing|3066|10777|c|
+sLianhe|nancha|CN|Heilongjiang|4713|12927|c|
+sLichuan||CN|Hubei|3030|10885|c|
+sLimbe||CM||402|921|c|
+sLimoges||FR||4583|125|c|
+sLiuzhi||CN||2623|10543|c|
+sLivoberezhnyi||UA||4711|3764|c|
+sLleida||ES||4162|62|c|
+sLongshui||CN||2957|10576|c|
+sLos Ángeles||CL||-3747|-7235|c|
+sLozan|lausanne|CH||4652|663|c|
+sLugazi||UG||37|3294|c|
+sLumajang||ID||-813|11322|c|
+sLuoyang||CN|Guangdong|2316|11427|c|
+sLéogâne||HT||1851|-7263|c|
+sLa Cité-Limoilou||CA||4683|-7123|b|
+sLa Vega||DO||1922|-7053|b|
+sLabé||GN||1132|-1228|b|
+sLafiagi||NG||885|542|b|
+sLagarto||BR||-1092|-3765|b|
+sLahad Datu||MY||502|11833|b|
+sLahan||NP||2672|8648|b|
+sLahijan||IR|Gilan Eyaleti|3720|5001|b|
+sLak Si||TH||1389|10058|b|
+sLakeland||US|Florida|2804|-8195|b|
+sLampa||CL||-3329|-7088|b|
+sLansing||US|Michigan|4273|-8456|b|
+sLaoag||PH||1820|12060|b|
+sLas Cruces||US||3231|-10678|b|
+sLasnamäe||EE||5943|2486|b|
+sLavras||BR||-2125|-4500|b|
+sLawang||ID||-784|11269|b|
+sLe Plateau-Mont-Royal||CA||4553|-7358|b|
+sLegnica||PL||5121|1616|b|
+sLeiden||NL||5216|449|b|
+sLengshuijiang||CN||2769|11143|b|
+sLeninsk-Kuznetski|leninsk kuznetsky|RU||5466|8617|b|
+sLethbridge||CA||4970|-11282|b|
+sLewisville||US|Teksas|3305|-9699|b|
+sLhasa||CN||2965|9110|b|
+sLiberec||CZ||5077|1506|b|
+sLida||BY||5388|2530|b|
+sLimerick||IE||5266|-862|b|
+sLincoln||GB||5323|-54|b|
+sLinshui||CN||3642|11420|b|
+sLira||UG||225|3290|b|
+sLisala||CD||215|2152|b|
+sLo Prado||CL||-3344|-7073|b|
+sLomas de Zamora||AR||-3476|-5840|b|
+sLongjiang||CN||4734|12320|b|
+sLongjing||CN|Jilin|4277|12942|b|
+sLos Banos||PH||1417|12124|b|
+sLos Puertos de Altagracia||VE||1071|-7152|b|
+sLouga||SN||1562|-1622|b|
+sLowell||US|Massachusetts|4263|-7132|b|
+sLower Hutt||NZ||-4122|17492|b|
+sLucapa||AO||-842|2074|b|
+sLuis Eduardo Magalhães||BR||-1209|-4579|b|
+sLuodian||CN||3142|12133|b|
+sLyon 03||FR||4576|485|b|
+sQingnian|linqing|CN|Şantung|3684|11571|b|
+sLa Gazelle||TN||3689|1019|a|
+sLa Habana Vieja||CU||2313|-8235|a|
+sLa Haute-Saint-Charles||CA||4689|-7137|a|
+sLa Marsa||TN||3688|1032|a|
+sLa Spezia||IT||4410|982|a|
+sLabuan||MY||528|11525|a|
+sLagos de Moreno||MX||2136|-10193|a|
+sLajeado||BR|Rio Grande do Sul|-2947|-5196|a|
+sLakang||MM||2466|9719|a|
+sLandstraße||AT||4820|1639|a|
+sLankaran||AZ||3875|4885|a|
+sLas Rozas de Madrid||ES||4049|-387|a|
+sLaunceston||AU||-4144|14713|a|
+sLawrence||US|Kansas|3897|-9524|a|
+sLawton||US||3461|-9839|a|
+sLe Kram||TN||3684|1032|a|
+sLe Sud-Ouest||CA||4547|-7359|a|
+sLeague City||US||2951|-9509|a|
+sLee's Summit||US||3891|-9438|a|
+sLefortovo||RU||5577|3770|a|
+sLehigh Acres||US||2663|-8162|a|
+sLeme||BR|São Paulo|-2219|-4739|a|
+sLengshuitan||CN||2641|11160|a|
+sLere||NG|Kaduna Eyaleti|1039|857|a|
+sLerik||AZ||3877|4841|a|
+sLeskovac||RS||4300|2195|a|
+sLeuven||BE||5088|470|a|
+sLianjiang||CN||2165|11028|a|
+sLianozovo||RU||5590|3759|a|
+sLianzhou||CN||2478|11237|a|
+sLichterfelde||DE||5243|1331|a|
+sLido di Ostia||IT||4173|1228|a|
+sLidu||CN||2974|10729|a|
+sLillestrøm||NO||5996|1105|a|
+sLimpio||PY||-2517|-5749|a|
+sLindi||TZ||-1000|3972|a|
+sLinghe||CN||3636|11908|a|
+sLingyuan|lianyungang|CN||4124|11940|a|
+sLinjiacun||CN||3599|11965|a|
+sLinxi||CN|Hebei|3971|11845|a|
+sLisovyi Masyv||UA||5047|3063|a|
+sLivermore||US||3768|-12177|a|
+sLivonia||US||4237|-8335|a|
+sLodja||CD||-352|2360|a|
+sLondonderry County Borough||GB||5500|-731|a|
+sLongmont||US||4017|-10510|a|
+sLongnan||CN||3340|10492|a|
+sLongonjo||AO||-1291|1525|a|
+sLongquan||CN||2467|10216|a|
+sLorca||ES||3767|-170|a|
+sLos Rastrojos||VE||1003|-6924|a|
+sLos Reyes Acaquilpan||MX||1936|-9898|a|
+sLouis Trichardt||ZA||-2304|2990|a|
+sLqoliaa||MA||3030|-947|a|
+sLubu||CN||2317|11228|a|
+sLucas do Rio Verde||BR||-1307|-5591|a|
+sLucheng||CN||3123|11728|a|
+sLuckeesarai||IN||2518|8609|a|
+sLudwigsburg||DE||4890|919|a|
+sLugo||ES||4301|-756|a|
+sLuján||AR||-3457|-5911|a|
+sLund||SE||5571|1319|a|
+sLuomen||CN||3475|10502|a|
+sLynn||US||4247|-7095|a|
+sLyon 08||FR||4574|487|a|
+sLysychansk||UA||4891|3842|a|
+sLüleburgaz||TR|Kırklareli|4140|2736|a|
+sLünen||DE||5162|753|a|
+sLa Dorada||CO|Cundinamarca|545|-7466|Z|
+sLa Libertad||EC||-223|-8091|Z|
+sLa Louvière||BE||5049|419|Z|
+sLa Paz||PH||1544|12073|Z|
+sLa Piedad de Cabadas||MX||2034|-10202|Z|
+sLa Rochelle||FR||4616|-115|Z|
+sLa Villa del Rosario||VE||1033|-7231|Z|
+sLae||PG||-672|14700|Z|
+sLagoa Santa||BR||-1963|-4390|Z|
+sLai Vung||VN||1026|10559|Z|
+sLake Charles||US||3021|-9320|Z|
+sLake Forest||US|Kaliforniya|3365|-11769|Z|
+sLakewood||US|Kaliforniya|3385|-11813|Z|
+sLaksham||BD||2324|9112|Z|
+sLalupon||NG||747|407|Z|
+sLambayong||PH||652|12504|Z|
+sLandshut||DE||4853|1216|Z|
+sLanxi||CN|Zhejiang|2922|11947|Z|
+sLanxi||CN|Heilongjiang|4626|12628|Z|
+sLaojunmiao||CN||3983|9773|Z|
+sLapa||BR|São Paulo|-2352|-4671|Z|
+sLappeenranta||FI||6106|2819|Z|
+sLargo||US|Florida|2791|-8279|Z|
+sLarnaka|larnaca|CY||3492|3363|Z|
+sLatina||IT||4147|1290|Z|
+sLauderhill||US||2614|-8021|Z|
+sLawrence||US|Massachusetts|4271|-7116|Z|
+sLayton||US||4106|-11197|Z|
+sLe Bardo||TN||3681|1013|Z|
+sLe Tampon||RE||-2128|5552|Z|
+sLecce||IT||4035|1817|Z|
+sLelystad||NL||5251|548|Z|
+sLerdo||MX||2554|-10352|Z|
+sLes Corts||ES||4139|213|Z|
+sLes Rivières||CA||4682|-7127|Z|
+sLiangxiang||CN||3974|11613|Z|
+sLiaolan||CN||3667|11988|Z|
+sLicheng||CN|Jiangsu|3143|11948|Z|
+sLimay||PH||1456|12060|Z|
+sLimão||BR||-2349|-4667|Z|
+sLingdong||CN||4655|13114|Z|
+sLinkou||CN||4528|13027|Z|
+sLinping||CN||3042|12030|Z|
+sLins||BR||-2168|-4974|Z|
+sLintong||CN||3438|10921|Z|
+sLiping||CN|Guizhou|2623|10913|Z|
+sLisburn||GB||5452|-604|Z|
+sLod||IL||3195|3489|Z|
+sLodwar||KE||312|3560|Z|
+sLogan Square||US|Illinois|4192|-8770|Z|
+sLondonderry/Derry|derry|GB||5500|-731|Z|
+sLonggang||CN|Çongçing|2970|10571|Z|
+sLongview||US|Teksas|3250|-9474|Z|
+sLorena||BR||-2273|-4512|Z|
+sLoushanguan||CN||2814|10682|Z|
+sLoveland||US|Colorado|4040|-10507|Z|
+sLubin||PL||5140|1620|Z|
+sLucca||IT||4384|1050|Z|
+sLuleå||SE||6558|2215|Z|
+sLuocheng||CN||2938|10403|Z|
+sLuohuang||CN||2935|10644|Z|
+sLushun||CN||3880|12127|Z|
+sLuxembourg||LU||4961|613|Z|
+sLuzern|lucerne|CH||4705|831|Z|
+sLynchburg||US|Virjinya|3741|-7914|Z|
+sLynwood||US|Kaliforniya|3393|-11821|Z|
+sLyon 07||FR||4575|484|Z|
+sLüdenscheid||DE||5122|763|Z|
+sLa Carlota||PH||1042|12292|Y|
+sLa Chorrera||PA||888|-7978|Y|
+sLa Fría||VE||822|-7225|Y|
+sLa Habra||US||3393|-11795|Y|
+sLa Línea de la Concepción||ES||3617|-535|Y|
+sLa Mohammedia||TN||3667|1016|Y|
+sLa Seyne-sur-Mer||FR||4310|588|Y|
+sLaascaanood|las anod|SO||848|4736|Y|
+sLabinsk||RU||4464|4074|Y|
+sLadnun||IN||2765|7440|Y|
+sLafayette||US|Indiana|4042|-8688|Y|
+sLaguna Niguel||US||3352|-11771|Y|
+sLahat||ID||-379|10354|Y|
+sLahraouyine||MA||3354|-753|Y|
+sLake Elsinore||US||3367|-11733|Y|
+sLakeville||US||4465|-9324|Y|
+sLakshmipur||BD||2294|9083|Y|
+sLala Musa||PK||3270|7396|Y|
+sLalmonirhat||BD||2592|8945|Y|
+sLamezia Terme||IT||3896|1631|Y|
+sLangarud||IR||3720|5015|Y|
+sLangzhong||CN||3155|10599|Y|
+sLar||IR||2768|5434|Y|
+sLas Cumbres||PA||909|-7954|Y|
+sLas Piedras||UY||-3473|-5622|Y|
+sLeninogorsk||RU||5460|5245|Y|
+sLençóis Paulista||BR||-2260|-4880|Y|
+sLesosibirsk||RU||5824|9248|Y|
+sLeszno||PL||5184|1657|Y|
+sLevallois-Perret||FR||4889|229|Y|
+sLiancheng||CN||2572|11675|Y|
+sLianyuan||CN||2769|11166|Y|
+sLiberdade||BR||-2356|-4663|Y|
+sLibon||PH||1330|12344|Y|
+sLichtenburg||ZA||-2615|2616|Y|
+sLiepāja||LV||5650|2101|Y|
+sLigezhuang||CN||3636|12014|Y|
+sLimón|puerto limon|CR||999|-8304|Y|
+sLinares||CL||-3585|-7159|Y|
+sLinares||MX||2486|-9957|Y|
+sLincoln Park||US|Illinois|4192|-8765|Y|
+sLingao||CN||1991|10969|Y|
+sLinh Dam||VN||2096|10583|Y|
+sLinjiang||CN|Çongçing|3110|10822|Y|
+sLinjiang||CN|Jilin|4181|12691|Y|
+sLippstadt||DE||5167|834|Y|
+sLishi||CN||2908|10626|Y|
+sLishu||CN|Jilin|4331|12433|Y|
+sLiuhe||CN||4228|12575|Y|
+sLiuku||CN||2585|9886|Y|
+sLiuxin||CN||3437|11712|Y|
+sLobnya||RU||5603|3747|Y|
+sLodi||US|Kaliforniya|3813|-12127|Y|
+sLokoja||NG||780|674|Y|
+sLong My||VN||968|10557|Y|
+sLongfeng||CN|Hubei|3039|10951|Y|
+sLonggang||CN|Şantung|3765|12033|Y|
+sLongshan||CN|Yünnan|2460|9870|Y|
+sLorain||US||4145|-8218|Y|
+sLos Andes||CL||-3283|-7060|Y|
+sLoughborough||GB||5277|-120|Y|
+sLoures||PT||3883|-917|Y|
+sLowestoft||GB||5248|175|Y|
+sLueyang Chengguanzhen||CN||3333|10615|Y|
+sLugano||CH||4601|896|Y|
+sLulou||CN||3472|11677|Y|
+sLuorong||CN||2441|10961|Y|
+sLuoyang||CN|Fujian|2496|11868|Y|
+sLupon||PH||690|12601|Y|
+sLuquembo||AO||-1074|1772|Y|
+sLushar||CN||3648|10156|Y|
+sLushnja|lushnje|AL||4094|1970|Y|
+sLys'va||RU||5811|5781|Y|
+sLüneburg||DE||5325|1042|Y|
+sŁomża||PL||5318|2206|Y|
+sEl Kaf|el kef;le kef|TN||3617|870|X|
+sLa Crosse||US||4380|-9124|X|
+sLa Dolorita||VE||1049|-6679|X|
+sLa Mesa||US||3277|-11702|X|
+sLa Roche-sur-Yon||FR||4667|-143|X|
+sLagoa da Prata||BR||-2002|-4554|X|
+sLaharpur||IN||2771|8090|X|
+sLahbab||AE||2504|5559|X|
+sLahr||DE||4834|787|X|
+sLake Havasu City||US||3448|-11432|X|
+sLakewood||CA||5211|-10659|X|
+sLakewood||US|New Jersey|4010|-7422|X|
+sLakewood||US|Ohio|4148|-8180|X|
+sLakewood||US|Vaşington|4717|-12252|X|
+sLalian||PK||3182|7280|X|
+sLamia||GR||3890|2243|X|
+sLamongan||ID||-712|11242|X|
+sLancaster||US|Pensilvanya|4004|-7631|X|
+sLangenfeld||DE||5111|695|X|
+sLangtoucun||CN||4004|12434|X|
+sLangxiang||CN||4695|12887|X|
+sLanshan||CN||3394|11772|X|
+sLarbaa||DZ||3656|315|X|
+sLas Águilas||ES||4038|-377|X|
+sLautoka||FJ||-1762|17745|X|
+sLaxmangarh||IN||2782|7503|X|
+sLeander||US||3058|-9785|X|
+sLeesburg||US|Virjinya|3912|-7756|X|
+sLegionowo||PL||5240|2093|X|
+sLegnano||IT||4560|892|X|
+sLehi||US||4039|-11185|X|
+sLenexa||US||3895|-9473|X|
+sLeopoldina||BR||-2153|-4264|X|
+sLes Abymes||GP||1627|-6151|X|
+sLesnoy||RU|Sverdlovsk Oblastı|5762|6308|X|
+sLevittown||US|New York|4073|-7351|X|
+sLevittown||US|Pensilvanya|4016|-7483|X|
+sLevoberezhnyy||RU||5586|3747|X|
+sLeytonstone||GB||5157|1|X|
+sLhunzhub||CN||2989|9126|X|
+sLiangji||CN||3396|11797|X|
+sLiangzhai||CN||3450|11675|X|
+sLiaozhong||CN||4151|12272|X|
+sLicha||CN||3606|11978|X|
+sLichtenrade||DE||5240|1341|X|
+sLiguo||CN||3455|11733|X|
+sLimoeiro||BR||-787|-3545|X|
+sLimoeiro do Norte||BR||-515|-3810|X|
+sLinares||ES||3810|-364|X|
+sLingayen||PH||1602|12023|X|
+sLingcheng||CN||3382|11811|X|
+sLingen||DE||5252|733|X|
+sLinghai||CN||4117|12137|X|
+sLingwu||CN||3810|10634|X|
+sLinqiong||CN||3042|10346|X|
+sLiski||RU||5098|3950|X|
+sLittle Havana||US||2577|-8023|X|
+sLittlehampton||GB||5081|-54|X|
+sLiuji||CN||3436|11705|X|
+sLiuquan||CN||3443|11730|X|
+sLivingston||GB||5590|-352|X|
+sLixian||CN||3419|10517|X|
+sLohardaga||IN||2343|8468|X|
+sLonavla||IN||1875|7341|X|
+sLonggu||CN||3490|11681|X|
+sLongshi||CN|Çongçing|3021|10646|X|
+sLongtan||CN|Çongçing|2876|10896|X|
+sLop Buri|lopburi;thahanbok lop buri|TH||1480|10065|X|
+sLorient||FR||4775|-337|X|
+sLos Dos Caminos||VE||1049|-6683|X|
+sLos Patios||CO||784|-7250|X|
+sLos Polvorines||AR||-3450|-5871|X|
+sLoum||CM||472|974|X|
+sLouveira||BR||-2309|-4695|X|
+sLower Sackville||CA||4478|-6368|X|
+sLozova||UA||4889|3631|X|
+sLuang Prabang||LA||1989|10215|X|
+sLuau||AO||-1071|2222|X|
+sLubao||PH||1494|12060|X|
+sLunglei||IN||2289|9274|X|
+sLuojing||CN||3148|12134|X|
+sLuputa||CD||-716|2370|X|
+sLyon 06||FR||4577|485|X|
+sLyon 09||FR||4577|480|X|
+sLytkarino||RU||5558|3791|X|
+sLéo||BF||1110|-211|X|
+sla Nova Esquerra de l'Eixample||ES||4138|215|X|
+sla Vila de Gràcia||ES||4140|216|X|
+hA Coruña Havalimanı|coruna;culleredo|ES|Culleredo|4330|-838|W|LCG
+hAbraham Lincoln Capital Havalimanı|lincoln;capital;springfield|US|Springfield|3984|-8968|W|SPI
+hAerodromo Goncalves Lobato Havalimanı|goncalves;lobato;viseu|PT|Viseu|4073|-789|W|VSE
+hAlas Leuser Havalimanı|kutacane;leuser|ID|Kutacane|339|9786|W|LSR
+hAlfonso López Pumarejo Havalimanı|pumarejo;lopez;valledupar|CO|Valledupar|1044|-7325|W|VUP
+hAlfredo Vásquez Cobo Havalimanı|vasquez;cobo;leticia|CO|Leticia|-419|-6994|W|LET
+hAlmería Havalimanı||ES||3684|-237|W|LEI
+hAltai Havalimanı||MN||4638|9622|W|LTI
+hAlxa Left Banner Bayanhot Havalimanı|left;banner;bayanhot|CN||3875|10558|W|AXF
+hAnahim Lake Havalimanı|lake|CA||5245|-12530|W|YAA
+hAntoine-Simon Havalimanı|les cayes;simon|HT|Les Cayes|1827|-7379|W|CYA
+hArnold Palmer Havalimanı|palmer;latrobe|US|Latrobe|4028|-7940|W|LBE
+hBaker Lake Havalimanı|lake|CA||6430|-9608|W|YBK
+hBandar Lengeh Havalimanı|lengeh|IR||2653|5482|W|BDH
+hBarrie-Lake Simcoe Havalimanı|lake;simcoe|CA||4449|-7955|W|YLK
+hBarter Island Long Range Radar Station Havalimanı|range;long;radar;station;island|US||7013|-14358|W|BTI
+hBartolomeu Lisandro Havalimanı|campos dos goytacazes;lisandro|BR|Campos dos Goytacazes|-2170|-4130|W|CAW
+hBayingolin Luntai Havalimanı|luntai|CN||4159|8428|W|LTJ
+hBill & Hillary Clinton National Havalimanı|hillary;little rock;clinton;national|US|Little Rock|3473|-9222|W|LIT
+hBillings Logan Havalimanı|logan|US||4581|-10854|W|BIL
+hBlue Grass Havalimanı|lexington;grass|US|Lexington|3804|-8461|W|LEX
+hBrainerd Lakes Havalimanı|lakes|US||4640|-9413|W|BRD
+hBrigadeiro Lysias Rodrigues Havalimanı|palmas;lysias;rodrigues|BR|Palmas|-1029|-4836|W|PMW
+hBrigadier Mayor D Cesar Raul Ojeda Havalimanı|ojeda;cesar;mayor;san luis;raul|AR|San Luis|-3327|-6636|W|LUQ
+hBurns Lake Havalimanı|lake|CA||5438|-12595|W|YPZ
+hBéchar Boudghene Ben Ali Lotfi Havalimanı|boudghene;lotfi|DZ||3165|-227|W|CBH
+hCabo San Lucas Havalimanı|lucas|MX||2295|-10994|W|CSW
+hCangyuan Washan Havalimanı|lincang;washan|CN|Lincang|2328|9937|W|CWJ
+hCape Lisburne LRRS Havalimanı|lrrs;lisburne|US||6888|-16611|W|LUR
+hCapital Region Havalimanı|lansing;region|US|Lansing|4278|-8459|W|LAN
+hCapitan V A Almonacid Havalimanı|almonacid;la rioja|AR|La Rioja|-2938|-6680|W|IRJ
+hCapitán Av. Selin Zeitun Lopez Havalimanı|riberalta;selin;zeitun;lopez|BO|Riberalta|-1101|-6608|W|RIB
+hCheikh Larbi Tébessi Havalimanı|larbi;tebessi|DZ||3543|812|W|TEE
+hCincinnati Lunken Field Havalimanı|field;lunken|US||3910|-8442|W|LUK
+hCity of Derry Havalimanı|derry;londonderry derry|GB|Londonderry/Derry|5504|-716|W|LDY
+hClayton J. Lloyd Havalimanı|the valley;lloyd|AI|The Valley|1820|-6305|W|AXA
+hCotopaxi Havalimanı|latacunga|EC|Latacunga|-91|-7862|W|LTX
+hCuneo Havalimanı|levaldigi|IT|Levaldigi|4455|762|W|CUF
+hDandong Langtou Havalimanı|langtou|CN||4003|12429|W|DDG
+hDeadman's Cay Havalimanı||BS||2318|-7509|W|LGI
+hDeer Lake Havalimanı|lake|CA||4921|-5740|W|YDF
+hDehong Mangshi Havalimanı|mangshi|CN||2440|9853|W|LUM
+hDevils Lake Havalimanı|lake|US||4812|-9891|W|DVL
+hDr. Ferdinand Lumban Tobing Havalimanı|ferdinand;sibolga;lumban;tobing|ID|Sibolga|156|9889|W|FLZ
+hEast Texas Havalimanı|longview;texas|US|Longview|3238|-9471|W|GGG
+hFAP Lieutenant Jaime Andres de Montreuil Morales Havalimanı|lieutenant;montreuil;jaime;morales;andres;chimbote|PE|Chimbote|-915|-7852|W|CHM
+hFabio Alberto Leon Bentley Havalimanı|alberto;leon;bentley;mitu|CO|Mitú|125|-7023|W|MVP
+hFernando Luis Ribas Dominicci Havalimanı|luis;san juan;dominicci;ribas|PR|San Juan|1846|-6610|W|SIG
+hFoggia Gino Lisa Havalimanı|gino;lisa|IT||4143|1553|W|FOG
+hForlì-Luigi Ridolfi Havalimanı|luigi;ridolfi|IT||4419|1207|W|FRL
+hGeneral Leobardo C. Ruiz Havalimanı|leobardo;zacatecas;ruiz|MX|Zacatecas|2289|-10269|W|ZCL
+hGeneral Lucio Blanco Havalimanı|blanco;reynosa;lucio|MX|Reynosa|2601|-9823|W|REX
+hGerardo Tobar López Havalimanı|tobar;buenaventura;lopez|CO|Buenaventura|382|-7699|W|BUN
+hGhadames Havalimanı||LY||3015|970|W|LTD
+hGolosón Havalimanı|la ceiba|HN|La Ceiba|1574|-8685|W|LCE
+hGombe Lawanti Havalimanı|lawanti|NG||1030|1090|W|GMO
+hGovernor José Richa Havalimanı|richa;londrina|BR|Londrina|-2333|-5113|W|LDB
+hGreater Moncton Roméo LeBlanc Havalimanı|leblanc;romeo;moncton|CA||4611|-6468|W|YQM
+hGreenbrier Valley Havalimanı|valley;lewisburg|US|Lewisburg|3786|-8040|W|LWB
+hGregorio Luperon Havalimanı|puerto plata;luperon|DO|Puerto Plata|1976|-7057|W|POP
+hGuillermo León Valencia Havalimanı|popayan;leon;valencia|CO|Popayán|245|-7661|W|PPN
+hGuyuan Liupanshan Havalimanı|liupanshan|CN||3608|10622|W|GYU
+hHattiesburg Laurel Havalimanı|laurel;moselle|US|Moselle|3147|-8934|W|PIB
+hHermanos Ameijeiras Havalimanı|ameijeiras;las tunas|CU|Las Tunas|2099|-7694|W|VTU
+hHigh Level Havalimanı|level|CA||5862|-11717|W|YOJ
+hIndian Mountain LRRS Havalimanı|lrrs;utopia creek;mountain|US|Utopia Creek|6599|-15370|W|UTO
+hIsland Lake Havalimanı|lake|CA||5386|-9465|W|YIV
+hJingdezhen Luojia Havalimanı|luojia|CN||2934|11718|W|JDZ
+hJosefa Camejo Havalimanı|camejo;paraguana|VE|Paraguaná|1178|-7015|W|LSP
+hJosé Leonardo Chirinos Havalimanı|chirinos;coro;leonardo|VE|Coro|1141|-6968|W|CZE
+hJoão Simões Lopes Neto Havalimanı|neto;pelotas;lopes;simoes|BR|Pelotas|-3172|-5233|W|PET
+hKapalua Havalimanı|lahaina|US|Lahaina|2096|-15667|W|JHM
+hKarel Sadsuitubun Havalimanı|sadsuitubun;langgur|ID|Langgur|-576|13276|W|LUV
+sKirtipur|lalitpur|NP||2768|8528|W|
+hKorla Licheng Havalimanı|licheng|CN||4161|8614|W|KRL
+hL M Clayton Havalimanı|clayton;wolf point|US|Wolf Point|4809|-10557|W|OLF
+sL'Amoreaux||CA||4380|-7931|W|
+sLOHAS Park||HK||2229|11427|W|
+sLa Calera||CL||-3279|-7120|W|
+hLa Crosse Havalimanı|crosse|US||4388|-9126|W|LSE
+sLa Estrella||CO||616|-7564|W|
+hLa Florida Havalimanı|la serena coquimbo;florida|CL|La Serena-Coquimbo|-2992|-7120|W|LSC
+hLa Florida Havalimanı|tumaco;florida|CO|Tumaco|181|-7875|W|TCO
+hLa Fortuna Arenal Havalimanı|fortuna;arenal|CR||1047|-8458|W|FON
+sLa Goulette||TN||3682|1031|W|
+hLa Grande Rivière Havalimanı|grande;riviere|CA||5363|-7770|W|YGL
+hLa Isabela Havalimanı|isabela|DO||1857|-6999|W|JBQ
+sLa Jolla||US||3285|-11727|W|
+hLa Laguna Havalimanı|guanaja;laguna|HN|Guanaja|1645|-8591|W|GJA
+sLa Lima||HN||1543|-8792|W|
+sLa Mirada||US||3392|-11801|W|
+hLa Nubia Havalimanı|nubia;manizales|CO|Manizales|503|-7546|W|MZL
+hLa Palma Havalimanı|sta cruz de la palma;palma|ES|Sta Cruz de la Palma|2863|-1776|W|SPC
+hLa Rochelle Île de Ré Havalimanı|rochelle|FR||4618|-120|W|LRH
+hLa Ronge Havalimanı|ronge|CA||5515|-10526|W|YVC
+hLabasa Havalimanı||FJ||-1647|17934|W|LBS
+hLabo Havalimanı|ozamiz|PH|Ozamiz|818|12384|W|OZC
+hLabuan Havalimanı||MY||530|11525|W|LBU
+sLabuhan Deli||ID||388|9863|W|
+sLacey||US||4703|-12282|W|
+hLachin Havalimanı||AZ||3988|4636|W|LHL
+hLafayette Havalimanı||US||3021|-9199|W|LFT
+hLages Havalimanı||BR||-2778|-5028|W|LAJ
+hLaghouat - Molay Ahmed Medeghri Havalimanı|ahmed;molay;medeghri|DZ||3376|293|W|LOO
+sLago da Pedra||BR||-456|-4513|W|
+sLaguna||BR||-2848|-4878|W|
+sLaguna||US||3842|-12142|W|
+sLagunillas||VE|Zulia|1013|-7126|W|
+hLahad Datu Havalimanı|datu|MY||503|11832|W|LDU
+sLai Chau||VN||2240|10346|W|
+hLajes Havalimanı|praia da vitoria|PT|Praia da Vitória|3876|-2709|W|TER
+hLake Charles Havalimanı|charles|US||3013|-9322|W|LCH
+hLake Havasu City Havalimanı|havasu|US||3457|-11436|W|HII
+hLakeland Linder Havalimanı|linder|US||2799|-8202|W|LAL
+sLakhdaria||DZ||3656|359|W|
+hLakselv, Banak Havalimanı|banak|NO||7007|2497|W|LKL
+sLambaréné||GA||-70|1024|W|
+sLambayeque||PE||-670|-7991|W|
+hLamerd Havalimanı||IR||2737|5319|W|LFM
+hLampang Havalimanı||TH||1827|9950|W|LPT
+hLampedusa Havalimanı||IT||3550|1262|W|LMP
+sLamphun||TH||1858|9901|W|
+hLanai Havalimanı|lanai city|US|Lanai City|2079|-15695|W|LNY
+hLancang Jingmai Havalimanı|pu er;jingmai|CN|Pu'er|2242|9978|W|JMJ
+sLancaster||GB||5405|-280|W|
+hLancaster Havalimanı||US||4012|-7630|W|LNS
+sLangenhagen||DE||5245|974|W|
+sLangenhorn||DE||5367|1002|W|
+sLangford||CA||4845|-12350|W|
+hLangzhong Gucheng Havalimanı|nanchong;gucheng|CN|Nanchong|3150|10603|W|LZG
+sLankwitz||DE||5244|1335|W|
+hLanyu Havalimanı|orchid island|TW|Orchid Island|2203|12154|W|KYD
+sLapa||BR|Paraná|-2577|-4972|W|
+hLar Havalimanı||IR||2767|5438|W|LRR
+hLaramie Havalimanı||US||4131|-10568|W|LAR
+hLaredo Havalimanı||US||2754|-9946|W|LRD
+hLas Brujas Havalimanı|corozal;brujas|CO|Corozal|933|-7529|W|CZU
+sLas Choapas||MX||1791|-9410|W|
+hLas Cruces Havalimanı|cruces|US||3229|-10692|W|LRU
+hLas Heras Havalimanı|heras|AR||-4654|-6897|W|LHS
+sLas Tejerías||VE||1025|-6717|W|
+sLashibi||GH||568|-4|W|
+hLashio Havalimanı||MM||2298|9775|W|LSH
+sLashkar Gah||AF||3159|6437|W|
+hLaunceston Havalimanı||AU||-4154|14721|W|LST
+hLaurence G Hanscom Field Havalimanı|bedford;field;hanscom|US|Bedford|4247|-7129|W|BED
+hLauro Carneiro de Loyola Havalimanı|carneiro;joinville;loyola|BR|Joinville|-2622|-4880|W|JOI
+hLauro Kurtz Havalimanı|passo fundo;kurtz|BR|Passo Fundo|-2824|-5233|W|PFB
+sLaval||FR||4807|-77|W|
+sLavapiés||ES||4041|-370|W|
+sLawrence||US|Indiana|3984|-8603|W|
+hLawton Fort Sill Havalimanı|sill;fort|US||3457|-9842|W|LAW
+sLe Blanc-Mesnil||FR||4894|246|W|
+sLe Cannet||FR||4358|702|W|
+hLea County Havalimanı|county;hobbs|US|Hobbs|3269|-10322|W|HOB
+hLearmonth Havalimanı|exmouth|AU|Exmouth|-2224|11409|W|LEA
+sLeatherhead||GB||5130|-33|W|
+hLebanon Havalimanı||US||4363|-7230|W|LEB
+sLecco||IT||4586|940|W|
+sLecherías||VE||1019|-6469|W|
+hLeh Kushok Bakula Rimpochee Havalimanı|rimpochee;kushok;bakula|IN||3414|7755|W|IXL
+hLehigh Valley Havalimanı|valley;allentown;allentown bethlehem|US|Allentown|4065|-7544|W|ABE
+sLehrte||DE||5237|998|W|
+sLeidsche Rijn||NL||5209|505|W|
+sLeigh||GB||5350|-252|W|
+sLeighton Buzzard||GB||5192|-66|W|
+hLeinster Havalimanı||AU||-2784|12070|W|LER
+hLeite Lopes Havalimanı|lopes;ribeirao preto|BR|Ribeirão Preto|-2113|-4777|W|RAO
+hLeknes Havalimanı||NO||6815|1361|W|LKN
+hLemhi County Havalimanı|salmon;county|US|Salmon|4512|-11388|W|SMN
+hLengpui Havalimanı|aizawl|IN|Aizawl|2384|9262|W|AJL
+hLensk Havalimanı||RU||6072|11483|W|ULK
+hLeonard M. Thompson Havalimanı|thompson;marsh harbour|BS|Marsh Harbour|2651|-7708|W|MHH
+sLeonberg||DE||4880|902|W|
+hLeonora Havalimanı||AU||-2888|12132|W|LNO
+hLeshan Havalimanı||CN||2944|10375|W|LSG
+hLethbridge County Havalimanı|county|CA||4963|-11280|W|YQL
+hLethem Havalimanı||GY||337|-5979|W|LTM
+sLeticia||CO||-421|-6994|W|
+sLetlhabile||ZA||-2548|2784|W|
+hLewiston Nez Perce County Havalimanı|county;perce|US||4637|-11701|W|LWS
+hLeón Havalimanı|la virgen del camino|ES|La Virgen del Camino|4259|-565|W|LEN
+hLiancheng Guanzhishan Havalimanı|longyan;guanzhishan|CN|Longyan|2568|11675|W|LCX
+sLibaspur||IN||2875|7715|W|
+hLiberal Mid-America Havalimanı|america|US||3704|-10096|W|LBL
+sLiberia||CR||1064|-8544|W|
+sLibertador General San Martín||AR||-2381|-6479|W|
+hLibertador Gral D Jose De San Martin Havalimanı|martin;posadas;gral|AR|Posadas|-2739|-5597|W|PSS
+hLicenciado Miguel de la Madrid Havalimanı|miguel;madrid;colima|MX|Colima|1928|-10358|W|CLQ
+hLichinga Havalimanı||MZ||-1327|3527|W|VXC
+hLien Khuong Havalimanı|da lat;khuong|VN|Da Lat|1175|10837|W|DLI
+hLieutenant Colonel Luis A. Mantilla Havalimanı|luis;colonel;tulcan;mantilla|EC|Tulcán|81|-7771|W|TUA
+hLieutenant Julio Gallardo Havalimanı|julio;puerto natales;gallardo|CL|Puerto Natales|-5167|-7253|W|PNT
+hLifou Havalimanı||NC||-2077|16724|W|LIF
+hLifuka Island Havalimanı|island|TO||-1978|-17434|W|HPA
+hLightning Ridge Havalimanı|ridge|AU||-2945|14798|W|LHG
+sLikhobory||RU||5585|3757|W|
+hLilabari North Lakhimpur Havalimanı|lakhimpur|IN||2730|9410|W|IXI
+sLiloan||PH||1040|12400|W|
+sLimache||CL||-3301|-7126|W|
+hLimbang Havalimanı||MY||481|11501|W|LMN
+sLimbdi||IN||2257|7181|W|
+hLimoges Havalimanı|limoges bellegarde|FR||4586|118|W|LIG
+hLimón Havalimanı||CR||996|-8302|W|LIO
+hLincang Boshang Havalimanı|boshang|CN||2374|10003|W|LNJ
+sLincoln||US|Kaliforniya|3889|-12129|W|
+hLincoln Havalimanı||US||4084|-9676|W|LNK
+sLinden||GY||601|-5831|W|
+hLinfen Yaodu Havalimanı|yaodu|CN||3613|11164|W|LFQ
+sLingotto||IT||4503|765|W|
+hLinyi Qiyang Havalimanı|qiyang|CN||3505|11841|W|LYI
+hLiping Havalimanı||CN||2632|10915|W|HZH
+hLismore Havalimanı||AU||-2883|15326|W|LSY
+sLittleton||US||3961|-10502|W|
+hLiupanshui Yuezhao Havalimanı|yuezhao|CN||2661|10498|W|LPF
+sLiutuan||CN||3693|11938|W|
+hLiuzhou Bailian Havalimanı|bailian|CN||2421|10939|W|LZH
+sLivnı|livny|RU||5242|3760|W|
+sLivramento de Nossa Senhora||BR||-1364|-4184|W|
+hLiège Havalimanı|grace hollogne|BE|Grâce-Hollogne|5064|544|W|LGG
+sLlanelli||GB||5168|-416|W|
+sLlefià||ES||4144|222|W|
+hLleida-Alguaire Havalimanı|alguaire|ES||4173|54|W|ILD
+hLloydminster Havalimanı||CA||5331|-11007|W|YLL
+hLockhart River Havalimanı|river|AU||-1279|14330|W|IRG
+hLoei Havalimanı||TH||1744|10172|W|LOE
+sLogan||US|Utah|4174|-11183|W|
+hLogroño-Agoncillo Havalimanı|agoncillo|ES||4246|-232|W|RJL
+sLohja||FI||6025|2407|W|
+hLoikaw Havalimanı||MM||1969|9721|W|LIW
+sLokossa||BJ||664|172|W|
+sLombard||US||4188|-8801|W|
+sLomonosov||RU||5991|2977|W|
+sLompoc||US||3464|-12046|W|
+hLondon Havalimanı||CA||4303|-8115|W|YXU
+hLondra City Havalimanı|london|GB||5151|6|W|LCY
+hLondra Southend Havalimanı|southend;southend on sea|GB|Southend-on-Sea|5157|69|W|SEN
+sLong Eaton||GB||5290|-127|W|
+hLong Island MacArthur Havalimanı|island;macarthur;islip|US|Islip|4080|-7310|W|ISP
+hLongnan Chengzhou Havalimanı|chengzhou|CN||3379|10579|W|LNL
+hLongreach Havalimanı||AU||-2343|14428|W|LRE
+hLos Garzones Havalimanı|monteria;garzones|CO|Montería|882|-7583|W|MTR
+sLota||CL||-3709|-7316|W|
+hLourdes-de-Blanc-Sablon Havalimanı|blanc;blanc sablon;sablon|CA||5144|-5719|W|YBX
+hLubango Mukanka Havalimanı|mukanka|AO||-1492|1358|W|SDD
+hLubbock Preston Smith Havalimanı|preston;smith|US||3366|-10182|W|LBB
+sLubny||UA||5001|3300|W|
+sLucaya||BS||2653|-7867|W|
+hLuderitz Havalimanı||NA||-2669|1524|W|LUD
+sLuebo||CD||-535|2142|W|
+hLugano Havalimanı|agno|CH|Agno|4600|891|W|LUG
+sLugoj||RO||4569|2190|W|
+sLukavac||BA||4454|1853|W|
+sLukula||CD||-387|2388|W|
+sLumiar||PT||3877|-916|W|
+sLundazi||ZM||-1229|3318|W|
+sLuobuqiongzi||CN||2917|8925|W|
+sLusambo||CD||-498|2344|W|
+sLuwero||UG||85|3247|W|
+sLuwuk||ID||-95|12279|W|
+hLuzhou Yunlong Havalimanı|yunlong|CN||2903|10547|W|LZO
+hLycksele Havalimanı||SE||6455|1872|W|LYC
+sLydenburg||ZA||-2510|3044|W|
+hLynchburg - Preston Glenn Field Havalimanı|field;preston;glenn|US||3733|-7920|W|LYH
+hLynn Lake Havalimanı|lake|CA||5686|-10108|W|YYL
+sLyon 05||FR||4576|483|W|
+sLytham St Annes||GB||5374|-300|W|
+sLábrea||BR||-726|-6480|W|
+sLörrach||DE||4761|766|W|
+hLübeck Blankensee Havalimanı|blankensee|DE||5381|1072|W|LBC
+hLüliang Dawu Havalimanı|dawu|CN||3768|11114|W|LLV
+hManda Havalimanı|lamu|KE|Lamu|-225|4091|W|LAU
+hManuel Márquez de León Havalimanı|la paz;marquez;leon|MX|La Paz|2407|-11036|W|LAP
+hMara Serena Lodge Airstrip Havalimanı|lodge;airstrip;serena|KE||-140|3501|W|MRE
+hMariscal Lamar Havalimanı|lamar;cuenca|EC|Cuenca|-289|-7898|W|CUE
+hMatsu Nangan Havalimanı|nangan|TW||2616|11996|W|LZN
+hMetz-Nancy-Lorraine Havalimanı|lorraine;goin;nancy|FR|Goin|4898|625|W|ETZ
+hMiami-Opa Locka Executive Havalimanı|executive;locka|US||2591|-8028|W|OPF
+hMurod Kond Havalimanı|kond;latur|IN|Latur|1841|7646|W|LTU
+hMustique Havalimanı|lovell|VC|Lovell|1289|-6118|W|MQS
+hNinglang Luguhu Havalimanı|luguhu|CN||2754|10076|W|NLH
+hNorth Platte Lee Bird Field Havalimanı|field;platte;bird|US||4113|-10068|W|LBF
+hNyingchi Mainling Havalimanı|mainling|CN||2930|9434|W|LZY
+hPatrick Leahy Burlington Havalimanı|burlington;leahy|US||4447|-7315|W|BTV
+hPickle Lake Havalimanı|lake|CA||5145|-9021|W|YPL
+hPirineus - la Seu d'Urgel Havalimanı|urgel;la seu d urgell pyrenees and andorra|ES|La Seu d'Urgell Pyrenees and Andorra|4234|141|W|LEU
+hPoint Lay LRRS Havalimanı|lrrs|US||6973|-16301|W|PIZ
+hPoints North Landing Havalimanı|landing|CA||5828|-10408|W|YNL
+hPort Lincoln Havalimanı|lincoln|AU||-3461|13588|W|PLO
+hPrescott - Ernest A. Love Field Havalimanı|field;love;ernest|US||3465|-11242|W|PRC
+hPurdue University Havalimanı|west lafayette;university|US|West Lafayette|4041|-8694|W|LAF
+hRed Lake Havalimanı|lake|CA||5107|-9379|W|YRL
+hRickenbacker Havalimanı|columbus|US|Columbus|3981|-8293|W|LCK
+hRostock-Laage Havalimanı|laage|DE||5392|1228|W|RLG
+hRuoqiang Loulan Havalimanı|ruoqiang town;loulan|CN|Ruoqiang Town|3897|8801|W|RQA
+hSaint-Laurent-du-Maroni Havalimanı|laurent;maroni|GF||548|-5403|W|LDX
+hSan Luis County Havalimanı|county;san luis obispo;luis|US|San Luis Obispo|3524|-12064|W|SBP
+hSan Luis Havalimanı|ipiales;luis|CO|Ipiales|86|-7767|W|IPI
+hSan Luis Valley Havalimanı|luis;valley;alamosa|US|Alamosa|3743|-10587|W|ALS
+hSandy Lake Havalimanı|lake|CA||5306|-9334|W|ZSJ
+hSanta Rosa - Artillery Colonel Victor Larrea Havalimanı|victor;larrea;colonel;artillery;rosa|EC||-344|-8000|W|ETR
+hSanto Pekoa Havalimanı|luganville;pekoa|VU|Luganville|-1551|16722|W|SON
+hSioux Lookout Havalimanı|lookout|CA||5011|-9191|W|YXL
+hStord, Sørstokken Havalimanı|sorstokken;leirvik|NO|Leirvik|5979|534|W|SRP
+hSumburgh Havalimanı|lerwick|GB|Lerwick|5988|-130|W|LSI
+hSvalbard, Longyear Havalimanı|longyear;longyearbyen|NO|Longyearbyen|7825|1547|W|LYR
+hTaizhou Luqiao Havalimanı|luqiao|CN||2856|12143|W|HYN
+hTarbes-Lourdes-Pyrénées Havalimanı|lourdes;pyrenees|FR||4318|-1|W|LDE
+hTenzing-Hillary Havalimanı|lukla;hillary|NP|Lukla|2769|8673|W|LUA
+hTours Val de Loire Havalimanı|loire|FR||4743|73|W|TUF
+hTrat Havalimanı|laem ngop|TH|Laem Ngop|1227|10232|W|TDX
+hUruapan - Licenciado y General Ignacio Lopez Rayon Havalimanı|rayon;ignacio;licenciado;lopez|MX||1940|-10204|W|UPN
+hValle del Fuerte Havalimanı|los mochis;fuerte|MX|Los Mochis|2569|-10908|W|LMM
+hVilhelmina South Lapland Havalimanı|lapland|SE||6458|1683|W|VHM
+hWatson Lake Havalimanı|lake|CA||6012|-12882|W|YQH
+hWilliams Lake Havalimanı|lake|CA||5218|-12205|W|YWL
+hXiangyang Liuji Havalimanı|liuji|CN||3215|11229|W|XFN
+hXichang Qingshan Havalimanı|qingshan;liangshan|CN|Liangshan|2799|10218|W|XIC
+hYichun Lindu Havalimanı|lindu|CN||4775|12902|W|LDS
+hYingkou Lanqi Havalimanı|lanqi|CN||4054|12236|W|YKH
+hYongzhou Lingling Havalimanı|lingling|CN||2634|11161|W|LLF
+hÎles-de-la-Madeleine Havalimanı|les iles de la madeleine;madeleine|CA|Les Îles-de-la-Madeleine|4743|-6178|W|YGR
+sLa Ceja||CO||603|-7543|V|
+sLa Chaux-de-Fonds||CH||4710|683|V|
+sLa Courneuve||FR||4893|240|V|
+sLa Grita||VE||813|-7198|V|
+sLa Orotava||ES||2839|-1652|V|
+sLa Puente||US||3402|-11795|V|
+sLa Quinta||US||3366|-11631|V|
+sLa Rinconada||ES||3749|-598|V|
+sLa Troncal||EC||-242|-7934|V|
+sLa Unión||CO|Valle del Cauca|453|-7610|V|
+sLaatzen||DE||5232|980|V|
+sLabranza||CL||-3877|-7275|V|
+sLadhewala Waraich||PK||3216|7412|V|
+sLagkadás||GR||4075|2307|V|
+sLago Norte||BR||-1574|-4786|V|
+sLaisu||CN||2927|10578|V|
+sLajedo||BR||-866|-3632|V|
+sLake Oswego||US||4542|-12267|V|
+sLake Ridge||US||3869|-7730|V|
+sLake Worth Beach||US||2662|-8007|V|
+sLakkanahalli||IN||1211|7815|V|
+sLakki||PK||3261|7091|V|
+sLakshmeshwar||IN||1513|7547|V|
+sLalganj||IN|Bihar|2587|8517|V|
+sLalibela||ET||1203|3905|V|
+sLalmohan||BD||2234|9074|V|
+sLancaster||US|Ohio|3971|-8260|V|
+sLancaster||US|Teksas|3259|-9676|V|
+sLandau in der Pfalz||DE||4920|812|V|
+sLangen||DE|Hessen|4999|867|V|
+sLangepas||RU||6125|7521|V|
+sLanka||IN||2593|9295|V|
+sLas Guacamayas||MX||1802|-10221|V|
+sLasoano||ET||626|4539|V|
+sLat Yao||TH|Bangkok|1385|10056|V|
+sLaval-des-Rapides||CA||4556|-7370|V|
+sLe Lamentin||MQ||1461|-6100|V|
+sLeavenworth||US||3931|-9492|V|
+sLeblon||BR||-2298|-4322|V|
+sLebowakgomo||ZA||-2431|2950|V|
+sLeh||IN||3417|7758|V|
+sLeinfelden-Echterdingen||DE||4869|917|V|
+sLemgo||DE||5203|890|V|
+sLeningradskaya||RU||4632|3939|V|
+sLens||FR||5043|283|V|
+sLeominster||US||4253|-7176|V|
+sLepaera||HN||1478|-8859|V|
+sLequn||CN||2258|11387|V|
+sLeslie||ZA||-2637|2892|V|
+sLesozavodsk||RU||4547|13340|V|
+sLetlhakane||BW||-2141|2559|V|
+sLetpandan||MM||1779|9575|V|
+sLeuben||DE||5101|1382|V|
+sLewiston||US|Maine|4410|-7021|V|
+sLeyland||GB||5370|-269|V|
+sLibenge||CD||365|1864|V|
+sLibeň||CZ||5011|1447|V|
+sLicata||IT||3710|1394|V|
+sLichtenberg||DE||5251|1350|V|
+sLidingö||SE||5937|1813|V|
+sLiji||CN||3377|11778|V|
+sLima||US||4074|-8411|V|
+sLimbang||MY||475|11501|V|
+sLincoln Park||US|Michigan|4225|-8318|V|
+sLincoln Square||US||4198|-8769|V|
+sLinden||DE||5236|971|V|
+sLinden||US||4062|-7424|V|
+sLinshi||CN||2967|10719|V|
+sLisakovsk||KZ||5254|6250|V|
+sLissone||IT||4561|924|V|
+sLittle Elm||US||3316|-9694|V|
+sLiufeng||CN||3473|10539|V|
+sLivry-Gargan||FR||4892|254|V|
+sLiwonde||MW||-1507|3523|V|
+sLloret de Mar||ES||4170|285|V|
+sLlucmajor||ES||3949|289|V|
+sLodi||IT||4531|950|V|
+sLokeren||BE||5110|399|V|
+sLoma Bonita||MX||1811|-9588|V|
+sLongshan||CN|Kansu|3503|10608|V|
+sLongtan||CN|Çongçing|2945|10710|V|
+sLongview||US|Vaşington|4614|-12294|V|
+sLongxing||CN|Çongçing|2970|10679|V|
+sLoralai||PK||3037|6860|V|
+sLordegan||IR||3151|5083|V|
+sLorica|santa cruz de lorica|CO||924|-7581|V|
+sLos Banos||US||3706|-12085|V|
+sLos Palacios y Villafranca||ES||3716|-592|V|
+sLos Realejos||ES||2838|-1658|V|
+sLos Reyes de Salgado||MX||1959|-10247|V|
+sLos Rosales||ES||4036|-369|V|
+sLubao||CD||-539|2575|V|
+sLubero||CD||-16|2924|V|
+sLucena||ES||3741|-449|V|
+sLucero||ES||4040|-375|V|
+sLufkin||US||3134|-9473|V|
+sLuga||RU||5874|2985|V|
+sLugulu||KE||39|3430|V|
+sLuhuan||MO||2212|11355|V|
+sLukwatini||ZA||-2606|3082|V|
+sLumut||MY||423|10063|V|
+sLunavada||IN||2313|7361|V|
+sLuobei||CN||4758|13081|V|
+sLuolong||CN||2881|10490|V|
+sLuong Bang||VN||2074|10606|V|
+sLuoqi||CN||2972|10693|V|
+sLurup||DE||5359|988|V|
+sLyantor||RU||6162|7216|V|
+sLynnwood||US||4782|-12232|V|
+sLyon 04||FR||4578|483|V|
+sLyudinovo||RU||5387|3445|V|
+sLíbano||CO||492|-7506|V|
+sLöhne||DE|Kuzey Ren-Vestfalya|5219|869|V|
+sl'Antiga Esquerra de l'Eixample||ES||4139|216|V|
+sL'Aquila|aquila|IT||4235|1340|U|
+sL'Arbaa Nait Irathen||DZ||3663|420|U|
+sLa Asunción||VE||1103|-6386|U|
+sLa Barca||MX||2029|-10254|U|
+sLa Ciotat||FR||4317|560|U|
+sLa Guardia||VE||1100|-6402|U|
+sLa Ligua||CL||-3245|-7123|U|
+sLa Oroya||PE||-1152|-7590|U|
+sLa Paz||ES||4048|-370|U|
+sLa Porte||US|Teksas|2967|-9502|U|
+sLa Possession||RE||-2093|5533|U|
+sLa Presa||US||3271|-11700|U|
+sLa Sebala du Mornag||TN||3668|1029|U|
+sLa Unión||PE||-540|-8074|U|
+sLa Vela de Coro||VE||1146|-6957|U|
+sLa Vergne||US||3602|-8658|U|
+sLa Verne||US||3410|-11777|U|
+sLaSalle||CA||4224|-8306|U|
+sLaattaouia||MA||3184|-731|U|
+sLabuan||ID||-638|10583|U|
+sLadispoli||IT||4195|1208|U|
+sLadybrand||ZA||-2919|2746|U|
+sLagdo||CM||906|1367|U|
+sLage||DE||5199|879|U|
+sLagos||PT||3710|-867|U|
+sLaguna Hills||US||3361|-11771|U|
+sLahar||IN||2619|7894|U|
+sLahat||MY||454|10104|U|
+sLake Stevens||US||4802|-12206|U|
+sLakeside||US|Florida|3013|-8177|U|
+sLakhyabad||IN||2367|8667|U|
+sLakota||CI||585|-568|U|
+sLalsot||IN||2656|7633|U|
+sLampertheim||DE||4960|847|U|
+sLanciano||IT||4223|1439|U|
+sLand O Lakes||US||2822|-8246|U|
+sLandskrona||SE||5587|1283|U|
+sLang Thuong||VN||2102|10580|U|
+sLangao Chengguanzhen||CN||3230|10889|U|
+sLangendreer||DE||5146|733|U|
+sLaramie||US||4131|-10559|U|
+sLaranjal do Jari||BR||-83|-5251|U|
+sLaranjeiras do Sul||BR||-2541|-5242|U|
+sLauderdale Lakes||US||2617|-8021|U|
+sLautaro||CL||-3853|-7244|U|
+sLavras da Mangabeira||BR||-675|-3896|U|
+sLawndale||US|Kaliforniya|3389|-11835|U|
+sLawrenceville||US||3396|-8399|U|
+sLawson||CA||5216|-10664|U|
+sLazdynai||LT||5467|2521|U|
+sLe Perreux-sur-Marne||FR||4885|250|U|
+sLe Plateau||SN||1466|-1744|U|
+sLe Port||RE||-2094|5529|U|
+sLeamington||CA||4205|-8260|U|
+sLeawood||US||3897|-9462|U|
+sLebaksiu||ID||-705|10914|U|
+sLebanon||US|Tennessee|3621|-8629|U|
+sLebohang||ZA||-2638|2892|U|
+sLeer||DE||5323|746|U|
+sLeioa||ES||4333|-299|U|
+sLeku||ET||687|3844|U|
+sLenbe||HT||1971|-7240|U|
+sLend||AT||4708|1542|U|
+sLere||TD||964|1422|U|
+sLes Mureaux||FR||4899|191|U|
+sLetchworth Garden City||GB||5198|-23|U|
+sLevice||SK||4822|1861|U|
+sLewe||MM||1964|9611|U|
+sLewiston||US|Idaho|4642|-11702|U|
+sLewiston Orchards||US||4638|-11698|U|
+sLewoleba||ID||-837|12342|U|
+sLexington||US|Massachusetts|4245|-7122|U|
+sLianhua||CN||3506|10579|U|
+sLiberty||US|Missouri|3925|-9442|U|
+sLichfield||GB||5268|-183|U|
+sLier||BE||5113|457|U|
+sLikino-Dulevo||RU||5571|3895|U|
+sLimbiate||IT||4560|913|U|
+sLimburg an der Lahn||DE||5038|805|U|
+sLincoln||AR||-3487|-6153|U|
+sLingsugur||IN||1616|7652|U|
+sLinton Hall||US||3876|-7757|U|
+sLiptovský Mikuláš||SK||4908|1962|U|
+sLiushan||CN||3645|11876|U|
+sLiverpool||AU||-3392|15093|U|
+sLiévin||FR||5042|278|U|
+sLloydminster||CA||5327|-11002|U|
+sLobos||AR||-3519|-5910|U|
+sLoei||TH||1749|10173|U|
+sLogiya||ET||1173|4098|U|
+sLohmar||DE||5084|721|U|
+sLokbatan||AZ||4033|4973|U|
+sLola||GN||780|-853|U|
+sLommel||BE||5123|531|U|
+sLong Beach||US|New York|4059|-7366|U|
+sLong Branch||US||4030|-7399|U|
+sLongfeng||CN|Çongçing|2982|10643|U|
+sLonghe||CN|Çongçing|2984|10799|U|
+sLonghe||CN|Çongçing|3002|10718|U|
+sLongju||CN||3061|10864|U|
+sLongqiao||CN|Çongçing|2971|10729|U|
+sLongsheng||CN|Çongçing|2908|10682|U|
+sLos Altos||US||3739|-12211|U|
+sLos Angeles||ES||4036|-370|U|
+sLos Gatos||US||3723|-12197|U|
+sLoughton||GB||5243|-257|U|
+sLower Earley||GB||5143|-92|U|
+sLower West Side||US||4185|-8767|U|
+sLucban||PH||1411|12156|U|
+sLucera||IT||4151|1534|U|
+sLufeng||CN||2986|10597|U|
+sLukhovitsy||RU||5498|3904|U|
+sLukyanivka||UA||5047|3048|U|
+sLumbang||PH||1430|12146|U|
+sLumding Railway Colony||IN||2575|9317|U|
+sLupeni||RO||4536|2324|U|
+sLushoto||TZ||-478|3828|U|
+sLuuq||SO||380|4254|U|
+sLuís Correia||BR||-288|-4167|U|
+sLyon 02||FR||4575|483|U|
+sLębork||PL||5454|1775|U|
+sla Marina de Port||ES||4136|214|U|
+sŁuków||PL||5193|2238|U|
+sL'Haÿ-les-Roses||FR||4878|234|T|
+sLa Bonanova||ES||4141|213|T|
+sLa Garde||FR||4312|601|T|
+sLa Garenne-Colombes||FR||4890|225|T|
+sLa Iguala||HN||1462|-8847|T|
+sLa Joya||MX|Aşağı Kaliforniya|3244|-11700|T|
+sLa Mesa||CO||527|-7392|T|
+sLa Oliva||ES||2861|-1393|T|
+sLa Peca||PE||-561|-7844|T|
+sLa Rinconada||PE||-1463|-6945|T|
+sLa Sagrera||ES||4142|219|T|
+sLa Salud||CU||2287|-8242|T|
+sLa Tebaida||CO||445|-7579|T|
+sLa Teste-de-Buch||FR||4463|-115|T|
+sLa Unión||CL||-4029|-7308|T|
+sLa Unión||SV||1334|-8784|T|
+sLa Virginia||CO||490|-7588|T|
+sLaGrange||US||3304|-8503|T|
+sLabasa||FJ||-1643|17936|T|
+sLabutta||MM||1615|9476|T|
+sLabytnangi||RU||6666|6642|T|
+sLadwa||IN||2999|7705|T|
+sLafayette||US|Kaliforniya|3789|-12212|T|
+sLafayette||US|Colorado|3999|-10509|T|
+sLago Sul||BR||-1585|-4788|T|
+sLagoa Seca||BR||-717|-3585|T|
+sLagoa Vermelha||BR||-2821|-5153|T|
+sLagunillas||VE|Mérida|850|-7139|T|
+sLai||TD||940|1630|T|
+sLaitumkhrah||IN||2557|9190|T|
+sLake Jackson||US||2903|-9543|T|
+sLake Magdalene||US||2807|-8247|T|
+sLake in the Hills||US||4218|-8833|T|
+sLakheri||IN||2567|7618|T|
+sLalgola||IN||2442|8825|T|
+sLambari d'Oeste||BR||-1532|-5800|T|
+sLambersart||FR||5065|303|T|
+sLamerd||IR||2733|5318|T|
+sLamin||GM||1335|-1643|T|
+sLamu||KE||-227|4090|T|
+sLancy||CH||4619|611|T|
+sLandsberg am Lech||DE||4805|1088|T|
+sLansing||US|Illinois|4156|-8754|T|
+sLaon||FR||4956|363|T|
+sLaplace||US||3007|-9048|T|
+sLapão||BR||-1138|-4183|T|
+sLar||IN||2620|8397|T|
+sLaranjal Paulista||BR||-2305|-4784|T|
+sLardjem||DZ||3575|155|T|
+sLas Animas||CL||-3981|-7322|T|
+sLas Breñas||AR||-2709|-6108|T|
+sLas Pintitas||MX||2056|-10330|T|
+sLasem||ID||-669|11145|T|
+sLatehar||IN||2374|8450|T|
+sLatour||SR||580|-5521|T|
+sLauf an der Pegnitz||DE||4951|1128|T|
+sLaurel||US|Maryland|3910|-7685|T|
+sLawas||MY||486|11541|T|
+sLawksawk||MM||2125|9687|T|
+sLayka||CN||3708|7973|T|
+sLayla||SA||2229|4672|T|
+sLazarevskoye||RU||4391|3933|T|
+sLe Chesnay||FR||4882|212|T|
+sLe Creusot||FR||4681|442|T|
+sLe Gosier||GP||1621|-6149|T|
+sLe Grand-Quevilly||FR||4940|105|T|
+sLe Kremlin-Bicêtre||FR||4881|236|T|
+sLeandro N. Alem||AR||-2760|-5532|T|
+sLebanon||US|Pensilvanya|4034|-7641|T|
+sLebrija||ES||3692|-608|T|
+sLei Tung||HK||2224|11416|T|
+sLeichlingen||DE||5111|702|T|
+sLeiderdorp||NL||5216|453|T|
+sLeifeng||CN||2820|11285|T|
+sLeighton Hill||HK||2228|11418|T|
+sLeimen||DE||4935|869|T|
+sLeisure City||US||2550|-8043|T|
+sLemon Grove||US||3274|-11703|T|
+sLemoore||US||3630|-11978|T|
+sLeninskiye Gory||RU||5570|3757|T|
+sLennestadt||DE||5112|807|T|
+sLeonovo||RU||5585|3765|T|
+sLepe||ES||3725|-720|T|
+sLeppävaara||FI||6021|2481|T|
+sLerum||SE||5777|1227|T|
+sLes Ulis||FR||4868|217|T|
+sLeusden||NL||5213|543|T|
+sLevittown||PR||1845|-6618|T|
+sLiangshui||CN||3343|10481|T|
+sLijun||CN||3819|10612|T|
+sLillehammer||NO||6112|1047|T|
+sLimoeiro do Ajuru||BR||-190|-4938|T|
+sLimonar||CU||2295|-8141|T|
+sLindenhurst||US|New York|4069|-7337|T|
+sLinjiang||CN|Çongçing|2925|10596|T|
+sLipkovo||MK||4216|2159|T|
+sLivingston||US|New Jersey|4080|-7431|T|
+sLivoberezhnyi Masyv||UA||5046|3059|T|
+sLiwa||OM||2453|5656|T|
+sLlallagua||BO||-1842|-6658|T|
+sLobatse||BW||-2522|2568|T|
+sLochearn||US||3934|-7672|T|
+sLofça|lovech|BG||4313|2472|T|
+sLohne||DE|Aşağı Saksonya|5267|824|T|
+sLomme||FR||5064|299|T|
+sLong Island City||US||4074|-7395|T|
+sLong Thanh||VN||1079|10695|T|
+sLongaví||CL||-3596|-7168|T|
+sLongchi||CN|Şantung|3695|11933|T|
+sLongfellow Community||US||4494|-9323|T|
+sLonghua||CN||2921|10621|T|
+sLongsha||CN|Çongçing|3064|10824|T|
+sLongton||GB||5298|-213|T|
+sLongxing||CN|Çongçing|3019|10606|T|
+sLopez||PH||1388|12226|T|
+sLos Palacios||CU||2259|-8325|T|
+sLosal||IN||2740|7492|T|
+sLoutété||CG||-430|1385|T|
+sLouvain-la-Neuve||BE||5067|461|T|
+sLower Wong Tai Sin Estate (I & II)||HK||2234|11419|T|
+sLubalo||AO||-915|1928|T|
+sLuboń||PL||5235|1689|T|
+sLucas||BR||-1633|-5593|T|
+sLukaya||UG||-11|3185|T|
+sLukuledi||TZ||-1057|3880|T|
+sLundu||MY||167|10985|T|
+sLunel||FR||4368|414|T|
+sLuotang||CN||3307|10526|T|
+sLuotian||CN||3052|10856|T|
+sLuoyu||CN||3384|10523|T|
+sLuruaco||CO||1062|-7515|T|
+sLuwingu||ZM||-1026|2993|T|
+sLuzhniki||RU||5572|3755|T|
+sLuzilândia||BR||-346|-4237|T|
+sLuénoufla||CI||707|-624|T|
+sLyon 01||FR||4577|483|T|
+sLübbecke||DE||5231|861|T|
+sla Prosperitat||ES||4144|218|T|
+sla Verneda i la Pau||ES||4142|220|T|
+sŁowicz||PL||5211|1995|T|
+sLa Banda||PE||-649|-7634|S|
+sLa Calera||AR||-3135|-6434|S|
+sLa Castellana||PH||1032|12302|S|
+sLa Celle-Saint-Cloud||FR||4885|215|S|
+sLa Gomera||GT||1408|-9105|S|
+sLa Guaira||VE||1060|-6693|S|
+sLa Isla||MX||1860|-9615|S|
+sLa Jagua de Ibirico||CO||956|-7333|S|
+sLa Madeleine||FR|Nord|5065|308|S|
+sLa Mornaghia||TN||3676|1002|S|
+sLa Paz||AR|Entre Ríos eyaleti|-3074|-5965|S|
+sLa Paz Centro||NI||1234|-8668|S|
+sLa Porte||US|Indiana|4161|-8671|S|
+sLa Prairie||CA||4542|-7350|S|
+sLa Unión||AR||-3488|-5854|S|
+sLa Valette-du-Var||FR||4314|598|S|
+sLaajasalo||FI||6018|2503|S|
+sLabis||MY||238|10302|S|
+sLabuleng||CN||3520|10252|S|
+sLadang Seri Kundang||MY||329|10152|S|
+sLadera Ranch||US||3357|-11764|S|
+sLadner||CA||4909|-12308|S|
+sLady Frere||ZA||-3170|2723|S|
+sLadyzhyn||UA||4868|2924|S|
+sLadário||BR||-1900|-5760|S|
+sLafey||KE||315|4119|S|
+sLagoa Grande||BR|Pernambuco|-900|-4027|S|
+sLaguna Beach||US||3354|-11778|S|
+sLaguna City||HK||2231|11423|S|
+sLaguna de Duero||ES||4158|-472|S|
+sLahewa||ID||139|9717|S|
+sLahic|lahij|YE||1306|4488|S|
+sLai Chi Van||MO||2212|11355|S|
+sLainate||IT||4557|903|S|
+sLaitan||CN||3018|10649|S|
+sLajas||CU||2241|-8029|S|
+sLake Sebu||PH||622|12471|S|
+sLalago||TZ||-345|3395|S|
+sLalganj||IN|Uttar Pradeş|2593|8170|S|
+sLalganj||IN|Uttar Pradeş|2580|8300|S|
+sLalgudi||IN||1087|7882|S|
+sLalor||AU||-3767|14502|S|
+sLalru||IN||3049|7680|S|
+sLami||FJ||-1811|17841|S|
+sLanaken||BE||5089|565|S|
+sLandover||US||3893|-7690|S|
+sLanester||FR||4776|-334|S|
+sLangwarrin||AU||-3817|14517|S|
+sLannion||FR||4873|-346|S|
+sLanyang||CN||1946|10966|S|
+sLaranjeiras||BR||-1081|-3717|S|
+sLaredo||PE||-809|-7896|S|
+sLarvik||NO||5905|1004|S|
+sLas Flores||AR||-3601|-5910|S|
+sLas Heras||AR||-4654|-6893|S|
+sLas Matas de Farfán||DO||1887|-7152|S|
+sLas Pintas de Arriba||MX||2058|-10332|S|
+sLathi||IN||2172|7139|S|
+sLatri Kunda||GM||1345|-1669|S|
+sLaukkai||MM||2370|9876|S|
+sLaungowal||IN||3019|7568|S|
+sLauri||IN||2514|8000|S|
+sLavradio||PT||3867|-905|S|
+sLawndale||US|Pensilvanya|4005|-7509|S|
+sLazarevac||RS||4439|2026|S|
+sLe Bouscat||FR||4486|-60|S|
+sLe Moule||GP||1633|-6135|S|
+sLe Mée-sur-Seine||FR||4853|263|S|
+sLe Petit-Quevilly||FR||4941|106|S|
+sLe Plessis-Robinson||FR||4879|227|S|
+sLe Puy-en-Velay||FR||4504|389|S|
+sLe Robert||MQ||1468|-6094|S|
+sLebedyan||RU||5302|3914|S|
+sLebedyn||UA||5058|3448|S|
+sLebu||CL||-3761|-7365|S|
+sLeesburg||US|Florida|2881|-8188|S|
+sLegnago||IT||4519|1130|S|
+sLehragaga||IN||2994|7580|S|
+sLempäälä||FI||6132|2375|S|
+sLengerich||DE||5219|786|S|
+sLennox||US||3394|-11835|S|
+sLensk||RU||6072|11493|S|
+sLentini||IT||3729|1500|S|
+sLerma de Villada||MX||1929|-9951|S|
+sLermontov||RU||4411|4298|S|
+sLesnoy||RU|Sverdlovsk Oblastı|5864|5979|S|
+sLetterkenny||IE||5495|-773|S|
+sLetňany||CZ||5013|1452|S|
+sLeutkirch||DE||4783|1002|S|
+sLgov|l govskiy|RU||5163|3528|S|
+sLibourne||FR||4491|-24|S|
+sLibrazhd||AL|Elbasan ili|4118|2032|S|
+sLicenciado Benito Juárez||MX||2466|-10754|S|
+sLichtenfels||DE||5015|1106|S|
+sLidköping||SE||5851|1316|S|
+sLigang||CN||3865|10643|S|
+sLihe||CN||3082|10826|S|
+sLiliha - Kapalama||US||2134|-15785|S|
+sLimbach-Oberfrohna||DE||5086|1276|S|
+sLimoeiro de Anadia||BR||-974|-3650|S|
+sLincoln||US|Rhode Island|4192|-7144|S|
+sLincolnia||US||3882|-7714|S|
+sLindau||DE||4755|968|S|
+sLindlar||DE||5102|738|S|
+sLinevo||RU|Novosibirsk Oblastı|5446|8338|S|
+sLinfeng||CN||2989|10722|S|
+sLingiadih||IN||2208|8218|S|
+sLintan Chengguanzhen||CN||3469|10335|S|
+sLisieux||FR||4915|23|S|
+sLisle||US||4180|-8807|S|
+sLisse||NL||5226|456|S|
+sLitherland||GB||5347|-300|S|
+sLitoměřice||CZ||5053|1413|S|
+sLitvínov||CZ||5060|1362|S|
+sLiuping||CN||3489|10572|S|
+sLivadeiá||GR||3844|2288|S|
+sLiwale||TZ||-977|3793|S|
+sLixi||CN||2853|10861|S|
+sLlaillay||CL||-3284|-7096|S|
+sLlíria||ES||3963|-60|S|
+sLoanda||BR||-2292|-5314|S|
+sLoandjili||CG||-476|1186|S|
+sLockport||US|Illinois|4159|-8806|S|
+sLodeynoye Pole||RU||6073|3356|S|
+sLodi||US|New Jersey|4088|-7408|S|
+sLofthouse||GB||5373|-150|S|
+sLogan||US|Pensilvanya|4003|-7515|S|
+sLoha||IN||1894|7712|S|
+sLohara||IN|Maharaştra|2039|7809|S|
+sLoja||ES||3717|-415|S|
+sLolodorf||CM||323|1073|S|
+sLoma Linda||US||3405|-11726|S|
+sLoma de Gato||PH||1479|12100|S|
+sLonar||IN||1999|7652|S|
+sLoncoche||CL||-3937|-7263|S|
+sLongcheng||CN||3500|10597|S|
+sLongchi||CN|Çongçing|2861|10905|S|
+sLongowal||IN||3020|7568|S|
+sLongxing||CN|Çongçing|3025|10591|S|
+sLoon op Zand||NL||5163|508|S|
+sLoos||FR||5061|302|S|
+sLordelo do Ouro||PT||4115|-865|S|
+sLoreto||MX|Zacatecas|2227|-10199|S|
+sLormont||FR||4488|-52|S|
+sLos Barrios||ES||3618|-549|S|
+sLosino-Petrovskiy||RU||5587|3819|S|
+sLosser||NL||5226|700|S|
+sLoves Park||US||4232|-8906|S|
+sLuanda||GW||1188|-1560|S|
+sLubartów||PL||5146|2261|S|
+sLubań||PL||5112|1529|S|
+sLubliniec||PL||5067|1868|S|
+sLucento||IT||4511|766|S|
+sLuchegorsk||RU||4644|13429|S|
+sLuchingu||TZ||-1090|3933|S|
+sLuckenwalde||DE||5209|1317|S|
+sLudlow||US||4216|-7248|S|
+sLudwigsfelde||DE||5230|1325|S|
+sLugo||IT||4442|1191|S|
+sLuhe||CN||3401|10534|S|
+sLumberton||US|Kuzey Karolina|3462|-7901|S|
+sLumezzane||IT||4565|1026|S|
+sLuninyets||BY||5225|2680|S|
+sLunsar||SL||868|-1253|S|
+sLunéville||FR||4859|649|S|
+sLuoping||CN||3121|11009|S|
+sLusaka West||ZM||-1532|2811|S|
+sLusan||DE||5084|1207|S|
+sLushan||CN||2665|10778|S|
+sLustenau||AT||4743|966|S|
+sLučenec||SK||4833|1967|S|
+sLy Son||VN||1537|10912|S|
+sLyskovo||RU||5603|4504|S|
+sLíšeň||CZ||4921|1669|S|
+sLüdinghausen||DE||5177|744|S|
+sLütgendortmund||DE||5150|735|S|
+sla Maternitat i Sant Ramon||ES||4138|212|S|
+sŁaziska Górne||PL||5015|1884|S|
+sŁęczna||PL||5130|2288|S|
+sL'Eliana||ES||3957|-53|R|
+sL'Île-Bizard–Sainte-Geneviève||CA||4549|-7390|R|
+sL.A.Sagaram||IN||1390|7989|R|
+sLa Bordeta||ES||4137|214|R|
+sLa Cabima||PA||912|-7953|R|
+sLa Cañada Flintridge||US||3420|-11819|R|
+sLa Chapelle-sur-Erdre||FR||4730|-155|R|
+sLa Crau||FR||4315|607|R|
+sLa Crescenta-Montrose||US||3423|-11824|R|
+sLa Defense||FR||4889|224|R|
+sLa Ermita||MX||2115|-10173|R|
+sLa Felguera||ES||4331|-569|R|
+sLa Flèche||FR||4770|-8|R|
+sLa Orilla||MX||1800|-10223|R|
+sLa Paragua||VE||683|-6333|R|
+sLa Paz||UY||-3476|-5623|R|
+sLa Plata||CO||239|-7589|R|
+sLa Pobla de Vallbona||ES||3960|-55|R|
+sLa Unión||CO|Antioquia|597|-7536|R|
+sLabo||PH||1415|12283|R|
+sLaboulaye||AR||-3413|-6339|R|
+sLabrador||AU||-2794|15340|R|
+sLachi||PK||3338|7134|R|
+sLackawanna||US||4283|-7882|R|
+sLaela||TZ||-857|3205|R|
+sLagawe||PH||1680|12112|R|
+sLagny-sur-Marne||FR||4887|272|R|
+sLagoa Formosa||BR||-1878|-4641|R|
+sLagoa da Canoa||BR||-983|-3674|R|
+sLagoa do Carro||BR||-784|-3532|R|
+sLagoa do Itaenga||BR||-794|-3529|R|
+sLaguna Verde||HK||2231|11419|R|
+sLahnstein||DE||5030|762|R|
+sLaja||BO||-1653|-6838|R|
+sLaje||BR||-1318|-3942|R|
+sLajinha||BR||-2015|-4162|R|
+sLake Forest||US|Illinois|4226|-8784|R|
+sLake Ronkonkoma||US||4084|-7313|R|
+sLake Shore||US|Maryland|3911|-7648|R|
+sLake Worth Corridor||US||2662|-8010|R|
+sLake Zurich||US||4220|-8809|R|
+sLakeside||US|Kaliforniya|3286|-11692|R|
+sLaksar||IN||2976|7804|R|
+sLali||IR||3233|4909|R|
+sLalín||ES||4266|-811|R|
+sLam Tin||HK||2231|11424|R|
+sLambari||BR||-2198|-4535|R|
+sLancing||GB||5083|-32|R|
+sLangen||DE|Aşağı Saksonya|5361|860|R|
+sLanggar||CN||3670|8150|R|
+sLangley Park||US||3899|-7698|R|
+sLangue||HN||1362|-8765|R|
+sLanham-Seabrook||US||3897|-7685|R|
+sLaranjeiro||PT|Faro|3707|-781|R|
+sLaranjeiro||PT|Setubal|3866|-915|R|
+sLarne||GB||5485|-582|R|
+sLas Margaritas||MX||1631|-9198|R|
+sLas Rosas||MX||1637|-9237|R|
+sLas Torres de Cotillas||ES||3803|-124|R|
+sLas Varillas||AR||-3187|-6272|R|
+sLas Vegas||VE||954|-6863|R|
+sLateri||IN||2406|7741|R|
+sLatham||US||4275|-7376|R|
+sLathrop||US||3782|-12128|R|
+sLatri Sabiji||GM||1341|-1668|R|
+sLauchhammer||DE||5149|1377|R|
+sLaudio / Llodio||ES||4314|-296|R|
+sLaukaa||FI||6241|2595|R|
+sLaupheim||DE||4823|988|R|
+sLaur||PH||1559|12118|R|
+sLaurel||US|Mississippi|3169|-8913|R|
+sLaurelton||US||4067|-7375|R|
+sLauttasaari||FI||6016|2487|R|
+sLavasan||IR||3582|5164|R|
+sLaventille||TT||1065|-6150|R|
+sLawa||PK||3270|7193|R|
+sLawar Khas||IN||2911|7778|R|
+sLawngtlai||IN||2253|9290|R|
+sLe François||MQ||1462|-6090|R|
+sLe Plessis-Trévise||FR||4881|257|R|
+sLealman||US||2782|-8268|R|
+sLebach||DE||4941|691|R|
+sLebanon||US|Ohio|3944|-8420|R|
+sLebedinovka||KG||4288|7468|R|
+sLeek||GB||5310|-202|R|
+sLeek||NL||5316|638|R|
+sLeerdam||NL||5189|509|R|
+sLegazpi||ES||4039|-369|R|
+sLei Tung Estate||HK||2224|11416|R|
+sLeland||US||3426|-7804|R|
+sLelydorp||SR||570|-5523|R|
+sLenger||KZ||4218|6989|R|
+sLenoir||US||3591|-8154|R|
+sLents||US||4548|-12257|R|
+sLephalale||ZA||-2367|2774|R|
+sLeposaviq||XK||4310|2080|R|
+sLerdo de Tejada||MX||1863|-9552|R|
+sLes Lilas||FR||4888|242|R|
+sLes Pavillons-sous-Bois||FR||4891|251|R|
+sLes Pennes-Mirabeau||FR||4341|531|R|
+sLevanger||NO||6375|1130|R|
+sLevin||NZ||-4063|17528|R|
+sLexington||US|Kuzey Karolina|3582|-8025|R|
+sLexington||US|Güney Karolina|3398|-8124|R|
+sLeça da Palmeira||PT||4119|-870|R|
+sLeş|lezhe|AL||4178|1964|R|
+sLiberal||US||3704|-10092|R|
+sLibertyville||US||4228|-8795|R|
+sLichtenvoorde||NL||5199|657|R|
+sLichuan Zhen||CN||3425|10432|R|
+sLidcombe||AU||-3386|15104|R|
+sLieto||FI||6051|2246|R|
+sLieu Giai||VN||2103|10582|R|
+sLikak||IR||3089|5009|R|
+sLikisá||TL||-859|12534|R|
+sLilienthal||DE||5314|890|R|
+sLimay||FR||4900|174|R|
+sLimeil-Brévannes||FR||4874|249|R|
+sLimerick||US||4023|-7552|R|
+sLinda-a-Velha||PT||3871|-924|R|
+sLindsay||CA||4435|-7873|R|
+sLingquan||CN||4941|11768|R|
+sLinguère||SN||1540|-1512|R|
+sLino Lakes||US||4516|-9309|R|
+sLinstead||JM||1814|-7703|R|
+sLirang||CN||3068|10763|R|
+sLista||ES||4043|-368|R|
+sLiubotyn||UA||4995|3593|R|
+sLiversedge||GB||5371|-169|R|
+sLivramento do Brumado||BR||-1365|-4185|R|
+sLlazicë||XK||4256|2076|R|
+sLobakuya||CI||509|-634|R|
+sLochristi||BE||5110|383|R|
+sLockport||US|New York|4317|-7869|R|
+sLom||BG||4383|2324|R|
+sLomas del Sur||MX||2049|-10342|R|
+sLomita||US||3379|-11832|R|
+sLonand||IN||1804|7419|R|
+sLong Dien||VN||1048|10722|R|
+sLongchang||CN||2667|10792|R|
+sLongfeng||CN|Çongçing|3027|10602|R|
+sLongjing||CN|Çongçing|3109|10989|R|
+sLongjumeau||FR||4869|229|R|
+sLongkong||CN||3004|10791|R|
+sLonglin||CN||3394|10507|R|
+sLongmen||CN|Çongçing|3080|10769|R|
+sLons-le-Saunier||FR||4668|556|R|
+sLop||CN||3708|8018|R|
+sLora del Río||ES||3766|-553|R|
+sLorton||US||3870|-7723|R|
+sLos Llanos de Aridane||ES||2866|-1792|R|
+sLos Vilos||CL||-3191|-7150|R|
+sLos Álamos||CL||-3763|-7346|R|
+sLoschwitz||DE||5105|1381|R|
+sLoudima||CG||-412|1307|R|
+sLouisville||US|Colorado|3998|-10513|R|
+sLoulé||PT||3714|-802|R|
+sLouny||CZ||5036|1380|R|
+sLouviers||FR||4922|117|R|
+sLower Lonsdale||CA||4931|-12307|R|
+sLoznica||RS||4453|1924|R|
+sLubata||TZ||-610|3745|R|
+sLucala||AO||-927|1525|R|
+sLucélia||BR||-2172|-5102|R|
+sLukulu||ZM||-1437|2324|R|
+sLumame||ET||1025|3793|R|
+sLumbala||AO||-1410|2144|R|
+sLumphat||KH||1349|10698|R|
+sLunas||MY||543|10053|R|
+sLutz||US||2815|-8246|R|
+sLuz||BR||-1980|-4569|R|
+sLwakyomba||UG||112|3140|R|
+sLyman||UA||4899|3781|R|
+sLynbrook||US||4065|-7367|R|
+sLyndhurst||US|New Jersey|4081|-7412|R|
+sLynn Haven||US||3025|-8565|R|
+sLypky||UA||5044|3053|R|
+sLágymányos||HU||4747|1906|R|
+sLívingston||GT||1583|-8875|R|
+sLöbau||DE||5110|1467|R|
+sLöbtau||DE||5104|1369|R|
+sl'Alfàs del Pi||ES||3858|-10|R|
+sla Nucia||ES||3861|-13|R|
+sŁask||PL||5159|1913|R|
+sŁańcut||PL||5007|2223|R|
+sL'Ancienne-Lorette||CA||4679|-7135|Q|
+sL'Assomption||CA||4582|-7343|Q|
+sL'Isle-sur-la-Sorgue||FR||4392|505|Q|
+sLa Algaba||ES||3746|-601|Q|
+sLa Azulita||VE||871|-7144|Q|
+sLa Baule-Escoublac||FR||4729|-236|Q|
+sLa Blancarde||FR||4330|541|Q|
+sLa Breita||PE||-426|-8089|Q|
+sLa Carolina||ES||3828|-362|Q|
+sLa Concepción||PA||852|-8262|Q|
+sLa Cruz||CL||-3283|-7123|Q|
+sLa Cruz||MX||2392|-10689|Q|
+sLa Esperanza||GT||1487|-9156|Q|
+sLa Falda||AR||-3109|-6448|Q|
+sLa Grange||US|Illinois|4181|-8787|Q|
+sLa Libertad||SV||1349|-8932|Q|
+sLa Magdalena Tlaltelulco||MX||1928|-9820|Q|
+sLa Maná||EC||-94|-7923|Q|
+sLa Marque||US||2937|-9497|Q|
+sLa Palma||US||3385|-11805|Q|
+sLa Paz||HN||1432|-8768|Q|
+sLa Pineda||ES||4108|118|Q|
+sLa Pomme||FR||4329|544|Q|
+sLa Providencia Siglo XXI||MX||2006|-9872|Q|
+sLa Roda||ES||3921|-216|Q|
+sLa Sierpe||CU||2177|-7927|Q|
+sLa Solana||ES||3894|-324|Q|
+sLa Trinité||MQ||1474|-6096|Q|
+sLa Unión||CO|Nariño|160|-7713|Q|
+sLa Unión||ES||3762|-88|Q|
+sLa Vista||US||4118|-9603|Q|
+sLabattoir||YT||-1278|4528|Q|
+sLaconia||US||4353|-7147|Q|
+sLaem Ngop||TH||1217|10239|Q|
+sLaem Sing||TH||1248|10207|Q|
+sLaflèche||CA||4550|-7347|Q|
+sLagoa Nova||BR||-609|-3647|Q|
+sLagoa da Confusão||BR||-1079|-4962|Q|
+sLaguilayan||PH||667|12452|Q|
+sLaguna Woods||US||3361|-11773|Q|
+sLake Butler||US||2850|-8154|Q|
+sLake Country||CA||5001|-11940|Q|
+sLake Mary||US||2876|-8132|Q|
+sLake Wales||US||2790|-8159|Q|
+sLakemba||AU||-3392|15108|Q|
+sLakhipur||IN|Assam|2603|9031|Q|
+sLakhnadon||IN||2260|7960|Q|
+sLakinsk||RU||5602|3995|Q|
+sLalla Mimouna||MA||3485|-607|Q|
+sLalpettai||IN||1130|7956|Q|
+sLalpur||IN||2219|6996|Q|
+sLamont||US||3526|-11891|Q|
+sLancenigo-Villorba||IT||4571|1226|Q|
+sLanderneau||FR||4845|-425|Q|
+sLandsdale||AU||-3181|11587|Q|
+sLang Suan||TH||995|9908|Q|
+sLangru||CN||3689|7962|Q|
+sLansdale||US||4024|-7528|Q|
+sLansdowne||ZA||-3399|1850|Q|
+sLansing-Westgate||CA||4375|-7942|Q|
+sLaoang||PH||1257|12501|Q|
+sLapai||NG||904|657|Q|
+sLara||AU||-3802|14441|Q|
+sLarkhall||GB||5573|-397|Q|
+sLas Cabezas de San Juan||ES||3698|-594|Q|
+sLas Delicias||MX||3241|-11694|Q|
+sLas Gabias||ES||3714|-367|Q|
+sLas Tres Torres||ES||4140|213|Q|
+sLasalgaon||IN||2014|7424|Q|
+sLasarte||ES||4327|-202|Q|
+sLat Yao||TH|Nakhon Sawan|1575|9979|Q|
+sLatchmere||GB||5147|-17|Q|
+sLattes||FR||4357|390|Q|
+sLauda-Königshofen||DE||4957|971|Q|
+sLaurel||US|Virjinya|3764|-7751|Q|
+sLaurinburg||US||3477|-7946|Q|
+sLawrence Park South||CA||4372|-7941|Q|
+sLaxou||FR||4868|615|Q|
+sLe Camas||FR||4329|539|Q|
+sLe Hochet||MU||-2014|5753|Q|
+sLe Pecq||FR||4889|210|Q|
+sLe Pontet||FR||4396|486|Q|
+sLe Pré-Saint-Gervais||FR||4889|240|Q|
+sLe Roux||ZA||-3389|1910|Q|
+sLe Vésinet||FR||4889|213|Q|
+sLeaside-Bennington||CA||4370|-7937|Q|
+sLebanon||US|Indiana|4005|-8647|Q|
+sLebanon||US|Oregon|4454|-12291|Q|
+sLebbeke||BE||5100|413|Q|
+sLede||BE||5097|399|Q|
+sLeduc||CA||5327|-11355|Q|
+sLedyard||US||4144|-7201|Q|
+sLee On||HK||2243|11424|Q|
+sLeer||SS||830|3014|Q|
+sLeeudoringstad||ZA||-2724|2624|Q|
+sLeixlip||IE||5337|-650|Q|
+sLemay||US||3853|-9028|Q|
+sLembeni||TZ||-378|3762|Q|
+sLemont||US||4167|-8800|Q|
+sLeninsk||RU||4870|4520|Q|
+sLeopoldshöhe||DE||5201|870|Q|
+sLes Clayes-sous-Bois||FR||4882|199|Q|
+sLes Coteaux||CA||4528|-7423|Q|
+sLes Herbiers||FR||4687|-102|Q|
+sLes Moulins||FR||4368|720|Q|
+sLes Olives||FR||4332|546|Q|
+sLes Sables-d'Olonne||FR||4650|-178|Q|
+sLessines||BE||5071|384|Q|
+sLeteri||IN||2406|7741|Q|
+sLeuwiliang||ID||-712|10750|Q|
+sLewes||GB||5087|1|Q|
+sLeça do Bailio||PT||4121|-863|Q|
+sLiang||BN||468|11450|Q|
+sLiangping||CN|Çongçing|3112|10997|Q|
+sLianhu||CN||2970|10844|Q|
+sLibiąż||PL||5010|1932|Q|
+sLibres||MX||1947|-9769|Q|
+sLice||TR|Diyarbakır|3846|4064|Q|
+sLido||IT||4541|1237|Q|
+sLidzbark Warmiński||PL||5413|2058|Q|
+sLijia||CN||2968|10649|Q|
+sLilio||PH||1413|12144|Q|
+sLille||BE||5124|482|Q|
+sLillerød||DK||5587|1235|Q|
+sLilydale||AU||-3775|14535|Q|
+sLima Duarte||BR||-2184|-4379|Q|
+sLimehouse||GB||5151|-3|Q|
+sLincoln||NZ|Auckland Bölgesi|-3686|17462|Q|
+sLinda||US||3913|-12155|Q|
+sLinden-Nord||DE||5237|971|Q|
+sLindenholt||NL||5183|579|Q|
+sLindenwold||US||3982|-7500|Q|
+sLingolsheim||FR||4856|768|Q|
+sLinhe||CN||3832|10637|Q|
+sLinnei||TW||2376|12062|Q|
+sLinxi||CN|Çongçing|3041|10835|Q|
+sLithia Springs||US||3379|-8466|Q|
+sLittau||CH||4705|826|Q|
+sLittle Portugal||CA||4365|-7943|Q|
+sLiulin||CN|Kansu|3459|10350|Q|
+sLiuyin||CN||2996|10661|Q|
+sLive Oak||US|Teksas|2957|-9834|Q|
+sLive Oak||US|Kaliforniya|3698|-12198|Q|
+sLixin||CN||3491|10508|Q|
+sLjungby||SE||5683|1394|Q|
+sLlandudno||GB||5332|-383|Q|
+sLlanquihue||CL||-4126|-7301|Q|
+sLoboc||PH||964|12403|Q|
+sLoboville||CI||614|-684|Q|
+sLocarno||CH||4617|880|Q|
+sLochapada||IN||1933|8480|Q|
+sLogansport||US||4075|-8636|Q|
+sLognes||FR||4884|263|Q|
+sLogoualé||CI||711|-755|Q|
+sLogoysk||BY||5421|2785|Q|
+sLohr am Main||DE||4999|957|Q|
+sLoikaw||MM||1968|9721|Q|
+sLoimaa||FI||6085|2306|Q|
+sLom Sak||TH||1678|10124|Q|
+sLoma Plata||PY||-2238|-5984|Q|
+sLonduimbali||AO||-1224|1532|Q|
+sLong Beach||US|Mississippi|3035|-8915|Q|
+sLong'e||CN||2581|10921|Q|
+sLongfield||GB||5140|30|Q|
+sLongmeadow||US||4205|-7258|Q|
+sLongshe||CN||2953|10821|Q|
+sLongsight||GB||5346|-220|Q|
+sLongxi||CN|Çongçing|3130|10964|Q|
+sLormi||IN||2227|8170|Q|
+sLos Alcázares||ES||3774|-85|Q|
+sLos Lunas||US||3481|-10673|Q|
+sLos Reyes de Juárez||MX||1895|-9780|Q|
+sLos Toldos||AR||-3500|-6104|Q|
+sLosheim||DE||4951|675|Q|
+sLospalos||TL||-852|12700|Q|
+sLougheed||CA||4925|-12289|Q|
+sLourdes||FR||4309|-5|Q|
+sLouth||GB||5337|0|Q|
+sLower Moyamensing||US||3992|-7516|Q|
+sLoxstedt||DE||5347|865|Q|
+sLoyang||SG||138|10397|Q|
+sLubnjow||DE||5186|1395|Q|
+sLucan||IE||5336|-645|Q|
+sLucé||FR||4844|146|Q|
+sLuduş||RO||4648|2410|Q|
+sLudvika||SE||6015|1519|Q|
+sLugoba||TZ||-645|3833|Q|
+sLugu||TW||2375|12075|Q|
+sLukut||MY||257|10183|Q|
+sLutes Mountain||CA||4614|-6491|Q|
+sLutherville-Timonium||US||3944|-7661|Q|
+sLutuhyne||UA||4840|3921|Q|
+sLwengo||UG||-42|3141|Q|
+sLyantonde||UG||-40|3116|Q|
+sLyepyel||BY||5488|2870|Q|
+sLázaro Cárdenas||MX|Aşağı Kaliforniya|3053|-11593|Q|
+sLérida||CO||486|-7491|Q|
+sLüderitz||NA||-2665|1515|Q|
+sLędziny||PL||5014|1913|Q|
+sla Barceloneta||ES||4138|219|Q|
+sla Guineueta||ES||4144|217|Q|
+sles Escaldes||AD||4251|153|Q|
+sles Roquetes||ES||4145|218|Q|
+sŁapy||PL||5299|2288|Q|
+sŁomianki||PL||5233|2089|Q|
+sŁęczyca||PL||5206|1920|Q|
+sL'Ariane||FR||4375|730|P|
+sL'Étang-Salé||RE||-2125|5538|P|
+sLa Carlota||ES||3767|-493|P|
+sLa Chapelle-Saint-Luc||FR||4832|404|P|
+sLa Democracia||GT||1423|-9095|P|
+sLa Entrada||HN||1506|-8875|P|
+sLa Gloria||CO||862|-7380|P|
+sLa Grande||US||4532|-11809|P|
+sLa Grange Park||US||4183|-8786|P|
+sLa Islita||CL||-3375|-7087|P|
+sLa Joya||MX|Morelos|1867|-9947|P|
+sLa Joya||MX|Morelos|1889|-9912|P|
+sLa Llagosta||ES||4151|219|P|
+sLa Mira||MX||1804|-10233|P|
+sLa Motte-Servolex||FR||4560|587|P|
+sLa Paz||CO||1038|-7317|P|
+sLa Punta||AR||-3318|-6631|P|
+sLa Quiaca||AR||-2210|-6560|P|
+sLa Rose||FR||4333|543|P|
+sLaba||CN||2251|9964|P|
+sLabuan||PH||710|12190|P|
+sLacombe||CA||5247|-11374|P|
+sLadainha||BR||-1763|-4174|P|
+sLadhaura||IN||2507|7887|P|
+sLadozhskaya||RU||4531|3994|P|
+sLadson||US||3299|-8011|P|
+sLady Lake||US||2892|-8192|P|
+sLadywell||GB||5145|-2|P|
+sLagan||RU||4539|4736|P|
+sLago Verde||BR||-404|-4493|P|
+sLagoa||PT|Azorlar|3774|-2557|P|
+sLagoa Dourada||BR||-2091|-4408|P|
+sLagoa Real||BR||-1403|-4214|P|
+sLagoa dos Gatos||BR||-866|-3590|P|
+sLaguna Verde (Estate)||HK||2231|11419|P|
+sLake Forest Park||US||4776|-12228|P|
+sLake Saint Louis||US||3880|-9079|P|
+sLakeland North||US||4733|-12228|P|
+sLakeway||US||3036|-9798|P|
+sLakhi||PK||2785|6870|P|
+sLakhipur||IN|Assam|2479|9301|P|
+sLakhtar||IN||2286|7179|P|
+sLakshminarayanapuram||IN||1179|7956|P|
+sLalejin||IR||3497|4848|P|
+sLalig||PH||1398|12133|P|
+sLalo||BJ||693|189|P|
+sLamas||PE||-642|-7653|P|
+sLamentin||GP||1627|-6163|P|
+sLan Sak||TH||1545|9958|P|
+sLandau an der Isar||DE||4867|1269|P|
+sLandeh||IR||3098|5042|P|
+sLanden||BE||5075|508|P|
+sLangelsheim||DE||5194|1033|P|
+sLangenau||DE||4850|1012|P|
+sLangenselbold||DE||5018|904|P|
+sLangenthal||CH||4722|780|P|
+sLangerwehe||DE||5082|635|P|
+sLangtang||NG||914|979|P|
+sLangwedel||DE||5298|918|P|
+sLanja||IN||1686|7355|P|
+sLanji||IN||2150|8054|P|
+sLao Bao||VN||1661|10660|P|
+sLappersdorf||DE||4905|1209|P|
+sLapua||FI||6297|2301|P|
+sLaqiyya||IL||3132|3486|P|
+sLariano||IT||4172|1283|P|
+sLas Amapolas||MX||1915|-9620|P|
+sLas Lajitas||AR||-2473|-6419|P|
+sLas Matas||ES||4056|-389|P|
+sLas Nazarenas||PE||-1315|-7422|P|
+sLas Rosas||AR||-3248|-6158|P|
+sLas Varas||MX||2118|-10514|P|
+sLas Vegas||US|New Mexico|3559|-10522|P|
+sLastoursville||GA||-82|1271|P|
+sLaterza||IT||4063|1680|P|
+sLatiano||IT||4055|1772|P|
+sLau||NG||921|1128|P|
+sLaurentides||CA||4713|-7228|P|
+sLauro Müller||BR||-2839|-4940|P|
+sLauterbach||DE||5064|940|P|
+sLavello||IT||4105|1579|P|
+sLawrence Park North||CA||4373|-7940|P|
+sLaxmidevipally||IN||1757|8062|P|
+sLayang Layang||MY||182|10348|P|
+sLazurnyi||UA|Donetsk Oblastı|4875|3762|P|
+sLaç||AL||4164|1971|P|
+sLe Bourget||FR||4893|244|P|
+sLe Chambon-Feugerolles||FR||4539|432|P|
+sLe Plateau||CA||4544|-7578|P|
+sLe Raincy||FR||4890|252|P|
+sLea Hill||US||4733|-12218|P|
+sLebanon||US|Missouri|3768|-9266|P|
+sLebanon||US|New Hampshire|4364|-7225|P|
+sLee||GB||5146|1|P|
+sLeicester Forest East||GB||5262|-122|P|
+sLeichhardt||AU||-3388|15116|P|
+sLeinefelde-Worbis||DE||5139|1033|P|
+sLeini||IT||4518|771|P|
+sLeirvik||NO||5978|550|P|
+sLengede||DE||5220|1031|P|
+sLenggeng||MY||286|10194|P|
+sLenggong||MY||511|10097|P|
+sLeninkent||RU||4297|4735|P|
+sLenyenye||ZA||-2397|3027|P|
+sLeonforte||IT||3764|1440|P|
+sLeopoldsburg||BE||5112|525|P|
+sLeova||MD||4648|2825|P|
+sLere||NG|Bauchi Eyaleti|971|934|P|
+sLes Ponts-de-Cé||FR||4742|-52|P|
+sLevada||UA||4957|3458|P|
+sLevelland||US||3359|-10238|P|
+sLeverano||IT||4029|1800|P|
+sLevoča||SK||4902|2059|P|
+sLewisville||US|Kuzey Karolina|3610|-8042|P|
+sLeyton||GB||5156|-1|P|
+sLeżajsk||PL||5026|2242|P|
+sLianga||PH||863|12609|P|
+sLiangshan||CN||3507|10597|P|
+sLibertad||VE||833|-6963|P|
+sLibrazhd|librazhd qender|AL|Elbasan ili|4120|2034|P|
+sLich||DE||5052|882|P|
+sLiebenau||AT||4703|1547|P|
+sLiestal||CH||4748|773|P|
+sLikhovskoy||RU||4815|4018|P|
+sLilburn||US||3389|-8414|P|
+sLima||AR||-3404|-5920|P|
+sLimanowa||PL||4971|2042|P|
+sLimón||HN||1587|-8550|P|
+sLincoln||US|Illinois|4015|-8936|P|
+sLincolnwood||US||4200|-8773|P|
+sLindenhurst||US|Illinois|4241|-8803|P|
+sLindley||ZA||-2788|2791|P|
+sLindsay||US||3620|-11909|P|
+sLingjiao||CN||3140|10944|P|
+sLinlithgow||GB||5598|-360|P|
+sLinnich||DE||5098|627|P|
+sLipno||PL||5284|1918|P|
+sLitein||KE||-58|3519|P|
+sLittle Hulton||GB||5353|-242|P|
+sLittleborough||GB||5364|-210|P|
+sLiuli||TZ||-1108|3463|P|
+sLivadiya||RU||4287|13267|P|
+sLivingston||US|Kaliforniya|3739|-12072|P|
+sLlanera||ES||4344|-585|P|
+sLlanes||ES||4342|-475|P|
+sLlantrisant||GB||5154|-337|P|
+sLlantwit Major||GB||5141|-349|P|
+sLliçà d'Amunt||ES||4162|223|P|
+sLobatera||VE||793|-7225|P|
+sLobería||AR||-3816|-5878|P|
+sLobogba||CI||598|-674|P|
+sLockhart||US|Florida|2862|-8144|P|
+sLockhart||US|Teksas|2988|-9767|P|
+sLoharu||IN||2843|7581|P|
+sLohfelden||DE||5127|953|P|
+sLohogaon||IN||1860|7393|P|
+sLok Fu||HK||2234|11419|P|
+sLokichar||KE||238|3565|P|
+sLombardijen||NL||5187|452|P|
+sLone Tree||US||3955|-10489|P|
+sLongtanzi||CN||2950|10580|P|
+sLonguenesse||FR||5073|224|P|
+sLongwood||US||2870|-8134|P|
+sLongwy||FR||4952|576|P|
+sLongxi||CN|Çongçing|2947|10852|P|
+sLoniya||IN||2206|7891|P|
+sLons||FR||4332|-41|P|
+sLontras||BR||-2717|-4954|P|
+sLopatino||RU||5553|3765|P|
+sLopatinskiy||RU||5534|3872|P|
+sLopik||NL||5197|495|P|
+sLoreto||MX|Güney Aşağı Kaliforniya|2601|-11135|P|
+sLorsch||DE||4965|857|P|
+sLos Osos||US||3531|-12083|P|
+sLos Palmitos||CO||938|-7527|P|
+sLotte||DE||5228|792|P|
+sLoudaya||MA||3163|-825|P|
+sLovisa||FI||6046|2623|P|
+sLowertown||CA||4543|-7569|P|
+sLowshan||IR||3663|4951|P|
+sLuanda||KE|Western|2|3459|P|
+sLubbeek||BE||5088|484|P|
+sLubin||DE||5194|1389|P|
+sLubsko||PL||5178|1497|P|
+sLubwe||ZM||-1112|2965|P|
+sLuchenza||MW||-1601|3531|P|
+sLuganville||VU||-1552|16716|P|
+sLugones||ES||4340|-581|P|
+sLuk Yeung||HK||2237|11412|P|
+sLukolela||CD||-106|1718|P|
+sLukoyanov||RU||5503|4448|P|
+sLuming||CN||2945|10808|P|
+sLummen||BE||5099|519|P|
+sLuoyun||CN||2978|10760|P|
+sLusacan||PH||1396|12134|P|
+sLusciano||IT||4097|1419|P|
+sLutayan||PH||662|12488|P|
+sLuéhouan||CI||630|-677|P|
+sLyasny||BY||5401|2770|P|
+sLymanka||UA||4639|3068|P|
+sLymington||GB||5076|-154|P|
+sLynden||US||4895|-12245|P|
+sLyndhurst||US|Ohio|4152|-8149|P|
+sLys-lez-Lannoy||FR||5067|322|P|
+sLänsisatama||FI||6016|2491|P|
+sLöningen||DE||5274|776|P|
+sla Garriga||ES||4168|228|P|
+sla Salut||ES||4141|215|P|
+sL'Alcúdia||ES||3920|-51|O|
+sL'Archet||FR||4369|723|O|
+sL'Isle-Adam||FR||4911|223|O|
+sL'Isle-d'Abeau||FR||4562|522|O|
+sL'Union||FR||4366|148|O|
+sL'vovskiy||RU||5532|3752|O|
+sLa Bañeza||ES||4230|-590|O|
+sLa Carlota||AR||-3342|-6330|O|
+sLa Colonia||AR||-3310|-6848|O|
+sLa Condamine||MC||4373|742|O|
+sLa Guata||HN||1508|-8638|O|
+sLa Homa||US||2625|-9836|O|
+sLa Julia||DO||1847|-6993|O|
+sLa Latina||ES||4041|-371|O|
+sLa Madeleine||FR|Alpes-Maritimes|4371|722|O|
+sLa Magdalena Chichicaspa||MX||1941|-9933|O|
+sLa Massimina-Casal Lumbroso||IT||4187|1236|O|
+sLa Merced||AR||-2497|-6549|O|
+sLa Montagne||RE||-2089|5542|O|
+sLa Palma del Condado||ES||3739|-655|O|
+sLa Puebla de Cazalla||ES||3722|-531|O|
+sLa Puebla del Río||ES||3727|-606|O|
+sLa Queue-en-Brie||FR||4879|258|O|
+sLa Resolana||MX||1960|-10443|O|
+sLa Rinconada Ana Maria (La Rinconada)||PE||-1463|-6945|O|
+sLa Riviera||US||3857|-12136|O|
+sLa Seu d'Urgell||ES||4236|146|O|
+sLa Tijera||MX||2058|-10344|O|
+sLa Tuque||CA||4743|-7278|O|
+sLa Victoria||CO||452|-7604|O|
+sLaaksolahti||FI||6024|2476|O|
+sLaarne||BE||5103|385|O|
+sLabangan||PH||787|12351|O|
+sLabbaikkudikkadu||IN||1139|7902|O|
+sLadenburg||DE||4947|861|O|
+sLagoa Grande do Maranhão||BR||-499|-4539|O|
+sLagoa do Ouro||BR||-913|-3646|O|
+sLaguna Paiva||AR||-3131|-6066|O|
+sLahaina||US||2088|-15668|O|
+sLaichingen||DE||4849|969|O|
+sLaives||IT||4643|1134|O|
+sLaja||CL||-3728|-7271|O|
+sLajosmizse||HU||4702|1956|O|
+sLake Arrowhead||US||3425|-11719|O|
+sLake City||US|Florida|3019|-8264|O|
+sLake Grove||US||4085|-7312|O|
+sLake Los Angeles||US||3461|-11783|O|
+sLake Station||US||4158|-8724|O|
+sLakeland||US|Tennessee|3523|-8974|O|
+sLakeland Highlands||US||2796|-8195|O|
+sLakeland South||US||4728|-12228|O|
+sLakeland Village||US||3364|-11734|O|
+sLakes by the Bay||US||2557|-8033|O|
+sLakeside||US|Virjinya|3761|-7748|O|
+sLakewood Park||US||2754|-8040|O|
+sLakhna||IN||2665|7915|O|
+sLakkampatti||IN||1145|7741|O|
+sLakshettipet||IN||1887|7922|O|
+sLala||IN||2455|9262|O|
+sLallmatie||MU||-2002|5758|O|
+sLalmatie||MU||-2019|5766|O|
+sLamballe||FR||4847|-252|O|
+sLambton Shores||CA||4317|-8193|O|
+sLamego||PT||4110|-781|O|
+sLancaster Gate||GB||5151|-19|O|
+sLandenberg||US||3978|-7577|O|
+sLane Cove||AU||-3382|15117|O|
+sLane Cove North||AU||-3381|15117|O|
+sLang Co||VN||1624|10808|O|
+sLangenzenn||DE||4949|1079|O|
+sLanggöns||DE||5050|867|O|
+sLankow||DE||5365|1137|O|
+sLanqiao||CN||2819|10899|O|
+sLansdowne||US|Pensilvanya|3994|-7527|O|
+sLansing||US|Kansas|3925|-9490|O|
+sLantana||US|Florida|2659|-8005|O|
+sLaracha||ES||4325|-859|O|
+sLaranja da Terra||BR||-1990|-4106|O|
+sLaredo||ES||4341|-342|O|
+sLaren||NL||5226|523|O|
+sLargo||US|Maryland|3890|-7683|O|
+sLargs||GB||5580|-486|O|
+sLarkird||AF||3549|6666|O|
+sLarkspur||US||3793|-12254|O|
+sLas Cortes||ES||4042|-370|O|
+sLas Lomas||PA||843|-8239|O|
+sLas Palmas||MX||2294|-10994|O|
+sLas Parejas||AR||-3268|-6152|O|
+sLas Toscas||AR||-2835|-5926|O|
+sLastra a Signa||IT||4377|1111|O|
+sLauenburg||DE||5337|1056|O|
+sLauffen am Neckar||DE||4907|915|O|
+sLauingen||DE||4857|1043|O|
+sLavagna||IT||4431|935|O|
+sLavandevil||IR||3831|4887|O|
+sLavington||AU||-3604|14694|O|
+sLawrenceburg||US|Kentucky|3804|-8490|O|
+sLaytown||IE||5368|-624|O|
+sLe Cabot||FR||4326|542|O|
+sLe Gros-Morne||MQ||1470|-6100|O|
+sLe Pont-de-Claix||FR||4512|570|O|
+sLe Portel||FR||5071|158|O|
+sLe Pradet||FR||4311|602|O|
+sLe Relecq-Kerhuon||FR||4841|-440|O|
+sLebon Régis||BR||-2693|-5070|O|
+sLeeds||US||3355|-8654|O|
+sLeeming||AU||-3208|11587|O|
+sLees||GB||5354|-207|O|
+sLehre||DE||5233|1067|O|
+sLei Cheng Uk Estate||HK||2234|11416|O|
+sLeicester||US||4225|-7191|O|
+sLeiwang||CN||3405|10514|O|
+sLeme||BR|Rio de Janeiro|-2296|-4317|O|
+sLentate sul Seveso||IT||4568|912|O|
+sLenvik||NO||6944|1816|O|
+sLençóis||BR||-1256|-4139|O|
+sLeominster||GB||5223|-274|O|
+sLeon Valley||US||2950|-9862|O|
+sLeopold||AU||-3819|14447|O|
+sLes Avirons||RE||-2124|5534|O|
+sLessiri||CI||591|-649|O|
+sLeutenbach||DE||4889|939|O|
+sLevokumskoye||RU||4482|4466|O|
+sLevski||BG||4337|2513|O|
+sLewis Center||US||4020|-8301|O|
+sLewisburg||US|Tennessee|3545|-8679|O|
+sLexeiba Un||MR||1623|-1314|O|
+sLexington Park||US||3827|-7645|O|
+sLiangdang Chengguanzhen||CN||3391|10630|O|
+sLianghekou||CN||3369|10449|O|
+sLianhe||CN|Çongçing|2959|10843|O|
+sLianwu||CN||3510|10611|O|
+sLibog||PH||1323|12378|O|
+sLichtenau||DE|Kuzey Ren-Vestfalya|5162|890|O|
+sLichtenstein||DE||5076|1263|O|
+sLichuan||CN|Kansu|3377|10595|O|
+sLicínio de Almeida||BR||-1468|-4251|O|
+sLido Town||IN||2729|9574|O|
+sLiedekerke||BE||5087|409|O|
+sLienz||AT||4683|1277|O|
+sLieşti||RO||4562|2752|O|
+sLighthouse Point||US||2628|-8009|O|
+sLikhoslavl||RU||5713|3546|O|
+sLiliani||PK||3220|7295|O|
+sLima Campos||BR||-452|-4447|O|
+sLimavady||GB||5505|-695|O|
+sLimburgerhof||DE||4942|839|O|
+sLimoux||FR||4305|222|O|
+sLimpertsberg||LU||4962|612|O|
+sLimulunga||ZM||-1510|2314|O|
+sLincolnton||US||3547|-8125|O|
+sLinden-Mitte||DE||5237|970|O|
+sLindenberg||DE||4760|989|O|
+sLindome||SE||5757|1208|O|
+sLindon||US||4034|-11172|O|
+sLingxia||CN||2269|11384|O|
+sLinkenheim-Hochstetten||DE||4913|841|O|
+sLiperi||FI||6253|2937|O|
+sLipova||RO||4609|2170|O|
+sLipótváros||HU||4750|1905|O|
+sLittle Chute||US||4428|-8832|O|
+sLittle Falls||US|New Jersey|4087|-7421|O|
+sLittle Ferry||US||4085|-7404|O|
+sLiubao||CN||3506|10624|O|
+sLiure||HN||1354|-8709|O|
+sLivno||BA||4383|1701|O|
+sLoano||IT||4413|826|O|
+sLochem||NL||5216|641|O|
+sLogan Square||US|Pensilvanya|3996|-7517|O|
+sLoganville||US||3384|-8390|O|
+sLokhvytsya||UA||5036|3327|O|
+sLokichokio||KE||421|3435|O|
+sLokomotivnyy||RU||5304|6062|O|
+sLokot||RU||5257|3458|O|
+sLomas de San Agustín||MX||2053|-10347|O|
+sLomas de San Sebastián||MX||1938|-9893|O|
+sLombardía||MX||1916|-10205|O|
+sLomma||SE||5567|1307|O|
+sLonate Pozzolo||IT||4559|875|O|
+sLondonderry||US||4287|-7137|O|
+sLong||TH||1807|9983|O|
+sLongdong||CN||3463|10619|O|
+sLongford||IE||5373|-780|O|
+sLongtai||CN||3460|10490|O|
+sLonigo||IT||4539|1138|O|
+sLorch||DE||4880|969|O|
+sLoreto||BR||-708|-4514|O|
+sLos Alamitos||US||3380|-11807|O|
+sLos Alamos||US||3589|-10631|O|
+sLos Arabos||CU||2273|-8072|O|
+sLos Corrales de Buelna||ES||4326|-407|O|
+sLourdes||PH||1497|12068|O|
+sLousã||PT||4012|-825|O|
+sLoutráki||GR||3798|2298|O|
+sLoveland||US|Ohio|3927|-8426|O|
+sLovington||US||3294|-10335|O|
+sLower Burrell||US||4055|-7976|O|
+sLowes Island||US||3906|-7735|O|
+sLubaczów||PL||5016|2312|O|
+sLucena||BR||-690|-3487|O|
+sLudwigslust||DE||5332|1150|O|
+sLuino||IT||4600|875|O|
+sLuiz Alves||BR||-2672|-4893|O|
+sLuling||US|Louisiana|2993|-9037|O|
+sLumaco||CL||-3816|-7291|O|
+sLumberton||US|New Jersey|3997|-7481|O|
+sLumberton||US|Teksas|3027|-9420|O|
+sLun Pequeno||PH||604|12528|O|
+sLuna||PH|Negros Occidental|1097|12324|O|
+sLunetten||NL||5206|513|O|
+sLunteren||NL||5208|562|O|
+sLuoli||CN||2635|10894|O|
+sLupao||PH||1588|12090|O|
+sLupiro||TZ||-838|3667|O|
+sLuza||RU||6063|4726|O|
+sLuís Antônio||BR||-2156|-4770|O|
+sLyangasovo||RU||5852|4945|O|
+sLymm||GB||5338|-248|O|
+sLyndon||US|Kentucky|3826|-8560|O|
+sLynnfield||US||4254|-7105|O|
+sLyons||US||4181|-8782|O|
+sLyss||CH||4707|731|O|
+sLyuban||BY||5280|2800|O|
+sLøsning||DK||5580|970|O|
+sLügde||DE||5196|925|O|
+sla Teixonera||ES||4142|215|O|
+sL'Île-Perrot||CA||4538|-7395|N|
+sLa Agustina||DO||1850|-6993|N|
+sLa Alameda||MX||2050|-10325|N|
+sLa Cabucelle||FR||4333|536|N|
+sLa Calamine||BE||5072|601|N|
+sLa Calera||CO||472|-7397|N|
+sLa Capelette||FR||4328|541|N|
+sLa Cañada||MX||2061|-10033|N|
+sLa Chapelle-Saint-Mesmin||FR||4789|183|N|
+sLa Conception||FR||4329|539|N|
+sLa Consulta||AR||-3373|-6912|N|
+sLa Ferté-Bernard||FR||4819|65|N|
+sLa Ferté-sous-Jouarre||FR||4895|313|N|
+sLa Gangosa Vistasol||ES||3681|-262|N|
+sLa Huacana||MX||1896|-10181|N|
+sLa Labor||HN||1449|-8900|N|
+sLa Leonesa||AR||-2704|-5870|N|
+sLa Londe-les-Maures||FR||4314|623|N|
+sLa Maddalena||IT|Olbia-Tempio ili|4121|941|N|
+sLa Malbaie||CA||4765|-7015|N|
+sLa Manga del Mar Menor||ES||3764|-72|N|
+sLa Paz||AR|Mendoza eyaleti|-3346|-6755|N|
+sLa Peñita de Jaltemba||MX||2104|-10525|N|
+sLa Plata||US||3853|-7698|N|
+sLa Pradera||PE||-678|-7989|N|
+sLa Primavera||CO||549|-7041|N|
+sLa Resurrección||MX||1910|-9813|N|
+sLa Riche||FR||4739|67|N|
+sLa Roca del Vallès||ES||4158|233|N|
+sLa Roche-sur-Foron||FR||4607|630|N|
+sLa Salle||US||4133|-8909|N|
+sLa Sierra||CO||218|-7676|N|
+sLa Tour-de-Peilz||CH||4645|686|N|
+sLa Trinitaria||MX||1612|-9205|N|
+sLa Trinité||FR||4374|731|N|
+sLa Valbarelle||FR||4328|545|N|
+sLa Victoria de Acentejo||ES||2843|-1646|N|
+sLaakirchen||AT||4798|1382|N|
+sLabuan Lombok||ID||-850|11667|N|
+sLachute||CA||4565|-7433|N|
+sLackland Air Force Base||US||2939|-9862|N|
+sLadik||TR|Samsun|4091|3589|N|
+sLago do Junco||BR||-461|-4505|N|
+sLagoa Grande||BR|Minas Gerais|-1784|-4651|N|
+sLagoa do Mato||BR||-605|-4353|N|
+sLagonglong||PH||881|12479|N|
+sLagunas||PE||-523|-7568|N|
+sLahauran Bara||IN||3040|7616|N|
+sLai Tsui Court||HK||2233|11416|N|
+sLajes||BR||-570|-3624|N|
+sLake Arbor||US||3891|-7683|N|
+sLake Barcroft||US||3885|-7716|N|
+sLake Bonavista||CA||5094|-11405|N|
+sLake Hiawatha||US||4088|-7438|N|
+sLake Hopatcong||US||4095|-7462|N|
+sLake Lucerne||US||2597|-8024|N|
+sLake Mohawk||US||4102|-7466|N|
+sLake Monticello||US||3792|-7833|N|
+sLake Morton-Berrydale||US||4733|-12210|N|
+sLakhtinskiy||RU||6000|3015|N|
+sLala||PH||797|12375|N|
+sLamarque||AR||-3943|-6570|N|
+sLamarão||BR||-1179|-3888|N|
+sLambakin||PH||1475|12087|N|
+sLambertville||US||4177|-8363|N|
+sLamesa||US||3274|-10195|N|
+sLamshang||IN||2482|9387|N|
+sLana||IT||4661|1116|N|
+sLancaster||US|Güney Karolina|3472|-8077|N|
+sLancaster||US|New York|4290|-7867|N|
+sLandstuhl||DE||4941|757|N|
+sLandázuri||CO||622|-7381|N|
+sLangebaan||ZA||-3310|1803|N|
+sLanham||US||3897|-7686|N|
+sLanškroun||CZ||4991|1661|N|
+sLaprida||AR||-3754|-6080|N|
+sLapseki||TR|Çanakkale|4034|2669|N|
+sLapu'i||IR||2980|5265|N|
+sLarbert||GB||5602|-383|N|
+sLarchmont||US|Kaliforniya|3408|-11832|N|
+sLarmor-Plage||FR||4771|-338|N|
+sLaruara||IN||2545|8612|N|
+sLas Guáranas||DO||1919|-7021|N|
+sLas Juntas||MX||2070|-10524|N|
+sLas Lomas||PE||-465|-8025|N|
+sLas Lomitas||AR||-2471|-6059|N|
+sLas Matas de Santa Cruz||DO||1967|-7150|N|
+sLas Tablas||PA||777|-8028|N|
+sLas Veredas||MX||2315|-10971|N|
+sLas Vigas de Ramírez||MX||1964|-9710|N|
+sLasht-e Nesha||IR||3736|4986|N|
+sLassodyameri||IN||2278|7591|N|
+sLatokartano||FI||6023|2503|N|
+sLaubach||DE||5054|899|N|
+sLaurel||PH||1406|12092|N|
+sLaurens||US||3450|-8201|N|
+sLaurentian Hills||CA||4342|-8049|N|
+sLauterach||AT||4748|973|N|
+sLavaur||FR||4370|181|N|
+sLavender||SG||131|10386|N|
+sLavinio||IT||4150|1259|N|
+sLavra||PT||4126|-872|N|
+sLavínia||BR||-2117|-5104|N|
+sLawan||IN||2164|8234|N|
+sLawrenceburg||US|Tennessee|3524|-8733|N|
+sLe Grand-Saconnex||CH||4623|612|N|
+sLe Locle||CH||4706|675|N|
+sLe Mars||US||4279|-9617|N|
+sLe Merlan||FR||4334|541|N|
+sLe Passage||FR||4420|60|N|
+sLebrija||CO||711|-7322|N|
+sLeers||FR||5068|324|N|
+sLeesten||NL||5213|623|N|
+sLeeuwfontein-C||ZA||-2517|2890|N|
+sLegian||ID||-870|11517|N|
+sLeiba||CN||3379|10504|N|
+sLeidong||CN||2591|10934|N|
+sLeingarten||DE||4915|912|N|
+sLejanías||CO||353|-7402|N|
+sLembar||ID||-873|11607|N|
+sLemmer||NL||5285|571|N|
+sLenggries||DE||4768|1157|N|
+sLeninskiy||RU||5429|3746|N|
+sLeno||IT||4537|1022|N|
+sLenoir City||US||3580|-8426|N|
+sLent||NL||5186|587|N|
+sLentvaris||LT||5464|2505|N|
+sLenzburg||CH||4739|818|N|
+sLeones||AR||-3266|-6230|N|
+sLeonia||US||4086|-7399|N|
+sLeppävirta||FI||6249|2778|N|
+sLes Andelys||FR||4925|141|N|
+sLes Caillols||FR||4330|545|N|
+sLes Chartreux||FR||4331|540|N|
+sLescar||FR||4333|-43|N|
+sLetychiv||UA||4938|2762|N|
+sLeumeah||AU||-3405|15083|N|
+sLev Tolstoy||RU||5321|3945|N|
+sLeven||GB||5620|-300|N|
+sLeverstock Green||GB||5175|-43|N|
+sLewisville||CA||4610|-6475|N|
+sLexington||US|Nebraska|4078|-9974|N|
+sLexiu||CN||3474|10309|N|
+sLi Punti-San Giovanni||IT||4076|849|N|
+sLibertad||UY||-3463|-5662|N|
+sLiberty||US|Teksas|3006|-9480|N|
+sLido di Jesolo||IT||4551|1265|N|
+sLiebenburg||DE||5202|1043|N|
+sLieksa||FI||6332|3002|N|
+sLien Quan||VN||2106|10558|N|
+sLiesveld||NL||5193|483|N|
+sLigao||PH||1322|12352|N|
+sLilia||IN||2154|7136|N|
+sLillebonne||FR||4952|54|N|
+sLillers||FR||5056|248|N|
+sLim||VN||2114|10602|N|
+sLima||PY||-2388|-5648|N|
+sLimal||BE||5069|458|N|
+sLimbodi||IN||2267|7589|N|
+sLiminka||FI||6481|2542|N|
+sLimín Mesoyaías||GR||3789|2400|N|
+sLin'e||CN||2944|10885|N|
+sLinares||CO||135|-7752|N|
+sLincoln||NZ|Canterbury Bölgesi|-4365|17248|N|
+sLincoln Park||US|New Jersey|4092|-7430|N|
+sLincoln Village||US||3995|-8313|N|
+sLinden-Süd||DE||5236|971|N|
+sLindesberg||SE||5959|1523|N|
+sLindfield||AU||-3378|15117|N|
+sLingwu Nongchang||CN||3813|10630|N|
+sLinjat||FI||6018|2495|N|
+sLinthicum||US||3921|-7665|N|
+sLintuvaara||FI||6023|2481|N|
+sLiping||CN|Kansu|3319|10488|N|
+sLipljan||XK||4252|2113|N|
+sLisbon||US||4403|-7010|N|
+sLiskeard||GB||5045|-447|N|
+sLiteni||RO||4757|2620|N|
+sLititz||US||4016|-7631|N|
+sLitomyšl||CZ||4987|1631|N|
+sLitovel||CZ||4970|1708|N|
+sLittle Canada||US||4503|-9309|N|
+sLittle Lever||GB||5356|-238|N|
+sLittle Mountain||AU||-2678|15309|N|
+sLittle Neck||US||4076|-7373|N|
+sLittle River||US||3387|-7861|N|
+sLittle Venice||GB||5152|-18|N|
+sLittle's Corners||CA||4334|-8028|N|
+sLiuboml||UA||5123|2403|N|
+sLiuduzhai||CN||2737|11094|N|
+sLiulin||CN|Kansu|3387|10617|N|
+sLizzano||IT||4039|1745|N|
+sLjubuški||BA||4320|1755|N|
+sLlano Bonito||PA||797|-8042|N|
+sLoc Binh||VN||2176|10692|N|
+sLoc Ninh||VN||1184|10659|N|
+sLocate di Triulzi||IT||4536|923|N|
+sLock Haven||US||4114|-7745|N|
+sLocri||IT||3824|1626|N|
+sLodhikheda||IN||2158|7886|N|
+sLoga||NE||1361|324|N|
+sLogatec||SI||4592|1423|N|
+sLoharda||IN||2259|7660|N|
+sLohian||IN||3116|7521|N|
+sLok Fu Estate||HK||2234|11419|N|
+sLokbonoun||CI||807|-527|N|
+sLollar||DE||5065|870|N|
+sLondon||US|Ohio|3989|-8345|N|
+sLondon Colney||GB||5172|-30|N|
+sLong Branch||CA||4359|-7953|N|
+sLongfeng||CN|Kansu|3340|10505|N|
+sLongido||TZ||-273|3670|N|
+sLongji||CN||2946|10540|N|
+sLongsha||CN|Çongçing|3013|10818|N|
+sLongshi||CN|Çongçing|2956|10562|N|
+sLongveaek||KH||1187|10475|N|
+sLongvic||FR||4729|506|N|
+sLoon||PH||980|12379|N|
+sLopou||CI||542|-447|N|
+sLordelo||PT||4123|-840|N|
+sLorraine||CA||4568|-7378|N|
+sLos Lagos||CL||-3986|-7281|N|
+sLoudéac||FR||4818|-276|N|
+sLouisville||US|Ohio|4084|-8126|N|
+sLourinhã||PT||3924|-931|N|
+sLourosa||PT||4098|-855|N|
+sLouvres||FR||4904|250|N|
+sLovendegem||BE||5110|361|N|
+sLoviguié I||CI||581|-434|N|
+sLovina||ID||-815|11504|N|
+sLovosice||CZ||5052|1405|N|
+sLowell||US|Indiana|4129|-8742|N|
+sLower Valley||KY||1928|-8128|N|
+sLu-uk||PH||597|12131|N|
+sLuanco||ES||4362|-579|N|
+sLuanda||KE|Western|31|3407|N|
+sLuangwa||ZM||-1562|3042|N|
+sLubawa||PL||5350|1975|N|
+sLubok Antu||MY||104|11183|N|
+sLubombo||ZM||-1587|2788|N|
+sLuckau||DE||5185|1371|N|
+sLudlow||GB||5237|-271|N|
+sLugovoy||KZ||4294|7276|N|
+sLujiao||CN||2913|10829|N|
+sLukovit||BG||4320|2417|N|
+sLunao||PH||885|12506|N|
+sLuoba||CN||3432|10506|N|
+sLurate Caccivio||IT||4577|900|N|
+sLure||FR||4768|650|N|
+sLurnea||AU||-3394|15090|N|
+sLutterworth||GB||5246|-120|N|
+sLuxeuil-les-Bains||FR||4782|636|N|
+sLuzanivka||UA||4656|3077|N|
+sLuzino||RU||5495|7304|N|
+sLuçon||FR||4645|-117|N|
+sLuís Gomes||BR||-641|-3839|N|
+sLwówek Śląski||PL||5111|1559|N|
+sLyakhovichi||BY||5304|2626|N|
+sLykóvrysi||GR||3807|2378|N|
+sLynfield||NZ||-3693|17472|N|
+sLynwood||US|Illinois|4153|-8754|N|
+sLysogorskaya||RU||4411|4328|N|
+sLystrup||DK|Merkezi Danimarka Bölgesi|5650|1047|N|
+sLystrup||DK|Merkezi Danimarka Bölgesi|5624|1024|N|
+sLyubashivka||UA||4783|3025|N|
+sLyubinskiy||RU||5516|7269|N|
+sLébamba||GA||-221|1147|N|
+sLézignan-Corbières||FR||4320|276|N|
+sLößnitz||DE||5062|1273|N|
+sLüchow||DE||5297|1116|N|
+sl'Alcora||ES||4007|-20|N|
+sl'Escala||ES||4213|313|N|
+sla Bisbal d'Empordà||ES||4195|305|N|
+sla Font d'en Fargues||ES||4142|217|N|
+sla Font de la Guatlla||ES||4137|214|N|
+sla Trinitat Vella||ES||4145|219|N|
+sla Vila Olímpica del Poblenou||ES||4139|220|N|
+sŁobez||PL||5364|1562|N|
+sL'Escalier||MU||-2047|5761|M|
+sL'Isle-Jourdain||FR||4361|109|M|
+sL'Olleria||ES||3892|-55|M|
+sLa Almunia de Doña Godina||ES||4148|-137|M|
+sLa Bruyère||BE||5039|461|M|
+sLa Californie||FR||4368|723|M|
+sLa Concordia||MX||1612|-9269|M|
+sLa Couronne||FR||4561|10|M|
+sLa Cruz||AR||-2918|-5664|M|
+sLa Cruz||CO||160|-7697|M|
+sLa Fourragère||FR||4330|543|M|
+sLa Grange||US|Kentucky|3841|-8538|M|
+sLa Huaca||PE||-491|-8096|M|
+sLa Huerta||MX||1948|-10464|M|
+sLa Joliette||FR||4330|537|M|
+sLa Junta||MX||2848|-10733|M|
+sLa Legua - San Jacinto||PE||-524|-8066|M|
+sLa Libertad||GT|Peten Departmanı|1679|-9012|M|
+sLa Loggia||IT||4495|767|M|
+sLa Maddalena||IT|Cagliari ili|3914|901|M|
+sLa Matanza de Acentejo||ES||2845|-1645|M|
+sLa Mojonera||ES||3729|-244|M|
+sLa Negreta||MX||2053|-10045|M|
+sLa Pesa||PA||885|-7982|M|
+sLa Pointe Rouge||FR||4324|538|M|
+sLa Puebla de Montalbán||ES||3986|-436|M|
+sLa Ribera||MX||2035|-10228|M|
+sLa Ricamarie||FR||4541|437|M|
+sLa Sarre||CA||4880|-7920|M|
+sLa Selva||MX||1802|-9296|M|
+sLa Venta||MX||1810|-9405|M|
+sLa Villette||FR||4331|537|M|
+sLaage||DE||5393|1235|M|
+sLabodougou||CI||571|-541|M|
+sLabunista||MK||4127|2060|M|
+sLachen||CH||4719|885|M|
+sLacombe||US||3031|-8994|M|
+sLadismith||ZA||-3349|2127|M|
+sLadue||US||3865|-9038|M|
+sLady Grey||ZA||-3071|2722|M|
+sLadysmith||CA||4899|-12382|M|
+sLadyville||BZ||1755|-8829|M|
+sLagoa Alegre||BR||-452|-4262|M|
+sLagoa Salgada||BR||-612|-3548|M|
+sLagoa de Dentro||BR||-667|-3538|M|
+sLaguna Larga||AR||-3178|-6380|M|
+sLaguna Salada||DO||1965|-7108|M|
+sLaihia||FI||6298|2201|M|
+sLaikit, Laikit II (Dimembe)||ID||149|12497|M|
+sLaishevo||RU||5541|4955|M|
+sLaitila||FI||6088|2170|M|
+sLaje do Muriaé||BR||-2121|-4212|M|
+sLake Carmel||US||4146|-7367|M|
+sLake Dallas||US||3312|-9703|M|
+sLake Elmo||US||4500|-9288|M|
+sLake Geneva||US||4259|-8843|M|
+sLake Park||US||2680|-8007|M|
+sLake Purdy||US||3343|-8668|M|
+sLake Stickney||US||4788|-12226|M|
+sLake Villa||US||4242|-8807|M|
+sLake Wylie||US||3511|-8104|M|
+sLakes||US||6161|-14931|M|
+sLakeview||CA|Saskatchewan|5043|-10462|M|
+sLakeview||CA|Saskatchewan|5210|-10660|M|
+sLakhdenpokh'ya||RU||6152|3020|M|
+sLalam||IN||972|7670|M|
+sLalor Park||AU||-3376|15093|M|
+sLaman Permai||MY||317|10154|M|
+sLamar||US||3809|-10262|M|
+sLamač||SK||4819|1705|M|
+sLambesc||FR||4365|526|M|
+sLambton Baby Point||CA||4366|-7950|M|
+sLaminusa||PH||555|12091|M|
+sLamorlaye||FR||4916|245|M|
+sLampasas||US||3106|-9818|M|
+sLan Krabue||TH||1660|9985|M|
+sLanark||GB||5567|-378|M|
+sLanchyn||UA||4855|2475|M|
+sLanco||CL||-3945|-7277|M|
+sLandeck||AT||4714|1057|M|
+sLander||US||4283|-10873|M|
+sLandivisiau||FR||4851|-407|M|
+sLandquart||CH||4695|957|M|
+sLandvetter||SE||5769|1221|M|
+sLangcangan||PH||848|12376|M|
+sLangenargen||DE||4760|954|M|
+sLangenberg||DE||5177|832|M|
+sLangenzersdorf||AT||4830|1636|M|
+sLangnau||CH||4694|779|M|
+sLangres||FR||4786|533|M|
+sLanguyan||PH||526|12008|M|
+sLangweid||DE||4849|1085|M|
+sLanivtsi||UA||4986|2609|M|
+sLansdowne||IN||2984|7868|M|
+sLansdowne||US|Maryland|3925|-7666|M|
+sLaouamra||MA||3507|-609|M|
+sLapanga||IN||2363|8538|M|
+sLapeer||US||4305|-8332|M|
+sLapinlahti||FI||6337|2740|M|
+sLarkfield-Wikiup||US||3851|-12275|M|
+sLarreynaga||NI||1268|-8657|M|
+sLas Cabras||CL||-3429|-7131|M|
+sLas Praderas||NI||1335|-8594|M|
+sLas Terrenas||DO||1931|-6954|M|
+sLasang||PH||727|12566|M|
+sLascahobas||HT||1883|-7194|M|
+sLatisana||IT||4577|1301|M|
+sLatrobe||US||4032|-7938|M|
+sLaufenburg||DE||4757|806|M|
+sLaunceston||GB||5064|-436|M|
+sLaurel||US|Florida|2714|-8246|M|
+sLaurentino||BR||-2722|-4973|M|
+sLauwe||BE||5079|319|M|
+sLavachha||IN||2030|7299|M|
+sLavaltrie||CA||4588|-7328|M|
+sLaveno||IT||4591|862|M|
+sLazurnyi||UA|Donetsk Oblastı|4826|3718|M|
+sLazzate||IT||4567|908|M|
+sLe Beausset||FR||4320|580|M|
+sLe Coteau||FR||4602|409|M|
+sLe Crès||FR||4365|394|M|
+sLe Haillan||FR||4487|-68|M|
+sLe Krib||TN||3633|914|M|
+sLe Lorrain||MQ||1483|-6106|M|
+sLe Luc||FR||4339|631|M|
+sLe Marin||MQ||1447|-6087|M|
+sLe Muy||FR||4347|657|M|
+sLe Roeulx||BE||5050|411|M|
+sLe Taillan-Médoc||FR||4490|-67|M|
+sLe Teil||FR||4455|468|M|
+sLe Vauclin||MQ||1455|-6084|M|
+sLeavesden Green||GB||5169|-41|M|
+sLeck||DE||5477|898|M|
+sLedbury||GB||5204|-243|M|
+sLedeberg||BE||5104|374|M|
+sLeeton||AU||-3455|14640|M|
+sLefkáda||GR||3883|2070|M|
+sLegacy||CA||5086|-11400|M|
+sLehurutshe||ZA||-2548|2597|M|
+sLei Yue Mun||CN||2252|11390|M|
+sLeibnitz||AT||4678|1554|M|
+sLeisure World||US||3910|-7707|M|
+sLeiva||CO||193|-7731|M|
+sLelanga||IN||2239|8358|M|
+sLembeek||BE||5072|422|M|
+sLempdes||FR||4577|319|M|
+sLengenfeld||DE||5057|1236|M|
+sLeninskiy||KZ||5225|7678|M|
+sLenningen||DE||4855|948|M|
+sLenti||HU||4662|1654|M|
+sLenzie||GB||5593|-415|M|
+sLeoben||AT||4738|1509|M|
+sLeopoldo de Bulhões||BR||-1662|-4874|M|
+sLepa||PH||1588|12045|M|
+sLequile||IT||4031|1814|M|
+sLerici||IT||4408|991|M|
+sLerma||MX||1980|-9060|M|
+sLes Anglais||HT||1831|-7422|M|
+sLes Angles||FR||4395|477|M|
+sLes Grands Carmes||FR||4330|537|M|
+sLesmo||IT||4565|931|M|
+sLesmurdie||AU||-3200|11605|M|
+sLesnoy||RU|Moskova Oblastı|5607|3792|M|
+sLetlhakeng||BW||-2409|2503|M|
+sLevashi||RU||4243|4732|M|
+sLevuka||FJ||-1807|17932|M|
+sLewistown||US|Pensilvanya|4060|-7757|M|
+sLexington||US|Tennessee|3565|-8839|M|
+sLezhnevo||RU||5678|4089|M|
+sLeśnica-Ratyń-Pustki||PL||5114|1685|M|
+sLiangzeng||CN||2888|10839|M|
+sLiaozi||CN||3181|10864|M|
+sLibercourt||FR||5048|302|M|
+sLiberty Lake||US||4768|-11712|M|
+sLiborina||CO||668|-7581|M|
+sLibération||FR||4371|726|M|
+sLichang||CN||3035|10814|M|
+sLichtervelde||BE||5103|315|M|
+sLidzbark||PL||5326|1983|M|
+sLiederbach||DE||5012|849|M|
+sLienen||DE||5215|798|M|
+sLigaya||PH|Occidental Mindoro|1266|12089|M|
+sLikoma||MW||-1207|3473|M|
+sLiliyo||CI||599|-636|M|
+sLillesand||NO||5825|838|M|
+sLilyfield||AU||-3387|15117|M|
+sLiman||RU||4578|4722|M|
+sLimeira do Oeste||BR||-1955|-5058|M|
+sLincoln||CA||4350|-8051|M|
+sLincoln||US|Massachusetts|4243|-7130|M|
+sLincoln City||US||4496|-12402|M|
+sLincoln Heights||US||3889|-7693|M|
+sLindenheuvel||NL||5099|582|M|
+sLinganore||US||3941|-7730|M|
+sLingzhi Town||CN||2257|11390|M|
+sLinjiang||CN|Kansu|3306|10492|M|
+sLinselles||FR||5074|308|M|
+sLinwood||GB||5585|-449|M|
+sLipki||RU||5433|3752|M|
+sLipník nad Bečvou||CZ||4953|1759|M|
+sLishui||CN|Çongçing|2983|10864|M|
+sLisses||FR||4860|242|M|
+sLissewege||BE||5129|319|M|
+sListowel||CA||4373|-8095|M|
+sLitchfield||US|New Hampshire|4284|-7148|M|
+sLittle Bookham||GB||5128|-39|M|
+sLittle Bray||IE||5320|-612|M|
+sLittle Cottonwood Creek Valley||US||4060|-11183|M|
+sLittle Falls||US|Minnesota|4598|-9436|M|
+sLittleport||GB||5246|31|M|
+sLiushun||CN||3465|10354|M|
+sLiutang||CN||2993|10828|M|
+sLive Oak||US|Kaliforniya|3928|-12166|M|
+sLivorno||SR||578|-5518|M|
+sLivron-sur-Drôme||FR||4478|484|M|
+sLizi||CN||2981|10792|M|
+sLlandaff||GB||5149|-322|M|
+sLlorente||PH||1141|12555|M|
+sLobuche||NP||2795|8681|M|
+sLobva||RU||5919|6052|M|
+sLochdale||CA||4927|-12296|M|
+sLodelinsart||BE||5043|445|M|
+sLodi||FR||4329|539|M|
+sLodève||FR||4373|332|M|
+sLoenen aan de Vecht||NL||5221|502|M|
+sLok Man Sun Chuen||HK||2232|11419|M|
+sLomas de Barrillas||MX||1815|-9453|M|
+sLomas de Sargentillo||EC||-188|-8008|M|
+sLomazzo||IT||4570|903|M|
+sLonato||IT||4546|1048|M|
+sLondon||US|Kentucky|3713|-8408|M|
+sLondontowne||US||3893|-7655|M|
+sLong Grove||US||4218|-8800|M|
+sLong Mountain||MU||-2015|5757|M|
+sLongdendale||GB||5347|-200|M|
+sLongleng||IN||2649|9482|M|
+sLongqiao||CN|Çongçing|3062|10936|M|
+sLongridge||GB||5383|-260|M|
+sLongxing||CN|Kansu|3360|10519|M|
+sLontra||BR||-1590|-4430|M|
+sLoosdrecht||NL||5222|507|M|
+sLoppi||FI||6072|2445|M|
+sLorgues||FR||4349|636|M|
+sLos Altos Hills||US||3738|-12214|M|
+sLos Aquijes||PE||-1410|-7569|M|
+sLos Muermos||CL||-4140|-7346|M|
+sLos Olivos||MX||2044|-10324|M|
+sLos Santos de Maimona||ES||3845|-638|M|
+sLosoncinegyed||HU||4748|1908|M|
+sLoua||CI||644|-561|M|
+sLoudun||FR||4701|8|M|
+sLoukoléla||CG||-104|1711|M|
+sLouveciennes||FR||4886|211|M|
+sLovrin||RO||4597|2077|M|
+sLowell||US|Arkansas|3626|-9413|M|
+sLower Prince's Quarter||SX||1805|-6304|M|
+sLuba||GQ||346|855|M|
+sLudenberg||DE||5126|687|M|
+sLudington||US||4396|-8645|M|
+sLugagnano||IT||4543|1088|M|
+sLugau||DE||5074|1275|M|
+sLukhovka||RU||5415|4526|M|
+sLulindi||TZ||-1082|3913|M|
+sLumapas||BN||485|11492|M|
+sLumbia||PH||840|12459|M|
+sLuna||PH|Surigao del Norte|974|12550|M|
+sLunino||RU||5359|4523|M|
+sLuquillo||PR||1837|-6572|M|
+sLusk||IE||5353|-616|M|
+sLutry||CH||4650|669|M|
+sLyambir||RU||5428|4512|M|
+sLyaskovets||BG||4311|2573|M|
+sLycksele||SE||6460|1867|M|
+sLydney||GB||5173|-253|M|
+sLynbrook||AU||-3806|14526|M|
+sLynwood||US|Illinois|4168|-8839|M|
+sLypovets||UA||4923|2906|M|
+sLysekil||SE||5827|1144|M|
+sLysyanka||UA||4925|3083|M|
+sLysá nad Labem||CZ||5020|1483|M|
+sLyubimets||BG||4184|2608|M|
+sLyubymivka||UA|Luhansk Oblastı|4805|3944|M|
+sLázaro Cárdenas||MX|Chihuahua|2839|-10562|M|
+sLänsi-Herttoniemi||FI||6021|2504|M|
+sLéfka||XN||3511|3285|M|
+sLékoni||GA||-158|1426|M|
+sLéognan||FR||4473|-60|M|
+sLésigny||FR||4874|262|M|
+sLöffingen||DE||4788|834|M|
+sLøgten||DK||5627|1031|M|
+sLøkken||DK||5737|971|M|
+sL'Ametlla del Vallès||ES||4167|227|L|
+sL'Arbresle||FR||4584|462|L|
+sL'Entregu/El Entrego||ES||4329|-564|L|
+sL'Estaque||FR||4336|531|L|
+sL'ang||KH||1074|10435|L|
+sL'Île-Saint-Denis||FR||4894|234|L|
+sLa Aguada||VE||1128|-6746|L|
+sLa Alianza||HN||1351|-8772|L|
+sLa Arena||PA||797|-8046|L|
+sLa Bouverie||BE||5041|387|L|
+sLa Cabecera||MX||1936|-9975|L|
+sLa Chamba||CO||403|-7487|L|
+sLa Cocha||AR||-2777|-6559|L|
+sLa Colle-sur-Loup||FR||4369|710|L|
+sLa Concepción||NI||1194|-8619|L|
+sLa Concepción de los Baños||MX||1968|-9986|L|
+sLa Constitución Toltepec||MX||1935|-9955|L|
+sLa Croix-Rouge||FR||4333|545|L|
+sLa Cumbre||AR||-3098|-6449|L|
+sLa Dorada||CO|Putumayo|34|-7691|L|
+sLa Fare-les-Oliviers||FR||4355|519|L|
+sLa Farlède||FR||4317|604|L|
+sLa Feria||US||2616|-9782|L|
+sLa Ferté-Macé||FR||4859|-36|L|
+sLa Ferté-Saint-Aubin||FR||4772|194|L|
+sLa Gaude||FR||4372|715|L|
+sLa Grande-Motte||FR||4356|408|L|
+sLa Hulpe||BE||5073|449|L|
+sLa Junta||US||3799|-10354|L|
+sLa Libertad||GT|Huehuetenango|1551|-9187|L|
+sLa Lira||MX||2048|-10016|L|
+sLa Magdalena Tetela Morelos||MX||1905|-9794|L|
+sLa Mulatière||FR||4573|481|L|
+sLa Pila||MX||2203|-10087|L|
+sLa Plaine-des-Palmistes||RE||-2113|5563|L|
+sLa Pobla de Farnals||ES||3957|-28|L|
+sLa Pradera||MX||2066|-10034|L|
+sLa Rambla||ES||3761|-474|L|
+sLa Ravoire||FR||4556|596|L|
+sLa Reforma||MX||2508|-10806|L|
+sLa Rousse||MC||4375|743|L|
+sLa Talaudière||FR||4548|443|L|
+sLa Toma||AR||-3305|-6562|L|
+sLa Tour-du-Pin||FR||4557|544|L|
+sLa Tronche||FR||4521|575|L|
+sLa Verrière||FR||4875|195|L|
+sLa Viste||FR||4336|536|L|
+sLaFayette||US|Georgia|3470|-8528|L|
+sLaFollette||US||3638|-8412|L|
+sLaborie||LC||1375|-6098|L|
+sLabrador City||CA||5295|-6691|L|
+sLabuha||ID||-63|12748|L|
+sLacchiarella||IT||4532|914|L|
+sLacy-Lakeview||US||3163|-9710|L|
+sLadan||UA||5052|3258|L|
+sLadbergen||DE||5213|775|L|
+sLadera Heights||US||3399|-11838|L|
+sLadrawan||IN||2879|7694|L|
+sLagamar||BR||-1818|-4681|L|
+sLagnieu||FR||4590|534|L|
+sLago Vista||US||3046|-9799|L|
+sLagoa d'Anta||BR||-639|-3560|L|
+sLagoa de Pedras||BR||-615|-3544|L|
+sLagoa de São Francisco||BR||-439|-4160|L|
+sLagonoy||PH||1373|12352|L|
+sLagord||FR||4619|-115|L|
+sLaguna Carapã||BR||-2255|-5515|L|
+sLaholm||SE||5651|1304|L|
+sLaingsburg||ZA||-3319|2086|L|
+sLaiya||PH||1368|12140|L|
+sLajeado Novo||BR||-619|-4704|L|
+sLajedo do Tabocal||BR||-1348|-4022|L|
+sLajere||NG||1198|1144|L|
+sLake City||US|Güney Karolina|3387|-7976|L|
+sLake Hallie||US||4488|-9144|L|
+sLake Lorraine||US||3044|-8657|L|
+sLake Shore||US|Vaşington|4569|-12269|L|
+sLake of the Woods||US||3833|-7776|L|
+sLakes of the Four Seasons||US||4141|-8721|L|
+sLakeshore Village||CA||4349|-8055|L|
+sLaktaši||BA||4491|1730|L|
+sLallaing||FR||5039|317|L|
+sLalogo||CI||883|-636|L|
+sLalsingi||IN||1995|8457|L|
+sLamaní||HN||1420|-8762|L|
+sLamba||PH||635|12482|L|
+sLamberts Bay||ZA||-3210|1831|L|
+sLame||NG||1044|924|L|
+sLancaster||US|Massachusetts|4246|-7167|L|
+sLanden||US||3931|-8428|L|
+sLanding||US||4091|-7467|L|
+sLanett||US||3287|-8519|L|
+sLangdorp||BE||5100|487|L|
+sLangley Green||GB||5113|-20|L|
+sLangnau am Albis||CH||4729|854|L|
+sLangon||FR||4455|-25|L|
+sLangping||CN||2908|10855|L|
+sLangueux||FR||4850|-272|L|
+sLanguidic||FR||4783|-316|L|
+sLannemezan||FR||4313|38|L|
+sLanot||PH||1152|12276|L|
+sLantana||US|Teksas|3309|-9712|L|
+sLanuvio||IT||4167|1269|L|
+sLançon-Provence||FR||4359|513|L|
+sLaouda||CI||621|-570|L|
+sLapovo||RS||4418|2110|L|
+sLares||PR||1829|-6688|L|
+sLarkfield||GB||5130|45|L|
+sLarose||US||2957|-9038|L|
+sLas Khorey||SO||1116|4820|L|
+sLas Pedroñeras||ES||3945|-267|L|
+sLas Piedras||PR||1818|-6587|L|
+sLas Vegas, Santa Barbara||HN||1488|-8807|L|
+sLasam||PH||1807|12160|L|
+sLascano||UY||-3367|-5421|L|
+sLashkarabad||IR||3586|5075|L|
+sLassance||BR||-1789|-4458|L|
+sLastrup||DE||5279|787|L|
+sLataha||CI||957|-559|L|
+sLathikata||IN||2213|8489|L|
+sLatifi||IR||2769|5439|L|
+sLatina Scalo||IT||4153|1295|L|
+sLatnaya||RU||5165|3890|L|
+sLatokaha||CI||862|-539|L|
+sLauchringen||DE||4763|831|L|
+sLauderdale-by-the-Sea||US||2619|-8010|L|
+sLaufen||DE||4794|1293|L|
+sLaughlin||US||3517|-11457|L|
+sLaurel||US|Montana|4567|-10877|L|
+sLaurel Hill||US||3872|-7724|L|
+sLaurence Harbor||US||4046|-7425|L|
+sLavelanet||FR||4293|185|L|
+sLavis||IT||4614|1111|L|
+sLavras do Sul||BR||-3081|-5390|L|
+sLavrinhas||BR||-2257|-4490|L|
+sLawa Sardargarh||IN||2524|7399|L|
+sLawrence||US|New York|4062|-7373|L|
+sLaza||RO||4665|2758|L|
+sLe Blanc||FR||4663|106|L|
+sLe Canet||FR||4333|537|L|
+sLe Chapitre||FR||4330|538|L|
+sLe Grau-du-Roi||FR||4354|414|L|
+sLe Grazie di Ancona||IT||4360|1352|L|
+sLe Mesnil-Esnard||FR||4941|115|L|
+sLe Mesnil-Saint-Denis||FR||4874|196|L|
+sLe Mesnil-le-Roi||FR||4894|213|L|
+sLe Plessis-Bouchard||FR||4900|223|L|
+sLe Péage-de-Roussillon||FR||4537|480|L|
+sLe Rheu||FR||4810|-180|L|
+sLe Soler||FR||4268|279|L|
+sLe Thor||FR||4393|500|L|
+sLebyazh'ye||RU|Kurgan Oblastı|5527|6649|L|
+sLedjean||CI||693|-711|L|
+sLee-on-the-Solent||GB||5080|-120|L|
+sLeedon Park||SG||132|10379|L|
+sLeegebruch||DE||5272|1319|L|
+sLeersum||NL||5201|543|L|
+sLeesville||US||3114|-9326|L|
+sLeforest||FR||5044|306|L|
+sLegden||DE||5203|710|L|
+sLegnaro||IT||4534|1196|L|
+sLehavim||IL||3137|3482|L|
+sLehliu-Gară||RO||4443|2685|L|
+sLei King Wan||HK||2228|11422|L|
+sLeinburg||DE||4945|1131|L|
+sLeipheim||DE||4845|1022|L|
+sLeisnig||DE||5116|1293|L|
+sLeiston||GB||5221|158|L|
+sLeitchfield||US||3748|-8629|L|
+sLekeitio||ES||4336|-250|L|
+sLemberge||BE||5098|377|L|
+sLemhaya||MA||3398|-525|L|
+sLemoore Station||US||3626|-11990|L|
+sLemsahl-Mellingstedt||DE||5369|1010|L|
+sLemvig||DK||5655|831|L|
+sLemwerder||DE||5316|861|L|
+sLendinara||IT||4508|1160|L|
+sLengnau||CH||4718|737|L|
+sLengshuiguan||CN||2938|10714|L|
+sLeninaul||RU||4309|4657|L|
+sLeninskoye||RU|Yahudi Özerk Oblastı|4794|13262|L|
+sLentsweletau||BW||-2425|2585|L|
+sLeola||US||4009|-7618|L|
+sLerala||BW||-2279|2777|L|
+sLercara Friddi||IT||3775|1360|L|
+sLerwick||GB||6015|-114|L|
+sLes Aygalades||FR||4336|537|L|
+sLes Baumettes||FR||4323|542|L|
+sLes Sorinières||FR||4715|-153|L|
+sLes Trois-Bassins||RE||-2110|5530|L|
+sLesneven||FR||4857|-432|L|
+sLesnoy||RU|Kirov Oblastı|5978|5213|L|
+sLesnoy||RU|Ryazan Oblastı|5421|4047|L|
+sLesquin||FR||5058|312|L|
+sLetovice||CZ||4955|1657|L|
+sLettelingen||BE||5068|408|L|
+sLeuna||DE||5132|1202|L|
+sLeuze||BE||5060|360|L|
+sLeval-Trahegnies||BE||5042|423|L|
+sLexington||CA||4350|-8049|L|
+sLexington||US|Virjinya|3778|-7944|L|
+sLeylan||IR||3701|4621|L|
+sLeyte||PH||1137|12448|L|
+sLețcani||RO||4718|2742|L|
+sLian||PH||1403|12065|L|
+sLiancourt||FR||4933|247|L|
+sLicab||PH||1554|12076|L|
+sLicey al Medio||DO||1943|-7060|L|
+sLichtentanne||DE||5069|1243|L|
+sLieusaint||FR||4863|255|L|
+sLiezen||AT||4757|1423|L|
+sLiffré||FR||4821|-151|L|
+sLigettelek||HU||4749|1913|L|
+sLightwater||GB||5135|-67|L|
+sLihue|lihu e|US||2198|-15937|L|
+sLillydale||ZA||-2487|3137|L|
+sLimbaži||LV||5751|2472|L|
+sLimmen||NL||5257|469|L|
+sLimours||FR||4865|208|L|
+sLinamon||PH||819|12416|L|
+sLincoln||US|Alabama|3361|-8612|L|
+sLincolnshire||US||4219|-8791|L|
+sLindóia||BR||-2252|-4665|L|
+sLingig||PH||804|12641|L|
+sLinglestown||US||4033|-7679|L|
+sLinnainmaa||FI||6150|2389|L|
+sLinwood||US||3934|-7458|L|
+sLiozno||BY||5502|3080|L|
+sLipany||SK||4915|2096|L|
+sLipayran||PH||1106|12363|L|
+sLiphook||GB||5108|-80|L|
+sLipovtsy||RU||4420|13172|L|
+sLiptovský Hrádok||SK||4904|1972|L|
+sLiren||CN||2868|10918|L|
+sLitchfield||US|Illinois|3918|-8965|L|
+sLitchfield||US|Minnesota|4513|-9453|L|
+sLitija||SI||4606|1482|L|
+sLityn||UA||4933|2809|L|
+sLitóchoro||GR||4010|2250|L|
+sLiuxiangdong||CN||2259|11393|L|
+sLivada||RO||4787|2313|L|
+sLive Oak||US|Florida|3029|-8298|L|
+sLiverdun||FR||4875|606|L|
+sLivingston||US|Montana|4566|-11056|L|
+sLivramento||BR||-737|-3695|L|
+sLixoúri||GR||3820|2044|L|
+sLjungsbro||SE||5852|1550|L|
+sLjusdal||SE||6183|1609|L|
+sLlagostera||ES||4183|289|L|
+sLlorente||CR||1000|-8416|L|
+sLoacan||PH||1655|12067|L|
+sLoanhead||GB||5588|-316|L|
+sLobozoa||CI||622|-696|L|
+sLoches||FR||4713|100|L|
+sLochgelly||GB||5613|-331|L|
+sLockwood||US||4582|-10841|L|
+sLocorotondo||IT||4076|1732|L|
+sLodi Vecchio||IT||4530|942|L|
+sLogan||US|Ohio|3954|-8241|L|
+sLoganlea||AU||-2768|15313|L|
+sLohaghat||IN||2940|8009|L|
+sLohara||IN|Chhattisgarh|2185|8113|L|
+sLohne||DE|Aşağı Saksonya|5250|722|L|
+sLoma de Cabrera||DO||1943|-7160|L|
+sLomas Verdes||MX||1950|-9689|L|
+sLomas de Santa Anita||MX||3254|-11665|L|
+sLomo de Arico||ES||2817|-1648|L|
+sLong Ditton||GB||5138|-32|L|
+sLong Jetty||AU||-3336|15149|L|
+sLongboat Key||US||2741|-8266|L|
+sLongsheng||CN|Çongçing|3078|10755|L|
+sLongtian||CN||3197|10863|L|
+sLongwa||MM||2666|9522|L|
+sLongwood - Winton Grove||US||3766|-12211|L|
+sLoomis||US||3882|-12119|L|
+sLoon-Plage||FR||5100|222|L|
+sLoos-en-Gohelle||FR||5046|279|L|
+sLoreto||IT||4344|1361|L|
+sLos Barreros||ES||3763|-100|L|
+sLos Barriales||AR||-3310|-6857|L|
+sLos Corralitos||AR||-3290|-6870|L|
+sLos Frentones||AR||-2641|-6141|L|
+sLos Fresnos||US||2607|-9748|L|
+sLos Ruiseñores||MX||2071|-10369|L|
+sLos Sauces||CL||-3798|-7283|L|
+sLos Serranos||US||3397|-11771|L|
+sLoshnitsa||BY||5428|2876|L|
+sLossiemouth||GB||5772|-328|L|
+sLothair||ZA||-2639|3044|L|
+sLouhans||FR||4663|522|L|
+sLouvroil||FR||5026|396|L|
+sLovejoy||US||3344|-8431|L|
+sLower Allen||US||4023|-7690|L|
+sLower Allston||US||4236|-7113|L|
+sLozuvatka||UA||4806|3328|L|
+sLoßburg||DE||4840|845|L|
+sLuabo||MZ||-1839|3611|L|
+sLubawka||PL||5070|1600|L|
+sLucas||US||3308|-9658|L|
+sLucea||JM||1845|-7817|L|
+sLucky Hills||SG||133|10395|L|
+sLudres||FR||4862|617|L|
+sLudza||LV||5653|2772|L|
+sLugait||PH||834|12426|L|
+sLugoff||US||3423|-8069|L|
+sLugus||PH||570|12082|L|
+sLuis Moya||MX||2243|-10225|L|
+sLuisant||FR||4843|147|L|
+sLuisburgo||BR||-2044|-4210|L|
+sLuiziana||BR||-2429|-5228|L|
+sLulaman||IR||3726|4982|L|
+sLumbangan||PH||1405|12067|L|
+sLumina||RO||4428|2857|L|
+sLunca||RO||4383|2477|L|
+sLuncavița||RO||4528|2827|L|
+sLung Poon Court||HK||2234|11420|L|
+sLuque||AR||-3165|-6335|L|
+sLurugan||PH||802|12497|L|
+sLusikisiki||ZA||-3136|2957|L|
+sLutang||CN||2952|10833|L|
+sLutherville||US||3942|-7663|L|
+sLuzino||PL||5457|1811|L|
+sLuís Domingues||BR||-133|-4590|L|
+sLvea Leu||KH||1234|10528|L|
+sLymanivka||UA||4894|3628|L|
+sLymanske||UA||4668|2997|L|
+sLysterfield||AU||-3793|14530|L|
+sLysyye Gory||RU||5155|4484|L|
+sLávrio||GR||3771|2406|L|
+sLänsi-Pakila||FI||6024|2493|L|
+sLéguevin||FR||4360|123|L|
+sLéléblé||CI||623|-522|L|
+sLétavértes||HU||4738|2190|L|
+sLöddeköpinge||SE||5577|1302|L|
+sLövgärdet||SE||5782|1204|L|
+sLübz||DE||5346|1203|L|
+sLützelbach||DE||4974|877|L|
+sLīvāni||LV||5635|2618|L|
+sla Massana||AD||4254|151|L|
+sla Trinitat Nova||ES||4145|218|L|
+sŁazy||PL||5043|1939|L|
+sŁochów||PL||5253|2168|L|
+sŁodygowice||PL||4973|1914|L|
+sŁosice||PL||5221|2272|L|
+sLa Aldea||MX|Guanajuato|2090|-10148|K|
+sLa Aldea||MX|Michoacán|1974|-10114|K|
+sLa Bassée||FR||5053|281|K|
+sLa Bélgica||BO||-1755|-6322|K|
+sLa Calade||FR||4334|535|K|
+sLa Candelaria Tlapala||MX||1924|-9885|K|
+sLa Canonja||ES||4112|118|K|
+sLa Charité-sur-Loire||FR||4718|302|K|
+sLa Curva||MX||1787|-9249|K|
+sLa Delorme||FR||4334|537|K|
+sLa Descubierta||DO||1857|-7173|K|
+sLa Esperanza||HN||1430|-8817|K|
+sLa Estancia||MX||2042|-10007|K|
+sLa Gorgue||FR||5064|272|K|
+sLa Guancha||ES||2837|-1665|K|
+sLa Habra Heights||US||3396|-11795|K|
+sLa Herradura||PA||885|-7981|K|
+sLa Libertad||PH|Negros Oriental|1003|12323|K|
+sLa Libertad||PH|Davao del Norte|748|12565|K|
+sLa Lima||MX||1791|-9293|K|
+sLa Llave||MX||2047|-9999|K|
+sLa Matanza||PE||-521|-8009|K|
+sLa Mitra||PA||884|-7978|K|
+sLa Montagne||FR||4719|-168|K|
+sLa Muela||ES||4158|-112|K|
+sLa Panouse||FR||4326|543|K|
+sLa Penne-sur-Huveaune||FR||4328|552|K|
+sLa Pintada||CO||575|-7561|K|
+sLa Puebla de Almoradiel||ES||3960|-312|K|
+sLa Ronge||CA||5510|-10528|K|
+sLa Roque-d'Anthéron||FR||4372|531|K|
+sLa Salvetat-Saint-Gilles||FR||4358|127|K|
+sLa Tola||CO||240|-7819|K|
+sLa Valla||MX||2050|-10003|K|
+sLa Vega||CO||500|-7434|K|
+sLa Venta del Astillero||MX||2073|-10355|K|
+sLa Verpillière||FR||4563|515|K|
+sLa Ville-du-Bois||FR||4866|227|K|
+sLa Wantzenau||FR||4866|783|K|
+sLabin||HR||4510|1412|K|
+sLaboe||DE||5440|1023|K|
+sLaborde||AR||-3315|-6286|K|
+sLabruguière||FR||4354|226|K|
+sLac-Brome||CA||4522|-7252|K|
+sLac-Mégantic||CA||4558|-7088|K|
+sLachen-Speyerdorf||DE||4933|820|K|
+sLachendorf||DE||5262|1024|K|
+sLadpur||IN||2874|7700|K|
+sLaer||DE|Kuzey Ren-Vestfalya|5147|727|K|
+sLaer||DE|Kuzey Ren-Vestfalya|5206|736|K|
+sLagoa||PT|Faro|3714|-845|K|
+sLagodekhi||GE||4183|4627|K|
+sLagoão||BR||-2924|-5280|K|
+sLahijan||IR|Doğu Azerbaycan Eyaleti|3798|4609|K|
+sLai Kok Estate||HK||2233|11416|K|
+sLai Tak Tsuen||HK||2228|11419|K|
+sLakatos-lakótelep||HU||4745|1917|K|
+sLake Albert||AU||-3517|14738|K|
+sLake Alfred||US||2809|-8172|K|
+sLake Bluff||US||4228|-8783|K|
+sLake Fenton||US||4285|-8371|K|
+sLake Forest||US|Florida|2598|-8018|K|
+sLake Mills||US||4308|-8891|K|
+sLake Mohegan||US||4132|-7385|K|
+sLake Murray of Richland||US||3412|-8126|K|
+sLakemoor||US||4233|-8820|K|
+sLakeview||CA|Alberta|5100|-11412|K|
+sLakeview||US|New York|4243|-7587|K|
+sLakeview||US|New York|4068|-7365|K|
+sLakhanpur||IN||2299|8304|K|
+sLakhi Nepali||IN||2783|9522|K|
+sLamas||PT||4099|-857|K|
+sLambeth||GB||5150|-11|K|
+sLambsheim||DE||4951|829|K|
+sLambunao||PH||1106|12248|K|
+sLamitan|lamitan city|PH||665|12213|K|
+sLammi||FI||6108|2502|K|
+sLanchkhuti||GE||4209|4204|K|
+sLancusi-Penta-Bolano||IT||4076|1479|K|
+sLang's Farm||CA||4340|-8034|K|
+sLangford||AU||-3204|11594|K|
+sLanggar||MY||615|10043|K|
+sLanghirano||IT||4462|1027|K|
+sLangtad||PH||1019|12373|K|
+sLangxi||CN||2907|10814|K|
+sLanton||FR||4471|-104|K|
+sLanzara||IT||4077|1468|K|
+sLaposdűlő||HU||4749|1911|K|
+sLaranjal||BR|Paraná|-2489|-5247|K|
+sLaranjal||BR|Minas Gerais|-2137|-4248|K|
+sLarchmont||US|New York|4093|-7375|K|
+sLardero||ES||4243|-246|K|
+sLare||KE||34|3794|K|
+sLarroque||AR||-3304|-5900|K|
+sLarsmo||FI||6375|2275|K|
+sLas Flores||US|Kaliforniya|3404|-11864|K|
+sLas Flores||US|Kaliforniya|3359|-11763|K|
+sLas Jarretaderas||MX||2069|-10527|K|
+sLas Trojes||HN||1407|-8598|K|
+sLasologo||CI||959|-510|K|
+sLathen||DE||5286|732|K|
+sLatimer||US||3053|-8887|K|
+sLau||IN||2495|8488|K|
+sLaudenbach||DE||4961|865|K|
+sLaudun-l'Ardoise||FR||4410|466|K|
+sLaufach||DE||5002|930|K|
+sLaufen||CH||4742|750|K|
+sLaunaguet||FR||4368|146|K|
+sLaurel Bay||US||3245|-8078|K|
+sLavagno||IT||4544|1113|K|
+sLaveen||US||3336|-11217|K|
+sLaventure||MU||-2015|5768|K|
+sLawnton||AU||-2728|15298|K|
+sLay Nua||VN||2202|10312|K|
+sLe Lavandou||FR||4314|637|K|
+sLe Loroux-Bottereau||FR||4724|-135|K|
+sLe Morne-Rouge||MQ||1478|-6114|K|
+sLe Palais-sur-Vienne||FR||4586|132|K|
+sLe Perray-en-Yvelines||FR||4869|186|K|
+sLe Pharo||FR||4329|536|K|
+sLe Pian-Médoc||FR||4496|-67|K|
+sLe Poiré-sur-Vie||FR||4677|-151|K|
+sLe Pouliguen||FR||4727|-243|K|
+sLe Touquet-Paris-Plage||FR||5052|159|K|
+sLe Trait||FR||4947|82|K|
+sLe Tréport||FR||5006|138|K|
+sLeader||CU||2303|-8225|K|
+sLebanon||US|Kentucky|3757|-8525|K|
+sLebanon||US|Maine|4339|-7085|K|
+sLebyazh'ye||RU|Leningrad eyaleti|5996|2941|K|
+sLecanto||US||2885|-8249|K|
+sLechința||RO||4702|2435|K|
+sLedeč nad Sázavou||CZ||4970|1528|K|
+sLee Acres||US|New Mexico|3515|-10665|K|
+sLee Acres||US|New Mexico|3670|-10804|K|
+sLefkímmi||GR||3942|2007|K|
+sLehighton||US||4083|-7571|K|
+sLejamaní||HN||1437|-8771|K|
+sLeksand||SE||6073|1500|K|
+sLemta||TN||3567|1088|K|
+sLenah Valley||AU||-4287|14728|K|
+sLenauheim||RO||4587|2080|K|
+sLendak||SK||4923|2036|K|
+sLendelede||BE||5089|324|K|
+sLengshui||CN||3013|10855|K|
+sLeninskoye||RU|Kirov Oblastı|5832|4709|K|
+sLennox Head||AU||-2879|15359|K|
+sLentävänniemi||FI||6153|2371|K|
+sLeona Vicario||MX||2099|-8720|K|
+sLeondárion||GR||3799|2386|K|
+sLeongatha||AU||-3848|14595|K|
+sLeordeni||RO||4478|2512|K|
+sLes Arcs||FR||4346|648|K|
+sLes Arnavaux||FR||4334|538|K|
+sLes Avanchets||CH||4622|611|K|
+sLes Essarts-le-Roi||FR||4872|190|K|
+sLes Trois-Îlets||MQ||1454|-6103|K|
+sLesina||IT||4186|1535|K|
+sLesko||PL||4947|2233|K|
+sLesnikovo||RU||5528|6532|K|
+sLesogorsk||RU||5605|9951|K|
+sLesparre-Médoc||FR||4531|-94|K|
+sLespezi||RO||4737|2670|K|
+sLeszczyny||PL||4980|1906|K|
+sLesznowola||PL||5209|2093|K|
+sLetohrad||CZ||5004|1650|K|
+sLettere||IT||4070|1454|K|
+sLeu||RO||4418|2400|K|
+sLeun||DE||5055|836|K|
+sLeutershausen||DE||4930|1041|K|
+sLevico Terme||IT||4601|1130|K|
+sLevokumka||RU||4423|4315|K|
+sLewin Brzeski||PL||5075|1762|K|
+sLewisburg||US|Pensilvanya|4096|-7688|K|
+sLewistown||US|Montana|4706|-10943|K|
+sLezo||ES||4332|-190|K|
+sLibertad||PH|Agusan del Sur|811|12603|K|
+sLiberte||HK||2233|11415|K|
+sLibode||ZA||-3154|2902|K|
+sLibona||PH||834|12474|K|
+sLiboro||PH||1382|12273|K|
+sLibungan||PH||724|12452|K|
+sLibuš||CZ||5001|1446|K|
+sLichtaart||BE||5122|492|K|
+sLichtenegg||AT||4815|1400|K|
+sLidgetton||ZA||-2944|3010|K|
+sLido Adriano||IT||4442|1231|K|
+sLielvārde||LV||5672|2481|K|
+sLien Son||VN||1241|10818|K|
+sLignano Sabbiadoro||IT||4568|1312|K|
+sLimbourg||BE||5061|594|K|
+sLimelette||BE||5068|457|K|
+sLimena||IT||4547|1185|K|
+sLimmer||DE||5238|969|K|
+sLinabo||PH||805|12516|K|
+sLinas||FR||4863|226|K|
+sLincroft||US||4033|-7412|K|
+sLinda||RU||5662|4410|K|
+sLindale||US||3252|-9541|K|
+sLindenfels||DE||4968|878|K|
+sLindenhorst||DE||5155|745|K|
+sLindisfarne||AU||-4285|14736|K|
+sLindolfo Collor||BR||-2960|-5121|K|
+sLindsdal||SE||5673|1630|K|
+sLinevo||RU|Volgograd Oblastı|5089|4483|K|
+sLingenfeld||DE||4925|834|K|
+sLinjiang||CN|Kansu|3396|10451|K|
+sLinn||DE||5134|664|K|
+sLinz am Rhein||DE||5057|728|K|
+sLionel Town||JM||1781|-7724|K|
+sLionville||US||4005|-7566|K|
+sLipnik||PL||4982|1907|K|
+sLipomo||IT||4579|912|K|
+sLipsko||PL||5116|2165|K|
+sLishu||CN|Çongçing|3066|10875|K|
+sLiss||GB||5104|-89|K|
+sLitchfield Park||US||3349|-11236|K|
+sLittle Bay||SX||1803|-6306|K|
+sLittle Silver||US||4034|-7405|K|
+sLittlefield||US||3392|-10232|K|
+sLitzendorf||DE||4991|1101|K|
+sLiubeshiv||UA||5177|2551|K|
+sLiukuaizhuang||CN||3925|11734|K|
+sLiuxiang||CN||3380|10544|K|
+sLively||CA||4643|-8115|K|
+sLivingstonia||MW||-1061|3411|K|
+sLivádia||CY||3496|3363|K|
+sLizzanello||IT||4030|1822|K|
+sLlanharan||GB||5154|-344|K|
+sLlerena||ES||3823|-602|K|
+sLloren||PH||1633|12043|K|
+sLluta||PE||-1601|-7201|K|
+sLobbes||BE||5035|427|K|
+sLobão||PT||4099|-849|K|
+sLoch Raven||US||3936|-7658|K|
+sLocharbriggs||GB||5510|-358|K|
+sLochau||AT||4753|975|K|
+sLochbuie||US||4001|-10472|K|
+sLockleys||AU||-3493|13853|K|
+sLocust Grove||US||3335|-8411|K|
+sLogan Central||AU||-2764|15311|K|
+sLoganholme||AU||-2768|15319|K|
+sLohra||DE||5073|863|K|
+sLoisinga||IN||2087|8352|K|
+sLoison-sous-Lens||FR||5044|285|K|
+sLokossou||CI||660|-738|K|
+sLolgorien||KE||-123|3481|K|
+sLolobo||CI||696|-527|K|
+sLoma la Paz||MX||2571|-10013|K|
+sLomara||CI||1035|-634|K|
+sLomas de Altavista||MX||1936|-9894|K|
+sLommatzsch||DE||5120|1331|K|
+sLomnice nad Popelkou||CZ||5053|1537|K|
+sLoncura||CL||-3279|-7151|K|
+sLonda||IN||1547|7452|K|
+sLong Beach||US|Kuzey Karolina|3391|-7812|K|
+sLong Lama||MY||377|11440|K|
+sLongmen||CN|Fujian|2496|11809|K|
+sLongpont-sur-Orge||FR||4864|229|K|
+sLonguyon||FR||4944|561|K|
+sLopez Jaena||PH|Negros Occidental|1085|12341|K|
+sLopez Jaena||PH|Güney Cotabato|648|12470|K|
+sLoqueb Este||PH||1594|12045|K|
+sLorengau||PG||-203|14727|K|
+sLoreto||PH|Surigao del Norte|1036|12557|K|
+sLoreto||PH|Agusan del Sur|819|12585|K|
+sLoriol-sur-Drôme||FR||4475|482|K|
+sLorquí||ES||3808|-125|K|
+sLos Altos||AR||-2805|-6550|K|
+sLos Arcos||MX||1889|-9902|K|
+sLos Berros||AR||-3195|-6865|K|
+sLos Chavez||US||3473|-10676|K|
+sLos Copeles||NI||1221|-8531|K|
+sLos Dolores||ES||3764|-100|K|
+sLos Gabatos||ES||3763|-100|K|
+sLos Llanos||DO||1862|-6950|K|
+sLos Ranchos de Albuquerque|albuquerque|US||3516|-10664|K|
+sLos Santos||PA||793|-8041|K|
+sLos Yébenes||ES||3958|-387|K|
+sLos Zacatones||MX||2296|-10206|K|
+sLosone||CH||4617|876|K|
+sLotlhakane||BW||-2509|2546|K|
+sLoudon||US||3573|-8433|K|
+sLoughrea||IE||5320|-857|K|
+sLouiseville||CA||4626|-7294|K|
+sLouisville||US|Mississippi|3312|-8906|K|
+sLoukhi||RU||6608|3305|K|
+sLouterwater||ZA||-3380|2366|K|
+sLoyev||BY||5194|3079|K|
+sLozen||BG||4260|2348|K|
+sLubang||PH||1386|12012|K|
+sLucapon||PH||1570|11993|K|
+sLucas Valley-Marinwood||US||3804|-12258|K|
+sLucerna||HN||1456|-8893|K|
+sLucerne Valley||US||3444|-11697|K|
+sLucieni||RO||4485|2543|K|
+sLucija||SI||4551|1360|K|
+sLuco dei Marsi||IT||4196|1347|K|
+sLucrezia||IT||4377|1294|K|
+sLudlow||ZA||-2467|3128|K|
+sLudweiler-Warndt||DE||4922|681|K|
+sLugarno||AU||-3398|15104|K|
+sLuhačovice||CZ||4910|1776|K|
+sLuis Gil Pérez||MX||1788|-9307|K|
+sLuislândia||BR||-1612|-4459|K|
+sLuling||US|Teksas|2968|-9765|K|
+sLuminárias||BR||-2151|-4490|K|
+sLunas||PH||1064|12375|K|
+sLungulețu||RO||4462|2565|K|
+sLuoda||CN||3399|10398|K|
+sLuqa||MT||3586|1449|K|
+sLutterbach||FR||4776|728|K|
+sLutzville||ZA||-3156|1834|K|
+sLuzerna||BR||-2713|-5147|K|
+sLymburn||CA||5351|-11364|K|
+sLynchburg||US|Tennessee|3528|-8637|K|
+sLyndhurst||CA||4927|-12290|K|
+sLyndon||US|Vermont|4451|-7201|K|
+sLyneham||GB||5152|-197|K|
+sLyubim||RU||5836|4069|K|
+sLyubymivka||UA|Herson Oblastı|4681|3357|K|
+sLábatlan||HU||4775|1850|K|
+sLänsi-Pasila||FI||6020|2492|K|
+sLänsimäki||FI||6025|2512|K|
+sLékana||CG||-233|1460|K|
+sLélouma||GN||1142|-1268|K|
+sLéomidouo||CI||904|-290|K|
+sLöchgau||DE||4900|911|K|
+sLütjenburg||DE||5429|1059|K|
+sLā'ie||US||2165|-15792|K|
+sLądek-Zdrój||PL||5034|1688|K|
+sLőrinci||HU||4773|1968|K|
+sla Vall d'Hebron||ES||4143|215|K|
+sL-Iklin||MT||3590|1445|J|
+sLMS||RU||5531|3719|J|
+sLa Bouilladisse||FR||4340|559|J|
+sLa Bresse||FR||4800|686|J|
+sLa Campana||ES||3757|-543|J|
+sLa Casualidad||CU||2300|-8222|J|
+sLa Chevrolière||FR||4709|-161|J|
+sLa Esperanza||AR||-2422|-6484|J|
+sLa Foa||NC||-2171|16583|J|
+sLa Glacerie||FR||4961|-158|J|
+sLa Grand-Croix||FR||4550|456|J|
+sLa Granja||PH||1041|12299|J|
+sLa Mure||FR||4490|579|J|
+sLa Palma||PA||840|-7814|J|
+sLa Passe||SC||-435|5583|J|
+sLa Pastoría||MX||1954|-9891|J|
+sLa Perle||CA||5354|-11364|J|
+sLa Poveda||ES||4030|-347|J|
+sLa Souterraine||FR||4624|149|J|
+sLa Timone||FR||4329|541|J|
+sLa Union||PH||670|12609|J|
+sLa Voulte-sur-Rhône||FR||4480|478|J|
+sLaagri||EE||5935|2461|J|
+sLabarthe-sur-Lèze||FR||4345|140|J|
+sLadovskaya Balka||RU||4563|4140|J|
+sLae||MH||892|16626|J|
+sLagoa||BR||-2760|-4847|J|
+sLagoa do Barro do Piauí||BR||-848|-4153|J|
+sLagoinha||BR||-2309|-4519|J|
+sLagonegro||IT||4013|1576|J|
+sLaisamis||KE||159|3781|J|
+sLajas||PR||1805|-6706|J|
+sLakatoro||VU||-1610|16742|J|
+sLake City||US|Minnesota|4445|-9227|J|
+sLake Munmorah||AU||-3320|15158|J|
+sLake Norman of Catawba||US||3559|-8096|J|
+sLakeburn||CA||4610|-6468|J|
+sLakehills||US||2960|-9894|J|
+sLakema||IN||2557|9376|J|
+sLakeshore North-Conservation||CA||4350|-8056|J|
+sLakhsas||MA||2937|-975|J|
+sLakkha Nevre||RU||4361|4525|J|
+sLambres-lez-Douai||FR||5036|306|J|
+sLamme||DE||5227|1044|J|
+sLampazos de Naranjo||MX||2703|-10050|J|
+sLamporecchio||IT||4381|1088|J|
+sLandri Sales||BR||-727|-4393|J|
+sLaneuveville-devant-Nancy||FR||4866|623|J|
+sLangemark||BE||5091|292|J|
+sLangmusi||CN||3409|10263|J|
+sLangquaid||DE||4882|1205|J|
+sLanguedoc||ZA||-3390|1897|J|
+sLantapan||PH||800|12503|J|
+sLapuyan||PH||764|12319|J|
+sLarim||IR||3672|5294|J|
+sLarino||IT||4180|1492|J|
+sLas Higueras||AR||-3309|-6429|J|
+sLas Marías||PR||1825|-6699|J|
+sLas Navas del Marqués||ES||4060|-433|J|
+sLata||SB||-1072|16580|J|
+sLaurelwood||CA||4347|-8058|J|
+sLauter||DE||5056|1274|J|
+sLavena Ponte Tresa||IT||4597|886|J|
+sLaverton||AU||-3786|14477|J|
+sLawson Heights||CA||5217|-10662|J|
+sLaxey||IM||5423|-440|J|
+sLayhill||US||3909|-7704|J|
+sLayou||VC||1320|-6127|J|
+sLazuri||RO||4785|2287|J|
+sLaçın||AZ||3964|4655|J|
+sLaško||SI||4615|1524|J|
+sLe Cendre||FR||4572|319|J|
+sLe Hocq||JE||4917|-206|J|
+sLe Mont-sur-Lausanne||CH||4656|663|J|
+sLe Poinçonnet||FR||4676|172|J|
+sLe Puy-Sainte-Réparade||FR||4366|543|J|
+sLe Teich||FR||4463|-102|J|
+sLeava||WF||-1429|-17816|J|
+sLebachhara||IN||2340|9173|J|
+sLeffrinckoucke||FR||5103|246|J|
+sLeikanger|hermansverk|NO||6118|685|J|
+sLemmon Valley||US||3964|-11984|J|
+sLenart v Slovenskih Goricah||SI||4658|1583|J|
+sLendava||SI||4656|1645|J|
+sLenina||RU||4607|3978|J|
+sLensahn||DE||5422|1088|J|
+sLentilly||FR||4582|466|J|
+sLenzkirch||DE||4787|820|J|
+sLeon||PH||1078|12239|J|
+sLeopoldsdorf||AT||4812|1639|J|
+sLes Trois-Lucs||FR||4331|546|J|
+sLeskova Dolina||SI||4562|1446|J|
+sLesnoy Gorodok||RU||5564|3721|J|
+sLethem||GY||337|-5980|J|
+sLeulumoega||WS||-1382|-17196|J|
+sLeusden-Zuid||NL||5212|541|J|
+sLezayre||IM||5432|-442|J|
+sLezoux||FR||4583|338|J|
+sLhuentse||BT||2767|9118|J|
+sLib||MH||831|16738|J|
+sLiberpolis||HR||4577|1888|J|
+sLibertad||PH|Iligan|825|12423|J|
+sLichk||AM||4016|4523|J|
+sLichtenau||DE|Baden-Württemberg|4873|800|J|
+sLidiyivka||UA||4799|3768|J|
+sLido Tikok||IN||2729|9574|J|
+sLigaya||PH|Nueva Ecija|1551|12129|J|
+sLigny-en-Barrois||FR||4869|533|J|
+sLija||MT||3590|1445|J|
+sLijie||CN||3390|10407|J|
+sLikiep||MH||983|16931|J|
+sLind||AT||4662|1385|J|
+sLinden||BE||5089|477|J|
+sLindoeste||BR||-2526|-5358|J|
+sLinguaglossa||IT||3784|1514|J|
+sLinton||US||3903|-8717|J|
+sLisarow||AU||-3338|15137|J|
+sLitayan||PH||734|12403|J|
+sLithgow||AU||-3348|15015|J|
+sLittle Cayman||KY||1966|-8011|J|
+sLivezi-Vale||RO||4642|2673|J|
+sLivingston||US|Teksas|3071|-9493|J|
+sLiwan||PH||1752|12163|J|
+sLixianghu||CN||2936|10697|J|
+sLjubno ob Savinji||SI||4634|1483|J|
+sLjutomer||SI||4652|1620|J|
+sLlandrindod Wells||GB||5224|-338|J|
+sLlanera||PH||1566|12102|J|
+sLlano Tugrí||PA||848|-8171|J|
+sLloseta||ES||3972|287|J|
+sLoango||CG||-466|1181|J|
+sLobamba||SZ||-2647|3120|J|
+sLoen||MH||776|16823|J|
+sLoiyangalani||KE||274|3671|J|
+sLone Grove||US||3418|-9726|J|
+sLong Ashton||GB||5143|-266|J|
+sLongba||CN||3362|10529|J|
+sLongtang||CN||2907|10799|J|
+sLongueau||FR||4987|236|J|
+sLongyearbyen||SJ||7822|1565|J|
+sLooe||GB||5036|-445|J|
+sLos Tuzos||MX||2005|-9876|J|
+sLos Villares||ES||3769|-382|J|
+sLotoshino||RU||5623|3564|J|
+sLouriçal||PT||4000|-874|J|
+sLovere||IT||4581|1007|J|
+sLovrenc na Pohorju||SI||4654|1539|J|
+sLozivskyi||UA||4802|3772|J|
+sLozovo||MK||4178|2191|J|
+sLoíza||PR||1843|-6588|J|
+sLuang Namtha||LA||2095|10140|J|
+sLuc-la-Primaube||FR||4431|254|J|
+sLudeşti||RO||4487|2523|J|
+sLudwin||PL||5135|2291|J|
+sLufilufi||WS||-1387|-17160|J|
+sLukovica pri Domžalah||SI||4617|1469|J|
+sLunca de Jos||RO||4657|2598|J|
+sLungani||RO||4718|2715|J|
+sLungtenzampa||BT||2747|8964|J|
+sLunzenau||DE||5096|1276|J|
+sLupane||ZW||-1893|2781|J|
+sLuster||NO||6144|746|J|
+sLuynes||FR||4738|55|J|
+sLuče||SI||4635|1475|J|
+sLyneham||AU||-3524|14913|J|
+sLypova Dolyna||UA||5056|3379|J|
+sLyubokhna||RU||5350|3439|J|
+sLápithos||XN||3534|3317|J|
+sLéua||AO||-1166|2045|J|
+sLübars||DE||5262|1335|J|

@@ -1,0 +1,4747 @@
+sPekin|beijing|CN||3991|11640|5|
+sPuxi||CN||3124|12147|z|
+lBusan Limanı|pusan|KR||3510|12903|y|KRPUS
+lDimyat Limanı|damietta;port said|EG||3148|3175|y|EGDAM
+lFremantle Limanı|perth|AU||-3205|11575|y|AUFRE
+lGdańsk Limanı|danzig|PL||5435|1867|y|PLGDN
+lGdynia Limanı|gdansk|PL||5453|1855|y|PLGDY
+lLizbon Limanı|lisboa;lisbon|PT||3871|-912|y|PTLIS
+lManila Limanı|quezon|PH||1458|12097|y|PHMNL
+lPhiladelphia Limanı||US||3995|-7513|y|USPHL
+lPire Limanı|piraievs;piraeus;atina|GR||3793|2365|y|GRPIR
+lPort Said Limanı||EG||3127|3230|y|EGPSD
+sPudong||CN||3124|12150|y|
+lRio Grande Limanı|pelotas|BR||-3205|-5208|y|BRRIG
+sPeşaver|peshawar|PK||3401|7158|x|
+sBusan|pusan|KR||3510|12903|v|
+sPuyang||CN|Zhejiang|2946|11989|v|
+lBalboa Limanı|panama|PA||895|-7957|u|PABLB
+lCallao Limanı|lima|PE||-1205|-7715|u|PECLL
+lChancay Limanı|lima|PE||-1158|-7725|u|PECHY
+lColón Limanı|bucaramanga;panama|PA||937|-7988|u|PAONX
+lGqeberha Limanı|port elizabeth|ZA||-3395|2564|u|ZAPLZ
+lKaraçi Limanı|karachi|PK||2478|6698|u|PKKHI
+lLeixões Limanı||PT||4118|-870|u|PTLEI
+lParanaguá Limanı|sao jose dos pinhais|BR||-2550|-4852|u|BRPNG
+lPenang Limanı|kota kuala muda|MY||542|10035|u|MYPEN
+lPipavav Limanı||IN||2092|7152|u|INPAV
+lPointe-Noire Limanı||CG||-478|1183|u|CGPNR
+lPort Louis Limanı||MU||-2015|5750|u|MUPLU
+lPort Qasim Limanı|karaci|PK||2477|6735|u|PKBQM
+lPort Sudan Limanı||SD||1960|3723|u|SDPZU
+lPort of Spain Limanı||TT||1065|-6152|u|TTPOS
+lPoti Limanı||GE||4215|4165|u|GEPTI
+lPrince Rupert Limanı||CA||5432|-13033|u|CAPRR
+lPuerto Quetzal Limanı||GT||1392|-9080|u|GTPRQ
+sPune|poona|IN||1852|7386|u|
+sPyongyang|p yongyang|KP||3903|12575|u|
+lSan Juan Limanı||PR||1847|-6612|u|PRSJU
+lSines Limanı||PT||3795|-887|u|PTSIE
+sPerth||AU||-3195|11586|t|
+sParis||FR||4885|235|s|
+sPort Harcourt||NG||478|701|s|
+sPretoria||ZA||-2574|2819|s|
+sPalembang||ID||-292|10475|r|
+sPatna||IN||2559|8514|r|
+sPhoenix|phoenix mesa|US||3345|-11207|r|
+sPimpri-Chinchwad||IN||1862|7380|r|
+sPuebla|puebla city;puebla de zaragoza|MX||1905|-9821|r|
+lCebu Limanı|cebu city|PH||1030|12390|q|PHCEB
+lFunchal Limanı||PT||3263|-1692|q|PTFNC
+lGuantánamo Limanı|puerto guantanamo|CU||1998|-7513|q|CUGUB
+lLagos Limanı||PT||3710|-862|q|PTLOS
+lPaldiski Limanı|paldiski south harbor;paldiski south;tallinn|EE||5933|2408|q|EEPLS
+sPhiladelphia||US|Pensilvanya|3995|-7516|q|
+sPhnom Penh|phnum penh|KH||1156|10492|q|
+lPori Limanı||FI||6148|2180|q|FIPOR
+lPortland Limanı||US||4552|-12267|q|USPDX
+sPorto Alegre||BR||-3003|-5123|q|
+lPuerto La Cruz Limanı|barcelona|VE||1025|-6463|q|VEPCZ
+sPutian||CN||2544|11901|q|
+lRouen Limanı|port of rouen|FR||4945|107|q|FRURO
+sPanjin||CN||4112|12207|p|
+sPekanbaru|pekanbaru pekan baru|ID||52|10144|p|
+sPikine||SN||1476|-1739|p|
+sPimpri||IN||1862|7381|p|
+sPort-au-Prince||HT||1854|-7234|p|
+sPrague||CZ||5009|1442|p|
+sPutuo||CN||3125|12139|p|
+sGqeberha|port elizabeth|ZA||-3396|2561|o|
+sPerm||RU||5801|5625|o|
+sPest||HU||4750|1908|o|
+sPingdingshan|pingdingshan henan|CN||3373|11332|o|
+sPointe-Noire||CG||-478|1186|o|
+sPrayagraj|allahabad|IN||2544|8184|o|
+sBucheon|bucheon si;puch on|KR||3750|12678|n|
+sPadang||ID||-95|10035|n|
+sPasig|pasig city|PH||1459|12106|n|
+sPietermaritzburg|pietermaritzburg ulundi|ZA||-2962|3039|n|
+sPingxiang|pingxiang jiangxi|CN|Jiangxi|2762|11385|n|
+sPuning||CN||2331|11617|n|
+lAveiro Limanı||PT||4065|-865|m|PTAVE
+lBarrow in Furness Limanı|preston|GB||5412|-323|m|GBBIF
+lBatangas Limanı|batangas city;calamba|PH||1375|12105|m|PHBTG
+lBonny Limanı|port harcourt|NG||445|717|m|NGBON
+lCagayan de Oro Limanı||PH||850|12467|m|PHCGY
+lGwadar Limanı||PK||2513|6230|m|PKGWD
+lPalma de Mallorca Limanı|palma|ES||3957|263|m|ESPMI
+sPanzhihua||CN||2659|10171|m|
+sParanaque|paranaque city|PH||1448|12102|m|
+lPasajes Limanı|puerto de pasajes|ES||4333|-193|m|ESPAS
+sPetaling Jaya||MY||311|10161|m|
+lPeterhead Limanı||GB||5750|-178|m|GBPHD
+lPietarsaari Limanı||FI||6368|2267|m|FIPRS
+lPlaya de Guayanilla Limanı||PR||1802|-6677|m|PRGUY
+lPlaya de Ponce Limanı||PR||1798|-6662|m|PRPSE
+lPlymouth Limanı||GB||5037|-415|m|GBPLY
+lPointe A Pitre Limanı||GP||1623|-6153|m|GPPTP
+lPond Inlet Limanı||CA||7275|-7675|m|CAPDI
+sPontianak||ID||-3|10932|m|
+lPort Arthur Limanı||US||2983|-9397|m|USPOA
+lPort Dalrymple Limanı||AU||-4113|14683|m|AUPTD
+lPort Dickson Limanı|petaling jaya|MY||253|10178|m|MYPDI
+lPort Everglades Limanı|miami|US||2610|-8012|m|USPEF
+lPort Hedland Limanı||AU||-2032|11857|m|AUPHE
+lPort Kembla Limanı||AU||-3446|15090|m|AUPKL
+lPort Lincoln Limanı||AU||-3472|13585|m|AUPLO
+sPort Said||EG||3127|3230|m|
+lPort-Gentil Limanı||GA||-70|880|m|GAPOG
+lPort-au-Prince Limanı||HT||1855|-7235|m|HTPAP
+lPortland Limanı||US||4367|-7025|m|USPWM
+lPortland Limanı|portland harbour|GB||5058|-243|m|GBPRH
+lPortsmouth Limanı|portsmouth harbour|GB||5080|-110|m|GBPME
+lProvidence Limanı||US||4180|-7140|m|USPVD
+lPuerto Cabello Limanı|valencia|VE||1048|-6800|m|VEPBL
+lPyeongtaek Limanı|pyeongtaek hang;suwon|KR||3700|12680|m|KRPTK
+lSan Fernando Limanı|san fernando harbor|PH||1662|12032|m|PHSFE
+lSubic Bay Limanı|angeles|PH||1480|12027|m|PHSFS
+lSzczecin Limanı||PL||5342|1455|m|PLSZZ
+lVancouver Limanı|portland|US||4563|-12268|m|USVAN
+lWilmington Limanı|philadelphia|US||3973|-7555|m|USILG
+sCuttack|pochinki|IN||2046|8588|l|
+sPalermo||IT||3812|1336|l|
+sPallabi||BD||2382|9037|l|
+sPanshan||CN||4119|12205|l|
+sPelentong||MY||152|10382|l|
+sPiura||PE||-518|-8066|l|
+sPokhara||NP||2827|8397|l|
+sPortland||US|Oregon|4552|-12268|l|
+sPuducherry|pondicherry|IN||1193|7983|l|
+sPuyang||CN|Henan|3576|11504|l|
+sPasir Gudang||MY||146|10391|k|
+sPenza||RU||5320|4501|k|
+sPindi Bhattian||PK||3190|7327|k|
+sPingdu||CN||3678|11995|k|
+sPingliang||CN||3554|10669|k|
+sPohang||KR||3603|12936|k|
+sPort Sudan||SD||1962|3722|k|
+sPorto Velho||BR||-876|-6390|k|
+sPoznań||PL||5241|1693|k|
+sPriştine|pristina|XK||4267|2117|k|
+sPuente Alto||CL||-3361|-7058|k|
+sBac Giang|phu lang thuong|VN||2127|10619|j|
+sPalma de Mallorca|palma|ES||3957|265|j|
+sPanama|panama city;ciudad de panam panama|PA||899|-7952|j|
+sPasay||PH||1454|12100|j|
+sPatiala||IN||3034|7639|j|
+sPereira||CO||481|-7569|j|
+sPiracicaba||BR||-2273|-4765|j|
+hAbruzzo Havalimanı|pescara|IT|Pescara|4243|1418|i|PSR
+lAjaccio Limanı|port d ajaccio|FR||4192|875|i|FRAJA
+hAntonio Agostinho-Neto Havalimanı|neto;pointe noire;agostinho|CG|Pointe-Noire|-482|1189|i|PNR
+lAracaju Limanı|port de aracaju|BR||-1092|-3705|i|BRAJU
+hAristides Pereira Havalimanı|rabil;pereira|CV|Rabil|1614|-2289|i|BVC
+lArroyo Limanı||PR||1797|-6607|i|PRARR
+hBacha Khan Havalimanı|peshawar;pesaver;khan|PK|Peşaver|3399|7151|i|PEW
+hBangui M'Poko Havalimanı|poko|CF||440|1852|i|BGF
+hBastia-Poretta airport Havalimanı|poretta|FR||4255|948|i|BIA
+hBauerfield Havalimanı|port vila|VU|Port Vila|-1770|16832|i|VLI
+hBiju Patnaik Havalimanı|bhubaneswar;patnaik|IN|Bhubaneswar|2025|8581|i|BBI
+hBohol-Panglao Havalimanı|panglao|PH||957|12377|i|TAG
+lCaen Limanı|port de caen|FR||4918|-35|i|FRCFR
+hCap FAP David Abenzur Rengifo Havalimanı|rengifo;david;abenzur;pucallpa|PE|Pucallpa|-838|-7457|i|PCL
+hCapitán FAP Carlos Martínez de Pinillos Havalimanı|pinillos;carlos;trujillo;martinez|PE|Trujillo|-808|-7911|i|TRU
+hCaptain Renán Elías Olivera Havalimanı|elias;renan;pisco;olivera|PE|Pisco|-1374|-7622|i|PIO
+lCarboneras Limanı|puerto de carboneras|ES||3698|-190|i|ESCRS
+hCarlos Rovirosa Pérez Havalimanı|perez;rovirosa;villahermosa|MX|Villahermosa|1799|-9282|i|VSA
+hCharles de Gaulle Havalimanı|paris;gaulle|FR|Paris|4901|255|i|CDG
+hChief Dawid Stuurman Havalimanı|stuurman;dawid;gqeberha|ZA|Gqeberha|-3399|2562|i|PLZ
+hCiampino–G. B. Pastine Havalimanı|rome;pastine;roma|IT|Roma|4180|1260|i|CIA
+hCuritiba-Afonso Pena Havalimanı|pena;afonso|BR||-2553|-4918|i|CWB
+lDavao Limanı|davao city|PH||707|12562|i|PHDVO
+hDel Caribe Santiago Mariño Havalimanı|isla margarita;santiago;marino;caribe|VE|Isla Margarita|1091|-6397|i|PMV
+hDzaoudzi Pamandzi Havalimanı|pamandzi|YT||-1281|4528|i|DZA
+hEl Paso Havalimanı|paso|US||3181|-10638|i|ELP
+hEl Tepual Havalimanı|tepual;puerto montt|CL|Puerto Montt|-4144|-7309|i|PMC
+hEzeiza - Ministro Pistarini Havalimanı|pistarini;buenos aires;ministro|AR|Buenos Aires|-3482|-5854|i|EZE
+hFa'a'ā Havalimanı|papeete|PF|Papeete|-1755|-14961|i|PPT
+hFalcone–Borsellino Havalimanı|borsellino;palermo|IT|Palermo|3818|1309|i|PMO
+hFelipe Carrillo Puerto Tulum Havalimanı|carrillo;puerto;tulum|MX||2017|-8766|i|TQO
+hFilibe Havalimanı|plovdiv|BG||4207|2485|i|PDV
+hFloransa, Peretola Havalimanı|firenze;peretola|IT||4381|1120|i|FLR
+lFortaleza (Mucuripe) Limanı|porto de mucuripe;mucuripe|BR||-372|-3848|i|
+hFrancisco de Sá Carneiro Havalimanı|carneiro;porto|PT|Porto|4125|-868|i|OPO
+hFrank Pais Havalimanı|holguin;pais|CU|Holguín|2079|-7632|i|HOG
+hGeneral Ignacio L. Pesqueira Havalimanı|hermosillo;pesqueira;ignacio|MX|Hermosillo|2909|-11105|i|HMO
+hGeneral Manuel Carlos Piar Havalimanı|guyana city;manuel;piar;carlos|VE|Guyana City|829|-6276|i|PZO
+hGeneral Ulpiano Paez Havalimanı|paez;salinas la libertad;ulpiano|EC|Salinas/La Libertad|-221|-8099|i|SNC
+hGimhae Havalimanı|busan|KR|Busan|3518|12894|i|PUS
+hGlasgow Prestwick Havalimanı|prestwick|GB||5550|-458|i|PIK
+hGovernador Jorge Teixeira de Oliveira Havalimanı|jorge;oliveira;porto velho;teixeira|BR|Porto Velho|-871|-6390|i|PVH
+hGustavo Rojas Pinilla Havalimanı|pinilla;san andres;rojas|CO|San Andrés|1258|-8171|i|ADZ
+lHaina Limanı|puerto de haina|DO||1842|-7002|i|DOINA
+hHalim Perdanakusuma Havalimanı|jakarta;perdanakusuma;cakarta|ID|Cakarta|-627|10689|i|HLP
+hHasan Polatkan Havalimanı|polatkan;eskisehir|TR|Eskişehir|3981|3052|i|AOE
+hHermanos Serdán Havalimanı|puebla;serdan|MX|Puebla|1916|-9837|i|PBC
+lHorta Limanı||PT||3853|-2863|i|PTHOR
+lIlhéus Limanı|port of ilheus|BR||-1478|-3902|i|BRIOS
+hJohan Adolf Pengel Havalimanı|paramaribo;adolf;pengel|SR|Paramaribo|545|-5519|i|PBM
+hJosep Tarradellas Barcelona-El Prat Havalimanı|barcelona;tarradellas;barselona;prat|ES|Barselona|4130|208|i|BCN
+hJoão Paulo II Havalimanı|paulo;ponta delgada|PT|Ponta Delgada|3774|-2570|i|PDL
+lKavieng Limanı|kavieng harbor|PG||-258|15080|i|PGKVG
+hKefalonia "Anna Pollatou" Havalimanı|pollatou;anna;kefallinia island|GR|Kefallinia Island|3812|2050|i|EFL
+lKieta Limanı||PG||-622|15563|i|PGKIE
+hKing Phalo Havalimanı|phalo;east london|ZA|East London|-3304|2783|i|ELS
+hKraków John Paul II Havalimanı|paul;balice|PL|Balice|5008|1978|i|KRK
+hKrasnodar Pashkovsky Havalimanı|pashkovsky|RU||4503|3917|i|KRR
+hKızılyar Havalimanı|petropavl|KZ||5478|6919|i|PPK
+lLe Havre-Antifer Limanı|port du havre antifer|FR||4965|15|i|
+hLjubljana Jože Pučnik Havalimanı|joze;zgornji brnik;pucnik|SI|Zgornji Brnik|4622|1446|i|LJU
+hLuang Phabang Havalimanı|phabang|LA||1990|10217|i|LPQ
+hLynden Pindling Havalimanı|pindling;nassau|BS|Nassau|2504|-7747|i|NAS
+lMaceió Limanı|porto de maceio|BR||-967|-3573|i|BRMCZ
+lMangagoy Limanı||PH||823|12632|i|PHMGG
+hMarsilya Provence Havalimanı|provence;marignane|FR|Marignane|4344|521|i|MRS
+hMaryse Condé Havalimanı|pointe a pitre;conde|GP|Pointe-à-Pitre|1627|-6153|i|PTP
+lMasbate Limanı||PH||1237|12362|i|PHMBT
+lMatarani Limanı|bahia de matarani|PE||-1700|-7212|i|PEMRI
+lMayagüez Limanı||PR||1820|-6715|i|PRMAZ
+hMinangkabau Havalimanı|padang|ID|Padang|-79|10028|i|PDG
+hMinneapolis–Saint Paul Havalimanı|paul|US||4488|-9322|i|MSP
+hNelson Mandela Havalimanı|mandela;praia|CV|Praia|1494|-2348|i|RAI
+hNorth Pole Santa Havalimanı|pole;santa|GL||9000|0|i|XXX
+lOristano Limanı|porto di oristano|IT||3987|855|i|ITQOS
+lPaamuit (Frederikshab) Limanı||GL||6200|-4967|i|GLJFR
+hPaderborn Lippstadt Havalimanı|lippstadt;buren|DE|Büren|5161|862|i|PAD
+hPago Pago Havalimanı||AS||-1433|-17071|i|PPG
+lPago Pago Limanı|pago pago harbor|AS||-1428|-17067|i|ASPPG
+hPakse Havalimanı||LA||1513|10578|i|PKZ
+lPalamos Limanı||ES||4183|312|i|ESPAL
+hPalanga Havalimanı||LT||5597|2109|i|PLQ
+lPalermo Limanı|porto di palermo|IT||3812|1338|i|ITPMO
+hPalm Springs Havalimanı|springs|US||3383|-11651|i|PSP
+hPalma de Mallorca de Mallorca Havalimanı|mallorca|ES||3955|274|i|PMI
+hPalmerola Havalimanı||HN||1438|-8762|i|XPL
+sPalu||ID||-91|11987|i|
+lPanalanoy Limanı|tacloban|PH||1125|12500|i|PHTAC
+lPanama City Limanı||US||3013|-8565|i|USPFN
+sPanihati||IN||2269|8837|i|
+lPantelleria Limanı||IT||3684|1194|i|ITPNL
+lPapeete Limanı||PF||-1753|-14958|i|PFPPT
+lPapenburg Limanı||DE||5310|738|i|DEPAP
+hPaphos Havalimanı||CY||3472|3249|i|PFO
+lParadip Limanı||IN||2027|8668|i|INPPT
+lParamaribo Limanı||SR||583|-5517|i|SRPBM
+hPardubice Havalimanı||CZ||5002|1574|i|PED
+hParis-Le Bourget Havalimanı|bourget|FR||4896|244|i|LBG
+hParis-Orly Havalimanı|orly|FR||4873|236|i|ORY
+hParo Havalimanı||BT||2740|8942|i|PBH
+lPascagoula Limanı||US||3035|-8857|i|USPGL
+sPasto|san juan de pasto|CO||121|-7728|i|
+lPathein Limanı|bassein|MM||1678|9473|i|MMBSX
+lPatras Limanı|patrai;patra|GR||3825|2173|i|GRGPA
+lPattani Limanı||TH||695|10130|i|THPTN
+hPattimura Havalimanı|ambon|ID|Ambon|-371|12809|i|AMQ
+lPauillac Limanı||FR||4520|-75|i|FRPAP
+sPaulista||BR|Pernambuco|-794|-3487|i|
+hPavlodar Havalimanı||KZ||5219|7707|i|PWQ
+hPayam Havalimanı|kerec;karaj|IR|Kerec|3578|5083|i|PYK
+lPebane Limanı||MZ||-1727|3815|i|MZPEB
+lPedregal Limanı||PA||835|-8243|i|PAPED
+hPekin Capital Havalimanı|beijing;capital|CN||4008|11660|i|PEK
+hPekin Daxing Havalimanı|beijing;daxing|CN||3950|11641|i|PKX
+hPenang Havalimanı||MY||530|10028|i|PEN
+lPenghu Limanı|peng hu kang|TW||2358|11953|i|TWMZG
+hPenghu Magong Havalimanı|magong;huxi|TW|Huxi|2357|11963|i|MZG
+sPengze||CN||2990|11655|i|
+hPensacola Havalimanı||US||3047|-8719|i|PNS
+lPensacola Limanı||US||3040|-8722|i|USPNS
+lPenzance Limanı||GB||5012|-553|i|GBPEN
+hPerm Havalimanı||RU||5791|5602|i|PEE
+hPerth Havalimanı||AU||-3194|11597|i|PER
+lPerth Limanı||GB||5640|-345|i|GBPER
+hPerugia San Francesco d'Assisi – Umbria Havalimanı|assisi;umbria;francesco|IT||4310|1251|i|PEG
+lPesaro Limanı||IT||4393|1290|i|ITPES
+lPescara Limanı||IT||4246|1424|i|ITPSR
+sPetare||VE||1048|-6681|i|
+lPetersburg Limanı||US||5682|-13295|i|USPSG
+sPetrolina||BR||-940|-4050|i|
+hPhiladelphia Havalimanı||US||3987|-7524|i|PHL
+hPhilip S. W. Goldson Havalimanı|belize city;goldson|BZ|Belize City|1754|-8830|i|BZE
+lPhilipsburg Limanı||SX||1802|-6305|i|SXPHI
+hPhillip Gaonwe Matante Havalimanı|gaonwe;matante;francistown|BW|Francistown|-2116|2747|i|FRW
+hPhnom Penh Havalimanı|penh|KH||1155|10484|i|PNH
+hPhoenix Sky Harbor Havalimanı|harbor|US||3344|-11201|i|PHX
+hPhu Bai Havalimanı|hue|VN|Hue|1640|10770|i|HUI
+hPhuket Havalimanı||TH||811|9832|i|HKT
+lPhuket Limanı||TH||783|9840|i|THPKT
+hPhú Quốc Havalimanı|phu quoc island;quoc|VN|Phu Quoc Island|1017|10399|i|PQC
+hPiarco Havalimanı|port of spain|TT|Port of Spain|1060|-6134|i|POS
+lPichilingue Limanı||MX||2427|-11033|i|MXPIC
+lPicton Limanı||NZ||-4128|17402|i|NZPCN
+lPictou Limanı||CA||4567|-6272|i|CAPTO
+hPiedmont Triad Havalimanı|greensboro;triad|US|Greensboro|3610|-7994|i|GSO
+lPierowall Limanı||GB||5932|-299|i|GBPIE
+hPiloto Norberto Fernández Havalimanı|fernandez;norberto;rio gallegos|AR|Río Gallegos|-5161|-6931|i|RGL
+hPinto Martins Havalimanı|fortaleza;martins|BR|Fortaleza|-378|-3853|i|FOR
+hPisa Havalimanı||IT||4368|1039|i|PSA
+lPiteå Limanı||SE||6532|2148|i|SEPIT
+hPittsburgh Havalimanı||US||4049|-8023|i|PIT
+lPivdennıy Limanı|yuzhnyy|UA||4660|3102|i|UAYZE
+sPizhou||CN||3431|11795|i|
+hPlaton Oyunsky Yakutsk Havalimanı|oyunsky;yakutsk|RU||6209|12977|i|YKS
+hPlatov Havalimanı|rostov on don;rostov na donu|RU|Rostov-na-Donu|4749|3992|i|ROV
+lPlaya de Guanica Limanı||PR||1797|-6692|i|PRGUX
+hPodgorica Havalimanı||ME||4236|1925|i|TGD
+lPohang Limanı||KR||3605|12938|i|KRKPO
+lPohnpei Limanı|pohnpei harbor|FM||698|15820|i|FMPNI
+lPoint Lisas Port Limanı|point lisas|TT||1038|-6148|i|TTPTS
+hPokhara Havalimanı||NP||2818|8401|i|PHH
+lPolice Limanı||PL||5357|1457|i|PLPLC
+hPolokwane Havalimanı||ZA||-2385|2946|i|PTG
+lPonta Delgada Limanı||PT||3773|-2567|i|PTPDL
+lPonza Limanı||IT||4090|1296|i|ITPNZ
+lPoole Limanı|poole harbour|GB||5068|-195|i|GBPOO
+lPort Alberni Limanı||CA||4923|-12482|i|CAPAB
+lPort Alice Limanı||CA||5038|-12745|i|CAPAC
+lPort Allen Limanı||US||2190|-15958|i|USPAL
+lPort Alma Limanı||AU||-2358|15085|i|AUPTL
+lPort Angeles Limanı||US||4812|-12343|i|USCLM
+lPort Antonio Limanı||JM||1818|-7645|i|JMPOT
+lPort Blair Limanı||IN||1168|9273|i|INIXZ
+lPort Bonython Limanı||AU||-3302|13777|i|AUPBY
+lPort Est Limanı||FR||-2093|5532|i|
+hPort Gentil Havalimanı|gentil|GA||-71|875|i|POG
+hPort Harcourt Havalimanı|harcourt|NG||502|695|i|PHC
+lPort Hawkesbury Limanı||CA||4562|-6137|i|CAPHW
+hPort Hedland Havalimanı|hedland|AU||-2038|11863|i|PHE
+lPort Manatee Limanı||US||2763|-8257|i|USPME
+hPort Moresby Jacksons Havalimanı|jacksons;moresby|PG||-944|14722|i|POM
+lPort Moresby Limanı||PG||-947|14713|i|PGPOM
+lPort Neches Limanı||US||3000|-9395|i|USPON
+lPort Noro Limanı||SB||-822|15718|i|SBNOR
+lPort Owendo Limanı||GA||28|950|i|GAOWE
+lPort Pirie Limanı||AU||-3318|13802|i|AUPPI
+hPort Said Havalimanı|said|EG||3128|3224|i|PSD
+lPort Saunders Limanı||CA||5065|-5728|i|
+lPort Socony Limanı||US||4055|-7425|i|
+lPort St Joe Limanı||US||2982|-8532|i|USPSJ
+hPort Sudan New Havalimanı|sudan|SD||1943|3723|i|PZU
+lPort Townsend Limanı||US||4812|-12275|i|USTWD
+lPort aux Basques Limanı||CA||4757|-5913|i|CAPBQ
+lPort de St Pierre Limanı|st pierre|PM||4678|-5617|i|PMFSP
+lPort-La-Nouvelle Limanı||FR||4302|307|i|FRNOU
+lPort-Vendres Limanı||FR||4252|312|i|FRPOV
+hPortland Havalimanı||US||4559|-12260|i|PDX
+hPortland Jetport Havalimanı|jetport|US||4365|-7031|i|PWM
+lPortland Limanı||AU||-3833|14160|i|AUPTJ
+lPortmahomack Limanı|portmahomack harbor|GB||5783|-383|i|GBPMK
+hPorto Alegre-Salgado Filho Havalimanı|filho;alegre;salgado|BR||-2999|-5117|i|POA
+lPorto Belo Limanı||MZ||-1770|3718|i|MZPBE
+lPorto Cervo Limanı||IT||4114|953|i|ITPCE
+lPorto Da Praia Limanı||CV||1492|-2352|i|CVRAI
+lPorto Ercole Limanı||IT||4240|1121|i|ITPTH
+lPorto Garibaldi Limanı||IT||4468|1225|i|ITPGA
+hPorto Seguro Havalimanı|seguro|BR||-1644|-3908|i|BPS
+lPorto Torres Limanı||IT||4085|840|i|ITPTO
+lPortocel Limanı||BR||-1985|-4005|i|
+lPortoferraio Limanı||IT||4282|1033|i|ITPFE
+lPortsmouth Limanı||US||4308|-7075|i|USPSM
+hPoznań-Ławica Havalimanı|lawica|PL||5242|1682|i|POZ
+sPraia Grande||BR|São Paulo|-2401|-4640|i|
+sPravyi Bereh||UA||4711|3759|i|
+hPrempeh I Havalimanı|kumasi|GH|Kumasi|671|-159|i|KMS
+hPresident Carlos Ibáñez Havalimanı|ibanez;punta arenas;carlos|CL|Punta Arenas|-5300|-7085|i|PUQ
+hPresident Donald J. Trump Havalimanı|west palm beach;donald;trump|US|West Palm Beach|2668|-8010|i|DJT
+hPresidente Castro Pinto Havalimanı|joao pessoa;pinto;castro|BR|João Pessoa|-715|-3495|i|JPA
+hPresidente Juscelino Kubitschek Havalimanı|kubitschek;brasilia;juscelino|BR|Brasília|-1587|-4792|i|BSB
+hPresidente Nicolau Lobato Havalimanı|lobato;dili;nicolau|TL|Dili|-855|12552|i|DIL
+hPresidente Perón Havalimanı|peron;neuquen|AR|Neuquén|-3895|-6816|i|NQN
+hPrince Abdulmohsen Bin Abdulaziz Havalimanı|yenbu;abdulmohsen;abdulaziz;yanbu|SA|Yenbu|2414|3806|i|YNB
+hPrince Mohammad Bin Abdulaziz Havalimanı|medine;abdulaziz;mohammad;medina|SA|Medine|2455|3971|i|MED
+hPrince Naif bin Abdulaziz Havalimanı|abdulaziz;naif;qassim|SA|Qassim|2630|4377|i|ELQ
+hPrince Sultan bin Abdulaziz Havalimanı|tebuk;tabuk;abdulaziz|SA|Tebük|2837|3662|i|TUU
+hPrincess Juliana Havalimanı|juliana;sint maarten|SX|Sint Maarten|1804|-6311|i|SXM
+hPriştine Adem Jashari Havalimanı|prishtina;jashari;adem|XK|Prishtina|4257|2104|i|PRN
+lProcida Limanı||IT||4077|1403|i|ITPRO
+hProvidenciales Havalimanı||TC||2177|-7227|i|PLS
+sPuchong||MY||300|10162|i|
+lPuerto Armuelles Limanı||PA||827|-8285|i|PAAML
+lPuerto Barrios Limanı||GT||1573|-8860|i|GTPBR
+lPuerto Belgrano Limanı||AR||-3888|-6210|i|ARPBG
+lPuerto Bolivar Limanı||CO||1225|-7197|i|COPBO
+lPuerto Cortes Limanı||HN||1583|-8795|i|HNPCR
+lPuerto Ingeniero White Limanı||AR||-3880|-6227|i|ARINW
+sPuerto La Cruz||VE||1021|-6463|i|
+lPuerto Madryn Limanı||AR||-4277|-6503|i|ARPMY
+lPuerto Miranda Limanı||VE||1077|-7157|i|VEMIV
+lPuerto Montt Limanı||CL||-4148|-7297|i|CLPMC
+lPuerto Padre Limanı||CU||2128|-7653|i|CUPPA
+lPuerto Plata Limanı||DO||1980|-7070|i|DOPOP
+hPuerto Princesa Havalimanı|princesa|PH||974|11876|i|PPS
+lPuerto Princesa Limanı||PH||973|11873|i|PHPPS
+lPuerto Prodeco Limanı||CO||1115|-7422|i|COPPR
+hPuerto Vallarta Havalimanı|vallarta|MX||2068|-10525|i|PVR
+lPuerto Vallarta Limanı||MX||2062|-10527|i|MXPVR
+lPuerto de Hierro Limanı|hierro|VE||1063|-6210|i|VEPHO
+hPula Havalimanı||HR||4489|1392|i|PUY
+lPulau Sambu Limanı||ID||117|10390|i|IDPSS
+hPulkovo Havalimanı|st petersburg|RU|St. Petersburg|5980|3026|i|LED
+sPunasa||IN||2224|7639|i|
+hPune Havalimanı||IN||1858|7392|i|PNQ
+hPunta Cana Havalimanı|cana|DO||1857|-6836|i|PUJ
+lPunta Cardón Limanı||VE||1163|-7023|i|VEPCN
+sPyeongtaek||KR||3699|12709|i|
+hPyongyang Sunan Havalimanı|sunan|KP||3922|12567|i|FNJ
+lPärnu Limanı||EE||5838|2448|i|EEPRN
+hPécs-Pogány Havalimanı|pogany|HU||4599|1824|i|PEV
+sPétionville||HT||1851|-7229|i|
+lRabaul Limanı||PG||-420|15218|i|PGRAB
+hRhode Island T. F. Green Havalimanı|providence warwick;green;providence;island|US|Providence|4173|-7143|i|PVD
+hRikaze Peace Havalimanı|peace;xigaze|CN||2935|8930|i|RKZ
+hRio Branco-Plácido de Castro Havalimanı|placido;branco;castro|BR||-987|-6789|i|RBR
+hSaint-Pierre Pierrefonds Havalimanı|pierrefonds;pierre|RE||-2132|5542|i|ZSE
+lSandakan Limanı|pelabuhan sandakan|MY||583|11812|i|MYSDK
+hSanya Phoenix Havalimanı|phoenix|CN||1830|10941|i|SYX
+hSardar Vallabh Patel Havalimanı|vallabh;ahmedabad;patel|IN|Ahmedabad|2308|7263|i|AMD
+hSemei Havalimanı|semey|KZ|Semey|5035|8023|i|PLX
+lSetúbal Limanı||PT||3852|-890|i|PTSET
+hSihanouk Havalimanı|preah sihanouk|KH|Preah Sihanouk|1057|10363|i|KOS
+hSilvio Pettirossi Havalimanı|pettirossi;asuncion|PY|Asunción|-2524|-5752|i|ASU
+hSir Seewoosagur Ramgoolam Havalimanı|ramgoolam;plaine magnien;seewoosagur|MU|Plaine Magnien|-2043|5768|i|MRU
+hSt. Petersburg Clearwater Havalimanı|pinellas park;clearwater;petersburg|US|Pinellas Park|2791|-8269|i|PIE
+hSupadio Havalimanı|pontianak|ID|Pontianak|-15|10940|i|PNK
+hSão Paulo Havalimanı|paulo|BR||-2343|-4647|i|GRU
+lTagbilaran Limanı|tagbilaran city|PH||965|12385|i|PHTAG
+lTalara Limanı||PE||-458|-8128|i|PETYL
+hTampere-Pirkkala Havalimanı|pirkkala|FI||6141|2360|i|TMP
+hTecho Havalimanı|phnom penh|KH|Phnom Penh|1136|10492|i|KTI
+hTocumen Havalimanı||PA||907|-7938|i|PTY
+lToledo Limanı||PH||1037|12363|i|PHSNG
+hToronto Pearson Havalimanı|pearson|CA||4368|-7963|i|YYZ
+hToussaint Louverture Havalimanı|louverture;port au prince|HT|Port-au-Prince|1858|-7229|i|PAP
+hU-Tapao–Rayong–Pattaya Havalimanı|pattaya;rayong;tapao|TH||1268|10100|i|UTP
+lUstka Limanı||PL||5458|1685|i|PLUST
+lVanimo Limanı||PG||-268|14113|i|PGVAI
+hVeer Savarkar Havalimanı|savarkar;port blair|IN|Port Blair|1164|9273|i|IXZ
+hVenice Marco Polo Havalimanı|polo;venezia;marco|IT|Venezia|4551|1235|i|VCE
+lViana do Castelo Limanı||PT||4170|-883|i|PTVDC
+hVáclav Havel Prague Havalimanı|havel;prague|CZ||5010|1426|i|PRG
+lWewak Limanı|wewak harbor|PG||-357|14363|i|PGWWK
+hYantai Penglai Havalimanı|penglai|CN||3766|12098|i|YNT
+hYelizovo Havalimanı|petropavlovsk kamchatsky;petropavlovsk kamcatski|RU|Petropavlovsk-Kamçatski|5317|15845|i|PKC
+lZamboanga Limanı|zamboanga city|PH||690|12207|i|PHZAM
+hZhoushan Putuoshan Havalimanı|putuoshan|CN||2993|12236|i|HSN
+hZumbi dos Palmares Havalimanı|palmares;maceio|BR|Maceió|-951|-3579|i|MCZ
+hİstanbul Sabiha Gökçen Havalimanı|sabiha;pendik;gokcen|TR|Pendik|4090|2931|i|SAW
+lŚwinoujście Limanı||PL||5392|1427|i|PLSWI
+hŞanghay Pudong Havalimanı|shanghai;pudong|CN||3114|12180|i|PVG
+sFilibe|plovdiv|BG||4215|2475|h|
+sPalangkaraya|palangka raya|ID||-221|11392|h|
+sPalmas||BR|Tocantins|-1017|-4833|h|
+sPalmira||CO||354|-7630|h|
+sPanipat||IN||2939|7697|h|
+sParbhani||IN||1927|7677|h|
+sPatan||NP||2768|8531|h|
+sPavlodar||KZ||5228|7697|h|
+sPekalongan||ID||-689|10968|h|
+sPelotas||BR||-3177|-5234|h|
+sPercut||ID||363|9886|h|
+sPhu My||VN||1063|10707|h|
+sPhu Quoc||VN|Kien Giang|1022|10397|h|
+sPittsburgh||US||4044|-8000|h|
+sPonta Grossa||BR||-2510|-5016|h|
+sPopayán||CO||244|-7661|h|
+sPort-de-Paix||HT||1994|-7283|h|
+sPortoviejo||EC||-106|-8045|h|
+sPosadas||AR||-2739|-5592|h|
+sPreston||GB||5376|-270|h|
+sPu'er||CN||2279|10097|h|
+sPucallpa||PE||-838|-7455|h|
+sBago|pegu|MM||1734|9648|g|
+sPachuca de Soto|pachuca|MX||2012|-9873|g|
+sPadangsidempuan|padang sidempuan;padangsidimpuan|ID||138|9927|g|
+sParakou||BJ||934|263|g|
+sParaná||AR||-3173|-6053|g|
+sParauapebas||BR||-607|-4990|g|
+sParnamirim||BR|Rio Grande do Norte|-592|-3526|g|
+sPasarkemis||ID||-617|10653|g|
+sPematangsiantar|pematang siantar|ID||296|9907|g|
+sPetah Tiqva||IL||3209|3489|g|
+sPetrozavodsk||RU||6178|3435|g|
+sPetrópolis||BR||-2250|-4318|g|
+sPeñalolén||CL||-3347|-7053|g|
+sPlano||US|Teksas|3302|-9670|g|
+sPlymouth||GB||5037|-414|g|
+sPolokwane|pietersburg polokwane|ZA||-2390|2947|g|
+sPoltava||UA||4959|3455|g|
+sPort Moresby||PG||-948|14715|g|
+sPorto||PT||4115|-861|g|
+sPorto-Novo||BJ||650|260|g|
+sProbolinggo||ID||-775|11322|g|
+sPuente de Vallecas||ES||4039|-366|g|
+sPuerto Montt||CL||-4147|-7294|g|
+sPurnia||IN||2578|8747|g|
+sPaarl||ZA||-3373|1898|f|
+sPadua||IT||4541|1189|f|
+sPagadian||PH||783|12344|f|
+sPakdasht||IR||3548|5168|f|
+sPali||IN|Racasthan|2577|7332|f|
+sPallavaram||IN||1297|8015|f|
+sPamplona||ES||4282|-164|f|
+sPanabo||PH||731|12568|f|
+sPanchkula||IN||3069|7685|f|
+sPangkalpinang|pangkal pinang|ID||-213|10611|f|
+sParadise||US|Nevada|3610|-11515|f|
+sParamaribo||SR||587|-5517|f|
+sParis 15 Vaugirard||FR||4884|230|f|
+sPasir Mas||MY||605|10214|f|
+sPasuruan||ID||-765|11291|f|
+sPathein|bassein|MM||1678|9473|f|
+sPaya Terubong||MY||537|10028|f|
+sPemba||MZ||-1297|4052|f|
+sPhan Rang-Thap Cham||VN||1156|10899|f|
+sPhan Thiet||VN||1093|10810|f|
+sPho Yen||VN||2142|10589|f|
+sPodgorica||ME||4244|1926|f|
+sPorlamar||VE||1096|-6387|f|
+sPortsmouth||GB||5080|-109|f|
+sPresidente Prudente||BR||-2213|-5139|f|
+sProkopyevsk|prokop yevsk|RU||5392|8672|f|
+sPskov||RU||5782|2833|f|
+sPuerto Princesa||PH||974|11874|f|
+sPuerto Vallarta||MX||2062|-10523|f|
+sPunggol||SG||141|10391|f|
+sPurwokerto||ID||-742|10923|f|
+sKızılyar|petropavl|KZ||5487|6915|e|
+sPabna||BD||2401|8924|e|
+sPadalarang||ID||-684|10747|e|
+sPak Kret||TH||1391|10050|e|
+sPalhoça||BR||-2765|-4867|e|
+sPalopo||ID||-299|12020|e|
+sPaltan||BD||2374|9041|e|
+sPamulang||ID||-634|10674|e|
+sPanalanoy|tacloban|PH||1125|12501|e|
+sPanvel||IN||1899|7311|e|
+sPar Naogaon||BD||2480|8895|e|
+sParis 13 Gobelins||FR||4883|236|e|
+sParis 13e Arrondissement||FR||4883|236|e|
+sParis 18 Buttes-Montmartre||FR||4889|234|e|
+sParis 19 Buttes-Chaumont||FR||4888|238|e|
+sParis 20 Ménilmontant||FR||4886|240|e|
+sParma||IT||4480|1033|e|
+sPasso Fundo||BR||-2826|-5241|e|
+sPathankot||IN||3227|7565|e|
+sPeicheng||CN||3474|11692|e|
+sPemalang||ID||-689|10938|e|
+sPeoria||US|Arizona|3358|-11224|e|
+sPetropavlovsk-Kamçatski|petropavlovsk kamchatsky|RU||5306|15863|e|
+sPhra Pradaeng||TH||1366|10053|e|
+sPhu Quoc||VN|Kien Giang|1029|10401|e|
+sPhuc Yen||VN||2124|10570|e|
+sPhusro||IN||2376|8601|e|
+sPinar del Río||CU||2242|-8370|e|
+sPingwu County||CN||3241|10453|e|
+sPirituba||BR||-2349|-4673|e|
+sPlanaltina||BR|Federal Bölge|-1562|-4765|e|
+sPlano Piloto||BR||-1579|-4788|e|
+sPloieşti||RO||4495|2602|e|
+sPodolsk||RU||5542|3755|e|
+sPotchefstroom||ZA||-2672|2710|e|
+sPotsdam||DE||5240|1307|e|
+sPoza Rica de Hidalgo|poza rica|MX||2053|-9746|e|
+sPraga Południe||PL||5224|2109|e|
+sPrato||IT||4388|1110|e|
+sPrizren||XK||4221|2074|e|
+sProddatur||IN||1475|7855|e|
+sProvidence||US|Rhode Island|4182|-7141|e|
+sPuerto Cabello||VE||1047|-6801|e|
+sPuri||IN||1980|8582|e|
+sPurwakarta||ID||-656|10744|e|
+sGeorge Town|pinang penang|MY||541|10034|d|
+sPaech'on-up||KP||3799|12630|d|
+sPalmdale||US||3458|-11812|d|
+sPandi||PH||1486|12096|d|
+sPanguíla||AO||-869|1345|d|
+sParelheiros||BR||-2383|-4673|d|
+sParepare||ID||-401|11963|d|
+sParis 11e Arrondissement||FR||4886|238|d|
+sParis 16 Passy||FR||4886|228|d|
+sParis 17 Batignolles-Monceau||FR||4888|232|d|
+sPasadena||US|Teksas|2969|-9521|d|
+sPaterson||US||4092|-7417|d|
+sPatos de Minas||BR||-1858|-4652|d|
+sPatras|patra|GR||3825|2174|d|
+sPaço do Lumiar||BR||-253|-4411|d|
+sPedreira||BR|São Paulo|-2371|-4665|d|
+sPembroke Pines||US||2600|-8022|d|
+sPengpu||CN||3129|12144|d|
+sPerbaungan||ID||357|9896|d|
+sPeterborough||GB||5257|-25|d|
+sPiedecuesta||CO||699|-7305|d|
+sPiedras Negras||MX|Coahuila|2870|-10052|d|
+sPindamonhangaba||BR||-2292|-4546|d|
+sPinetown||ZA||-2982|3089|d|
+sPiranshahr||IR||3670|4514|d|
+sPire|piraeus;piraievs|GR||3794|2365|d|
+sPlaya del Carmen||MX||2063|-8708|d|
+sPlumbon||ID||-670|10847|d|
+sPlzeň|pilsen|CZ||4975|1338|d|
+sPomona||US|Kaliforniya|3406|-11775|d|
+sPoole||GB||5071|-198|d|
+sPorbandar||IN||2164|6961|d|
+sPort Louis||MU||-2016|5750|d|
+sPort Saint Lucie||US||2729|-8035|d|
+sPort-Gentil||GA||-72|878|d|
+sPorto Seguro||BR||-1645|-3906|d|
+sPouso Alegre||BR||-2223|-4594|d|
+sPoços de Caldas||BR||-2179|-4656|d|
+sPrenzlauer Berg||DE||5254|1342|d|
+sPuerto Plata||DO||1979|-7069|d|
+sPuthia||BD||2437|8883|d|
+sPécs||HU||4608|1823|d|
+sPaderborn||DE||5172|875|c|
+sPaek'ak||KP||3946|12561|c|
+sPakokku||MM||2133|9508|c|
+sPakpattan||PK||3034|7339|c|
+sPalakkad||IN||1077|7665|c|
+sPalanpur||IN||2417|7244|c|
+sPalo Negro||VE||1017|-6754|c|
+sPalwal||IN||2814|7733|c|
+sParanaguá||BR||-2552|-4853|c|
+sParis 11 Popincourt||FR||4886|238|c|
+sParis 12 Reuilly||FR||4884|239|c|
+sParis 12e Arrondissement||FR||4884|244|c|
+sParis 14 Observatoire||FR||4883|233|c|
+sParnaíba||BR||-290|-4178|c|
+sParung||ID||-642|10673|c|
+sPasadena||US|Kaliforniya|3415|-11814|c|
+sPaseh||ID||-707|10779|c|
+sPasir Puteh||MY||583|10240|c|
+sPatan||IN|Gucerat|2385|7213|c|
+sPayakumbuh||ID||-22|10063|c|
+sPeristéri||GR||3802|2369|c|
+sPervouralsk||RU||5691|5994|c|
+sPetapa||GT||1450|-9056|c|
+sPetrogradka||RU||5997|3031|c|
+sPhasi Charoen||TH||1371|10044|c|
+sPhu Ly||VN||2055|10591|c|
+sPilibhit||IN||2863|7980|c|
+sPingxiang||CN|Guangxi Zhuang Özerk Bölgesi|2210|10676|c|
+sPinsk||BY||5212|2607|c|
+sPitalito||CO||185|-7605|c|
+sPiteşti||RO||4485|2487|c|
+sPithampur||IN||2260|7570|c|
+sPlaridel||PH|Bulacan|1489|12086|c|
+sPlaza de la Revolución||CU||2312|-8239|c|
+sPoblacion||PH||1438|12102|c|
+sPonce||PR||1801|-6662|c|
+sPotosí||BO||-1958|-6575|c|
+sPraia||CV||1493|-2351|c|
+sPresnenskiy||RU||5576|3756|c|
+sPuerto Ayacucho||VE||566|-6758|c|
+sPuerto Cortez||HN||1583|-8793|c|
+sPulong Santa Cruz||PH||1427|12108|c|
+sPuno||PE||-1584|-7002|c|
+sPunto Fijo||VE||1169|-7020|c|
+sPuqi||CN||2972|11388|c|
+sPuruliya||IN||2333|8636|c|
+sPurwodadi||ID||-709|11092|c|
+sPyatigorsk||RU||4405|4305|c|
+sPyay||MM||1882|9522|c|
+sPłock||PL||5255|1971|c|
+sPailou||CN||3080|10839|b|
+sPalm Bay||US||2803|-8059|b|
+sPalma Soriano||CU||2021|-7599|b|
+sPamanukan||ID||-628|10781|b|
+sPandit Deen Dayal Upadhyaya Nagar||IN||2528|8312|b|
+sPangkalanbuun||ID||-268|11163|b|
+sPaniqui||PH||1567|12058|b|
+sPano Aqil||PK||2786|6911|b|
+sParagominas||BR||-300|-4735|b|
+sPardis||IR||3575|5181|b|
+sPare||ID||-777|11220|b|
+sParintins||BR||-263|-5674|b|
+sParla||ES||4024|-377|b|
+sParsabad||IR||3965|4792|b|
+sPasrur||PK||3226|7466|b|
+sPassos||BR||-2072|-4661|b|
+sPati||ID||-676|11104|b|
+sPattaya||TH||1293|10088|b|
+sPattoki||PK||3102|7385|b|
+sPaulo Afonso||BR||-941|-3821|b|
+sPaulínia||BR||-2276|-4715|b|
+sPavlohrad||UA||4853|3587|b|
+sPearland||US||2956|-9529|b|
+sPelabuhanratu||ID||-699|10655|b|
+sPeoria||US|Illinois|4069|-8959|b|
+sPerdizes||BR|São Paulo|-2354|-4668|b|
+sPerling||MY||148|10368|b|
+sPerpignan||FR||4270|290|b|
+sPerugia||IT||4311|1239|b|
+sPescara||IT||4246|1420|b|
+sPetržalka||SK||4812|1713|b|
+sPforzheim||DE||4888|870|b|
+sPhalaborwa||ZA||-2394|3114|b|
+sPhong Dien||VN|Thừa Thiên - Huế|1658|10736|b|
+sPhool Nagar||PK||3120|7395|b|
+sPiacenza||IT||4505|969|b|
+sPiatra Neamț||RO||4692|2633|b|
+sPindiga||NG||998|1095|b|
+sPingshan||CN|Guangdong|2299|11471|b|
+sPinhais||BR||-2544|-4919|b|
+sPiraquara||BR||-2544|-4907|b|
+sPisa||IT||4371|1040|b|
+sPita Kotte||LK||689|7990|b|
+sPlanaltina||BR|Goiás|-1545|-4761|b|
+sPleiku|play cu|VN||1398|10800|b|
+sPompano Beach||US||2624|-8012|b|
+sPonnani||IN||1077|7593|b|
+sPort Blair||IN||1167|9275|b|
+sPort Dickson||MY||252|10180|b|
+sPortmore||JM||1797|-7689|b|
+sPorz am Rhein||DE||5089|706|b|
+sPozniaky||UA||5040|3062|b|
+sPoá||BR||-2353|-4634|b|
+sPrabumulih||ID||-343|10423|b|
+sProvo||US||4023|-11166|b|
+sPudukkottai||IN|Tamil Nadu|1038|7882|b|
+sPueblo||US||3825|-10461|b|
+sPulandian||CN||3940|12197|b|
+sPulilan||PH||1490|12085|b|
+sPunta Arenas||CL||-5316|-7091|b|
+sPunta Cardón||VE||1166|-7022|b|
+sPushkino||RU||5599|3783|b|
+sPutatan||PH||1440|12105|b|
+sPuyang Chengguanzhen|puyang|CN||3571|11503|b|
+sPyin Oo Lwin||MM||2204|9646|b|
+sPôr do Sol||BR||-1586|-4812|b|
+sSantana|porto santana;porto de santana|BR|Amapá|-4|-5117|b|
+sP'yongsong||KP||3925|12587|a|
+sPagoh||MY||215|10277|a|
+sPalimanan||ID||-671|10842|a|
+sPalmerston North||NZ||-4036|17561|a|
+sPamekasan||ID||-716|11347|a|
+sPandeglang||ID||-631|10611|a|
+sPandharpur||IN||1768|7533|a|
+sPanevėžys||LT||5573|2436|a|
+sPaoy Paet||KH||1366|10256|a|
+sParacatu||BR||-1722|-4687|a|
+sParadip Garh||IN||2032|8661|a|
+sParaiso||MX||1840|-9321|a|
+sParalakhemundi||IN||1878|8410|a|
+sParamagudi||IN||955|7859|a|
+sParanavaí||BR||-2307|-5247|a|
+sParand||IR||3547|5098|a|
+sPardubice||CZ||5004|1578|a|
+sPariaman||ID||-62|10012|a|
+sParli Vaijnath||IN||1885|7653|a|
+sPará de Minas||BR||-1986|-4461|a|
+sPatnos||TR|Ağrı|3922|4286|a|
+sPato Branco||BR||-2623|-5267|a|
+sPatos||BR||-702|-3728|a|
+sPatrocínio||BR||-1894|-4699|a|
+sPechersk||UA||5044|3052|a|
+sPendang||MY||600|10048|a|
+sPenzing||AT||4820|1627|a|
+sPergamino||AR||-3389|-6057|a|
+sPerus||BR||-2340|-4675|a|
+sPeterborough||CA||4430|-7832|a|
+sPeñaflor||CL||-3361|-7088|a|
+sPhagwara||IN||3122|7577|a|
+sPhong Dien||VN|Hau Giang|1000|10567|a|
+sPhra Khanong||TH||1370|10060|a|
+sPhu Tho||VN||2140|10522|a|
+sPickering||CA||4390|-7913|a|
+sPlantation||US||2613|-8023|a|
+sPlevne|pleven|BG||4342|2462|a|
+sPodilskyi||UA||4850|3228|a|
+sPoint Pedro||LK||982|8023|a|
+sPoitiers||FR||4658|34|a|
+sPolangui||PH||1329|12349|a|
+sPolatlı||TR|Ankara|3958|3214|a|
+sPollachi||IN||1066|7701|a|
+sPonta Porã||BR||-2254|-5573|a|
+sPonte Rasa||BR||-2352|-4649|a|
+sPorto Amboim||AO||-1073|1377|a|
+sPortsmouth||US|Virjinya|3684|-7630|a|
+sPortsmouth Heights||US||3682|-7637|a|
+sPotiskum||NG||1171|1108|a|
+sPouytenga||BF||1225|-43|a|
+sPraga Północ||PL||5225|2103|a|
+sProsperidad||PH||858|12590|a|
+sPsie Pole||PL||5115|1704|a|
+sPuerto Barrios||GT||1573|-8860|a|
+sPuerto Maldonado||PE||-1259|-6920|a|
+sPuli||TW||2397|12097|a|
+sPunta Cana||DO||1858|-6840|a|
+sPushkin||RU||5971|3040|a|
+sPuth Kalan||IN||2871|7708|a|
+sPyinmana||MM||1974|9621|a|
+sPacatuba||BR|Ceará|-398|-3862|Z|
+sPaco||PH||1459|12099|Z|
+sPadre Las Casas||CL||-3876|-7260|Z|
+sPagbilao||PH||1397|12170|Z|
+sPaharpur||PK||3211|7097|Z|
+sPaine||CL||-3381|-7074|Z|
+sPaisley||GB||5583|-443|Z|
+sPakse||LA||1512|10580|Z|
+sPalakollu||IN||1652|8173|Z|
+sPalencia||ES||4201|-452|Z|
+sPalghar||IN||1970|7277|Z|
+sPalm Coast||US||2958|-8121|Z|
+sPaloncha||IN||1760|8071|Z|
+sPalwancha||IN||1758|8068|Z|
+sPammal||IN||1298|8013|Z|
+sPancevo||RS||4487|2064|Z|
+sPanshi||CN||4294|12606|Z|
+sPanzos||GT||1540|-8964|Z|
+sParis 10 Entrepôt||FR||4887|236|Z|
+sParis 10e Arrondissement||FR||4888|236|Z|
+sParit Sulung||MY||198|10288|Z|
+sParma||US||4140|-8172|Z|
+sParque Do Carmo||BR||-2358|-4646|Z|
+sPattukkottai||IN||1042|7932|Z|
+sPau||FR||4331|-36|Z|
+sPawtucket||US||4188|-7138|Z|
+sPaysandú||UY||-3232|-5808|Z|
+sPayyanur||IN||1209|7520|Z|
+sPeckham||GB||5147|-7|Z|
+sPedro Juan Caballero||PY||-2255|-5574|Z|
+sPernik||BG||4260|2303|Z|
+sPerris||US||3378|-11723|Z|
+sPesaro||IT||4391|1292|Z|
+sPeterhof||RU||5988|2990|Z|
+sPharr||US||2619|-9818|Z|
+sPhuket||TH||789|9840|Z|
+sPhulwari Sharif||IN||2558|8507|Z|
+sPhuthaditjhaba||ZA||-2852|2882|Z|
+sPicos||BR||-708|-4147|Z|
+sPierrefonds-Roxboro||CA||4550|-7384|Z|
+sPiet Retief||ZA||-2701|3081|Z|
+sPilar||AR|Buenos Aires eyaleti|-3446|-5891|Z|
+sPilkhua||IN||2871|7766|Z|
+sPingyi||CN||3550|11763|Z|
+sPinheiro||BR||-252|-4508|Z|
+sPiotrków Trybunalski||PL||5141|1970|Z|
+sPirassununga||BR||-2200|-4743|Z|
+sPistoia||IT||4393|1092|Z|
+sPiła||PL||5315|1674|Z|
+sPleasanton||US|Kaliforniya|3766|-12187|Z|
+sPlymouth||US|Minnesota|4501|-9346|Z|
+sPok Fu Lam||HK||2227|11413|Z|
+sPolotsk||BY||5549|2879|Z|
+sPongch'on-up||KP||3812|12620|Z|
+sPonorogo||ID||-787|11146|Z|
+sPontevedra||ES||4243|-864|Z|
+sPori||FI||6148|2179|Z|
+sPort Area||PH||1459|12097|Z|
+sPozuelo de Alarcón||ES||4043|-381|Z|
+sPozzuoli||IT||4084|1410|Z|
+sPresidencia Roque Sáenz Peña||AR||-2679|-6044|Z|
+sPrešov||SK||4900|2124|Z|
+sPrilep||MK||4135|2155|Z|
+sPrince George||CA||5392|-12275|Z|
+sPuerto Padre||CU||2120|-7660|Z|
+sPurley||GB||5134|-11|Z|
+sPurmerend||NL||5250|496|Z|
+sPusad||IN||1991|7758|Z|
+sPutatan||MY||593|11606|Z|
+sPutney||GB||5146|-22|Z|
+sLimón|puerto limon|CR||999|-8304|Y|
+sPabianice||PL||5166|1935|Y|
+sPacajus||BR||-417|-3846|Y|
+sPadre Hurtado||CL||-3357|-7081|Y|
+sPagar Alam||ID||-403|10325|Y|
+sPaignton||GB||5044|-357|Y|
+sPala||TD||936|1491|Y|
+sPalaió Fáliro||GR||3793|2370|Y|
+sPalang||BD||2322|9035|Y|
+sPalani||IN||1045|7752|Y|
+sPalasa||IN||1877|8441|Y|
+sPalatine||US||4211|-8803|Y|
+sPalitana||IN||2153|7182|Y|
+sPalo Alto||US||3744|-12214|Y|
+sPalín||GT||1440|-9070|Y|
+sPampatar||VE||1100|-6379|Y|
+sPan'an||CN||3475|10511|Y|
+sPanipat Taraf Makhdum Zadgan||IN||2942|7699|Y|
+sPanjim|panaji|IN||1550|7383|Y|
+sPankow||DE||5257|1340|Y|
+sPanruti||IN||1178|7955|Y|
+sParanoá||BR||-1578|-4778|Y|
+sParit||MY||448|10092|Y|
+sPark Slope||US||4067|-7399|Y|
+sParkchester||US||4084|-7386|Y|
+sParkent||UZ||4129|6968|Y|
+sParnas||RU||6007|3035|Y|
+sParys||ZA||-2690|2746|Y|
+sPasco||US||4624|-11910|Y|
+sPassaic||US||4086|-7413|Y|
+sPaterna||ES||3950|-44|Y|
+sPateros||PH||1454|12107|Y|
+sPatuakhali||BD||2237|9035|Y|
+sPavia||IT||4519|916|Y|
+sPavlovo||RU||5597|4309|Y|
+sPecangaan||ID||-670|11071|Y|
+sPedro Leopoldo||BR||-1962|-4404|Y|
+sPenedo||BR||-1029|-3659|Y|
+sPengcheng||CN||3643|11417|Y|
+sPenápolis||BR||-2142|-5008|Y|
+sPerai||MY||538|10038|Y|
+sPeruíbe||BR||-2432|-4700|Y|
+sPervomaysk||UA||4804|3085|Y|
+sPesqueira||BR||-836|-3670|Y|
+sPetaluma||US||3823|-12264|Y|
+sPetrodvorets||RU||5990|2980|Y|
+sPhalia||PK||3243|7358|Y|
+sPhaya Thai||TH||1378|10054|Y|
+sPhitsanulok||TH||1682|10026|Y|
+sPicheng||CN||3447|11797|Y|
+sPico Rivera||US||3398|-11810|Y|
+sPicpus||FR||4884|240|Y|
+sPiduguralla||IN||1648|7989|Y|
+sPindi Gheb||PK||3324|7226|Y|
+sPingnan||CN||2354|11039|Y|
+sPingyin||CN||3628|11645|Y|
+sPingzhuang||CN||4204|11929|Y|
+sPinheiros||BR|São Paulo|-2357|-4669|Y|
+sPiripiri||BR||-427|-4178|Y|
+sPisco||PE||-1371|-7621|Y|
+sPittsburg||US|Kaliforniya|3803|-12188|Y|
+sPittwater||AU||-3367|15130|Y|
+sPlaneta Rica||CO||841|-7559|Y|
+sPlauen||DE||5050|1214|Y|
+sPoint Cook||AU||-3791|14475|Y|
+sPokrovsk||UA||4828|3718|Y|
+sPolevskoy||RU||5644|6019|Y|
+sPolewali||ID||-343|11934|Y|
+sPolomolok||PH||622|12506|Y|
+sPonferrada||ES||4255|-660|Y|
+sPoonamalle||IN||1305|8011|Y|
+sPorirua||NZ||-4113|17485|Y|
+sPortage Park||US||4196|-8777|Y|
+sPortel||BR||-194|-5082|Y|
+sPortland||US|Maine|4366|-7026|Y|
+sPorto Nacional||BR||-1071|-4842|Y|
+sPoyang||CN||2899|11667|Y|
+sPreaek Prasab||KH||1235|10604|Y|
+sProkhladnyy||RU||4376|4403|Y|
+sPrymorskyi||UA||4707|3750|Y|
+sPrzemyśl||PL||4978|2277|Y|
+sPubal||KR||3729|12751|Y|
+sPueblo Nuevo||ES||4043|-364|Y|
+sPuerto Madryn||AR||-4277|-6504|Y|
+sPuerto Peñasco||MX||3132|-11354|Y|
+sPul Pehlad||IN||2850|7729|Y|
+sPulivendla||IN||1442|7823|Y|
+sPuliyankudi||IN||917|7740|Y|
+sPunta Alta||AR||-3888|-6208|Y|
+sPunta de Mata||VE||969|-6361|Y|
+sPõhja-Tallinn||EE||5945|2470|Y|
+sPabbi||PK||3401|7179|X|
+sPachora||IN||2067|7535|X|
+sPadang Serai||MY||551|10055|X|
+sPadangpanjang|padang panjang;padang|ID||-46|10041|X|
+sPaita||PE||-509|-8111|X|
+sPakenham||AU||-3807|14547|X|
+sPalapye||BW||-2255|2713|X|
+sPallichal||IN||845|7703|X|
+sPalm Beach Gardens||US||2682|-8014|X|
+sPalm Desert||US||3372|-11638|X|
+sPalm Harbor||US||2808|-8276|X|
+sPalmaner||IN||1320|7875|X|
+sPalmares||BR||-868|-3559|X|
+sPamplona||CO||738|-7265|X|
+sPampán||VE||945|-7048|X|
+sPandak||ID||-791|11029|X|
+sPandamaran||MY||301|10142|X|
+sPanlong||CN|Çongçing|2950|10537|X|
+sPanlongcheng Jingji Kaifaqu||CN||3069|11427|X|
+sPanna||IN||2472|8019|X|
+sPantin||FR||4889|241|X|
+sPaombong||PH||1483|12079|X|
+sPapantla de Olarte||MX||2045|-9732|X|
+sPapatoetoe||NZ||-3697|17484|X|
+sParamount||US||3389|-11816|X|
+sParaíso do Tocantins||BR||-1018|-4887|X|
+sParis 05 Panthéon||FR||4884|235|X|
+sParis 09 Opéra||FR||4887|234|X|
+sParobé||BR||-2963|-5083|X|
+sParsippany||US||4086|-7443|X|
+sParvatipuram||IN||1878|8343|X|
+sPasir Ris New Town||SG||137|10395|X|
+sPassau||DE||4857|1343|X|
+sPathum Wan||TH||1374|10052|X|
+sPatiya||BD||2230|9198|X|
+sPatuto||PH||1412|12097|X|
+sPatzún||GT||1468|-9101|X|
+sPaudalho||BR||-790|-3518|X|
+sPavlovskiy Posad||RU||5578|3865|X|
+sPazardzhik||BG||4220|2433|X|
+sPeabody||US||4253|-7093|X|
+sPedregal||PA|Panama ili|907|-7943|X|
+sPelengana||ML||1343|-622|X|
+sPemangkat||ID||117|10897|X|
+sPensacola||US||3042|-8722|X|
+sPeranampattu||IN||1293|7872|X|
+sPeriya Semur||IN||1136|7769|X|
+sPerth Amboy||US||4051|-7427|X|
+sPessac||FR||4481|-63|X|
+sPestlőrinc||HU||4743|1922|X|
+sPetauke||ZM||-1424|3132|X|
+sPetlad||IN||2248|7280|X|
+sPetroúpolis||GR||3804|2368|X|
+sPflugerville||US||3044|-9762|X|
+sPhaltan||IN||1799|7443|X|
+sPhetchabun||TH||1642|10116|X|
+sPhong Thanh||VN||932|10535|X|
+sPhra Nakhon||TH||1377|10050|X|
+sPhra Nakhon Si Ayutthaya||TH||1435|10058|X|
+sPhra Phutthabat||TH||1473|10080|X|
+sPianura||IT||4086|1417|X|
+sPiedade||BR||-2371|-4743|X|
+sPiekary Śląskie||PL||5038|1893|X|
+sPierrefonds||CA||4546|-7389|X|
+sPinar del Rey||ES||4047|-365|X|
+sPine Hills||US||2856|-8145|X|
+sPinellas Park||US||2784|-8270|X|
+sPingjin||CN||3061|10754|X|
+sPir Jo Goth||PK||2759|6862|X|
+sPir Mahal||PK||3077|7243|X|
+sPirapora||BR||-1734|-4494|X|
+sPirojpur||BD||2258|8998|X|
+sPiscataway||US||4050|-7440|X|
+sPishva||IR||3531|5173|X|
+sPithapuram||IN||1712|8225|X|
+sPlacentia||US||3387|-11787|X|
+sPlacetas||CU||2231|-7965|X|
+sPlainfield||US|New Jersey|4063|-7441|X|
+sPlottier||AR||-3897|-6823|X|
+sPocatello||US||4287|-11245|X|
+sPoinciana||US||2814|-8146|X|
+sPokrovskoye-Streshnevo||RU||5581|3746|X|
+sPom Prap Sattru Phai||TH||1376|10051|X|
+sPonnur||IN||1607|8055|X|
+sPonnuru||IN||1607|8055|X|
+sPonte Nova||BR||-2042|-4291|X|
+sPontes e Lacerda||BR||-1523|-5934|X|
+sPontiac||US|Michigan|4264|-8329|X|
+sPonticelli||IT||4085|1433|X|
+sPort Arthur||US||2989|-9394|X|
+sPort Charlotte||US||2698|-8209|X|
+sPort Coquitlam||CA||4927|-12277|X|
+sPort Macquarie||AU||-3143|15291|X|
+sPort Orange||US||2914|-8100|X|
+sPort Shepstone||ZA||-3074|3045|X|
+sPorterville||US||3607|-11902|X|
+sPortici||IT||4082|1434|X|
+sPorto Feliz||BR||-2321|-4752|X|
+sPorto Ferreira||BR||-2185|-4748|X|
+sPorvoo||FI||6039|2567|X|
+sPotenza||IT||4064|1581|X|
+sPozzo Strada||IT||4507|763|X|
+sPrachantakham||TH||1406|10152|X|
+sPresidente Franco||PY||-2556|-5461|X|
+sPruszków||PL||5217|2081|X|
+sPryluky||UA||5060|3238|X|
+sPucheng||CN||2792|11853|X|
+sPuerto Berrío||CO||649|-7440|X|
+sPuertollano||ES||3869|-411|X|
+sPuji||CN||3613|11972|X|
+sPula||HR||4487|1385|X|
+sPulheim||DE||5100|681|X|
+sPuli Humri|pul e khumri;pul e khomri|AF||3594|6872|X|
+sPunganuru||IN||1337|7857|X|
+sPurbalingga||ID||-739|10936|X|
+sPursat|pouthisat|KH||1254|10392|X|
+sPutra Heights||MY||299|10157|X|
+sPuttur||IN|Andhra Pradeş|1344|7955|X|
+sPuttur||IN|Karnataka|1276|7520|X|
+sPátzcuaro||MX||1951|-10161|X|
+hAji Pangeran Tumenggung Pranoto Havalimanı|tumenggung;samarinda;pranoto;pangeran|ID|Samarinda|-37|11725|W|AAP
+hAktion National Havalimanı|national;preveza|GR|Preveza|3893|2077|W|PVK
+hAlfonso López Pumarejo Havalimanı|pumarejo;lopez;valledupar|CO|Valledupar|1044|-7325|W|VUP
+hAlmirante Padilla Havalimanı|padilla;riohacha|CO|Riohacha|1153|-7293|W|RCH
+hAnaktuvuk Pass Havalimanı|pass|US||6813|-15174|W|AKP
+hAntonio Nariño Havalimanı|narino;chachagui|CO|Chachagüí|140|-7729|W|PSO
+hArnold Palmer Havalimanı|palmer;latrobe|US|Latrobe|4028|-7940|W|LBE
+hAspen-Pitkin County Havalimanı|county;pitkin|US||3922|-10687|W|ASE
+hBandundu Province Havalimanı|province|CD||-331|1738|W|FDU
+hBarkley Havalimanı|paducah|US|Paducah|3706|-8877|W|PAH
+hBergerac Dordogne-Périgord airport Havalimanı|perigord;dordogne|FR||4483|52|W|EGC
+hBiarritz Pays Basque airport Havalimanı|basque;pays|FR||4347|-152|W|BIQ
+hBilaspur Havalimanı||IN||2199|8211|W|PAB
+hBrigadeiro Lysias Rodrigues Havalimanı|palmas;lysias;rodrigues|BR|Palmas|-1029|-4836|W|PMW
+hBrownsville South Padre Island Havalimanı|island;padre|US||2591|-9743|W|BRO
+hCadete FAP Guillermo Del Castillo Paredes Havalimanı|tarapoto;guillermo;paredes;castillo|PE|Tarapoto|-651|-7637|W|TPP
+hCapitan Corbeta CA Curbelo Havalimanı|curbelo;punta del este;corbeta|UY|Punta del Este|-3486|-5509|W|PDP
+hCapitan Oriel Lea Plaza Havalimanı|oriel;tarija;plaza|BO|Tarija|-2156|-6470|W|TJA
+hCapitán Av. Salvador Ogaya G. airport Havalimanı|ogaya;puerto suarez;salvador|BO|Puerto Suárez|-1898|-5782|W|PSZ
+hCaptain Pedro Canga Rodríguez Havalimanı|rodriguez;tumbes;pedro;canga|PE|Tumbes|-355|-8038|W|TBP
+hCarajás Havalimanı|parauapebas|BR|Parauapebas|-612|-5000|W|CKS
+hCataratas Del Iguazú Havalimanı|puerto iguazu;iguazu|AR|Puerto Iguazu|-2574|-5447|W|IGR
+hChengde Puning Havalimanı|puning|CN||4112|11807|W|CDE
+hComandante Ariston Pessoa Havalimanı|ariston;pessoa;cruz|BR|Cruz|-291|-4036|W|JJD
+hConcord-Padgett Havalimanı|padgett|US||3539|-8071|W|USA
+hCoober Pedy Havalimanı|pedy|AU||-2904|13472|W|CPD
+hCrotone Sant'Anna Pythagoras Havalimanı|sant;isola di capo rizzuto;anna;pythagoras|IT|Isola di Capo Rizzuto|3900|1708|W|CRV
+hDeKalb Peachtree Havalimanı|peachtree;atlanta|US|Atlanta|3388|-8430|W|PDK
+hDepati Amir Havalimanı|amir;pangkalpinang;pangkal pinang|ID|Pangkalpinang|-216|10614|W|PGK
+hDurango La Plata County Havalimanı|plata;county|US||3715|-10775|W|DRO
+sEast Providence|providence|US||4181|-7137|W|
+hEastern Oregon at Pendleton Havalimanı|oregon;pendleton|US||4570|-11884|W|PDT
+hEdward G. Pitka Sr Havalimanı|galena;pitka|US|Galena|6474|-15694|W|GAL
+hEl Embrujo Havalimanı|embrujo;providencia|CO|Providencia|1336|-8136|W|PVA
+hEl Tajín National Havalimanı|national;tajin;poza rica de hidalgo;poza rica|MX|Poza Rica de Hidalgo|2060|-9746|W|PAZ
+hEl Tehuelche Havalimanı|tehuelche;puerto madryn|AR|Puerto Madryn|-4276|-6510|W|PMY
+hEsquel Brigadier Antonio Parodi Havalimanı|antonio;parodi;brigadier|AR||-4291|-7114|W|EQS
+hFlagstaff Pulliam Havalimanı|pulliam|US||3514|-11167|W|FLG
+hGeneral Pedro Jose Mendez Havalimanı|mendez;pedro;ciudad victoria|MX|Ciudad Victoria|2370|-9896|W|CVM
+hGeneral Urquiza Havalimanı|urquiza;parana|AR|Paraná|-3179|-6048|W|PRA
+hGeneral Wayne A. Downing Peoria Havalimanı|peoria;downing;wayne|US||4066|-8969|W|PIA
+hGerman Olano Havalimanı|puerto carreno;olano|CO|Puerto Carreño|618|-6749|W|PCR
+hGirua Havalimanı|popondetta|PG|Popondetta|-880|14831|W|PNP
+hGlacier Park Havalimanı|park;kalispell|US|Kalispell|4831|-11426|W|FCA
+hGrand Canyon National Park Havalimanı|park;national;canyon;grand canyon tusayan|US|Grand Canyon - Tusayan|3595|-11215|W|GCN
+hGrande Prairie Havalimanı|prairie|CA||5518|-11889|W|YQU
+hGregorio Luperon Havalimanı|puerto plata;luperon|DO|Puerto Plata|1976|-7057|W|POP
+hGuangyuan Panlong Havalimanı|panlong|CN||3239|10569|W|GYS
+hGuardia Marina Zañartu Havalimanı|puerto williams;marina;zanartu|CL|Puerto Williams|-5493|-6763|W|WPU
+hGuillermo León Valencia Havalimanı|popayan;leon;valencia|CO|Popayán|245|-7661|W|PPN
+hGustavo Artunduaga Paredes Havalimanı|florencia;artunduaga;paredes|CO|Florencia|159|-7556|W|FLA
+hHattiesburg Laurel Havalimanı|laurel;moselle|US|Moselle|3147|-8934|W|PIB
+hHavre-Saint-Pierre Havalimanı|pierre|CA||5028|-6361|W|YGV
+hHendrik Van Eck Havalimanı|phalaborwa|ZA|Phalaborwa|-2394|3116|W|PHW
+hHuizhou Pingtan Havalimanı|pingtan|CN||2305|11460|W|HUZ
+hIgnacy Jan Paderewski Bydgoszcz Havalimanı|paderewski;bydgoszcz|PL||5310|1798|W|BZG
+hItanagar Donyi Polo Hollongi Havalimanı|polo;hollongi;donyi|IN||2697|9364|W|HGI
+hJay Prakash Narayan Havalimanı|patna;narayan;prakash|IN|Patna|2559|8509|W|PAT
+hJosefa Camejo Havalimanı|camejo;paraguana|VE|Paraguaná|1178|-7015|W|LSP
+hJoão Simões Lopes Neto Havalimanı|neto;pelotas;lopes;simoes|BR|Pelotas|-3172|-5233|W|PET
+hJuan Pablo Pérez Alfonso Havalimanı|perez;pablo;el vigia;alfonso|VE|El Vigía|862|-7167|W|VIG
+hKokkola-Pietarsaari Havalimanı|kokkola kruunupyy;pietarsaari|FI|Kokkola / Kruunupyy|6372|2314|W|KOK
+hLa Palma Havalimanı|sta cruz de la palma;palma|ES|Sta Cruz de la Palma|2863|-1776|W|SPC
+hLajes Havalimanı|praia da vitoria|PT|Praia da Vitória|3876|-2709|W|TER
+hLancang Jingmai Havalimanı|pu er;jingmai|CN|Pu'er|2242|9978|W|JMJ
+hLauro Kurtz Havalimanı|passo fundo;kurtz|BR|Passo Fundo|-2824|-5233|W|PFB
+hLewiston Nez Perce County Havalimanı|county;perce|US||4637|-11701|W|LWS
+hLibertador Gral D Jose De San Martin Havalimanı|martin;posadas;gral|AR|Posadas|-2739|-5597|W|PSS
+hLieutenant Julio Gallardo Havalimanı|julio;puerto natales;gallardo|CL|Puerto Natales|-5167|-7253|W|PNT
+hLubbock Preston Smith Havalimanı|preston;smith|US||3366|-10182|W|LBB
+hLynchburg - Preston Glenn Field Havalimanı|field;preston;glenn|US||3733|-7920|W|LYH
+hMaharana Pratap Havalimanı|udaipur;pratap|IN|Udaipur|2462|7390|W|UDR
+hMarcos A. Gelabert Havalimanı|gelabert;albrook|PA|Albrook|897|-7956|W|PAC
+hMatecaña Havalimanı|pereira|CO|Pereira|481|-7574|W|PEI
+hMcClellan-Palomar Havalimanı|carlsbad;palomar|US|Carlsbad|3313|-11728|W|CLD
+hMercedita Havalimanı|ponce|PR|Ponce|1801|-6656|W|PSE
+hMichel-Pouliot Gaspé Havalimanı|gaspe;pouliot|CA||4877|-6448|W|YGP
+hMid Ohio Valley Havalimanı|parkersburg;valley;ohio|US|Parkersburg|3935|-8144|W|PKB
+hMidland Air and Space Port Havalimanı|space;port|US||3194|-10220|W|MAF
+hMount Pleasant Havalimanı|pleasant|FK||-5182|-5845|W|MPN
+hMutiara - SIS Al-Jufrie Havalimanı|palu;jufrie|ID|Palu|-92|11991|W|PLW
+hNakhon Phanom Havalimanı|phanom|TH||1738|10464|W|KOP
+hNanga Pinoh Havalimanı|pinoh;nanga pinoh borneo island|ID|Nanga Pinoh-Borneo Island|-35|11175|W|NPO
+hNew Plymouth Havalimanı|plymouth|NZ||-3901|17418|W|NPL
+hNewport News Williamsburg Havalimanı|williamsburg;news|US||3713|-7649|W|PHF
+hNgjiva Pereira Havalimanı|ngiva;pereira|AO|Ngiva|-1704|1568|W|VPE
+hNorth Platte Lee Bird Field Havalimanı|field;platte;bird|US||4113|-10068|W|LBF
+hNorthwest Florida Beaches Havalimanı|panama city beach;florida;beaches|US|Panama City Beach|3036|-8580|W|ECP
+hObando Cesar Gaviria Trujillo Havalimanı|puerto inirida;trujillo;cesar;gaviria|CO|Puerto Inírida|385|-6791|W|PDA
+hOhrid St. Paul the Apostle Havalimanı|paul;apostle|MK||4118|2074|W|OHD
+hPAF Captain Guillermo Concha Iberico Havalimanı|captain;guillermo;piura;iberico;concha|PE|Piura|-521|-8062|W|PIU
+sPaderno Dugnano||IT||4557|916|W|
+sPadra||IN||2224|7308|W|
+sPadrauna||IN||2690|8398|W|
+hPadre Aldamiz Havalimanı|puerto maldonado;aldamiz|PE|Puerto Maldonado|-1261|-6923|W|PEM
+hPagadian Havalimanı||PH||783|12346|W|PAG
+hPage Havalimanı||US||3692|-11145|W|PGA
+sPaghman||AF||3459|6895|W|
+sPaiçandu||BR||-2346|-5205|W|
+sPajok||SS||387|3248|W|
+sPak Chong||TH||1471|10142|W|
+sPakur||IN||2464|8784|W|
+sPalenque||MX||1751|-9198|W|
+sPallikal||IN||1114|7593|W|
+sPallikaranai||IN||1294|8022|W|
+sPalm Springs||US|Kaliforniya|3383|-11655|W|
+sPalmas||BR|Paraná|-2648|-5199|W|
+hPalmerston North Havalimanı||NZ||-4032|17562|W|PMR
+sPalmira||VE||784|-7223|W|
+sPalomeras Sureste||ES||4039|-364|W|
+hPalonegro Havalimanı|bucaramanga|CO|Bucaramanga|713|-7318|W|BGA
+sPalpalá||AR||-2426|-6521|W|
+sPameungpeuk||ID||-702|10760|W|
+hPamplona Havalimanı||ES||4277|-165|W|PNA
+sPanachikkad||IN||953|7654|W|
+sPanambi||BR||-2829|-5350|W|
+hPanamá Pacífico Havalimanı|pacifico;panama city|PA||891|-7960|W|BLB
+sPanauti||NP|Bagmati Zon|2758|8552|W|
+sPanchagarh||BD||2633|8856|W|
+sPandhurna||IN||2160|7853|W|
+hPangborn Memorial Havalimanı|wenatchee;memorial|US|Wenatchee|4740|-12021|W|EAT
+hPangsuma Havalimanı|putussibau borneo island|ID|Putussibau-Borneo Island|83|11294|W|PSU
+sPanipat Taraf Ansar||IN||2941|7695|W|
+sPanji||ID||-773|11410|W|
+hPantelleria Havalimanı||IT||3682|1197|W|PNL
+hPantnagar Havalimanı||IN||2903|7947|W|PGH
+hPanzhihua Bao'anying Havalimanı|anying|CN||2654|10180|W|PZI
+sPaotana Hat||BD||2566|8950|W|
+sPaoua||CF||724|1644|W|
+hParaburdoo Havalimanı||AU||-2317|11775|W|PBO
+sParacambi||BR||-2261|-4371|W|
+sParang||PH|Maguindanao|737|12427|W|
+sParanhos||PT||4117|-860|W|
+sParasia||IN||2219|7876|W|
+sParaíba do Sul||BR||-2216|-4329|W|
+sParbatipur||BD||2566|8893|W|
+sPardes Hanna Karkur||IL||3247|3498|W|
+sParella||IT||4508|763|W|
+sParis 07 Palais-Bourbon||FR||4886|232|W|
+sParker||US|Colorado|3952|-10476|W|
+hParkes Havalimanı||AU||-3313|14824|W|PKE
+hParma Havalimanı||IT||4483|1030|W|PMF
+hParnaíba - Prefeito Doutor João Silva Filho Havalimanı|filho;doutor;joao;prefeito;silva|BR||-289|-4173|W|PHB
+sPasaje||EC||-333|-7981|W|
+sPashkovskiy||RU||4502|3910|W|
+sPasni||PK||2526|6347|W|
+sPaso de los Libres||AR||-2971|-5709|W|
+sPassi||PH||1111|12264|W|
+sPatancheru||IN||1753|7826|W|
+sPaternò||IT||3757|1490|W|
+hPathankot Havalimanı||IN||3223|7563|W|IXP
+sPathardih||IN||2367|8643|W|
+hPatras Araxos Agamemnon Havalimanı|araxos;agamemnon|GR||3815|2143|W|GPA
+hPatrick Leahy Burlington Havalimanı|burlington;leahy|US||4447|-7315|W|BTV
+sPattani||TH||687|10125|W|
+hPau Pyrénées Havalimanı|pyrenees|FR||4338|-42|W|PUF
+hPaulo Afonso Havalimanı|afonso|BR||-940|-3825|W|PAV
+sPaşcani||RO||4725|2672|W|
+hPeace River Havalimanı|river|CA||5623|-11745|W|YPE
+sPearl City||US||2140|-15798|W|
+hPechora Havalimanı||RU||6512|5713|W|PEX
+sPeddapuram||IN||1708|8214|W|
+sPederneiras||BR||-2235|-4878|W|
+sPedreira||BR|São Paulo|-2274|-4690|W|
+sPeine||DE||5232|1024|W|
+hPellston of Emmet County Havalimanı|emmet;county|US||4557|-8480|W|PLN
+hPemba Havalimanı||MZ||-1299|4052|W|POL
+sPenco||CL||-3674|-7300|W|
+hPendopo Havalimanı|talang gudang sumatra island|ID|Talang Gudang-Sumatra Island|-329|10388|W|PDO
+sPenn Hills||US||4050|-7984|W|
+hPenticton Havalimanı||CA||4946|-11960|W|YYF
+hPenza Havalimanı||RU||5311|4502|W|PEZ
+hPerales Havalimanı|ibague|CO|Ibagué|442|-7513|W|IBE
+sPerambalur||IN||1123|7888|W|
+sPerintalmanna||IN||1098|7623|W|
+hPerito Moreno Jalil Hamer Havalimanı|jalil;moreno;hamer|AR||-4654|-7098|W|PMQ
+sPeriyakulam||IN||1012|7754|W|
+hPerpignan-Rivesaltes Havalimanı|rivesaltes|FR||4274|287|W|PGF
+hPersian Gulf Havalimanı|gulf;khiyaroo|IR|Khiyaroo|2738|5274|W|PGU
+sPerth||GB||5640|-343|W|
+sPerumbaikad||IN||962|7653|W|
+sPerungudi||IN||1296|8024|W|
+hPeterborough Havalimanı||CA||4423|-7836|W|YPQ
+hPetersburg James A Johnson Havalimanı|james;johnson|US||5680|-13295|W|PSG
+hPetrozavodsk Havalimanı||RU||6189|3415|W|PES
+sPetroşani||RO||4542|2337|W|
+hPevek Havalimanı|apapelgino|RU|Apapelgino|6978|17060|W|PWE
+sPeçora|pechora|RU||6515|5722|W|
+sPeña Grande||ES||4047|-372|W|
+sPhalodi||IN||2713|7237|W|
+sPhatthalung||TH||762|10008|W|
+hPhetchabun Havalimanı||TH||1668|10119|W|PHY
+sPhetchaburi|phet buri|TH||1311|9994|W|
+hPhitsanulok Havalimanı||TH||1678|10028|W|PHS
+hPhu Cat Havalimanı|quy nohn|VN|Quy Nohn|1396|10904|W|UIH
+sPhu Khuong||VN||1128|10613|W|
+sPhumi Veal Sre||KH||1098|10478|W|
+sPhumi Youl Toung||KH||1128|10474|W|
+hPichoy Havalimanı|valdivia|CL|Valdivia|-3965|-7309|W|ZAL
+hPickle Lake Havalimanı|lake|CA||5145|-9021|W|YPL
+hPico Havalimanı|pico island|PT|Pico Island|3855|-2844|W|PIX
+sPicsi||PE||-672|-7977|W|
+hPiedras Negras Havalimanı|negras|MX||2863|-10054|W|PDS
+sPiendamo||CO||264|-7653|W|
+hPierre Havalimanı||US||4438|-10029|W|PIR
+hPietermaritzburg Havalimanı||ZA||-2965|3040|W|PZB
+sPijijiapan||MX||1569|-9321|W|
+sPilar||ES||4048|-371|W|
+hPiloto Osvaldo Marques Dias Havalimanı|alta floresta;osvaldo;dias;marques|BR|Alta Floresta|-987|-5611|W|AFL
+sPinamalayan||PH||1305|12146|W|
+hPinang Kampai Havalimanı|dumai;kampai|ID|Dumai|161|10143|W|DUM
+sPine Bluff||US||3423|-9200|W|
+sPing Shan||HK||2244|11401|W|
+sPingli||CN||3238|10935|W|
+sPinto||ES||4024|-370|W|
+sPiparia||IN||2276|7835|W|
+hPirineus - la Seu d'Urgel Havalimanı|urgel;la seu d urgell pyrenees and andorra|ES|La Seu d'Urgell Pyrenees and Andorra|4234|141|W|LEU
+sPirmasens||DE||4920|761|W|
+sPithoragarh||IN||2958|8021|W|
+hPitt-Greenville Havalimanı|greenville|US||3564|-7738|W|PGV
+sPittsfield||US||4245|-7325|W|
+sPivdenna Borshchahivka||UA||5041|3040|W|
+sPivnichna Saltivka||UA||5005|3636|W|
+hPlacencia Havalimanı||BZ||1654|-8836|W|PLJ
+sPlainfield||US|Illinois|4163|-8820|W|
+hPlan de Guadalupe Havalimanı|saltillo;guadalupe|MX|Saltillo|2554|-10093|W|SLW
+hPlatinum Havalimanı||US||5902|-16183|W|PTU
+sPlato||CO||979|-7478|W|
+hPlattsburgh Havalimanı||US||4465|-7347|W|PBG
+hPlaya de Oro Havalimanı|manzanillo|MX|Manzanillo|1914|-10456|W|ZLO
+hPleiku Havalimanı||VN||1400|10802|W|PXU
+hPobedilovo Havalimanı|kirov|RU|Kirov|5850|4935|W|KVX
+sPobé||BJ||698|266|W|
+hPocatello Havalimanı||US||4291|-11260|W|PIH
+sPogradec||AL||4090|2065|W|
+hPohang (G-815 Havalimanı||KR||3599|12942|W|KPO
+hPohnpei Havalimanı|pohnpei island|FM|Pohnpei Island|699|15821|W|PNI
+hPoint Lay LRRS Havalimanı|lrrs|US||6973|-16301|W|PIZ
+hPoints North Landing Havalimanı|landing|CA||5828|-10408|W|YNL
+hPoitiers-Biard Havalimanı|biard|FR||4659|31|W|PIS
+hPokhara Havalimanı||NP||2820|8398|W|PKR
+sPolanco||MX||1943|-9920|W|
+sPolavaram||IN||1725|8164|W|
+hPolyarny Havalimanı|yakutia|RU|Yakutia|6640|11203|W|PYJ
+hPonciano Arriaga Havalimanı|arriaga;san luis potosi|MX|San Luis Potosí|2226|-10094|W|SLP
+hPonta Grossa - Comandante Antonio Amilton Beraldo Havalimanı|beraldo;amilton;comandante;antonio;grossa|BR||-2518|-5014|W|PGZ
+hPonta Porã Havalimanı|pora|BR||-2255|-5570|W|PMG
+sPonte de Lima||PT||4177|-858|W|
+sPontefract||GB||5369|-131|W|
+sPoprad||SK||4906|2030|W|
+hPoprad-Tatry Havalimanı|tatry|SK||4907|2024|W|TAT
+sPorangatu||BR||-1344|-4915|W|
+hPorbandar Havalimanı||IN||2165|6966|W|PBD
+sPordenone||IT||4596|1266|W|
+hPori Havalimanı||FI||6146|2180|W|POR
+hPort Augusta Havalimanı|augusta|AU||-3251|13772|W|PUG
+hPort Harcourt City Havalimanı|harcourt|NG||485|702|W|PHG
+hPort Hardy Havalimanı|hardy|CA||5068|-12737|W|YZT
+hPort Heiden Havalimanı|heiden|US||5696|-15863|W|PTH
+hPort Lincoln Havalimanı|lincoln|AU||-3461|13588|W|PLO
+sPort Loko||SL||877|-1279|W|
+hPort Macquarie Havalimanı|macquarie|AU||-3144|15286|W|PQQ
+sPort of Spain||TT||1067|-6152|W|
+hPort-Menier Havalimanı|menier|CA||4984|-6429|W|YPN
+sPortage||US|Michigan|4220|-8558|W|
+hPortimão Havalimanı||PT||3715|-858|W|PRM
+hPortland Havalimanı||AU||-3832|14147|W|PTJ
+hPorto Santo Havalimanı|santo;vila baleira|PT|Vila Baleira|3307|-1635|W|PXO
+hPortsmouth at Pease Havalimanı|pease|US||4308|-7082|W|PSM
+sPortugalete||ES||4332|-302|W|
+sPorur||IN||1304|8016|W|
+sPoso|poso kota|ID||-140|12075|W|
+sPotomac||US||3902|-7721|W|
+sPottuvil||LK||688|8183|W|
+sPoway||US||3296|-11704|W|
+hPowell River Havalimanı|river|CA||4983|-12450|W|YPW
+sPoções||BR||-1453|-4037|W|
+sPradera||CO||342|-7624|W|
+sPran Buri||TH||1238|9990|W|
+hPraslin Island Havalimanı|island|SC||-432|5569|W|PRI
+hPrayagraj Havalimanı|allahabad|IN||2544|8173|W|IXD
+hPrefeito Renato Moreira Havalimanı|renato;imperatriz;moreira|BR|Imperatriz|-553|-4746|W|IMP
+hPreguiça Havalimanı||CV||1659|-2428|W|SNE
+hPres. Gral. Óscar D. Gestido Binational Havalimanı|rivera;gestido;binational;rivera santana do livramento;gral;oscar|UY|Rivera|-3097|-5548|W|RVY
+hPrescott - Ernest A. Love Field Havalimanı|field;love;ernest|US||3465|-11242|W|PRC
+hPresident Obiang Nguema Havalimanı|mengomeyen;nguema;obiang|GQ|Mengomeyén|168|1102|W|GEM
+sPresidente Dutra||BR|Maranhão|-529|-4449|W|
+hPresidente Itamar Franco Havalimanı|franco;itamar;juiz de fora|BR|Juiz de Fora|-2151|-4317|W|IZA
+hPresidente João Suassuna Havalimanı|joao;campina grande;suassuna|BR|Campina Grande|-727|-3590|W|CPV
+hPresidente Prudente Havalimanı|prudente|BR||-2218|-5142|W|PPB
+hPresque Isle Havalimanı|isle|US||4669|-6804|W|PQI
+sPrievidza||SK||4877|1863|W|
+hPrince Albert Glass Field Havalimanı|glass;albert;field|CA||5321|-10567|W|YPA
+hPrince George Havalimanı|george|CA||5388|-12267|W|YXS
+hPrince Rupert Havalimanı|rupert|CA||5429|-13045|W|YPR
+hPrince Said Ibrahim Havalimanı|moroni;ibrahim;said|KM|Moroni|-1153|4327|W|HAH
+hPrincess Olga Pskov Havalimanı|olga;pskov|RU||5778|2839|W|PKV
+hPrincipe Havalimanı|sao tome principe|ST|São Tomé & Príncipe|166|741|W|PCP
+hProf. Eribelto Manoel Reino State Havalimanı|manoel;sao jose do rio preto;reino;state;eribelto|BR|São José do Rio Preto|-2082|-4941|W|SJP
+hProfessor Urbano Ernesto Stumpf Havalimanı|ernesto;urbano;sao jose dos campos;stumpf|BR|São José dos Campos|-2323|-4586|W|SJK
+hProserpine Whitsunday Coast Havalimanı|coast;whitsunday|AU||-2049|14855|W|PPP
+sProstějov||CZ||4947|1711|W|
+hProvo Havalimanı||US||4022|-11172|W|PVU
+sPrudentópolis||BR||-2521|-5098|W|
+sPu'an||CN||3204|10547|W|
+hPuducherry Havalimanı||IN||1197|7981|W|PNY
+hPueblo Memorial Havalimanı|memorial|US||3829|-10450|W|PUB
+sPuerta del Angel||ES||4041|-373|W|
+hPuerto Barrios Havalimanı|barrios|GT||1573|-8858|W|PBR
+hPuerto Cabezas Havalimanı|cabezas|NI||1405|-8339|W|PUZ
+hPuerto Deseado Havalimanı|deseado|AR||-4774|-6590|W|PUD
+hPuerto Escondido Havalimanı|escondido|MX||1588|-9709|W|PXM
+sPuerto Francisco de Orellana||EC||-45|-7700|W|
+hPuerto Jimenez Havalimanı|jimenez|CR||853|-8330|W|PJM
+sPuerto Tejada||CO||323|-7642|W|
+hPullman-Moscow Havalimanı|moscow|US||4674|-11711|W|PUW
+sPunalur||IN||902|7692|W|
+hPunta Gorda Havalimanı|gorda|US||2692|-8199|W|PGD
+hPurdue University Havalimanı|west lafayette;university|US|West Lafayette|4041|-8694|W|LAF
+sPuryong-up||KP||4206|12970|W|
+sPurísima de Bustos||MX||2103|-10188|W|
+hPutao Havalimanı||MM||2733|9743|W|PBU
+sPutrajaya||MY||294|10169|W|
+sPuttalam||LK||804|7983|W|
+hPuvirnituq Havalimanı||CA||6005|-7729|W|YPX
+sPuławy||PL||5142|2197|W|
+sPyapon||MM||1629|9568|W|
+hPärnu Havalimanı||EE||5842|2447|W|EPU
+sPíritu||VE||937|-6921|W|
+hRicardo García Posada Havalimanı|el salvador;posada;garcia|CL|El Salvador|-2631|-6977|W|ESR
+hSaint-Pierre Pointe-Blanche Havalimanı|blanche;pierre;pointe|PM||4676|-5617|W|FSP
+hSan Pedro Havalimanı|pedro|CI||475|-666|W|SPY
+hSand Point Havalimanı|point|US||5531|-16052|W|SDP
+hSanta Maria Public Captain G Allan Hancock Field Havalimanı|captain;hancock;public;allan;maria;field|US||3490|-12046|W|SMX
+hSantiago Perez Havalimanı|perez;arauca|CO|Arauca|707|-7074|W|AUC
+hSanto Pekoa Havalimanı|luganville;pekoa|VU|Luganville|-1551|16722|W|SON
+hSeattle Paine Field Havalimanı|everett;field;paine|US|Everett|4791|-12228|W|PAE
+hSenador Nilo Coelho Havalimanı|nilo;coelho;petrolina|BR|Petrolina|-936|-4057|W|PNZ
+hSenador Petrônio Portela Havalimanı|portela;petronio;teresina|BR|Teresina|-506|-4282|W|THE
+hSir Charles Gaetan Duval Havalimanı|duval;gaetan;port mathurin;charles|MU|Port Mathurin|-1976|6336|W|RRG
+hSpriggs Payne Havalimanı|payne;monrovia|LR|Monrovia|629|-1076|W|MLW
+hSpring Point Havalimanı|point|BS||2244|-7397|W|AXP
+hSt Paul Island Havalimanı|island;paul|US||5717|-17022|W|SNP
+hSultan Ismail Petra Havalimanı|kota baharu;ismail;petra|MY|Kota Baharu|617|10229|W|KBR
+hSultan Mahmud Badaruddin II Havalimanı|palembang;mahmud;badaruddin|ID|Palembang|-290|10470|W|PLM
+hSultan Syarif Kasim II Havalimanı|syarif;kasim;pekanbaru|ID|Pekanbaru|46|10144|W|PKU
+hSurin Havalimanı||TH||1487|10350|W|PXR
+hTarbes-Lourdes-Pyrénées Havalimanı|lourdes;pyrenees|FR||4318|-1|W|LDE
+hTjilik Riwut Havalimanı|riwut;palangkaraya|ID|Palangkaraya|-223|11394|W|PKY
+hTres De Mayo Havalimanı|mayo;puerto asis|CO|Puerto Asís|51|-7650|W|PUU
+hTri Cities Havalimanı|cities;pasco|US|Pasco|4626|-11912|W|PSC
+hTyler Pounds Havalimanı|pounds|US||3235|-9540|W|TYR
+hValdez Pioneer Field Havalimanı|pioneer;field|US||6113|-14625|W|VDZ
+hWiley Post Will Rogers Memorial Havalimanı|post;utqiagvik;memorial;will;rogers|US|Utqiaġvik|7129|-15677|W|BRW
+hYanya King Pyrrhus National Havalimanı|national;ioannina;pyrrhus|GR||3970|2082|W|IOA
+hZhob Havalimanı|fort sandeman|PK|Fort Sandeman|3136|6946|W|PZH
+hÁstor Piazzola Havalimanı|piazzola;mar del plata|AR|Mar del Plata|-3793|-5757|W|MDQ
+hÎle des Pins Havalimanı|pins|NC||-2259|16746|W|ILP
+sİpek|peje|XK||4266|2029|W|
+sBaf|paphos|CY||3478|3242|V|
+sPacajá||BR||-384|-5064|V|
+sPacifica||US||3761|-12249|V|
+sPadang Rengas||MY||477|10085|V|
+sPahrump||US||3621|-11598|V|
+sPaidha||UG||242|3099|V|
+sPaithan||IN||1948|7539|V|
+sPalia Kalan||IN||2843|8058|V|
+sPalladam||IN||1099|7729|V|
+sPallipalayam||IN||1137|7776|V|
+sPallisa||UG||114|3371|V|
+sPalomeras Bajas||ES||4038|-366|V|
+sPampanito||VE||941|-7050|V|
+sPanama City||US||3016|-8566|V|
+sPandan||PH|Antique|1174|12210|V|
+sPantubig||PH||1497|12095|V|
+sPapakura||NZ||-3706|17494|V|
+sPapaya||PH||1532|12084|V|
+sParacho de Verduzco||MX||1965|-10205|V|
+sParacuru||BR||-341|-3903|V|
+sParaguaçu Paulista||BR||-2241|-5058|V|
+sParanaíba||BR||-1968|-5119|V|
+sParappur||IN||1101|7599|V|
+sParavur Tekkumbhagam||IN||879|7667|V|
+sParaíso||CR||984|-8387|V|
+sPariaguán||VE||884|-6471|V|
+sParis 06 Luxembourg||FR||4885|233|V|
+sPark Ridge||US|Illinois|4201|-8784|V|
+sParkland||US|Vaşington|4716|-12243|V|
+sParola||IN||2088|7512|V|
+sParque Lefevre||PA||902|-7948|V|
+sPartizansk||RU||4312|13312|V|
+sPartur||IN||1960|7622|V|
+sPat Heung||HK||2245|11409|V|
+sPatamundai||IN||2058|8656|V|
+sPathanamthitta||IN||927|7678|V|
+sPathri||IN||1926|7643|V|
+sPatti||IN|Pencap|3128|7486|V|
+sPatulul||GT||1442|-9116|V|
+sPatía||CO||207|-7705|V|
+sPaungde||MM||1849|9551|V|
+sPayandé||CO||430|-7510|V|
+sPazundaung||MM||1680|9617|V|
+sPeachtree Corners||US||3397|-8422|V|
+sPeddapalli||IN||1861|7937|V|
+sPedra Branca||BR||-545|-3972|V|
+sPedreiras||BR||-457|-4459|V|
+sPedro II||BR||-442|-4146|V|
+sPehowa||IN||2998|7658|V|
+sPehuajó||AR||-3581|-6190|V|
+sPekan Bahapal||ID||311|9917|V|
+sPen||IN||1874|7310|V|
+sPennsauken||US||3996|-7506|V|
+sPentecoste||BR||-379|-3927|V|
+sPereslavl-Zalesskiy||RU||5674|3886|V|
+sPeringathur||IN||1171|7559|V|
+sPeringottupulam||IN||1103|7610|V|
+sPerote||MX||1956|-9724|V|
+sPerunkalattu||IN||1292|8008|V|
+sPesterzsébet||HU||4743|1912|V|
+sPetagas||MY||591|11605|V|
+sPhenix City||US||3247|-8500|V|
+sPhichit||TH||1644|10035|V|
+sPhola||ZA||-2600|2903|V|
+sPhotharam||TH||1369|9985|V|
+sPhrae||TH||1815|10014|V|
+sPhulbani||IN||2048|8423|V|
+sPhultala||BD||2272|8951|V|
+sPiaseczno||PL||5208|2102|V|
+sPilar||BR|Alagoas|-960|-3596|V|
+sPileru||IN||1366|7894|V|
+sPilibangan||IN||2945|7410|V|
+sPinamar||AR||-3711|-5687|V|
+sPinjaur||IN||3080|7692|V|
+sPinneberg||DE||5366|980|V|
+sPipar||IN||2638|7354|V|
+sPirayiri||IN||1077|7663|V|
+sPirmam||IQ||3639|4420|V|
+sPirna||DE||5096|1394|V|
+sPirot||RS||4315|2259|V|
+sPiumhi||BR||-2047|-4596|V|
+sPivdennoukrainsk||UA||4783|3118|V|
+sPivnichni Osokorky||UA||5039|3061|V|
+sPivnichno-Brovarskyi Masyv||UA||5046|3062|V|
+sPlacilla||CL||-3311|-7157|V|
+sPlaisir||FR||4882|195|V|
+sPlant City||US||2802|-8211|V|
+sPlasencia||ES||4003|-609|V|
+sPleasant Grove||US|Utah|4036|-11174|V|
+sPlettenberg Bay||ZA||-3405|2337|V|
+sPoble Sec||ES||4137|216|V|
+sPocito||AR||-3168|-6858|V|
+sPodilsk||UA||4775|2953|V|
+sPoissy||FR||4893|205|V|
+sPokrov||UA||4765|3411|V|
+sPoldasht||IR||3935|4507|V|
+sPolíchni||GR||4067|2295|V|
+sPomigliano d'Arco||IT||4091|1438|V|
+sPontal||BR||-2102|-4804|V|
+sPontian Besar||MY||151|10338|V|
+sPorsa||IN||2667|7837|V|
+sPort-Vila||VU||-1774|16831|V|
+sPorta Westfalica||DE||5223|892|V|
+sPortage||US|Indiana|4158|-8718|V|
+sPorteirinha||BR||-1574|-4303|V|
+sPortimão||PT||3714|-854|V|
+sPorto de Moz||BR||-175|-5224|V|
+sPoti||GE||4214|4167|V|
+sPovažská Bystrica||SK||4912|1842|V|
+sPozarevac||RS||4462|2119|V|
+sPratapgarh||IN|Racasthan|2403|7478|V|
+sPrescot||GB||5343|-280|V|
+sPrescott||US||3454|-11247|V|
+sPrescott Valley||US||3461|-11232|V|
+sPresidente Epitácio||BR||-2176|-5212|V|
+sPrijedor||BA||4498|1671|V|
+sPrinceton||US|Florida|2554|-8041|V|
+sPriorka||UA||5051|3046|V|
+sProgreso||MX|Yucatán|2128|-8966|V|
+sProsperidad||ES||4044|-367|V|
+sProtvino||RU||5487|3722|V|
+sPueblo Nuevo El Chivo||VE||896|-7161|V|
+sPuerta Bonita||ES||4038|-374|V|
+sPuerto Píritu||VE||1006|-6504|V|
+sPuerto Real||ES||3653|-619|V|
+sPuerto Varas||CL||-4132|-7299|V|
+sPugachev||RU||5202|4880|V|
+sPujali||IN||2247|8815|V|
+sPuranpur||IN||2851|8015|V|
+sPurna||IN||1918|7703|V|
+sPuteaux||FR||4888|224|V|
+sPuyallup||US||4719|-12229|V|
+sPweto||CD||-847|2890|V|
+sPylaía||GR||4060|2299|V|
+sPyt-Yakh||RU||6075|7286|V|
+sPyu||MM||1848|9644|V|
+sPánuco||MX||2205|-9818|V|
+sPärnu||EE||5839|2450|V|
+sPéhonko||BJ||1023|200|V|
+sPénjamo||MX||2043|-10172|V|
+sPřerov||CZ||4946|1745|V|
+sPacífico||ES||4040|-368|U|
+sPadre Bernardo||BR||-1517|-4828|U|
+sPagalungan||PH|Maguindanao|714|12438|U|
+sPagani||IT||4074|1461|U|
+sPakisaji||ID||-807|11260|U|
+sPalaiseau||FR||4872|225|U|
+sPallappatti||IN||1072|7788|U|
+sPalmeira||BR||-2543|-5001|U|
+sPalmeira das Missões||BR||-2790|-5331|U|
+sPalmeiras de Goiás||BR||-1680|-4993|U|
+sPalmerston||AU|Kuzey Toprakları|-1249|13098|U|
+sPalotina||BR||-2428|-5384|U|
+sPamban||IN||928|7921|U|
+sPanadura||LK||671|7990|U|
+sPanarukan||ID||-770|11392|U|
+sPanatina||SB||-943|16001|U|
+sPandaan||ID||-765|11269|U|
+sPandharkawada||IN||2002|7855|U|
+sPanguipulli||CL||-3964|-7233|U|
+sPangururan||ID||261|9870|U|
+sPanjakent||TJ||3950|6761|U|
+sPankshin||NG||933|944|U|
+sPapenburg||DE||5308|742|U|
+sPapendrecht||NL||5183|469|U|
+sPappinissheri||IN||1196|7534|U|
+sParaipaba||BR||-344|-3915|U|
+sParaiso||PH||1088|12336|U|
+sParambu||BR||-621|-4069|U|
+sParassala||IN||834|7715|U|
+sParc-Extension||CA||4553|-7363|U|
+sParis 03 Temple||FR||4886|236|U|
+sParis 08 Élysée||FR||4888|232|U|
+sParkersburg||US||3927|-8156|U|
+sParkland||US|Florida|2631|-8024|U|
+sParkville||US|Maryland|3938|-7654|U|
+sParkwoods-Donalda||CA||4376|-7933|U|
+sParnarama||BR||-568|-4309|U|
+sParramatta||AU||-3382|15100|U|
+sParras de la Fuente||MX||2544|-10218|U|
+sParur||IN||1015|7623|U|
+sPasan||IN|Chhattisgarh|2284|8220|U|
+sPasing||DE||4814|1146|U|
+sPatratu||IN||2367|8530|U|
+sPau dos Ferros||BR||-611|-3820|U|
+sPavlovskaya||RU||4614|3979|U|
+sPavugada||IN||1410|7728|U|
+sPaxtaobod||UZ||4093|7250|U|
+sPaz de Ariporo||CO||588|-7189|U|
+sPašilaičiai||LT||5473|2522|U|
+sPeachtree City||US||3340|-8460|U|
+sPedana||IN||1626|8114|U|
+sPeixoto de Azevedo||BR||-1022|-5498|U|
+sPekan||MY||348|10340|U|
+sPekin||US||4057|-8964|U|
+sPenalva||BR||-329|-4517|U|
+sPeng Siang||SG||138|10374|U|
+sPenha||BR||-2677|-4865|U|
+sPenticton||CA||4948|-11959|U|
+sPerumanna||IN||1125|7589|U|
+sPerunad||IN||895|7664|U|
+sPeruvallur||IN||1110|7593|U|
+sPetersburg||US||3723|-7740|U|
+sPetrich||BG||4140|2321|U|
+sPetrolândia||BR|Pernambuco|-898|-3822|U|
+sPetrovsk||RU|Saratov Oblastı|5231|4539|U|
+sPihani||IN||2762|8020|U|
+sPikesville||US||3937|-7672|U|
+sPila||PH||1423|12136|U|
+sPilar||PY||-2686|-5831|U|
+sPilczyce-Kozanów-Popowice Północne||PL||5113|1698|U|
+sPililla||PH||1449|12131|U|
+sPilão Arcado||BR||-1000|-4248|U|
+sPimenta Bueno||BR||-1167|-6119|U|
+sPindaré-Mirim||BR||-361|-4534|U|
+sPinerolo||IT||4489|733|U|
+sPingkai||CN||2843|10900|U|
+sPingtan||CN||2985|10588|U|
+sPioltello||IT||4550|933|U|
+sPiombino||IT||4293|1053|U|
+sPires do Rio||BR||-1730|-4828|U|
+sPirgaaj||BD||2586|8836|U|
+sPiro||IN||2533|8440|U|
+sPirzadaguda||IN||1739|7859|U|
+sPiskent||UZ||4090|6935|U|
+sPitanga||BR||-2476|-5176|U|
+sPitangueiras||BR||-2101|-4822|U|
+sPitoa||CM||938|1350|U|
+sPivdenne||UA|Odessa Oblastı|4662|3110|U|
+sPivijay||CO||1046|-7462|U|
+sPlainfield||US|Indiana|3970|-8640|U|
+sPlayas||EC||-263|-8039|U|
+sPleasant Hill||US|Kaliforniya|3795|-12206|U|
+sPleebo City||LR||459|-767|U|
+sPoconé||BR||-1626|-5662|U|
+sPodaturpet||IN||1328|7949|U|
+sPodil||UA|Poltava Oblastı|4960|3459|U|
+sPodili||IN||1561|7961|U|
+sPodujeva||XK||4291|2119|U|
+sPointe-Claire||CA||4545|-7382|U|
+sPojuca||BR||-1243|-3833|U|
+sPolice||PL||5355|1457|U|
+sPombal||BR||-677|-3780|U|
+sPomerode||BR||-2674|-4918|U|
+sPompéu||BR||-1922|-4494|U|
+sPonneri||IN||1334|8019|U|
+sPontal do Paraná||BR||-2567|-4851|U|
+sPontault-Combault||FR||4880|261|U|
+sPonte Vedra Beach||US||3024|-8139|U|
+sPontevedra||AR||-3475|-5870|U|
+sPontoise||FR||4905|210|U|
+sPontypool||GB||5170|-304|U|
+sPontypridd||GB||5160|-334|U|
+sPorsgrunn||NO||5914|966|U|
+sPort Alfred||ZA||-3359|2688|U|
+sPortadown||GB||5442|-644|U|
+sPorto União||BR||-2624|-5108|U|
+sPortão||BR||-2970|-5124|U|
+sPosorja||EC||-271|-8025|U|
+sPosse||BR||-1409|-4637|U|
+sPost Falls||US||4772|-11695|U|
+sPostmasburg||ZA||-2833|2307|U|
+sPoughkeepsie||US||4170|-7392|U|
+sPoço Redondo||BR||-980|-3768|U|
+sPrachin Buri||TH||1405|10137|U|
+sPrachuap Khiri Khan||TH||1182|9978|U|
+sPradl||AT||4727|1142|U|
+sPrado||BR||-1734|-3922|U|
+sPrainha||BR||-180|-5348|U|
+sPrattville||US||3246|-8646|U|
+sPraya||ID||-871|11627|U|
+sPresidente Figueiredo||BR||-203|-6002|U|
+sPresidente Venceslau||BR||-2188|-5184|U|
+sPrestea||GH||543|-214|U|
+sPreston||AU||-3775|14502|U|
+sPrestwich||GB||5353|-228|U|
+sPrey Veng||KH||1149|10533|U|
+sPrimorsko-Akhtarsk||RU||4605|3818|U|
+sPrince Albert||CA||5320|-10577|U|
+sPrivolzhskiy||RU||5141|4605|U|
+sPromissão||BR||-2154|-4986|U|
+sPuebloviejo||CO||1099|-7428|U|
+sPuente-Genil||ES||3739|-477|U|
+sPuerto Cabezas|bilwi|NI||1404|-8339|U|
+sPuerto Cumarebo||VE||1149|-6935|U|
+sPuerto Iguazú||AR||-2560|-5457|U|
+sPuerto Rico||CO||191|-7516|U|
+sPuerto Wilches||CO||735|-7390|U|
+sPuerto de la Cruz||ES||2842|-1655|U|
+sPuerto del Rosario||ES||2850|-1386|U|
+sPulgaon||IN||2072|7832|U|
+sPullman||US||4673|-11718|U|
+sPundri||IN||2976|7656|U|
+sPunta de Piedras||VE||1090|-6410|U|
+sPuntarenas||CR||998|-8484|U|
+sPuqiakeqi||CN||3732|7971|U|
+sPuraini||IN||2514|8698|U|
+sPuruándiro||MX||2009|-10152|U|
+sPuthenvelikara||IN||1019|7625|U|
+sPuthuppariyaram||IN||1081|7663|U|
+sPuzhal||IN||1316|8020|U|
+sPuzhathi||IN||1190|7539|U|
+sPyawbwe||MM||2059|9605|U|
+sPápa||HU||4733|1747|U|
+sPérigueux||FR||4519|71|U|
+sPórticos de San Antonio||MX||3244|-11703|U|
+sPříbram||CZ||4969|1401|U|
+sTi Port-de-Paix|port de paix|HT||1993|-7283|U|
+sPabellón de Arteaga||MX||2215|-10228|T|
+sPacasmayo||PE||-740|-7957|T|
+sPachor||IN||2371|7673|T|
+sPaciran||ID||-688|11238|T|
+sPaete||PH||1436|12148|T|
+sPakridayal||IN||2656|8505|T|
+sPakwach||UG||246|3150|T|
+sPalavakkam||IN||1295|8026|T|
+sPalkonda||IN||1860|8376|T|
+sPallanza-Intra-Suna||IT||4594|857|T|
+sPallikunnu||IN||1189|7536|T|
+sPallippatti||IN||1194|7840|T|
+sPallipuram||IN||976|7636|T|
+sPalmar de Varela||CO||1074|-7475|T|
+sPanagar||IN||2329|8000|T|
+sPanakkudi||IN||832|7758|T|
+sPanauti||NP|Bagmati Zon|2758|8551|T|
+sPanayattur Vadakkumbhagam||IN||895|7662|T|
+sPandacaqui||PH||1517|12065|T|
+sPandua||IN||2307|8829|T|
+sPangil||PH||1440|12147|T|
+sPangkalan Brandan||ID||402|9828|T|
+sPanglong||MM||2410|9831|T|
+sPanipat Taraf Rajputan||IN||2936|7694|T|
+sPanjim||CN||4401|8142|T|
+sPanorama Hills||CA||5115|-11408|T|
+sPapeete||PF||-1753|-14957|T|
+sParabiago||IT||4556|895|T|
+sParadise||US|Kaliforniya|3976|-12162|T|
+sParagould||US||3606|-9050|T|
+sParamonga||PE||-1067|-7783|T|
+sParamus||US||4094|-7408|T|
+sParanatinga||BR||-1443|-5405|T|
+sParangipettai||IN||1149|7976|T|
+sParaparaumu||NZ||-4092|17502|T|
+sParatinga||BR||-1269|-4318|T|
+sPardi||IN||2051|7295|T|
+sParipiranga||BR||-1069|-3786|T|
+sParis 04 Hôtel-de-Ville||FR||4886|235|T|
+sParit Buntar||MY||513|10049|T|
+sParral||CL||-3614|-7183|T|
+sPartille||SE||5774|1211|T|
+sPartinico||IT||3805|1312|T|
+sPasan||IN|Madhya Pradeş|2316|8193|T|
+sPasargad||IR||3020|5318|T|
+sPasighat||IN||2807|9533|T|
+sPaso Robles||US||3563|-12069|T|
+sPassira||BR||-800|-3558|T|
+sPathardi||IN||1917|7517|T|
+sPathirappally||IN||954|7632|T|
+sPatigi||NG||873|576|T|
+sPatran||IN||2996|7605|T|
+sPattambi||IN||1080|7618|T|
+sPaty do Alferes||BR||-2243|-4342|T|
+sPauk Kone||MM||1695|9615|T|
+sPaung||MM||1662|9746|T|
+sPauri||IN||3015|7878|T|
+sPaveh||IR||3504|4636|T|
+sPavlovsk||RU|Voronej Oblastı|5045|4012|T|
+sPawayan||IN||2807|8010|T|
+sPayakaraopeta||IN||1737|8257|T|
+sPayathonzu||MM||1532|9839|T|
+sPaço de Arcos||PT||3870|-929|T|
+sPearl||US||3227|-9013|T|
+sPedras de Fogo||BR||-740|-3512|T|
+sPedro Betancourt||CU||2273|-8129|T|
+sPeliyagoda||LK||697|7988|T|
+sPenaranda||PH||1535|12100|T|
+sPennsport||US||3993|-7515|T|
+sPereiaslav||UA||5007|3145|T|
+sPeriyanayakkanpalaiyam||IN||1115|7695|T|
+sPermatang Kuching||MY||546|10038|T|
+sPerry Hall||US||3941|-7646|T|
+sPerumbavoor||IN||1011|7647|T|
+sPerumpavur||IN||1012|7648|T|
+sPetershagen||DE|Kuzey Ren-Vestfalya|5238|897|T|
+sPetrovskaya||RU|Moskova Oblastı|5555|3778|T|
+sPfungstadt||DE||4981|860|T|
+sPhulera||IN||2687|7524|T|
+sPhuntsholing||BT||2685|8939|T|
+sPichanal||AR||-2332|-6422|T|
+sPiecki-Migowo||PL||5436|1858|T|
+sPierrefitte-sur-Seine||FR||4897|236|T|
+sPiešťany||SK||4859|1783|T|
+sPilani||IN||2837|7560|T|
+sPilar do Sul||BR||-2381|-4772|T|
+sPilón||CU||1991|-7732|T|
+sPinar de Chamartín||ES||4048|-367|T|
+sPind Dadan Khan||PK||3259|7304|T|
+sPineda de Mar||ES||4163|269|T|
+sPingshan||CN|Çongçing|3010|10742|T|
+sPinhão||BR|Paraná|-2570|-5166|T|
+sPinotepa Nacional||MX||1634|-9805|T|
+sPiracaia||BR||-2305|-4636|T|
+sPiracuruca||BR||-393|-4171|T|
+sPiraju||BR||-2319|-4938|T|
+sPirapozinho||BR||-2228|-5150|T|
+sPiravam||IN||987|7650|T|
+sPiraí||BR||-2263|-4390|T|
+sPirenópolis||BR||-1585|-4896|T|
+sPiri||AO||-853|1444|T|
+sPirthipur||IN||2521|7875|T|
+sPiscinola||IT||4089|1423|T|
+sPita||GN||1106|-1239|T|
+sPitangui||BR||-1968|-4489|T|
+sPiton Saint-Leu||RE||-2122|5532|T|
+sPitou||TW||2390|12048|T|
+sPlainview||US|New York|4078|-7347|T|
+sPlaque||GW||1188|-1562|T|
+sPleasure Ridge Park||US||3815|-8586|T|
+sPlettenberg||DE||5121|787|T|
+sPlum||US||4050|-7975|T|
+sPodil||UA|Kiev|5047|3052|T|
+sPokhvistnevo||RU||5365|5213|T|
+sPoldokhtar||IR||3315|4771|T|
+sPolur||IN||1251|7912|T|
+sPolysayevo||RU||5460|8628|T|
+sPomasqui||EC||-5|-7845|T|
+sPombos||BR||-814|-3540|T|
+sPonmana||IN|Kerala|901|7652|T|
+sPonmundam||IN||1095|7595|T|
+sPop||UZ||4087|7111|T|
+sPopondetta||PG||-877|14823|T|
+sPoranki||IN||1648|8071|T|
+sPort Chester||US||4100|-7367|T|
+sPort Huron||US||4297|-8242|T|
+sPort Moody||CA||4928|-12282|T|
+sPort Richmond||US|Pensilvanya|3999|-7510|T|
+sPortazgo||ES||4039|-365|T|
+sPortishead||GB||5148|-277|T|
+sPorto Belo||BR||-2716|-4855|T|
+sPorto da Folha||BR||-992|-3728|T|
+sPotrerillos||HN||1523|-8796|T|
+sPoykovskiy||RU||6100|7189|T|
+sPoytug||UZ||4090|7224|T|
+sPrairieville||US||3030|-9097|T|
+sPraktiseer||ZA||-2458|3032|T|
+sPrata||BR||-1931|-4892|T|
+sPremià de Mar||ES||4149|237|T|
+sPresidente Tancredo Neves||BR||-1345|-3942|T|
+sPrince Edward||CA||4400|-7725|T|
+sPrinceton||US|New Jersey|4035|-7466|T|
+sPrior Lake||US||4471|-9342|T|
+sProfesor Salvador Mazza||AR||-2205|-6369|T|
+sProkuplje||RS||4323|2159|T|
+sPropriá||BR||-1021|-3684|T|
+sPsie Pole Zawidawie||PL||5115|1711|T|
+sPszczyna||PL||4998|1895|T|
+sPtolemaḯda||GR||4051|2168|T|
+sPuchuan||CN||2470|9857|T|
+sPucón||CL||-3928|-7195|T|
+sPudsey||GB||5380|-166|T|
+sPueblo West||US||3835|-10472|T|
+sPuerto Asís||CO||51|-7650|T|
+sPuerto Boyacá||CO||598|-7459|T|
+sPuerto Colombia||CO||1099|-7495|T|
+sPuerto Escondido||MX||1586|-9707|T|
+sPuerto del Carmen||ES||2892|-1367|T|
+sPulakkod||IN||1131|7595|T|
+sPulupandan||PH||1052|12280|T|
+sPumwani||KE||-128|3685|T|
+sPunaauia||PF||-1763|-14960|T|
+sPunch||IN||3377|7409|T|
+sPurificación||CO||386|-7493|T|
+sPurral||CR||996|-8403|T|
+sPuthuppally||IN||956|7657|T|
+sPuttankulam||IN||881|7672|T|
+sPuvatuparamba||IN||1127|7589|T|
+sPyan Lel Nay Yar Cha Htar Ye||MM||1697|9613|T|
+sPérama||GR||3797|2357|T|
+sPísek||CZ||4931|1415|T|
+sPóvoa de Santa Iria||PT||3886|-906|T|
+sPóvoa de Varzim||PT||4138|-876|T|
+sPô||BF||1117|-114|T|
+sPachgaon||IN||1666|7423|S|
+sPacific Palisades||US|Kaliforniya|3405|-11853|S|
+sPacode||IN||834|7721|S|
+sPadam||IN||3347|7688|S|
+sPadiyanallur||IN||1320|8018|S|
+sPadmanabhapuram||IN||824|7733|S|
+sPaducah||US||3708|-8860|S|
+sPainkulam||IN||826|7717|S|
+sPaiporta||ES||3943|-42|S|
+sPaippad||IN||942|7658|S|
+sPak Phanang||TH||835|10020|S|
+sPakala||IN||1345|7911|S|
+sPakxan||LA||1839|10366|S|
+sPalacio||ES||4042|-371|S|
+sPalafrugell||ES||4192|316|S|
+sPalai||IN||971|7668|S|
+sPalavansathu||IN||1289|7913|S|
+sPalayan|palayan city|PH||1554|12108|S|
+sPali||IN|Madhya Pradeş|2336|8104|S|
+sPallandri||PK||3372|7368|S|
+sPallikonda||IN||1291|7894|S|
+sPalm City||US||2717|-8027|S|
+sPalm Springs||US|Florida|2664|-8010|S|
+sPalma di Montechiaro||IT||3719|1377|S|
+sPalmetto Bay||US||2562|-8032|S|
+sPalmira||CU||2224|-8039|S|
+sPalos de Moguer||ES||4040|-369|S|
+sPalwal Rural||IN||2815|7735|S|
+sPampierstad||ZA||-2778|2469|S|
+sPampur||IN||3402|7492|S|
+sPanchla||IN||2254|8814|S|
+sPando||UY||-3472|-5596|S|
+sPanelas||BR||-866|-3601|S|
+sPanghai||CN||2673|10806|S|
+sPanniyannur||IN||1175|7558|S|
+sPantheeramkavu||IN||1123|7585|S|
+sPaonta Sahib||IN||3044|7762|S|
+sPaosha||CN||3372|10568|S|
+sPapalotla||MX||1917|-9820|S|
+sPappakurichchi||IN||1081|7875|S|
+sPara||CI||552|-733|S|
+sParadise||CA||4753|-5288|S|
+sParaguaçu||BR||-2155|-4574|S|
+sParamathi Velur||IN||1119|7796|S|
+sParaopeba||BR||-1927|-4440|S|
+sParelhas||BR||-669|-3666|S|
+sParis||US|Teksas|3366|-9556|S|
+sPariyapuram||IN||1102|7587|S|
+sPark Forest||US||4149|-8767|S|
+sPark Way||BR||-1591|-4794|S|
+sParque das Nações||PT||3877|-910|S|
+sPasadena||US|Maryland|3912|-7657|S|
+sPascagoula||US||3037|-8856|S|
+sPasinler||TR|Erzurum|3998|4167|S|
+sPatarrá||CR||988|-8404|S|
+sPathum Thani||TH||1401|10053|S|
+sPatos Fshat||AL||4064|1965|S|
+sPatterson||US|Kaliforniya|3747|-12113|S|
+sPattiyurgramam||IN||918|7650|S|
+sPatur||IN||2046|7694|S|
+sPatzicía||GT||1463|-9093|S|
+sPawgan||MM||1691|9610|S|
+sPawni||IN||2079|7964|S|
+sPaxtakor Shahri||UZ||4031|6796|S|
+sPayshamba Shahri||UZ||4001|6623|S|
+sPazarcık||TR|Kahramanmaraş|3749|3730|S|
+sPedra||BR||-850|-3694|S|
+sPedra Azul||BR||-1601|-4130|S|
+sPedro Canário||BR||-1803|-4015|S|
+sPedro Carbo||EC||-182|-8023|S|
+sPedro Meoqui||MX||2827|-10548|S|
+sPedro do Rosário||BR||-297|-4535|S|
+sPeekskill||US||4129|-7392|S|
+sPehladpur Bangar||IN||2875|7708|S|
+sPekan Nenas||MY||151|10351|S|
+sPelham||US|Alabama|3329|-8681|S|
+sPenarth||GB||5144|-317|S|
+sPenja||CM||464|968|S|
+sPenugonda||IN||1665|8175|S|
+sPepa||CD||-770|2978|S|
+sPeravurani||IN||1029|7920|S|
+sPerdões||BR||-2109|-4509|S|
+sPereira Barreto||BR||-2064|-5111|S|
+sPerevalsk||UA||4844|3883|S|
+sPerico||CU||2277|-8102|S|
+sPeringat||MY||603|10228|S|
+sPerrysburg||US||4156|-8363|S|
+sPerundurai||IN||1128|7759|S|
+sPetatlán||MX||1754|-10127|S|
+sPethapur||IN||2326|7267|S|
+sPetit-Bourg||GP||1619|-6159|S|
+sPetrila||RO||4545|2342|S|
+sPezinok||SK||4829|1727|S|
+sPfaffenhofen an der Ilm||DE||4853|1150|S|
+sPhanat Nikhom||TH||1345|10118|S|
+sPhillaur||IN||3102|7579|S|
+sPhomolong||ZA||-2801|2708|S|
+sPhu Quy||VN||1052|10893|S|
+sPhulpur||IN|Uttar Pradeş|2555|8209|S|
+sPhumi Tnaot||KH||1295|10457|S|
+sPhumi Veal Tonsay||KH||1170|10458|S|
+sPhuoc An||VN||1271|10830|S|
+sPianjiao||CN||2602|10058|S|
+sPiastów||PL||5218|2084|S|
+sPicnic Point-North Lynnwood||US||4786|-12229|S|
+sPico Truncado||AR||-4680|-6796|S|
+sPikalevo||RU||5952|3417|S|
+sPilar de la Horadada||ES||3787|-79|S|
+sPinamungahan||PH||1027|12358|S|
+sPindoretama||BR||-403|-3830|S|
+sPindwara||IN||2480|7306|S|
+sPinhal Novo||PT||3863|-891|S|
+sPinhalzinho||BR|Santa Catarina|-2685|-5299|S|
+sPinheiral||BR||-2251|-4400|S|
+sPinheiros||BR|Espírito Santo|-1837|-4021|S|
+sPinillos||CO||892|-7447|S|
+sPio||PH||1505|12052|S|
+sPio XII||BR||-383|-4515|S|
+sPipri||IN|Maharaştra|1979|7554|S|
+sPipri||IN|Maharaştra|2079|7859|S|
+sPiracanjuba||BR||-1730|-4902|S|
+sPirajuí||BR||-2200|-4946|S|
+sPiranhas||BR|Alagoas|-962|-3776|S|
+sPiraí do Sul||BR||-2453|-4995|S|
+sPirgos|pyrgos|GR||3768|2144|S|
+sPishin||PK||3058|6699|S|
+sPisochyn||UA||4995|3610|S|
+sPissila||BF||1316|-82|S|
+sPiteå||SE||6532|2148|S|
+sPitrufquén||CL||-3899|-7264|S|
+sPitsea||GB||5156|51|S|
+sPiúma||BR||-2084|-4072|S|
+sPlanadas||CO||320|-7565|S|
+sPlanalto||BR|Bahia|-1467|-4047|S|
+sPlayas del Rosario||MX||1785|-9293|S|
+sPlymstock||GB||5036|-409|S|
+sPodunajské Biskupice||SK||4813|1721|S|
+sPoggibonsi||IT||4347|1115|S|
+sPoggioreale||IT||4087|1429|S|
+sPokaran||IN||2692|7192|S|
+sPolasara||IN||1969|8481|S|
+sPolichalur||IN||1299|8014|S|
+sPolkowice||PL||5150|1607|S|
+sPomezia||IT||4167|1250|S|
+sPompei||IT||4075|1450|S|
+sPonca City||US||3671|-9709|S|
+sPonda||IN||1540|7402|S|
+sPonedera||CO||1064|-7475|S|
+sPonta de Pedras||BR||-139|-4887|S|
+sPontbuiten||SR||579|-5521|S|
+sPonteareas||ES||4217|-850|S|
+sPontinha||PT||3877|-920|S|
+sPooler||US||3212|-8125|S|
+sPoppenbüttel||DE||5366|1008|S|
+sPorac||PH||1507|12054|S|
+sPort Hueneme||US||3415|-11920|S|
+sPorta||ES||4143|218|S|
+sPortalegre||PT||3929|-743|S|
+sPortlaoise||IE||5303|-730|S|
+sPorto Calvo||BR||-904|-3540|S|
+sPorto Franco||BR||-634|-4740|S|
+sPorto Sant'Elpidio||IT||4325|1376|S|
+sPorto Torres||IT||4083|841|S|
+sPorto de Mós||PT|Faro|3709|-868|S|
+sPortsmouth||US|New Hampshire|4308|-7076|S|
+sPosillipo||IT||4081|1420|S|
+sPosto da Mata||BR||-1789|-3986|S|
+sPottaneri Nallakavundanpatti||IN||1180|7786|S|
+sPotters Bar||GB||5169|-18|S|
+sPottstown||US||4025|-7565|S|
+sPoukham Un||SN||1436|-1641|S|
+sPout||SN||1477|-1706|S|
+sPoxoréu||BR||-1584|-5439|S|
+sPoço Verde||BR||-1071|-3818|S|
+sPrachin Buri Town||TH||1405|10137|S|
+sPrairie Village||US||3899|-9463|S|
+sPrantij||IN||2344|7284|S|
+sPrichard||US||3074|-8808|S|
+sPriego de Córdoba||ES||3744|-420|S|
+sPrigen||ID||-768|11262|S|
+sPrimer Ensanche||ES||4281|-165|S|
+sProvidenciales||TC||2178|-7225|S|
+sPrudnik||PL||5032|1757|S|
+sPruszcz Gdański||PL||5426|1864|S|
+sPrzymorze Wielkie||PL||5441|1860|S|
+sPugalur||IN||1107|7802|S|
+sPukekohe East|pukekohe|NZ||-3720|17495|S|
+sPukhrayan||IN||2622|7984|S|
+sPulu||CN||2982|10616|S|
+sPunahana||IN||2786|7720|S|
+sPunakha||BT||2759|8988|S|
+sPundong||ID||-795|11035|S|
+sPurwa||IN||2646|8077|S|
+sPurépero de Echáiz||MX||1991|-10201|S|
+sPushkar||IN||2649|7455|S|
+sPushun||CN||3047|10760|S|
+sPuthencruz||IN||998|7641|S|
+sPutignano||IT||4085|1712|S|
+sPutten||NL||5226|561|S|
+sPuyo||EC||-149|-7800|S|
+sPão de Açúcar||BR||-975|-3744|S|
+sPéfki||GR||3806|2379|S|
+sPérez||AR||-3300|-6077|S|
+sPłońsk||PL||5262|2038|S|
+sTbeng Meanchey|phnom tbeng meanchey|KH||1381|10498|S|
+sPacaraima||BR||443|-6115|R|
+sPace||US||3060|-8716|R|
+sPachino||IT||3672|1509|R|
+sPacol||PH||1045|12282|R|
+sPad Idan||PK||2677|6830|R|
+sPadampur||IN|Racasthan|2971|7363|R|
+sPadua||CO||513|-7514|R|
+sPahasu||IN||2817|7806|R|
+sPaiján||PE||-773|-7930|R|
+sPaikeqi||CN||3855|7721|R|
+sPaillaco||CL||-4007|-7288|R|
+sPainesville||US||4172|-8125|R|
+sPaka||MY||464|10344|R|
+sPakistan Employees Cooperative Housing Society||PK||2487|6706|R|
+sPaks||HU||4662|1886|R|
+sPalabana||ZM||-1545|2853|R|
+sPalaiyampatti||IN||954|7810|R|
+sPalakkodu||IN||1231|7807|R|
+sPalamós||ES||4185|313|R|
+sPalanga||LT||5592|2107|R|
+sPalappallam||IN||821|7725|R|
+sPalayad||IN||1155|7563|R|
+sPalazzolo sull'Oglio||IT||4560|989|R|
+sPalda||IN||2268|7589|R|
+sPalencia||GT||1467|-9036|R|
+sPalestine||US||3176|-9563|R|
+sPalisades Park||US||4085|-7400|R|
+sPalm River-Clair Mel||US||2792|-8238|R|
+sPalm Valley||US||3018|-8139|R|
+sPalma del Río||ES||3770|-528|R|
+sPalmas de Monte Alto||BR||-1427|-4316|R|
+sPalmeirândia||BR||-265|-4490|R|
+sPalmer||US|Massachusetts|4216|-7233|R|
+sPalmi||IT||3836|1585|R|
+sPalmital||BR|São Paulo|-2279|-5022|R|
+sPalo del Colle||IT||4106|1670|R|
+sPalugal||IN||835|7719|R|
+sPampa||US||3554|-10096|R|
+sPamuru||IN||1510|7941|R|
+sPanagyurishte||BG||4250|2419|R|
+sPancas||BR||-1923|-4085|R|
+sPanlong||CN|Çongçing|3064|10785|R|
+sPapanduva||BR||-2637|-5014|R|
+sPapar||MY||573|11593|R|
+sPapillion||US||4115|-9604|R|
+sParaibano||BR||-643|-4398|R|
+sParaisópolis||BR||-2255|-4578|R|
+sParamirim||BR||-1344|-4224|R|
+sParanapanema||BR||-2339|-4872|R|
+sParanda||IN||1826|7546|R|
+sParavai||IN||996|7807|R|
+sParchim||DE||5343|1185|R|
+sParedes||PT||4120|-833|R|
+sParichhatgarh||IN||2898|7793|R|
+sPariquera-Açu||BR||-2472|-4788|R|
+sParis 02 Bourse||FR||4887|234|R|
+sPariyaram||IN||1206|7532|R|
+sPark View||US||3893|-7702|R|
+sParma Heights||US||4139|-8176|R|
+sParnamirim||BR|Pernambuco|-809|-3958|R|
+sParque Industrial Ciudad Mitras||MX||2579|-10045|R|
+sParsian||IR||2721|5304|R|
+sPartizánske||SK||4863|1838|R|
+sPascoe Vale||AU||-3773|14493|R|
+sPastavy||BY||5512|2683|R|
+sPasthal||IN||1982|7273|R|
+sPastos Bons||BR||-660|-4408|R|
+sPataudi||IN||2833|7678|R|
+sPatharia||IN|Madhya Pradeş|2390|7919|R|
+sPatiriyat||IN||1185|7551|R|
+sPatnagarh||IN||2071|8313|R|
+sPattan||IN||3416|7456|R|
+sPattyam||IN||1179|7556|R|
+sPatuvilayi||IN||1187|7552|R|
+sPauini||BR||-771|-6698|R|
+sPaulistana||BR||-814|-4115|R|
+sPaulo Ramos||BR||-445|-4524|R|
+sPayson||US|Utah|4004|-11173|R|
+sPeacehaven||GB||5079|-1|R|
+sPedra Preta||BR||-1662|-5447|R|
+sPedroso||PT||4141|-875|R|
+sPelabuhan Klang||MY||300|10139|R|
+sPelahiivka||UA||4811|3861|R|
+sPennadam||IN||1140|7924|R|
+sPenukonda||IN||1408|7759|R|
+sPenzance||GB||5012|-554|R|
+sPeraía||GR||4050|2293|R|
+sPerdriel||AR||-3307|-6889|R|
+sPerinjanam||IN||1031|7615|R|
+sPeritoró||BR||-438|-4433|R|
+sPertuis||FR||4369|550|R|
+sPeshtera||BG||4203|2430|R|
+sPeterhead||GB||5751|-178|R|
+sPeterlee||GB||5476|-134|R|
+sPeto||MX||2013|-8892|R|
+sPetrovsk-Zabaykalski|petrovsk zabaykal skiy;petrovsk zabaykalsky|RU||5128|10885|R|
+sPetworth||US||3895|-7702|R|
+sPfullingen||DE||4846|923|R|
+sPhak Hai||TH||1446|10037|R|
+sPhalauda||IN||2919|7783|R|
+sPhan Thong||TH||1347|10109|R|
+sPhayao||TH||1919|9988|R|
+sPhibun Mangsahan||TH||1524|10523|R|
+sPiatã||BR||-1315|-4177|R|
+sPicassent||ES||3936|-46|R|
+sPichor||IN||2518|7819|R|
+sPickerington||US||3988|-8275|R|
+sPicuí||BR||-651|-3635|R|
+sPidhorodnye||UA||4857|3510|R|
+sPiedade||PT||3867|-916|R|
+sPietrasanta||IT||4396|1023|R|
+sPijnacker||NL||5202|443|R|
+sPilaitė||LT||5470|2518|R|
+sPilar||AR|Córdoba eyaleti|-3168|-6388|R|
+sPimlico||GB||5149|-14|R|
+sPinahat||IN||2688|7838|R|
+sPindobaçu||BR||-1074|-4036|R|
+sPinecrest||US||2567|-8031|R|
+sPinner||GB||5159|-38|R|
+sPinole||US||3800|-12230|R|
+sPionki||PL||5148|2145|R|
+sPiqua||US||4014|-8424|R|
+sPiranvadi||IN||1580|7448|R|
+sPirané||AR||-2573|-5911|R|
+sPirapora do Bom Jesus||BR||-2340|-4700|R|
+sPirita||EE||5947|2484|R|
+sPirkkala||FI||6146|2363|R|
+sPisz||PL||5363|2181|R|
+sPitt Meadows||CA||4922|-12269|R|
+sPittsburg||US|Kansas|3741|-9470|R|
+sPitäjänmäki||FI||6022|2486|R|
+sPizarro||CO||495|-7737|R|
+sPlacas||BR||-387|-5422|R|
+sPlaine du Var||FR||4368|720|R|
+sPlainview||US|Teksas|3418|-10171|R|
+sPlaisance-du-Touch||FR||4357|130|R|
+sPlattsburgh||US||4470|-7345|R|
+sPleasant Plains||US||3893|-7703|R|
+sPleasant Prairie||US||4255|-8793|R|
+sPleasantville||US|New Jersey|3939|-7452|R|
+sPljevlja||ME||4336|1936|R|
+sPloemeur||FR||4774|-343|R|
+sPlunge||LT||5591|2184|R|
+sPodporozh'ye||RU||6091|3416|R|
+sPoggiomarino||IT||4080|1454|R|
+sPoint Fortin||TT||1017|-6168|R|
+sPoint Pleasant||US||4008|-7407|R|
+sPokok Sena||MY||617|10052|R|
+sPolohy||UA||4748|3625|R|
+sPolonne||UA||5012|2751|R|
+sPolonuevo||CO||1078|-7485|R|
+sPompéia||BR||-2211|-5017|R|
+sPonta Delgada||PT||3774|-2567|R|
+sPontalina||BR||-1752|-4945|R|
+sPontarlier||FR||4690|636|R|
+sPontedera||IT||4366|1063|R|
+sPonto Novo||BR||-1086|-4013|R|
+sPopasna||UA||4863|3837|R|
+sPoperinge||BE||5085|273|R|
+sPort Alberni||CA||4924|-12480|R|
+sPort Angeles||US||4812|-12343|R|
+sPort Colborne||CA||4290|-7923|R|
+sPorta Palazzo||IT||4508|768|R|
+sPorte Saint-Martin||FR||4887|236|R|
+sPorto Real||BR||-2242|-4429|R|
+sPorto Real do Colégio||BR||-1019|-3684|R|
+sPortslade||GB||5084|-22|R|
+sPortsmouth||US|Ohio|3873|-8300|R|
+sPotim||BR||-2284|-4525|R|
+sPotirendaba||BR||-2104|-4938|R|
+sPottanur||IN||1111|7799|R|
+sPoulton-le-Fylde||GB||5383|-298|R|
+sPovorino||RU||5120|4225|R|
+sPowai||IN||1912|7290|R|
+sPozzallo||IT||3673|1485|R|
+sPradolongo||ES||4038|-371|R|
+sPrenzlau||DE||5332|1386|R|
+sPresidente Getúlio||BR||-2705|-4962|R|
+sPresidente Médici||BR||-1118|-6190|R|
+sPresidente Olegário||BR||-1842|-4642|R|
+sPrestatyn||GB||5334|-341|R|
+sPrimero de Enero||CU||2195|-7843|R|
+sPrincesa Isabel||BR||-774|-3799|R|
+sPriozersk||RU||6104|3014|R|
+sPriyutovo||RU||5390|5393|R|
+sProletarsk||RU||4670|4172|R|
+sProtaras||CY||3501|3406|R|
+sProvenals del Poblenou||ES||4141|220|R|
+sPruzhany||BY||5255|2445|R|
+sPrzedmieście Oławskie||PL||5110|1705|R|
+sPtuj||SI||4642|1587|R|
+sPuchheim||DE||4815|1135|R|
+sPudunagaram||IN||1068|7668|R|
+sPudupattanam||IN||1251|8015|R|
+sPudussery West||IN||1079|7673|R|
+sPueblo Nuevo||MX|Durango|2338|-10537|R|
+sPueblo Nuevo||VE||1195|-6992|R|
+sPuente de Ixtla||MX||1861|-9932|R|
+sPuerto Carreño||CO||619|-6748|R|
+sPuerto El Triunfo||SV||1328|-8855|R|
+sPuerto Leguízamo||CO||-19|-7478|R|
+sPuerto Natales||CL||-5173|-7251|R|
+sPuerto San José||GT||1392|-9082|R|
+sPulai||MY||565|10090|R|
+sPuliyankannu||IN||1294|7931|R|
+sPulwama||IN||3387|7490|R|
+sPunchbowl||AU||-3393|15105|R|
+sPunjai Puliyampatti||IN||1135|7717|R|
+sPunnayur||IN||1065|7600|R|
+sPunta Gorda||US||2693|-8205|R|
+sPunta Gorda Isles||US||2692|-8208|R|
+sPurranque||CL||-4091|-7316|R|
+sPushchino||RU||5483|3761|R|
+sPushkino||AZ||3946|4854|R|
+sPuzi||CN|Çongçing|2963|10833|R|
+sPuçol||ES||3962|-30|R|
+sPułtusk||PL||5270|2108|R|
+sPyatykhatky||UA||4841|3371|R|
+sPyskowice||PL||5040|1863|R|
+sPájara||ES||2835|-1411|R|
+sPélézi||CI||728|-681|R|
+sPüttlingen||DE||4929|689|R|
+sPa||BF||1267|-395|Q|
+sPa Sang||TH||1853|9894|Q|
+sPachchal||IN||1251|7856|Q|
+sPacho||CO||513|-7416|Q|
+sPachperwa||IN||2751|8264|Q|
+sPacific Grove||US||3662|-12192|Q|
+sPacific Pines||AU||-2794|15331|Q|
+sPadampur||IN|Orissa|2100|8306|Q|
+sPadang Besar||MY||638|10030|Q|
+sPadegan-e Manjil||IR||3674|4942|Q|
+sPadmapur||IN||2100|8307|Q|
+sPadre Paraíso||BR||-1707|-4148|Q|
+sPailin||KH||1285|10261|Q|
+sPailitas||CO||896|-7362|Q|
+sPaipu||CN||1964|10916|Q|
+sPak Tin Estate||HK||2234|11417|Q|
+sPakan||MY||188|11168|Q|
+sPalagiano||IT||4058|1704|Q|
+sPalagonia||IT||3733|1474|Q|
+sPalaiyam||IN||1073|7814|Q|
+sPalangarai||IN||1120|7731|Q|
+sPalaú||MX||2789|-10142|Q|
+sPalera||IN||2502|7923|Q|
+sPallasovka||RU||5005|4689|Q|
+sPalm Beach||AU||-2812|15347|Q|
+sPalmarito Tochapan||MX||1890|-9764|Q|
+sPalmela||PT||3857|-890|Q|
+sPalmers Green||GB||5162|-11|Q|
+sPalmitos||BR||-2707|-5316|Q|
+sPalo||PH||1116|12499|Q|
+sPalos Hills||US||4170|-8782|Q|
+sPamiers||FR||4312|161|Q|
+sPanangad||IN||1027|7617|Q|
+sPandaria||IN||2222|8141|Q|
+sPangkham||MM||2218|9917|Q|
+sPango Aluquém||AO||-871|1446|Q|
+sPanoor||IN||1176|7558|Q|
+sPantai Remis||MY||446|10063|Q|
+sPantelimon||RO||4445|2620|Q|
+sPanth Piplia||IN||2420|7501|Q|
+sPanórama||GR||4059|2303|Q|
+sPaolo VI||IT||4052|1727|Q|
+sPapanasam||IN||1093|7927|Q|
+sPappinivattom||IN||1029|7616|Q|
+sParadise||TT||1065|-6136|Q|
+sParafield Gardens||AU||-3478|13861|Q|
+sParaibuna||BR||-2339|-4566|Q|
+sParalowie||AU||-3476|13861|Q|
+sParaty||BR||-2322|-4471|Q|
+sParede||PT||3869|-935|Q|
+sParets del Vallès||ES||4157|223|Q|
+sPari||BR||-2353|-4662|Q|
+sParis 01 Louvre||FR||4886|234|Q|
+sParit Raja||MY||187|10311|Q|
+sParkside||US||3774|-12249|Q|
+sParkwood Manor||US||4009|-7497|Q|
+sParlier||US||3661|-11953|Q|
+sParole||US||3898|-7654|Q|
+sParopo||ID||287|9852|Q|
+sParvatsar||IN||2689|7477|Q|
+sParvomay||BG||4210|2522|Q|
+sPasaia||ES||4333|-193|Q|
+sPaso de Carrasco||UY||-3486|-5605|Q|
+sPassa Quatro||BR||-2239|-4497|Q|
+sPassagem Franca||BR||-618|-4378|Q|
+sPataskala||US||4000|-8267|Q|
+sPatdi||IN||2320|7179|Q|
+sPathalgaon||IN||2256|8346|Q|
+sPatos||AL||4068|1962|Q|
+sPattamadai||IN||867|7758|Q|
+sPaulino Neves||BR||-272|-4253|Q|
+sPavlovsk||RU|Sankt Petersburg|5968|3043|Q|
+sPaya Lebar||SG||135|10389|Q|
+sPayson||US|Arizona|3423|-11133|Q|
+sPearl River||US||4106|-7402|Q|
+sPebane||MZ||-1726|3814|Q|
+sPecan Grove||US||2963|-9573|Q|
+sPeddanayakkanpalaiyam||IN||1165|7851|Q|
+sPedregal||PA|Chiriqui|838|-8243|Q|
+sPedregulho||BR||-2026|-4748|Q|
+sPeer||BE||5113|546|Q|
+sPekon||MM||1987|9701|Q|
+sPelhřimov||CZ||4943|1522|Q|
+sPelileo||EC||-133|-7855|Q|
+sPendino||IT||4085|1426|Q|
+sPendleton||US||4567|-11879|Q|
+sPengerang||MY||137|10411|Q|
+sPenha de Franca||IN||1552|7384|Q|
+sPeniche||PT||3936|-938|Q|
+sPenicuik||GB||5583|-323|Q|
+sPennagaram||IN||1213|7790|Q|
+sPenonomé||PA||852|-8036|Q|
+sPenrith||GB||5467|-276|Q|
+sPenzberg||DE||4775|1138|Q|
+sPeqin||AL||4105|1975|Q|
+sPeralassery||IN||1183|7548|Q|
+sPerchtoldsdorf||AT||4812|1627|Q|
+sPerdizes||BR|Minas Gerais|-1935|-4729|Q|
+sPereiro||BR||-604|-3846|Q|
+sPeribán de Ramos||MX||1952|-10242|Q|
+sPeriyakottai||IN||1059|7728|Q|
+sPeriyapatti||IN|Tamil Nadu|1121|7815|Q|
+sPerry||US|Georgia|3246|-8373|Q|
+sPerry Vale||GB||5144|-4|Q|
+sPersianovka||RU||4753|3942|Q|
+sPestovo||RU||5859|3580|Q|
+sPetawawa||CA||4589|-7728|Q|
+sPetersberg||DE||5056|971|Q|
+sPetershausen-West||DE||4767|918|Q|
+sPetit Grabo||CI||527|-731|Q|
+sPetitgoa I||CI||612|-671|Q|
+sPetlawad||IN||2301|7480|Q|
+sPetushki||RU||5593|3946|Q|
+sPeçanha||BR||-1855|-4256|Q|
+sPhanom Sarakham||TH||1375|10135|Q|
+sPhaphund||IN||2660|7946|Q|
+sPhek||IN||2567|9450|Q|
+sPhirangipuram||IN||1629|8026|Q|
+sPhoenixville||US||4013|-7551|Q|
+sPhon Charoen||TH||1803|10317|Q|
+sPhu Do||VN||2102|10577|Q|
+sPhu Khiao||TH||1638|10213|Q|
+sPhu Kradueng||TH||1688|10188|Q|
+sPhu Loc||VN|Soc Trang|943|10574|Q|
+sPhum Anlung Vil||KH||1308|10324|Q|
+sPhumi Ampil Leu||KH||1201|10543|Q|
+sPhuoc Hoa||VN||1210|10712|Q|
+sPiancó||BR||-720|-3793|Q|
+sPiazza Armerina||IT||3738|1437|Q|
+sPiaçabuçu||BR||-1041|-3643|Q|
+sPieksämäki||FI||6230|2713|Q|
+sPiera||ES||4152|175|Q|
+sPigüé||AR||-3760|-6241|Q|
+sPilar||PH|Bataan|1466|12057|Q|
+sPimentel||PE||-684|-7993|Q|
+sPinarayi||IN||1180|7548|Q|
+sPinehurst||US|Kuzey Karolina|3520|-7947|Q|
+sPinewood||US||2587|-8022|Q|
+sPinhalzinho||BR|São Paulo|-2278|-4659|Q|
+sPio IX||BR||-684|-4061|Q|
+sPiossasco||IT||4499|746|Q|
+sPiovera||ES||4046|-364|Q|
+sPipili||IN||2011|8583|Q|
+sPipraich||IN||2683|8353|Q|
+sPiquet Carneiro||BR||-580|-3942|Q|
+sPiranga||BR||-2068|-4330|Q|
+sPirapemas||BR||-373|-4422|Q|
+sPiratini||BR||-3145|-5310|Q|
+sPiratininga||BR||-2241|-4913|Q|
+sPiritiba||BR||-1173|-4056|Q|
+sPiriyapatna||IN||1233|7610|Q|
+sPishin||IR||2608|6175|Q|
+sPitimbu||BR||-747|-3481|Q|
+sPiñas||EC||-368|-7968|Q|
+sPlainfield||US|Connecticut|4168|-7192|Q|
+sPlainville||US|Connecticut|4167|-7286|Q|
+sPlast||RU||5437|6081|Q|
+sPlavsk||RU||5371|3729|Q|
+sPlaya del Ingles||ES||2776|-1558|Q|
+sPleasant View||CA||4379|-7934|Q|
+sPleszew||PL||5190|1779|Q|
+sPlumstead||GB||5148|8|Q|
+sPlácido de Castro||BR||-1034|-6719|Q|
+sPochep||RU||5293|3345|Q|
+sPocinhos||BR||-708|-3606|Q|
+sPoděbrady||CZ||5014|1512|Q|
+sPohjois-Hervanta||FI||6145|2385|Q|
+sPoint Breeze||US||3993|-7518|Q|
+sPointe-à-Pitre||GP||1624|-6153|Q|
+sPoio||ES||4245|-869|Q|
+sPok Hong||HK||2238|11420|Q|
+sPokachi||RU||6172|7537|Q|
+sPokola||CG||140|1632|Q|
+sPokrov||RU||5592|3917|Q|
+sPollença||ES||3988|302|Q|
+sPolo Nord||IT||4505|765|Q|
+sPolyarni|polyarnyy;polyarny|RU||6920|3344|Q|
+sPolyarnyye Zori||RU||6737|3250|Q|
+sPombal||PT||3992|-863|Q|
+sPonders End||GB||5164|-5|Q|
+sPonmana||IN|Tamil Nadu|836|7733|Q|
+sPont-à-Celles||BE||5051|437|Q|
+sPont-à-Mousson||FR||4891|606|Q|
+sPontivy||FR||4807|-297|Q|
+sPopeşti-Leordeni||RO||4438|2617|Q|
+sPoplar Bluff||US||3676|-9039|Q|
+sPopovo||BG||4335|2623|Q|
+sPoptún||GT||1633|-8942|Q|
+sPorathissery||IN||1038|7620|Q|
+sPorciúncula||BR||-2096|-4204|Q|
+sPoronaysk||RU||4922|14309|Q|
+sPorriño||ES||4216|-862|Q|
+sPort Hedland||AU||-2031|11861|Q|
+sPort Melbourne||AU||-3784|14494|Q|
+sPort Richmond||US|New York|4063|-7414|Q|
+sPort Washington||US|New York|4083|-7370|Q|
+sPort-de-Bouc||FR||4341|498|Q|
+sPorte Saint-Denis||FR||4887|235|Q|
+sPorteiras||BR||-753|-3912|Q|
+sPorthcawl||GB||5148|-370|Q|
+sPortland||US|Teksas|2788|-9732|Q|
+sPorto Acre||BR||-959|-6753|Q|
+sPorto Empedocle||IT||3729|1352|Q|
+sPorto Grande||BR||71|-5141|Q|
+sPorto San Giorgio||IT||4318|1379|Q|
+sPortogruaro||IT||4578|1284|Q|
+sPortsmouth||US|Rhode Island|4160|-7125|Q|
+sPouso Redondo||BR||-2726|-4993|Q|
+sPozo Almonte||CL||-2026|-6979|Q|
+sPozoblanco||ES||3838|-485|Q|
+sPoço Fundo||BR||-2178|-4596|Q|
+sPoção de Pedras||BR||-475|-4494|Q|
+sPožega||HR||4534|1769|Q|
+sPradópolis||BR||-2136|-4807|Q|
+sPrakhon Chai||TH||1461|10312|Q|
+sPreetz||DE||5424|1028|Q|
+sPresidente Dutra||BR|Bahia|-1130|-4199|Q|
+sPresidente Sarney||BR||-259|-4536|Q|
+sPrestons||AU||-3394|15087|Q|
+sPridonskoy||RU||5168|3907|Q|
+sPrimrose Place||GB||5256|-11|Q|
+sPrince Edward||HK||2232|11418|Q|
+sPrivolzhsk||RU||5738|4129|Q|
+sProgreso||UY||-3467|-5622|Q|
+sProgreso de Alvaro Obregon||MX||2025|-9919|Q|
+sProletar||TJ||4017|6950|Q|
+sPromyshlennaya||RU||5491|8564|Q|
+sProsek||CZ||5012|1451|Q|
+sProspect Heights||US||4210|-8794|Q|
+sProsper||US||3324|-9680|Q|
+sPrunedale||US||3678|-12167|Q|
+sPrzasnysz||PL||5302|2088|Q|
+sPrzeworsk||PL||5006|2249|Q|
+sPréveza||GR||3896|2075|Q|
+sPuchi||CN||3353|10481|Q|
+sPudukkottai||IN|Tamil Nadu|994|7805|Q|
+sPudur||IN|Tamil Nadu|1144|7768|Q|
+sPudusseri||IN||1076|7679|Q|
+sPuebla||MX|Aşağı Kaliforniya|3257|-11535|Q|
+sPuerto Aysén|puerto aisen|CL||-4540|-7269|Q|
+sPuerto Deseado||AR||-4775|-6590|Q|
+sPuerto Esperanza||AR||-2602|-5461|Q|
+sPuerto López||CO||410|-7296|Q|
+sPuerto Rico||AR||-2681|-5502|Q|
+sPuerto Santander||CO||836|-7241|Q|
+sPuerto Triunfo||CO||587|-7464|Q|
+sPujilí||EC||-96|-7870|Q|
+sPully||CH||4651|666|Q|
+sPuma||TZ||-500|3473|Q|
+sPunata||BO||-1754|-6583|Q|
+sPupiales||CO||87|-7764|Q|
+sPupri||IN||2647|8570|Q|
+sPurushottampur||IN||1952|8489|Q|
+sPutaendo||CL||-3263|-7072|Q|
+sPuthur||IN||1049|7628|Q|
+sPutte||BE||5105|463|Q|
+sPuurs||BE||5107|429|Q|
+sPátapo||PE||-673|-7964|Q|
+sPèrèrè||BJ||980|298|Q|
+sPéruwelz||BE||5051|359|Q|
+sPúchov||SK||4912|1833|Q|
+sPüspökladány||HU||4732|2112|Q|
+sDebre|peshkopi|AL||4168|2043|P|
+sPa Daet||TH||1950|9999|P|
+sPacaembu||BR||-2156|-5126|P|
+sPadang Endau||MY||266|10362|P|
+sPaddington||AU|Yeni Güney Galler|-3388|15123|P|
+sPader||UG||288|3309|P|
+sPadstow||AU||-3396|15103|P|
+sPagsangahan||PH||1322|12254|P|
+sPaianía||GR||3796|2385|P|
+sPaipa||CO||578|-7312|P|
+sPakhi Khanauri||IN||2984|7611|P|
+sPalanisettipatti||IN||1000|7746|P|
+sPalese||IT||4115|1677|P|
+sPalestina||CO|Caldas|502|-7563|P|
+sPalestrina||IT||4183|1288|P|
+sPallikere||IN||1241|7504|P|
+sPallíni||GR||3801|2388|P|
+sPalma Campania||IT||4087|1455|P|
+sPalmarejo||CV||1491|-2353|P|
+sPalmares do Sul||BR||-3026|-5051|P|
+sPalmeirais||BR||-598|-4306|P|
+sPalmerston-Little Italy||CA||4366|-7942|P|
+sPalmetto||US||2752|-8257|P|
+sPalmetto Estates||US||2562|-8036|P|
+sPalmira||MX||1888|-9711|P|
+sPalmital||BR|Paraná|-2489|-5220|P|
+sPaloh||MY||219|10320|P|
+sPalos Verdes Estates||US||3380|-11839|P|
+sPama||BF||1125|71|P|
+sPamukova||TR|Sakarya|4051|3017|P|
+sPanchgani||IN||1792|7380|P|
+sPandavarmangalam||IN||915|7788|P|
+sPandhana||IN||2170|7622|P|
+sPanisagar||IN||2425|9215|P|
+sPanjab||AF||3439|6702|P|
+sPanorama||BR||-2136|-5186|P|
+sPantai Cenang||MY||629|9973|P|
+sPaola||IT||3936|1604|P|
+sPapagaios||BR||-1945|-4475|P|
+sPapampeta||IN||1469|7758|P|
+sPapágou||GR||3799|2379|P|
+sParacuellos de Jarama||ES||4050|-353|P|
+sParadera||AW||1254|-7001|P|
+sParadise Valley||US||3353|-11194|P|
+sParanhos||BR||-2389|-5543|P|
+sParaíso do Norte||BR||-2328|-5260|P|
+sParaú||BR||-577|-3710|P|
+sParipueira||BR||-946|-3555|P|
+sParkton||CA||4609|-6480|P|
+sParkway||US||3850|-12146|P|
+sParmonangan||ID||240|9905|P|
+sPasila||FI||6020|2493|P|
+sPaso de los Toros||UY||-3282|-5652|P|
+sPaso del Macho||MX||1897|-9672|P|
+sPasso de Camaragibe||BR||-924|-3549|P|
+sPasso de Torres||BR||-2932|-4972|P|
+sPasteur||FR||4372|728|P|
+sPatan||IN|Madhya Pradeş|2329|7969|P|
+sPatan||IN|Maharaştra|1738|7390|P|
+sPatiali||IN||2769|7900|P|
+sPativilca||PE||-1070|-7778|P|
+sPatong||TH||790|9830|P|
+sPatrocínio Paulista||BR||-2064|-4728|P|
+sPattensen||DE||5226|976|P|
+sPaulpietersburg||ZA||-2742|3082|P|
+sPavlovsk||RU|Altay Cumhuriyeti|5332|8299|P|
+sPawai||IN||2427|8016|P|
+sPayocpoc Sur||PH||1649|12033|P|
+sPazhanji||IN||1069|7605|P|
+sPeabiru||BR||-2391|-5234|P|
+sPechory||RU||5782|2761|P|
+sPecica||RO||4617|2107|P|
+sPedappai||IN||1289|8002|P|
+sPeddaboddepalle||IN||1766|8263|P|
+sPedley||US||3398|-11748|P|
+sPedra Branca do Amapari||BR||78|-5194|P|
+sPedro Afonso||BR||-897|-4817|P|
+sPedro Alexandre||BR||-1001|-3789|P|
+sPedro Velho||BR||-644|-3522|P|
+sPefiné||GW||1187|-1559|P|
+sPegnitz||DE||4975|1154|P|
+sPeißenberg||DE||4780|1107|P|
+sPelawal||IN||2402|8534|P|
+sPelham||US|New Hampshire|4273|-7132|P|
+sPell City||US||3359|-8629|P|
+sPellaro||IT||3802|1565|P|
+sPemagatshel||BT||2704|9140|P|
+sPembroke||CA||4582|-7712|P|
+sPendra||IN||2278|8196|P|
+sPengkalan Chepa||MY||617|10229|P|
+sPennathur||IN|Tamil Nadu|1225|7923|P|
+sPenrith||AU||-3375|15070|P|
+sPenshurst||AU||-3397|15108|P|
+sPeramangalam||IN||1057|7617|P|
+sPerehinske||UA||4881|2419|P|
+sPeresvet||RU||5642|3818|P|
+sPerleberg||DE||5308|1186|P|
+sPerole||IN||1226|7514|P|
+sPerth city centre||AU||-3195|11585|P|
+sPerumahan Negara Panchor||BN||497|11502|P|
+sPervomaysk||RU||5487|4380|P|
+sPervomayskiy||RU|Tambov Oblastı|5325|4029|P|
+sPervomayskiy||RU|Zabaykalskiy Krayı|5166|11562|P|
+sPerya||IN||1183|7585|P|
+sPetersfield||GB||5100|-93|P|
+sPetershagen||DE|Brandenburg|5252|1379|P|
+sPetrinja||HR||4544|1629|P|
+sPetrov Val||RU||5014|4521|P|
+sPetrovaradin||RS||4525|1988|P|
+sPetrovo-Krasnosillya||UA||4830|3888|P|
+sPetrovskaya||RU|Krasnodar Krayı|4543|3796|P|
+sPfullendorf||DE||4793|926|P|
+sPhai Sali||TH||1560|10065|P|
+sPhelan||US||3443|-11757|P|
+sPhillipsburg||US||4069|-7519|P|
+sPhimai||TH||1522|10249|P|
+sPhon||TH||1582|10260|P|
+sPhongsali||LA||2168|10210|P|
+sPhuljhuri||BD||2220|9007|P|
+sPhumi Anhchaeum||KH||1185|10571|P|
+sPhup Kalan||IN||2664|7887|P|
+sPianezza||IT||4510|755|P|
+sPiazza||IT|Brescia ili|4559|1016|P|
+sPichilemu||CL||-3438|-7200|P|
+sPichucalco||MX||1751|-9312|P|
+sPierre||US||4437|-10035|P|
+sPierrelatte||FR||4438|470|P|
+sPiketberg||ZA||-3290|1876|P|
+sPikit||PH||705|12467|P|
+sPilas||ES||3730|-630|P|
+sPilcomayo||PE|Ancash Bölgesi|-905|-7781|P|
+sPilisvörösvár||HU||4761|1891|P|
+sPindaí||BR||-1449|-4269|P|
+sPindorama||BR||-2119|-4891|P|
+sPineville||US|Louisiana|3132|-9243|P|
+sPiney Green||US||3472|-7732|P|
+sPing'an||CN|Çongçing|3135|10916|P|
+sPingqiao||CN||2937|10734|P|
+sPinos Puente||ES||3725|-375|P|
+sPinxton||GB||5309|-132|P|
+sPio Duran||PH||1303|12344|P|
+sPiove di Sacco-Piovega||IT||4530|1204|P|
+sPipa||CN||3317|10531|P|
+sPir Bakran||IR||3247|5156|P|
+sPirae||PF||-1753|-14955|P|
+sPiraera||HN||1407|-8847|P|
+sPirallahı||AZ||4047|5032|P|
+sPirangut||IN||1851|7369|P|
+sPirawa||IN||2416|7603|P|
+sPitkyaranta||RU||6157|3148|P|
+sPiçarra||BR||-644|-4887|P|
+sPiên||BR||-2610|-4943|P|
+sPlac Grunwaldzki||PL||5111|1706|P|
+sPlanalto||BR|Paraná|-2572|-5377|P|
+sPlochingen||DE||4871|942|P|
+sPlougastel-Daoulas||FR||4837|-437|P|
+sPlouzané||FR||4838|-462|P|
+sPlumtree||ZW||-2048|2782|P|
+sPlérin||FR||4853|-277|P|
+sPlön||DE||5416|1043|P|
+sPoblacion, San Felipe||PH||1506|12007|P|
+sPochampalli||IN||1735|7882|P|
+sPocking||DE|Bavyera|4840|1331|P|
+sPodolí||CZ||5006|1442|P|
+sPointe-Saint-Charles||CA||4548|-7355|P|
+sPolazna||RU||5829|5642|P|
+sPolignano a Mare||IT||4099|1722|P|
+sPolonnaruwa||LK||794|8100|P|
+sPomorie||BG||4256|2763|P|
+sPomáz||HU||4764|1903|P|
+sPoncitlán||MX||2038|-10292|P|
+sPonduru||IN||1835|8376|P|
+sPong||TH||1915|10028|P|
+sPonnamaravati||IN||1028|7854|P|
+sPonsacco||IT||4362|1063|P|
+sPont-Sainte-Maxence||FR||4930|260|P|
+sPont-Viau||CA||4557|-7369|P|
+sPoortje||ZA||-2646|2777|P|
+sPorcia||IT||4596|1262|P|
+sPornic||FR||4712|-210|P|
+sPort Antonio||JM||1818|-7645|P|
+sPort Augusta||AU||-3250|13777|P|
+sPort Glasgow||GB||5593|-469|P|
+sPort Kennedy||AU||-3237|11575|P|
+sPort Lincoln||AU||-3473|13587|P|
+sPort Neches||US||2999|-9396|P|
+sPort Orchard||US||4754|-12264|P|
+sPort Pirie||AU||-3319|13802|P|
+sPortage la Prairie||CA||4997|-9829|P|
+sPortland||GB||5057|-244|P|
+sPorto Murtinho||BR||-2170|-5788|P|
+sPorto Salvo||PT||3872|-930|P|
+sPorto Viro||IT||4503|1222|P|
+sPortswood||GB||5093|-139|P|
+sPospelikha||RU||5195|8177|P|
+sPottsville||US||4069|-7620|P|
+sPoté||BR||-1781|-4179|P|
+sPowder Springs||US||3386|-8468|P|
+sPowell||US|Ohio|4016|-8308|P|
+sPowell River||CA||4983|-12452|P|
+sPoynton||GB||5335|-212|P|
+sPoço das Trincheiras||BR||-931|-3729|P|
+sPrasadampadu||IN||1661|8068|P|
+sPratapgarh||IN|Uttar Pradeş|2590|8194|P|
+sPratapsasan||IN||2020|8587|P|
+sPrati||IT||4191|1247|P|
+sPratteln||CH||4752|769|P|
+sPrenton||GB||5337|-305|P|
+sPresidente Bernardes||BR||-2201|-5155|P|
+sPresidente Kennedy||BR||-2110|-4105|P|
+sPrestwick||GB||5548|-462|P|
+sPreußisch Oldendorf||DE||5231|849|P|
+sPrimavera||BR|Pernambuco|-833|-3535|P|
+sPrimeira Cruz||BR||-251|-4344|P|
+sPrince Albert||ZA||-3322|2203|P|
+sPrince Rupert||CA||5432|-13032|P|
+sPrinceton Meadows||US||4033|-7456|P|
+sPrinzenpark||DE||5227|1055|P|
+sPriozersk||KZ||4603|7370|P|
+sPritzwalk||DE||5315|1217|P|
+sProbishtip||MK||4200|2218|P|
+sProgreso||MX|Morelos|1888|-9915|P|
+sProspect||AU||-3488|13859|P|
+sProvadia||BG||4318|2743|P|
+sProvins||FR||4856|330|P|
+sPrydniprovsk||UA||4841|3513|P|
+sPrzedmieście Świdnickie||PL||5110|1703|P|
+sPrzymorze Małe||PL||5441|1858|P|
+sPszów||PL||5004|1839|P|
+sPucioasa||RO||4508|2543|P|
+sPudu||IN||1287|7497|P|
+sPudu||MY||313|10172|P|
+sPueblo Rico||CO||522|-7603|P|
+sPueblo Yaqui||MX||2736|-11003|P|
+sPuerto Ayora||EC||-74|-9031|P|
+sPuerto Lumbreras||ES||3756|-181|P|
+sPuerto Salgar||CO||546|-7465|P|
+sPuerto Santa||PE||-899|-7865|P|
+sPukchil-lodongjagu||KP||4020|12575|P|
+sPul-e Alam||AF||3400|6902|P|
+sPulangudi||IN||1073|7881|P|
+sPuliyur||IN|Tamil Nadu|1095|7815|P|
+sPullur||IN||1035|7624|P|
+sPuluvappatti||IN||1096|7682|P|
+sPunta Gorda||VE||1033|-7141|P|
+sPunta Umbría||ES||3718|-697|P|
+sPurísima de la Concepción||CO||924|-7572|P|
+sPusa||MY||158|11125|P|
+sPuttalam||IN||810|7746|P|
+sPutyvl||UA||5134|3387|P|
+sPuxinanã||BR||-716|-3596|P|
+sPyin Ma Pin||MM||1700|9613|P|
+sPyle||GB||5152|-370|P|
+sPyoksong-up||KP||3805|12556|P|
+sPyrmont||AU||-3387|15119|P|
+sPyryatyn||UA||5024|3252|P|
+sPyrzyce||PL||5315|1489|P|
+sPácora||CO||553|-7546|P|
+sPé de Serra||BR||-1183|-3961|P|
+sPécel||HU||4749|1934|P|
+sPéfka||GR||4066|2299|P|
+sPérgamos||CY||3504|3371|P|
+sPérier||FR||4328|538|P|
+sPóvoa de Santo Adrião||PT||3880|-917|P|
+sPôrto Barra do Ivinheima||BR||-2297|-5367|P|
+sPaal||BE||5104|517|O|
+sPacatuba||BR|Sergipe|-1045|-3665|O|
+sPachmarhi||IN||2247|7843|O|
+sPacoti||BR||-422|-3892|O|
+sPacsirtatelep||HU||4742|1912|O|
+sPadada||PH||664|12534|O|
+sPader||UG|Agago|305|3322|O|
+sPader Palwo||UG||280|3314|O|
+sPadiham||GB||5380|-232|O|
+sPadiyam||IN||1045|7610|O|
+sPaea||PF||-1768|-14958|O|
+sPago Pago||AS||-1428|-17070|O|
+sPaimio||FI||6046|2269|O|
+sPak Shek Kok||HK||2243|11420|O|
+sPakhar||IN||2712|7691|O|
+sPakil||PH||1438|12148|O|
+sPakila||FI||6024|2495|O|
+sPalej||IN||2192|7308|O|
+sPalestina||BR||-2039|-4943|O|
+sPaliyad||IN||2226|7156|O|
+sPallappalaiyam||IN||1100|7708|O|
+sPallejà||ES||4142|200|O|
+sPalmerstown||IE||5335|-638|O|
+sPalolo||US||2131|-15778|O|
+sPalompon||PH||1105|12438|O|
+sPalos Heights||US||4167|-8780|O|
+sPalos de la Frontera||ES||3723|-689|O|
+sPalu||TR|Elâzığ|3869|3992|O|
+sPamandzi||YT||-1280|4528|O|
+sPambujan||PH||1256|12493|O|
+sPampa del Indio||AR||-2605|-5994|O|
+sPamplona||PH||947|12312|O|
+sPanajachel||GT||1474|-9116|O|
+sPanama City Beach||US||3018|-8581|O|
+sPanamaram||IN||1174|7607|O|
+sPanania||AU||-3395|15100|O|
+sPanapakkam||IN||1292|7957|O|
+sPandan Valley||SG||132|10378|O|
+sPandatarai||IN||2219|8133|O|
+sPanghyon-dong||KP||3989|12524|O|
+sPangody||RU||6585|7449|O|
+sPankhedi||IN||2335|7684|O|
+sPansemal||IN||2166|7470|O|
+sPanyam||NG||941|921|O|
+sPapparapatti||IN||1222|7806|O|
+sParalímni||CY||3504|3398|O|
+sParamati||IN||1115|7802|O|
+sParanatama||BR||-892|-3666|O|
+sParanaíta||BR||-966|-5648|O|
+sParanã||BR||-1262|-4788|O|
+sParappukkara||IN||1040|7625|O|
+sParaúna||BR||-1695|-5045|O|
+sParete||IT||4096|1416|O|
+sPargas||FI||6031|2230|O|
+sPargolovo||RU||6008|3028|O|
+sPariconha||BR||-925|-3800|O|
+sParis||CA||4320|-8038|O|
+sParkdale||AU||-3799|14508|O|
+sParker||US|Güney Karolina|3485|-8245|O|
+sParkinson||AU||-2764|15303|O|
+sParklands||NZ||-4348|17269|O|
+sParksville||CA||4932|-12432|O|
+sParnera||IN||2056|7295|O|
+sParo||BT||2743|8941|O|
+sParrilla II||MX||1788|-9292|O|
+sParshadepur||IN||2607|8149|O|
+sPartabpur||IN|Madhya Pradeş|2183|7564|O|
+sPartapur||IN||2359|7417|O|
+sParthenay||FR||4665|-25|O|
+sPaschall||US||3992|-7524|O|
+sPasewalk||DE||5351|1399|O|
+sPassa e Fica||BR||-644|-3564|O|
+sPassy||FR||4592|670|O|
+sPassy||SN||1399|-1626|O|
+sPastores||GT||1459|-9075|O|
+sPasłęk||PL||5406|1966|O|
+sPatacamaya||BO||-1724|-6791|O|
+sPatchogue||US||4077|-7302|O|
+sPathsala||IN||2651|9118|O|
+sPatrasaer||IN||2320|8753|O|
+sPatu||BR||-611|-3764|O|
+sPaulista||BR|Paraíba|-659|-3762|O|
+sPaullo||IT||4542|940|O|
+sPavaratti||IN||1056|7606|O|
+sPavlikeni||BG||4324|2532|O|
+sPayariq Shahri||UZ||3999|6685|O|
+sPaïta||NC||-2213|16636|O|
+sPechea||RO||4563|2780|O|
+sPedara||IT||3762|1506|O|
+sPedernales||DO||1804|-7175|O|
+sPedersöre||FI||6365|2268|O|
+sPedralbes||ES||4139|211|O|
+sPedralva||BR||-2224|-4547|O|
+sPedro Luro||AR||-3950|-6268|O|
+sPedro de Toledo||BR||-2427|-4723|O|
+sPedrouços||PT||4119|-859|O|
+sPego||ES||3884|-12|O|
+sPeiting||DE||4780|1093|O|
+sPelaya||CO||869|-7366|O|
+sPeligros||ES||3723|-363|O|
+sPelmo Park-Humberlea||CA||4372|-7953|O|
+sPelsall||GB||5263|-197|O|
+sPembroke Parish||BM||3230|-6479|O|
+sPendrecht||NL||5187|447|O|
+sPendências||BR||-526|-3672|O|
+sPengkalan Batu||BN||478|11483|O|
+sPenistone||GB||5353|-163|O|
+sPennsville||US||3965|-7552|O|
+sPenwood||JM||1801|-7683|O|
+sPerafita||PT||4118|-825|O|
+sPeragam||IN||1060|7602|O|
+sPerdigão||BR||-1995|-4508|O|
+sPergine Valsugana||IT||4606|1124|O|
+sPeri Mirim||BR||-258|-4485|O|
+sPeriyakoduveri||IN||1148|7730|O|
+sPeriyapatti||IN|Tamil Nadu|1076|7727|O|
+sPernes-les-Fontaines||FR||4400|506|O|
+sPerrelos||PH||1012|12367|O|
+sPeru||US|Indiana|4075|-8607|O|
+sPerur||IN|Andhra Pradeş|1362|7938|O|
+sPervomayskiy||RU|Tula Oblastı|5404|3751|O|
+sPerşembe||TR|Ordu|4107|3777|O|
+sPescantina||IT||4549|1087|O|
+sPeschanokopskoye||RU||4619|4108|O|
+sPescia||IT||4389|1069|O|
+sPetal||US||3135|-8926|O|
+sPetite-Île||RE||-2135|5556|O|
+sPetoa||HN||1527|-8829|O|
+sPetukhovo||RU||5507|6790|O|
+sPeñal||TT||1017|-6147|O|
+sPeñarroya-Pueblonuevo||ES||3830|-527|O|
+sPfarrkirchen||DE||4843|1294|O|
+sPfäffikon||CH|Zürih|4736|879|O|
+sPhanom Thuan||TH||1413|9970|O|
+sPhayuha Khiri||TH||1546|10014|O|
+sPhilippsburg||DE||4923|846|O|
+sPho Thong||TH||1467|10041|O|
+sPhrai Bueng||TH||1475|10436|O|
+sPhu Tuc||VN||1320|10869|O|
+sPhumi Angkor Borei||KH||1099|10497|O|
+sPhung Nghia||VN||2095|10572|O|
+sPiano di Sorrento||IT||4063|1442|O|
+sPicanya||ES||3943|-43|O|
+sPicayune||US||3053|-8968|O|
+sPichari||PE||-1250|-7382|O|
+sPiedimonte Matese||IT||4135|1437|O|
+sPiedmont||US|Kaliforniya|3782|-12223|O|
+sPieve Emanuele||IT||4535|920|O|
+sPigcawayan||PH||728|12443|O|
+sPijiño del Carmen||CO||933|-7445|O|
+sPike Creek Valley||US||3974|-7570|O|
+sPilar||BR|Paraíba|-727|-3526|O|
+sPilis||HU||4729|1955|O|
+sPillanallur||IN||1143|7813|O|
+sPimenteiras||BR||-625|-4142|O|
+sPincourt||CA||4538|-7398|O|
+sPine Castle||US||2847|-8137|O|
+sPingawan||IN||2790|7710|O|
+sPinheiro Machado||BR||-3158|-5338|O|
+sPinhou||CI||692|-776|O|
+sPinto||CL||-3670|-7189|O|
+sPionerskiy||RU|Kaliningrad Oblastı|5495|2023|O|
+sPiplya Kumar||IN||2277|7591|O|
+sPiquete||BR||-2261|-4518|O|
+sPirangi||BR||-2109|-4866|O|
+sPiranhas||BR|Goiás|-1643|-5182|O|
+sPirapetinga||BR||-703|-6287|O|
+sPiraí do Norte||BR||-1376|-3938|O|
+sPiraúba||BR||-2128|-4303|O|
+sPital||CO||227|-7580|O|
+sPivnichne||UA||4840|3791|O|
+sPińczów||PL||5052|2053|O|
+sPlacerville||US||3873|-12080|O|
+sPlaine Magnien||MU||-2043|5767|O|
+sPlan de Ayala||MX|Veracruz|2055|-9747|O|
+sPlan-de-Cuques||FR||4335|546|O|
+sPlano||US|Illinois|4166|-8854|O|
+sPlanura||BR||-2014|-4870|O|
+sPlatnirovskaya||RU||4540|3938|O|
+sPlatteville||US||4273|-9048|O|
+sPlattling||DE||4878|1288|O|
+sPlatón Sánchez||MX||2127|-9837|O|
+sPlaza Huincul||AR||-3893|-6921|O|
+sPlesetsk||RU||6271|4029|O|
+sPloufragan||FR||4849|-280|O|
+sPlover||US||4446|-8954|O|
+sPlymouth||US|Connecticut|4167|-7305|O|
+sPlänterwald||DE||5248|1347|O|
+sPochinki||RU||5470|4486|O|
+sPocrí||PA||826|-8055|O|
+sPodor||SN||1665|-1496|O|
+sPogar||RU||5255|3326|O|
+sPogranichnyy||RU||4441|13138|O|
+sPoiana Mare||RO||4392|2307|O|
+sPoing||DE||4817|1182|O|
+sPokrovskoye||RU||4741|3890|O|
+sPola de Lena||ES||4316|-583|O|
+sPola de Siero||ES||4339|-566|O|
+sPolaia Kalan||IN||2321|7655|O|
+sPolicoro||IT||4021|1668|O|
+sPoll||DE||5091|699|O|
+sPollena Trocchia||IT||4085|1438|O|
+sPomoca||MX||1805|-9293|O|
+sPompton Lakes||US||4101|-7429|O|
+sPonnampatti||IN||1037|7840|O|
+sPonte San Nicolò||IT||4537|1192|O|
+sPonte San Pietro||IT||4571|959|O|
+sPonte Serrada||BR||-2687|-5202|O|
+sPonte de Sôr||PT||3925|-801|O|
+sPontecagnano||IT||4064|1488|O|
+sPonthierry||FR||4853|254|O|
+sPontiac||US|Illinois|4088|-8863|O|
+sPonto dos Volantes||BR||-1675|-4150|O|
+sPoomangalam||IN||1031|7619|O|
+sPoquoson||US||3712|-7635|O|
+sPoranga||BR||-474|-4093|O|
+sPorecatu||BR||-2276|-5138|O|
+sPorkhov||RU||5777|2956|O|
+sPort Hope||CA||4402|-7840|O|
+sPort Lavaca||US||2862|-9663|O|
+sPort Royal||US||3238|-8069|O|
+sPort Saint John||US||2848|-8079|O|
+sPort Victoria||KE||10|3397|O|
+sPort Washington||US|Wisconsin|4339|-8788|O|
+sPortachuelo||BO||-1735|-6340|O|
+sPortales||US||3419|-10333|O|
+sPortland||US|Tennessee|3658|-8652|O|
+sPorto||BR||-389|-4271|O|
+sPorto Alegre do Norte||BR||-1088|-5163|O|
+sPorto Novo||CV||1702|-2506|O|
+sPorto Tolle||IT||4495|1232|O|
+sPorto Walter||BR||-827|-7274|O|
+sPorto-Vecchio||FR||4159|928|O|
+sPotreddipalli||IN||1759|7808|O|
+sPotts Point||AU||-3387|15123|O|
+sPowstańców Śląskich Wschód||PL||5109|1702|O|
+sPowstańców Śląskich Zachód-Centrum Południow||PL||5110|1702|O|
+sPoço Branco||BR||-562|-3566|O|
+sPrachatice||CZ||4901|1400|O|
+sPrahran||AU||-3785|14499|O|
+sPrairie Ridge||US||4714|-12215|O|
+sPraskoveya||RU||4474|4420|O|
+sPratap Singhwala||IN||3093|7578|O|
+sPresidencia de la Plaza||AR||-2700|-5984|O|
+sPresident Roxas||PH|Cotabato|715|12506|O|
+sPresidente Juscelino||BR||-293|-4406|O|
+sPresidente Jânio Quadros||BR||-1469|-4168|O|
+sPribrezhnyy||RU||5349|4986|O|
+sPrien am Chiemsee||DE||4786|1235|O|
+sPrieska||ZA||-2967|2274|O|
+sPrimavera||BR|Pará|-94|-4712|O|
+sPrimorskyi||UA||4511|3548|O|
+sPrincess-Rosethorn||CA||4367|-7954|O|
+sPrincipe||ES||3588|-535|O|
+sPrinsenbeek||NL||5160|471|O|
+sPriolo Gargallo||IT||3716|1518|O|
+sProfondeville||BE||5038|487|O|
+sProgreso||MX|Aşağı Kaliforniya|3258|-11558|O|
+sProgreso Industrial||MX||1964|-9936|O|
+sProgresso||IT||4457|1136|O|
+sProject 6||PH||1466|12104|O|
+sPromontory||CA||4910|-12194|O|
+sProton City||MY||374|10154|O|
+sPrudente de Morais||BR||-1948|-4416|O|
+sPrudhoe||GB||5496|-185|O|
+sPrymorsk||UA||4673|3635|O|
+sPsebay||RU||4412|4081|O|
+sPuck||PL||5472|1841|O|
+sPudupalayam||IN||1236|7888|O|
+sPuduppatti||IN|Tamil Nadu|977|7731|O|
+sPudur||IN|Tamil Nadu|1300|7914|O|
+sPudur||IN|Tamil Nadu|900|7721|O|
+sPudur||IN|Tamil Nadu|1163|7811|O|
+sPuduvayal||IN|Tamil Nadu|1010|7885|O|
+sPueblo Nuevo||PE|Lambayaque Bölgesi|-572|-7988|O|
+sPuente Nacional||CO||588|-7368|O|
+sPuente de Hierro||AR||-3287|-6867|O|
+sPuerto Armuelles||PA||828|-8286|O|
+sPuerto Escondido||PA||919|-8010|O|
+sPuerto Escondido (Tepeolulco Puerto Escondido)||MX||1955|-9910|O|
+sPuerto Rico||ES||2779|-1571|O|
+sPuerto Suárez||BO||-1897|-5780|O|
+sPulambadi||IN||1141|7871|O|
+sPulau Sebang||MY||246|10223|O|
+sPuliyur||IN|Tamil Nadu|1063|7884|O|
+sPulo||PH||1525|12093|O|
+sPuranattukara||IN||1055|7615|O|
+sPurén||CL||-3803|-7307|O|
+sPuth Khurd||IN||2877|7705|O|
+sPuthukkad||IN||1042|7627|O|
+sPutina||PE|Puno Bölgesi|-1492|-6987|O|
+sPutla Villa de Guerrero||MX||1703|-9793|O|
+sPymble||AU||-3374|15114|O|
+sPárga||GR||3929|2040|O|
+sPérola||BR||-2380|-5368|O|
+sPößneck||DE||5069|1159|O|
+sPınarbaşı||TR|Mersin|3670|3436|O|
+sPınarbaşı||TR|Kayseri|3872|3639|O|
+sPınarhisar||TR|Kırklareli|4163|2751|O|
+spatamda||IN||2430|8542|O|
+sPaceco||IT||3798|1256|N|
+sPadaivedu||IN||1144|7781|N|
+sPadang Mat Sirat||MY||635|9973|N|
+sPaddhari||IN||2244|7060|N|
+sPadrón||ES||4274|-866|N|
+sPaese||IT||4567|1216|N|
+sPahalgam||IN||3402|7532|N|
+sPailles||MU||-2019|5749|N|
+sPailón||BO||-1766|-6272|N|
+sPajacuarán||MX||2012|-10256|N|
+sPaján||EC||-155|-8043|N|
+sPakhanjur||IN||2003|8062|N|
+sPakkala||FI||6029|2496|N|
+sPakuranga||NZ||-3688|17492|N|
+sPakuranga Heights||NZ||-3691|17488|N|
+sPalamedu||IN||1011|7811|N|
+sPalampas||PH||1053|12342|N|
+sPalangue||PH||1428|12081|N|
+sPalatka||US||2965|-8164|N|
+sPalauli||WS||-1376|-17230|N|
+sPalenque||EC||-144|-7976|N|
+sPalermo||CO||289|-7544|N|
+sPalestina||CO|Huila|172|-7613|N|
+sPalestina||EC||-194|-7971|N|
+sPalhano||BR||-475|-3796|N|
+sPali||IN|Uttar Pradeş|2449|7842|N|
+sPali||IN|Maharaştra|1854|7322|N|
+sPalidevad||IN||1900|7313|N|
+sPallattur||IN||1015|7880|N|
+sPalmares Paulista||BR||-2108|-4880|N|
+sPalmeiras||BR||-1253|-4156|N|
+sPalmácia||BR||-415|-3885|N|
+sPalocabildo||CO||512|-7502|N|
+sPalotanegyed||HU||4749|1907|N|
+sPalsud||IN||2183|7497|N|
+sPaluvai||IN||1058|7606|N|
+sPamel||BE||5085|407|N|
+sPamplemousses||MU||-2010|5757|N|
+sPamukkale||TR|Denizli|3792|2912|N|
+sPanacan||PH||925|11841|N|
+sPanamarattuppatti||IN||1156|7816|N|
+sPanazol||FR||4584|131|N|
+sPangkor||MY||421|10057|N|
+sPankovka||RU||5850|3120|N|
+sPannaipuram||IN||987|7728|N|
+sPanpuli||IN||902|7725|N|
+sPanrra||IN||2380|8672|N|
+sPantano Grande||BR||-3019|-5237|N|
+sPanthersville||US||3371|-8427|N|
+sPantu||MY||114|11112|N|
+sPapao||PF||-1775|-14955|N|
+sPaparhahandi||IN||1933|8252|N|
+sPapireddippatti||IN||1192|7837|N|
+sPar||GB||5035|-470|N|
+sParadahan||PH||1432|12086|N|
+sParaguarí||PY||-2562|-5715|N|
+sParakad||IN||1050|7615|N|
+sParalam||IN||1046|7619|N|
+sParamoti||BR||-410|-3924|N|
+sParanacity||BR||-2293|-5215|N|
+sParang||PH|Sulu|591|12091|N|
+sParapat||ID||266|9893|N|
+sParapuã||BR||-2178|-5079|N|
+sParay-le-Monial||FR||4645|412|N|
+sParczew||PL||5164|2290|N|
+sPardi Kanade||IN||2109|7288|N|
+sParis||US|Kentucky|3821|-8425|N|
+sParis||US|Tennessee|3630|-8833|N|
+sParit Jawa||MY||196|10264|N|
+sPark Forest Village||US||4081|-7792|N|
+sParkes||AU||-3314|14818|N|
+sParkstone||GB||5073|-194|N|
+sParnaguá||BR||-1023|-4464|N|
+sParramos||GT||1461|-9080|N|
+sParrilla||MX||1791|-9292|N|
+sParsons||US||3734|-9526|N|
+sPartanna||IT||3773|1289|N|
+sPasacao||PH||1351|12304|N|
+sPascoe Vale South||AU||-3774|14495|N|
+sPaseos de San Juan||MX||1978|-9902|N|
+sPasil||PH||1738|12113|N|
+sPatan||IN|Chhattisgarh|2103|8153|N|
+sPatha Deosar||IN||3363|7507|N|
+sPatola||FI||6023|2495|N|
+sPatra||IN||2497|8784|N|
+sPattanam||IN|Tamil Nadu|1098|7705|N|
+sPatti||IN|Uttar Pradeş|2592|8220|N|
+sPatti||IT||3815|1496|N|
+sPau Brasil||BR||-1546|-3965|N|
+sPaulo Lopes||BR||-2796|-4868|N|
+sPavullo nel Frignano||IT||4433|1084|N|
+sPavuluru||IN||1585|8016|N|
+sPawłowice||PL||4996|1872|N|
+sPayao||PH||1018|12292|N|
+sPayerne||CH||4682|694|N|
+sPeakhurst||AU||-3396|15105|N|
+sPearsall||US||2889|-9910|N|
+sPecos||US||3142|-10349|N|
+sPedra Badejo||CV||1514|-2353|N|
+sPedras de Maria da Cruz||BR||-1561|-4439|N|
+sPedro||KY||1928|-8127|N|
+sPedro Escobedo||MX||2050|-10014|N|
+sPeixe||BR||-1202|-4854|N|
+sPeixing||CN||3013|10752|N|
+sPella||US||4141|-9292|N|
+sPembroke Dock||GB||5169|-494|N|
+sPenaga||MY||553|10038|N|
+sPencoed||GB||5152|-350|N|
+sPenetanguishene||CA||4478|-7992|N|
+sPenig||DE||5093|1270|N|
+sPennathur||IN|Tamil Nadu|1285|7911|N|
+sPennypack||US||4007|-7505|N|
+sPepinster||BE||5057|580|N|
+sPeraiyur||IN||974|7779|N|
+sPereshchepyne||UA||4903|3537|N|
+sPerevolotskiy||RU||5188|5419|N|
+sPerevoz||RU||5560|4455|N|
+sPeriyapattinam||IN||927|7890|N|
+sPero||IT||4551|909|N|
+sPerondi||AL||4078|1992|N|
+sPerryton||US||3640|-10080|N|
+sPersan||FR||4915|227|N|
+sPeru||US|Illinois|4133|-8913|N|
+sPervomayskiy||RU|Çelyabinsk Oblastı|5487|6117|N|
+sPervomayskoye||RU|Dağıstan|4392|4671|N|
+sPescaria Brava||BR||-2837|-4888|N|
+sPesthidegkút||HU||4756|1896|N|
+sPestújhely||HU||4754|1913|N|
+sPetaquillas||MX||1749|-9946|N|
+sPetegem-aan-de-Leie||BE||5097|353|N|
+sPetit Badien||CI||526|-464|N|
+sPetit Raffray||MU||-2002|5762|N|
+sPetite-Bourgogne||CA||4549|-7357|N|
+sPetrikov||BY||5213|2850|N|
+sPetritor - Ost||DE||5227|1051|N|
+sPetrolina de Goiás||BR||-1610|-4934|N|
+sPetrusburg||ZA||-2912|2541|N|
+sPfutsero||IN||2557|9430|N|
+sPhang Nga||TH||845|9853|N|
+sPhayakkhaphum Phisai||TH||1552|10319|N|
+sPianbai||CN||2903|10909|N|
+sPica||CL||-2049|-6933|N|
+sPicture Rocks||US||3235|-11125|N|
+sPiedras Blancas||ES||4356|-598|N|
+sPierre-Bénite||FR||4570|482|N|
+sPieszyce||PL||5071|1658|N|
+sPieve di Soligo||IT||4590|1217|N|
+sPilar||PH|Capiz|1149|12300|N|
+sPilikodu||IN||1219|7516|N|
+sPimentel||DO||1918|-7011|N|
+sPimpama||AU||-2782|15330|N|
+sPine Hill||US||3978|-7499|N|
+sPine Ridge||US||2894|-8247|N|
+sPineridge||CA||5107|-11395|N|
+sPing'an||CN|Çongçing|2947|10814|N|
+sPingba||CN||3200|10852|N|
+sPinghe||CN||3126|10995|N|
+sPingluo||CN||3355|10541|N|
+sPintadas||BR||-1181|-3991|N|
+sPioneer Park||CA||4339|-8044|N|
+sPipalrawan||IN||2316|7647|N|
+sPiranguinho||BR||-2240|-4553|N|
+sPiraziz||TR|Giresun|4092|3812|N|
+sPires Ferreira||BR||-425|-4065|N|
+sPiribebuy||PY||-2546|-5704|N|
+sPiripá||BR||-1494|-4172|N|
+sPirpirituba||BR||-678|-3550|N|
+sPithiviers||FR||4817|225|N|
+sPlacer||PH|Surigao del Norte|966|12560|N|
+sPlan-les-Ouates||CH||4617|612|N|
+sPlanalto||BR|Rio Grande do Sul|-2733|-5306|N|
+sPlanegg||DE||4811|1142|N|
+sPlankstadt||DE||4939|860|N|
+sPlantagenet||CA||4553|-7499|N|
+sPlastunovskaya||RU||4529|3927|N|
+sPlaya Blanca||ES||2886|-1383|N|
+sPlaya Vicente||MX||1783|-9581|N|
+sPleasant Grove||US|Alabama|3349|-8697|N|
+sPleasant Hill||US|Iowa|4158|-9352|N|
+sPleasant View||US||4132|-11199|N|
+sPleasanton||US|Teksas|2897|-9848|N|
+sPliezhausen||DE||4856|921|N|
+sPlombières||BE||5074|596|N|
+sPlumpton||AU||-3375|15084|N|
+sPlymouth||US|Indiana|4134|-8631|N|
+sPlüderhausen||DE||4880|960|N|
+sPochinok||RU||5441|3244|N|
+sPodstrana||HR||4349|1655|N|
+sPodu Iloaiei||RO||4722|2727|N|
+sPogo||CI||1044|-563|N|
+sPohjois-Haaga||FI||6023|2490|N|
+sPohrebyshche||UA||4949|2926|N|
+sPoienile de sub Munte||RO||4782|2443|N|
+sPoint Chevalier||NZ||-3686|17470|N|
+sPokotylivka||UA||4991|3618|N|
+sPokoynoye||RU||4481|4425|N|
+sPokrovka||RU||4395|13164|N|
+sPokrovsk||RU||6148|12914|N|
+sPokrovske||UA||4798|3623|N|
+sPola de Laviana||ES||4325|-556|N|
+sPolesworth||GB||5262|-161|N|
+sPoli||TZ||-336|3682|N|
+sPolistena||IT||3841|1607|N|
+sPolička||CZ||4971|1627|N|
+sPolyoroz|polygyros|GR||4038|2344|N|
+sPoniatowa||PL||5118|2213|N|
+sPont-Audemer||FR||4935|52|N|
+sPont-Saint-Esprit||FR||4426|465|N|
+sPont-du-Château||FR||4580|325|N|
+sPontarddulais||GB||5171|-404|N|
+sPontassieve||IT||4377|1143|N|
+sPonteland||GB||5505|-175|N|
+sPontonnyy||RU||5979|3062|N|
+sPonzano||IT||4572|1220|N|
+sPorangaba||BR||-2318|-4812|N|
+sPornichet||FR||4727|-234|N|
+sPort Perry||CA||4411|-7894|N|
+sPort Salerno||US||2714|-8020|N|
+sPort Townsend||US||4812|-12276|N|
+sPortage||US|Wisconsin|4354|-8946|N|
+sPortet-sur-Garonne||FR||4352|141|N|
+sPortland||AU||-3835|14160|N|
+sPortmarnock||IE||5342|-614|N|
+sPorto Esperidião||BR||-1585|-5846|N|
+sPorto Firme||BR||-2067|-4308|N|
+sPorto Recanati||IT||4343|1366|N|
+sPorto Xavier||BR||-2791|-5514|N|
+sPorto de Pedras||BR||-916|-3530|N|
+sPorto do Son||ES||4272|-901|N|
+sPortola Hills||US||3368|-11763|N|
+sPortovelo||EC||-372|-7962|N|
+sPostojna||SI||4577|1422|N|
+sPotiraguá||BR||-1559|-3988|N|
+sPotosí||CO||81|-7757|N|
+sPototan||PH||1094|12264|N|
+sPotsdam||US||4467|-7498|N|
+sPoulsbo||US||4774|-12265|N|
+sPoumbly||CI||736|-721|N|
+sPovolzhskiy||RU||5359|4976|N|
+sPoyya||IN||1021|7626|N|
+sPozantı||TR|Adana|3743|3487|N|
+sPoção||BR||-819|-3670|N|
+sPrados||BR||-2106|-4408|N|
+sPrados de Santa Rosa||MX||2580|-10023|N|
+sPraia Bebe||AO||-1241|1350|N|
+sPraia Norte||BR||-539|-4781|N|
+sPravdinskiy||RU||5606|3786|N|
+sPreaek Khsay Kha||KH||1126|10529|N|
+sPreiļi||LV||5629|2672|N|
+sPremià de Dalt||ES||4150|235|N|
+sPremnitz||DE||5253|1235|N|
+sPreobrazheniye||RU||4290|13390|N|
+sPresidente Vargas||BR||-341|-4402|N|
+sPresque Isle||US||4668|-6802|N|
+sPreston Centre||CA||4339|-8036|N|
+sPrestonpans||GB||5596|-298|N|
+sPreuteşti||RO||4745|2642|N|
+sPrikro||CI||765|-400|N|
+sPrilly||CH||4654|660|N|
+sPrimeiro de Maio||BR||-2285|-5103|N|
+sPrinces Town||TT||1027|-6137|N|
+sPrinceton||US|Teksas|3318|-9650|N|
+sPrincipe Real||PT||3872|-915|N|
+sPrineville||US||4430|-12083|N|
+sPrivas||FR||4474|460|N|
+sPriverno||IT||4147|1318|N|
+sProcida||IT||4076|1401|N|
+sProfesor Carlos Hank González||MX||1937|-9894|N|
+sProgress||RU||4975|12967|N|
+sProgress||US||4029|-7683|N|
+sProkhorovka||RU||5104|3673|N|
+sProspect||US||4150|-7298|N|
+sProthrapur||IN||1162|9272|N|
+sProzor||BA||4382|1761|N|
+sPryor Creek||US||3631|-9532|N|
+sPrévost||CA||4587|-7408|N|
+sPsychikó||GR||3801|2377|N|
+sPuchezh||RU||5698|4317|N|
+sPudozh||RU||6180|3653|N|
+sPuduvayal||IN|Tamil Nadu|1333|8015|N|
+sPueblo Nuevo||CO||824|-7496|N|
+sPueblo Nuevo||MX|Chiapas|1716|-9290|N|
+sPuente Viru||PE||-843|-7878|N|
+sPuerto Madero||MX||1472|-9242|N|
+sPuerto Quijarro||BO||-1778|-5777|N|
+sPuerto Tirol||AR||-2737|-5909|N|
+sPukkod||IN||1062|7604|N|
+sPulampatti||IN||1166|7777|N|
+sPulian||CN||3130|10956|N|
+sPullambadi||IN||1094|7891|N|
+sPulpí||ES||3741|-174|N|
+sPulsano||IT||4038|1736|N|
+sPulungmasle||PH||1500|12056|N|
+sPunavuori||FI||6016|2494|N|
+sPunitaqui||CL||-3083|-7126|N|
+sPunta del Este|maldonado|UY||-3495|-5493|N|
+sPuquio||PE||-1470|-7413|N|
+sPurcellville||US||3914|-7771|N|
+sPureza||BR||-547|-3556|N|
+sPurkersdorf||AT||4821|1618|N|
+sPurpe||RU||6448|7669|N|
+sPustomyty||UA||4972|2391|N|
+sPuszczykowo||PL||5229|1685|N|
+sPutao||MM||2735|9740|N|
+sPuthukkadai||IN||828|7718|N|
+sPuttaparthi||IN||1417|7781|N|
+sPyeongchang||KR||3737|12839|N|
+sPyi Taw Thar||MM||1694|9613|N|
+sPyshma||RU||5695|6325|N|
+sPájaros||PR||1837|-6622|N|
+sPásztó||HU||4792|1970|N|
+sPélissanne||FR||4363|515|N|
+sPéronne||FR||4993|294|N|
+sPa Du Mone||MM||2601|9586|M|
+sPacanga||PE||-717|-7950|M|
+sPachelma||RU||5324|4335|M|
+sPacocha||PE||-1765|-7134|M|
+sPaczków||PL||5046|1701|M|
+sPacé||FR||4815|-177|M|
+sPadbury||AU||-3181|11577|M|
+sPaddington||AU|Queensland|-2746|15300|M|
+sPaddock Wood||GB||5118|38|M|
+sPadinska Skela||RS||4494|2043|M|
+sPadre Las Casas||DO||1873|-7094|M|
+sPadri||IN||2616|8591|M|
+sPagouda||TG||975|133|M|
+sPagsanghan||PH||1197|12472|M|
+sPaide||EE||5889|2554|M|
+sPail||IN||3072|7606|M|
+sPaimpol||FR||4878|-305|M|
+sPains||BR||-2037|-4566|M|
+sPaiyur||IN||1267|7930|M|
+sPajapan||MX||1826|-9469|M|
+sPajapita||GT||1472|-9204|M|
+sPakhtakoron||TJ||4016|6875|M|
+sPal||SN||1591|-1626|M|
+sPalapag||PH||1255|12511|M|
+sPalari||IN||2154|8216|M|
+sPalazzolo Acreide||IT||3706|1491|M|
+sPallipattu||IN||1334|7944|M|
+sPalm Beach||US||2671|-8004|M|
+sPalma Sola||BR||-2635|-5328|M|
+sPalmeira d'Oeste||BR||-2042|-5076|M|
+sPalmitinho||BR||-2736|-5356|M|
+sPalod||IN||2138|7296|M|
+sPampa del Infierno||AR||-2650|-6118|M|
+sPanciu||RO||4590|2708|M|
+sPangani||TZ||-543|3897|M|
+sPangjia||CN||3429|10428|M|
+sPanguma||SL||819|-1113|M|
+sPanj||TJ||3724|6910|M|
+sPannaikadu||IN||1028|7763|M|
+sPantai Belimbing||MY||234|10226|M|
+sPanteleymonivka||UA||4820|3797|M|
+sPaola||MT||3587|1450|M|
+sPapanui||NZ||-4350|17262|M|
+sParabita||IT||4005|1813|M|
+sParacale||PH||1428|12279|M|
+sParalía||GR|Batı Yunanistan|3820|2170|M|
+sParanaiguara||BR||-1892|-5065|M|
+sParatdiha||IN||2416|8631|M|
+sParay-Vieille-Poste||FR||4871|236|M|
+sParbatipur||IN||2266|8822|M|
+sPardanjan||IR||3225|5060|M|
+sPardi Sondhpur||IN||2062|7294|M|
+sPareh Sar||IR||3760|4907|M|
+sPareo||IN||2556|8480|M|
+sParfino||RU||5797|3165|M|
+sParis||US|Illinois|3961|-8770|M|
+sPariz||IR||2987|5575|M|
+sPark City||US|Kansas|3780|-9732|M|
+sPark City||US|Utah|4065|-11150|M|
+sPark Hills||US||3785|-9052|M|
+sPark Ridge||US|New Jersey|4104|-7404|M|
+sParkwood||AU|Queensland|-2795|15336|M|
+sParnell||NZ||-3687|17478|M|
+sParol||IN||3235|7543|M|
+sPartibanur||IN||959|7845|M|
+sPartington||GB||5342|-243|M|
+sParwanoo||IN||3084|7696|M|
+sPasadena Hills||US||2828|-8222|M|
+sPasir Panjang||MY||243|10194|M|
+sPassa Tempo||BR||-2065|-4450|M|
+sPassamainty||YT||-1280|4521|M|
+sPattanam||IN|Tamil Nadu|1147|7821|M|
+sPatterson Lakes||AU||-3807|14514|M|
+sPaula Cândido||BR||-2087|-4298|M|
+sPauli-Brousse||CI||496|-619|M|
+sPaulicéia||BR||-2132|-5183|M|
+sPaulsstadt||DE||5363|1140|M|
+sPavali||IN||960|7792|M|
+sPaverama||BR||-2955|-5173|M|
+sPavones||ES||4040|-363|M|
+sPavão||BR||-1743|-4100|M|
+sPease Bay||KY||1929|-8124|M|
+sPebble Creek||US||2815|-8235|M|
+sPeddikuppam||IN||1344|8012|M|
+sPedro Muñoz||ES||3940|-295|M|
+sPeebles||GB||5565|-319|M|
+sPeinnegon||MM||1688|9610|M|
+sPeixe-Boi||BR||-119|-4731|M|
+sPekan Serkat||MY||130|10349|M|
+sPelarco||CL||-3538|-7145|M|
+sPelplin||PL||5393|1870|M|
+sPembroke||GB||5167|-491|M|
+sPemuco||CL||-3698|-7210|M|
+sPenafiel||PT||4121|-828|M|
+sPenbrooke Meadows||CA||5105|-11393|M|
+sPencahue||CL||-3539|-7180|M|
+sPendembu||SL||810|-1069|M|
+sPeng Chau||HK||2228|11403|M|
+sPenhalonga||ZW||-1889|3270|M|
+sPenkridge||GB||5273|-212|M|
+sPensilvania||CO||538|-7516|M|
+sPereiras||BR||-2308|-4798|M|
+sPeresyp||UA||4653|3073|M|
+sPeretu||RO||4405|2508|M|
+sPereyaslavka||RU||4796|13506|M|
+sPereyaslovskaya||RU||4584|3902|M|
+sPerito Moreno||AR||-4659|-7093|M|
+sPeriyakkurichchi||IN||1154|7949|M|
+sPeriyanegamam||IN||1074|7710|M|
+sPerkasie||US||4037|-7529|M|
+sPerros-Guirec||FR||4881|-344|M|
+sPerry||US|Iowa|4184|-9411|M|
+sPerry Heights||US||4080|-8147|M|
+sPerryville||US||3772|-8986|M|
+sPershore||GB||5211|-208|M|
+sPerumpandi||IN||1097|7937|M|
+sPerur||IN|Tamil Nadu|1098|7691|M|
+sPervomayka||KZ||4337|7694|M|
+sPervomayske||UA||4572|3386|M|
+sPervomayskoye||RU|Dağıstan|4250|4790|M|
+sPeschiera del Garda||IT||4544|1069|M|
+sPesochnyy||RU||6012|3016|M|
+sPessano Con Bornago||IT||4555|938|M|
+sPetersham||AU||-3389|15115|M|
+sPetit Valley||TT||1070|-6155|M|
+sPetit-Canal||GP||1638|-6149|M|
+sPetit-Couronne||FR||4938|102|M|
+sPetone||NZ||-4123|17487|M|
+sPetrie||AU||-2727|15298|M|
+sPetropavlovka||RU||5061|10532|M|
+sPeumo||CL||-3439|-7118|M|
+sPewaukee||US||4308|-8826|M|
+sPfastatt||FR||4777|730|M|
+sPfedelbach||DE||4918|951|M|
+sPfronten||DE||4758|1055|M|
+sPhakamisa||ZA||-3293|2746|M|
+sPhamong||LS||-3025|2780|M|
+sPhatsima||ZA||-2539|2701|M|
+sPhilippeville||BE||5020|454|M|
+sPho Chau||VN||1851|10542|M|
+sPhuc Son||VN||1897|10505|M|
+sPhulpur||IN|Uttar Pradeş|2608|8288|M|
+sPhumi Khchau||KH||1192|10514|M|
+sPhumi Tnaot Chum||KH||1252|10506|M|
+sPianoro||IT||4439|1134|M|
+sPiara Waters||AU||-3213|11592|M|
+sPiatra Şoimului||RO||4683|2643|M|
+sPiattoni-Villa Sant'Antonio||IT||4287|1371|M|
+sPiazza||IT|Brescia ili|4551|1042|M|
+sPibrac||FR||4362|129|M|
+sPicnic Point||US||4788|-12233|M|
+sPidvolochysk||UA||4953|2614|M|
+sPiedade de Caratinga||BR||-1976|-4208|M|
+sPiedra Blanca||DO||1884|-7032|M|
+sPiedras Negras||MX|Veracruz|1877|-9617|M|
+sPietra Ligure||IT||4415|828|M|
+sPieve a Nievole||IT||4388|1080|M|
+sPike Creek||US||3973|-7570|M|
+sPike Road||US||3228|-8610|M|
+sPikérmi||GR||3800|2394|M|
+sPilar||PH|Sorsogon|1292|12367|M|
+sPilcomayo||PE|Junin|-1205|-7525|M|
+sPimenta||BR||-2048|-4580|M|
+sPimienta Vieja||HN||1523|-8797|M|
+sPimpalgaon||IN|Maharaştra|2041|7813|M|
+sPine Lake Park||US||4000|-7426|M|
+sPineville||US|Kuzey Karolina|3508|-8089|M|
+sPingzhai||CN||2642|10882|M|
+sPinoso||ES||3840|-104|M|
+sPiovene Rocchette||IT||4576|1143|M|
+sPipirig||RO||4725|2607|M|
+sPipla||IN||2159|7873|M|
+sPiploda||IN|Madhya Pradeş|2361|7494|M|
+sPiploda||IN|Madhya Pradeş|2335|7543|M|
+sPipodara||IN||2136|7296|M|
+sPippara||IN||1672|8155|M|
+sPirambu||BR||-1074|-3686|M|
+sPirdop||BG||4270|2418|M|
+sPiriápolis||UY||-3486|-5527|M|
+sPismo Beach||US||3514|-12064|M|
+sPithora||IN||2125|8252|M|
+sPitman||US||3973|-7513|M|
+sPitmoaga||BF||1225|-188|M|
+sPitogo||PH|Quezon|1378|12209|M|
+sPittston||US||4133|-7579|M|
+sPizzo||IT||3875|1619|M|
+sPlabennec||FR||4850|-443|M|
+sPlaine 2||FR||4892|236|M|
+sPlaine des Papayes||MU||-2007|5757|M|
+sPlainedge||US||4072|-7348|M|
+sPlainville||US|Massachusetts|4200|-7133|M|
+sPlaistow||US||4284|-7109|M|
+sPlanaltino||BR||-1326|-4037|M|
+sPlatý||GR||4064|2253|M|
+sPlayter Estates-Danforth||CA||4368|-7935|M|
+sPleasant Hill||US|Missouri|3879|-9427|M|
+sPleasant Hills||US||4034|-7996|M|
+sPlopeni||RO||4505|2595|M|
+sPloërmel||FR||4793|-240|M|
+sPlyeshchanitsy||BY||5442|2783|M|
+sPlymouth||US|Michigan|4237|-8347|M|
+sPlymouth||US|Wisconsin|4375|-8798|M|
+sPlympton||GB||5039|-406|M|
+sPniewy||PL||5251|1626|M|
+sPobiedziska||PL||5248|1729|M|
+sPochayiv||UA||5000|2551|M|
+sPocklington||GB||5393|-78|M|
+sPocrane||BR||-1962|-4164|M|
+sPoddębice||PL||5189|1896|M|
+sPodgornoye||RU|Voronej Oblastı|5174|3915|M|
+sPodjuchy||PL||5336|1460|M|
+sPoduri||RO||4647|2653|M|
+sPodvirky||UA||4998|3609|M|
+sPoggio A Caiano||IT||4381|1105|M|
+sPogliano Milanese||IT||4554|899|M|
+sPogoanele||RO||4492|2700|M|
+sPointe aux Piments||MU||-2006|5752|M|
+sPointe-Noire||GP||1623|-6179|M|
+sPokrovka||KG||4274|7161|M|
+sPol-e Sefid||IR||3612|5306|M|
+sPolessk||RU||5486|2110|M|
+sPolgár||HU||4787|2112|M|
+sPolicarpa||CO||163|-7746|M|
+sPomichna||UA||4824|3141|M|
+sPomuch||MX||2014|-9017|M|
+sPong Nam Ron||TH||1290|10226|M|
+sPongro||KH||1226|10592|M|
+sPont Rouge||CA|Québec|4888|-7208|M|
+sPont-Rouge||CA|Québec|4675|-7170|M|
+sPonta de Água||CV||1494|-2351|M|
+sPontchâteau||FR||4744|-209|M|
+sPonte Alta do Tocantins||BR||-1074|-4754|M|
+sPonte Cingoli||IT||4560|1011|M|
+sPonte a Ema||IT||4374|1130|M|
+sPonte nelle Alpi||IT||4618|1228|M|
+sPontecorvo||IT||4146|1367|M|
+sPontevedra||PH||1037|12287|M|
+sPopcorn House||CA||4342|-8030|M|
+sPope Air Force Base (historical)||US||3517|-7901|M|
+sPopeşti||RO||4723|2242|M|
+sPoplar||GB||5151|-2|M|
+sPoponguine||SN||1456|-1711|M|
+sPoreč||HR||4523|1360|M|
+sPort Elgin||CA||4444|-8139|M|
+sPort Jefferson||US||4095|-7307|M|
+sPort Jefferson Station||US||4093|-7305|M|
+sPort Jervis||US||4138|-7469|M|
+sPort Maria||JM||1837|-7689|M|
+sPort Mathurin||MU||-1968|6342|M|
+sPort Wentworth||US||3215|-8116|M|
+sPort-Saint-Louis-du-Rhône||FR||4339|480|M|
+sPortalegre||BR||-602|-3799|M|
+sPortarlington||IE||5316|-719|M|
+sPorterville||ZA||-3302|1899|M|
+sPortes-lès-Valence||FR||4488|487|M|
+sPortlethen||GB||5707|-213|M|
+sPorto Potenza Picena||IT||4336|1370|M|
+sPorto Santo Stefano||IT||4244|1112|M|
+sPortoferraio||IT||4281|1031|M|
+sPortstewart||GB||5518|-671|M|
+sPoręba||PL||5049|1934|M|
+sPoste de Flacq||MU||-2016|5773|M|
+sPotanino||RU||5518|6162|M|
+sPoteau||US||3505|-9462|M|
+sPotengi||BR||-709|-4003|M|
+sPotlogi||RO||4455|2558|M|
+sPotoci||BA||4341|1788|M|
+sPottor||IN||1058|7620|M|
+sPovarovo||RU||5607|3705|M|
+sPowdersville||US||3479|-8249|M|
+sPołaniec||PL||5043|2128|M|
+sPołczyn-Zdrój||PL||5376|1610|M|
+sPrabuty||PL||5376|1921|M|
+sPrado||CO||375|-7493|M|
+sPragal||PT||3867|-917|M|
+sPraia Grande||BR|Rio Grande do Sul|-2920|-4995|M|
+sPrairie View||CA||5048|-10469|M|
+sPraszka||PL||5105|1845|M|
+sPratápolis||BR||-2074|-4686|M|
+sPrazeres||PT||3871|-917|M|
+sPreaek Saman||KH||1228|10603|M|
+sPregassona||CH||4602|897|M|
+sPrejmer||RO||4572|2577|M|
+sPriargunsk||RU||5036|11910|M|
+sPrice||US||3960|-11081|M|
+sPrien||US||3018|-9327|M|
+sPrienai||LT||5464|2395|M|
+sPrince Alfred Hamlet||ZA||-3330|1932|M|
+sPrincenhage||NL||5158|474|M|
+sPrinces Risborough||GB||5173|-83|M|
+sPrinceton||US|Indiana|3836|-8757|M|
+sPrinceton||US|Illinois|4137|-8946|M|
+sPriol||IN||1542|7398|M|
+sProletarskiy||RU||5079|3577|M|
+sProspect Park||KY||1928|-8133|M|
+sPryor||US||3631|-9532|M|
+sPuchenii Mari||RO||4482|2608|M|
+sPuduppatti||IN|Tamil Nadu|1115|7821|M|
+sPuduppatti||IN|Tamil Nadu|962|7764|M|
+sPudur||IN|Tamil Nadu|929|7814|M|
+sPudur||IN|Tamil Nadu|887|7799|M|
+sPuerto Bolívar||EC||-327|-8000|M|
+sPuerto Concordia||CO||262|-7276|M|
+sPuerto Morazán||NI||1285|-8717|M|
+sPuerto Pilón||PA||936|-7979|M|
+sPuerto Piray||AR||-2647|-5471|M|
+sPuerto Vilelas||AR||-2751|-5894|M|
+sPuig||ES||3959|-30|M|
+sPuigcerdà||ES||4243|193|M|
+sPujehun||SL||736|-1172|M|
+sPukalani||US||2084|-15634|M|
+sPukinmäki||FI||6024|2499|M|
+sPulaski||US|Tennessee|3520|-8703|M|
+sPulaski||US|Virjinya|3705|-8078|M|
+sPullach im Isartal||DE||4806|1152|M|
+sPuntigam||AT||4703|1543|M|
+sPuri||AO||-769|1565|M|
+sPurihasa||IN||2274|8619|M|
+sPutina||PE|Puno Bölgesi|-1548|-6943|M|
+sPuvalur||IN||1090|7883|M|
+sPuzhakkal||IN||1055|7618|M|
+sPuzi||CN|Çongçing|3057|10882|M|
+sPythagóreio||GR||3769|2694|M|
+sPâturages||BE||5041|386|M|
+sPérenchies||FR||5067|297|M|
+sPérols||FR||4356|395|M|
+sPézenas||FR||4346|342|M|
+sPërmet||AL||4023|2035|M|
+sPöytyä||FI||6077|2267|M|
+sPřelouč||CZ||5004|1556|M|
+sPříbor||CZ||4964|1814|M|
+sP. J. Cholapuram||IN||1091|7828|L|
+sPabradė||LT||5498|2576|L|
+sPacific||US|Missouri|3848|-9074|L|
+sPacific||US|Vaşington|4726|-12225|L|
+sPacific Palisades||US|Hawaii|2143|-15795|L|
+sPacora||PA||908|-7929|L|
+sPadghe||IN||1937|7318|L|
+sPadina||RS||4512|2073|L|
+sPadmabil||IN||2644|8996|L|
+sPadre Marcos||BR||-736|-4090|L|
+sPadul||ES||3702|-363|L|
+sPage||US||3691|-11146|L|
+sPajęczno||PL||5114|1900|L|
+sPakouabo||CI||716|-579|L|
+sPal||IN||2136|7590|L|
+sPalachaurai||IN||2220|7866|L|
+sPalagianello||IT||4061|1698|L|
+sPalakurthy||IN||1872|7938|L|
+sPale||BA||4382|1857|L|
+sPalestina do Pará||BR||-574|-4832|L|
+sPalikir||FM||692|15816|L|
+sPallippadai||IN||1141|7971|L|
+sPalmanova||ES||3952|254|L|
+sPalmeirina||BR||-900|-3633|L|
+sPalmeirópolis||BR||-1304|-4840|L|
+sPalmer||US|Alaska|6160|-14911|L|
+sPalmyra||AU||-3205|11579|L|
+sPalmyra||US|New Jersey|4001|-7503|L|
+sPalmyra||US|Pensilvanya|4031|-7659|L|
+sPalomas||ES||4045|-362|L|
+sPaloor||IN||824|7724|L|
+sPalora||EC||-170|-7797|L|
+sPamayanang University of Philippines Employment Housing Cooperative Subdivision||PH||1435|12098|L|
+sPan de Azúcar||UY||-3478|-5524|L|
+sPanaikulam||IN||938|7895|L|
+sPanchet||IN||2369|8676|L|
+sPanchimalco||SV||1361|-8918|L|
+sPandamangalam||IN||1110|7797|L|
+sPandino||IT||4541|955|L|
+sPanglao||PH||958|12375|L|
+sPangoa||PE||-1212|-7300|L|
+sPangobilian||PH||880|11786|L|
+sPanino||RU||5165|4013|L|
+sPanitian||PH||910|11809|L|
+sPanningen||NL||5133|598|L|
+sPanotla||MX||1932|-9827|L|
+sPanquehue||CL||-3277|-7084|L|
+sPansol||PH||1389|12124|L|
+sPantao||PH||1319|12333|L|
+sPantelhó||MX||1701|-9247|L|
+sPapatowai||NZ||-4656|16947|L|
+sPapër||AL||4105|1996|L|
+sPara Hills||AU||-3481|13866|L|
+sParadas||ES||3729|-550|L|
+sParadise||AU||-3487|13867|L|
+sParadise Point||AU||-2789|15339|L|
+sParakar||AM||4016|4441|L|
+sParan'ga||RU||5670|4940|L|
+sParandak||IR|Merkezi Eyaleti|3536|5068|L|
+sParaí||BR||-2860|-5179|L|
+sParaíso||DO||1799|-7117|L|
+sParaíso do Sul||BR||-2967|-5315|L|
+sPardinho||BR||-2308|-4837|L|
+sParempuyre||FR||4495|-61|L|
+sParichha||IN||2551|7876|L|
+sParingao||PH||1657|12032|L|
+sPark City||US|Illinois|4235|-8788|L|
+sParkville||AU||-3778|14495|L|
+sParkville||US|Pensilvanya|3978|-7696|L|
+sParkwood||US||4753|-12261|L|
+sParry Sound||CA||4535|-8004|L|
+sParsberg||DE||4916|1172|L|
+sPaso de Ovejas||MX||1928|-9644|L|
+sPasong Kawayan Primero||PH||1434|12088|L|
+sPastor Ortiz||MX||2030|-10160|L|
+sPasvalys||LT||5606|2440|L|
+sPatani||NG||523|619|L|
+sPaterson||ZA||-3344|2597|L|
+sPatharia||IN|Chhattisgarh|2202|8184|L|
+sPatin-ay||PH||855|12594|L|
+sPatnanungan||PH||1478|12218|L|
+sPau d'Arco||BR||-783|-5004|L|
+sPaul Roux||ZA||-2830|2795|L|
+sPaulo Frontin||BR||-2604|-5084|L|
+sPaulo Jacinto||BR||-937|-3637|L|
+sPaulo de Faria||BR||-2003|-4941|L|
+sPauna||CO||566|-7398|L|
+sPaya||DO||1826|-7030|L|
+sPayette||US||4408|-11693|L|
+sPazarlar||TR|Kütahya|3899|2913|L|
+sPazaryeri||TR|Bilecik|3999|2990|L|
+sPaços de Ferreira||PT||4128|-838|L|
+sPea Ridge||US|Batı Virginia|3841|-8232|L|
+sPeace River||CA||5624|-11729|L|
+sPearl City||NI||1234|-8367|L|
+sPearlgate||CA||4750|-5280|L|
+sPecquencourt||FR||5038|321|L|
+sPedda bhogili||IN||1866|8338|L|
+sPedra Bela||BR||-2279|-4644|L|
+sPedra Bonita||BR||-2052|-4233|L|
+sPedra Lavrada||BR||-676|-3647|L|
+sPedreguer||ES||3879|3|L|
+sPedrezuela||ES||4074|-360|L|
+sPedrinhas||BR||-1119|-3767|L|
+sPedro Gomes||BR||-1810|-5455|L|
+sPedro Osório||BR||-3187|-5283|L|
+sPeelo||NL||5302|656|L|
+sPeetri||EE||5939|2481|L|
+sPeishi||CN||3101|11010|L|
+sPelagiada||RU||4521|4202|L|
+sPelham||US|New York|4091|-7381|L|
+sPelican Bay||US||2623|-8181|L|
+sPembroke||US||4315|-7146|L|
+sPembroke Park||US||2599|-8017|L|
+sPendle Hill||AU||-3380|15096|L|
+sPennant Hills||AU||-3374|15107|L|
+sPenryn||GB||5017|-510|L|
+sPeníscola||ES||4036|41|L|
+sPeque||CO||702|-7591|L|
+sPeralta||DO||1858|-7077|L|
+sPerechyn||UA||4873|2248|L|
+sPeregian Springs||AU||-2649|15308|L|
+sPereiro||PT||4117|-865|L|
+sPeremyshliany||UA||4967|2456|L|
+sPerené||PE||-1095|-7523|L|
+sPeresichna||UA||5002|3598|L|
+sPeriam||RO||4605|2087|L|
+sPericos||MX||2508|-10770|L|
+sPeriquito||BR||-1916|-4224|L|
+sPeriş||RO||4468|2601|L|
+sPerobal||BR||-2390|-5341|L|
+sPerry||US|Florida|3012|-8358|L|
+sPertek||TR|Tunceli|3887|3932|L|
+sPerumanallur||IN||1121|7736|L|
+sPerumbakkam||IN||1304|7981|L|
+sPerungulam||IN||864|7800|L|
+sPervomaisc||MD||4673|2996|L|
+sPervomayskoye||RU|Altay Cumhuriyeti|5260|8526|L|
+sPeskovka||RU||5904|5236|L|
+sPestravka||RU||5240|4996|L|
+sPestretsy||RU||5575|4965|L|
+sPetalcingo||MX||1723|-9242|L|
+sPetershausen-Ost||DE||4767|919|L|
+sPetite-Rosselle||FR||4921|686|L|
+sPetra-Dubrava||RU||5330|5037|L|
+sPetrolândia||BR|Santa Catarina|-2754|-4970|L|
+sPetropavlivka||UA||4846|3643|L|
+sPetropavlivska Borshchahivka||UA||5043|3033|L|
+sPetropavlovskaya||RU||4508|4045|L|
+sPetrosino||IT||3771|1250|L|
+sPetrova Dubrava||RU||5330|5037|L|
+sPetrove||UA||4834|3327|L|
+sPetrovka||UA||4550|3429|L|
+sPettampalaiyam||IN||1135|7757|L|
+sPetřvald||CZ||4983|1839|L|
+sPeymeinade||FR||4364|688|L|
+sPeñuelas||PR||1806|-6672|L|
+sPećigrad||BA||4505|1590|L|
+sPfaffenhofen an der Roth||DE||4835|1016|L|
+sPfalzgrafenweiler||DE||4853|857|L|
+sPfäffikon||CH|Schwyz|4720|878|L|
+sPh'av||KH||1203|10496|L|
+sPhalombe||MW||-1581|3565|L|
+sPhariha||IN||2732|7847|L|
+sPhiladelphia||US|Mississippi|3277|-8912|L|
+sPhillip Island||AU||-3848|14523|L|
+sPhong Chau||VN||2124|10543|L|
+sPhumi Andong Snay||KH||1217|10467|L|
+sPhumi Kouk Kong||KH||1173|10558|L|
+sPianillo||IT||4063|1455|L|
+sPickering||GB||5425|-77|L|
+sPicota||PE||-692|-7633|L|
+sPiechowice||PL||5085|1560|L|
+sPiedmont||US|Oklahoma|3564|-9775|L|
+sPierrelaye||FR||4902|215|L|
+sPietraperzia||IT||3742|1414|L|
+sPignan||FR||4358|376|L|
+sPignon||HT||1934|-7212|L|
+sPihlajamäki||FI||6024|2501|L|
+sPihuamo||MX||1925|-10338|L|
+sPiikkiö||FI||6042|2252|L|
+sPikeville||US||3748|-8252|L|
+sPikku-Huopalahti||FI||6020|2490|L|
+sPil'na||RU||5555|4592|L|
+sPiliscsaba||HU||4763|1883|L|
+sPilões||BR||-687|-3561|L|
+sPimampiro||EC||39|-7794|L|
+sPinehurst||US|Massachusetts|4253|-7123|L|
+sPing'an||CN|Kansu|3502|10632|L|
+sPinglin||TW||2494|12171|L|
+sPingree Grove||US||4207|-8841|L|
+sPinhalão||BR||-2379|-5006|L|
+sPinheiro Manso||PT||4116|-865|L|
+sPinkneys Green||GB||5153|-76|L|
+sPino Torinese||IT||4504|778|L|
+sPinson||US||3369|-8668|L|
+sPintópolis||BR||-1606|-4516|L|
+sPipri||IN|Madhya Pradeş|2206|7540|L|
+sPiracema||BR||-2051|-4448|L|
+sPiskivka||UA||5069|2962|L|
+sPithoro||PK||2551|6938|L|
+sPitseng||LS||-2901|2821|L|
+sPittem||BE||5099|326|L|
+sPium||BR||-1044|-4918|L|
+sPivdenne||UA|Harkiv Oblastı|4988|3607|L|
+sPivdennyi Hirnycho-Zbahachuvalnyi Kombinat||UA||4784|3334|L|
+sPizarra||ES||3677|-471|L|
+sPiébly Un||CI||725|-708|L|
+sPiñon Hills||US||3443|-11765|L|
+sPiława Górna||PL||5068|1674|L|
+sPlaquemine||US||3029|-9123|L|
+sPlatja d'Alcúdia||ES||3983|312|L|
+sPlattsmouth||US||4101|-9588|L|
+sPlatýkampos||GR||3962|2253|L|
+sPlaya Baracoa||CU||2305|-8257|L|
+sPlaya de San Juan||ES||2818|-1682|L|
+sPleasantville||US|New York|4113|-7379|L|
+sPleinfeld||DE||4910|1098|L|
+sPlessisville||CA||4622|-7176|L|
+sPlopşoru||RO||4478|2335|L|
+sPlosca||RO||4403|2513|L|
+sPlymouth||US|Massachusetts|4196|-7067|L|
+sPo'loti||UZ||3903|6573|L|
+sPocahontas||US||3626|-9097|L|
+sPodgorenskiy||RU||5041|3964|L|
+sPodzvizd||BA||4517|1587|L|
+sPohjois-Tapiola||FI||6019|2480|L|
+sPoiana Lacului||RO||4482|2473|L|
+sPointe-Calumet||CA||4550|-7397|L|
+sPointe-du-Lac||CA||4850|-7178|L|
+sPoirino||IT||4492|784|L|
+sPoisy||FR||4592|606|L|
+sPolanica-Zdrój||PL||5040|1651|L|
+sPolch||DE||5030|731|L|
+sPoletayevo||RU||5503|6111|L|
+sPolgárdi||HU||4706|1830|L|
+sPollock Pines||US||3876|-12059|L|
+sPolonoling||PH||628|12497|L|
+sPoltavka||RU||5436|7176|L|
+sPolýkastro||GR||4099|2257|L|
+sPomona||US|New Jersey|3948|-7458|L|
+sPompano Beach Highlands||US||2628|-8011|L|
+sPona-Vahi||CI||695|-716|L|
+sPonchatoula||US||3044|-9044|L|
+sPonciano Arriaga||MX||2226|-9859|L|
+sPondarkanali||IN||2377|8635|L|
+sPoninka||UA||5018|2753|L|
+sPonoka||CA||5268|-11358|L|
+sPonot||PH||845|12302|L|
+sPont-l'Abbé||FR||4787|-422|L|
+sPontal do Araguaia||BR||-1591|-5226|L|
+sPontcharra||FR||4544|602|L|
+sPonte||PT||4147|-833|L|
+sPonteranica||IT||4573|965|L|
+sPontevico||IT||4527|1009|L|
+sPontinia||IT||4141|1304|L|
+sPonto Belo||BR||-1812|-4054|L|
+sPooraka||AU||-3482|13863|L|
+sPopricani||RO||4730|2752|L|
+sPorcari||IT||4384|1062|L|
+sPorcuna||ES||3787|-419|L|
+sPoretskoye||RU||5520|4633|L|
+sPorkolam||IN||1068|7607|L|
+sPorrentruy||CH||4742|708|L|
+sPort Arthur||FI||6045|2224|L|
+sPort Edward||ZA||-3105|3023|L|
+sPort Haney||CA||4921|-12260|L|
+sPort Wallace||CA||4470|-6355|L|
+sPort-Cartier||CA||5003|-6687|L|
+sPortage Lakes||US||4101|-8153|L|
+sPortico di Caserta||IT||4106|1428|L|
+sPorto Cristo||ES||3954|333|L|
+sPortomaggiore||IT||4470|1181|L|
+sPortrush||GB||5520|-665|L|
+sPorvenir||CL||-5330|-7037|L|
+sPosadas||ES||3780|-511|L|
+sPoshekhon'ye||RU||5850|3914|L|
+sPoshnjë||AL||4078|1984|L|
+sPosoltega||NI||1254|-8698|L|
+sPostbauer-Heng||DE||4931|1136|L|
+sPottsville||AU||-2839|15356|L|
+sPouso Alto||BR||-2219|-4497|L|
+sPowell||US|Wyoming|4475|-10876|L|
+sPoyarkovo||RU||4963|12865|L|
+sPrades||FR||4262|242|L|
+sPraia a Mare||IT||3989|1578|L|
+sPraid||RO||4655|2513|L|
+sPrairie View||US||3009|-9599|L|
+sPratola Peligna||IT||4210|1387|L|
+sPratt||US||3764|-9874|L|
+sPreganziol||IT||4560|1224|L|
+sPregnana Milanese||IT||4552|901|L|
+sPregradnaya||RU||4395|4119|L|
+sPresas||MX||2016|-9925|L|
+sPresident Roxas||PH|Capiz|1143|12293|L|
+sPrevalle||IT||4555|1042|L|
+sPrimorsk||RU||6037|2861|L|
+sPriob'ye||RU||6252|6560|L|
+sPrior Velho||PT||3879|-912|L|
+sPriula-Colfosco||IT||4582|1226|L|
+sPrnjavor||BA||4487|1766|L|
+sProspect||KY||1928|-8133|L|
+sProspect Park||US|Pensilvanya|3989|-7531|L|
+sProvidence||US|Utah|4171|-11182|L|
+sPryazovske||UA||4673|3564|L|
+sPryvillia||UA||4901|3830|L|
+sPrzemków||PL||5153|1579|L|
+sPsedakh||RU||4347|4457|L|
+sPsygansu||RU||4341|4379|L|
+sPsyzh||RU||4423|4202|L|
+sPudasjärvi||FI||6538|2692|L|
+sPuduppatti||IN|Tamil Nadu|1150|7827|L|
+sPuelay||PH||1589|12057|L|
+sPuerto Baquerizo Moreno|baquerizo moreno|EC||-90|-8961|L|
+sPuerto Serrano||ES||3692|-554|L|
+sPuget-sur-Argens||FR||4346|669|L|
+sPuistola||FI||6027|2505|L|
+sPuka|puke|AL||4204|1990|L|
+sPuliyoorsalai||IN||842|7720|L|
+sPulsnitz||DE||5118|1401|L|
+sPunjabi Market||CA||4923|-12310|L|
+sPunta de Bombón||PE||-1717|-7179|L|
+sPura||PH||1562|12065|L|
+sPurcell||US||3501|-9736|L|
+sPurne||IN||1926|7303|L|
+sPuruarán||MX||1910|-10152|L|
+sPusing||MY||449|10101|L|
+sPusztaszabolcs||HU||4714|1877|L|
+sPutnam||US||4192|-7191|L|
+sPutnok||HU||4830|2043|L|
+sPyhäselkä||FI||6243|2997|L|
+sPytalovo||RU||5707|2792|L|
+sPâncota||RO||4633|2170|L|
+sPârjol||RO||4658|2660|L|
+sPérigny||FR||4615|-110|L|
+sPéronnas||FR||4618|521|L|
+sPétange||LU||4956|588|L|
+sPíllaro||EC||-117|-7855|L|
+sPótam||MX||2763|-11042|L|
+sPăuneşti||RO||4603|2710|L|
+sPınarkent||TR|Denizli|3780|2922|L|
+sPřeštice||CZ||4957|1333|L|
+sPachuquilla||MX||2007|-9870|K|
+sPacujá||BR||-398|-4070|K|
+sPagalungan||PH|Maguindanao|706|12470|K|
+sPaget Parish||BM||3228|-6478|K|
+sPahokee||US||2682|-8067|K|
+sPai Pedro||BR||-1552|-4307|K|
+sPakość||PL||5280|1809|K|
+sPal Lahara||IN||2143|8519|K|
+sPalais de Justice||FR||4329|538|K|
+sPalamás||GR||3947|2208|K|
+sPalavas-les-Flots||FR||4353|393|K|
+sPalekh||RU||5680|4186|K|
+sPalenstein||NL||5206|451|K|
+sPalermo||US||3944|-12154|K|
+sPali||IN|Chhattisgarh|2238|8233|K|
+sPaliano||IT||4178|1308|K|
+sPalic||RS||4611|1976|K|
+sPalle||IN||1547|7408|K|
+sPalm Beach||AW||1257|-7004|K|
+sPalma||BR||-2138|-4231|K|
+sPalma Sola||AR||-2398|-6430|K|
+sPalmeira||PT||4159|-843|K|
+sPalmerston||AU|Avustralya Başkent Bölgesi|-3519|14912|K|
+sPalmito||CO||933|-7554|K|
+sPalmview||US||2623|-9837|K|
+sPalmview South||US||2622|-9838|K|
+sPalmwoods||AU||-2669|15296|K|
+sPalmópolis||BR||-1674|-4042|K|
+sPalo Alto||MX||2192|-10196|K|
+sPalo Santo||AR||-2556|-5934|K|
+sPaloheinä||FI||6025|2493|K|
+sPalombara Sabina||IT||4207|1277|K|
+sPalpa||PE||-1453|-7519|K|
+sPampas||PE||-1240|-7487|K|
+sPana||US||3939|-8908|K|
+sPanambí||AR||-2772|-5491|K|
+sPangu||CN||5272|12382|K|
+sPanindícuaro||MX||1998|-10176|K|
+sPansoy||PH||1318|12260|K|
+sPantabangan||PH||1581|12114|K|
+sPantay Na Matanda||PH||1412|12112|K|
+sPantelleria||IT||3683|1195|K|
+sPantigliate||IT||4544|935|K|
+sPaola||US||3857|-9488|K|
+sPaoli||US||4004|-7548|K|
+sPapayal||PE||-408|-8074|K|
+sParabada||IN||2360|7295|K|
+sParabel||RU||5870|8149|K|
+sParacin||RS||4386|2141|K|
+sParadies||DE||4767|916|K|
+sParagsha- San Andres - Jose Carlos Mariategui||PE||-1067|-7627|K|
+sParalía||GR|Orta Makedonya|4027|2260|K|
+sParasgaon||IN||1986|8164|K|
+sParaíso||BR|São Paulo|-2102|-4877|K|
+sParaíso||BR|São Paulo|-2358|-4665|K|
+sParaíso das Águas||BR||-1902|-5301|K|
+sPardesiyya||IL||3231|3491|K|
+sPardi Parnera||IN||2057|7295|K|
+sParedes||AO||-861|1467|K|
+sParedón||MX||1605|-9387|K|
+sParkano||FI||6202|2302|K|
+sParkridge||CA||5212|-10675|K|
+sParkville||US|Missouri|3920|-9468|K|
+sParkwood||AU|Batı Avustralya|-3205|11592|K|
+sParlli Part||IN||2610|9154|K|
+sParmain||FR||4911|221|K|
+sParmelia||AU||-3226|11582|K|
+sParque Urbano Napateco||MX||2014|-9834|K|
+sParres||ES||4335|-515|K|
+sPartabpur||IN|Chhattisgarh|2349|8321|K|
+sPartenit||UA||4458|3434|K|
+sPasian di Prato||IT||4605|1319|K|
+sPaso de la Patria||AR||-2732|-5857|K|
+sPass Christian||US||3032|-8925|K|
+sPassage West||IE||5187|-834|K|
+sPassirano||IT||4560|1007|K|
+sPasso do Sobrado||BR||-2975|-5227|K|
+sPasuquin||PH||1833|12062|K|
+sPataias||PT||3967|-900|K|
+sPatao||PH||1122|12369|K|
+sPatensie||ZA||-3376|2481|K|
+sPathar||IN||1964|8517|K|
+sPatnongon||PH||1091|12199|K|
+sPato Bragado||BR||-2463|-5422|K|
+sPatos do Piauí||BR||-768|-4125|K|
+sPatrapur||IN||1913|8457|K|
+sPatrocínio do Muriaé||BR||-2115|-4221|K|
+sPatsoi||IN||2479|9388|K|
+sPatterson||US|Louisiana|2969|-9130|K|
+sPatterson Park Neighborhood||US||3929|-7657|K|
+sPauillac||FR||4520|-75|K|
+sPaula Freitas||BR||-2621|-5094|K|
+sPauls Valley||US||3474|-9722|K|
+sPaulsboro||US||3983|-7524|K|
+sPavia||PH||1078|12255|K|
+sPavilly||FR||4957|95|K|
+sPavlodol'skaya||RU||4372|4448|K|
+sPavlogradka||RU||5420|7356|K|
+sPavlovka||RU|Ulyanovsk Oblastı|5360|4677|K|
+sPavlovka||RU|Ulyanovsk Oblastı|5269|4714|K|
+sPavlovskaya Sloboda||RU||5582|3708|K|
+sPawcatuck||US||4138|-7183|K|
+sPaxtonia||US||4032|-7679|K|
+sPayallar||TR|Antalya|3660|3185|K|
+sPazaryolu||TR|Erzurum|4041|4077|K|
+sPearston||ZA||-3258|2514|K|
+sPeasedown Saint John||GB||5132|-242|K|
+sPeddie||ZA||-3320|2711|K|
+sPedemonte||IT||4450|893|K|
+sPedernales||EC||7|-8005|K|
+sPedernales||MX||1914|-10147|K|
+sPedras Rubras||PT||4124|-867|K|
+sPedrengo||IT||4570|973|K|
+sPedro Amaro||MX||1860|-9917|K|
+sPedro Avelino||BR||-552|-3639|K|
+sPedro Ruiz Gallo||PE||-595|-7798|K|
+sPedro Régis||BR||-664|-3528|K|
+sPedrão||BR||-1215|-3864|K|
+sPeel||IM||5422|-469|K|
+sPeka||LS||-2897|2776|K|
+sPelham Manor||US||4090|-7381|K|
+sPelican Waters||AU||-2683|15310|K|
+sPellegrini||AR||-3627|-6317|K|
+sPelton||GB||5487|-161|K|
+sPembury||GB||5114|32|K|
+sPemex||MX||1788|-9248|K|
+sPengdong||CN||2939|10882|K|
+sPengkalan Kundor||MY||608|10036|K|
+sPenn Wynne||US||3999|-7528|K|
+sPenne||IT||4245|1393|K|
+sPentling||DE||4898|1206|K|
+sPentre||GB||5165|-349|K|
+sPeoria Heights||US||4075|-8957|K|
+sPepper Pike||US||4148|-8146|K|
+sPeralam||IN||1096|7966|K|
+sPeralta||ES||4234|-180|K|
+sPeranamallur||IN||1257|7943|K|
+sPerdekop||ZA||-2717|2962|K|
+sPereiro de Aguiar||ES||4235|-780|K|
+sPerelyub||RU||5186|5035|K|
+sPerezville||US||2622|-9840|K|
+sPerg||AT||4825|1463|K|
+sPeringandur||IN||1062|7620|K|
+sPerişoru||RO||4445|2755|K|
+sPernem||IN||1572|7380|K|
+sPerniö||FI||6020|2313|K|
+sPerozinho||PT||4107|-859|K|
+sPerseverance||SC||-460|5546|K|
+sPerstorp||SE||5614|1339|K|
+sPerth||CA||4490|-7625|K|
+sPerugorría||AR||-2934|-5861|K|
+sPerumagalur||IN||1020|7919|K|
+sPerushtitsa||BG||4205|2455|K|
+sPeruvila||IN||819|7740|K|
+sPervari||TR|Siirt|3794|4255|K|
+sPervomayskoye||RU|Karaçay-Çerkesya|4394|4248|K|
+sPervomayskoye||RU|Tomsk Oblastı|5707|8624|K|
+sPeseux||CH||4699|689|K|
+sPesqueira||MX||2938|-11090|K|
+sPesquería||MX||2579|-10005|K|
+sPetershausen||DE||4841|1147|K|
+sPetilia Policastro||IT||3911|1678|K|
+sPetite Rivière||MU||-2020|5745|K|
+sPetoskey||US||4537|-8496|K|
+sPetrelë||AL||4125|1985|K|
+sPetreşti||RO||4465|2533|K|
+sPetricani||RO||4717|2647|K|
+sPetritor - Nord||DE||5228|1050|K|
+sPetrolia||CA||4288|-8215|K|
+sPetrovice||CZ||5003|1455|K|
+sPetrovsk||RU|Yaroslavl Oblastı|5701|3927|K|
+sPevely||US||3828|-9040|K|
+sPeñafiel||ES||4160|-411|K|
+sPeñaranda de Bracamonte||ES||4090|-520|K|
+sPeñuela||MX||1886|-9689|K|
+sPfreimd||DE||4949|1218|K|
+sPfäffikon / Pfäffikon (Dorfkern)||CH||4737|878|K|
+sPhrao||TH||1937|9920|K|
+sPhu Loc||VN|Hà Tĩnh|1844|10567|K|
+sPhuc Trach||VN||1813|10577|K|
+sPhulwartanr||IN||2377|8623|K|
+sPia||FR||4274|292|K|
+sPiacatu||BR||-2159|-5060|K|
+sPiana degli Albanesi||IT||3799|1328|K|
+sPianiga||IT||4546|1201|K|
+sPiat||PH||1779|12148|K|
+sPiatra Olt||RO||4437|2427|K|
+sPiazza del Galdo-Sant'Angelo||IT||4077|1472|K|
+sPicada Café||BR||-2945|-5113|K|
+sPicnic Point||AU||-3398|15100|K|
+sPiedras||CO||454|-7488|K|
+sPietroşani||RO||4518|2485|K|
+sPieve di Cento||IT||4471|1131|K|
+sPieńsk||PL||5125|1505|K|
+sPigeon Forge||US||3579|-8355|K|
+sPiggs Peak||SZ||-2596|3125|K|
+sPignataro Maggiore||IT||4119|1417|K|
+sPijao||CO||433|-7570|K|
+sPilczyce||PL||5114|1696|K|
+sPilerne||IN||1553|7380|K|
+sPilsting||DE||4870|1265|K|
+sPilõezinhos||BR||-684|-3553|K|
+sPimmit Hills||US||3891|-7720|K|
+sPimonte||IT||4067|1451|K|
+sPimpalgaon||IN|Maharaştra|2015|7424|K|
+sPinckneyville||US||3808|-8938|K|
+sPingzhou||CN||2257|11385|K|
+sPinhão||BR|Sergipe|-1057|-3772|K|
+sPinkafeld||AT||4737|1612|K|
+sPinos||MX||2230|-10157|K|
+sPinotepa de Don Luis||MX||1643|-9798|K|
+sPinugay||PH||1460|12126|K|
+sPioner||RU||5532|8595|K|
+sPionerskiy||RU|Hantı-Mansi Özerk Okrugu|6119|6287|K|
+sPionerskoye||UA||4488|3420|K|
+sPir Bazar||IR||3734|4955|K|
+sPirajuba||BR||-1991|-4870|K|
+sPiranguçu||BR||-2253|-4550|K|
+sPiratuba||BR||-2742|-5177|K|
+sPirogovskiy||RU||5598|3773|K|
+sPiscu Vechi||RO||4390|2317|K|
+sPishkamar||IR||3753|5559|K|
+sPissékou||CI||629|-582|K|
+sPiste||MX||2070|-8859|K|
+sPisticci||IT||4039|1656|K|
+sPitche||GW||1232|-1395|K|
+sPiterka||RU||5068|4744|K|
+sPitiquito||MX||3068|-11205|K|
+sPitogo||PH|Zamboanga del Sur|745|12331|K|
+sPiton||MU||-2009|5763|K|
+sPittville||US||4006|-7514|K|
+sPivdennyi||UA||4866|3313|K|
+sPiwniczna-Zdrój||PL||4944|2071|K|
+sPlacer||PH|Masbate|1187|12392|K|
+sPlaidt||DE||5039|739|K|
+sPlain City||US||4130|-11209|K|
+sPlaine 3||FR||4891|236|K|
+sPlaná||CZ||4987|1274|K|
+sPlastun||RU||4476|13628|K|
+sPlau am See||DE||5346|1226|K|
+sPlayarrica||CO||406|-7541|K|
+sPleidelsheim||DE||4896|920|K|
+sPlewiska||PL||5237|1681|K|
+sPleyel||FR||4892|234|K|
+sPlouguerneau||FR||4861|-451|K|
+sPlumas Lake||US||3902|-12156|K|
+sPluvigner||FR||4778|-301|K|
+sPlymouth||US|Pensilvanya|4124|-7594|K|
+sPlymouth Meeting||US||4010|-7527|K|
+sPlédran||FR||4845|-275|K|
+sPobuzke||UA||4816|3059|K|
+sPodari||RO||4425|2378|K|
+sPodbořany||CZ||5023|1341|K|
+sPodenzano||IT||4495|968|K|
+sPodgornaya||RU||4420|4343|K|
+sPodgornyy||RU||5385|9285|K|
+sPodhum||BA||4372|1700|K|
+sPodoleni||RO||4680|2662|K|
+sPoeldijk||NL||5202|422|K|
+sPoggiardo||IT||4005|1838|K|
+sPoggio Rusco||IT||4497|1110|K|
+sPohořelice||CZ||4898|1652|K|
+sPoiares||PT||4021|-826|K|
+sPoint Hill||JM||1809|-7711|K|
+sPoint Vernon||AU||-2526|15282|K|
+sPoladpur||IN||1798|7346|K|
+sPoland||US||4406|-7039|K|
+sPolanowice-Poświętne-Ligota||PL||5116|1704|K|
+sPoli||CM||848|1324|K|
+sPolillo||PH||1472|12195|K|
+sPolinyà||ES||4155|215|K|
+sPoloni||BR||-2079|-4982|K|
+sPolski Trambesh||BG||4337|2564|K|
+sPolyany||RU||5472|3983|K|
+sPommelsbrunn||DE||4950|1151|K|
+sPompey||FR||4877|613|K|
+sPonan||CI||590|-748|K|
+sPonnampet||IN||1214|7595|K|
+sPonsonby||NZ||-3685|17473|K|
+sPont-Évêque||FR||4553|491|K|
+sPontasserchio||IT||4378|1042|K|
+sPonte Sasso||IT||4380|1309|K|
+sPontenure||IT||4500|979|K|
+sPontoglio||IT||4557|985|K|
+sPontoon Beach||US||3873|-9008|K|
+sPontotoc||US||3425|-8900|K|
+sPontyclun||GB||5152|-339|K|
+sPopilnia||UA||4995|2945|K|
+sPopoli||IT||4217|1383|K|
+sPoputnaya||RU||4451|4144|K|
+sPorco||BO||-2105|-6643|K|
+sPordic||FR||4857|-282|K|
+sPort Clinton||US||4151|-8294|K|
+sPort Saint John's|port st johns|ZA||-3162|2954|K|
+sPort de Pollença||ES||3991|308|K|
+sPort el Kantaoui||TN||3589|1059|K|
+sPort-La Nouvelle||FR||4302|305|K|
+sPort-Louis||GP||1642|-6153|K|
+sPortland||US|Connecticut|4157|-7264|K|
+sPortland||US|Indiana|4043|-8498|K|
+sPorto Rico do Maranhão||BR||-186|-4459|K|
+sPorto de Mós||PT|Leiria|3960|-882|K|
+sPorto dos Gaúchos||BR||-1154|-5741|K|
+sPortuário do Igarapé da Fortaleza||BR||5|-5113|K|
+sPorus||JM||1804|-7741|K|
+sPosen||US||4163|-8768|K|
+sPost||US||3319|-10138|K|
+sPost-Volynskyi||UA||5042|3043|K|
+sPosušje||BA||4347|1733|K|
+sPotcoava||RO||4448|2465|K|
+sPotiretama||BR||-572|-3816|K|
+sPotomac Mills||US||3865|-7729|K|
+sPottenstein||DE||4977|1141|K|
+sPouzauges||FR||4678|-84|K|
+sPovegliano Veronese||IT||4535|1088|K|
+sPoyracık||TR|İzmir|3909|2735|K|
+sPozo Alcón||ES||3770|-293|K|
+sPozo del Molle||AR||-3202|-6292|K|
+sPoşta Câlnău||RO||4523|2685|K|
+sPrado del Rey||ES||3679|-556|K|
+sPraia da Vitória||PT||3873|-2707|K|
+sPrairie du Chien||US||4305|-9114|K|
+sPranchita||BR||-2602|-5374|K|
+sPrebbleton||NZ||-4358|17252|K|
+sPredeal||RO||4550|2557|K|
+sPreesall||GB||5392|-297|K|
+sPreobrazhenskaya||RU||5074|4305|K|
+sPresicce||IT||3990|1826|K|
+sPressbaum||AT||4818|1608|K|
+sPrinceton||US|Kentucky|3711|-8788|K|
+sPrinceton||US|Batı Virginia|3737|-8110|K|
+sPrinceville||CA|Yeni İskoçya|4577|-6130|K|
+sPrinceville||CA|Québec|4617|-7187|K|
+sPristen||RU||5124|3670|K|
+sPriyutnoye||RU||4610|4351|K|
+sProgreso||US||2609|-9796|K|
+sProgress Village||US||2790|-8236|K|
+sProgresso||BR||-2924|-5231|K|
+sProkudskoye||RU||5501|8246|K|
+sPromyshlennovskiy||RU||5548|8620|K|
+sProshyan||AM||4025|4442|K|
+sProspect Park||US|New Jersey|4024|-7477|K|
+sProspect Park||US|New Jersey|4094|-7417|K|
+sProsser||US||4621|-11977|K|
+sProszowice||PL||5019|2029|K|
+sProvaglio d'Iseo||IT||4564|1004|K|
+sPrzysucha||PL||5136|2063|K|
+sPrüm||DE||5021|642|K|
+sPsachná||GR||3858|2364|K|
+sPub - Dhaniram Pather||IN||2601|9287|K|
+sPublier||FR||4639|654|K|
+sPucarani||BO||-1640|-6848|K|
+sPuchuncaví||CL||-3273|-7142|K|
+sPuderiyur||IN||822|7743|K|
+sPuebla de la Calzada||ES||3889|-663|K|
+sPueblo Nuevo||PE|La Libertad Bölgesi|-719|-7952|K|
+sPueblorrico||CO||579|-7584|K|
+sPuente Grande||MX||2057|-10316|K|
+sPuentes Grandes||CU||2310|-8240|K|
+sPuerto Aventuras||MX||2050|-8723|K|
+sPuerto Cisnes||CL||-4475|-7270|K|
+sPuerto Gaitán||CO||431|-7208|K|
+sPuerto Libertad||AR||-2592|-5458|K|
+sPuerto Palomas de Villa||MX||3178|-10764|K|
+sPuerto Real||PR||1807|-6719|K|
+sPuerto San Carlos||MX||2479|-11211|K|
+sPuerto San Julián||AR||-4931|-6773|K|
+sPuerto Santa Cruz||AR||-5002|-6852|K|
+sPuerto Vallemí||PY||-2216|-5795|K|
+sPugalur Agraharam||IN||1109|7801|K|
+sPulung Santol||PH||1505|12056|K|
+sPumphrey||US||3922|-7664|K|
+sPunao||PH||1057|12341|K|
+sPunay||PH||596|12120|K|
+sPunta Gorda||BZ||1610|-8881|K|
+sPunta Santiago||PR||1817|-6575|K|
+sPunxsutawney||US||4094|-7897|K|
+sPurfleet-on-Thames||GB||5148|24|K|
+sPuro||PH||1248|12338|K|
+sPurulhá||GT||1524|-9024|K|
+sPushkinskiye Gory||RU||5702|2892|K|
+sPutol||PH||1399|12073|K|
+sPuttantura||IN||810|7742|K|
+sPutylivka||UA||4806|3779|K|
+sPutzbrunn||DE||4808|1172|K|
+sPuán||AR||-3755|-6277|K|
+sPyawbwe Gyi||MM||1668|9614|K|
+sPyhäjärvi||FI||6707|2722|K|
+sPyrbaum||DE||4930|1129|K|
+sPáty||HU||4752|1883|K|
+sPârscov||RO||4528|2655|K|
+sPälkäne||FI||6133|2427|K|
+sPégomas||FR||4360|693|K|
+sPérola d'Oeste||BR||-2583|-5374|K|
+sPërrenjas||AL||4107|2055|K|
+sPöcking||DE|Bavyera|4797|1130|K|
+sPöllau||AT||4730|1583|K|
+sPöttmes||DE||4858|1109|K|
+sPăltinoasa||RO||4755|2595|K|
+sPănet||RO||4656|2447|K|
+sPacov||CZ||4947|1500|J|
+sPacy-sur-Eure||FR||4902|138|J|
+sPadeş||RO||4502|2285|J|
+sPadoli||IN||2000|7926|J|
+sPadre Carvalho||BR||-1636|-4252|J|
+sPagnébly||CI||725|-713|J|
+sPaliseul||BE||4990|514|J|
+sPalm Springs North||US||2594|-8033|J|
+sPalmeira do Piauí||BR||-873|-4424|J|
+sPalmerton||US||4080|-7561|J|
+sPalmindustrie Tamabo||CI||544|-480|J|
+sPalosco||IT||4559|984|J|
+sPaluru||IN||1947|8513|J|
+sPampa de Tate||PE||-1415|-7569|J|
+sPanabá||MX||2130|-8827|J|
+sPandan||PH|Catanduanes|1405|12417|J|
+sPandasan||PH||728|12585|J|
+sPangai||TO||-1981|-17435|J|
+sPangyan||PH||570|12528|J|
+sPanitan||PH||1147|12277|J|
+sPanji Poyon||TJ||3719|6858|J|
+sPankrushikha||RU||5383|8035|J|
+sPante Makasar||TL||-920|12438|J|
+sPantijan No 2||PH||1423|12080|J|
+sPanzano||IT||4580|1353|J|
+sParandak||IR|Tahran Eyaleti|3551|5105|J|
+sParc Oasis||HK||2233|11417|J|
+sParchal||PT||3714|-852|J|
+sParham||AG||1710|-6177|J|
+sParis||US|Maine|4426|-7050|J|
+sPark Avenue||AU||-2335|15052|J|
+sParun||AF||3542|7092|J|
+sPaseos de Itzincab||MX||2092|-8970|J|
+sPaso del Toro||MX||1903|-9614|J|
+sPaterna de Rivera||ES||3652|-587|J|
+sPatillas||PR||1801|-6602|J|
+sPatrick||IM||5420|-469|J|
+sPatrodih||IN||2416|8632|J|
+sPaulden||US||3489|-11247|J|
+sPauoa||US||2132|-15784|J|
+sPazar||TR|Tokat|4028|3628|J|
+sPazin||HR||4524|1394|J|
+sPaços||PT||4116|-867|J|
+sPea Ridge||US|Arkansas|3645|-9412|J|
+sPeachland||CA||4977|-11975|J|
+sPeal de Becerro||ES||3791|-312|J|
+sPecan Plantation||US||3236|-9768|J|
+sPechenihy||UA||4987|3694|J|
+sPechenizhyn||UA||4852|2488|J|
+sPedrera||ES||3723|-489|J|
+sPehcevo||MK||4176|2289|J|
+sPeitz||DE||5186|1441|J|
+sPembroke||MT||3593|1448|J|
+sPenn Yan||US||4266|-7705|J|
+sPennsylvania Avenue SE||US||3887|-7696|J|
+sPeno||RU||5693|3274|J|
+sPequizeiro||BR||-859|-4893|J|
+sPeralillo||CL||-3448|-7148|J|
+sPerieni||RO||4630|2762|J|
+sPerry||US|Oklahoma|3629|-9729|J|
+sPervomayskaya||RU||4340|4552|J|
+sPervomayskiy||RU|Altay Cumhuriyeti|5292|8166|J|
+sPervomayskiy||RU|Kirov Oblastı|5906|4929|J|
+sPervomayskoye||RU|Altay Cumhuriyeti|5372|8402|J|
+sPesca||CO||555|-7305|J|
+sPesnica||SI||4661|1568|J|
+sPeso da Régua||PT||4116|-779|J|
+sPetersaurach||DE||4930|1075|J|
+sPetite-Forêt||FR||5037|348|J|
+sPetnjica||ME||4291|1996|J|
+sPeypin||FR||4339|558|J|
+sPeñón Blanco||MX||2479|-10403|J|
+sPfalzdorf||DE||5171|616|J|
+sPhilipsburg||SX||1803|-6305|J|
+sPhumi Andong Pouthi||KH||1136|10581|J|
+sPichidegua||CL||-3435|-7129|J|
+sPicos||CV||1508|-2363|J|
+sPiding||DE||4777|1292|J|
+sPiedade dos Gerais||BR||-2047|-4423|J|
+sPiedmont||US|Güney Karolina|3470|-8246|J|
+sPietà||MT||3589|1449|J|
+sPiggotts||AG||1712|-6180|J|
+sPilcaya||MX||1875|-9968|J|
+sPindushi||RU||6292|3458|J|
+sPine Island Ridge||US||2609|-8027|J|
+sPineto||IT||4261|1407|J|
+sPingding||CN||3383|10431|J|
+sPiotrków Kujawski||PL||5255|1850|J|
+sPiran||SI||4553|1357|J|
+sPiscu||RO||4550|2773|J|
+sPishchanka||UA||4821|2888|J|
+sPisogne||IT||4581|1011|J|
+sPiti Village||GU||1346|14469|J|
+sPivka||SI||4568|1420|J|
+sPlagiári||GR||4047|2296|J|
+sPlakhtiyivka||UA||4610|2972|J|
+sPlan de Ayala||MX|Guanajuato|2107|-10172|J|
+sPlanken||LI||4719|954|J|
+sPlaridel||PH|Negros Occidental|1090|12349|J|
+sPlasnica||MK||4147|2112|J|
+sPlav||ME||4260|1994|J|
+sPleasant Hill||CA||5213|-10670|J|
+sPlenița||RO||4422|2318|J|
+sPlonéour-Lanvern||FR||4790|-428|J|
+sPlouay||FR||4791|-333|J|
+sPloudalmézeau||FR||4854|-466|J|
+sPlužine||ME||4315|1884|J|
+sPlymouth||MS||1671|-6221|J|
+sPocitos||MX||2192|-10233|J|
+sPocora||CR||1017|-8360|J|
+sPodgornoye||RU|Tomsk Oblastı|5779|8265|J|
+sPodlehnik||SI||4634|1588|J|
+sPodu Turcului||RO||4620|2738|J|
+sPodvelka||SI||4659|1533|J|
+sPodčetrtek||SI||4616|1560|J|
+sPoggio Renatico||IT||4477|1149|J|
+sPoggio di Chiesanuova||SM||4390|1242|J|
+sPoiana Câmpina||RO||4513|2571|J|
+sPoiana Teiului||RO||4710|2597|J|
+sPoindimié||NC||-2094|16533|J|
+sPointe Michel||DM||1526|-6137|J|
+sPojo||FI||6010|2353|J|
+sPokeno||NZ||-3725|17502|J|
+sPokrovo-Prigorodnoye||RU||5268|4142|J|
+sPoljčane||SI||4631|1558|J|
+sPolla||IT||4051|1550|J|
+sPolmont||GB||5599|-371|J|
+sPolná||CZ||4949|1572|J|
+sPolovinnoye||RU||5479|6599|J|
+sPoltár||SK||4843|1979|J|
+sPolzela||SI||4628|1507|J|
+sPombas||CV||1715|-2502|J|
+sPonggae-dong||KR||3349|12659|J|
+sPons||FR||4558|-55|J|
+sPont Cassé||DM||1537|-6135|J|
+sPont-Saint-Martin||FR||4712|-158|J|
+sPont-Sainte-Marie||FR||4832|409|J|
+sPonte nelle Alpi-Polpet||IT||4619|1228|J|
+sPontremoli||IT||4438|988|J|
+sPoolesville||US||3915|-7742|J|
+sPoplar Grove||US||4237|-8882|J|
+sPoringland||GB||5257|135|J|
+sPorreres||ES||3951|302|J|
+sPort Allen||US||3045|-9121|J|
+sPort Elizabeth||VC||1301|-6124|J|
+sPort Erin||IM||5408|-475|J|
+sPort Glaud||SC||-466|5542|J|
+sPort Isabel||US||2607|-9721|J|
+sPort Kembla||AU||-3448|15090|J|
+sPort Nelson||BS||2365|-7484|J|
+sPort Saint Mary||IM||5407|-474|J|
+sPort d'Alcúdia||ES||3984|313|J|
+sPort-aux-Français||TF||-4935|7022|J|
+sPorto do Mangue||BR||-507|-3678|J|
+sPortsmouth||DM||1558|-6146|J|
+sPos Chiquito||AW||1246|-6996|J|
+sPotosí||NI||1149|-8586|J|
+sPound Ridge||US||4121|-7357|J|
+sPozo de Gamboa||MX||2295|-10257|J|
+sPozzuolo Martesana||IT||4551|946|J|
+sPrairie Grove||US||3598|-9432|J|
+sPratânia||BR||-2281|-4867|J|
+sPravokumskoye||RU||4477|4465|J|
+sPrayon||BE||5058|568|J|
+sPrebold||SI||4624|1509|J|
+sPreddvor||SI||4630|1442|J|
+sPreston||US||4210|-11188|J|
+sPrevalje||SI||4655|1492|J|
+sPrigrevica||RS||4568|1909|J|
+sPriladozhskiy||RU||5987|3132|J|
+sPrimero de Mayo||MX||2223|-9782|J|
+sPrisal||IN||3376|7504|J|
+sProletariy||RU||5843|3170|J|
+sPryamitsyno||RU||5166|3594|J|
+sPsie Pole Południe-Kiełczów||PL||5115|1713|J|
+sPuconci||SI||4670|1616|J|
+sPuerto Lempira||HN||1527|-8377|J|
+sPuerto Lleras||CO||302|-7340|J|
+sPuerto Rosario|puerto del rosario|PY||-2444|-5714|J|
+sPuerto Yuca||CO||294|-7321|J|
+sPui O||HK||2225|11398|J|
+sPuieşti||RO||4643|2749|J|
+sPuloypuloy||PH||664|12410|J|
+sPulyny||UA||5047|2827|J|
+sPunahou||US||2130|-15783|J|
+sPupukea||US||2165|-15806|J|
+sPustoshka||RU||5634|2937|J|
+sPya Tha Taik||MM||1664|9592|J|
+sPyrford||GB||5131|-51|J|
+sPáros||GR||3708|2515|J|
+sPérez Millán||AR||-3377|-6009|J|
+sPétyonara||CI||843|-511|J|
+sPóvoa de Lanhoso||PT||4158|-827|J|
+sPõlva||EE||5806|2707|J|
+sPăuleşti||RO||4500|2596|J|

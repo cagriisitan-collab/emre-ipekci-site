@@ -1,0 +1,4966 @@
+sKahire|cairo;al qahirah|EG||3006|3125|1|
+sAbidjan||CI||535|-400|y|
+lAbidjan Limanı||CI||525|-402|y|CIABJ
+sAhmedabad|ahmadabad|IN||2303|7259|y|
+lAnvers Limanı|antwerpen;antwerp;bruksel|BE||5129|428|y|BEANR
+lAuckland Limanı||NZ||-3684|17477|y|NZAKL
+lBrisbane Limanı||AU||-2740|15315|y|AUBNE
+lBuenos Aires Limanı||AR||-3460|-5837|y|ARBUE
+lCebel Ali Limanı|dubai|AE||2502|5505|y|AEJEA
+lCezayir Limanı|algiers;el djazacr|DZ||3677|307|y|DZALG
+lFremantle Limanı|perth|AU||-3205|11575|y|AUFRE
+lMelbourne Limanı||AU||-3783|14497|y|AUMEL
+lPire Limanı|piraievs;piraeus;atina|GR||3793|2365|y|GRPIR
+lSidney Limanı|sydney|AU||-3387|15120|y|AUSYD
+lİskenderiye Limanı|alexandria;al iskandariyah|EG||3117|2983|y|EGALY
+sİskenderiye|alexandria;al iskandariyah|EG||3120|2992|x|
+sAddis Ababa||ET||902|3875|w|
+sRiyad|riyadh;ar riyadh|SA||2469|4672|w|
+sAnkara||TR||3992|3285|v|
+lAarhus Limanı|arhus|DK||5615|1022|u|DKAAR
+lAdelaide Limanı||AU||-3478|13848|u|AUADL
+lAden Limanı||YE||1278|4495|u|YEADE
+lAktau Limanı||KZ||4360|5120|u|KZAAU
+lAlat Limanı|baku|AZ||3993|4942|u|AZALA
+lAlgeciras Limanı|tanca|ES||3613|-543|u|ESALG
+lAliağa Limanı|izmir|TR||3880|2693|u|TRALI
+lAltamira Limanı|tampico|MX||2248|-9785|u|MXATM
+lAmbarlı Limanı|istanbul|TR||4096|2868|u|TRAMR
+lAncona Limanı||IT||4363|1349|u|ITAOI
+lAntalya Limanı||TR||3684|3061|u|TRAYT
+lAyn Suhna Limanı|suveys|EG||2965|3236|u|EGSOK
+lAşdod Limanı|kudus|IL||3182|3465|u|ILASH
+lBakü Limanı||AZ||4036|4987|u|AZBAK
+lDammam Limanı|ad dammam|SA||2650|5020|u|SADMM
+lDıraç Limanı|durres;tiran|AL||4132|1945|u|ALDRZ
+lFüceyre Limanı|fujairad;fujairah|AE||2517|5636|u|AEFJR
+lHalife Limanı|dubai|AE||2481|5468|u|AEKHL
+lHor Fakkan Limanı||AE||2536|5637|u|AEKLF
+lLazkiye Limanı|latakia;al ladhiqiyah|SY||3552|3577|u|SYLTK
+lLuanda Limanı||AO||-880|1325|u|AOLAD
+lMersin Limanı|adana|TR||3680|3464|u|TRMER
+lOlya Limanı|astrahan|RU||4578|4755|u|RUOYA
+lTema Limanı|akra|GH||563|2|u|GHTEM
+lYingkou Limanı|anshan|CN||4068|12223|u|CNYIK
+lİskenderun Limanı|antakya|TR||3660|3618|u|TRISK
+lŞuaybe Limanı|ahmedi|KW||2903|4817|u|KWSAA
+lŞuveyh Limanı|ahmedi|KW||2935|4792|u|KWSWK
+sAbuja||NG||906|750|t|
+sCezayir|algiers;el djazacr|DZ||3673|309|t|
+sAkra|accra|GH||556|-20|s|
+sAl Mawsil al Jadidah||IQ||3633|4311|s|
+sAlmatı|almaty|KZ||4325|7691|s|
+sBasra|al basrah al qadimah;al basrah|IQ||3050|4782|s|
+sGaziantep|aintab|TR||3706|3738|s|
+sHalep|aleppo;halab|SY||3620|3716|s|
+sHartum|khartoum;al khartum|SD||1555|3253|s|
+sAbu Dabi|abu dhabi|AE||2445|5440|r|
+sAdana|seyhan|TR||3699|3533|r|
+sMusul|mosul;al mawsil|IQ||3634|4312|r|
+sAdelaide||AU||-3493|13860|q|
+lAgadir Limanı||MA||3043|-963|q|MAAGA
+sAgra||IN||2718|7802|q|
+sAnshan|anshan liaoning|CN||4112|12299|q|
+lAntilla Limanı|holguin|CU||2083|-7573|q|CUANT
+sAstana|nur sultan|KZ||5118|7145|q|
+sAsunción||PY||-2529|-5765|q|
+sAuckland||NZ||-3685|17476|q|
+sErbil|arbil erbil|IQ||3619|4401|q|
+lNewcastle Limanı||AU||-3292|15178|q|AUNTL
+lSüveyş Limanı|suez;as suways|EG||2997|3255|q|EGSUZ
+sAba||NG||511|737|p|
+sAbobo||CI||542|-402|p|
+sAd Dammam|dammam|SA||2643|5010|p|
+sAmman||JO||3196|3595|p|
+sAmritsar||IN||3162|7488|p|
+sAntalya||TR||3691|3070|p|
+sAntananarivo||MG||-1891|4754|p|
+sAnyang||CN||3610|11438|p|
+sArequipa||PE||-1640|-7154|p|
+sAurangabad||IN|Maharaştra|1988|7534|p|
+sMedine|madinah;medina;al madinah|SA||2447|3961|p|
+sAden||YE||1278|4504|o|
+sAustin||US|Teksas|3027|-9774|o|
+sAşkabat|ashgabat|TM||3795|5838|o|
+sPrayagraj|allahabad|IN||2544|8184|o|
+sAbu Ghurayb||IQ||3331|4418|n|
+sAhvaz|ahwaz|IR||3132|4868|n|
+sAl Ain|al ain city|AE||2419|5576|n|
+sAnkang||CN|Şensi|3268|10902|n|
+sAntipolo||PH|Marikina|1463|12112|n|
+sArifwala||PK||3029|7307|n|
+sSüleymaniye|sulaymaniyah;as sulaymaniyah|IQ||3556|4543|n|
+lAbadan Limanı|basra|IR||3033|4828|m|IRABD
+sAbeokuta||NG||716|335|m|
+lAberdeen Limanı||GB||5715|-208|m|GBABD
+lAbu Dabi Limanı|abu zaby;abu dhabi|AE||2450|5433|m|AEAUH
+lAcapulco Limanı|acapulco de juarez|MX||1685|-9993|m|MXACA
+sAdachi||JP||3576|13981|m|
+sAgadir||MA||3042|-960|m|
+sAgege||NG||662|333|m|
+sAguascalientes|aguascalientes city|MX||2188|-10228|m|
+sAihara||JP||3560|13932|m|
+sAkure||NG||725|519|m|
+lAlicante Limanı|murcia|ES||3833|-48|m|ESALC
+sAligarh||IN|Uttar Pradeş|2788|7807|m|
+lAliveri Limanı|ormos aliveriou;atina|GR||3838|2405|m|GRLVR
+sAmsterdam||NL||5237|489|m|
+sAndican|andijon;andijan;andizhan|UZ||4078|7235|m|
+lAnnaba Limanı||DZ||3692|777|m|DZAAE
+sAnqing||CN||3051|11705|m|
+sAnshun||CN||2625|10593|m|
+lAntofagasta Limanı||CL||-2365|-7042|m|CLANF
+lApra Limanı|apra harbor|GU||1345|14462|m|GUAPR
+lArgentia Limanı||CA||4730|-5398|m|CANWP
+lArhangelsk Limanı|arkhangel sk;arkhangels k;arkhangelsk|RU||6453|4052|m|RUARH
+lAriş Limanı|al arish;gazze|EG||3115|3383|m|EGAAC
+lAugusta Limanı|katanya|IT||3722|1523|m|ITAUG
+lAveiro Limanı||PT||4065|-865|m|PTAVE
+lBasra Limanı|al basrah;al basrah al qadimah|IQ||3052|4783|m|IQBSR
+lDampier Limanı||AU||-2063|11672|m|AUDAM
+lDarwin Limanı||AU||-1247|13085|m|AUDRW
+lDedeağaç Limanı|alexandroupoli|GR||4083|2588|m|GRAXD
+sEl Hudeyde|al hudaydah|YE||1480|4295|m|
+lGeelong Limanı||AU||-3815|14437|m|AUGEX
+lHobart Limanı||AU||-4288|14733|m|AUHBA
+lLa Plata Limanı|buenos aires|AR||-3483|-5788|m|ARLPG
+sLazkiye|latakia;al ladhiqiyah|SY||3553|3579|m|
+lMoha Limanı|al mukha|YE||1332|4325|m|YEMOK
+lPort Dalrymple Limanı||AU||-4113|14683|m|AUPTD
+lPort Hedland Limanı||AU||-2032|11857|m|AUPHE
+lPort Kembla Limanı||AU||-3446|15090|m|AUPKL
+lPort Lincoln Limanı||AU||-3472|13585|m|AUPLO
+lRas Tanura Limanı|ras tannurah;ad dammam|SA||2663|5017|m|SARTA
+lRosario Limanı||AR||-3295|-6063|m|ARROS
+lRuveys Limanı|jabal az zannah ruways|AE||2420|5270|m|AEJED
+lSt Johns Limanı||AG||1712|-6185|m|AGSJO
+lSubic Bay Limanı|angeles|PH||1480|12027|m|PHSFS
+lVlissingen Limanı|anvers|NL||5145|360|m|NLVLI
+sZerka|zarqa;az zarqa|JO||3207|3609|m|
+lZirkuh Limanı||AE||2502|5300|m|AEZUR
+sÁlvaro Obregón||MX|Meksiko|1936|-9920|m|
+sAcapulco de Juárez||MX||1685|-9991|l|
+sAhmedi|al ahmadi|KW||2908|4808|l|
+sAl Mahallah al Kubra||EG||3097|3117|l|
+sAmravati||IN||2093|7775|l|
+sAnsan|ansan si|KR||3732|12682|l|
+sAnyang|anyang si|KR||3739|12693|l|
+sAracaju||BR||-1091|-3707|l|
+sArusha||TZ||-337|3668|l|
+sAtina|athens;athinai|GR||3798|2373|l|
+sMansure|al mansurah;sharkia|EG||3104|3138|l|
+sAjegunle||NG||645|333|k|
+sAjman||AE||2540|5548|k|
+sAjmer||IN||2645|7464|k|
+sAksu|aqsu|CN||4118|8028|k|
+sAktöbe|aktyubinsk|KZ||5028|5721|k|
+sAl Khusus||EG||3015|3132|k|
+sAlbuquerque||US||3508|-10665|k|
+sAngeles|angeles city|PH||1515|12058|k|
+sAnvers|antwerp;antwerpen|BE||5122|440|k|
+sAparecida de Goiânia||BR||-1682|-4924|k|
+sAsansol||IN||2368|8698|k|
+sAsmara||ER||1534|3893|k|
+sAstrahan|astrakhan|RU||4635|4804|k|
+sAsyut|assiut|EG||2718|3118|k|
+sAtlanta||US|Georgia|3375|-8439|k|
+sErak|arak|IR||3409|4970|k|
+sFeyyum|al fayyum;faiyum|EG||2931|3084|k|
+sNasiriye|nasiriyah;nasiriya;an nasiriyah|IQ||3106|4626|k|
+sNecef|najaf;an najaf|IQ||3203|4435|k|
+sRakka|ar raqqah;raqqa|SY||3595|3901|k|
+sAdo-Ekiti||NG||762|522|j|
+sAkola||IN||2071|7700|j|
+sAlor Setar||MY||612|10036|j|
+sAmagasaki||JP||3472|13542|j|
+sAmbattur||IN||1310|8016|j|
+sAnanindeua||BR||-137|-4837|j|
+sAwasa||ET||706|3848|j|
+sAzcapotzalco||MX||1949|-9919|j|
+sEl-Harc|al kharj;al kharj governorate|SA||2416|4733|j|
+sErdebil|ardabil|IR||3825|4829|j|
+sHasiçi|al hasakah|SY||3650|4075|j|
+sHilla|al hillah;hillah|IQ||3246|4442|j|
+sNazret|adama|ET||855|3927|j|
+sSeeb|as sib|OM||2367|5819|j|
+lA Coruña Limanı|la coruna|ES||4337|-840|i|ESLCG
+hA.N.R. Robinson Havalimanı|robinson;scarborough|TT|Scarborough|1115|-6083|i|TAB
+lAabenraa Limanı|abenra|DK||5505|943|i|DKAAB
+hAalborg Havalimanı||DK||5709|985|i|AAL
+lAalborg Limanı|alborg|DK||5705|993|i|DKAAL
+hAarhus Havalimanı||DK||5630|1062|i|AAR
+lAasiaat Limanı||GL||6871|-5287|i|GLJEG
+hAba Tenna Dejazmach Yilma Havalimanı|yilma;tenna;dejazmach;dire dawa|ET|Dire Dawa|962|4186|i|DIR
+hAbadan Ayatollah Jami Havalimanı|jami;ayatollah|IR||3037|4823|i|ABD
+hAbakan Havalimanı||RU||5374|9139|i|ABA
+lAbashiri Limanı|abashiri ko|JP||4402|14428|i|JPABA
+hAbeid Amani Karume Havalimanı|zengibar;zanzibar;amani;karume|TZ|Zengibar|-622|3922|i|ZNZ
+hAbel Santamaria Havalimanı|santa clara;santamaria|CU|Santa Clara|2249|-7994|i|SNU
+hAberdeen Havalimanı||GB||5720|-220|i|ABZ
+lAberdeen Limanı||US||4698|-12382|i|USGHR
+hAbha Havalimanı||SA||1824|4266|i|AHB
+sAbomey-Calavi||BJ||645|236|i|
+hAbraham González Havalimanı|gonzalez;ciudad juarez|MX|Ciudad Juárez|3164|-10643|i|CJS
+hAbruzzo Havalimanı|pescara|IT|Pescara|4243|1418|i|PSR
+sAbu al-Kahsib||IQ||3044|4788|i|
+lAdabiye Limanı|el adabiya|EG||2987|3247|i|EGADA
+lAdak Limanı|adak naval air station|US||5187|-17663|i|USAXK
+hAddis Ababa Bole Havalimanı|ababa;bole|ET||898|3880|i|ADD
+hAdelaide Havalimanı||AU||-3495|13853|i|ADL
+hAden Adde Havalimanı|adde;mogadisu;mogadishu|SO|Mogadişu|201|4530|i|MGQ
+hAden Havalimanı||YE||1283|4503|i|ADE
+hAdisoemarmo Havalimanı|surakarta|ID|Surakarta|-752|11076|i|SOC
+hAdnan Menderes Havalimanı|menderes;gaziemir|TR|Gaziemir|3829|2716|i|ADB
+hAdolfo López Mateos Havalimanı|toluca;mateos;lopez|MX|Toluca|1934|-9957|i|TLC
+hAdolfo Suárez Madrid–Barajas Havalimanı|suarez;barajas;madrid|ES||4049|-357|i|MAD
+hAeroparque Jorge Newbery Havalimanı|jorge;newbery;buenos aires|AR|Buenos Aires|-3456|-5842|i|AEP
+sAgartala||IN||2384|9128|i|
+hAguascalientes Havalimanı||MX||2170|-10232|i|AGU
+hAguenar – Hadj Bey Akhamok Havalimanı|akhamok;tamanrasset;hadj|DZ|Tamanrasset|2281|545|i|TMR
+sAhilyanagar|ahmednagar|IN||1909|7474|i|
+hAhmad Shah Baba Havalimanı|kandahar;shah;baba;kandehar|AF|Kandehar|3151|6585|i|KDH
+hAhmed Sékou Touré Havalimanı|toure;konakri;sekou;conakry|GN|Konakri|958|-1361|i|CKY
+lAjaccio Limanı|port d ajaccio|FR||4192|875|i|FRAJA
+hAkanu Ibiam Havalimanı|enegu;ibiam|NG|Enegu|647|756|i|ENU
+hAkhmat Kadyrov Grozny Havalimanı|grozni;kadyrov;grozny|RU|Grozni|4339|4570|i|GRV
+lAkkerman Limanı|belgorod dnestrovsky|UA||4618|3038|i|UABGD
+hAktav Havalimanı|aktau|KZ||4386|5109|i|SCO
+hAktobe Havalimanı||KZ||5025|5720|i|AKX
+hAkureyri Havalimanı||IS||6566|-1807|i|AEY
+hAl Abraq Havalimanı|al albraq;abraq|LY|Al Albraq|3279|2195|i|LAQ
+hAl Ain Havalimanı||AE||2426|5561|i|AAN
+hAl Bateen Executive Havalimanı|bateen;abu dabi;abu dhabi;executive|AE|Abu Dabi|2443|5446|i|AZI
+sAl Hoceima||MA||3525|-394|i|
+sAl Mahmudiyah||IQ||3306|4437|i|
+hAl Maktoum Havalimanı|dubai;maktoum|AE|Dubai|2490|5516|i|DWC
+hAl Massira Havalimanı|massira;agadir|MA|Agadir|3032|-941|i|AGA
+hAl Najaf Havalimanı|necef;najaf|IQ|Necef|3199|4441|i|NJF
+hAl-Ahsa Havalimanı|ahsa;hofuf;hufuf|SA|Hufuf|2529|4949|i|HOF
+hAl-Jawf Havalimanı|jawf|SA||2978|4010|i|AJF
+hAl-Ula Havalimanı||SA||2648|3812|i|ULH
+sAlanya||TR|Antalya|3654|3200|i|
+lAlanya Limanı||TR||3653|3200|i|TRALA
+hAlbany Havalimanı||US||4275|-7380|i|ALB
+lAlbany Limanı||AU||-3503|11788|i|AUALH
+hAlbuquerque Sunport Havalimanı|sunport|US||3504|-10661|i|ABQ
+hAlcantarí Havalimanı|sucre|BO|Sucre|-1925|-6515|i|SRE
+hAlejandro Velasco Astete Havalimanı|cusco;astete;velasco|PE|Cusco|-1354|-7194|i|CUZ
+lAleksandrovsk-Sahalinskiy Limanı|aleksandrovsk sakhalinskiy|RU||5090|14213|i|RUSAK
+hAlexander Kartveli Batumi Havalimanı|batum;batumi;kartveli|GE||4161|4160|i|BUS
+hAlexei Leonov Kemerovo Havalimanı|kemerovo;leonov|RU||5527|8611|i|KEJ
+hAlfonso Bonilla Aragon Havalimanı|bonilla;aragon;cali|CO|Cali|354|-7638|i|CLO
+lAlghero Limanı||IT||4057|831|i|ITAHO
+sAlicante||ES||3835|-48|i|
+hAlicante-Elche Miguel Hernández Havalimanı|elche;miguel;hernandez|ES||3828|-56|i|ALC
+hAllama Iqbal Havalimanı|lahor;iqbal;lahore|PK|Lahor|3152|7440|i|LHE
+hAlluri Sitarama Raju Havalimanı|raju;visakhapatnam;sitarama|IN|Visakhapatnam|1797|8350|i|VTZ
+hAlmatı Havalimanı|almaty|KZ||4335|7704|i|ALA
+lAlmería Limanı||ES||3683|-247|i|ESLEI
+hAlykel Havalimanı|norilsk|RU|Norilsk|6931|8733|i|NSK
+lAmamapare Limanı||ID||-482|13697|i|IDAMA
+sAmbato||EC||-125|-7862|i|
+lAmbes Limanı||FR||4502|-53|i|FRAMS
+sAmbon||ID||-370|12818|i|
+lAmbon Limanı||ID||-368|12817|i|IDAMQ
+hAmborovy Havalimanı|mahajanga|MG|Mahajanga|-1567|4635|i|MJN
+hAmsterdam Schiphol Havalimanı|schiphol|NL||5231|476|i|AMS
+lAmuay Limanı|amuay bahia de amuay|VE||1175|-7023|i|VEAMY
+hAmílcar Cabral Havalimanı|cabral;espargos|CV|Espargos|1674|-2295|i|SID
+lAnacortes Limanı||US||4852|-12262|i|USOTS
+sAnaheim||US||3384|-11791|i|
+hAndrés Sabella Gálvez Havalimanı|sabella;galvez;antofagasta|CL|Antofagasta|-2345|-7045|i|ANF
+lAngra dos Reis Limanı||BR||-2302|-4432|i|BRADR
+sAnnaba||DZ||3690|777|i|
+hAnnaba Rabah Bitat Havalimanı|bitat;rabah|DZ||3683|781|i|AAE
+sAnqiu||CN||3643|11919|i|
+sAntakya|antioch|TR|Hatay|3621|3616|i|
+hAntalya Havalimanı||TR||3690|3080|i|AYT
+sAntofagasta||CL||-2365|-7040|i|
+hAntonio Agostinho-Neto Havalimanı|neto;pointe noire;agostinho|CG|Pointe-Noire|-482|1189|i|PNR
+hAntonio B. Won Pat Havalimanı|hagatna|GU|Hagåtña|1348|14480|i|GUM
+hAntonio Maceo Havalimanı|santiago de cuba;maceo;santiago|CU|Santiago de Cuba|1997|-7584|i|SCU
+lAntsiranana Limanı||MG||-1227|4928|i|MGDIE
+hAomori Havalimanı||JP||4073|14069|i|AOJ
+lAomori Limanı|aomori ko|JP||4083|14075|i|JPAOJ
+lAracaju Limanı|port de aracaju|BR||-1092|-3705|i|BRAJU
+lAratu Limanı||BR||-1278|-3850|i|BRARB
+lArdrossan Limanı||GB||5565|-482|i|GBARD
+lArendal Limanı||NO||5845|878|i|NOARE
+hArgyle Havalimanı|kingstown|VC|Kingstown|1316|-6115|i|SVD
+sArhangelsk|arkhangel sk;arkhangelsk|RU||6455|4055|i|
+lArica Limanı|de arica;rada de arica|CL||-1847|-7033|i|CLARI
+hAristides Pereira Havalimanı|rabil;pereira|CV|Rabil|1614|-2289|i|BVC
+sArlington||US|Teksas|3274|-9711|i|
+lArnold's Cove Limanı||CA||4776|-5398|i|
+lArroyo Limanı||PR||1797|-6607|i|PRARR
+hArturo Michelena Havalimanı|michelena;valencia|VE|Valencia|1015|-6793|i|VLN
+lArzew Limanı||DZ||3585|-30|i|DZAZW
+hAsaba Havalimanı||NG||620|667|i|ABB
+lAssab Limanı||ER||1300|4275|i|ERASA
+lAssens Limanı||DK||5527|988|i|DKASN
+lAstakos Limanı||GR||3848|2110|i|GRAST
+lAstoria Limanı||US||4620|-12383|i|USAST
+hAstrahan Narimanovo Boris M. Kustodiev Havalimanı|boris;kustodiev;narimanovo;astrakhan|RU||4628|4801|i|ASF
+hAsturias Havalimanı|ranon|ES|Ranón|4356|-603|i|OVD
+sAsvan|aswan|EG||2409|3290|i|
+hAsvan Havalimanı|aswan|EG||2396|3282|i|ASW
+hAsyut Havalimanı||EG||2705|3101|i|ATZ
+sAtaşehir||TR|İstanbul|4098|2912|i|
+hAtina Eleftherios Venizelos Havalimanı|eleftherios;venizelos;spata artemida|GR|Spata-Artemida|3794|2394|i|ATH
+hAtırav Havalimanı|atyrau|KZ||4712|5182|i|GUW
+hAuckland Havalimanı||NZ||-3701|17479|i|AKL
+hAugusto C. Sandino Havalimanı|sandino;managua|NI|Managua|1214|-8617|i|MGA
+sAurora||US|Colorado|3973|-10483|i|
+hAustin Bergstrom Havalimanı|bergstrom|US||3020|-9766|i|AUS
+sAvadi||IN||1311|8011|i|
+sAvellaneda||AR|Buenos Aires|-3466|-5837|i|
+lAvilés Limanı||ES||4360|-593|i|ESAVS
+lAvonmouth Limanı||GB||5150|-272|i|GBAVO
+hAvram Iancu Cluj Havalimanı|cluj napoca;cluj;iancu|RO|Cluj-Napoca|4679|2369|i|CLJ
+hAyatollah Hashemi Rafsanjani Havalimanı|kirman;kerman;rafsanjani;hashemi|IR|Kirman|3027|5695|i|KER
+lAyvalık Limanı||TR||3932|2668|i|TRAYV
+hAşkabat Havalimanı|ashgabat|TM||3799|5836|i|ASB
+lBallina Limanı||AU||-2887|15357|i|AUBNK
+hBender Abbas Havalimanı|bandar abbas;abbas|IR||2722|5638|i|BND
+lBotany Bay Limanı||AU||-3400|15123|i|AUBTB
+lBrega Limanı|al burayqah|LY||3042|1960|i|LYMBR
+lBroome Limanı||AU||-1797|12223|i|AUBME
+lBunbury Limanı||AU||-3332|11563|i|AUBUY
+lBurnie Limanı||AU||-4105|14595|i|AUBWT
+hBükreş Băneasa Aurel Vlaicu Havalimanı|baneasa;aurel;bucharest;vlaicu|RO||4450|2610|i|BBU
+lCabinda Limanı||AO||-553|1220|i|AOCAB
+lCairns Limanı||AU||-1692|14578|i|AUCNS
+hCap FAP David Abenzur Rengifo Havalimanı|rengifo;david;abenzur;pucallpa|PE|Pucallpa|-838|-7457|i|PCL
+lCape Flattery Limanı|cape flattery harbor|AU||-1495|14535|i|AUCQP
+hChlef Aboubakr Belkaid Havalimanı|aboubakr;belkaid|DZ||3622|134|i|CFK
+hCibuti-Ambouli Havalimanı|ambouli;djibouti city|DJ||1155|4316|i|JIB
+hClermont-Ferrand Auvergne airport Havalimanı|auvergne;ferrand|FR||4579|317|i|CFE
+hComodoro Arturo Merino Benítez Havalimanı|merino;arturo;santiago;benitez|CL|Santiago|-3339|-7079|i|SCL
+hCuritiba-Afonso Pena Havalimanı|pena;afonso|BR||-2553|-4918|i|CWB
+hCésar Manrique-Lanzarote Havalimanı|manrique;lanzarote;san bartolome|ES|San Bartolomé|2895|-1361|i|ACE
+hDevi Ahilya Bai Holkar Havalimanı|ahilya;holkar;indore|IN|Indore|2272|7580|i|IDR
+lDevonport Limanı||AU||-4118|14637|i|AUDPO
+hDiego Aracena Havalimanı|aracena;iquique|CL|Iquique|-2054|-7018|i|IQQ
+hDr. Antonio Agostinho Neto Havalimanı|neto;luanda;antonio;agostinho|AO|Luanda|-905|1350|i|NBJ
+hDr. Babasaheb Ambedkar Havalimanı|nagpur;ambedkar;babasaheb|IN|Nagpur|2109|7905|i|NAG
+lDubai Limanı|dubayy|AE||2527|5530|i|AEDXB
+hEl Alamein Havalimanı|alamein|EG||3092|2846|i|DBB
+hEl Alto Havalimanı|alto;la paz el alto|BO|La Paz / El Alto|-1651|-6819|i|LPB
+hEl Ariş Havalimanı|el arish;aris|EG||3106|3383|i|AAC
+lEl Cezire Limanı|al jazeera port;al jazeera|AE||2572|5578|i|AEJAZ
+sEl Gadarif|al qadarif|SD||1403|3538|i|
+hEl Salvador Saint Óscar Arnulfo Romero y Galdámez Havalimanı|salvador;galdamez;romero;san salvador;arnulfo;oscar|SV|San Salvador|1344|-8906|i|SAL
+sEl Ubeyd|el obeid;al ubayyid|SD||1318|3022|i|
+lEl-Mukelle Limanı|al mukalla;mukalla|YE||1452|4912|i|YEZAM
+hErbil Havalimanı|arbil|IQ||3624|4395|i|EBL
+hEsenboğa Havalimanı|ankara|TR|Ankara|4013|3300|i|ESB
+hEurico de Aguiar Salles Havalimanı|vitoria;aguiar;salles|BR|Vitória|-2026|-4028|i|VIX
+hFaleolo Havalimanı|apia|WS|Apia|-1383|-17201|i|APW
+hFelipe Ángeles Havalimanı|meksiko;mexico city;angeles|MX|Meksiko|1974|-9902|i|NLU
+hFua'amotu Havalimanı|nuku alofa;amotu|TO|Nuku'alofa|-2124|-17515|i|TBU
+hFélix-Houphouët-Boigny Havalimanı|abidjan;houphouet;boigny|CI|Abidjan|526|-393|i|ABJ
+hGeneral Abelardo L. Rodriguez Havalimanı|abelardo;rodriguez;tijuana|MX|Tijuana|3254|-11697|i|TIJ
+hGeneral José Antonio Anzoategui Havalimanı|barcelona;anzoategui;antonio|VE|Barcelona|1011|-6469|i|BLA
+hGeneral Juan N. Álvarez Havalimanı|alvarez;acapulco de juarez;acapulco|MX|Acapulco de Juárez|1676|-9975|i|ACA
+lGladstone Limanı||AU||-2385|15125|i|AUGLT
+hGrantley Adams Havalimanı|bridgetown;adams|BB|Bridgetown|1307|-5949|i|BGI
+hGuaraní Havalimanı|ciudad del este|PY|Ciudad del Este|-2546|-5484|i|AGT
+hGustavo Rojas Pinilla Havalimanı|pinilla;san andres;rojas|CO|San Andrés|1258|-8171|i|ADZ
+hHalep Havalimanı|aleppo|SY||3618|3723|i|ALP
+hHartsfield Jackson Atlanta Havalimanı|jackson;atlanta|US||3364|-8443|i|ATL
+hHasan Polatkan Havalimanı|polatkan;eskisehir|TR|Eskişehir|3981|3052|i|AOE
+hHawassa Havalimanı||ET||710|3840|i|AWA
+lHay Point Limanı||AU||-2128|14930|i|AUHPT
+hHerat - Khwaja Abdullah Ansari Havalimanı|khwaja;abdullah;ansari;guzara|AF|Guzara|3421|6223|i|HEA
+hHeydar Aliyev Havalimanı|aliyev;baku|AZ|Bakü|4047|5005|i|GYD
+hHouari Boumediene Havalimanı|algiers;cezayir;boumediene|DZ|Cezayir|3669|321|i|ALG
+lHudeyde Limanı|al ahmadi|YE||1483|4297|i|YEHOD
+hIgnacio Agramonte Havalimanı|agramonte;camaguey|CU|Camagüey|2142|-7785|i|CMW
+hIngeniero Aeronáutico Ambrosio L.V. Taravella Havalimanı|cordoba;taravella;ambrosio;aeronautico|AR|Córdoba|-3131|-6421|i|COR
+hIslamabad Havalimanı|attock;attock city|PK|Attock City|3355|7283|i|ISB
+hIvato Havalimanı|antananarivo|MG|Antananarivo|-1880|4748|i|TNR
+hJenderal Ahmad Yani Havalimanı|ahmad;yani;semarang|ID|Semarang|-697|11037|i|SRG
+hJijel Ferhat Abbas Havalimanı|ferhat;abbas;tahir|DZ|Tahir|3679|587|i|GJL
+hJohan Adolf Pengel Havalimanı|paramaribo;adolf;pengel|SR|Paramaribo|545|-5519|i|PBM
+hJoya Andina Havalimanı|quijarro;andina|BO|Quijarro|-2044|-6686|i|UYU
+hKavala Alexander the Great Havalimanı|great;alexander|GR||4091|2462|i|KVA
+hKayseri Erkilet Havalimanı|erkilet|TR||3877|3550|i|ASR
+hKefalonia "Anna Pollatou" Havalimanı|pollatou;anna;kefallinia island|GR|Kefallinia Island|3812|2050|i|EFL
+hKilimanjaro Havalimanı|arusha|TZ|Arusha|-343|3707|i|JRO
+hKing Abdulaziz Havalimanı|dhahran;zahran;abdulaziz|SA|Zahran|2627|5015|i|DHA
+hKing Abdulaziz Havalimanı|abdulaziz;jeddah;cidde|SA|Cidde|2168|3916|i|JED
+hKing Fahd Havalimanı|fahd;ad dammam|SA|Ad Dammam|2647|4980|i|DMM
+hKing Hussein Havalimanı|hussein;aqaba;akabe|JO|Akabe|2961|3502|i|AQJ
+hKotoka Havalimanı|accra;akra|GH|Akra|561|-17|i|ACC
+hLa Araucanía Havalimanı|araucania;temuco|CL|Temuco|-3893|-7265|i|ZCO
+hLa Aurora Havalimanı|aurora;guatemala;guatemala city|GT|Guatemala|1458|-9053|i|GUA
+hLas Américas Havalimanı|santo domingo;americas|DO|Santo Domingo|1843|-6967|i|SDQ
+lLaunceston Limanı||AU||-4145|14712|i|AULST
+lLobito Limanı||AO||-1233|1357|i|AOLOB
+hLos Angeles Havalimanı|angeles|US||3394|-11841|i|LAX
+hLouis Armstrong New Orleans Havalimanı|armstrong;orleans;new orleans|US||2999|-9026|i|MSY
+hMaastricht Aachen Havalimanı|aachen|NL||5091|577|i|MST
+lMackay Limanı||AU||-2112|14922|i|AUMKY
+hMaharaja Agrasen Havalimanı|agrasen;hisar|IN|Hisar|2919|7574|i|HSS
+hMallam Aminu Kano Havalimanı|aminu;kano|NG||1205|852|i|KAN
+lManama Limanı|al manamah|BH||2623|5058|i|BHAMH
+lMar del Plata Limanı||AR||-3803|-5753|i|ARMDQ
+hMarka Havalimanı|amman|JO|Amman|3197|3599|i|ADJ
+hMarsa Alam Havalimanı|alam|EG||2556|3459|i|RMF
+hMartinique Aimé Césaire Havalimanı|aime;fort de france;cesaire|MQ|Fort-de-France|1459|-6100|i|FDF
+hMelbourne Avalon Havalimanı|geelong;avalon;geelong melbourne|AU|Geelong|-3804|14447|i|AVV
+hMemmingen Allgau Havalimanı|allgau|DE||4799|1024|i|FMM
+lMina el-Fahl Limanı|mina al fahl;al fahl|OM||2363|5852|i|OMMFH
+lMossamedes Limanı|mocamedes;namibe|AO||-1520|1215|i|AOMSZ
+lMourilyan Limanı|mourilyan harbour|AU||-1760|14613|i|AUMOU
+hMálaga-Costa del Sol Havalimanı|costa|ES||3668|-450|i|AGP
+hNador Al Aaroui Havalimanı|al aaroui;aaroui|MA||3499|-303|i|NDR
+hNampula Havalimanı||MZ||-1511|3928|i|APL
+hNantes Atlantique Havalimanı|atlantique|FR||4715|-161|i|NTE
+hNice-Côte d'Azur Havalimanı|cote;azur|FR||4366|722|i|NCE
+hNinoy Aquino Havalimanı|aquino;manila|PH|Manila|1451|12102|i|MNL
+hNnamdi Azikiwe Havalimanı|azikiwe;abuja|NG|Abuja|901|726|i|ABV
+hNursultan Nazarbayev Havalimanı|nazarbayev;astana|KZ|Astana|5103|7147|i|NQZ
+hOdense Hans Christian Andersen Havalimanı|christian;andersen;hans|DK||5548|1033|i|ODE
+lPago Pago Limanı|pago pago harbor|AS||-1428|-17067|i|ASPPG
+hPattimura Havalimanı|ambon|ID|Ambon|-371|12809|i|AMQ
+hPerugia San Francesco d'Assisi – Umbria Havalimanı|assisi;umbria;francesco|IT||4310|1251|i|PEG
+lPort Alma Limanı||AU||-2358|15085|i|AUPTL
+lPort Bonython Limanı||AU||-3302|13777|i|AUPBY
+lPort Pirie Limanı||AU||-3318|13802|i|AUPPI
+lPortland Limanı||AU||-3833|14160|i|AUPTJ
+hPorto Alegre-Salgado Filho Havalimanı|filho;alegre;salgado|BR||-2999|-5117|i|POA
+hPrince Abdulmohsen Bin Abdulaziz Havalimanı|yenbu;abdulmohsen;abdulaziz;yanbu|SA|Yenbu|2414|3806|i|YNB
+hPrince Mohammad Bin Abdulaziz Havalimanı|medine;abdulaziz;mohammad;medina|SA|Medine|2455|3971|i|MED
+hPrince Naif bin Abdulaziz Havalimanı|abdulaziz;naif;qassim|SA|Qassim|2630|4377|i|ELQ
+hPrince Sultan bin Abdulaziz Havalimanı|tebuk;tabuk;abdulaziz|SA|Tebük|2837|3662|i|TUU
+hPriştine Adem Jashari Havalimanı|prishtina;jashari;adem|XK|Prishtina|4257|2104|i|PRN
+lPuerto Belgrano Limanı||AR||-3888|-6210|i|ARPBG
+lPuerto Ingeniero White Limanı||AR||-3880|-6227|i|ARINW
+lPuerto Madryn Limanı||AR||-4277|-6503|i|ARPMY
+hQaisumah–Hafar Al-Batin Havalimanı|hafar;batin|SA||2834|4613|i|AQI
+hQasem Soleimani Havalimanı|soleimani;ahvaz|IR|Ahvaz|3134|4876|i|AWZ
+hQueen Alia Havalimanı|amman;alia|JO|Amman|3172|3599|i|AMM
+hQueen Beatrix Havalimanı|beatrix;oranjestad|AW|Oranjestad|1250|-7001|i|AUA
+hRarotonga Havalimanı|avarua|CK|Avarua|-2120|-15981|i|RAR
+hRodríguez Ballón Havalimanı|ballon;arequipa|PE|Arequipa|-1634|-7157|i|AQP
+hSadiq Abubakar III Havalimanı|sokoto;abubakar|NG|Sokoto|1292|521|i|SKO
+hSan Antonio Havalimanı|antonio|US||2953|-9847|i|SAT
+lSan Sebastian Bay Limanı||AR||-5317|-6850|i|ARSSN
+lSanta Fe Limanı||AR||-3165|-6070|i|ARSFN
+hSardar Vallabh Patel Havalimanı|vallabh;ahmedabad;patel|IN|Ahmedabad|2308|7263|i|AMD
+hSary-Arka Havalimanı|karaganda;arka|KZ|Karaganda|4967|7333|i|KGF
+hShah Amanat Havalimanı|amanat;chattogram;chittagong|BD|Chittagong|2225|9181|i|CGP
+hSiem Reap-Angkor Havalimanı|angkor;reap|KH||1337|10422|i|SAI
+hSilvio Pettirossi Havalimanı|pettirossi;asuncion|PY|Asunción|-2524|-5752|i|ASU
+lSint Nicolaas Baai Limanı||AW||1243|-6992|i|AWSNL
+hSir Abubakar Tafawa Balewa Bauchi State Havalimanı|balewa;tafawa;bauchi;abubakar;state|NG||1048|974|i|BCU
+hSoummam–Abane Ramdane Havalimanı|abane;bejaia;ramdane|DZ|Béjaia|3671|507|i|BJA
+hSoçi Havalimanı|sochi|RU||4345|3996|i|AER
+hSphinx Havalimanı|al jiza|EG|Al Jiza|3011|3090|i|SPX
+hSri Guru Ram Das Ji Havalimanı|amritsar;guru|IN|Amritsar|3171|7480|i|ATQ
+hStockholm-Arlanda Havalimanı|arlanda|SE||5965|1793|i|ARN
+hSultan Abdul Aziz Shah Havalimanı|shah;subang;aziz;abdul;subang jaya|MY|Subang Jaya|313|10155|i|SZB
+hSultan Azlan Shah Havalimanı|azlan;shah;ipoh|MY|Ipoh|457|10109|i|IPH
+hTed Stevens Anchorage Havalimanı|stevens;anchorage|US||6118|-14999|i|ANC
+hTeniente Ramon A. Ayub Gonzalez Havalimanı|ramon;gonzalez;ayub;encarnacion|PY|Encarnación|-2723|-5584|i|ENO
+lThevenard Limanı||AU||-3217|13365|i|AUTHE
+lThursday Island Limanı||AU||-1058|14222|i|AUTIS
+hToamasina Ambalamanasy Havalimanı|ambalamanasy|MG||-1811|4939|i|TMM
+hTokushima Awaodori Havalimanı|awaodori|JP||3413|13461|i|TKS
+lTownsville Limanı||AU||-1925|14683|i|AUTSV
+hUcda Angads Havalimanı|ahl angad;angads|MA|Ahl Angad|3479|-193|i|OUD
+lUshuaia Limanı||AR||-5482|-6830|i|ARUSH
+hV. C. Bird Havalimanı|bird;osbourn|AG|Osbourn|1714|-6179|i|ANU
+hVladislav Ardzinba Sukhum Havalimanı|sukhumi;ardzinba;sukhum;sohum|GE|Sohum|4286|4113|i|SUI
+hVladivostok Havalimanı|artyom|RU|Artyom|4340|13215|i|VVO
+lWhyalla Limanı||AU||-3303|13758|i|AUWYA
+lZaviye Limanı|az zawiya|LY||3280|1272|i|LYZAW
+hZayed Havalimanı|abu dabi;abu dhabi|AE|Abu Dabi|2444|5465|i|AUH
+lZárate Limanı||AR||-3408|-5903|i|ARZAE
+lÅhus Limanı||SE||5593|1433|i|SEAHU
+hÅlesund Havalimanı||NO||6256|611|i|AES
+lÅlesund Limanı||NO||6247|617|i|NOAES
+lÜmmü'l-Kayveyn Limanı|umm al qaywayn|AE||2558|5558|i|AEQIW
+hİskenderiye Havalimanı|alexandria|EG||3093|2970|i|HBE
+lŞarika Limanı|ash shariqah|AE||2537|5538|i|AESHJ
+sAdapazarı||TR|Sakarya|4078|3040|h|
+sAdıyaman||TR||3776|3828|h|
+sAizawl||IN||2373|9272|h|
+sAkashi||JP||3466|13501|h|
+sAkita||JP||3972|14012|h|
+sAkowonjo||NG||661|331|h|
+sAksaray||TR||3837|3403|h|
+sAl Mubarraz||SA||2541|4959|h|
+sAl Qahirah al Jadidah||EG||3004|3144|h|
+sAlimosho||NG||661|330|h|
+sAlwar||IN||2756|7662|h|
+sAmara|al amarah;thi qar|IQ||3184|4714|h|
+sAn Nhon||VN||1389|10911|h|
+sAnchorage||US||6122|-14990|h|
+sAnápolis||BR||-1633|-4895|h|
+sAomori||JP||4082|14073|h|
+sArmenia||CO||454|-7567|h|
+sAsahikawa||JP||4377|14236|h|
+sAtırav|atyrau|KZ||4710|5188|h|
+sAugsburg||DE||4837|1090|h|
+sDivaniye|al diwaniyah|IQ||3199|4493|h|
+sHufuf|al hufuf;hofuf|SA||2536|4959|h|
+sKut|al kut|IQ||3251|4582|h|
+sA Coruña|la coruna|ES||4337|-840|g|
+sAachen||DE||5078|608|g|
+sAarhus|arhus|DK||5616|1021|g|
+sAbbottabad||PK||3415|7321|g|
+sAfyonkarahisar||TR||3876|3054|g|
+sAl Ashir min Ramadan||EG||3030|3175|g|
+sAl Madinah||IQ||3096|4727|g|
+sAl-Fashir|el fasher|SD||1363|2535|g|
+sAlappuzha||IN||949|7633|g|
+sAlto Barinas|barinas|VE||859|-7023|g|
+sAltona||DE||5355|993|g|
+sAmbarnath||IN||1920|7317|g|
+sAmericana||BR||-2274|-4733|g|
+sAnantapur||IN||1468|7761|g|
+sAngarsk||RU||5256|10391|g|
+sAntsirabe||MG||-1987|4703|g|
+sAr Rayyan||QA||2529|5142|g|
+sArapiraca||BR||-975|-3666|g|
+sArica||CL||-1848|-7030|g|
+sArrah||IN||2556|8466|g|
+sArtux||CN||3971|7618|g|
+sAbadan||IR||3034|4830|f|
+sAbha||SA||1822|4251|f|
+sAgeo||JP||3597|13961|f|
+sAliayabiagba||NG||645|333|f|
+sAlmendares||CU||2311|-8242|f|
+sAmarapura||MM||2191|9605|f|
+sAmul|amol|IR||3647|5235|f|
+sAnand||IN||2255|7296|f|
+sArakawa||JP||3574|13978|f|
+sArchway||GB||5157|-13|f|
+sArlington||US|Virjinya|3888|-7710|f|
+sArroyo Naranjo||CU||2304|-8238|f|
+sAshdod||IL||3179|3465|f|
+sAshuganj City||BD||2404|9101|f|
+sAtani||NG||601|675|f|
+sAthlone||ZA||-3397|1850|f|
+sAtsiaman||GH||570|-33|f|
+sAtsugi||JP||3544|13937|f|
+sJubail|al jubayl;jubail governorate|SA||2702|4962|f|
+sRamadi|ar ramadi|IQ||3342|4331|f|
+sÁguas Lindas de Goiás||BR||-1576|-4828|f|
+sAbakan||RU||5372|9143|e|
+sAberdeen||GB||5714|-210|e|
+sAcarigua||VE||955|-6920|e|
+sAdoni||IN||1563|7727|e|
+sAhmadpur East||PK||2914|7126|e|
+sAihui||CN||4998|12748|e|
+sAit Melloul||MA||3034|-950|e|
+sAkron||US||4108|-8152|e|
+sAl Muharraq||BH||2626|5061|e|
+sAlbacete||ES||3899|-186|e|
+sAlcalá de Henares||ES||4048|-336|e|
+sAlcorcón||ES||4035|-382|e|
+sAlexandra||ZA||-2611|2810|e|
+sAlmere Stad||NL||5237|521|e|
+sAlmería||ES||3684|-246|e|
+sAlvorada||BR|Rio Grande do Sul|-3000|-5108|e|
+sAmadora||PT||3875|-923|e|
+sAmarillo||US||3522|-10183|e|
+sAmbala||IN||3036|7680|e|
+sAmroha||IN||2890|7847|e|
+sAnda||CN||4645|12530|e|
+sAngra dos Reis||BR||-2301|-4432|e|
+sAngren||UZ||4102|7014|e|
+sAnjo||JP||3496|13708|e|
+sAraure||VE||958|-6924|e|
+sAraçatuba||BR||-2121|-5043|e|
+sArba Minch||ET||603|3755|e|
+sArmavir||RU||4500|4111|e|
+sArnavutköy||TR|İstanbul|4118|2874|e|
+sAsh Shatrah||IQ||3141|4617|e|
+sAshaiman||GH||570|-3|e|
+sAurora||US|Illinois|4176|-8832|e|
+sAz Zawiyah||LY||3276|1273|e|
+sDamazin|ad damazin|SD||1179|3436|e|
+sEl Ariş|arish;el arish|EG||3113|3380|e|
+sFelluce|al fallujah;fallujah|IQ||3335|4379|e|
+sJinshanlu|altay city|CN||4785|8813|e|
+sKamışlı|al qamishli;qamishli|SY||3705|4123|e|
+sKhoms|al khums|LY||3265|1426|e|
+sAalborg|alborg|DK||5705|992|d|
+sAbaetetuba||BR||-172|-4888|d|
+sAberdeen||HK||2225|11415|d|
+sAbohar||IN||3014|7420|d|
+sAbu Kabir||EG||3073|3167|d|
+sAcheng||CN||4555|12695|d|
+sAdmiralteisky||RU||5992|3030|d|
+sAgadez||NE||1697|799|d|
+sAix-en-Provence||FR||4353|545|d|
+sAkhmim||EG||2656|3175|d|
+sAktav|aktau|KZ||4366|5117|d|
+sAl Hawamidiyah||EG||2990|3125|d|
+sAl Matariyah||EG||3118|3203|d|
+sAl Miqdadiyah||IQ||3398|4494|d|
+sAlandur||IN||1300|8021|d|
+sAlexandria||US|Virjinya|3880|-7705|d|
+sAmiens||FR||4990|230|d|
+sAnantnag||IN||3373|7515|d|
+sAnbu||CN||2345|11668|d|
+sAnderlecht||BE||5084|431|d|
+sAndong||KR||3657|12872|d|
+sAng Mo Kio New Town||SG||138|10384|d|
+sAngers||FR||4747|-55|d|
+sAr Ramtha||JO||3256|3601|d|
+sArabi||ET||996|4249|d|
+sArad||RO||4618|2132|d|
+sArar|ar ar|SA||3098|4104|d|
+sAraraquara||BR||-2179|-4818|d|
+sAraucária||BR||-2559|-4941|d|
+sArganzuela||ES||4040|-370|d|
+sArif Wala||PK||2632|6630|d|
+sArnhem||NL||5198|591|d|
+sAs Salimiyah||KW||2933|4808|d|
+sAsh Sharqat||IQ||3552|4323|d|
+sAshikaga||JP||3633|13945|d|
+sAshkelon||IL||3167|3457|d|
+sAstanajapura||ID||-680|10863|d|
+sAstoria||US|New York|4077|-7393|d|
+sAtibaia||BR||-2312|-4655|d|
+sAvtozavodskyi||UA||4910|3343|d|
+sAwka||NG||621|707|d|
+sAydın||TR||3785|2784|d|
+sCoquimbo|atletico morelia|CL||-2995|-7134|d|
+sEl Cuneyna|al junaynah;geneina|SD||1345|2245|d|
+sSamava|as samawah;samawah|IQ||3133|4529|d|
+sSuleja|abuja|NG||918|718|d|
+sAbakaliki||NG||632|811|c|
+sAbbotsford||CA||4906|-12225|c|
+sAbeche||TD||1383|2083|c|
+sAbengourou||CI||673|-350|c|
+sAbiko||JP||3587|14002|c|
+sAbilene||US|Teksas|3245|-9973|c|
+sAcilia-Castel Fusano-Ostia Antica||IT||4176|1233|c|
+sAdigrat||ET||1428|3946|c|
+sAdiwerna||ID||-694|10913|c|
+sAhuntsic-Cartierville||CA||4557|-7367|c|
+sAjapnyak||AM||4020|4447|c|
+sAjlun||JO||3233|3575|c|
+sAl Ajaylat||LY||3276|1238|c|
+sAl Bab||SY||3637|3752|c|
+sAl Bayda||LY||3276|2176|c|
+sAl Hindiyah||IQ||3254|4422|c|
+sAl Jadid||LY||2705|1440|c|
+sAl Manzalah||EG||3116|3194|c|
+sAl Qurnah||IQ||3102|4743|c|
+sAl-'Ubur||EG||3023|3148|c|
+sAla'er||CN||4054|8127|c|
+sAlagoinhas||BR||-1214|-3842|c|
+sAlberton||ZA||-2627|2812|c|
+sAley||LB||3381|3560|c|
+sAlgeciras||ES||3613|-545|c|
+sAlhambra||US|Arizona|3350|-11213|c|
+sAllentown||US||4061|-7549|c|
+sAlmalık|olmaliq|UZ||4084|6960|c|
+sAltamira||BR||-320|-5221|c|
+sAlto Hospicio||CL||-2027|-7010|c|
+sAmaigbo||NG||579|784|c|
+sAmbikapur||IN||2312|8320|c|
+sAmersfoort||NL||5216|539|c|
+sAmherst||US|New York|4298|-7880|c|
+sAmpang||MY||315|10177|c|
+sAnaco||VE||943|-6446|c|
+sAndimeshk||IR||3246|4835|c|
+sAngono||PH||1453|12115|c|
+sAntsiranana||MG||-1232|4929|c|
+sAnyama||CI||549|-405|c|
+sApalit||PH||1495|12077|c|
+sApeldoorn||NL||5221|597|c|
+sApucarana||BR||-2355|-5146|c|
+sAraras||BR||-2236|-4738|c|
+sAraruama||BR||-2287|-4234|c|
+sArcahaie||HT||1877|-7251|c|
+sAs Sinbillawayn||EG||3088|3146|c|
+sAsaka||JP||3580|13960|c|
+sAsela|asella|ET||795|3913|c|
+sAshmun||EG||3030|3098|c|
+sAthens||US|Georgia|3396|-8338|c|
+sAttock City||PK||3377|7236|c|
+sAyacucho||PE||-1316|-7422|c|
+sAz Zulfi||SA||2630|4482|c|
+sAğrı||TR||3971|4304|c|
+sEcdebiye|ajdabiya|LY||3076|2023|c|
+sEl Manaqil|al manaqil|SD||1425|3299|c|
+sElmet|al met yevsk;almetyevsk|RU||5490|5232|c|
+sEz-Zubeyr|az zubayr|IQ||3039|4770|c|
+sÁguas Claras||BR||-1584|-4803|c|
+sAbnub||EG||2727|3115|b|
+sAbomey||BJ||718|199|b|
+sAbreu e Lima||BR||-791|-3490|b|
+sAbu Tij||EG||2705|3132|b|
+sAchalpur||IN||2126|7751|b|
+sAdilabad||IN||1967|7854|b|
+sAin Beida||DZ||3580|739|b|
+sAizu-Wakamatsu||JP||3749|13995|b|
+sAjax||CA||4385|-7903|b|
+sAkademicheskoe||RU||6001|3039|b|
+sAkishima||JP||3572|13938|b|
+sAkra||IQ||3673|4388|b|
+sAl Fashn||EG||2882|3090|b|
+sAl Faw||IQ||2997|4847|b|
+sAl Fqih Ben Calah||MA||3250|-669|b|
+sAl Jumayl||LY||3285|1206|b|
+sAl Majaz||AE||2532|5539|b|
+sAlbany||US|New York|4265|-7376|b|
+sAlchevsk||UA||4847|3880|b|
+sAlcobendas||ES||4055|-364|b|
+sAlmirante Tamandaré||BR||-2532|-4931|b|
+sAmanfrom||GH||554|-40|b|
+sAmaravati||IN|Andhra Pradeş|1651|8052|b|
+sAmasya||TR||4065|3583|b|
+sAmbala Sadar||IN||3034|7686|b|
+sAmbur||IN||1279|7872|b|
+sAmreli||IN||2160|7121|b|
+sAn Nu'maniyah||IQ||3256|4541|b|
+sAndisheh||IR||3575|5128|b|
+sAngoche||MZ||-1623|3991|b|
+sAnliu||CN||2370|11568|b|
+sAnn||MM||1980|9405|b|
+sAnn Arbor||US||4228|-8374|b|
+sAnning||CN||2492|10248|b|
+sAntioch||US|Kaliforniya|3800|-12181|b|
+sApatzingán|apatzingan de la constitucion|MX||1909|-10236|b|
+sApopa||SV||1381|-8918|b|
+sAr Rifa||BH||2613|5056|b|
+sArabkir||AM||4021|4450|b|
+sAraguari||BR||-1865|-4819|b|
+sAraguaína||BR||-719|-4821|b|
+sArapongas||BR||-2342|-5142|b|
+sAraxá||BR|Minas Gerais|-1959|-4694|b|
+sArgenteuil||FR||4895|225|b|
+sArjawinangun||ID||-665|10841|b|
+sArlit||NE||1874|739|b|
+sArsuz||TR|Hatay|3641|3589|b|
+sArtem||RU||4336|13219|b|
+sArtur Alvim||BR||-2354|-4649|b|
+sArvada||US||3980|-10509|b|
+sAryana|aryanah|TN||3686|1019|b|
+sArzamas||RU||5540|4384|b|
+sAs Suwayq||OM||2385|5744|b|
+sAshoknagar Kalyangarh||IN||2286|8864|b|
+sAssis||BR||-2266|-5041|b|
+sAtbarah|atbara|SD||1770|3399|b|
+sAurangabad||IN|Bihar|2475|8437|b|
+sAvlonya|vlore|AL||4047|1948|b|
+sAzamgarh||IN||2607|8318|b|
+sAzare||NG||1167|1019|b|
+sAçailândia||BR||-495|-4750|b|
+sAçinsk|achinsk|RU||5627|9050|b|
+sEd Damir|ad damir;eddamer|SD||1760|3397|b|
+sEn Nahud|an nuhud|SD||1270|2843|b|
+sEs-Salt|as salt;salt|JO||3204|3573|b|
+sMusayyib|al musayab|IQ||3278|4429|b|
+sAbu Qurqas||EG||2793|3084|a|
+sAbu an Numrus||EG||2995|3120|a|
+sAcharnés||GR||3808|2373|a|
+sAd Dawadimi||SA||2451|4439|a|
+sAdwa||ET||1416|3890|a|
+sAflou||DZ||3411|210|a|
+sAgua Rasa||BR|São Paulo|-2357|-4657|a|
+sAguachica||CO||831|-7362|a|
+sAhar||IR||3848|4707|a|
+sAin Oussera||DZ||3545|291|a|
+sAirdrie||CA||5130|-11404|a|
+sAiroli||IN||1915|7300|a|
+sAkabe|aqaba|JO||2953|3501|a|
+sAkot||IN||2110|7706|a|
+sAksum|axum|ET||1412|3872|a|
+sAl Badrashayn||EG||2985|3127|a|
+sAl Bahah||SA||2001|4147|a|
+sAl Farwaniyah||KW||2928|4796|a|
+sAl Harithah||IQ||3058|4776|a|
+sAl Jammaliyah||EG||3118|3186|a|
+sAl Minshah||EG||2648|3180|a|
+sAl Qurayn||EG||3062|3174|a|
+sAl Qusiyah||EG||2744|3082|a|
+sAl-Qasim||IQ||3230|4468|a|
+sAl-Thawrah|al tabqa|SY||3584|3855|a|
+sAlabel||PH||610|12529|a|
+sAlaghsas|agadez|NE||1702|802|a|
+sAlamar||CU||2316|-8228|a|
+sAlasia||NG||647|317|a|
+sAlessandria||IT||4491|861|a|
+sAlhambra||US|Kaliforniya|3410|-11813|a|
+sAlief||US||2971|-9560|a|
+sAligudarz||IR||3340|4969|a|
+sAlkmaar||NL||5263|475|a|
+sAllen||US||3310|-9667|a|
+sAllinagaram||IN||1003|7748|a|
+sAlvand||IR||3619|5006|a|
+sAma||JP||3518|13680|a|
+sAmalner||IN||2104|7506|a|
+sAmozoc de Mota||MX||1905|-9804|a|
+sAmran||YE||1566|4394|a|
+sAnakapalle||IN||1769|8300|a|
+sAncona||IT||4361|1351|a|
+sAndria||IT||4123|1630|a|
+sAnjar||IN||2311|7003|a|
+sAnkleshwar||IN||2163|7299|a|
+sAnlong||CN||2510|10552|a|
+sAnusawari||TH||1389|10061|a|
+sApartadó||CO||788|-7663|a|
+sAr Rumaylah||AE||2540|5543|a|
+sAracruz||BR||-1982|-4027|a|
+sAraripina||BR||-758|-4050|a|
+sArauca||CO||708|-7076|a|
+sArayat||PH||1515|12077|a|
+sArden-Arcade||US||3860|-12138|a|
+sArecibo||PR||1847|-6672|a|
+sArezzo||IT||4346|1188|a|
+sAricanduva||BR||-2357|-4652|a|
+sAriquemes||BR||-991|-6304|a|
+sArsi Negele||ET||735|3867|a|
+sArujá||BR||-2340|-4632|a|
+sAruppukkottai||IN||951|7810|a|
+sAs Salamiyah||SY||3501|3705|a|
+sAsan||KR||3678|12700|a|
+sAsh-Shaykh Zayid||EG||3002|3100|a|
+sAsheville||US||3560|-8255|a|
+sAshiya||JP|Hyōgo ili|3473|13530|a|
+sAsnières-sur-Seine||FR||4892|228|a|
+sAtlixco|atlixco de las flores|MX||1891|-9844|a|
+sAvaniyapuram||IN||988|7811|a|
+sAvaré||BR||-2310|-4893|a|
+sAvignon||FR||4395|481|a|
+sAwsim||EG||3012|3114|a|
+sAzimpur||BD||2373|9039|a|
+sAzumino||JP||3629|13789|a|
+sEd Dueim|ad douiem|SD||1400|3231|a|
+sHagere Hiywet|ambo|ET||898|3785|a|
+sKatif|al qatif;qatif governorate|SA||2657|5001|a|
+sMarj|al marj;campament of al marj|LY||3249|2083|a|
+sal-Yarmuk||SY||3347|3630|a|
+sAalst||BE||5094|404|Z|
+sAbancay||PE||-1363|-7288|Z|
+sAdelaide Hills||AU||-3491|13871|Z|
+sAdzopé||CI||611|-386|Z|
+sAfikpo||NG||589|794|Z|
+sAgboville||CI||593|-421|Z|
+sAgua Prieta||MX||3132|-10954|Z|
+sAgulu||NG||610|706|Z|
+sAhwatukee Foothills||US||3334|-11198|Z|
+sAira||JP||3177|13059|Z|
+sAkhisar||TR|Manisa|3892|2784|Z|
+sAkihabara||JP||3570|13977|Z|
+sAkiruno||JP||3573|13923|Z|
+sAku||NG||671|732|Z|
+sAkçapınar||TR|Tunceli|3895|3894|Z|
+sAl Buraymi||OM||2425|5579|Z|
+sAl Hayy||IQ||3217|4604|Z|
+sAl Hurshah||LY||3276|1267|Z|
+sAl Karama||AE||2524|5530|Z|
+sAl Khankah||EG||3021|3137|Z|
+sAl Kharjah||EG||2545|3055|Z|
+sAl Lith||SA||2015|4027|Z|
+sAl Matar al Atiq||QA||2525|5156|Z|
+sAl Qa'im||IQ||3439|4099|Z|
+sAl Qanatir al Khayriyah||EG||3019|3114|Z|
+sAl-Kharijah||EG||2525|3055|Z|
+sAlafaya||US||2856|-8121|Z|
+sAlahabad||PK||3088|7406|Z|
+sAlameda||US||3777|-12226|Z|
+sAlbany||US|Georgia|3158|-8416|Z|
+sAlegrete||BR||-2978|-5579|Z|
+sAlekseyevka||RU|Moskova Oblastı|5563|3780|Z|
+sAlfenas||BR||-2143|-4595|Z|
+sAlgorta||ES||4335|-301|Z|
+sAlicia||PH||1678|12170|Z|
+sAlmelo||NL||5236|666|Z|
+sAm Timan||TD||1104|2028|Z|
+sAmakusa||JP||3246|13019|Z|
+sAmatitlán||GT||1448|-9063|Z|
+sAmbajogai||IN||1873|7639|Z|
+sAmbalantota||LK||612|8102|Z|
+sAmparo||BR||-2270|-4676|Z|
+sAmstelveen||NL||5230|486|Z|
+sAmsterdam-Zuidoost||NL||5231|497|Z|
+sAn Hai||VN||1607|10823|Z|
+sAn Khe||VN||1395|10865|Z|
+sAnguo||CN||3483|11682|Z|
+sAnhanguera||BR||-2343|-4679|Z|
+sAnjero-Sucensk|anzhero sudzhensk|RU||5608|8602|Z|
+sAntalaha||MG||-1490|5028|Z|
+sAntibes||FR||4358|712|Z|
+sAoxi||CN||2743|11584|Z|
+sApomu||NG||735|418|Z|
+sApple Valley||US|Kaliforniya|3450|-11719|Z|
+sAppleton||US||4426|-8842|Z|
+sAprilia||IT||4159|1265|Z|
+sAr Rass||SA||2587|4350|Z|
+sArakkonam||IN||1308|7967|Z|
+sAramoko-Ekiti||NG||770|504|Z|
+sAraranguá||BR||-2894|-4950|Z|
+sAraria||IN||2615|8751|Z|
+sArcoverde||BR||-842|-3705|Z|
+sAreka||ET||707|3770|Z|
+sArlington Heights||US|Illinois|4209|-8798|Z|
+sArmant||EG||2562|3254|Z|
+sArnsberg||DE||5138|808|Z|
+sArona||ES||2810|-1668|Z|
+sArraiján||PA||894|-7964|Z|
+sArua||UG||302|3091|Z|
+sAs Suwayrah||IQ||3293|4478|Z|
+sAsaba|onitsha|NG||620|673|Z|
+sAsbest||RU||5701|6146|Z|
+sAsh Shafa||SA||2107|4032|Z|
+sAsh Shuhada||EG||3060|3090|Z|
+sAshoknagar||IN||2458|7773|Z|
+sAsti||IT||4490|821|Z|
+sAtakpamé||TG||753|113|Z|
+sAtambua||ID||-911|12489|Z|
+sAthi River||KE||-146|3698|Z|
+sAtlantis||ZA||-3357|1848|Z|
+sAuburn||US|Vaşington|4731|-12223|Z|
+sAulnay-sous-Bois||FR||4894|249|Z|
+sAveiro||PT||4065|-865|Z|
+sAvilés||ES||4355|-592|Z|
+sAvondale||US|Arizona|3344|-11235|Z|
+sAyase||JP||3544|13943|Z|
+sAylesbury||GB||5182|-81|Z|
+sAzov||RU||4711|3941|Z|
+sÁgua Rasa||BR|Minas Gerais|-2043|-4517|Z|
+sAalen||DE||4884|1009|Y|
+sAbepura||ID||-260|14063|Y|
+sAbhar||IR||3615|4922|Y|
+sAbu Arish||SA||1697|4283|Y|
+sAbu Hummus||EG||3109|3031|Y|
+sAbu al Matamir||EG||3091|3017|Y|
+sAbyek||IR|Kazvin Eyaleti|3604|5053|Y|
+sAcaraú||BR||-289|-4012|Y|
+sActon||GB||5151|-28|Y|
+sAd Dilinjat||EG||3083|3054|Y|
+sAd Dir'iyah||SA||2475|4654|Y|
+sAdler||RU||4343|3992|Y|
+sAdrar||DZ||2787|-29|Y|
+sAfgooye||SO||214|4512|Y|
+sAflao||GH||612|119|Y|
+sAfragola||IT||4092|1431|Y|
+sAgbor||NG||625|619|Y|
+sAgios Dimitrios||GR||3793|2373|Y|
+sAgnibilékrou||CI||713|-320|Y|
+sAhlat||TR|Bitlis|3875|4248|Y|
+sAigáleo||GR||3798|2368|Y|
+sAin Harrouda||MA||3364|-745|Y|
+sAin M'Lila||DZ||3604|657|Y|
+sAin Temouchent||DZ||3530|-114|Y|
+sAisai||JP||3516|13673|Y|
+sAketi||CD||274|2378|Y|
+sAkim Oda||GH||593|-99|Y|
+sAkşehir||TR|Konya|3836|3142|Y|
+sAl Bajur||EG||3043|3104|Y|
+sAl Balyana||EG||2624|3200|Y|
+sAl Burj||EG||3158|3098|Y|
+sAl Fahahil||KW||2908|4813|Y|
+sAl Ghanayim||EG||2688|3133|Y|
+sAl Mansurah||QA||2527|5153|Y|
+sAl Qanayat||EG||3062|3146|Y|
+sAl Shamkhah|al shamkhah city|AE||2439|5471|Y|
+sAlamata||ET||1242|3956|Y|
+sAlba Iulia||RO||4607|2358|Y|
+sAlcalá de Guadaira||ES||3734|-584|Y|
+sAlcoy||ES||3871|-47|Y|
+sAleksandrov||RU||5640|3871|Y|
+sAleksin||RU||5450|3707|Y|
+sAlemaya||ET||939|4201|Y|
+sAlenquer||BR||-194|-5474|Y|
+sAlgueirão||PT||3880|-934|Y|
+sAli Mendjeli||DZ||3625|657|Y|
+sAlipur Duar||IN||2648|8952|Y|
+sAlpharetta||US||3408|-8429|Y|
+sAlphen aan den Rijn||NL||5213|466|Y|
+sAltagracia de Orituco||VE||986|-6638|Y|
+sAltamura||IT||4083|1655|Y|
+sAluche||ES||4039|-376|Y|
+sAmbanja||MG||-1367|4845|Y|
+sAmbarawa||ID||-726|11040|Y|
+sAmbilobe||MG||-1320|4905|Y|
+sAmbovombe||MG||-2518|4609|Y|
+sAmes||US||4203|-9362|Y|
+sAmur||IN||1879|7828|Y|
+sAnaiyur||IN||996|7811|Y|
+sAnan||JP||3392|13465|Y|
+sAndradina||BR||-2090|-5138|Y|
+sAngat||PH||1493|12103|Y|
+sAngyalföld||HU||4755|1908|Y|
+sAnlu||CN||3126|11368|Y|
+sAnseong||KR||3701|12727|Y|
+sAntanifotsy||MG||-1965|4732|Y|
+sAnuradhapura||LK||831|8041|Y|
+sApac||UG||198|3254|Y|
+sAparri||PH||1836|12164|Y|
+sApatitı|apatity|RU||6758|3341|Y|
+sAquiraz||BR||-390|-3839|Y|
+sArambagh||IN||2288|8778|Y|
+sAran Bidgol||IR||3406|5148|Y|
+sArdeşen||TR|Rize|4119|4098|Y|
+sArenella||IT||4086|1422|Y|
+sArni||IN||1267|7929|Y|
+sArrecife||ES||2896|-1355|Y|
+sArtemisa||CU||2281|-8276|Y|
+sAs Saff||EG||2956|3128|Y|
+sAs Safirah||SY||3608|3737|Y|
+sAsahi||JP|Chiba ili|3572|14065|Y|
+sAsaka||UZ||4064|7224|Y|
+sAsakusa||JP||3572|13980|Y|
+sAschaffenburg||DE||4998|915|Y|
+sAshford||GB|Kent|5115|87|Y|
+sAsker||NO||5983|1044|Y|
+sAsosa||ET||1007|3453|Y|
+sAssen||NL||5300|656|Y|
+sAtascocita||US||3000|-9518|Y|
+sAttili||IN||1670|8160|Y|
+sAttur||IN|Tamil Nadu|1159|7860|Y|
+sAubervilliers||FR||4892|238|Y|
+sAuburn||US|Alabama|3261|-8548|Y|
+sAuchi||NG||707|626|Y|
+sAuraiya||IN||2647|7951|Y|
+sAyvalık||TR|Balıkesir|3932|2669|Y|
+sAz'ez|i zaz;azaz|SY||3659|3705|Y|
+sAzul||AR||-3678|-5986|Y|
+sŞirvan|ali bayramli|AZ||3994|4893|Y|
+sAbadeh||IR|Fars Eyaleti|2883|5317|X|
+sAbadeh||IR|Fars Eyaleti|3116|5265|X|
+sAbington||US|Pensilvanya|4012|-7512|X|
+sAboisso||CI||547|-321|X|
+sAbovyan||AM||4027|4463|X|
+sAbu Road||IN||2448|7278|X|
+sAbyek||IR|Kazvin Eyaleti|3607|5055|X|
+sAcará||BR||-196|-4820|X|
+sAcayucan||MX||1795|-9491|X|
+sAcerra||IT||4094|1437|X|
+sAcre||IL||3293|3508|X|
+sAcámbaro||MX||2003|-10072|X|
+sAd Darwa||MA||3337|-754|X|
+sAdenta||GH||571|-15|X|
+sAdilcevaz||TR|Bitlis|3880|4273|X|
+sAgaro||ET||785|3665|X|
+sAgustín Codazzi||CO||1004|-7324|X|
+sAgía Paraskeví||GR||3802|2383|X|
+sAhlen||DE||5176|789|X|
+sAhu||CN||3438|11860|X|
+sAin Defla||DZ||3626|197|X|
+sAin El Aouda||MA||3380|-679|X|
+sAin Oulmene||DZ||3592|530|X|
+sAin Touta||DZ||3538|590|X|
+sAjaccio||FR||4192|874|X|
+sAkçahisar|kruje|AL||4151|1979|X|
+sAl Aaroui||MA||3501|-301|X|
+sAl Aziziyah||LY||3253|1302|X|
+sAl Badari||EG||2699|3142|X|
+sAl Hamul||EG||3131|3115|X|
+sAl Husayniyah||EG||3086|3192|X|
+sAl Ibrahimiyah||EG||3072|3156|X|
+sAl Khafji||SA||2844|4849|X|
+sAl Maraghah||EG||2670|3160|X|
+sAl Mayadin||SY||3502|4045|X|
+sAl Sajaah||AE||2532|5563|X|
+sAl Warqaa||AE||2519|5542|X|
+sAl Wasitah||EG||2934|3121|X|
+sAl-Suwayda|as suwayda|SY||3271|3657|X|
+sAlbany||US|Oregon|4464|-12311|X|
+sAlbany Park||US||4197|-8772|X|
+sAlbi||FR||4393|215|X|
+sAli Abad-e Katul||IR||3691|5487|X|
+sAllapattah||US||2581|-8022|X|
+sAltamira||MX||2239|-9794|X|
+sAltuf'yevskiy||RU||5588|3758|X|
+sAmalapuram||IN||1658|8201|X|
+sAmbalangoda||LK||624|8005|X|
+sAmora||PT||3863|-912|X|
+sAmuntai||ID||-242|11525|X|
+sAnamur||TR|Mersin|3608|3284|X|
+sAnapa||RU||4489|3732|X|
+sAnderson||US|Indiana|4011|-8568|X|
+sAnjangaon||IN||2117|7731|X|
+sAnjiang||CN||2732|11010|X|
+sAnkeny||US||4173|-9361|X|
+sAnlong Veaeng||KH||1423|10408|X|
+sAnnaka||JP||3633|13890|X|
+sAntony||FR||4875|230|X|
+sAntratsyt||UA||4812|3909|X|
+sAntsalova||MG||-1867|4462|X|
+sAntu||CN||4310|12891|X|
+sAnwen||CN|Zhejiang|2906|12044|X|
+sApple Valley||US|Minnesota|4473|-9322|X|
+sAr Rastan||SY||3493|3673|X|
+sAr Riqqah||KW||2915|4809|X|
+sAr Rumaythiyah||KW||2931|4807|X|
+sAra Damansara||MY||312|10159|X|
+sArandas||MX|Jalisco|2071|-10235|X|
+sAranjuez||ES||4003|-360|X|
+sArao||JP||3298|13045|X|
+sArcadia||US|Kaliforniya|3414|-11804|X|
+sArcot||IN||1291|7932|X|
+sArdakan||IR|Yezd Eyaleti|3231|5402|X|
+sArdamata||SD||1348|2249|X|
+sArganda||ES||4030|-344|X|
+sArles||FR||4368|463|X|
+sArsenyev|arsen yev|RU||4416|13327|X|
+sArsikere||IN||1331|7626|X|
+sArtur Nogueira||BR||-2257|-4717|X|
+sArwal||IN||2524|8467|X|
+sArzew||DZ||3585|-32|X|
+sAs Sahil||EG||2706|3134|X|
+sAs Salihiyah al Jadidah||EG||3063|3194|X|
+sAs Sawani||LY||3272|1307|X|
+sAsadabad||IR||3478|4812|X|
+sAsenovgrad||BG||4202|2487|X|
+sAsh Shamiyah||IQ||3196|4460|X|
+sAshta||IN|Madhya Pradeş|2302|7672|X|
+sAspern||AT||4822|1648|X|
+sAssi Bou Nif||DZ||3569|-50|X|
+sAt Tall||SY||3361|3631|X|
+sAurora||CA||4400|-7947|X|
+sAvan||AM||4021|4458|X|
+sAvedøre||DK||5563|1246|X|
+sAversa||IT||4097|1421|X|
+sAyapel||CO||831|-7514|X|
+sAylmer||CA|Québec|4540|-7581|X|
+sAyodhya||IN||2680|8220|X|
+sAz Za'ayin||QA||2558|5148|X|
+sAz Zulayl||JO||3212|3628|X|
+sAzrou||MA||3343|-522|X|
+sAzua||DO||1845|-7073|X|
+sAçu|assu|BR||-558|-3691|X|
+sDedeağaç|alexandroupoli|GR||4085|2588|X|
+sEbu Kemal|albu kamal;abu kamal|SY||3445|4092|X|
+sHell-Ville|andoany|MG||-1340|4827|X|
+sKuveyt|kuwait city;al kuwayt kuwait|KW||2937|4797|X|
+sÁvila||ES||4066|-470|X|
+sÅlesund||NO||6247|615|X|
+hA Coruña Havalimanı|coruna;culleredo|ES|Culleredo|4330|-838|W|LCG
+sAarsal||LB||3418|3642|W|
+hAasiaat Havalimanı||GL||6872|-5278|W|JEG
+hAbbotsford Havalimanı||CA||4903|-12236|W|YXX
+hAbdul Rachman Saleh Havalimanı|rachman;malang;saleh|ID|Malang|-793|11271|W|MLG
+hAberdeen Havalimanı||US||4545|-9842|W|ABR
+hAbilene Havalimanı||US||3241|-9968|W|ABI
+hAbraham Lincoln Capital Havalimanı|lincoln;capital;springfield|US|Springfield|3984|-8968|W|SPI
+sAbu Hammad||EG||3054|3168|W|
+sAbu Jibeha||SD||1146|3123|W|
+hAbu Musa Island Havalimanı|island;musa|IR||2588|5503|W|AEU
+hAbu Simbel Havalimanı|simbel|EG||2238|3161|W|ABS
+sAchaguas||VE||778|-6822|W|
+sAcireale||IT||3761|1517|W|
+sAcopiara||BR||-610|-3945|W|
+sAd Nabk|an nabk|SY||3402|3673|W|
+hAdak Havalimanı||US||5188|-17664|W|ADK
+sAdeje||ES||2812|-1673|W|
+sAdet||ET||1127|3748|W|
+hAdirondack Havalimanı|saranac lake|US|Saranac Lake|4439|-7420|W|SLK
+hAdisutjipto Havalimanı|yogyakarta|ID|Yogyakarta|-779|11043|W|JOG
+hAdıyaman Havalimanı||TR||3773|3847|W|ADF
+hAerodromo Goncalves Lobato Havalimanı|goncalves;lobato;viseu|PT|Viseu|4073|-789|W|VSE
+sAffery||CI||632|-395|W|
+sAfif||SA||2391|4292|W|
+sAfrin||SY||3651|3687|W|
+sAfula||IL||3261|3529|W|
+sAga||EG||3094|3129|W|
+hAgartala - Maharaja Bir Bikram Havalimanı|bikram;maharaja|IN||2389|9124|W|IXA
+hAgatti Havalimanı||IN||1082|7218|W|AGX
+sAgogo||GH||680|-108|W|
+hAgra Havalimanı||IN||2716|7796|W|AGR
+sAgrinion|agrinio|GR||3862|2141|W|
+hAhe Havalimanı|ahe atoll|PF|Ahe Atoll|-1443|-14626|W|AHE
+sAhmadpur||IN|Maharaştra|1871|7694|W|
+sAhtubinsk|akhtubinsk|RU||4828|4617|W|
+sAibak||AF||3626|6802|W|
+hAin Arnat Havalimanı|setif;arnat|DZ|Setif|3618|533|W|QSF
+hAin Beida Havalimanı|ouargla;beida|DZ|Ouargla|3192|541|W|OGX
+sAin Fakroun||DZ||3597|687|W|
+sAin Sukhna||EG||2960|3232|W|
+hAir Force Colonel Alfredo Mendivil Duarte Havalimanı|alfredo;colonel;mendivil;duarte;force;ayacucho|PE|Ayacucho|-1315|-7420|W|AYP
+sAit Ourir||MA||3157|-766|W|
+hAjaccio Napoléon Bonaparte airport Havalimanı|bonaparte;napoleon|FR||4192|880|W|AJA
+hAji Pangeran Tumenggung Pranoto Havalimanı|tumenggung;samarinda;pranoto;pangeran|ID|Samarinda|-37|11725|W|AAP
+sAkademgorodok||RU||5485|8311|W|
+sAkaiwa||JP|Okayama|3481|13402|W|
+hAkita Havalimanı||JP||3962|14022|W|AXT
+sAkkarampalle||IN||1365|7942|W|
+hAkron Canton Havalimanı|canton|US||4092|-8144|W|CAK
+sAksu||KZ|Pavlodar Eyaleti|5204|7693|W|
+hAksu Hongqipo Havalimanı|hongqipo|CN||4126|8029|W|AKU
+hAksum Havalimanı|axum|ET||1415|3877|W|AXU
+hAktion National Havalimanı|national;preveza|GR|Preveza|3893|2077|W|PVK
+hAkure Havalimanı||NG||725|530|W|AKR
+hAkwa Ibom Havalimanı|uyo;ibom|NG|Uyo|487|809|W|QUO
+sAkçaabat||TR|Trabzon|4102|3957|W|
+sAl Ayn as Sukhnah||EG||2959|3234|W|
+sAl Ayyat||EG||2962|3126|W|
+sAl Aziziyah||IQ||3291|4506|W|
+sAl Bada'i al Wusta||SA||2599|4374|W|
+sAl Bukayriyah||SA||2614|4366|W|
+hAl Ghaydah Havalimanı|ghaydah|YE||1619|5217|W|AAY
+sAl Hasaheisa||SD||1475|3330|W|
+sAl Jubayhah||JO||3201|3590|W|
+sAl Khaburah||OM||2397|5709|W|
+sAl Muteena||AE||2527|5532|W|
+sAl Qusais 1||AE||2528|5537|W|
+hAl Wajh Havalimanı|wajh|SA||2620|3648|W|EJH
+hAl-Fashir Havalimanı|fashir;el fasher|SD||1361|2532|W|ELF
+sAl-Hamdaniya||IQ||3627|4338|W|
+sAlajuela||CR||1002|-8421|W|
+sAlangad||IN||1010|7629|W|
+sAlapayevsk||RU||5785|6169|W|
+hAlas Leuser Havalimanı|kutacane;leuser|ID|Kutacane|339|9786|W|LSR
+sAlayat Samail|sufalat sama il;alayat sama il|OM||2332|5802|W|
+sAlaşehir||TR|Manisa|3835|2852|W|
+hAlbano Machado Havalimanı|huambo;machado|AO|Huambo|-1281|1576|W|NOV
+hAlbany Havalimanı||AU||-3494|11781|W|ALH
+hAlbert J Ellis Havalimanı|richlands;ellis|US|Richlands|3483|-7761|W|OAJ
+hAlberto Delgado Havalimanı|trinidad;delgado|CU|Trinidad|2179|-8000|W|TND
+sAlbstadt||DE||4822|903|W|
+hAlbury Havalimanı|east albury|AU|East Albury|-3607|14696|W|ABX
+sAlcamo||IT||3798|1296|W|
+hAlderney Havalimanı|saint anne|GG|Saint Anne|4971|-221|W|ACI
+hAleknagik Havalimanı||US||5928|-15862|W|WKK
+sAlengad||IN||1012|7630|W|
+sAlexandria||US|Louisiana|3131|-9245|W|
+hAlexandria Havalimanı||US||3133|-9255|W|AEX
+hAlexandroupoli Democritus Havalimanı|alexandroupolis;democritus|GR|Alexandroupolis|4086|2596|W|AXD
+hAlferez Fap David Figueroa Fernandini Havalimanı|fernandini;huanuco;david;figueroa|PE|Huánuco|-988|-7620|W|HUU
+hAlfonso López Pumarejo Havalimanı|pumarejo;lopez;valledupar|CO|Valledupar|1044|-7325|W|VUP
+hAlfredo Vásquez Cobo Havalimanı|vasquez;cobo;leticia|CO|Leticia|-419|-6994|W|LET
+hAlghero-Fertilia Havalimanı|fertilia|IT||4063|829|W|AHO
+sAli Sabih|ali sabieh|DJ||1116|4271|W|
+sAliağa||TR|İzmir|3880|2697|W|
+hAlice Springs Havalimanı|springs|AU||-2381|13390|W|ASP
+sAliso Viejo||US||3357|-11773|W|
+sAliwal North||ZA||-3069|2671|W|
+hAlliance Havalimanı||US||4205|-10280|W|AIA
+hAlmería Havalimanı||ES||3684|-237|W|LEI
+hAlmirante Marco Andres Zar Havalimanı|andres;marco;rawson|AR|Rawson|-4321|-6527|W|REL
+hAlmirante Padilla Havalimanı|padilla;riohacha|CO|Riohacha|1153|-7293|W|RCH
+sAloha||US||4549|-12287|W|
+hAlonso Valderrama Havalimanı|valderrama;chitre|PA|Chitré|799|-8041|W|CTD
+hAlpena County Havalimanı|county|US||4508|-8356|W|APN
+sAlsdorf||DE||5088|616|W|
+sAlt-Hohenschönhausen||DE||5255|1350|W|
+hAlta Havalimanı||NO||6998|2337|W|ALF
+sAltadena||US||3419|-11813|W|
+hAltai Havalimanı||MN||4638|9622|W|LTI
+hAltamira Interstate Havalimanı|interstate|BR||-325|-5225|W|ATM
+sAltamonte Springs||US||2866|-8137|W|
+sAltay|altai|KZ||4974|8425|W|
+hAltay Xuedu Havalimanı|jinshanlu;xuedu|CN|Jinshanlu|4775|8809|W|AAT
+hAlto Barinas Havalimanı|barinas|VE||862|-7021|W|BNS
+sAlto Molocue||MZ||-1564|3769|W|
+sAltoona||US|Pensilvanya|4052|-7839|W|
+hAltoona Blair County Havalimanı|county;blair|US||4030|-7832|W|AOO
+sAltos||BR||-504|-4246|W|
+sAltrincham||GB||5339|-235|W|
+hAlxa Left Banner Bayanhot Havalimanı|left;banner;bayanhot|CN||3875|10558|W|AXF
+sAlytus||LT||5440|2404|W|
+sAlzira||ES||3915|-43|W|
+sAmadeo||PH||1417|12092|W|
+hAmado Nervo National Havalimanı|national;tepic;nervo|MX|Tepic|2142|-10484|W|TPQ
+sAmahai|kota masohi|ID||-334|12892|W|
+hAmakusa Havalimanı||JP||3248|13016|W|AXJ
+hAmami Havalimanı||JP||2843|12971|W|ASJ
+hAmasya Merzifon Havalimanı|merzifon|TR||4083|3552|W|MZH
+sAmbah||IN||2670|7823|W|
+sAmbalavao||MG||-2183|4693|W|
+sAmbatondrazaka||MG||-1783|4842|W|
+sAmberg||DE||4944|1186|W|
+hAmbler Havalimanı||US||6711|-15786|W|ABL
+sAmboasary||MG||-2503|4638|W|
+hAmboseli Havalimanı|ol tukai|KE|Ol Tukai|-264|3725|W|ASV
+sAmbositra||MG||-2053|4724|W|
+hAmderma Havalimanı||RU||6976|6156|W|AMV
+sAmi||JP||3603|14020|W|
+sAmpara||LK||730|8168|W|
+hAmravati Havalimanı||IN||2081|7772|W|AVR
+sAmursk||RU||5023|13690|W|
+sAn Najmah||QA||2527|5154|W|
+hAnaa Havalimanı||PF||-1735|-14551|W|AAA
+hAnahim Lake Havalimanı|lake|CA||5245|-12530|W|YAA
+sAnakaputhur||IN||1298|8013|W|
+hAnaktuvuk Pass Havalimanı|pass|US||6813|-15174|W|AKP
+hAndican Havalimanı|andijan|UZ||4073|7229|W|AZN
+hAndros Town Havalimanı|town|BS||2470|-7780|W|ASD
+sAndulo||AO||-1149|1670|W|
+hAndøya, Andenes Havalimanı|andenes|NO||6930|1614|W|ANX
+sAnekal||IN||1271|7770|W|
+hAngel Albino Corzo Havalimanı|tuxtla gutierrez;albino;corzo;tuxtla|MX|Tuxtla|1656|-9303|W|TGZ
+sAngol||CL||-3780|-7272|W|
+sAngoulême||FR||4565|15|W|
+sAngul||IN||2084|8510|W|
+hAniak Havalimanı||US||6158|-15954|W|ANI
+sAnju||KP||3962|12566|W|
+sAnnecy||FR||4591|613|W|
+hAnnecy Meythet airport Havalimanı|meythet|FR||4593|610|W|NCY
+hAnqing Tianzhushan Havalimanı|tianzhushan|CN||3058|11705|W|AQG
+hAnshan Teng'ao Havalimanı|teng|CN||4111|12285|W|AOG
+hAnshun Huangguoshu Havalimanı|huangguoshu|CN||2626|10587|W|AVA
+sAntelope||US||3871|-12133|W|
+sAntequera||ES||3702|-456|W|
+sAntigua Guatemala||GT||1456|-9073|W|
+hAntoine-Simon Havalimanı|les cayes;simon|HT|Les Cayes|1827|-7379|W|CYA
+hAntonio José de Sucre Havalimanı|cumana;sucre|VE|Cumaná|1045|-6413|W|CUM
+hAntonio Nariño Havalimanı|narino;chachagui|CO|Chachagüí|140|-7729|W|PSO
+hAntonio Rivera Rodriguez Havalimanı|vieques;rodriguez;rivera|PR|Vieques|1813|-6549|W|VQS
+hAntonio Roldán Betancur Havalimanı|carepa;betancur;roldan|CO|Carepa|781|-7672|W|APO
+hAnvers Havalimanı|antwerp|BE||5119|446|W|ANR
+hAnvik Havalimanı||US||6265|-16019|W|ANV
+sAnzio||IT||4145|1262|W|
+sAného||TG||623|159|W|
+sAonla||IN||2827|7917|W|
+sAp Mot||VN||984|10554|W|
+sApex||US||3573|-7885|W|
+sApizaco||MX||1941|-9814|W|
+sApopka||US||2868|-8151|W|
+hAppleton Havalimanı||US||4426|-8852|W|ATW
+sAquidauana||BR||-2047|-5579|W|
+sAr Rahmaniyah||EG||3110|3064|W|
+sAr Rumaythah||IQ||3153|4520|W|
+hAracaju - Santa Maria Havalimanı|maria;santa|BR||-1098|-3707|W|AJU
+sAracati||BR||-456|-3777|W|
+sAraci||BR||-1133|-3897|W|
+hArad Havalimanı||RO||4618|2126|W|ARW
+hAraguaína Havalimanı||BR||-723|-4824|W|AUX
+sAraquari||BR||-2637|-4872|W|
+hArar Havalimanı||SA||3091|4114|W|RAE
+hAraraquara Havalimanı||BR||-2181|-4813|W|AQA
+sArashiyama||JP||3501|13568|W|
+hAraçatuba Havalimanı||BR||-2114|-5042|W|ARU
+hArba Minch Havalimanı|minch|ET||604|3759|W|AMH
+sArcella||IT||4542|1189|W|
+hArctic Village Havalimanı|village|US||6811|-14558|W|ARC
+sArgungu||NG||1274|453|W|
+sAribinda||BF||1423|-87|W|
+sArjona||CO||1025|-7534|W|
+sArlington||US|Massachusetts|4242|-7116|W|
+hArmidale Havalimanı||AU||-3053|15162|W|ARM
+hArnold Palmer Havalimanı|palmer;latrobe|US|Latrobe|4028|-7940|W|LBE
+hArrachart Havalimanı|antisiranana|MG|Antisiranana|-1235|4929|W|DIE
+sArras||FR||5029|278|W|
+hArthur's Town Havalimanı|town|BS||2463|-7567|W|ATC
+sArtigas||UY||-3040|-5647|W|
+sAru||CD||286|3084|W|
+hArua Havalimanı||UG||305|3091|W|RUA
+hArusha Havalimanı||TZ||-337|3663|W|ARK
+hArutua Havalimanı||PF||-1525|-14662|W|AXR
+hArvaikheer Havalimanı||MN||4625|10280|W|AVK
+sArvi||IN||2100|7823|W|
+hArvidsjaur Havalimanı||SE||6559|1928|W|AJR
+hArxan Yi'ershi Havalimanı|ershi|CN||4731|11991|W|YIE
+sAs Salahat||EG||3100|3163|W|
+sAs Santah||EG||3075|3113|W|
+sAsadabad||AF||3487|7115|W|
+hAsahikawa Havalimanı|higashikagura|JP|Higashikagura|4367|14245|W|AKJ
+sAsakura||JP||3341|13072|W|
+sAsamankese||GH||586|-66|W|
+sAsasa||ET||710|3920|W|
+sAshburn||US|Virjinya|3904|-7749|W|
+sAshburn||US|Illinois|4175|-8771|W|
+hAsheville Havalimanı||US||3544|-8254|W|AVL
+sAshton-under-Lyne||GB||5349|-210|W|
+hAsmara Havalimanı||ER||1529|3891|W|ASM
+hAsosa Havalimanı||ET||1002|3459|W|ASO
+sAspen Hill||US||3908|-7707|W|
+hAspen-Pitkin County Havalimanı|county;pitkin|US||3922|-10687|W|ASE
+sAstaneh-ye Ashrafiyeh||IR||3726|4994|W|
+sAsunción Mita||GT||1433|-8971|W|
+sAt Taj||LY||2420|2329|W|
+sAt Tall al Kabir||EG||3054|3179|W|
+sAtarra||IN||2529|8057|W|
+sAthani||IN||1673|7506|W|
+hAtlantic City Havalimanı||US||3946|-7458|W|ACY
+hAtlas Brasil Cantanhede Havalimanı|boa vista;brasil;cantanhede|BR|Boa Vista|285|-6069|W|BVB
+hAtqasuk Edward Burnell Sr Memorial Havalimanı|memorial;burnell;edward|US||7047|-15744|W|ATK
+sAtrauli||IN||2803|7829|W|
+sAttleboro||US||4194|-7129|W|
+sAubagne||FR||4329|557|W|
+sAuburn Gresham||US||4174|-8765|W|
+sAugusta||US|Georgia|3347|-8197|W|
+hAugusta At Bush Field Havalimanı|field;bush|US||3337|-8196|W|AGS
+hAugusta State Havalimanı|state|US||4432|-6980|W|AUG
+sAugusto Corrêa||BR||-102|-4664|W|
+hAurangabad Havalimanı||IN||1986|7540|W|IXU
+hAurillac airport Havalimanı||FR||4489|242|W|AUR
+hAustin Straubel Havalimanı|green bay;straubel|US|Green Bay|4448|-8813|W|GRB
+sAutazes||BR||-358|-5913|W|
+sAutlán de Navarro||MX||1977|-10437|W|
+sAvellino||IT||4091|1479|W|
+hAviador C. Campos Havalimanı|campos;chapelco san martin de los andes|AR|Chapelco/San Martin de los Andes|-4008|-7114|W|CPC
+hAvignon Caumont airport Havalimanı|caumont|FR||4391|490|W|AVN
+sAvtovo||RU||5987|3027|W|
+sAwaji||JP||3448|13493|W|
+hAyers Rock Connellan Havalimanı|connellan;rock;yulara|AU|Yulara|-2519|13098|W|AYQ
+sAyn al Arab||SY||3689|3835|W|
+sAyr||GB||5546|-463|W|
+sAzadshahr||IR||3709|5517|W|
+sAzarshahr||IR||3776|4598|W|
+sAzemmour||MA||3329|-834|W|
+sAzna||IR|Luristan Eyaleti|3361|4893|W|
+sAzna||IR|Luristan Eyaleti|3346|4946|W|
+sAzusa||US||3413|-11791|W|
+hAğrı Havalimanı||TR||3966|4303|W|AJI
+hBahia - Jorge Amado Havalimanı|amado;jorge;ilheus|BR|Ilhéus|-1482|-3903|W|IOS
+hBaise Bama Havalimanı|bama|CN||2372|10696|W|AEB
+hBole Alashankou Havalimanı|alashankou|CN||4490|8230|W|BPL
+hBrescia Gabriele d'Annunzio Havalimanı|gabriele;montichiari;annunzio|IT|Montichiari|4543|1033|W|VBS
+hBucholz Army Havalimanı|kwajalein;army|MH|Kwajalein|872|16773|W|KWA
+hCalifornia Redwood Coast-Humboldt County Havalimanı|coast;humboldt;redwood;county;arcata eureka|US|Arcata/Eureka|4098|-12411|W|ACV
+hCapitan V A Almonacid Havalimanı|almonacid;la rioja|AR|La Rioja|-2938|-6680|W|IRJ
+hCapitán Aníbal Arab Havalimanı|cobija;arab;anibal|BO|Cobija|-1104|-6878|W|CIJ
+hCaptain Victor Montes Arias Havalimanı|victor;montes;talara;arias|PE|Talara|-458|-8125|W|TYL
+hCastellón-Costa Azahar Havalimanı|costa;azahar;castellon de la plana|ES|Castellón de la Plana|4021|7|W|CDT
+hChacalluta Havalimanı|arica|CL|Arica|-1835|-7034|W|ARI
+hCharlottesville Albemarle Havalimanı|albemarle|US||3814|-7845|W|CHO
+hCherif Al Idrissi Havalimanı|al hoceima;idrissi|MA|Al Hoceima|3518|-384|W|AHU
+hClayton J. Lloyd Havalimanı|the valley;lloyd|AI|The Valley|1820|-6305|W|AXA
+hComandante Ariston Pessoa Havalimanı|ariston;pessoa;cruz|BR|Cruz|-291|-4036|W|JJD
+hCongo Town Havalimanı|andros;town|BS|Andros|2416|-7759|W|TZN
+hCoronel Adalberto Mendes da Silva Havalimanı|cascavel;mendes;adalberto;silva|BR|Cascavel|-2500|-5350|W|CAC
+hCoronel Altino Machado Havalimanı|governador valadares;altino;machado|BR|Governador Valadares|-1890|-4198|W|GVR
+hCrotone Sant'Anna Pythagoras Havalimanı|sant;isola di capo rizzuto;anna;pythagoras|IT|Isola di Capo Rizzuto|3900|1708|W|CRV
+hDaxing'anling Elunchun Havalimanı|elunchun;anling;jiagedaqi|CN|Jiagedaqi|5037|12412|W|JGD
+hDeKalb Peachtree Havalimanı|peachtree;atlanta|US|Atlanta|3388|-8430|W|PDK
+hDepati Amir Havalimanı|amir;pangkalpinang;pangkal pinang|ID|Pangkalpinang|-216|10614|W|PGK
+hDesierto de Atacama Havalimanı|atacama;copiapo|CL|Copiapó|-2726|-7078|W|CPO
+hDr. Antonio Nicolás Briceño Havalimanı|nicolas;briceno;valera;antonio|VE|Valera|934|-7058|W|VLV
+hEduard Alexander Gummels Havalimanı|gummels;kwatta;alexander|SR|Kwatta|586|-5519|W|EAX
+hEl Alcaravan - Yopal Havalimanı|alcaravan;yopal|CO||532|-7238|W|EYP
+hEl Calafate - Commander Armando Tola Havalimanı|tola;armando;calafate;commander|AR||-5028|-7205|W|FTE
+hEl Eden Havalimanı|eden;armenia|CO|Armenia|445|-7577|W|AXM
+hEloy Alfaro Havalimanı|manta;alfaro|EC|Manta|-95|-8068|W|MEC
+hEnrique Adolfo Jimenez Havalimanı|adolfo;jimenez;colon|PA|Colón|936|-7987|W|ONX
+hErdebil Havalimanı|ardabil|IR||3833|4842|W|ADU
+hEsquel Brigadier Antonio Parodi Havalimanı|antonio;parodi;brigadier|AR||-4291|-7114|W|EQS
+hFAP Lieutenant Jaime Andres de Montreuil Morales Havalimanı|lieutenant;montreuil;jaime;morales;andres;chimbote|PE|Chimbote|-915|-7852|W|CHM
+hFabio Alberto Leon Bentley Havalimanı|alberto;leon;bentley;mitu|CO|Mitú|125|-7023|W|MVP
+hFrancisco de Assis Havalimanı|assis;juiz de fora|BR|Juiz de Fora|-2179|-4339|W|JDF
+hGazipaşa Alanya Havalimanı|alanya|TR||3630|3230|W|GZP
+hGeneral Antonio Cárdenas Rodríguez National Havalimanı|rodriguez;cardenas;antonio;national;ixtepec|MX|Ixtepec|1645|-9509|W|IZT
+hGlauber de Andrade Rocha Havalimanı|vitoria da conquista;rocha;andrade|BR|Vitória da Conquista|-1491|-4091|W|VDC
+hGonder Havalimanı|azezo|ET|Azezo|1252|3743|W|GDQ
+hGrenoble Alpes Isère Havalimanı|alpes;isere|FR||4536|533|W|GNB
+hGustavo Artunduaga Paredes Havalimanı|florencia;artunduaga;paredes|CO|Florencia|159|-7556|W|FLA
+hHatay Havalimanı|antakya|TR|Antakya|3636|3629|W|HTY
+hHeihe Aihui Havalimanı|aihui|CN||5017|12731|W|HEK
+hHermanos Ameijeiras Havalimanı|ameijeiras;las tunas|CU|Las Tunas|2099|-7694|W|VTU
+hHiva Oa-Atuona Havalimanı|hiva oa island;atuona|PF|Hiva Oa Island|-977|-13901|W|AUQ
+hIngeniero Alberto Acuña Ongay Havalimanı|acuna;alberto;campeche;ongay|MX|Campeche|1982|-9050|W|CPE
+hJosé Aponte de la Torre Havalimanı|aponte;ceiba;torre|PR|Ceiba|1825|-6564|W|NRR
+hJuan Pablo Pérez Alfonso Havalimanı|perez;pablo;el vigia;alfonso|VE|El Vigía|862|-7167|W|VIG
+hKaitaia Havalimanı|awanui|NZ|Awanui|-3507|17329|W|KAT
+hKalamazoo Havalimanı||US||4223|-8555|W|AZO
+hKarpathos Havalimanı|karpathos island|GR|Karpathos Island|3542|2715|W|AOK
+hKebri Dahar Havalimanı|dahar|ET||673|4424|W|ABK
+hKhoram Abad Havalimanı|abad|IR||3344|4828|W|KHD
+hKing Salmon Havalimanı|salmon|US||5868|-15665|W|AKN
+hKing Saud Bin Abdulaziz Havalimanı|saud;abdulaziz;al baha|SA|Al-Baha|2030|4164|W|ABT
+hKishangarh Ajmer Havalimanı|ajmer|IN||2659|7481|W|KQH
+hKodiak Havalimanı||US||5775|-15249|W|ADQ
+hKomsomolsk-na-Amure Havalimanı|amure;komsomolsk on amur|RU||5041|13693|W|KXK
+hKufra Havalimanı||LY||2418|2331|W|AKF
+hLa Fortuna Arenal Havalimanı|fortuna;arenal|CR||1047|-8458|W|FON
+hLaghouat - Molay Ahmed Medeghri Havalimanı|ahmed;molay;medeghri|DZ||3376|293|W|LOO
+hLehigh Valley Havalimanı|valley;allentown;allentown bethlehem|US|Allentown|4065|-7544|W|ABE
+hLengpui Havalimanı|aizawl|IN|Aizawl|2384|9262|W|AJL
+hLiberal Mid-America Havalimanı|america|US||3704|-10096|W|LBL
+hLleida-Alguaire Havalimanı|alguaire|ES||4173|54|W|ILD
+hLogroño-Agoncillo Havalimanı|agoncillo|ES||4246|-232|W|RJL
+hLugano Havalimanı|agno|CH|Agno|4600|891|W|LUG
+hMaa Mahamaya Havalimanı|ambikapur;mahamaya|IN|Ambikapur|2299|8320|W|AHA
+hMacapá - Alberto Alcolumbre Havalimanı|alcolumbre;alberto|BR||5|-5107|W|MCP
+hMaharshi Valmiki Havalimanı|valmiki;faizabad;fyzabad|IN|Fyzabad|2675|8216|W|AYJ
+hMara Serena Lodge Airstrip Havalimanı|lodge;airstrip;serena|KE||-140|3501|W|MRE
+hMarche Havalimanı|falconara marittima|IT|Falconara Marittima|4362|1336|W|AOI
+hMarcos A. Gelabert Havalimanı|gelabert;albrook|PA|Albrook|897|-7956|W|PAC
+hMayaguana Havalimanı|abraham bay settlement|BS|Abraham Bay Settlement|2238|-7301|W|MYG
+hMayor General FAP Armando Revoredo Iglesias Havalimanı|armando;revoredo;iglesias;cajamarca|PE|Cajamarca|-714|-7849|W|CJA
+hMekele Alula Aba Nega Havalimanı|nega;alula|ET||1347|3953|W|MQX
+hMerrill Field Havalimanı|field;anchorage|US|Anchorage|6121|-14984|W|MRI
+hMesa Gateway Havalimanı|gateway|US||3331|-11165|W|AZA
+hMolde, Årø Havalimanı|aro|NO||6274|726|W|MOL
+hMário de Almeida Franco Havalimanı|franco;uberaba;almeida|BR|Uberaba|-1977|-4796|W|UBA
+hNantucket Memorial Havalimanı|memorial|US||4125|-7006|W|ACK
+hNaples Havalimanı||US||2615|-8178|W|APF
+hNea Anchialos National Havalimanı|national;anchialos|GR||3922|2279|W|VOL
+hNikolayevsk-na-Amure Havalimanı|amure;nikolayevsk na amure airport|RU|Nikolayevsk-na-Amure Airport|5315|14065|W|NLI
+hNiue Havalimanı|alofi|NU|Alofi|-1908|-16992|W|IUE
+hNorthwest Alabama Havalimanı|muscle shoals;alabama|US|Muscle Shoals|3475|-8761|W|MSL
+hNorthwest Arkansas National Havalimanı|fayetteville;fayetteville springdale rogers;arkansas;national|US|Fayetteville|3628|-9431|W|XNA
+hNîmes-Arles-Camargue Havalimanı|arles;camargue;nimes garons|FR||4376|442|W|FNI
+hOakey Army Aviation Centre Havalimanı|centre;army;aviation|AU||-2741|15174|W|OKY
+hOhrid St. Paul the Apostle Havalimanı|paul;apostle|MK||4118|2074|W|OHD
+hOuani Havalimanı||KM||-1213|4443|W|AJN
+hPadre Aldamiz Havalimanı|puerto maldonado;aldamiz|PE|Puerto Maldonado|-1261|-6923|W|PEM
+hPanzhihua Bao'anying Havalimanı|anying|CN||2654|10180|W|PZI
+hPatras Araxos Agamemnon Havalimanı|araxos;agamemnon|GR||3815|2143|W|GPA
+hPaulo Afonso Havalimanı|afonso|BR||-940|-3825|W|PAV
+hPevek Havalimanı|apapelgino|RU|Apapelgino|6978|17060|W|PWE
+hPiloto Osvaldo Marques Dias Havalimanı|alta floresta;osvaldo;dias;marques|BR|Alta Floresta|-987|-5611|W|AFL
+hPonciano Arriaga Havalimanı|arriaga;san luis potosi|MX|San Luis Potosí|2226|-10094|W|SLP
+hPonta Grossa - Comandante Antonio Amilton Beraldo Havalimanı|beraldo;amilton;comandante;antonio;grossa|BR||-2518|-5014|W|PGZ
+hPort Augusta Havalimanı|augusta|AU||-3251|13772|W|PUG
+hPrayagraj Havalimanı|allahabad|IN||2544|8173|W|IXD
+hPrince Albert Glass Field Havalimanı|glass;albert;field|CA||5321|-10567|W|YPA
+hRAF Ascension Island Havalimanı|island;ascension;cat hill|SH|Cat Hill|-797|-1439|W|ASI
+hRafael Hernández Havalimanı|hernandez;aguadilla|PR|Aguadilla|1849|-6713|W|BQN
+hRick Husband Amarillo Havalimanı|amarillo;husband|US||3522|-10171|W|AMA
+hRize–Artvin Havalimanı|artvin|TR||4118|4085|W|RZV
+hRodez–Aveyron Havalimanı|rodez marcillac;aveyron|FR|Rodez/Marcillac|4441|248|W|RDZ
+hRomeu Zema Havalimanı|araxa;zema|BR|Araxá|-1956|-4696|W|AAX
+hSalerno Costa d'Amalfi Havalimanı|costa;amalfi|IT||4062|1491|W|QSR
+hSamaná El Catey Havalimanı|catey|DO||1927|-6974|W|AZS
+hSan Andros Havalimanı|andros island;andros|BS|Andros Island|2505|-7805|W|SAQ
+hSan Angelo Mathis Field Havalimanı|field;angelo;mathis|US||3136|-10050|W|SJT
+hSan Luis Valley Havalimanı|luis;valley;alamosa|US|Alamosa|3743|-10587|W|ALS
+hSandnessjøen, Stokka Havalimanı|stokka;alstahaug|NO|Alstahaug|6596|1247|W|SSJ
+hSanta Maria Public Captain G Allan Hancock Field Havalimanı|captain;hancock;public;allan;maria;field|US||3490|-12046|W|SMX
+hSanta Rosa - Artillery Colonel Victor Larrea Havalimanı|victor;larrea;colonel;artillery;rosa|EC||-344|-8000|W|ETR
+hSantiago Perez Havalimanı|perez;arauca|CO|Arauca|707|-7074|W|AUC
+hSanto Ângelo Havalimanı|angelo|BR||-2828|-5417|W|GEL
+hSavannah Airstrip Havalimanı|kihihi;airstrip|UG|Kihihi|-72|2970|W|KHX
+hSebzevar National Havalimanı|sabzevar;national|IR||3617|5760|W|AFZ
+sSefra|ain sefra|DZ||3275|-58|W|
+hShahid Ashrafi Esfahani Havalimanı|kermanshah;kirmansah;ashrafi;esfahani|IR|Kirmanşah|3435|4716|W|KSH
+hShahid Sadooghi Havalimanı|sadooghi;yazd;yezd|IR|Yezd|3190|5428|W|AZD
+hSittwe Havalimanı||MM||2013|9287|W|AKY
+hSouth Arkansas at Goodwin Field Havalimanı|field;el dorado;arkansas;goodwin|US|El Dorado|3322|-9281|W|ELD
+hSouthwest Georgia Havalimanı|albany;georgia|US|Albany|3153|-8420|W|ABY
+hSpring Point Havalimanı|point|BS||2244|-7397|W|AXP
+hSt Augustin Havalimanı|augustin|CA||5121|-5866|W|YIF
+hSt. Anthony Havalimanı|anthony|CA||5139|-5608|W|YAY
+hSt. Gallen Altenrhein Havalimanı|gallen;altenrhein|CH||4749|956|W|ACH
+hSuboficial Ay Santiago Germano Havalimanı|germano;santiago;san rafael|AR|San Rafael|-3459|-6840|W|AFA
+hSultan Abdul Halim Havalimanı|alor satar;abdul;halim|MY|Alor Satar|619|10040|W|AOR
+hTalagi Havalimanı|archangelsk|RU|Archangelsk|6460|4072|W|ARH
+hTen. Cel. Aviador César Bombonato Havalimanı|cesar;uberlandia;bombonato;aviador|BR|Uberlândia|-1888|-4823|W|UDI
+hTeniente Av. Jorge Henrich Arauz Havalimanı|jorge;arauz;henrich;trinidad|BO|Trinidad|-1482|-6492|W|TDD
+hTokunoshima Havalimanı|amagi|JP|Amagi|2784|12888|W|TKN
+hTouat-Cheikh Sidi Mohamed Belkebir Havalimanı|sidi;mohamed;cheikh;belkebir;adrar|DZ|Adrar|2784|-19|W|AZR
+hUgolny Yuri Ryktheu Havalimanı|ryktheu;yuri;anadyr|RU|Anadyr|6473|17774|W|DYR
+hUmaru Musa Yar'adua Havalimanı|musa;katsina;adua|NG|Katsina|1301|766|W|DKA
+hUshuaia - Malvinas Argentinas Havalimanı|argentinas;malvinas|AR||-5484|-6830|W|USH
+hVance W. Amory Havalimanı|charlestown;amory|KN|Charlestown|1721|-6259|W|NEV
+hVicecomodoro Angel D. La Paz Aragonés Havalimanı|santiago del estero;angel;aragones|AR|Santiago del Estero|-2777|-6431|W|SDE
+hVilo Acuña Havalimanı|acuna;cayo largo del sur|CU|Cayo Largo del Sur|2162|-8155|W|CYO
+hVitoria-Gasteiz Havalimanı|gasteiz;alava|ES|Alava|4288|-272|W|VIT
+hWaco Havalimanı||US||3161|-9723|W|ACT
+hWainwright Havalimanı||US||7064|-15999|W|AIN
+hWake Island Havalimanı|island|UM||1928|16664|W|AWK
+hWalla Walla Havalimanı||US||4609|-11829|W|ALW
+hWaterloo Havalimanı||US||4256|-9240|W|ALO
+hWatertown Havalimanı||US||4399|-7602|W|ART
+hWatertown Havalimanı||US||4491|-9715|W|ATY
+hWilkes-Barre Havalimanı|wilkes barre scranton;barre|US|Wilkes-Barre/Scranton|4134|-7572|W|AVP
+hXingyi Wanfenglin Havalimanı|wanfenglin|CN||2508|10496|W|ACX
+hZafer Havalimanı|altintas|TR|Altıntaş|3911|3013|W|KZR
+hZarzaitine - In Aménas Havalimanı|in amenas;amenas|DZ||2805|964|W|IAM
+sÁguas Belas||BR||-911|-3712|W|
+hÁstor Piazzola Havalimanı|piazzola;mar del plata|AR|Mar del Plata|-3793|-5757|W|MDQ
+hÄngelholm-Helsingborg Havalimanı|helsingborg|SE||5630|1285|W|AGH
+hÅre Östersund Havalimanı|ostersund|SE||6319|1450|W|OSD
+sAbadan|abadan etrap|TM||3805|5820|V|
+sAbashiri||JP||4402|14427|V|
+sAbdu Rahiman Nagar||IN||1107|7594|V|
+sAbingdon||GB||5167|-128|V|
+sAbu Qir||EG||3131|3006|V|
+sAcacias||ES||4040|-371|V|
+sAcacías||CO||399|-7376|V|
+sAddison||US|Illinois|4193|-8799|V|
+sAdis Zemen||ET||1212|3778|V|
+sAdjumani||UG||338|3179|V|
+sAfogados da Ingazeira||BR||-775|-3764|V|
+sAfuá||BR||-16|-5039|V|
+sAfşin||TR|Kahramanmaraş|3825|3691|V|
+sAgano||JP||3784|13922|V|
+sAgar||IN||2371|7602|V|
+sAghdam||AZ||3999|4693|V|
+sAghjabadi||AZ||4005|4746|V|
+sAgua Dulce||MX|Veracruz|1814|-9415|V|
+sAgudos||BR||-2247|-4899|V|
+sAhaus||DE||5208|701|V|
+sAhlone||MM||1679|9613|V|
+sAin Azel||DZ||3582|551|V|
+sAin Deheb||DZ||3484|155|V|
+sAin el Bya||DZ||3580|-30|V|
+sAin el Turk||DZ||3574|-77|V|
+sAirdrie||GB||5587|-398|V|
+sAkalkot||IN||1753|7621|V|
+sAkanda||GA||61|933|V|
+sAkbarpur||IN|Uttar Pradeş|2643|8253|V|
+sAkbou||DZ||3646|453|V|
+sAkividu||IN||1658|8138|V|
+sAkluj||IN||1789|7502|V|
+sAkoupé||CI||638|-389|V|
+sAksay||RU|Rostov Oblastı|4726|3987|V|
+sAl Bayda||YE||1399|4557|V|
+sAl Birah||PS||3191|3522|V|
+sAl Jawf||LY||2420|2329|V|
+sAl Manqaf||KW||2910|4813|V|
+sAl Qusayr||SY||3451|3658|V|
+sAl Unayzah||QA||2534|5151|V|
+sAland||IN||1756|7657|V|
+sAlatır|alatyr|RU||5484|4658|V|
+sAlcantarilla||ES||3797|-122|V|
+sAlderetes||AR||-2682|-6514|V|
+sAldershot||GB||5125|-76|V|
+sAlekseyevka|alexeyevka|RU|Belgorod Oblastı|5063|3869|V|
+sAlexandria||RO||4398|2533|V|
+sAlfortville||FR||4881|242|V|
+sAliamanu / Salt Lakes / Foster Village||US||2136|-15792|V|
+sAliança||BR||-760|-3523|V|
+sAlmenara||BR||-1618|-4069|V|
+sAlsergrund||AT||4822|1636|V|
+sAlta Gracia||AR||-3165|-6443|V|
+sAltenburg||DE||5099|1244|V|
+sAlto De Pinheiros||BR||-2355|-4671|V|
+sAlto Hama||AO||-1223|1555|V|
+sAlès||FR||4412|408|V|
+sAmagi||JP|Fukuoka|3342|13065|V|
+sAmambai||BR||-2310|-5523|V|
+sAmami||JP||2838|12949|V|
+sAmancio||CU||2083|-7758|V|
+sAmangarh||PK||3401|7193|V|
+sAmarante do Maranhão||BR||-557|-4674|V|
+sAmargosa||BR||-1303|-3960|V|
+sAmbatofinandrahana||MG||-2055|4680|V|
+sAmeca||MX||2055|-10405|V|
+sAmherst||US|Massachusetts|4237|-7252|V|
+sAminpur||IN||1752|7832|V|
+sAmontada||BR||-336|-3983|V|
+sAmpanihy||MG||-2469|4475|V|
+sAmudalavalasa||IN||1841|8390|V|
+sAn Nusayrat||PS||3145|3439|V|
+sAnandpur||IN|Orissa|2121|8612|V|
+sAncaster||CA||4322|-7999|V|
+sAncud||CL||-4187|-7382|V|
+sAndapa||MG||-1465|4965|V|
+sAndhoy|andkhoy|AF||3695|6512|V|
+sAndilamena||MG||-1701|4857|V|
+sAndover||GB||5121|-149|V|
+sAndradas||BR||-2207|-4657|V|
+sAndújar||ES||3804|-405|V|
+sAnfu||CN|Çongçing|2936|10547|V|
+sAnglet||FR||4349|-152|V|
+sAnié||TG||775|120|V|
+sAnnandale||US||3883|-7720|V|
+sAnnapolis||US||3898|-7649|V|
+sAntakalnis||LT||5471|2532|V|
+sAntsohihy||MG||-1488|4799|V|
+sAnxiang||CN||3838|11454|V|
+sAnyuan||CN||3488|10528|V|
+sAobadai||JP|Kanagawa ili|3555|13952|V|
+sAourir||MA||3049|-964|V|
+sApache Junction||US||3342|-11155|V|
+sApia||WS||-1383|-17177|V|
+sApodi||BR||-566|-3780|V|
+sApşeronsk|apsheronsk|RU||4446|3973|V|
+sAr Rabiyah||KW||2930|4793|V|
+sAr Rahad||SD||1272|3065|V|
+sAr Rashidiyah||AE||2522|5539|V|
+sAra-dong||KR||3347|12653|V|
+sAracataca||CO||1059|-7419|V|
+sAraioses||BR||-289|-4190|V|
+sArantangi||IN||1017|7899|V|
+sArawa||PG||-623|15557|V|
+sArcos||BR||-2028|-4554|V|
+sArkadag||TM||3807|5807|V|
+sArmação dos Búzios||BR||-2275|-4188|V|
+sArnold||GB||5300|-113|V|
+sAroor||IN||987|7630|V|
+sArqalyq|arkalyk|KZ||5025|6690|V|
+sArrah||CI||667|-397|V|
+sArris||DZ||3526|635|V|
+sArucas||ES||2812|-1552|V|
+sArys||KZ||4243|6881|V|
+sAs Sadd||QA||2529|5150|V|
+sAs Satwah||AE||2522|5527|V|
+sAsaita||ET||1157|4144|V|
+sAscoli Piceno||IT||4285|1357|V|
+sAshta||IN|Maharaştra|1695|7441|V|
+sAssin Foso||GH||570|-165|V|
+sAssis Chateaubriand||BR||-2442|-5352|V|
+sAstara||IR||3843|4887|V|
+sAt Tarif||EG||2574|3264|V|
+sAtalaia||BR||-950|-3602|V|
+sAtaq||YE||1454|4683|V|
+sAthiyannur||IN||839|7706|V|
+sAtlantic City||US||3936|-7442|V|
+sAttingal||IN||870|7682|V|
+sAuburn||AU||-3385|15103|V|
+sAurich||DE||5347|748|V|
+sAusa||IN||1825|7650|V|
+sAuxerre||FR||4780|357|V|
+sAvdiyivka||UA||4814|3775|V|
+sAventura||US||2596|-8014|V|
+sAvezzano||IT||4203|1343|V|
+sAvondale||US|Illinois|4194|-8771|V|
+sAwash||ET||899|4017|V|
+sAweil||SS||876|2739|V|
+sAzilal||MA||3196|-657|V|
+sKuneytire|al qunaytirah;quneitra|SY||3313|3582|V|
+sMuglad|al mijlad;mujlad|SD||1103|2773|V|
+sÁlimos||GR||3791|2372|V|
+sA Yun Pa||VN||1340|10844|U|
+sAbay||KZ|Karagandı Eyaleti|4964|7287|U|
+sAbbiategrasso||IT||4540|892|U|
+sAberdare||GB||5171|-345|U|
+sAbinsk||RU||4487|3816|U|
+sAbiy Adi||ET||1356|3897|U|
+sAbomsa||ET||998|3998|U|
+sAbrantes||ES||4038|-373|U|
+sAbu Suweir-el-Mahatta||EG||3057|3211|U|
+sAbucay||PH||1473|12053|U|
+sAccrington||GB||5375|-236|U|
+sAchim||DE||5301|903|U|
+sAcornhoek||ZA||-2459|3109|U|
+sActopan||MX||2027|-9894|U|
+sAd Dilam||SA||2399|4716|U|
+sAdamantina||BR||-2169|-5107|U|
+sAdelanto||US||3458|-11741|U|
+sAdirampattinam||IN||1034|7938|U|
+sAdrano||IT||3766|1483|U|
+sAfak||IQ||3206|4525|U|
+sAfonso Cláudio||BR||-2007|-4112|U|
+sAfurada de Baixo||PT||4114|-865|U|
+sAgen||FR||4420|62|U|
+sAglipay||PH||1649|12164|U|
+sAgrigento||IT||3731|1358|U|
+sAguaí||BR||-2206|-4698|U|
+sAguilares||AR||-2743|-6561|U|
+sAhmedgarh||IN||3068|7583|U|
+sAhouanou||CI||551|-486|U|
+sAhrensburg||DE||5368|1024|U|
+sAhuachapán||SV||1392|-8984|U|
+sAhwiaa||GH|Ashanti Bölgesi|676|-159|U|
+sAiken||US||3356|-8172|U|
+sAin Benian||DZ||3680|292|U|
+sAin Bessem||DZ||3629|367|U|
+sAin Kercha||DZ||3592|670|U|
+sAin Merane||DZ||3616|97|U|
+sAin Smara||DZ||3627|650|U|
+sAin Taoujdat||MA||3394|-521|U|
+sAin Taya||DZ||3679|329|U|
+sAin el Bell||DZ||3434|322|U|
+sAin el Melh||DZ||3484|416|U|
+sAirmadidi||ID||143|12498|U|
+sAjanur||IN||1234|7509|U|
+sAjka||HU||4710|1756|U|
+sAkatsi||GH||613|80|U|
+sAkatsuka||JP||3578|13964|U|
+sAki-takata||JP||3467|13268|U|
+sAkonolinga||CM||377|1225|U|
+sAksay|aqsay|KZ||5117|5300|U|
+sAkwatia||GH||604|-81|U|
+sAkçakale||TR|Şanlıurfa|3671|3895|U|
+sAkçakoca||TR|Düzce|4109|3112|U|
+sAl Abyar||LY||3219|2060|U|
+sAl Basaliyah Bahri||EG||2515|3272|U|
+sAl Burayj||PS||3144|3440|U|
+sAl Burayqah||LY||3041|1957|U|
+sAl Hawatah||SD||1342|3463|U|
+sAl Mahawil||IQ||3266|4441|U|
+sAl Mahmudiyah||EG||3118|3052|U|
+sAl Mithnab||SA||2586|4422|U|
+sAl Qantarah||EG||3086|3231|U|
+sAl Qaryatayn||SY||3423|3724|U|
+sAl Waqf||EG||2609|3242|U|
+sAl-'Ula||SA||2661|3792|U|
+sAl-Faw||SD||1411|3409|U|
+sAlabaster||US||3324|-8682|U|
+sAlam Damai||MY||306|10174|U|
+sAlaminos||PH|Laguna|1406|12125|U|
+sAlamogordo||US||3290|-10596|U|
+sAlankod||IN||1075|7603|U|
+sAlbany||AU||-3503|11788|U|
+sAlcabideche||PT||3873|-941|U|
+sAlcázar de San Juan||ES||3939|-321|U|
+sAldaia||ES||3947|-46|U|
+sAlençon||FR||4843|9|U|
+sAlghero||IT||4056|832|U|
+sAlgonquin||US||4217|-8829|U|
+sAlhaurín de la Torre||ES||3666|-456|U|
+sAliaga||PH||1550|12084|U|
+sAlindao||CF||503|2121|U|
+sAlipur||PK|Pencap Eyaleti|2938|7091|U|
+sAllanridge||ZA||-2775|2664|U|
+sAllapuram||IN||1290|7913|U|
+sAlmada||PT||3868|-916|U|
+sAlmeirim||BR||-152|-5258|U|
+sAlmendralejo||ES||3868|-641|U|
+sAlmora||IN||2960|7966|U|
+sAlvalade||PT||3875|-914|U|
+sAlém Paraíba||BR||-2189|-4270|U|
+sAmbad||IN||1961|7579|U|
+sAmbasamudram||IN||871|7745|U|
+sAmbato Boeny||MG||-1647|4672|U|
+sAmbatolampy||MG||-1938|4742|U|
+sAmbodimanga II||MG||-1727|4917|U|
+sAmecameca||MX||1912|-9877|U|
+sAmir Kola||IR||3660|5267|U|
+sAmla||IN||2192|7813|U|
+sAmlai||IN||2320|8158|U|
+sAmlapura||ID||-845|11562|U|
+sAmlapura city||ID||-845|11561|U|
+sAmli||IN||2028|7302|U|
+sAmnat Charoen||TH||1586|10463|U|
+sAmparafaravola||MG||-1759|4822|U|
+sAmérico Brasiliense||BR||-2172|-4810|U|
+sAnapu||BR||-347|-5120|U|
+sAnbyon-up|anbyon|KP||3904|12752|U|
+sAncien-Prozi||CI||767|-697|U|
+sAndernach||DE||5043|740|U|
+sAndover||US|Minnesota|4523|-9329|U|
+sAnfu||CN|Kansu|3497|10563|U|
+sAngamali||IN||1019|7639|U|
+sAngri||IT||4074|1457|U|
+sAnlan||CN||2925|10659|U|
+sAnloga||GH||579|90|U|
+sAnnex||CA||4367|-7940|U|
+sAnsbach||DE||4930|1059|U|
+sAnserma||CO||533|-7579|U|
+sAnta||IN||2515|7630|U|
+sAntiguo Cuscatlán||SV||1366|-8925|U|
+sAntsohimbondrona||MG||-1308|4885|U|
+sAnupgarh||IN||2919|7321|U|
+sAnwen||CN|Çongçing|2868|10676|U|
+sAoji-ri||KP||4252|13040|U|
+sAosta||IT||4574|732|U|
+sAp Long Thanh||VN||1076|10527|U|
+sAparecida||BR|São Paulo|-2285|-4523|U|
+sApóstoles||AR||-2791|-5575|U|
+sAq Qala||IR||3701|5446|U|
+sAr-Rawdah||EG||3132|3176|U|
+sAragua de Barcelona||VE||946|-6483|U|
+sAraguatins||BR||-565|-4811|U|
+sAral||KZ||4680|6166|U|
+sAranda de Duero||ES||4167|-369|U|
+sAraçoiaba da Serra||BR||-2351|-4761|U|
+sAraçuaí||BR||-1685|-4207|U|
+sArcola East||CA||5043|-10454|U|
+sArcos de la Frontera||ES||3675|-581|U|
+sArendal||NO||5846|877|U|
+sArfoud||MA||3144|-423|U|
+sArgyroúpoli||GR||3791|2375|U|
+sArima||TT||1064|-6128|U|
+sAroa||VE||1044|-6889|U|
+sArraial do Cabo||BR||-2297|-4203|U|
+sArrecifes||AR||-3406|-6010|U|
+sArrentela||PT||3862|-910|U|
+sArroyomolinos||ES||4027|-392|U|
+sArshyntseve||UA||4530|3643|U|
+sArtyomovski|artemovskiy;artyomovsky|RU||5735|6187|U|
+sArzano||IT||4091|1427|U|
+sAs Suki||SD||1332|3388|U|
+sAsakuchi||JP||3453|13360|U|
+sAsbe Teferi||ET||909|4087|U|
+sAsilah||MA||3547|-603|U|
+sAsprópyrgos||GR||3806|2359|U|
+sAston||GB||5250|-188|U|
+sAtami||JP||3509|13905|U|
+sAtamurat|kerki|TM||3784|6521|U|
+sAtar||MR||2052|-1305|U|
+sAtbasar||KZ||5181|6836|U|
+sAtebubu||GH||776|-98|U|
+sAthis-Mons||FR||4871|239|U|
+sAtmakur||IN|Andhra Pradeş|1588|7859|U|
+sAuderghem||BE||5082|443|U|
+sAugusta||IT||3724|1522|U|
+sAungban||MM||2066|9663|U|
+sAurillac||FR||4493|244|U|
+sAvvocata||IT||4085|1424|U|
+sAwa||JP||3409|13428|U|
+sAwlad Saqr||EG||3093|3170|U|
+sAwoshi||GH||558|-28|U|
+sAya Nagar||IN||2847|7713|U|
+sAyabe||JP||3530|13525|U|
+sAyagöz||KZ||4796|8043|U|
+sAykel||ET||1255|3707|U|
+sAymanam||IN||961|7650|U|
+sAznakayevo||RU||5486|5308|U|
+sAzogues||EC||-274|-7885|U|
+sAzuqueca de Henares||ES||4057|-327|U|
+sAzzaba||DZ||3674|711|U|
+sAşa|asha|RU||5500|5725|U|
+sL'Aquila|aquila|IT||4235|1340|U|
+sÁgioi Anárgyroi||GR||3803|2372|U|
+sÁgua Boa||BR|Mato Grosso|-1405|-5216|U|
+sÁguilas||ES||3741|-158|U|
+sÁno Liósia||GR||3808|2370|U|
+sÅkersberga||SE||5948|1830|U|
+sAarschot||BE||5099|484|T|
+sAbala||ET||1423|3700|T|
+sAbalak||NE||1545|628|T|
+sAbarkuh||IR||3113|5328|T|
+sAbasolo||MX|Guanajuato|2045|-10153|T|
+sAbbeville||FR||5011|184|T|
+sAberdeen||US|Güney Dakota|4546|-9849|T|
+sAbqaiq||SA||2593|4967|T|
+sAcatzingo||MX||1898|-9778|T|
+sAchern||DE||4863|808|T|
+sAcocks Green||GB||5245|-182|T|
+sAd Dujayl||IQ||3385|4423|T|
+sAd-Dindar||SD|Sennar Eyaleti|1333|3409|T|
+sAdampur||IN|Haryana|2928|7547|T|
+sAddanki||IN||1581|7997|T|
+sAdichanallur||IN||888|7672|T|
+sAdrogué||AR||-3480|-5838|T|
+sAdur||IN||916|7673|T|
+sAfzalgarh||IN||2939|7867|T|
+sAfzalpur||IN||1720|7636|T|
+sAgawam||US||4207|-7261|T|
+sAgincourt North||CA||4380|-7928|T|
+sAgoo||PH||1608|12010|T|
+sAgua Caliente||US||3832|-12249|T|
+sAgui||JP||3493|13691|T|
+sAgía Varvára||GR||3799|2366|T|
+sAgüimes||ES||2791|-1545|T|
+sAhmed Bel Hadj||DZ||3680|761|T|
+sAimorés||BR||-1950|-4106|T|
+sAin Abid||DZ||3623|694|T|
+sAin Arnat||DZ||3619|531|T|
+sAin Attig||MA||3389|-697|T|
+sAin el Hadjel||DZ||3567|388|T|
+sAin el Hammam||DZ||3656|431|T|
+sAioi||JP||3480|13447|T|
+sAirport||US||2134|-15793|T|
+sAiud||RO||4631|2372|T|
+sAix-les-Bains||FR||4569|591|T|
+sAjab Shir||IR||3748|4589|T|
+sAjalpan||MX||1838|-9726|T|
+sAkesalayi||CN||3717|7969|T|
+sAklera||IN||2441|7657|T|
+sAkora Khattak||PK||3400|7213|T|
+sAkouda||TN||3587|1057|T|
+sAksu||KZ|Türkistan Eyaleti|4242|6983|T|
+sAkyurt||TR|Ankara|4014|3309|T|
+sAl Asabi'ah||LY||3203|1287|T|
+sAl Awwamiyah||SA||2659|4998|T|
+sAl Fulah||SD|Güney Kordofan Eyaleti|1173|2836|T|
+sAl Furjan||AE||2503|5515|T|
+sAl Hamidiyah||AE||2540|5553|T|
+sAl Idwah||EG||2870|3077|T|
+sAl Khurmah||SA||2191|4203|T|
+sAl Malikiyah||SY||3718|4214|T|
+sAl Wakrah||QA||2517|5160|T|
+sAl-'Alam||IQ||3471|4370|T|
+sAl-Qutaynah||SD||1473|3227|T|
+sAlaca||TR|Çorum|4017|3484|T|
+sAlagoa Grande||BR||-704|-3563|T|
+sAlandi||IN||1868|7390|T|
+sAlangulam||IN||886|7750|T|
+sAlaquàs||ES||3946|-46|T|
+sAlattur||IN||1065|7653|T|
+sAlbania||CO||1116|-7259|T|
+sAlbano Laziale||IT||4173|1266|T|
+sAlbertslund||DK||5566|1236|T|
+sAldoar||PT||4117|-867|T|
+sAldridge||GB||5261|-192|T|
+sAlegre||BR||-2076|-4153|T|
+sAleksandrovskoye||RU|Stavropol Krayı|4471|4300|T|
+sAleshtar||IR||3386|4826|T|
+sAlexânia||BR||-1608|-4851|T|
+sAleysk||RU||5250|8277|T|
+sAlfornelos||PT||3876|-921|T|
+sAlgemesí||ES||3919|-44|T|
+sAli||IN||2852|7731|T|
+sAlice Springs||AU||-2370|13388|T|
+sAliganj||IN||2749|7917|T|
+sAlingsås||SE||5793|1253|T|
+sAlirajpur||IN||2230|7436|T|
+sAllen||AR||-3898|-6783|T|
+sAllen Park||US||4226|-8321|T|
+sAllerød||DK||5587|1236|T|
+sAllston||US||4236|-7113|T|
+sAlma||CA||4855|-7165|T|
+sAlmassora||ES||3995|-6|T|
+sAlmonte||ES||3726|-652|T|
+sAlmozara||ES||4166|-90|T|
+sAlmuñécar||ES||3673|-369|T|
+sAlsórákos||HU||4753|1912|T|
+sAltglienicke||DE||5241|1354|T|
+sAlto Alegre do Pindaré||BR||-367|-4585|T|
+sAlton||US|Illinois|3889|-9018|T|
+sAltona-Altstadt||DE||5355|995|T|
+sAltona-Nord||DE||5356|994|T|
+sAltstadt Sud||DE||5093|696|T|
+sAltınşehir||TR|Adıyaman|3774|3823|T|
+sAlushta||UA||4468|3441|T|
+sAlvin||US||2942|-9524|T|
+sAmandelbult||ZA||-2482|2730|T|
+sAmarpur||IN|Bihar|2504|8690|T|
+sAmba Giorgis||ET||1277|3762|T|
+sAmballur||IN||1043|7626|T|
+sAmbikapuram||IN||1079|7665|T|
+sAmbodifotatra||MG||-1698|4985|T|
+sAmdjarass||TD||1607|2284|T|
+sAmerican Fork||US||4038|-11180|T|
+sAmin'yevo||RU||5570|3747|T|
+sAmirdzhan||AZ||4043|4998|T|
+sAmizour||DZ||3664|490|T|
+sAmmi Moussa||DZ||3587|111|T|
+sAmphoe Sikhiu||TH||1490|10171|T|
+sAmuda||SY||3710|4093|T|
+sAn Trach||VN||907|10540|T|
+sAnagé||BR||-1461|-4114|T|
+sAnah||IQ||3437|4198|T|
+sAnaime||CO||440|-7544|T|
+sAnajatuba||BR||-326|-4462|T|
+sAnajás||BR||-99|-4994|T|
+sAnchieta||BR|Espírito Santo|-2081|-4065|T|
+sAnderson||US|Güney Karolina|3450|-8265|T|
+sAndipalayam||IN||1109|7731|T|
+sAndippatti||IN||1000|7762|T|
+sAnew||TM||3789|5852|T|
+sAnhua||CN||3351|10505|T|
+sAnjad||IN||2204|7506|T|
+sAnjozorobe||MG||-1840|4787|T|
+sAnkazoabo||MG||-2228|4452|T|
+sAnkazobe||MG||-1832|4712|T|
+sAnnemasse||FR||4619|624|T|
+sAnnigeri||IN||1543|7543|T|
+sAnnino||RU|Moskova|5558|3760|T|
+sAnnino||RU|Moskova|5558|3726|T|
+sAns||BE||5066|552|T|
+sAnuppanadi||IN||990|7814|T|
+sAnupshahr||IN||2836|7827|T|
+sAnyinam||GH||638|-55|T|
+sAoto||JP||3575|13985|T|
+sApan||MX||1971|-9845|T|
+sAparecida do Taboado||BR||-2009|-5109|T|
+sApaseo el Alto||MX||2046|-10062|T|
+sApaseo el Grande||MX||2055|-10069|T|
+sAplahoué||BJ||693|168|T|
+sAr Rudayyif||TN||3438|816|T|
+sAracoiaba||BR|Ceará|-437|-3881|T|
+sArad||IL||3126|3521|T|
+sArai||JP|Niigata|3700|13823|T|
+sAraklı||TR|Trabzon|4094|4006|T|
+sArame||BR||-489|-4600|T|
+sArangaon||IN||1903|7471|T|
+sArapoti||BR||-2416|-4983|T|
+sArari||BR||-345|-4478|T|
+sAravaca||ES||4046|-378|T|
+sArcos||ES||4042|-362|T|
+sArenillas||EC||-355|-8007|T|
+sAreraj||IN||2655|8468|T|
+sArgun||RU||4329|4587|T|
+sArida||JP||3408|13512|T|
+sAriguaní||CO||1025|-7400|T|
+sAringay||PH||1639|12035|T|
+sAripuanã||BR||-1018|-5945|T|
+sArivonimamo||MG||-1902|4718|T|
+sAriyalur||IN||1114|7908|T|
+sAriyankuppam||IN||1190|7981|T|
+sArizona||HN||1563|-8732|T|
+sArlon|aarlen|BE||4968|582|T|
+sArmavir||AM||4016|4404|T|
+sArmentières||FR||5069|288|T|
+sArnstadt||DE||5084|1095|T|
+sAron||IN||2438|7742|T|
+sArteixo||ES||4330|-851|T|
+sArtvin||TR||4118|4182|T|
+sArumuganeri||IN||857|7809|T|
+sArvayheer|arvaikheer|MN||4626|10278|T|
+sAs Sanamayn||SY||3307|3618|T|
+sAs Sarw||EG||3124|3165|T|
+sAs Sultah al Jadidah||QA||2526|5151|T|
+sAsandh||IN||2952|7661|T|
+sAschersleben||DE||5176|1146|T|
+sAserrí||CR||986|-8409|T|
+sAsh Shaykh Zuwayd||EG||3122|3411|T|
+sAsheboro||US||3571|-7981|T|
+sAshford||GB|Surrey|5143|-46|T|
+sAshington||GB||5518|-156|T|
+sAshmont||US||4228|-7107|T|
+sAshton in Makerfield||GB||5348|-265|T|
+sAsino||RU||5700|8616|T|
+sAso||JP||3294|13108|T|
+sAsparuhovo||BG||4318|2789|T|
+sAsse||BE||5091|420|T|
+sAstorga||BR||-2323|-5167|T|
+sAt'aye||ET||1035|3994|T|
+sAtamaría||ES||3760|-81|T|
+sAtarut||PS||3187|3522|T|
+sAtascadero||US||3549|-12067|T|
+sAtaşehir||TR|İzmir|3849|2706|T|
+sAtfih||EG||2941|3125|T|
+sAth||BE||5063|378|T|
+sAtholi||IN||1139|7576|T|
+sAti||TD||1321|1834|T|
+sAtimonan||PH||1400|12192|T|
+sAtkarsk||RU||5188|4501|T|
+sAtotonilco el Alto||MX||2055|-10251|T|
+sAtronie||GH||715|-240|T|
+sAtwater||US||3735|-12061|T|
+sAuburn||US|New York|4293|-7657|T|
+sAugustów||PL||5384|2298|T|
+sAustintown||US||4110|-8076|T|
+sAvanigadda||IN||1602|8092|T|
+sAvinashi||IN||1119|7727|T|
+sAvola||IT||3691|1514|T|
+sAvondale||NZ||-3688|17470|T|
+sAwara||JP||3622|13619|T|
+sAyakudi||IN||1045|7755|T|
+sAyancheri||IN||1163|7567|T|
+sAyorou|ayerou|NE||1473|92|T|
+sAyoun El Atrous||MR||1666|-961|T|
+sAyutuxtepeque||SV||1374|-8920|T|
+sAz Zabadani||SY||3372|3610|T|
+sAz Zahiriyah||PS||3141|3497|T|
+sAz Zahra||LY||3268|1287|T|
+sAz Zarqa||EG||3121|3164|T|
+sAzazga||DZ||3674|437|T|
+sAzhiyur||IN||1169|7556|T|
+sAzhoor||IN||864|7680|T|
+sEl Vecih|al wajh;al wajh governorate|SA||2623|3646|T|
+sTafile|at tafilah;tafilah|JO||3084|3560|T|
+sÁgua Preta||BR||-871|-3553|T|
+sÁguas Santas||PT||4121|-858|T|
+sÁlvares Machado||BR||-2208|-5147|T|
+sAalsmeer||NL||5226|476|S|
+sAarau||CH||4739|804|S|
+sAbaeté||BR||-1916|-4545|S|
+sAbay||KZ|Türkistan Eyaleti|4135|6895|S|
+sAbdanan||IR||3299|4742|S|
+sAbderafi||ET||1373|3645|S|
+sAbim||UG||270|3368|S|
+sAbong Mbang||CM||398|1318|S|
+sAbou el Hassan||DZ||3642|120|S|
+sAbu||IN||2459|7272|S|
+sAbu Zabad||SD||1235|2925|S|
+sAcajutla||SV||1359|-8983|S|
+sAchères||FR||4896|207|S|
+sAci Catena||IT||3761|1514|S|
+sAcreúna||BR||-1740|-5038|S|
+sAcworth||US||3407|-8468|S|
+sAd Dana||SY||3621|3677|S|
+sAd Darbasiyah||SY||3707|4065|S|
+sAdanattutekkumuri Kizhakku||IN||908|7651|S|
+sAdebaye||ET||1420|3676|S|
+sAdiaké||CI||529|-330|S|
+sAdjaouèrè||BJ||700|261|S|
+sAdjarra||BJ||653|267|S|
+sAdra||ES||3675|-302|S|
+sAdra||IN||2350|8668|S|
+sAdre||TD||1347|2220|S|
+sAgats||ID||-555|13814|S|
+sAgde||FR||4331|348|S|
+sAghajari||IR||3070|4983|S|
+sAghsu||AZ||4057|4840|S|
+sAgincourt South-Malvern West||CA||4379|-7927|S|
+sAglantziá||CY||3515|3340|S|
+sAgrestina||BR||-846|-3594|S|
+sAguada de Pasajeros||CU||2239|-8085|S|
+sAguie||NE||1351|778|S|
+sAguilares||SV||1396|-8919|S|
+sAh Lel||MM||1692|9606|S|
+sAhfir||MA||3495|-210|S|
+sAhmadpur Sial||PK||3068|7174|S|
+sAhraura||IN||2502|8303|S|
+sAjim||TN||3373|1076|S|
+sAkaike||JP||3369|13077|S|
+sAkaltara||IN||2202|8243|S|
+sAkdağmadeni||TR|Yozgat|3966|3588|S|
+sAkune||JP||3202|13020|S|
+sAkyazı||TR|Sakarya|4068|3062|S|
+sAl Bayadiyah||EG||2566|3264|S|
+sAl Fintas||KW||2917|4812|S|
+sAl Ghurayfah||LY||2652|1301|S|
+sAl Hirak||SY||3275|3631|S|
+sAl Jazeera Aba||SD||1332|3261|S|
+sAl Jumum||SA||2162|3970|S|
+sAl Kiswah||SY||3336|3624|S|
+sAl Mash'iliyah||SA||1776|4447|S|
+sAl Mishkhab||IQ||3180|4449|S|
+sAl Qassasin||EG||3056|3193|S|
+sAl Qubbah||LY||3276|2224|S|
+sAl Qusayr||EG||2611|3428|S|
+sAl Waheda||AE||2529|5534|S|
+sAl Wasl||AE||2520|5526|S|
+sAl-Barka||PH||649|12218|S|
+sAlamaiti||CN||3858|7748|S|
+sAlba||IT||4470|803|S|
+sAlbertville||US|Alabama|3427|-8621|S|
+sAlboraya||ES||3950|-35|S|
+sAlcalá la Real||ES||3746|-392|S|
+sAlcobaça||BR||-1752|-3920|S|
+sAldan||RU||5861|12540|S|
+sAldeias Altas||BR||-463|-4347|S|
+sAleksotas||LT||5488|2391|S|
+sAlem Ketema||ET||1008|3903|S|
+sAlem T'ena||ET||830|3895|S|
+sAlfreton||GB||5310|-138|S|
+sAlfter||DE||5073|702|S|
+sAlhandra||BR||-744|-3491|S|
+sAlhaurín el Grande||ES||3664|-469|S|
+sAli Shahr||IR||2893|5107|S|
+sAllada||BJ||667|215|S|
+sAllauch||FR||4334|548|S|
+sAllende||MX|Veracruz|1815|-9439|S|
+sAlliance||US|Ohio|4092|-8111|S|
+sAllison Park||US||4056|-7996|S|
+sAlmansa||ES||3887|-110|S|
+sAlmenara||ES|Madrid|4047|-369|S|
+sAlmendrales||ES||4038|-370|S|
+sAlot||IN||2376|7556|S|
+sAlotenango||GT||1449|-9080|S|
+sAlta Floresta d'Oeste||BR||-1197|-6195|S|
+sAlta Vista||CA||4539|-7566|S|
+sAltea||ES||3860|-5|S|
+sAlto Alegre do Maranhão||BR||-421|-4445|S|
+sAluva||IN||1011|7635|S|
+sAlvarado||MX||1877|-9576|S|
+sAlwaye||IN||1011|7635|S|
+sAmbam||CM||238|1128|S|
+sAmbohidratrimo||MG||-1882|4743|S|
+sAmersham||GB||5167|-62|S|
+sAmmanford||GB||5179|-399|S|
+sAmpahana||MG||-1475|5022|S|
+sAmélia Rodrigues||BR||-1240|-3876|S|
+sAn Muileann gCearr||IE||5352|-734|S|
+sAn Nasiriyah||EG||2721|3120|S|
+sAn Nimas||SA||1915|4212|S|
+sAn Nubariyah||EG||3067|3007|S|
+sAnak Bukit||SG||134|10377|S|
+sAnaka||UG||260|3195|S|
+sAnastácio||BR||-2048|-5581|S|
+sAncharakandy||IN||1188|7549|S|
+sAndenne||BE||5049|510|S|
+sAndol||IN||1781|7808|S|
+sAndrychów||PL||4985|1934|S|
+sAngatuba||BR||-2349|-4841|S|
+sAnklesvar INA||IN||2162|7303|S|
+sAnkola||IN||1466|7430|S|
+sAnnaberg-Buchholz||DE||5058|1301|S|
+sAnnecy-le-Vieux||FR||4592|614|S|
+sAnniston||US||3366|-8583|S|
+sAnping||CN||3096|10935|S|
+sAnthem||US||3387|-11215|S|
+sAoulef||DZ||2697|108|S|
+sAp Ho Phong||VN||923|10542|S|
+sAp Phuoc Tinh||VN||1040|10718|S|
+sApas||PH||1034|12390|S|
+sApiaí||BR||-2451|-4884|S|
+sAplerbeck||DE||5148|755|S|
+sApolda||DE||5103|1152|S|
+sApuí||BR||-720|-5989|S|
+sAqrah||IQ||3676|4389|S|
+sAr Ram wa Dahiyat al Barid||PS||3185|3523|S|
+sAr Riyad||EG||3124|3095|S|
+sAr Rutbah|ar rutba|IQ||3304|4029|S|
+sAr Ruways||AE||2411|5273|S|
+sAra Ali||ET||597|4103|S|
+sAra-'Ar'ara||IL||3250|3509|S|
+sAradíppou||CY||3495|3359|S|
+sAramboli||IN||825|7752|S|
+sArandelovac||RS||4431|2056|S|
+sArapiles||ES||4043|-371|S|
+sArauco||CL||-3725|-7332|S|
+sAraya||VE||1058|-6426|S|
+sAraçariguama||BR||-2344|-4706|S|
+sArbroath||GB||5656|-259|S|
+sArcos de Valdevez||PT||4185|-842|S|
+sArdahan||TR||4111|4270|S|
+sArdmore||US|Oklahoma|3417|-9714|S|
+sAreia||BR||-696|-3569|S|
+sAreia Branca||BR|Rio Grande do Norte|-496|-3714|S|
+sArerti||ET||1395|4067|S|
+sArgüelles||ES||4043|-372|S|
+sArhribs||DZ||3679|431|S|
+sAriyallur||IN||1108|7585|S|
+sArmidale||AU||-3050|15167|S|
+sArmilla||ES||3714|-363|S|
+sArmyansk||UA||4611|3369|S|
+sArnold||US|Maryland|3903|-7650|S|
+sArnold||US|Missouri|3843|-9038|S|
+sArrasate / Mondragón||ES||4306|-249|S|
+sArriaga||MX||1624|-9390|S|
+sArroio do Meio||BR||-2940|-5194|S|
+sArtaşat|artashat|AM||3995|4455|S|
+sArtémida||GR||3797|2400|S|
+sAs Siba'iyah||EG||2519|3268|S|
+sAsagayakita||JP||3571|13964|S|
+sAshburton||NZ||-4390|17173|S|
+sAshfield||AU||-3389|15112|S|
+sAshkhaneh||IR||3756|5692|S|
+sAshland||US|Kaliforniya|3769|-12211|S|
+sAsia||PH||955|12252|S|
+sAsifabad||IN||1936|7928|S|
+sAsika||IN||1961|8466|S|
+sAssab||ER||1301|4274|S|
+sAssaré||BR||-687|-3988|S|
+sAssemini||IT||3929|900|S|
+sAssendelft||NL||5247|474|S|
+sAssomada||CV||1510|-2368|S|
+sAt Taraf||SA||2536|4973|S|
+sAth Thumamah Khamsun||QA||2522|5155|S|
+sAth Thumamah Sab'ah wa Arba'un||QA||2524|5156|S|
+sAth Thumamah Sittah wa Arba'un||QA||2523|5154|S|
+sAthens||US|Ohio|3933|-8210|S|
+sAthens||US|Alabama|3480|-8697|S|
+sAtherton||GB||5352|-249|S|
+sAthlone||IE||5342|-794|S|
+sAtlacomulco de Fabela||MX||1980|-9988|S|
+sAtoyac de Álvarez||MX||1721|-10043|S|
+sAttendorn||DE||5113|790|S|
+sAttimarappatti||IN||874|7811|S|
+sAuburn||US|Maine|4410|-7023|S|
+sAuburn Hills||US||4269|-8323|S|
+sAuch||FR||4365|59|S|
+sAuerbach||DE|Saksonya|5051|1240|S|
+sAurora||BR|Ceará|-694|-3897|S|
+sAurora do Pará||BR||-213|-4756|S|
+sAustin||US|Minnesota|4367|-9297|S|
+sAvellaneda||AR|Santa Fe eyaleti|-2912|-5966|S|
+sAvilala||IN||1361|7942|S|
+sAvon||US|Ohio|4145|-8204|S|
+sAvon Lake||US||4151|-8203|S|
+sAwati||CN||3861|7740|S|
+sAwgu||NG||607|748|S|
+sAyala Alabang||PH||1441|12102|S|
+sAyana||ET||988|3662|S|
+sAyanavelikulangara Vadakku||IN||904|7652|S|
+sAyaviri||PE||-1489|-7059|S|
+sAzambuja||PT||3907|-887|S|
+sAzhikkod||IN||1192|7534|S|
+sAzla||MA||3555|-524|S|
+sAğdaş||AZ||4065|4747|S|
+sCamabatela|ambaca|AO||-819|1537|S|
+sEl Cehre|al jahra;al jahrah|KW||2934|4766|S|
+sEl Karak|karak city;al karak|JO||3116|3576|S|
+sEs Suleyil|as sulayyil;as sulayyil governorate|SA||2046|4558|S|
+sSaint-Laurent-du-Maroni|albina|GF||550|-5403|S|
+sÁlamo||MX||2091|-9768|S|
+sÁrgos||GR||3763|2273|S|
+sÁrta||GR||3916|2099|S|
+sÄngelholm||SE||5624|1286|S|
+sA Estrada||ES||4269|-849|R|
+sAalten||NL||5192|658|R|
+sAalter||BE||5109|345|R|
+sAb Pakhsh||IR||2936|5107|R|
+sAbadia de Goiás||BR||-1676|-4944|R|
+sAbano Terme||IT||4536|1179|R|
+sAbasan al Kabirah||PS||3132|3434|R|
+sAbaza||RU||5265|9009|R|
+sAbba||CF||533|1515|R|
+sAbdulino||RU||5369|5366|R|
+sAberystwyth||GB||5242|-408|R|
+sAboisso Comoé||CI||574|-340|R|
+sAbrama||IN||2086|7291|R|
+sAbrisham||IR||3256|5157|R|
+sAbu Hayl||AE||2528|5533|R|
+sAbu Tisht||EG||2612|3210|R|
+sAbuko||GM||1340|-1666|R|
+sAburi||GH||585|-17|R|
+sAbyei||SD||960|2843|R|
+sAcajete||MX||1911|-9795|R|
+sAcaponeta||MX||2249|-10536|R|
+sAcatlán de Osorio||MX||1820|-9805|R|
+sAchampet||IN||1640|7864|R|
+sAchhnera||IN||2718|7776|R|
+sAchocalla||BO||-1657|-6815|R|
+sAcquaviva delle Fonti||IT||4090|1684|R|
+sActon||US|Massachusetts|4249|-7143|R|
+sAdampur||IN|Pencap|3143|7571|R|
+sAdelaide city centre||AU||-3493|13860|R|
+sAdelfas||ES||4040|-367|R|
+sAdh Dhayd||AE||2529|5588|R|
+sAdis Alem||ET||903|3840|R|
+sAdis K'idame||ET||1108|3688|R|
+sAdlershof||DE||5244|1355|R|
+sAdrian||US||4190|-8404|R|
+sAdwick le Street||GB||5357|-118|R|
+sAffton||US||3855|-9033|R|
+sAfipskiy||RU||4490|3884|R|
+sAfrânio||BR||-852|-4100|R|
+sAgidel||RU||5591|5393|R|
+sAgoura||US||3414|-11874|R|
+sAgoura Hills||US||3414|-11877|R|
+sAgourai||MA||3363|-558|R|
+sAgryz||RU||5652|5299|R|
+sAguadas||CO||561|-7546|R|
+sAguaytía||PE||-904|-7551|R|
+sAhigbé Koffikro||CI||541|-338|R|
+sAhiwara||IN||2136|8142|R|
+sAhwiaa||GH|Ashanti Bölgesi|690|-165|R|
+sAichach||DE||4846|1113|R|
+sAistala||IN||2318|8858|R|
+sAizu-misato Machi||JP||3741|13981|R|
+sAjiki||JP||3583|14023|R|
+sAjnala||IN||3184|7476|R|
+sAkbarpur||IN|Uttar Pradeş|2638|7995|R|
+sAkhnur||IN||3290|7473|R|
+sAkhtyrskiy||RU||4485|3830|R|
+sAkureyri|akureyi|IS||6568|-1809|R|
+sAl Aqiq||SA|El Baha Bölgesi|2065|4142|R|
+sAl Aqiq||SA|El Baha Bölgesi|2027|4166|R|
+sAl Bada'a||AE||2522|5527|R|
+sAl Brouj||MA||3250|-719|R|
+sAl Fuhays||JO||3200|3578|R|
+sAl Ghanim||QA||2528|5154|R|
+sAl Hammam||EG||3085|2939|R|
+sAl Hazm||YE||1616|4478|R|
+sAl Jurf||AE||2542|5551|R|
+sAl Khawr||QA||2568|5151|R|
+sAl Mahbulah||KW||2914|4813|R|
+sAl Murar al Qadim||AE||2528|5531|R|
+sAl Qararah||PS||3137|3434|R|
+sAl Qitena||SD||1486|3237|R|
+sAl-Fashaqah||SD||1440|3587|R|
+sAla Moana - Kaka'ako||US||2130|-15786|R|
+sAlagir||RU||4304|4422|R|
+sAlagoa Nova||BR||-707|-3576|R|
+sAlameda de Osuna||ES||4045|-359|R|
+sAlamo||US|Teksas|2618|-9812|R|
+sAlampalaiyam||IN||1136|7777|R|
+sAlang||IN||2140|7218|R|
+sAlangayam||IN||1262|7875|R|
+sAlaplı||TR|Zonguldak|4118|3139|R|
+sAlbany||US|Kaliforniya|3789|-12230|R|
+sAlbardón||AR||-3144|-6853|R|
+sAlbertville||FR||4567|639|R|
+sAlblasserdam||NL||5187|466|R|
+sAlcalde Díaz||PA||912|-7956|R|
+sAlcântara||BR||-240|-4442|R|
+sAlcântara||PT||3870|-917|R|
+sAlcúdia||ES||3985|312|R|
+sAldrich Bay||HK||2228|11422|R|
+sAleg||MR||1705|-1391|R|
+sAleksandrów Łódzki||PL||5182|1930|R|
+sAlfafar||ES||3942|-38|R|
+sAlfeld||DE||5198|982|R|
+sAlgete||ES||4060|-350|R|
+sAlgés||PT||3870|-923|R|
+sAlhama de Murcia||ES||3785|-143|R|
+sAli al Gharbi||IQ||3246|4669|R|
+sAlibag||IN||1865|7288|R|
+sAlice||US||2775|-9807|R|
+sAlice||ZA||-3279|2683|R|
+sAlipur||IN||2880|7713|R|
+sAljaraque||ES||3727|-702|R|
+sAllende||MX|Coahuila|2834|-10085|R|
+sAlliston||CA||4415|-7987|R|
+sAlloa||GB||5612|-379|R|
+sAllschwil||CH||4755|754|R|
+sAlmagro||ES|Madrid|4043|-369|R|
+sAlmoradí||ES||3811|-79|R|
+sAlong||IN||2817|9480|R|
+sAlor Gajah||MY||238|10221|R|
+sAlpinópolis||BR||-2086|-4639|R|
+sAlsip||US||4167|-8774|R|
+sAltamont||US||4221|-12174|R|
+sAltena||DE||5129|767|R|
+sAltepexi||MX||1837|-9730|R|
+sAltinho||BR||-849|-3606|R|
+sAlto Alegre||BR||290|-6150|R|
+sAlton||GB||5115|-97|R|
+sAltona Meadows||AU||-3788|14478|R|
+sAltotonga||MX||1977|-9725|R|
+sAltstadt Nord||DE||5094|696|R|
+sAltus||US||3464|-9933|R|
+sAltônia||BR||-2387|-5390|R|
+sAlzenau in Unterfranken||DE||5009|906|R|
+sAlzey||DE||4975|812|R|
+sAmaraji||BR||-838|-3545|R|
+sAmargadhi|dadeldhura|NP||2930|8058|R|
+sAmarpatan||IN||2431|8098|R|
+sAmerican Canyon||US||3817|-12226|R|
+sAmesbury||US||4286|-7093|R|
+sAmherst Center||US||4238|-7252|R|
+sAmlagora||IN||2285|8734|R|
+sAmmainaickanur||IN||1017|7791|R|
+sAmod||IN||2199|7287|R|
+sAmos||CA||4857|-7812|R|
+sAmpasimanolotra||MG||-1882|4907|R|
+sAmposta||ES|Tarragona İli|4071|58|R|
+sAmpthill||GB||5203|-50|R|
+sAmpére||BR||-2592|-5347|R|
+sAmsterdam||US||4294|-7419|R|
+sAmvrosiivka||UA||4779|3848|R|
+sAn Nasiriyah||LY||3263|1287|R|
+sAn-Najaylah||EG||3141|2658|R|
+sAnacortes||US||4851|-12261|R|
+sAnak||KP||3851|12549|R|
+sAnat al Qadimah||IQ||3447|4194|R|
+sAnbarabad||IR||2848|5785|R|
+sAncón||PA||896|-7955|R|
+sAndalucía||CO||417|-7617|R|
+sAnderanboukan||ML||1543|302|R|
+sAndirá||BR||-2305|-5023|R|
+sAndorra la Vella||AD||4251|152|R|
+sAndreyevskoye||RU||5555|3793|R|
+sAndritz||AT||4711|1542|R|
+sAngleton||US||2917|-9543|R|
+sAnicuns||BR||-1646|-4996|R|
+sAnju||CN||2999|10603|R|
+sAnklav||IN||2238|7300|R|
+sAnna||RU||5149|4042|R|
+sAnnonay||FR||4524|467|R|
+sAnnur||IN||1124|7711|R|
+sAnori||BR||-377|-6164|R|
+sAnsfelden||AT||4821|1429|R|
+sAnshing||IN||2004|7732|R|
+sAnsonia||US||4135|-7308|R|
+sAnthiyur||IN||1158|7759|R|
+sAntonina||BR||-2543|-4871|R|
+sAntrim||GB||5472|-621|R|
+sAnuppur||IN||2310|8169|R|
+sAoulouz||MA||3067|-818|R|
+sApam||GH||528|-75|R|
+sApatin||RS||4567|1898|R|
+sApengjiang||CN||2915|10874|R|
+sAquidabã||BR||-1028|-3702|R|
+sAragarças||BR||-1590|-5225|R|
+sArang||IN||2120|8197|R|
+sAranyaprathet||TH||1369|10250|R|
+sAraripe||BR||-721|-4014|R|
+sAraçoiaba||BR|Pernambuco|-779|-3509|R|
+sArbutus||US||3925|-7670|R|
+sArcelia||MX||1832|-10028|R|
+sArchena||ES||3812|-130|R|
+sArdon||RU||4318|4429|R|
+sAreeiro||PT||3874|-914|R|
+sAreia Branca||BR|Sergipe|-1076|-3732|R|
+sArele||CN|Sincan Uygur Özerk Bölgesi|3681|8167|R|
+sArese||IT||4555|908|R|
+sArewusitang||CN||4380|8152|R|
+sArgentan||FR||4874|-2|R|
+sAriel||IL||3211|3518|R|
+sArita||JP||3318|12990|R|
+sArix||CN||3676|8161|R|
+sArlington||US|Vaşington|4820|-12213|R|
+sAroeiras||BR||-755|-3571|R|
+sArouca||PT||4093|-824|R|
+sArroyito||AR||-3142|-6305|R|
+sArroyo Grande||US||3512|-12059|R|
+sArroyo Seco||AR||-3315|-6051|R|
+sArt Khwajah||AF||3709|6948|R|
+sArtik||AM||4062|4397|R|
+sArukutti||IN||987|7635|R|
+sArun Amarin||TH||1377|10048|R|
+sArvin||US||3521|-11883|R|
+sArzignano||IT||4552|1133|R|
+sAs Samu||PS||3140|3507|R|
+sAsagaya-minami||JP||3570|13964|R|
+sAscención de Guarayos||BO||-1589|-6319|R|
+sAscot||GB||5141|-67|R|
+sAshibetsu||JP||4351|14219|R|
+sAshkezar||IR||3200|5421|R|
+sAshland||US|Kentucky|3848|-8264|R|
+sAshland||US|Ohio|4087|-8232|R|
+sAshland||US|Oregon|4219|-12271|R|
+sAshtabula||US||4187|-8079|R|
+sAsni||MA||3125|-798|R|
+sAspe||ES||3835|-77|R|
+sAssebroek||BE||5119|326|R|
+sAstrea||CO||950|-7398|R|
+sAttibele||IN||1278|7777|R|
+sAuburn Bay||CA||5089|-11396|R|
+sAue||DE||5059|1271|R|
+sAugusta||US|Maine|4431|-6978|R|
+sAung San||MM||1692|9610|R|
+sAurad||IN||1825|7742|R|
+sAurangabad Cantonment||IN||1988|7529|R|
+sAurora||IT||4508|769|R|
+sAutun||FR||4695|430|R|
+sAveiro||BR||-361|-5533|R|
+sAvion||FR||5041|283|R|
+sAvon||US|Connecticut|4181|-7283|R|
+sAvrankou||BJ||656|265|R|
+sAvtury||RU||4316|4600|R|
+sAyacucho||AR||-3715|-5849|R|
+sAyamonte||ES||3721|-741|R|
+sAydun||JO||3251|3586|R|
+sAyla Patakata||BD||2222|9021|R|
+sAytos||BG||4270|2725|R|
+sAz Zayniyah Qibli||EG||2575|3268|R|
+sAz Zuwaytinah||LY||3095|2012|R|
+sAzacualpa||HN|Santa Bárbara|1471|-8809|R|
+sAzaguié||CI||563|-408|R|
+sAzeitão||PT||3852|-901|R|
+sAígio||GR||3825|2208|R|
+sAñatuya||AR||-2846|-6283|R|
+sÁgua Azul do Norte||BR||-679|-5047|R|
+sÁgua Branca||BR|Alagoas|-926|-3794|R|
+sÁguas Formosas||BR||-1708|-4094|R|
+sÁguas de Lindóia||BR||-2248|-4663|R|
+sÄußere Neustadt||DE||5107|1376|R|
+sAabenraa||DK||5504|942|Q|
+sAbaré||BR||-872|-3911|Q|
+sAbbey Wood||GB||5149|11|Q|
+sAbejorral||CO||579|-7543|Q|
+sAbelardo Luz||BR||-2656|-5233|Q|
+sAberdeen||US|Maryland|3951|-7616|Q|
+sAberdeen||US|Vaşington|4698|-12382|Q|
+sAbhayapuri||IN||2632|9069|Q|
+sAbington||US|Massachusetts|4210|-7095|Q|
+sAboka||CI||654|-682|Q|
+sAbony||HU||4719|2000|Q|
+sAbreus||CU||2228|-8057|Q|
+sAbuyog||PH||1075|12501|Q|
+sAcharipallam Vaniyakudi||IN||817|7738|Q|
+sAchhibal||IN||3368|7522|Q|
+sAchkhoy-Martan||RU||4319|4528|Q|
+sAci Castello||IT||3756|1515|Q|
+sAcqui Terme||IT||4468|847|Q|
+sAd Dasmah||KW||2936|4800|Q|
+sAd Dindar||SD|Sennar Eyaleti|1320|3417|Q|
+sAda||US|Oklahoma|3477|-9668|Q|
+sAdam||OM||2238|5753|Q|
+sAdams Morgan||US||3892|-7704|Q|
+sAddison||US|Teksas|3296|-9683|Q|
+sAdelfia||IT||4100|1687|Q|
+sAdelphi||US||3900|-7697|Q|
+sAdiyanuthu||IN||1033|7798|Q|
+sAdjud||RO||4610|2718|Q|
+sAdliswil||CH||4731|852|Q|
+sAdo-Odo||NG||660|294|Q|
+sAdriano||IT||4551|925|Q|
+sAgaram||IN|Tamil Nadu|1044|7795|Q|
+sAginskoye||RU|Zabaykalskiy Krayı|5111|11454|Q|
+sAgios Ioannis Rentis||GR||3796|2367|Q|
+sAgropoli||IT||4035|1499|Q|
+sAguadilla||PR||1843|-6715|Q|
+sAguazul||CO||517|-7255|Q|
+sAgudo||BR||-2965|-5324|Q|
+sAguelmous||MA||3316|-585|Q|
+sAhor||IN||2537|7278|Q|
+sAhram||IR||2888|5127|Q|
+sAhualulco de Mercado||MX||2070|-10397|Q|
+sAileu||TL||-873|12557|Q|
+sAimogasta||AR||-2856|-6681|Q|
+sAin Beni Mathar||MA||3401|-203|Q|
+sAin el Berd||DZ||3536|-51|Q|
+sAit Yazza||MA||3050|-880|Q|
+sAjaigarh||IN||2490|8026|Q|
+sAjaokuta||NG||756|665|Q|
+sAjara||IN||1612|7421|Q|
+sAjeetgarh||IN||2742|7582|Q|
+sAkalkuva||IN||2155|7402|Q|
+sAkasaka||JP||3567|13973|Q|
+sAkhaltsikhe||GE||4164|4299|Q|
+sAkhisar||TR|Bursa|4012|2947|Q|
+sAki||JP||3350|13390|Q|
+sAkitsu||JP||3577|13949|Q|
+sAkjoujt||MR||1974|-1439|Q|
+sAkkol||KZ||5330|6960|Q|
+sAkwanga||NG||891|841|Q|
+sAl Ayzariyah||PS||3177|3527|Q|
+sAl Battaliyah||SA||2543|4963|Q|
+sAl Bawiti||EG||2835|2887|Q|
+sAl Hilal al Gharbiyah||QA||2526|5153|Q|
+sAl Hilal ash Sharqiyah||QA||2526|5155|Q|
+sAl Hilaliyya||SD||1494|3323|Q|
+sAl Khabra||SA||2607|4362|Q|
+sAl Mizhar First||AE||2525|5544|Q|
+sAl Munayzilah||SA||2538|4967|Q|
+sAl Qawasim||LY||3218|1306|Q|
+sAl Qutayfah||SY||3374|3660|Q|
+sAl Safa||AE||2517|5523|Q|
+sAl Yamun||PS||3249|3523|Q|
+sAl-'Aluas||LY||3271|1397|Q|
+sAl-Minya al-Jadidah||EG||2809|3081|Q|
+sAla-Buka||KG||4141|7149|Q|
+sAlarobia||MG||-1897|4773|Q|
+sAlbadéria||GN||955|-1010|Q|
+sAlbal||ES||3940|-42|Q|
+sAlbany Creek||AU||-2735|15297|Q|
+sAlbemarle||US||3535|-8020|Q|
+sAlbenga||IT||4405|822|Q|
+sAlbert Lea||US||4365|-9337|Q|
+sAlbignasego||IT||4535|1187|Q|
+sAlbolote||ES||3723|-366|Q|
+sAlborada Jaltenco||MX||1966|-9907|Q|
+sAlbufeira||PT||3709|-825|Q|
+sAlcañiz||ES||4105|-13|Q|
+sAlcobaça||PT||3955|-898|Q|
+sAldine||US||2993|-9538|Q|
+sAleksandrovsk||RU||5916|5757|Q|
+sAlexandra Hills||AU||-2753|15323|Q|
+sAlfena||PT||4124|-852|Q|
+sAlfragide||PT||3873|-922|Q|
+sAlipur||PK|İslamabad Başkent Bölgesi|3365|7318|Q|
+sAllendale||US|Michigan|4297|-8595|Q|
+sAllerton||GB||5337|-289|Q|
+sAlnavar||IN||1543|7474|Q|
+sAlpignano||IT||4509|752|Q|
+sAlquízar||CU||2280|-8258|Q|
+sAlsfeld||DE||5075|927|Q|
+sAlsterdorf||DE||5361|1001|Q|
+sAlta||NO||6997|2327|Q|
+sAltai|altay|MN||4637|9626|Q|
+sAltdorf bei Nürnberg||DE||4939|1136|Q|
+sAltinópolis||BR||-2103|-4737|Q|
+sAlto Araguaia||BR||-1731|-5322|Q|
+sAlto Paraíso||BR||-972|-6331|Q|
+sAlton||US|Teksas|2629|-9831|Q|
+sAltoona||US|Iowa|4164|-9346|Q|
+sAlum Rock||US||3737|-12183|Q|
+sAlumínio||BR||-2354|-4726|Q|
+sAlur||IN|Tamil Nadu|819|7736|Q|
+sAlvarães||BR||-322|-6480|Q|
+sAlvinópolis||BR||-2011|-4305|Q|
+sAmaliáda||GR||3780|2135|Q|
+sAmarante||BR||-624|-4285|Q|
+sAmbaji||IN||2433|7285|Q|
+sAmbarakaraka||MG||-1350|4887|Q|
+sAmbasa||IN||2394|9185|Q|
+sAmboanjo||MG||-2200|4785|Q|
+sAmbohitrolomahitsy||MG||-1870|4768|Q|
+sAmericus||US||3207|-8423|Q|
+sAmersham on the Hill||GB||5167|-61|Q|
+sAmet||IN||2531|7393|Q|
+sAmingarh||IN||1606|7595|Q|
+sAmizmiz||MA||3122|-823|Q|
+sAmlash||IR||3710|5019|Q|
+sAmorebieta||ES||4322|-273|Q|
+sAmpliación San Mateo||MX||1962|-9915|Q|
+sAmroli||IN||2125|7284|Q|
+sAmstetten||AT||4812|1487|Q|
+sAmta||IN||2258|8801|Q|
+sAmérica Dourada||BR||-1146|-4144|Q|
+sAnadır|anadyr|RU||6473|17751|Q|
+sAnaimalai||IN||1058|7693|Q|
+sAnak Bukit||MY||618|10038|Q|
+sAnamizu||JP||3723|13690|Q|
+sAnandpur||IN|Pencap|3124|7650|Q|
+sAnar||IR||3087|5527|Q|
+sAnchau||NG||1096|839|Q|
+sAndada||IN||2166|7302|Q|
+sAndahuaylas||PE||-1366|-7339|Q|
+sAndes||CO||566|-7588|Q|
+sAndé||CI||678|-409|Q|
+sAngermünde||DE||5301|1400|Q|
+sAngk Tasaom||KH||1101|10467|Q|
+sAnjala||FI||6068|2683|Q|
+sAnjarah||JO||3231|3575|Q|
+sAnkazondandy||MG||-1870|4778|Q|
+sAnnamalainagar||IN||1140|7973|Q|
+sAnoka||US||4520|-9339|Q|
+sAnáhuac||MX|Nuevo León|2724|-10013|Q|
+sAoi||JP||3577|13982|Q|
+sAp Binh Chau||VN||1055|10755|Q|
+sApicum-Açu||BR||-153|-4508|Q|
+sAporá||BR||-1166|-3808|Q|
+sApostol Santiago||ES||4048|-366|Q|
+sApostolove||UA||4766|3372|Q|
+sAprelevka||RU||5555|3708|Q|
+sAr Radisiyah Qibli||EG||2491|3289|Q|
+sAr Rayayinah||LY||3203|1236|Q|
+sAr Rayna||IL||3272|3532|Q|
+sAr'ara BaNegev||IL||3116|3502|Q|
+sArai||JP|Shizuoka|3468|13757|Q|
+sAramil||RU||5670|6084|Q|
+sArarat||AM||3985|4469|Q|
+sAraruna||BR|Paraíba|-656|-3574|Q|
+sAraçagi||BR||-685|-3538|Q|
+sArbatache||DZ||3664|337|Q|
+sArbutus Ridge||CA||4925|-12317|Q|
+sArcata||US||4087|-12408|Q|
+sArcore||IT||4563|932|Q|
+sArcueil||FR||4880|233|Q|
+sArdea||IT||4161|1254|Q|
+sArdestan||IR||3338|5237|Q|
+sArele||CN|Sincan Uygur Özerk Bölgesi|3838|7731|Q|
+sArenys de Mar||ES||4158|255|Q|
+sArfa Moussaïa||GN||1077|-1137|Q|
+sArhavi||TR|Artvin|4135|4130|Q|
+sArheilgen||DE||4991|866|Q|
+sAriccia||IT||4172|1267|Q|
+sArinos||BR||-1592|-4611|Q|
+sArio de Rosales||MX||1921|-10171|Q|
+sArkalgud||IN||1276|7606|Q|
+sArmdale||CA||4464|-6363|Q|
+sArpino||IT||4089|1432|Q|
+sArroio Grande||BR||-3224|-5309|Q|
+sArroyo de la Miel||ES||3660|-454|Q|
+sArsanjan||IR||2991|5331|Q|
+sArsin||TR|Trabzon|4095|3993|Q|
+sArsk||RU||5609|4988|Q|
+sArta||DJ||1153|4285|Q|
+sArtesia||US|Kaliforniya|3387|-11808|Q|
+sArumanai||IN||837|7724|Q|
+sArzgir||RU||4537|4422|Q|
+sAsara||IN||2925|7731|Q|
+sAsbury Park||US||4022|-7401|Q|
+sAscheberg||DE||5178|762|Q|
+sAscot Vale||AU||-3778|14492|Q|
+sAshland||US|Massachusetts|4226|-7146|Q|
+sAshton||ZA||-3383|2006|Q|
+sAshwaubenon||US||4448|-8807|Q|
+sAsind||IN||2573|7433|Q|
+sAsmar||AF||3503|7136|Q|
+sAssa||MA||2861|-943|Q|
+sAsso||JP||3370|13542|Q|
+sAstara||AZ||3846|4887|Q|
+sAstraviec||BY||5461|2596|Q|
+sAtalaia do Norte||BR||-437|-7019|Q|
+sAtalaya||PE||-1073|-7376|Q|
+sAtarfe||ES||3722|-369|Q|
+sAthagarh||IN||2052|8563|Q|
+sAthiémé||BJ||658|167|Q|
+sAtima||HN||1493|-8849|Q|
+sAtsabe||TL||-893|12540|Q|
+sAtuntaqui||EC||33|-7822|Q|
+sAtwater Village||US||3412|-11826|Q|
+sAuburn||US|Massachusetts|4219|-7184|Q|
+sAuburndale||US|Florida|2807|-8179|Q|
+sAudincourt||FR||4748|685|Q|
+sAuhammadpur Majri||IN||2873|7704|Q|
+sAurora||PH|Quezon|1335|12252|Q|
+sAurora||US|Ohio|4132|-8135|Q|
+sAustralind||AU||-3328|11572|Q|
+sAvalepalli||IN||1277|7786|Q|
+sAvenel||US||4058|-7429|Q|
+sAvocado Heights||US||3404|-11799|Q|
+sAvon||US|Indiana|3976|-8640|Q|
+sAvon Center||US||4146|-8202|Q|
+sAwendo||KE|Nyanza|-91|3453|Q|
+sAwendo||KE|Nyanza|-50|3440|Q|
+sAwuliya||CN||4393|8169|Q|
+sAxochiapan||MX||1850|-9875|Q|
+sAyang-ni||KP||3825|12579|Q|
+sAyer Itam||MY||540|10028|Q|
+sAyikudi||IN||900|7734|Q|
+sAykhal||RU||6593|11148|Q|
+sAyutla de los Libres||MX||1696|-9910|Q|
+sAyyalur||IN||1048|7816|Q|
+sAyyampettai||IN||1090|7918|Q|
+sAz Zuwaydah||PS||3144|3438|Q|
+sAzamino||JP||3557|13954|Q|
+sAzhatebage||CN||3866|7747|Q|
+sAşkale||TR|Erzurum|3992|4070|Q|
+sAştarak|ashtarak|AM||4030|4436|Q|
+sSalum|as sallum;sallum|EG||3155|2516|Q|
+sÁgua Branca||BR|Piauí|-589|-4264|Q|
+sÁgua Clara||BR||-2045|-5288|Q|
+sÄänekoski||FI||6260|2573|Q|
+sÅrsta||SE||5930|1805|Q|
+sALdinigila wad dhahi||SD||1388|3238|P|
+sAalanden||NL||5253|610|P|
+sAartselaar||BE||5113|439|P|
+sAbadla||DZ||3102|-272|P|
+sAbakumova||UA||4800|3760|P|
+sAbala||NE||1494|343|P|
+sAbalak||RU||5813|6859|P|
+sAbarán||ES||3821|-140|P|
+sAbas Abad||IR||3673|5111|P|
+sAbbey Road||GB||5153|-18|P|
+sAbergavenny||GB||5182|-302|P|
+sAbhanpur||IN||2105|8174|P|
+sAbongoua||CI|N'zi-Comoé|665|-410|P|
+sAboudé||CI||590|-456|P|
+sAbrantes||PT||3947|-820|P|
+sAbre Campo||BR||-2030|-4248|P|
+sAbu Sinan||IL||3296|3517|P|
+sAbu Zayyan||LY||3210|1298|P|
+sAcajutiba||BR||-1166|-3802|P|
+sAcala||MX||1656|-9281|P|
+sAcarape||BR||-422|-3871|P|
+sAchanputtur||IN||904|7730|P|
+sAcrelândia||BR||-983|-6688|P|
+sAcuitlapilco||MX||1927|-9824|P|
+sAd Dali||YE||1370|4473|P|
+sAd Dawhah al Jadidah||QA||2528|5153|P|
+sAddlestone||GB||5137|-49|P|
+sAdelaide||ZA||-3271|2630|P|
+sAdi Keyh||ER||1484|3938|P|
+sAdigaratti||IN||1133|7670|P|
+sAdjaméné||CI||477|-684|P|
+sAdmiralty||SG||144|10380|P|
+sAdolfo Ruiz Cortines||MX|Sinaloa|2570|-10872|P|
+sAdolfo Ruíz Cortínes||MX|Sinaloa|2575|-10875|P|
+sAdrasmon||TJ||4065|6998|P|
+sAdria||IT||4505|1206|P|
+sAdustina||BR||-1053|-3810|P|
+sAfourer||MA||3221|-654|P|
+sAgenebode||NG||711|669|P|
+sAgliana||IT||4390|1101|P|
+sAgo-Are||NG||850|342|P|
+sAgrate Brianza||IT||4557|935|P|
+sAguadulce||ES||3681|-257|P|
+sAguilar||ES||3751|-466|P|
+sAgusan||PH||849|12474|P|
+sAgutaya||PH||1115|12094|P|
+sAh Twin Pa Dan||MM||1687|9603|P|
+sAhiri||IN||1941|8000|P|
+sAhmad Abad Mostufi||IR||3564|5121|P|
+sAhoada||NG||508|665|P|
+sAhwa||IN||2076|7369|P|
+sAikou||CN||2833|10880|P|
+sAin Lechiakh||DZ||3616|241|P|
+sAin el Hadjar||DZ||3476|15|P|
+sAiuaba||BR||-657|-4012|P|
+sAjasse Ipo||NG||823|482|P|
+sAjuda||PT||3870|-921|P|
+sAk-Suu||KG||4250|7853|P|
+sAkabira||JP||4355|14205|P|
+sAkdepe||TM||4206|5938|P|
+sAkhty||RU||4146|4773|P|
+sAkçadağ||TR|Malatya|3834|3797|P|
+sAl Azraq ash Shamali||JO||3188|3683|P|
+sAl Hadd||BH||2625|5065|P|
+sAl Hayathim||SA||2417|4724|P|
+sAl Majaridah||SA||1913|4192|P|
+sAl Mayah||LY||3280|1288|P|
+sAl Qabil||OM||2257|5869|P|
+sAl Qusais Second||AE||2527|5539|P|
+sAlZwya||IQ||3526|4341|P|
+sAlagoinha||BR|Pernambuco|-847|-3678|P|
+sAlagoinha||BR|Paraíba|-695|-3554|P|
+sAlajuelita||CR||990|-8410|P|
+sAlamo||US|Kaliforniya|3785|-12203|P|
+sAlampur||IN|Telangana|1588|7813|P|
+sAlapakam||IN||1289|8011|P|
+sAlausí||EC||-220|-7885|P|
+sAlavijeh||IR||3305|5108|P|
+sAlbany||NZ||-3672|17470|P|
+sAlbino||IT||4576|980|P|
+sAlbion Park||AU||-3457|15078|P|
+sAldama|maclovio herrera|MX|Tamaulipas|2292|-9808|P|
+sAlexander City||US||3294|-8595|P|
+sAlexandra Estate||SG||129|10382|P|
+sAlexandria||BR||-641|-3802|P|
+sAlexándreia||GR||4063|2244|P|
+sAlfredo Chaves||BR||-2064|-4075|P|
+sAlfredo V. Bonfil||MX||2109|-8685|P|
+sAlginet||ES||3927|-47|P|
+sAlhos Vedros||PT||3865|-902|P|
+sAliyabad||IN||1263|7922|P|
+sAllahganj||IN||2755|7969|P|
+sAllegheny West||US||4001|-7518|P|
+sAllemansdrif||ZA||-2511|2891|P|
+sAllouez||US||4448|-8802|P|
+sAlmecatla||MX||1914|-9824|P|
+sAlora||ES||3682|-471|P|
+sAlpedrete||ES||4066|-403|P|
+sAlpen||DE||5158|652|P|
+sAlpine||US|Kaliforniya|3284|-11677|P|
+sAlsager||GB||5310|-231|P|
+sAlt-Treptow||DE||5249|1346|P|
+sAltayskoye||RU||5195|8534|P|
+sAlterosa||BR||-2125|-4614|P|
+sAltes Lager||DE||4842|954|P|
+sAlto Garças||BR||-1694|-5353|P|
+sAlto Longá||BR||-525|-4221|P|
+sAlto Lucero||MX||2095|-9744|P|
+sAlto Paraná||BR||-2313|-5232|P|
+sAlto Santo||BR||-552|-3827|P|
+sAltona North||AU||-3783|14485|P|
+sAltpınar||TR|Ankara|3920|3275|P|
+sAltunizade||TR|İstanbul|4102|2905|P|
+sAltyn asyr||TM||3728|6070|P|
+sAltötting||DE||4823|1268|P|
+sAltınekin||TR|Konya|3831|3287|P|
+sAltınoluk||TR|Balıkesir|3958|2674|P|
+sAlvorada d'Oeste||BR||-1134|-6229|P|
+sAlzano Lombardo||IT||4574|973|P|
+sAmajari||BR||365|-6137|P|
+sAmanganj||IN||2443|8004|P|
+sAmapala||HN||1329|-8765|P|
+sAmarwara||IN||2230|7917|P|
+sAmay||BE||5055|531|P|
+sAmbahta||IN||2986|7734|P|
+sAmbarès-et-Lagrave||FR||4493|-49|P|
+sAmbikapur Part-X||IN||2480|9279|P|
+sAmboise||FR||4741|98|P|
+sAmbérieu-en-Bugey||FR||4596|535|P|
+sAmersfoort||ZA||-2701|2987|P|
+sAmethi||IN|Uttar Pradeş|2616|8181|P|
+sAmherstburg||CA||4210|-8310|P|
+sAmilly||FR||4797|277|P|
+sAmloh||IN||3061|7623|P|
+sAmmapettai||IN|Tamil Nadu|1079|7932|P|
+sAmmon||US||4347|-11197|P|
+sAmondara||TJ||3951|6781|P|
+sAmpil Pram Daeum||KH||1326|10277|P|
+sAmudat||UG||195|3495|P|
+sAmérica||AR||-3550|-6297|P|
+sAnadia||BR||-968|-3630|P|
+sAnahuac||MX|Veracruz|2220|-9786|P|
+sAnandanagar||IN||2381|9131|P|
+sAnandpar||IN||2232|7085|P|
+sAnanguié||CI||622|-377|P|
+sAnapskaya||RU||4490|3739|P|
+sAnapurus||BR||-367|-4312|P|
+sAndalgalá||AR||-2758|-6632|P|
+sAndaraí||BR||-1281|-4133|P|
+sAndoain||ES||4322|-203|P|
+sAndorinha||BR||-1034|-3984|P|
+sAndover||US|Kansas|3771|-9714|P|
+sAndresito||AR||-2567|-5405|P|
+sAndrews||US||3232|-10255|P|
+sAndrésy||FR||4898|206|P|
+sAng Thong||TH||1459|10045|P|
+sAngical||BR||-1201|-4469|P|
+sAnguillara Sabazia||IT||4208|1228|P|
+sAnkang||CN|Yünnan|2318|9974|P|
+sAnklam||DE||5386|1369|P|
+sAnkpa||NG||740|763|P|
+sAnonkoua||CI||543|-405|P|
+sAnpachi||JP||3534|13667|P|
+sAntanandava||MG||-1908|4795|P|
+sAntas||BR||-1041|-3833|P|
+sAntioch||US|Illinois|4248|-8810|P|
+sAntonivka||UA||4668|3273|P|
+sAntsirabe Afovoany||MG||-1595|4897|P|
+sAntônio Prado||BR||-2886|-5128|P|
+sAnuppankulam||IN||942|7784|P|
+sAnzegem||BE||5084|348|P|
+sAnzin||FR||5037|350|P|
+sApaxco de Ocampo||MX||1998|-9917|P|
+sApollo Beach||US||2777|-8241|P|
+sApricena||IT||4179|1544|P|
+sApuiarés||BR||-395|-3943|P|
+sAr Rams||AE||2588|5602|P|
+sAr Rommani||MA||3353|-660|P|
+sAra||IN||2376|8554|P|
+sAracatu||BR||-1443|-4146|P|
+sAraputanga||BR||-1547|-5835|P|
+sAraruna||BR|Paraná|-2393|-5250|P|
+sAratoko||JP||3818|14009|P|
+sArauco||AR||-2858|-6679|P|
+sArbon||CH||4752|943|P|
+sArcozelo||PT||4106|-863|P|
+sArdakan||IR|Fars Eyaleti|3026|5198|P|
+sAreado||BR||-2136|-4615|P|
+sAreosa||PT||4118|-859|P|
+sAristóbulo del Valle||AR||-2710|-5489|P|
+sArkadak||RU||5194|4350|P|
+sArklow||IE||5279|-615|P|
+sArmadale||AU|Batı Avustralya|-3215|11601|P|
+sArmadale||GB||5588|-370|P|
+sArmagh||GB||5435|-667|P|
+sArmenia||SV||1374|-8950|P|
+sArmthorpe||GB||5354|-105|P|
+sArnedo||ES||4223|-210|P|
+sArnouville||FR||4898|242|P|
+sAroma||SD||1582|3613|P|
+sArona||IT||4576|856|P|
+sArrianá||GR||4108|2569|P|
+sArrochar||US||4060|-7407|P|
+sArroio dos Ratos||BR||-3008|-5173|P|
+sArti||RU||5642|5854|P|
+sArtondale||US||4730|-12262|P|
+sArtsyz||UA||4599|2943|P|
+sArverne||US||4059|-7380|P|
+sArvika||SE||5966|1259|P|
+sArês||BR||-619|-3516|P|
+sAsangaon||IN||1944|7331|P|
+sAscensión||BO||-1570|-6308|P|
+sAscensión||MX||3109|-10800|P|
+sAscope||PE||-771|-7911|P|
+sAsh Shallal||SD||1180|3440|P|
+sAsh Shamiyah||KW||2935|4796|P|
+sAshbourne||IE||5351|-640|P|
+sAshgrove||AU||-2745|15299|P|
+sAshiya||JP|Fukuoka|3387|13065|P|
+sAshokapuram||IN||1110|7695|P|
+sAshtead||GB||5131|-30|P|
+sAshti||IN|Maharaştra|1938|7623|P|
+sAsola||IN||2846|7718|P|
+sAsperg||DE||4891|914|P|
+sAssaí||BR||-2337|-5084|P|
+sAssenede||BE||5123|375|P|
+sAssuéfri||CI||770|-298|P|
+sAstolfo Dutra||BR||-2132|-4286|P|
+sAsunción Nochixtlán||MX||1746|-9723|P|
+sAt Turrah||JO||3264|3599|P|
+sAt-Başı|at bashi|KG||4117|7580|P|
+sAtabey||TR|Isparta|3795|3064|P|
+sAtaco||CO||359|-7538|P|
+sAtakent||KZ||4085|6851|P|
+sAtaléia||BR||-1804|-4111|P|
+sAtarasquillo||MX||1933|-9947|P|
+sAtasu|zhangaarqa|KZ||4869|7164|P|
+sAthens||US|Tennessee|3544|-8459|P|
+sAthens||US|Teksas|3220|-9586|P|
+sAtlantic Beach||US||3033|-8140|P|
+sAttayampatti||IN||1153|7805|P|
+sAtuncolla||PE||-1569|-7014|P|
+sAubange||BE||4957|580|P|
+sAubenas||FR||4462|439|P|
+sAuburn||US|Indiana|4137|-8506|P|
+sAuburn||US|Kaliforniya|3890|-12108|P|
+sAuriflama||BR||-2069|-5055|P|
+sAvanos||TR|Nevşehir|3872|3485|P|
+sAvarua||CK||-2121|-15978|P|
+sAvenal||US||3600|-12013|P|
+sAvinissery||IN||1047|7623|P|
+sAvon||FR||4840|272|P|
+sAvrig||RO||4572|2438|P|
+sAvrillé||FR||4751|-59|P|
+sAvsallar||TR|Antalya|3662|3177|P|
+sAwantipur||IN||3392|7502|P|
+sAzevedo||PT||4115|-857|P|
+sAzor||IL||3202|3481|P|
+sAzpeitia||ES||4318|-227|P|
+sAzángaro||PE||-1491|-7020|P|
+sAßlar||DE||5059|846|P|
+sAš||CZ||5022|1219|P|
+sÁgios Athanásios||GR||4072|2273|P|
+sÁgios Dométios||XN||3517|3334|P|
+sÁgua Fria||BR||-1187|-3877|P|
+sÁguas Vermelhas||BR||-1575|-4146|P|
+sAb Sard||IR||3562|5215|O|
+sAbak||NG||498|779|O|
+sAbbeville||US|Louisiana|2997|-9213|O|
+sAbdul Khel||PK||3240|7091|O|
+sAbensberg||DE||4882|1185|O|
+sAberdeen||CA||5065|-12037|O|
+sAberfoyle Park||AU||-3508|13859|O|
+sAbergele||GB||5328|-358|O|
+sAbertillery||GB||5173|-313|O|
+sAbongoua||CI|Agneby|625|-354|O|
+sAbou Deia||TD||1145|1928|O|
+sAbrego||CO||808|-7322|O|
+sAbrera||ES||4152|190|O|
+sAbu Dis||PS||3176|3526|O|
+sAcanceh||MX||2081|-8945|O|
+sAcarlar||TR|Aydın|3782|2775|O|
+sAcatenango||GT||1455|-9094|O|
+sAcatic||MX||2078|-10291|O|
+sAchada Santo Antonio||CV||1491|-2352|O|
+sAconibe||GQ||130|1094|O|
+sAcushnet||US||4168|-7091|O|
+sAcıpayam||TR|Denizli|3742|2935|O|
+sAd Dabbah||SD||1805|3095|O|
+sAd Duraykish||SY||3490|3614|O|
+sAdahidoukou||CI||531|-522|O|
+sAdalaj||IN||2316|7258|O|
+sAdda-Douéni||KM||-1229|4450|O|
+sAduthurai||IN||1102|7948|O|
+sAdygeysk||RU||4489|3919|O|
+sAerzen||DE||5205|926|O|
+sAffoltern am Albis||CH||4728|845|O|
+sAfonso Bezerra||BR||-550|-3651|O|
+sAgaie||NG||901|632|O|
+sAgareb||TN||3474|1053|O|
+sAgate Beach||US||4468|-12406|O|
+sAgdz||MA||3069|-645|O|
+sAghstafa||AZ||4112|4545|O|
+sAgrolândia||BR||-2741|-4983|O|
+sAgua de Dios||CO||438|-7467|O|
+sAguaray||AR||-2224|-6374|O|
+sAguisan||PH||1016|12286|O|
+sAh Pyin Pa Dan||MM||1686|9603|O|
+sAhero||KE||-17|3492|O|
+sAhlem||DE||5238|966|O|
+sAhmetli||TR|Manisa|3852|2794|O|
+sAhome||MX||2592|-10917|O|
+sAin Boucif||DZ||3589|316|O|
+sAin Cheggag||MA||3389|-504|O|
+sAinaro||TL||-899|12551|O|
+sAiseau||BE||5041|459|O|
+sAjijic||MX||2030|-10326|O|
+sAjjampur||IN||1373|7601|O|
+sAjuterique||HN||1438|-8771|O|
+sAk-Dovurak||RU||5118|9060|O|
+sAkabane||JP||3578|13972|O|
+sAkaiwa||JP|Gunma|3621|13944|O|
+sAkoda||IN||2653|7890|O|
+sAkodia||IN||2338|7660|O|
+sAkropong||GH||597|-9|O|
+sAkseki||TR|Antalya|3705|3179|O|
+sAl Awjam||SA||2656|4994|O|
+sAl Ghaydah|al ghayzah|YE||1621|5218|O|
+sAl Khawaneej 1||AE||2525|5549|O|
+sAl Lagowa||SD||1140|2913|O|
+sAl Markhiyah||QA||2532|5150|O|
+sAl Mizhar Second||AE||2524|5546|O|
+sAl Qurayn||SA||2548|4960|O|
+sAl Twar 3||AE||2525|5539|O|
+sAl Twar First||AE||2527|5536|O|
+sAlampur||IN|Madhya Pradeş|2603|7880|O|
+sAlanganallur||IN||1005|7809|O|
+sAlangudi||IN||1036|7898|O|
+sAlard||IR||3551|5106|O|
+sAlaverdi||AM||4110|4467|O|
+sAlavus||FI||6258|2362|O|
+sAlba Adriatica||IT||4283|1393|O|
+sAlbatera||ES||3818|-87|O|
+sAlberic||ES||3912|-52|O|
+sAlbert Park||CA||5041|-10463|O|
+sAlbertfalva||HU||4744|1904|O|
+sAlbertirsa||HU||4724|1962|O|
+sAlbion||CA||4919|-12256|O|
+sAlbox||ES||3739|-215|O|
+sAlby||SE||5923|1785|O|
+sAlcalá del Río||ES||3752|-598|O|
+sAlcaudete||ES||3759|-408|O|
+sAlcântaras||BR||-359|-4055|O|
+sAldeia de Paio Pires||PT||3862|-908|O|
+sAldergrove||CA|Britanya Kolumbiyası|4906|-12247|O|
+sAlderwood||CA||4360|-7955|O|
+sAleksandrovsk-Sahalinski|aleksandrovsk sakhalinskiy;alexandrovsk sakhalinsky|RU||5090|14216|O|
+sAleksandrów Kujawski||PL||5288|1869|O|
+sAlekseyevka||RU|Samara Oblastı|5325|5049|O|
+sAlexandria||US|Minnesota|4589|-9538|O|
+sAlexandria||ZA||-3365|2641|O|
+sAlfredo Baquerizo Moreno||EC||-192|-7952|O|
+sAlgeciras||CO||252|-7532|O|
+sAlijó||PT||4128|-747|O|
+sAlken||BE||5088|531|O|
+sAllapalli||IN||1943|8006|O|
+sAllipur||IN||1768|7763|O|
+sAllonnes||FR||4797|16|O|
+sAlmancil||PT||3709|-803|O|
+sAlmeirim||PT||3921|-863|O|
+sAlmis du Guigou||MA||3339|-483|O|
+sAlmolonga||GT||1482|-9149|O|
+sAlovera||ES||4059|-325|O|
+sAlppiharju||FI||6019|2495|O|
+sAltdorf||DE||4815|1218|O|
+sAltenstadt||DE||5029|894|O|
+sAltensteig||DE||4859|860|O|
+sAlto Alegre dos Parecis||BR||-1213|-6185|O|
+sAlto Parnaíba||BR||-911|-4593|O|
+sAlto Rio Doce||BR||-2103|-4341|O|
+sAlto Taquari||BR||-1784|-5328|O|
+sAlto do Rodrigues||BR||-529|-3676|O|
+sAltona||AU||-3787|14483|O|
+sAltstadt||DE||4766|917|O|
+sAlépé||CI||550|-366|O|
+sAm Hagenring||DE||5227|1054|O|
+sAmagá||CO||604|-7570|O|
+sAmaji||JP||3499|13476|O|
+sAmarpur||IN|Tripura|2353|9166|O|
+sAmatitán||MX||2083|-10373|O|
+sAmaturá||BR||-337|-6820|O|
+sAmbicapur Pt VIII||IN||2482|9278|O|
+sAmbleside||CA|Britanya Kolumbiyası|4933|-12314|O|
+sAmbohimahasoa||MG||-2112|4722|O|
+sAmbriz||AO||-785|1311|O|
+sAmethi||IN|Uttar Pradeş|2802|8105|O|
+sAmgaon||IN||2137|8038|O|
+sAmherst||US|Ohio|4140|-8222|O|
+sAmmavarikuppam||IN||1318|7941|O|
+sAmmur||IN||1298|7936|O|
+sAmper||NG||936|970|O|
+sAmriswil||CH||4755|930|O|
+sAmu'er Jingtao Shequ||CN||5286|12315|O|
+sAmungan||PH||1537|11996|O|
+sAmuquhu||CN||3481|10269|O|
+sAmélékia||CI||683|-358|O|
+sAnacostia||US||3887|-7698|O|
+sAnandnagar||IN||2710|8327|O|
+sAnanás||BR||-637|-4807|O|
+sAnastasiyevskaya||RU||4522|3789|O|
+sAnata||PS||3181|3526|O|
+sAnatolí||GR||3964|2087|O|
+sAndacollo||CL||-3023|-7109|O|
+sAnderlues||BE||5041|427|O|
+sAndratx||ES||3958|242|O|
+sAndrelândia||BR||-2174|-4431|O|
+sAndrott||IN||1081|7367|O|
+sAnenecuilco||MX||1878|-9899|O|
+sAngicos||BR||-567|-3660|O|
+sAngleur||BE||5061|560|O|
+sAngra do Heroísmo||PT||3865|-2722|O|
+sAnguera||BR||-1215|-3925|O|
+sAniassué||CI||665|-368|O|
+sAnjugramam||IN||815|7758|O|
+sAnjur||IN||1059|7615|O|
+sAnka||NG||1211|593|O|
+sAnna||US||3335|-9655|O|
+sAnna Regina||GY||727|-5848|O|
+sAnnabichl||AT||4665|1432|O|
+sAnnal Agraharam||IN||1095|7937|O|
+sAnnerley||AU||-2751|15303|O|
+sAnolaima||CO||476|-7446|O|
+sAnröchte||DE||5157|833|O|
+sAnsermanuevo||CO||480|-7600|O|
+sAnta||PT||4127|-863|O|
+sAntakotako||MG||-1532|4980|O|
+sAntarjal||IN||2305|7008|O|
+sAntigua||ES||2842|-1401|O|
+sAntônio Cardoso||BR||-1244|-3912|O|
+sAntônio Carlos||BR|Santa Catarina|-2752|-4877|O|
+sAntônio Carlos||BR|Minas Gerais|-2132|-4375|O|
+sAntônio Gonçalves||BR||-1057|-4028|O|
+sAnzi||CN||2913|10847|O|
+sAoshi||CN||2640|10907|O|
+sAoyama-hane||JP||3466|13617|O|
+sAp Lei Chau Estate||HK||2224|11415|O|
+sAp Phu Hoa||VN||1090|10513|O|
+sApen||DE||5322|781|O|
+sAperibé||BR||-2162|-4210|O|
+sAppingedam||NL||5332|686|O|
+sAppouessou||CI||655|-343|O|
+sApt||FR||4388|540|O|
+sAraban||TR|Gaziantep|3743|3769|O|
+sArachchalur||IN||1116|7770|O|
+sAragoiânia||BR||-1691|-4945|O|
+sAraguanã||BR||-295|-4566|O|
+sAral Moreira||BR||-2293|-5564|O|
+sArara||BR||-683|-3576|O|
+sArarendá||BR||-475|-4083|O|
+sArasur||IN||1109|7711|O|
+sAratuba||BR||-442|-3904|O|
+sAravakkurichchi||IN||1078|7791|O|
+sAraçás||BR||-1221|-3820|O|
+sArboga||SE||5939|1584|O|
+sArcachon||FR||4466|-117|O|
+sArcadas||BR||-2272|-4685|O|
+sArchaía Olympía||GR||3765|2163|O|
+sArchdale||US||3591|-7997|O|
+sArco||IT||4592|1089|O|
+sArdmore||US|Pensilvanya|4001|-7529|O|
+sAreal||BR||-2223|-4311|O|
+sAreguá||PY||-2531|-5738|O|
+sArendonk||BE||5132|508|O|
+sArenzano||IT||4441|868|O|
+sArenápolis||BR||-1445|-5685|O|
+sArganil||PT||4022|-805|O|
+sArgentona||ES||4155|240|O|
+sArkadelphia||US||3412|-9305|O|
+sArkansas City||US||3706|-9704|O|
+sArkavaz||IR||3338|4660|O|
+sArlington||US|Tennessee|3530|-8966|O|
+sArmero-Guyabal||CO||497|-7490|O|
+sArmstrong||AR||-3278|-6160|O|
+sArochukwu||NG||539|791|O|
+sArouca||TT||1063|-6133|O|
+sArrigorriaga||ES||4321|-289|O|
+sArroio do Sal||BR||-2955|-4989|O|
+sArroio do Tigre||BR||-2933|-5309|O|
+sArroyo de la Encomienda||ES||4161|-480|O|
+sArtena||IT||4174|1291|O|
+sArtesia||US|New Mexico|3284|-10440|O|
+sArumbavur||IN||1138|7873|O|
+sArvand Kenar||IR||2998|4852|O|
+sArwani||IN||3378|7507|O|
+sArzl||AT||4728|1143|O|
+sAs Pontes de García Rodríguez||ES||4345|-785|O|
+sAs Sars||TN||3608|902|O|
+sAs Satwah Sharq||AE||2524|5529|O|
+sAsahi||JP|Mie ili|3503|13666|O|
+sAsalem||IR||3773|4895|O|
+sAscención|ascension|MX||3110|-10798|O|
+sAsfarvarin||IR||3593|4975|O|
+sAsh Shajarah||JO||3264|3594|O|
+sAshby-de-la-Zouch||GB||5275|-147|O|
+sAshkasham||AF||3668|7153|O|
+sAshmore||AU||-2799|15338|O|
+sAshti||IN|Maharaştra|1881|7518|O|
+sAskim||NO||5958|1116|O|
+sAspley||AU||-2737|15302|O|
+sAssié koumassi||CI||677|-429|O|
+sAstorga||ES||4246|-606|O|
+sAstorga||PH||691|12546|O|
+sAsyqata||KZ||4089|6836|O|
+sAt Tayyibah||JO||3254|3572|O|
+sAtamanovka||RU||5193|11364|O|
+sAtchison||US||3956|-9512|O|
+sAtco||US||3977|-7489|O|
+sAtencingo||MX||1851|-9861|O|
+sAtescatempa||GT||1418|-8974|O|
+sAtherstone||GB||5258|-155|O|
+sAthmallik||IN||2072|8454|O|
+sAthner||IN||2162|7792|O|
+sAtlautla||MX||1902|-9878|O|
+sAtmakur||IN|Telangana|1634|7781|O|
+sAtraulia||IN||2633|8295|O|
+sAtrobou||CI||609|-406|O|
+sAtru||IN||2488|7666|O|
+sAttard||MT||3589|1444|O|
+sAttippattu||IN||1326|8029|O|
+sAttur||IN|Tamil Nadu|832|7726|O|
+sAubergenville||FR||4896|185|O|
+sAubière||FR||4575|311|O|
+sAuchel||FR||5050|247|O|
+sAuray||FR||4767|-298|O|
+sAurelino Leal||BR||-1432|-3933|O|
+sAvalpundurai||IN||1123|7772|O|
+sAvanhandava||BR||-2146|-4995|O|
+sAvdotyine||UA||4792|3785|O|
+sAvelino Lopes||BR||-1014|-4395|O|
+sAvesta||SE||6014|1616|O|
+sAvintes||PT||4111|-855|O|
+sAvondale Heights||AU||-3776|14486|O|
+sAxixá||BR||-284|-4405|O|
+sAxixá do Tocantins||BR||-562|-4779|O|
+sAyamé||CI||561|-316|O|
+sAyancık||TR|Sinop|4194|3459|O|
+sAyaou-Sokpa||CI||742|-561|O|
+sAydarken||KG||3994|7134|O|
+sAyer Molek||MY||220|10232|O|
+sAykol||CN||4096|8014|O|
+sAylestone||GB||5260|-115|O|
+sAyodhyapattanam||IN||1168|7824|O|
+sAyolas||PY||-2738|-5684|O|
+sAyotlán||MX||2053|-10233|O|
+sAywaille||BE||5047|568|O|
+sAyyampalaiyam||IN||1023|7775|O|
+sAz Zabyah||SA||1712|4267|O|
+sAzalea Park||US||2854|-8130|O|
+sAzenha||PT||4108|-862|O|
+sAzhagiapandipuram||IN||830|7744|O|
+sAziz||DZ||3582|245|O|
+sAzkoitia||ES||4318|-231|O|
+sAzle||US||3290|-9755|O|
+sAzzano Decimo||IT||4591|1266|O|
+sCambanugoy|asuncion|PH||754|12576|O|
+sÁgios Nikólaos||GR||3519|2572|O|
+sÁgua Boa||BR|Minas Gerais|-1800|-4239|O|
+sÁgua Doce do Maranhão||BR||-284|-4211|O|
+sÁgua Doce do Norte||BR||-1855|-4098|O|
+sÁgueda||PT||4058|-844|O|
+sÁngel R. Cabada||MX||1860|-9545|O|
+sA Pobra do Caramiñal||ES||4260|-894|N|
+sAajaltoun||LB||3397|3568|N|
+sAbaiara||BR||-736|-3905|N|
+sAban||RU||5668|9607|N|
+sAbbaspur||IN||3382|7398|N|
+sAbbots Langley||GB||5171|-42|N|
+sAbdel Begrou||ML||1550|-695|N|
+sAbdi||TD||1280|2130|N|
+sAbercarn||GB||5165|-313|N|
+sAberkenfig||GB||5154|-360|N|
+sAbra Pampa||AR||-2272|-6570|N|
+sAbram||GB||5351|-259|N|
+sAbraveses||PT||4068|-792|N|
+sAcadia||CA||5097|-11406|N|
+sAcari||BR||-644|-3664|N|
+sAcatlán de Juárez||MX||2042|-10359|N|
+sAccokeek||US||3867|-7703|N|
+sAcharapakkam||IN||1240|7982|N|
+sAchchippatti||IN||1070|7701|N|
+sAci Sant'Antonio||IT||3760|1512|N|
+sAcoyapa||NI||1197|-8517|N|
+sAcri||IT||3950|1639|N|
+sActon||CA||4363|-8004|N|
+sAd Dawhah||PS||3170|3518|N|
+sAdendorf||DE||5328|1044|N|
+sAesch||CH||4747|760|N|
+sAgaram||IN|Tamil Nadu|1311|8023|N|
+sAgastiswaram||IN||810|7752|N|
+sAgbaou||CI||634|-385|N|
+sAgnita||RO||4597|2462|N|
+sAgrahara Samakkulam||IN||1115|7701|N|
+sAguas Verdes||PE||-348|-8024|N|
+sAgudos do Sul||BR||-2599|-4934|N|
+sAguilar||PH||1589|12024|N|
+sAhirkheri||IN||2268|7580|N|
+sAibonito||PR||1814|-6627|N|
+sAidlingen||DE||4868|890|N|
+sAiea||US||2138|-15793|N|
+sAigle||CH||4632|696|N|
+sAine Draham||TN||3678|869|N|
+sAinring||DE||4781|1294|N|
+sAire-sur-la-Lys||FR||5064|240|N|
+sAjigasawa||JP||4077|14020|N|
+sAjuda||GW||1186|-1561|N|
+sAkademmistechko||UA||5047|3036|N|
+sAkbez||TR|Hatay|3686|3652|N|
+sAken||DE||5185|1204|N|
+sAkera||IN||2701|7581|N|
+sAkhuryan||AM||4078|4390|N|
+sAkil||MX||2027|-8935|N|
+sAkim Swedru||GH||589|-102|N|
+sAkkuş||TR|Ordu|4079|3702|N|
+sAklim||MA||3492|-243|N|
+sAkom II||CM||278|1057|N|
+sAksu||TR|Sivas|4009|3803|N|
+sAksubayevo||RU||5485|5080|N|
+sAktas||KZ||4978|7296|N|
+sAktau||KZ|Karagandı Eyaleti|5023|7307|N|
+sAktau||KZ|Karagandı Eyaleti|4803|7283|N|
+sAktyubinskiy||RU||5481|5281|N|
+sAl Artawiyah||SA||2650|4535|N|
+sAl Barakat||LY||2489|1018|N|
+sAl Bardiyah||LY||3176|2509|N|
+sAl Ghantu||SY||3482|3670|N|
+sAl Jazirah al Hamra||AE||2571|5581|N|
+sAl Jubayl||SA||2540|4965|N|
+sAl Karamah||JO||3195|3558|N|
+sAl Kawa||SD||1375|3250|N|
+sAl Khadir||PS||3169|3517|N|
+sAl Khadra||LY||3244|1377|N|
+sAl Kiremit al Arakiyyin||SD||1435|3294|N|
+sAl M'aziz||MA||3367|-632|N|
+sAl Mahwit||YE||1547|4354|N|
+sAl Masallamiyya||SD||1457|3334|N|
+sAl Matlin||TN||3725|1005|N|
+sAl Mazar al Janubi||JO||3107|3569|N|
+sAl Mindak||SA||2016|4128|N|
+sAl Musayfirah||SY||3263|3634|N|
+sAl Qarah||SA||2542|4967|N|
+sAl Qbab||MA||3274|-552|N|
+sAl Ubaydiyah||PS||3172|3529|N|
+sAl Wafrah||KW||2864|4793|N|
+sAl'burikent||RU||4297|4747|N|
+sAla||IN||1025|7619|N|
+sAlachua||US||2975|-8242|N|
+sAlagappapuram||IN||815|7754|N|
+sAlakak||CN||4774|8750|N|
+sAlaminos||PH|Pangasinan|1616|11998|N|
+sAlamosa||US||3747|-10587|N|
+sAlapa||NG||862|438|N|
+sAlappakkam||IN|Tamil Nadu|1268|8000|N|
+sAlaqahdari Dishu||AF||3043|6330|N|
+sAlassio||IT||4400|817|N|
+sAlatri||IT||4173|1334|N|
+sAlauca||HN||1385|-8668|N|
+sAlberobello||IT||4078|1724|N|
+sAlbert||FR||5000|265|N|
+sAlberti||AR||-3503|-6028|N|
+sAlbisola Superiore||IT||4434|851|N|
+sAlcalá||CO||467|-7578|N|
+sAlcanar||ES||4054|48|N|
+sAlcoa||US||3579|-8397|N|
+sAlcochete||PT||3876|-896|N|
+sAlcàsser||ES||3937|-44|N|
+sAlcácer do Sal||PT||3837|-851|N|
+sAldinga Beach||AU||-3528|13846|N|
+sAleksandriyskaya||RU||4423|4335|N|
+sAleksandrov Gay||RU||5014|4857|N|
+sAlekseyevskoye||RU||5531|5012|N|
+sAlenquer||PT||3905|-901|N|
+sAlexandria||US|Kentucky|3896|-8439|N|
+sAleşd||RO||4706|2240|N|
+sAlfaro||ES||4218|-175|N|
+sAlfonsine||IT||4451|1204|N|
+sAlfonso||PH||1414|12085|N|
+sAlfredo Wagner||BR||-2770|-4933|N|
+sAlfredton||AU||-3757|14382|N|
+sAlgarrobo||CL||-3337|-7168|N|
+sAlgarrobo||CO||1019|-7458|N|
+sAlholm||DK||5466|1172|N|
+sAliabad||AZ||4148|4663|N|
+sAliade||NG||730|848|N|
+sAlikherva||IN||2228|7372|N|
+sAliquippa||US||4064|-8024|N|
+sAlkhan-Kala||RU||4326|4554|N|
+sAlleroy||RU||4322|4628|N|
+sAlleur||BE||5067|551|N|
+sAllipura||IN||1349|7746|N|
+sAlly Land||KY||1934|-8112|N|
+sAlma||US|Michigan|4338|-8466|N|
+sAlmafuerte||AR||-3219|-6426|N|
+sAlmoloya del Río||MX||1916|-9949|N|
+sAlotau||PG||-1032|15046|N|
+sAlpena||US||4506|-8343|N|
+sAlpine||US|Utah|4045|-11178|N|
+sAlsbach||DE||4974|862|N|
+sAlsbach-Hähnlein||DE||4974|860|N|
+sAltamirano||MX|Chiapas|1673|-9204|N|
+sAltavilla Vicentina||IT||4551|1147|N|
+sAltdorf||CH||4688|864|N|
+sAltenberge||DE||5205|747|N|
+sAltenholz||DE||5440|1013|N|
+sAlto Paraíso de Goiás||BR||-1414|-4752|N|
+sAlto Piquiri||BR||-2403|-5344|N|
+sAltopascio||IT||4382|1068|N|
+sAltstätten||CH||4738|955|N|
+sAltusried||DE||4780|1021|N|
+sAlur||IN|Kerala|1060|7610|N|
+sAlvorada||BR|Tocantins|-1248|-4912|N|
+sAlvorada do Sul||BR||-2278|-5123|N|
+sAlwa Tirunagari||IN||861|7794|N|
+sAlwarkurichchi||IN||878|7740|N|
+sAmady Ounaré||SN||1535|-1302|N|
+sAmagunze||NG||633|765|N|
+sAmalfi||CO||691|-7508|N|
+sAmanpur||IN||2771|7874|N|
+sAmatlán de los Reyes||MX||1885|-9692|N|
+sAmaxac de Guerrero||MX||1935|-9817|N|
+sAmbagarh Chauki||IN||2078|8075|N|
+sAmbodivoara||MG||-1433|4998|N|
+sAmbulong||PH||1409|12106|N|
+sAmeal||PT||4117|-860|N|
+sAmesbury||GB||5118|-178|N|
+sAmherst||CA||4583|-6420|N|
+sAmian||CI||647|-364|N|
+sAmityville||US||4068|-7342|N|
+sAmkhera||IN||2321|7993|N|
+sAmlamé||TG||747|90|N|
+sAmnéville||FR||4926|613|N|
+sAmoriakro||CI||710|-353|N|
+sAmposta||ES|Madrid|4043|-362|N|
+sAmurrio||ES||4305|-300|N|
+sAn Ros||IE||5352|-610|N|
+sAnaconda||US||4613|-11294|N|
+sAnagni||IT||4174|1316|N|
+sAnalalava||MG||-1463|4775|N|
+sAnamã||BR||-358|-6140|N|
+sAnar Darah||AF||3276|6165|N|
+sAndalusia||US||3131|-8648|N|
+sAndergrove||AU||-2108|14918|N|
+sAndernos-les-Bains||FR||4475|-110|N|
+sAnderson||US|Kaliforniya|4045|-12230|N|
+sAndop||PH||786|12575|N|
+sAndoung Khmaer||KH||1061|10417|N|
+sAndover||US|Florida|2597|-8021|N|
+sAndovoranto||MG||-1895|4911|N|
+sAndreapol||RU||5665|3226|N|
+sAndriyivka||UA||4954|3663|N|
+sAndrézieux-Bouthéon||FR||4553|426|N|
+sAngelim||BR||-889|-3629|N|
+sAngkor Sar||KH||1125|10562|N|
+sAngus||CA||4432|-7988|N|
+sAniche||FR||5033|325|N|
+sAnjos||PT||3873|-914|N|
+sAnjuna||IN||1558|7374|N|
+sAnle Garden||CN||2258|11390|N|
+sAnlong Thnaot||KH||1253|10420|N|
+sAnnandale||AU|Yeni Güney Galler|-3388|15117|N|
+sAnnfield Plain||GB||5486|-174|N|
+sAnnoeullin||FR||5053|293|N|
+sAnthicad||IN||1046|7612|N|
+sAnthony||US|New Mexico|3200|-10661|N|
+sAntri||IN||2606|7821|N|
+sAntyfiyivka||UA||5049|3047|N|
+sAntônio Dias||BR||-1965|-4287|N|
+sAntônio João||BR||-2219|-5595|N|
+sAntúnez (Morelos)||MX||1901|-10220|N|
+sAnuling||PH||604|12101|N|
+sAnykščiai||LT||5553|2510|N|
+sAnísio de Abreu||BR||-919|-4305|N|
+sAo Luek||TH||838|9872|N|
+sAojingchong||CN||2268|11379|N|
+sAp Binh Chanh||VN||1055|10526|N|
+sAp Xuan Son||VN||1065|10735|N|
+sApatou||GF||516|-5434|N|
+sApiúna||BR||-2704|-4939|N|
+sApolinario Saravia||AR||-2443|-6400|N|
+sAppukkudal||IN||1147|7758|N|
+sAqadyr||KZ||4826|7286|N|
+sAr-Rahaibat||LY||3185|1184|N|
+sAradas||PT||4062|-864|N|
+sAradeo||IT||4013|1813|N|
+sAramari||BR||-1208|-3850|N|
+sArambol||IN||1569|7370|N|
+sAranzazu||CO||527|-7549|N|
+sArapgir||TR|Malatya|3904|3850|N|
+sArataca||BR||-1526|-3941|N|
+sArateh||IR||3649|5295|N|
+sArauquita||CO||703|-7143|N|
+sArauá||BR||-1126|-3762|N|
+sAraxá||BR|Amapá|0|-5106|N|
+sAraújos||BR||-1995|-4517|N|
+sArbour Lake||CA||5113|-11420|N|
+sArceburgo||BR||-2136|-4694|N|
+sArdal||IR||3200|5066|N|
+sArden Hills||US||4505|-9316|N|
+sArdooie||BE||5098|320|N|
+sArdrossan||GB||5565|-481|N|
+sAreiópolis||BR||-2267|-4866|N|
+sArgayash||RU||5549|6087|N|
+sArgeles||FR||4255|302|N|
+sArgostólion||GR||3818|2049|N|
+sAriano Irpino-Martiri||IT||4116|1511|N|
+sAricagua||VE||1024|-6390|N|
+sArimalam||IN||1025|7888|N|
+sArizona City||US||3276|-11167|N|
+sArkhara||RU||4942|13008|N|
+sArlesheim||CH||4749|762|N|
+sArluno||IT||4550|894|N|
+sArlöv||SE||5563|1307|N|
+sArmadale||AU|Victoria|-3786|14502|N|
+sArncliffe||AU||-3394|15115|N|
+sArpajon||FR||4859|225|N|
+sArques||FR||5073|230|N|
+sArrabah||PS||3241|3520|N|
+sArraias||BR||-1293|-4694|N|
+sArsande||IN||2343|8535|N|
+sArshakunti||IN||1308|7742|N|
+sArtarmon||AU||-3382|15118|N|
+sArteaga||MX|Michoacán|1836|-10229|N|
+sArth||CH||4706|852|N|
+sArue||PF||-1753|-14953|N|
+sArundel||AU||-2794|15336|N|
+sArvorezinha||BR||-2887|-5218|N|
+sAs Sanad||TN||3446|926|N|
+sAsahi||JP|Fukui|3597|13612|N|
+sAsahi||JP|Toyama|3695|13756|N|
+sAscencion||PE||-1278|-7498|N|
+sAskarovo||RU||5333|5852|N|
+sAspen Woods||CA||5104|-11419|N|
+sAssaie-kouassikro||CI||697|-390|N|
+sAssinovskaya||RU||4324|4518|N|
+sAsten||NL||5140|575|N|
+sAstoria||US|Oregon|4619|-12383|N|
+sAsyr Kakabayew||TM||4228|5872|N|
+sAtarrabia||ES||4283|-161|N|
+sAtauro||TL||-827|12560|N|
+sAthelstone||AU||-3487|13870|N|
+sAthy||IE||5299|-698|N|
+sAtilio Vivacqua||BR||-2091|-4120|N|
+sAtiquizaya||SV||1398|-8975|N|
+sAtmore||US||3102|-8749|N|
+sAtoka||US||3544|-8978|N|
+sAtripalda||IT||4092|1483|N|
+sAttanur||IN||1150|7814|N|
+sAttil||PS||3237|3507|N|
+sAttinguié||CI|Lagunes|547|-419|N|
+sAttinguié||CI|Agneby|606|-455|N|
+sAttleborough||GB|Norfolk|5252|102|N|
+sAttleborough||GB|Warwickshire|5251|-145|N|
+sAtzacan||MX||1891|-9708|N|
+sAuerbach||DE|Bavyera|4969|1163|N|
+sAugusta||US|Kansas|3769|-9698|N|
+sAugustdorf||DE||5191|873|N|
+sAulendorf||DE||4795|964|N|
+sAulnoye-Aymeries||FR||5020|384|N|
+sAuriol||FR||4337|563|N|
+sAurora||PH|Zamboanga del Sur|795|12358|N|
+sAvadattur||IN||1170|7786|N|
+sAveley||AU||-3178|11599|N|
+sAvelgem||BE||5078|345|N|
+sAver-o-Mar||PT||4141|-878|N|
+sAvigliana||IT||4508|740|N|
+sAvon Park||US||2760|-8151|N|
+sAvonhead||NZ||-4351|17255|N|
+sAvranches||FR||4868|-136|N|
+sAvzikent||TJ||3780|6928|N|
+sAwapuni||NZ||-4038|17558|N|
+sAwu||CN||3429|10415|N|
+sAydar||UA||4953|3912|N|
+sAyer Hangat||MY||642|9982|N|
+sAyn Janna||JO||3233|3576|N|
+sAyntap||AM||4010|4446|N|
+sAyutinskiy||RU||4778|4015|N|
+sAz Zallaq||BH||2605|5049|N|
+sAçucena||BR||-1907|-4255|N|
+sAñisoc||GQ||187|1077|N|
+sIngeniero Guillermo N. Juárez|asentamiento;ingeniero juarez|AR||-2390|-6186|N|
+sKuybyshevskiy|abdurahmoni jomi;kuybyshevsk|TJ||3795|6881|N|
+sÁgios Stéfanos||GR||3815|2386|N|
+sÁgua Branca||BR|Paraíba|-751|-3764|N|
+sÁguia Branca||BR||-1898|-4074|N|
+sÁlamos||MX||2703|-10894|N|
+sÄlajärvi||FI|Güney Ostrobothnia|6300|2382|N|
+sÄlmhult||SE||5655|1414|N|
+sÄlta||SE||5927|1818|N|
+sÅhus||SE||5592|1428|N|
+sÅmål||SE||5905|1270|N|
+sÅstorp||SE||5614|1294|N|
+sĦamrun||MT||3588|1448|N|
+sAadorf||CH||4749|890|M|
+sAars||DK||5680|951|M|
+sAbatskoye||RU||5629|7045|M|
+sAbbar||IR||3693|4896|M|
+sAbbotsford||AU|Victoria|-3780|14500|M|
+sAberdeen||ZA||-3248|2407|M|
+sAberdeen Centre||HK||2225|11415|M|
+sAbingdon||US||3671|-8198|M|
+sAbira||JP||4282|14183|M|
+sAbiramam||IN||944|7844|M|
+sAboso||GH||536|-195|M|
+sAbsecon||US||3943|-7450|M|
+sAbu Ghaush||IL||3181|3511|M|
+sAcacoyagua||MX||1534|-9268|M|
+sAcate||IT||3702|1449|M|
+sAcayuca||MX||2003|-9884|M|
+sAchacachi||BO||-1605|-6869|M|
+sAchicourt||FR||5027|276|M|
+sAchí||CO||857|-7456|M|
+sActon||US|Kaliforniya|3447|-11820|M|
+sActon Vale||CA||4565|-7257|M|
+sAcırlı||TR|Mardin|3746|4130|M|
+sAdaikkakuzhi||IN||831|7714|M|
+sAdamovka||RU||5152|5994|M|
+sAdaou||CI||543|-326|M|
+sAdilpur||PK||2794|6932|M|
+sAdlington||GB||5361|-261|M|
+sAdolfo López Mateos||MX||2847|-10730|M|
+sAdoru||NG||698|716|M|
+sAdâncata||RO||4773|2630|M|
+sAdéta||TG||713|73|M|
+sAfanyangan||TG||648|165|M|
+sAffalikro||CI||665|-338|M|
+sAffiénou||CI||541|-292|M|
+sAféré||CI||690|-408|M|
+sAgatti||IN||1084|7218|M|
+sAgbabu||NG||659|483|M|
+sAgira||IT||3766|1452|M|
+sAgou||CI||598|-394|M|
+sAgua Blanca Sur||HN||1525|-8788|M|
+sAguadulce||PA||824|-8054|M|
+sAguelhok||ML||1946|86|M|
+sAguililla||MX||1874|-10279|M|
+sAhmadabad Cantonment||IN||2305|7261|M|
+sAhmadpur||IN|Batı Bengal|2383|8769|M|
+sAhrensbök||DE||5401|1057|M|
+sAin Aicha||MA||3446|-469|M|
+sAintree||AU||-3772|14467|M|
+sAipe||CO||322|-7524|M|
+sAiquile||BO||-1820|-6518|M|
+sAirmont||US||4110|-7412|M|
+sAizpute||LV||5672|2160|M|
+sAjuy||PH||1117|12302|M|
+sAk'ordat|agordat|ER||1555|3788|M|
+sAkaa||FI||6117|2387|M|
+sAkalgarh||IN|Pencap|3076|7565|M|
+sAkalla||SE||5941|1791|M|
+sAkgedik||TR|İzmir|3864|2728|M|
+sAkiéni||GA||-117|1388|M|
+sAkkeshi||JP||4304|14485|M|
+sAkkistau||KZ||4722|5101|M|
+sAkridou||CI||563|-561|M|
+sAksaray||TR|İstanbul|4101|2895|M|
+sAksay||RU|Dağıstan|4337|4644|M|
+sAksu||KZ|Akmola Eyaleti|5244|7196|M|
+sAktanysh||RU||5572|5407|M|
+sAktoprak||TR|Gaziantep|3719|3729|M|
+sAl Abraq||LY||3279|2200|M|
+sAl Hitmi||QA||2528|5155|M|
+sAl Hudaiba||AE||2524|5528|M|
+sAl Jafr||SA||2538|4972|M|
+sAl Jubaylah||SA||2491|4645|M|
+sAl Madam||AE||2497|5578|M|
+sAl Ritchie||CA||5044|-10458|M|
+sAl Uyaynah||SA||2491|4638|M|
+sAl Wadi'ah||SA||1706|4709|M|
+sAl-Bi'na||IL||3293|3527|M|
+sAlabat||PH||1410|12201|M|
+sAlagapuram||IN||1189|7892|M|
+sAlaior||ES||3993|414|M|
+sAlajärvi||FI|Güney Ostrobothnia|6300|2382|M|
+sAlamelumangapuram||IN||1294|7919|M|
+sAlamo Heights||US||2948|-9847|M|
+sAlangalang||PH||1121|12485|M|
+sAlashankou||CN||4517|8257|M|
+sAlawalpur||IN||3143|7566|M|
+sAlbano Sant'Alessandro||IT||4569|977|M|
+sAlbergaria-a-Velha||PT||4069|-848|M|
+sAlbertina||ZA||-3421|2158|M|
+sAlbion||US|Michigan|4224|-8475|M|
+sAlbro Lake||CA||4468|-6358|M|
+sAlcala||PH||1585|12052|M|
+sAlderwood Manor||US||4781|-12226|M|
+sAldingen||DE||4810|870|M|
+sAldrich Garden||HK||2228|11423|M|
+sAlejal||PH||738|12566|M|
+sAleksandrovskoye||RU|Tomsk Oblastı|5674|8539|M|
+sAlella||ES||4149|229|M|
+sAlexander Heights||AU||-3183|11587|M|
+sAlexandria||AU||-3390|15120|M|
+sAlfei Menasheh||PS||3217|3501|M|
+sAlfonso Castaneda||PH||1580|12131|M|
+sAlgermissen||DE||5225|997|M|
+sAlgester||AU||-2761|15303|M|
+sAlguazas||ES||3805|-125|M|
+sAli-Yurt||RU||4314|4485|M|
+sAlicante||PH||1090|12302|M|
+sAligarh||IN|Racasthan|2597|7608|M|
+sAlik Ghund||PK||3049|6752|M|
+sAlkhan-Churt||RU||4335|4479|M|
+sAlkhan-Yurt||RU||4323|4557|M|
+sAllersberg||DE||4925|1124|M|
+sAlliance||US|Nebraska|4210|-10287|M|
+sAlmagro||ES|Ciudad Real ili|3889|-371|M|
+sAlmargem||PT||3884|-927|M|
+sAlmirante||PA||930|-8240|M|
+sAlmyrós||GR||3918|2276|M|
+sAlnwick||GB||5541|-171|M|
+sAlondra Park||US||3389|-11833|M|
+sAlosso-II||CI||556|-350|M|
+sAlpendurada||PT||4109|-825|M|
+sAlpiarça||PT||3926|-858|M|
+sAlpuyeca||MX||1874|-9926|M|
+sAlta Habana||CU||2306|-8240|M|
+sAltar||MX||3072|-11184|M|
+sAlthengstett||DE||4872|879|M|
+sAltlandsberg||DE||5257|1373|M|
+sAlto Jequitibá||BR||-2043|-4196|M|
+sAlto Paraguai||BR||-1451|-5648|M|
+sAltos de San Francisco||PA||886|-7979|M|
+sAltrip||DE||4944|849|M|
+sAlupka||UA||4442|3404|M|
+sAlvarado||CO||457|-7495|M|
+sAlvear||AR||-2910|-5655|M|
+sAlvesta||SE||5690|1456|M|
+sAlvorada do Norte||BR||-1448|-4649|M|
+sAm Dam||TD||1277|2048|M|
+sAmantea||IT||3913|1608|M|
+sAmapá||BR||204|-5079|M|
+sAmara||RO||4462|2732|M|
+sAmarkantak||IN||2267|8176|M|
+sAmbert||FR||4555|374|M|
+sAmbicapur Pt VI||IN||2478|9279|M|
+sAmbohitrandriamanitra||MG||-1908|4778|M|
+sAmealco de Bonfil||MX||2019|-10014|M|
+sAmetista do Sul||BR||-2736|-5318|M|
+sAmguri||IN||2681|9453|M|
+sAmingaon||IN||2618|9168|M|
+sAmini||IN||1111|7272|M|
+sAmiret Hajjaj||TN||3550|1082|M|
+sAmmanur||IN||1307|7965|M|
+sAmmapettai||IN|Tamil Nadu|1162|7774|M|
+sAmpov Prey||KH||1139|10488|M|
+sAn Ha||VN||1558|10848|M|
+sAnanbin||MM||1691|9613|M|
+sAnanyiv||UA||4772|2996|M|
+sAnaurilândia||BR||-2219|-5272|M|
+sAncenis||FR||4737|-117|M|
+sAndarak||KG||3977|6946|M|
+sAnderson Mill||US||3045|-9781|M|
+sAnderten||DE||5236|986|M|
+sAndorra la Vella|andorra;andorra la vieja|ES||4098|-45|M|
+sAndover||US|Massachusetts|4266|-7114|M|
+sAndrews Farm||AU||-3468|13866|M|
+sAndreyevka||RU||5598|3714|M|
+sAndro||IN||2475|9404|M|
+sAndrushivka||UA||5002|2902|M|
+sAndırın||TR|Kahramanmaraş|3758|3635|M|
+sAnenii Noi||MD||4688|2924|M|
+sAngelslo||NL||5278|693|M|
+sAngelândia||BR||-1773|-4227|M|
+sAngkoul||KH||1047|10439|M|
+sAngola||US||4163|-8500|M|
+sAnina||RO||4508|2186|M|
+sAnita Garibaldi||BR||-2769|-5113|M|
+sAniva||RU||4672|14253|M|
+sAnle||CN||2256|11390|M|
+sAnmenkou||CN||3328|10563|M|
+sAnna Paulowna||NL||5286|484|M|
+sAnnan||GB||5499|-326|M|
+sAnnandale||AU|Queensland|-1932|14679|M|
+sAnnavasal||IN||1046|7870|M|
+sAnno||CI||586|-438|M|
+sAnoumaba||CI||634|-452|M|
+sAnsheng||CN||3069|10772|M|
+sAntigo||US||4514|-8915|M|
+sAntu||IN||2606|8190|M|
+sAntúnez||MX||1902|-10221|M|
+sAnzola dell'Emilia||IT||4454|1121|M|
+sAobadai||JP|Tokyo|3565|13969|M|
+sAp Tan My||VN||1062|10552|M|
+sAp Tan Ngai||VN||1023|10628|M|
+sApahida||RO||4682|2375|M|
+sAparecida||BR|Paraíba|-678|-3809|M|
+sApiacás||BR||-954|-5745|M|
+sAppouasso||CI||596|-318|M|
+sAqqan||CN||3647|8197|M|
+sAqraba||PS||3212|3535|M|
+sAr Riqqah||AE||2527|5531|M|
+sArab||US||3432|-8650|M|
+sAragona||IT||3740|1362|M|
+sAraguaçu||BR||-1293|-4983|M|
+sArandas||MX|Guanajuato|2072|-10137|M|
+sAransas Pass||US||2791|-9715|M|
+sAraponga||BR||-2067|-4252|M|
+sAraporã||BR||-1844|-4918|M|
+sArarat||AU||-3729|14293|M|
+sArarat village||AM||3983|4470|M|
+sAraricá||BR||-2961|-5092|M|
+sAratuípe||BR||-1308|-3900|M|
+sArboletes||CO||885|-7643|M|
+sArbora||PK||3446|7306|M|
+sArcadia||US|Florida|2722|-8186|M|
+sArcen||NL||5148|618|M|
+sArchidona||ES||3710|-439|M|
+sArchángelos||GR||3621|2811|M|
+sArcisate||IT||4586|887|M|
+sArdatov||RU|Nijniy Novgorod Oblastı|5524|4310|M|
+sArdatov||RU|Mordovya|5484|4624|M|
+sArealva||BR||-2203|-4891|M|
+sArenys de Munt||ES||4161|254|M|
+sArgo||SD||1952|3042|M|
+sArgoncilhe||PT||4103|-854|M|
+sArgudan||RU||4342|4391|M|
+sAriceştii-Rahtivani||RO||4495|2583|M|
+sArinj||AM||4023|4458|M|
+sArio de Rayón||MX||2003|-10235|M|
+sAriranha||BR||-2119|-4879|M|
+sAritao||PH||1630|12103|M|
+sArjyapalli Marine||IN||1932|8497|M|
+sArkalochóri||GR||3515|2527|M|
+sArkhipo-Osipovka||RU||4437|3853|M|
+sArkhonskaya||RU||4311|4451|M|
+sArmazém||BR||-2826|-4902|M|
+sArnprior||CA||4543|-7635|M|
+sArnstein||DE||4998|997|M|
+sArroyo||PR||1797|-6606|M|
+sArteaga||MX|Coahuila|2545|-10085|M|
+sAruanã||BR||-1492|-5108|M|
+sArévalo||ES||4106|-472|M|
+sAs Susah||SY||3453|4096|M|
+sAsakusabashi||JP||3570|13978|M|
+sAsbury Lake||US||3005|-8182|M|
+sAscurra||BR||-2696|-4938|M|
+sAsh Shihaniyah||QA||2537|5122|M|
+sAsh Shuyukh||PS||3157|3516|M|
+sAshaghi Guzdak||AZ||4048|4967|M|
+sAshbourne||GB||5302|-173|M|
+sAshburton||AU||-3787|14508|M|
+sAshland||US|New Jersey|3986|-7501|M|
+sAshland||US|Wisconsin|4659|-9088|M|
+sAshtian||IR||3452|5001|M|
+sAsikkala||FI||6122|2550|M|
+sAsingan||PH||1601|12067|M|
+sAspach||DE||4897|940|M|
+sAssago||IT||4541|913|M|
+sAssangbadji||CI||641|-388|M|
+sAssaoufoué||CI||658|-422|M|
+sAsseln||DE||5153|759|M|
+sAssis Brasil||BR||-1094|-6957|M|
+sAssouba||CI||546|-326|M|
+sAsturias||PH||1057|12372|M|
+sAt Tarfah||QA||2537|5149|M|
+sAt Tubi||SA||2656|4999|M|
+sAtakent||TR|Mersin|3640|3406|M|
+sAteli Mandi||IN||2810|7626|M|
+sAterazawa||JP||3838|14021|M|
+sAtherton||AU||-1727|14548|M|
+sAthhmuqam||PK||3459|7391|M|
+sAthol||US||4260|-7223|M|
+sAthus||BE||4956|584|M|
+sAtlatlahucan||MX||1893|-9890|M|
+sAtlit||IL||3269|3494|M|
+sAtotonilco de Tula||MX||2001|-9922|M|
+sAtouguia da Baleia||PT||3934|-933|M|
+sAttani||IN||1152|7751|M|
+sAttippatti||IN||949|7813|M|
+sAttnang-Puchheim||AT||4801|1372|M|
+sAtwell||AU||-3214|11587|M|
+sAtça||TR|Aydın|3789|2822|M|
+sAuburn||US|Georgia|3401|-8383|M|
+sAuby||FR||5041|305|M|
+sAudubon||US|New Jersey|3989|-7507|M|
+sAudubon||US|Pensilvanya|4013|-7543|M|
+sAugust||US||3798|-12126|M|
+sAulnoy-lez-Valenciennes||FR||5033|353|M|
+sAuna||NG||1019|472|M|
+sAureilhan||FR||4324|10|M|
+sAurinkolahti||FI||6020|2515|M|
+sAuvelais||BE||5045|463|M|
+sAuxonne||FR||4719|539|M|
+sAvallon||FR||4749|391|M|
+sAvanur||IN||1060|7618|M|
+sAveley||GB||5150|25|M|
+sAves||PT||4137|-841|M|
+sAviano||IT||4607|1259|M|
+sAwang||PH||715|12422|M|
+sAwans||BE||5067|546|M|
+sAxel||NL||5127|391|M|
+sAxtla de Terrazas||MX||2144|-9888|M|
+sAyakod||IN||835|7730|M|
+sAyazlı||TR|Ordu|4103|3748|M|
+sAyaş||TR|Ankara|4002|3233|M|
+sAydıncık||TR|Mersin|3614|3332|M|
+sAydıntepe||TR|Bayburt|4038|4014|M|
+sAyr||AU||-1957|14741|M|
+sAytré||FR||4613|-112|M|
+sAzara||IN||2612|9161|M|
+sAzhikkal||IN||1194|7531|M|
+sAzuaga||ES||3827|-568|M|
+sAzzun||PS||3217|3506|M|
+sAğva||TR|İstanbul|4114|2986|M|
+sAşağı Hisar||TR|Antalya|3678|3145|M|
+sÁlvaro Obregón||MX|Michoacán|1982|-10104|M|
+sÅs||NO||5966|1079|M|
+sĀhuimanu||US||2144|-15784|M|
+sA dos Cunhados||PT||3915|-930|L|
+sAaitanit||LB||3356|3567|L|
+sAalburg||NL||5175|513|L|
+sAamadi||IN||2077|8149|L|
+sAarburg||CH||4732|790|L|
+sAbadeh Tashk||IR||2981|5373|L|
+sAbadiânia||BR||-1620|-4871|L|
+sAbagur||RU||5373|8725|L|
+sAbanilla||ES||3821|-104|L|
+sAbatiá||BR||-2330|-5031|L|
+sAbaíra||BR||-1325|-4166|L|
+sAbbadia San Salvatore||IT||4288|1167|L|
+sAbcoude||NL||5227|497|L|
+sAbdan||IR||2808|5177|L|
+sAberdeen||US|Kuzey Karolina|3513|-7943|L|
+sAbertridwr||GB||5160|-327|L|
+sAbi Beyglu||IR||3828|4855|L|
+sAbilene||US|Kansas|3892|-9721|L|
+sAbocho||NG||757|699|L|
+sAbradine||CI||620|-361|L|
+sAbraka||NG||579|610|L|
+sAbronambué||CI||676|-334|L|
+sAbsam||AT||4730|1151|L|
+sAbtsgmünd||DE||4890|1000|L|
+sAcacia Ridge||AU||-2758|15303|L|
+sAcauã||BR||-822|-4108|L|
+sAchada Eugénio Lima||CV||1493|-2352|L|
+sAchadinha||CV||1493|-2351|L|
+sAchikulak||RU||4455|4484|L|
+sAcolla||PE||-1173|-7555|L|
+sActipan de Morelos||MX||1896|-9780|L|
+sAcuitzio del Canje||MX||1950|-10133|L|
+sAcultzingo||MX||1872|-9730|L|
+sAcıgöl||TR|Nevşehir|3855|3451|L|
+sAdalar||TR|İstanbul|4087|2913|L|
+sAdbhar||IN||2195|8302|L|
+sAddo||ZA||-3355|2569|L|
+sAdegem||BE||5121|350|L|
+sAdelebsen||DE||5158|975|L|
+sAdelia María||AR||-3363|-6402|L|
+sAdelsdorf||DE||4947|1069|L|
+sAderbissinat||NE||1563|789|L|
+sAdri||IN||2097|7029|L|
+sAdyar||IN||1287|7492|L|
+sAdébem||CI||547|-584|L|
+sAegina||GR||3775|2343|L|
+sAfis||SY||3591|3680|L|
+sAfumați||RO||4452|2627|L|
+sAgabar||SO||993|4392|L|
+sAgapovka||RU||5330|5913|L|
+sAgastinuagan||IN||1937|8503|L|
+sAgbossou||CI||686|-408|L|
+sAgerola||IT||4064|1454|L|
+sAghbala||MA||3248|-564|L|
+sAghlal||DZ||3520|-107|L|
+sAguilar de Campoo||ES||4279|-426|L|
+sAgupit||PH||1342|12332|L|
+sAgăş||RO||4648|2622|L|
+sAhizabré||CI||605|-610|L|
+sAhmet Taner Kışlalı||TR|İzmir|3850|2708|L|
+sAhuacatlán||MX||2105|-10448|L|
+sAigues-Mortes||FR||4357|419|L|
+sAir Force Academy||US||3899|-10486|L|
+sAiravadanallur||IN||991|7816|L|
+sAirola||IT||4106|1456|L|
+sAirport West||AU||-3772|14488|L|
+sAirway Heights||US||4764|-11759|L|
+sAish Maqam||IN||3387|7528|L|
+sAizenay||FR||4674|-161|L|
+sAizkraukle||LV||5660|2526|L|
+sAjacuba||MX||2009|-9912|L|
+sAjdovščina||SI||4589|1391|L|
+sAjuchitlán del Progreso||MX||1815|-10048|L|
+sAjuricaba||BR||-2824|-5377|L|
+sAkaira||IN||2823|7685|L|
+sAkalgarh||IN|Pencap|2982|7589|L|
+sAkankpa||NG||513|819|L|
+sAkaren||JP||2832|12993|L|
+sAkdas||TM||4004|5313|L|
+sAkdoni Khurd||IN||2416|8628|L|
+sAke-Eze||NG||592|768|L|
+sAkhalkalaki||GE||4141|4349|L|
+sAkhand||IR||2744|5275|L|
+sAkka||MA||2939|-825|L|
+sAkradio||CI||544|-436|L|
+sAkranes||IS||6432|-2207|L|
+sAksakovo||BG||4326|2782|L|
+sAksuat||KZ||4872|8370|L|
+sAktsyabrski||BY||5265|2888|L|
+sAl Hada||SA||2136|4028|L|
+sAl Jaradiyah||SA||1658|4291|L|
+sAl Khabaisi||AE||2527|5533|L|
+sAl Markaz||SA||2540|4973|L|
+sAl Mughraqah||PS||3147|3441|L|
+sAl Mulayda||SA||2632|4379|L|
+sAl Muwayh||SA||2243|4176|L|
+sAl Qatranah||JO||3125|3605|L|
+sAl Qatrun||LY||2495|1465|L|
+sAl Qurayya||SY||3254|3660|L|
+sAl Quwayrah||JO||2980|3531|L|
+sAl Yasiniyah||EG||3095|3007|L|
+sAlagoinha do Piauí||BR||-701|-4094|L|
+sAlamadi||IN||1321|8011|L|
+sAlambari||BR||-2355|-4790|L|
+sAlandurai||IN||1095|7679|L|
+sAlba Posse||AR||-2757|-5468|L|
+sAlbbruck||DE||4759|813|L|
+sAlbert Park/Radisson Heights||CA||5104|-11400|L|
+sAlberta Avenue||CA||5357|-11348|L|
+sAlbertville||US|Minnesota|4524|-9365|L|
+sAlbeşti||RO|Botoșani ili|4770|2707|L|
+sAlbion Park Rail||AU||-3457|15079|L|
+sAlcalà de Xivert||ES||4030|23|L|
+sAlcester||GB||5222|-187|L|
+sAldenhoven||DE||5090|628|L|
+sAldona||IN||1559|7387|L|
+sAlexandria||GB||5599|-459|L|
+sAlfdorf||DE||4884|972|L|
+sAlfredo Vasconcelos||BR||-2115|-4378|L|
+sAlgrange||FR||4936|605|L|
+sAlhandra||PT||3893|-901|L|
+sAlifakı||TR|Mersin|3688|3499|L|
+sAlimodian||PH||1082|12243|L|
+sAllambie Heights||AU||-3377|15125|L|
+sAllard||CA||5340|-11353|L|
+sAllen||PH||1250|12428|L|
+sAllendale||US|New Jersey|4104|-7413|L|
+sAllensbach||DE||4772|907|L|
+sAllenton||NZ||-4389|17174|L|
+sAllières-et-Risset||FR||4510|568|L|
+sAlmas||BR||-1157|-4717|L|
+sAlmodóvar del Campo||ES||3871|-418|L|
+sAlmodóvar del Río||ES||3781|-502|L|
+sAlmodôvar||PT||3751|-806|L|
+sAlmussafes||ES||3928|-42|L|
+sAlohungari||GM||1332|-1423|L|
+sAlor Merah||MY||617|10038|L|
+sAlpercata||BR||-1899|-4199|L|
+sAlpestre||BR||-2725|-5304|L|
+sAlpirsbach||DE||4835|840|L|
+sAlta Sierra||US|Kaliforniya|3573|-11855|L|
+sAlta Sierra||US|Kaliforniya|3914|-12105|L|
+sAltach||AT||4735|965|L|
+sAltadore||CA||5102|-11410|L|
+sAltamira do Maranhão||BR||-417|-4547|L|
+sAltamirano||MX|Chiapas|1688|-9215|L|
+sAltaneira||BR||-700|-3974|L|
+sAltbach||DE||4872|938|L|
+sAltenkirchen||DE||5069|764|L|
+sAltentreptow||DE||5369|1326|L|
+sAlter do Chão||BR||-250|-5495|L|
+sAlto Rio Novo||BR||-1906|-4102|L|
+sAltofonte||IT||3804|1329|L|
+sAltomünster||DE||4839|1126|L|
+sAltoona||US|Wisconsin|4480|-9144|L|
+sAltsasu||ES||4290|-217|L|
+sAlur||IN|Karnataka|1298|7599|L|
+sAlzamay||RU||5556|9866|L|
+sAmagi||JP|Okinawa|2782|12890|L|
+sAmalia||ZA||-2725|2505|L|
+sAmani||CI||570|-472|L|
+sAmapá do Maranhão||BR||-168|-4601|L|
+sAmarante||PT||4127|-808|L|
+sAmargarh||IN||3046|7601|L|
+sAmassoma||NG||497|611|L|
+sAmbalema||CO||478|-7476|L|
+sAmbaliyasan||IN||2345|7242|L|
+sAmbarvale||AU||-3409|15080|L|
+sAmbivali T. Tungartan||IN||1890|7317|L|
+sAmbler||US||4015|-7522|L|
+sAmbo||PE||-1013|-7620|L|
+sAmbridge||US||4059|-8023|L|
+sAmby||NL||5086|573|L|
+sAmmapattinam||IN||1002|7923|L|
+sAmoriki||CI||709|-416|L|
+sAmory||US||3398|-8849|L|
+sAmpelákia||GR||3795|2353|L|
+sAmpelóna||GR||3974|2237|L|
+sAnabta||PS||3231|3512|L|
+sAnacapri||IT||4055|1421|L|
+sAnadarko||US||3507|-9824|L|
+sAnantapuram||IN||1212|7938|L|
+sAnbar Alum||IR||3713|5462|L|
+sAncient Oaks||US||4055|-7559|L|
+sAndijk||NL||5275|522|L|
+sAndora||IT||4396|814|L|
+sAndoung Thma||KH||1067|10380|L|
+sAndreotta||IT||3931|1622|L|
+sAndres Bonifacio||PH||1092|12325|L|
+sAndrimont||BE||5061|588|L|
+sAndzhiyevskiy||RU||4424|4309|L|
+sAngical do Piauí||BR||-609|-4274|L|
+sAngkor Meas||KH||1077|10438|L|
+sAngora||US||3994|-7524|L|
+sAnhée||BE||5031|488|L|
+sAnjira||IN||2083|8603|L|
+sAnkum||DE||5254|787|L|
+sAnnweiler am Trifels||DE||4921|798|L|
+sAnoixi||GR||3813|2386|L|
+sAnse à Galets||HT||1883|-7287|L|
+sAnstey||GB||5267|-119|L|
+sAnt||IN||2744|8047|L|
+sAntagarh||IN||2009|8116|L|
+sAntaliya||IN||2077|7299|L|
+sAntipolo||PH|Negros Occidental|1036|12296|L|
+sAntoing||BE||5057|345|L|
+sAntonina do Norte||BR||-678|-3999|L|
+sAntón||PA||840|-8026|L|
+sAntônio Martins||BR||-621|-3791|L|
+sAntônio Olinto||BR||-2599|-5020|L|
+sAnwaram||IN||1763|7838|L|
+sAnwari||IN||2515|8362|L|
+sAougrout||DZ||2870|34|L|
+sApaxtla de Castrejón||MX||1813|-9993|L|
+sApelação||PT||3881|-913|L|
+sApetatitlán Antonio Carbajal||MX||1934|-9818|L|
+sApiacá||BR||-2115|-4157|L|
+sAppiano Gentile||IT||4573|898|L|
+sApplecross||AU||-3202|11583|L|
+sApplewood||US||3976|-10516|L|
+sApplewood Park||CA||5104|-11392|L|
+sApprompron||CI||629|-332|L|
+sApuarema||BR||-1386|-3974|L|
+sApía||CO||511|-7594|L|
+sApúlia e Fão||PT||4151|-877|L|
+sAquem||IN||1526|7399|L|
+sAquia Harbour||US||3846|-7739|L|
+sAr Rujban||LY||3195|1217|L|
+sArabianranta||FI||6021|2498|L|
+sAracena||ES||3789|-656|L|
+sAragatsavan||AM||4032|4366|L|
+sAraguapaz||BR||-1509|-5063|L|
+sAramecina||HN||1374|-8771|L|
+sAran||AZ||4063|4698|L|
+sArana Hills||AU||-2740|15296|L|
+sArandu||BR||-2313|-4905|L|
+sAratiba||BR||-2739|-5230|L|
+sArbore||RO||4773|2593|L|
+sArchbald||US||4149|-7554|L|
+sArchidona||EC||-91|-7781|L|
+sArconate||IT||4554|885|L|
+sArcos||PT|Braga|4152|-842|L|
+sArcos||PT|Aveiro|4045|-844|L|
+sArdud||RO||4763|2288|L|
+sAreaks Tnaot||KH||1237|10564|L|
+sAreial||BR||-706|-3593|L|
+sArenal||MX||1938|-9894|L|
+sArenas de San Pedro||ES||4021|-509|L|
+sAretxabaleta||ES||4303|-250|L|
+sArgamasilla de Alba||ES||3913|-309|L|
+sArgenta||IT||4461|1184|L|
+sArgos Orestiko||GR||4045|2126|L|
+sArgés||ES||3981|-406|L|
+sArias||AR||-3364|-6240|L|
+sAridaía||GR||4097|2206|L|
+sArilje||RS||4375|2010|L|
+sAriyur||IN||1288|7910|L|
+sArlington Heights||US|Pensilvanya|4099|-7522|L|
+sArmăşeşti||RO||4475|2658|L|
+sArneiroz||BR||-632|-4016|L|
+sArnstorf||DE||4856|1282|L|
+sArpaçbahşiş||TR|Mersin|3665|3435|L|
+sArrifana||PT||4092|-850|L|
+sArrifes||PT||3777|-2570|L|
+sArroyo de la Luz||ES||3949|-658|L|
+sArtern||DE||5136|1129|L|
+sArtigues-près-Bordeaux||FR||4486|-50|L|
+sArzúa||ES||4293|-815|L|
+sAs||BE||5101|558|L|
+sAs Saffaniyah||SA||2797|4873|L|
+sAsahigaoka||JP||3573|13968|L|
+sAsan Khurd||IN||2940|7687|L|
+sAsarganj||IN||2515|8669|L|
+sAsau||WS||-1352|-17264|L|
+sAsbach||DE||5067|742|L|
+sAschheim||DE||4817|1172|L|
+sAsgharabad||IR||3265|5148|L|
+sAshida||JP||3627|13832|L|
+sAshland||US|Virjinya|3776|-7748|L|
+sAshoro||JP||4324|14354|L|
+sAshwood||AU||-3787|14511|L|
+sAsirah ash Shamaliyah||PS||3225|3527|L|
+sAsk||NO||6007|1104|L|
+sAskino||RU||5609|5658|L|
+sAskiz||RU||5313|9053|L|
+sAslan Duz||IR||3944|4741|L|
+sAsola||IT||4522|1041|L|
+sAspen||US||3919|-10682|L|
+sAspendale||AU||-3803|14510|L|
+sAspendale Gardens||AU||-3802|14512|L|
+sAssinie-Mafia||CI||513|-329|L|
+sAssié Akpessé||CI||647|-434|L|
+sAssunção do Piauí||BR||-586|-4105|L|
+sAstaneh||IR||3388|4935|L|
+sAstrakhanka||KZ||5153|6980|L|
+sAsudubi||IN||2602|9067|L|
+sAsunción Ixtaltepec||MX||1650|-9506|L|
+sAsvestochóri||GR||4064|2303|L|
+sAsău||RO||4644|2640|L|
+sAtakent||TR|İzmir|3846|2709|L|
+sAtayurt||TR|Mersin|3638|3402|L|
+sAtempan||MX||1984|-9746|L|
+sAtenas||CR||997|-8438|L|
+sAtequiza||MX||2040|-10314|L|
+sAtherton||US||3746|-12220|L|
+sAtitalaquia||MX||2006|-9922|L|
+sAtizapán||MX||1925|-9955|L|
+sAtkinson||US||4284|-7115|L|
+sAtlantic||US||4140|-9501|L|
+sAtotonilco el Grande||MX||2029|-9867|L|
+sAtotonilquillo||MX||2039|-10312|L|
+sAtulayan||PH||1766|12169|L|
+sAu||CH||4743|963|L|
+sAual||GQ||-145|563|L|
+sAuburndale||US|Massachusetts|4235|-7125|L|
+sAuen||AT||4660|1384|L|
+sAuf der Horst||DE||5242|960|L|
+sAuguste Raynaud||FR||4371|726|L|
+sAugusto Pestana||BR||-2851|-5399|L|
+sAuki||SB||-877|16070|L|
+sAuras||IN||2691|8051|L|
+sAurora||BR|Santa Catarina|-2732|-4964|L|
+sAurora||US|Missouri|3697|-9372|L|
+sAussillon||FR||4350|236|L|
+sAustell||US||3381|-8463|L|
+sAuterive||FR||4335|147|L|
+sAuvers-sur-Oise||FR||4907|217|L|
+sAvanca||PT||4081|-857|L|
+sAveleda||PT||4152|-847|L|
+sAvella||IT||4096|1460|L|
+sAvetrana||IT||4035|1773|L|
+sAvia Terai||AR||-2669|-6073|L|
+sAvon||US|Colorado|3963|-10652|L|
+sAwancang||CN||3377|10170|L|
+sAya||JP||3198|13127|L|
+sAyapango||MX||1913|-9880|L|
+sAydıncık||TR|Yozgat|4013|3529|L|
+sAyer Hitam||MY||192|10318|L|
+sAylmer||CA|Ontario|4277|-8098|L|
+sAyn Ibn Fuhayd||SA||2677|4421|L|
+sAyutla||MX||2013|-10435|L|
+sAyvacık||TR|Çanakkale|3960|2640|L|
+sAyy||JO||3113|3564|L|
+sAyyanur Teppakkuttai||IN||1160|7798|L|
+sAyénoua||CI||537|-332|L|
+sAzabu-juban||JP||3566|13974|L|
+sAzitan||CN||3471|10331|L|
+sAzzano San Paolo||IT||4566|967|L|
+sEl Alameyn|al alamayn;el alamein|EG||3083|2896|L|
+sÁcs||HU||4771|1801|L|
+sÁgios Pávlos||GR||4064|2296|L|
+sÁgua Doce||BR||-2700|-5156|L|
+sÁgua Izé||ST||22|673|L|
+sÁguas Mornas||BR||-2769|-4882|L|
+sÁguas da Prata||BR||-2194|-4672|L|
+sÁguas de Santa Bárbara||BR||-2288|-4924|L|
+sÁmfissa||GR||3853|2238|L|
+sÁyios Konstandínos||GR||3863|2140|L|
+sÅby||SE||5867|1618|L|
+sÅbybro||DK||5716|973|L|
+sÅtvidaberg||SE||5820|1600|L|
+sĀdaži||LV||5707|2434|L|
+sAachar Leak||KH||1273|10489|K|
+sAbadia dos Dourados||BR||-1849|-4740|K|
+sAbasan al Jadidah||PS||3134|3435|K|
+sAbasolo||MX|Tamaulipas|2406|-9837|K|
+sAbbeydale||CA||5106|-11393|K|
+sAbbotsford||AU|Yeni Güney Galler|-3385|15113|K|
+sAbegondo||ES||4322|-828|K|
+sAbel Figueiredo||BR||-495|-4839|K|
+sAbenberg||DE||4924|1096|K|
+sAbercynon||GB||5165|-333|K|
+sAberdeen||US|Mississippi|3383|-8854|K|
+sAbié||CI||587|-393|K|
+sAblon-sur-Seine||FR||4873|243|K|
+sAbrud||RO||4627|2306|K|
+sAbu Homeyzeh||IR||3153|4822|K|
+sAcademy Garden||US||4006|-7500|K|
+sAcambay||MX||1996|-9984|K|
+sAcapetahua||MX||1528|-9269|K|
+sAcatlán de Pérez Figueroa||MX||1854|-9661|K|
+sAceuchal||ES||3865|-649|K|
+sAchel||BE||5125|548|K|
+sAcigné||FR||4814|-153|K|
+sAcolman de Netzahualcóyotl||MX||1964|-9891|K|
+sAd Darb||SA||1772|4225|K|
+sAda||US|Ohio|4077|-8382|K|
+sAdams||US||4262|-7312|K|
+sAdamstown||AU||-3294|15173|K|
+sAdani||NG||674|701|K|
+sAdatt||IN||1054|7614|K|
+sAddington||NZ||-4355|17262|K|
+sAdduru||IN||1292|7496|K|
+sAdel||US||3114|-8342|K|
+sAdelsheim||DE||4940|939|K|
+sAdikokoi||CI||663|-371|K|
+sAdiékro||CI||707|-369|K|
+sAdligenswil||CH||4707|836|K|
+sAdolfo López Mateos (El Tamarindo)||MX||2490|-10763|K|
+sAdorf||DE||5032|1226|K|
+sAdrianópolis||BR||-2466|-4899|K|
+sAdro||IT||4562|996|K|
+sAdămuş||RO||4630|2423|K|
+sAfonso Cunha||BR||-413|-4332|K|
+sAfántou||GR||3629|2816|K|
+sAgaete||ES||2810|-1570|K|
+sAgassiz||CA||4923|-12177|K|
+sAgba-Mbayassou||CI||712|-427|K|
+sAgeyevo||RU||5416|3647|K|
+sAgigea||RO||4409|2861|K|
+sAginskoye||RU|Krasnoyarsk Krayı|5526|9491|K|
+sAglayan||PH||806|12513|K|
+sAgramunt||ES||4179|110|K|
+sAgriá||GR||3934|2301|K|
+sAgronômica||BR||-2726|-4971|K|
+sAgua Dulce||MX|Veracruz|2036|-9729|K|
+sAguacatán||GT||1534|-9131|K|
+sAguiar da Beira||PT||4082|-754|K|
+sAhouakro||CI||612|-487|K|
+sAhéoua||CI||636|-386|K|
+sAiea Heights||US||2139|-15792|K|
+sAigburth||GB||5337|-292|K|
+sAin Karma||MA||3401|-562|K|
+sAin Leuh||MA||3329|-534|K|
+sAirali||IT||4482|725|K|
+sAire-sur-l'Adour||FR||4370|-26|K|
+sAit Ouaoumana||MA||3271|-581|K|
+sAitape||PG||-314|14235|K|
+sAitolikó||GR||3844|2135|K|
+sAiuruoca||BR||-2198|-4460|K|
+sAixe-sur-Vienne||FR||4580|114|K|
+sAiyetoro||NG||646|334|K|
+sAjdir||MA||3520|-391|K|
+sAjima||JP||3552|13788|K|
+sAjuchitlán||MX||2071|-10002|K|
+sAk-Dzhar||KG||4117|7579|K|
+sAkarsu||TR|Mardin|3723|4105|K|
+sAkathiyur||IN||1068|7609|K|
+sAkati||CI||640|-321|K|
+sAkbarabad||IR||2925|5278|K|
+sAkhmeta||GE||4203|4521|K|
+sAkko||NG||1029|1097|K|
+sAkoudzin||CI||603|-398|K|
+sAkpessékro||CI||672|-531|K|
+sAkyar||RU||5186|5822|K|
+sAl Fukhkhari||PS||3129|3433|K|
+sAl Hamra||JO||3244|3615|K|
+sAl Ju'aymah||SA||2675|4990|K|
+sAl Kittah||JO||3228|3584|K|
+sAl Manamah||AE||2533|5602|K|
+sAl Mutayrifi||SA||2548|4956|K|
+sAlSayid Tribe||IL||3128|3492|K|
+sAla||IT||4576|1100|K|
+sAla Moana||US||2129|-15784|K|
+sAla-Malmi||FI||6025|2501|K|
+sAlacranes||CU||2277|-8157|K|
+sAlagón||ES||4177|-112|K|
+sAlakurtti||RU||6697|3035|K|
+sAlappakkam||IN|Tamil Nadu|1160|7972|K|
+sAlbaida||ES||3884|-52|K|
+sAlbanvale||AU||-3775|14477|K|
+sAlbavilla||IT||4580|919|K|
+sAlbert Falls||ZA||-2944|3043|K|
+sAlbert Park||AU||-3784|14495|K|
+sAlbeşti||RO|Mureș ili|4623|2485|K|
+sAlbeşti-Paleologu||RO||4495|2622|K|
+sAlbeştii Pământeni||RO||4521|2467|K|
+sAlbiate||IT||4566|925|K|
+sAlbion||US|New York|4325|-7819|K|
+sAlbissola Marina||IT||4433|851|K|
+sAlburquerque||ES||3922|-700|K|
+sAlbury||AU||-3607|14692|K|
+sAlbuñol||ES||3679|-320|K|
+sAlcalá de los Gazules||ES||3646|-572|K|
+sAlcalá del Valle||ES||3690|-517|K|
+sAlcantil||BR||-774|-3606|K|
+sAldana||CO||88|-7770|K|
+sAlderley||AU||-2743|15300|K|
+sAlecrim||BR||-2766|-5476|K|
+sAlegria||PH|Kuzey Samar|1240|12433|K|
+sAlegria||PH|Surigao del Norte|947|12558|K|
+sAlevur||IN||1331|7479|K|
+sAlexandra||NZ||-4525|16937|K|
+sAlezio||IT||4006|1806|K|
+sAlgar||ES||3765|-87|K|
+sAlgodonales||ES||3688|-541|K|
+sAlgona||US||4307|-9423|K|
+sAlhama de Granada||ES||3701|-399|K|
+sAljezur||PT||3732|-880|K|
+sAljubarrota||PT||3957|-893|K|
+sAljustrel||PT||3788|-817|K|
+sAlkhazurovo||RU||4306|4565|K|
+sAlkimos||AU||-3163|11569|K|
+sAlkmaar||SR||585|-5502|K|
+sAllangbakro||CI||675|-441|K|
+sAllariz||ES||4219|-780|K|
+sAllawah||AU||-3397|15111|K|
+sAllendorf||DE||5103|867|K|
+sAllmannsdorf||DE||4768|920|K|
+sAlma||US|Arkansas|3548|-9422|K|
+sAlmacelles||ES||4173|44|K|
+sAlmazán||ES||4149|-253|K|
+sAlmenno San Salvatore||IT||4575|960|K|
+sAlmus||TR|Tokat|4038|3690|K|
+sAlmè||IT||4574|962|K|
+sAlnashi||RU||5619|5248|K|
+sAlness||GB||5770|-426|K|
+sAlphington||AU||-3778|14503|K|
+sAlpicat||ES||4167|56|K|
+sAlpine||US|Teksas|3036|-10366|K|
+sAlpu||TR|Eskişehir|3977|3096|K|
+sAlsemberg||BE||5074|434|K|
+sAlstonville||AU||-2884|15344|K|
+sAlsózsolca||HU||4807|2088|K|
+sAlt-Sanitz||DE||5381|1359|K|
+sAltenkunstadt||DE||5013|1125|K|
+sAltkirch||FR||4762|724|K|
+sAlto Boa Vista||BR||-1167|-5138|K|
+sAlto Caparaó||BR||-2044|-4187|K|
+sAlto Horizonte||BR||-1420|-4934|K|
+sAlton North (historical)||US||2630|-9830|K|
+sAltud||RU||4372|4387|K|
+sAltınkum||TR|Aydın|3736|2729|K|
+sAltınyayla||TR|Sivas|3927|3675|K|
+sAlubarén||HN||1380|-8747|K|
+sAlvorada do Gurguéia||BR||-845|-4387|K|
+sAlūksne||LV||5742|2705|K|
+sAmacuzac||MX||1860|-9937|K|
+sAmanalco de Becerra||MX||1932|-10002|K|
+sAmangbo||CI||602|-437|K|
+sAmardad||IN||2170|6972|K|
+sAmaroo||AU||-3517|14913|K|
+sAmas||PH||706|12498|K|
+sAmasra||TR|Bartın|4175|3239|K|
+sAmazcala||MX||2070|-10026|K|
+sAmbara||IN||2219|7867|K|
+sAmble||GB||5533|-158|K|
+sAmbleside||CA|Alberta|5343|-11360|K|
+sAmbohitseheno||MG||-1878|4780|K|
+sAmboli||IN||2129|7295|K|
+sAmelia||IT||4255|1242|K|
+sAmga||RU||6090|13198|K|
+sAmiret Touazra||TN||3549|1076|K|
+sAmourj||MR||1611|-721|K|
+sAmpfing||DE||4825|1242|K|
+sAmqui||CA||4846|-6743|K|
+sAmras||AT||4725|1142|K|
+sAmuri||FI||6150|2374|K|
+sAmárynthos||GR||3839|2388|K|
+sAmérico de Campos||BR||-2030|-4973|K|
+sAmöneburg||DE||5080|892|K|
+sAmărăştii de Jos||RO||4395|2417|K|
+sAn Nasr||PS||3128|3430|K|
+sAnamosa||US||4211|-9129|K|
+sAnantpur||IN||1993|7501|K|
+sAnbaran||IR||3849|4843|K|
+sAnchieta||BR|Santa Catarina|-2653|-5333|K|
+sAncuya||CO||126|-7751|K|
+sAndi||RU||4278|4626|K|
+sAndoung Trabaek||KH||1158|10577|K|
+sAngagui||CI||595|-681|K|
+sAngahuan||MX||1955|-10222|K|
+sAngelina||BR||-2757|-4899|K|
+sAnglès||ES||4196|264|K|
+sAngovia||CI||703|-554|K|
+sAnhchanh Rung||KH||1235|10443|K|
+sAnhembi||BR||-2279|-4813|K|
+sAninoasa||RO||4497|2543|K|
+sAnjani Budruk||IN||2017|7665|K|
+sAnjepy||MG||-1885|4772|K|
+sAnnezin||FR||5053|262|K|
+sAnnotto Bay||JM||1827|-7677|K|
+sAnnépé||CI||591|-377|K|
+sAnonang||PH||1100|12403|K|
+sAnsalta||RU||4269|4612|K|
+sAnse La Raye||MU||-1999|5763|K|
+sAnta||PE||-1347|-7215|K|
+sAnta Gorda||BR||-2897|-5200|K|
+sAnthony||US|Teksas|3200|-10661|K|
+sAntón Lizardo||MX||1906|-9599|K|
+sAnxi||CN||2956|10604|K|
+sAnávyssos||GR||3773|2394|K|
+sAousserd||MA||2255|-1433|K|
+sAparan||AM||4059|4436|K|
+sApastepeque||SV||1367|-8878|K|
+sAppen||DE||5366|975|K|
+sAppenzell||CH||4733|941|K|
+sApra||IN||3109|7588|K|
+sApron-Pronou||CI||700|-336|K|
+sAptos||US||3698|-12190|K|
+sAqabad||IR||3730|5524|K|
+sAquitania||CO||552|-7288|K|
+sAra Nova||IT||4193|1224|K|
+sAradan||IR||3525|5249|K|
+sArafo||ES||2834|-1642|K|
+sAragominas||BR||-716|-4853|K|
+sAraguacema||BR||-880|-4956|K|
+sArakandanallur||IN||1197|7922|K|
+sAralık||TR|Iğdır|3987|4452|K|
+sAramina||BR||-2009|-4779|K|
+sArandis||NA||-2242|1497|K|
+sArapoema||BR||-766|-4906|K|
+sArazede||PT||4029|-865|K|
+sAraç||TR|Kastamonu|4124|3333|K|
+sArbaa Laaounate||MA||3274|-820|K|
+sArbus||IT||3953|860|K|
+sArbuzynka||UA||4791|3132|K|
+sArcman||TM||3854|5716|K|
+sArcola||IT||4412|991|K|
+sArdanuç||TR|Artvin|4112|4207|K|
+sArenal||CO||846|-7394|K|
+sArenas||VE||1028|-6394|K|
+sAres||ES||4343|-824|K|
+sArgamasilla de Calatrava||ES||3873|-408|K|
+sArgao||PH||988|12360|K|
+sArgenton-sur-Creuse||FR||4659|152|K|
+sArgyle Park||CA||5049|-10463|K|
+sArienzo||IT||4103|1450|K|
+sArjona||ES||3793|-405|K|
+sArlesey||GB||5201|-27|K|
+sArmação de Pêra||PT||3710|-836|K|
+sArmstrong||CA||5045|-11920|K|
+sArnage||FR||4793|19|K|
+sAroazes||BR||-612|-4179|K|
+sAromashevo||RU||5687|6865|K|
+sArpajon-sur-Cère||FR||4490|246|K|
+sArruda dos Vinhos||PT||3898|-908|K|
+sArsodiya||IN||2325|7252|K|
+sArtane||IE||5339|-621|K|
+sArtist Village||IN||1903|7304|K|
+sArtova||TR|Tokat|4012|3630|K|
+sArtà||ES||3969|335|K|
+sArtés||ES||4180|195|K|
+sArumbanur||IN||999|7819|K|
+sArzachena||IT||4108|939|K|
+sArzberg||DE||5006|1219|K|
+sAsakawa||JP||3708|14041|K|
+sAschau im Chiemgau||DE||4778|1232|K|
+sAscoli Satriano||IT||4120|1557|K|
+sAscot||AU||-2743|15306|K|
+sAsentamiento Humano Nicolas de Pierola||PE||-1194|-7671|K|
+sAsh Shuqayri||SA||1713|4283|K|
+sAsh Vale||GB||5126|-72|K|
+sAshburnham||US||4264|-7191|K|
+sAshchysay||KZ||4355|6890|K|
+sAshmuji Khalsa||IN||3367|7507|K|
+sAshton-Sandy Spring||US||3915|-7701|K|
+sAshukino||RU||5617|3795|K|
+sAskern||GB||5362|-115|K|
+sAsmanabad||IR||3385|4646|K|
+sAsola||FI||6033|2505|K|
+sAssens||DK||5527|990|K|
+sAssesse||BE||5037|502|K|
+sAssoumoukro||CI||646|-437|K|
+sAstakós||GR||3854|2108|K|
+sAsubulak||KZ||4954|8299|K|
+sAsuka||JP||3448|13582|K|
+sAszód||HU||4765|1948|K|
+sAtemajac de Brizuela||MX||2014|-10373|K|
+sAtlanta||US|Teksas|3311|-9416|K|
+sAtliaca||MX||1765|-9937|K|
+sAtlántida||UY||-3477|-5576|K|
+sAtoyatempan||MX||1882|-9791|K|
+sAtri||IT||4258|1399|K|
+sAtsipópoulo||GR||3535|2443|K|
+sAttadale||AU||-3202|11580|K|
+sAttalla||US||3402|-8609|K|
+sAtyashevo||RU||5456|4607|K|
+sAu in der Hallertau||DE||4856|1174|K|
+sAubigny-sur-Nère||FR||4749|244|K|
+sAubin Grove||AU||-3217|11586|K|
+sAucamville||FR||4367|143|K|
+sAuchenflower||AU||-2747|15299|K|
+sAuchterarder||GB||5630|-371|K|
+sAudenge||FR||4468|-101|K|
+sAudley||GB||5305|-230|K|
+sAudun-le-Tiche||FR||4947|596|K|
+sAugusta||US|Batı Virginia|3930|-7864|K|
+sAussenkehr||NA||-2836|1741|K|
+sAvalon||NZ||-4120|17492|K|
+sAvanhard||UA||4647|3062|K|
+sAve Maria||US||2634|-8144|K|
+sAviano-Castello||IT||4607|1258|K|
+sAvigliano||IT||4073|1572|K|
+sAvra Valley||US||3244|-11132|K|
+sAvrămeni||RO||4802|2695|K|
+sAvşar||AZ||3997|4742|K|
+sAwarta||PS||3216|3528|K|
+sAxminster||GB||5078|-300|K|
+sAyapa||MX||1822|-9311|K|
+sAylsham||GB||5280|125|K|
+sAyora||ES||3906|-106|K|
+sAyr||CA||4328|-8045|K|
+sAyvacık||TR|Samsun|4099|3663|K|
+sAz Zawr||KW||2944|4827|K|
+sAz Zaytuniyah||PS||3195|3516|K|
+sAzacualpa||HN|Santa Bárbara|1534|-8855|K|
+sAzatan||AM||4072|4383|K|
+sAznalcóllar||ES||3752|-627|K|
+sAznav||IR||3430|4886|K|
+sAztec||US||3682|-10799|K|
+sAñasco||PR||1828|-6714|K|
+sAñelo||AR||-3835|-6879|K|
+sAğaçören||TR|Ankara|3887|3392|K|
+sCaluula|aluula|SO||1197|5076|K|
+sLos Ranchos de Albuquerque|albuquerque|US||3516|-10664|K|
+sÁguas de Chapecó||BR||-2707|-5299|K|
+sÁlvaro Obregón||MX|Chiapas|1492|-9238|K|
+sÁrpádföld||HU||4753|1920|K|
+sÅkarp||SE|Västra Götaland ili|5823|1365|K|
+sÅkarp||SE|Skåne ili|5565|1311|K|
+sÅlsgårde||DK||5608|1254|K|
+sÅsa||SE||5735|1212|K|
+sA Luoi||VN||1627|10723|J|
+sAL Twar Second||AE||2526|5538|J|
+sAarle-Rixtel||NL||5151|564|J|
+sAasiaat||GL||6871|-5286|J|
+sAbbeville||US|Güney Karolina|3418|-8238|J|
+sAbercanaid||GB||5172|-337|J|
+sAberglasslyn||AU||-3270|15153|J|
+sAbove Rocks||JM||1811|-7688|J|
+sAbraham's Bay||BS||2237|-7297|J|
+sAbéanou||CI||697|-423|J|
+sAcamixtla||MX||1857|-9957|J|
+sAchit||RU||5680|5790|J|
+sAcoua||YT||-1272|4506|J|
+sAcquaviva||SM||4395|1242|J|
+sAdamstown||PN||-2507|-13010|J|
+sAdamstown Heights||AU||-3295|15171|J|
+sAdh Dhibiyah||SA||2603|4316|J|
+sAdjuntas||PR||1816|-6672|J|
+sAdmiralty||HK||2228|11416|J|
+sAfaahiti||PF||-1774|-14932|J|
+sAfega||WS||-1380|-17185|J|
+sAffing||DE||4847|1098|J|
+sAga||PH||1410|12080|J|
+sAgalatovo||RU||6022|3027|J|
+sAgana Heights Village||GU||1347|14475|J|
+sAgat Village||GU||1338|14466|J|
+sAgneaux||FR||4912|-111|J|
+sAgoué||BJ||625|168|J|
+sAguada||PR||1838|-6719|J|
+sAguas Buenas||PR||1826|-6610|J|
+sAguiar||BR||-709|-3817|J|
+sAhau||FJ||-1250|17705|J|
+sAhlerstedt||DE||5341|945|J|
+sAiluk||MH||1022|16998|J|
+sAinslie||AU||-3526|14914|J|
+sAiruk||MH||728|16882|J|
+sAkersloot||NL||5256|473|J|
+sAkina||NZ||-3965|17684|J|
+sAl Fuwayliq||SA||2644|4325|J|
+sAl Jabin||YE||1470|4360|J|
+sAl Khinzirah||JO||3105|3561|J|
+sAl Machouar - Stinia||MA||3389|-556|J|
+sAl Wukayr||QA||2515|5154|J|
+sAl-Fulah||SD|Güney Kordofan Eyaleti|1171|2835|J|
+sAlae||PH||842|12481|J|
+sAlameda||ES||3721|-466|J|
+sAlbertson||US||4077|-7364|J|
+sAlbina||SR||550|-5406|J|
+sAlbizzate||IT||4573|880|J|
+sAlcanede||PT||3942|-882|J|
+sAlcarràs||ES||4157|52|J|
+sAldama||MX|Tabasco|1824|-9335|J|
+sAldergrove||CA|Alberta|5352|-11364|J|
+sAlessano||IT||3989|1833|J|
+sAlexandria||US|Indiana|4026|-8568|J|
+sAlgarrobo||ES||3677|-404|J|
+sAlgyő||HU||4633|2021|J|
+sAli-Berdukovskiy||RU||4399|4174|J|
+sAliança do Tocantins||BR||-1131|-4894|J|
+sAlice Town||BS||2573|-7930|J|
+sAlivéri||GR||3842|2403|J|
+sAllegan||US||4253|-8586|J|
+sAlmadina||BR||-1471|-3964|J|
+sAlmenara||ES|Castellón|3975|-22|J|
+sAlmese-Rivera||IT||4512|740|J|
+sAlmonte||CA||4523|-7620|J|
+sAlnif||MA||3111|-517|J|
+sAlo||WF||-1431|-17811|J|
+sAlofi||NU||-1905|-16992|J|
+sAlpatovo||RU||4370|4524|J|
+sAlpnach||CH||4694|827|J|
+sAltavilla Milicia||IT||3804|1355|J|
+sAltenbeken||DE||5176|894|J|
+sAltenberg||DE||5077|1375|J|
+sAltendorf||CH||4719|884|J|
+sAltlußheim||DE||4930|850|J|
+sAlto Salaverry||PE||-819|-7899|J|
+sAlto Vista||AW||1257|-7002|J|
+sAlto del Carmen||CL||-2876|-7049|J|
+sAltos del Rosario||CO||879|-7417|J|
+sAltınsu||TR|Hakkâri|3732|4455|J|
+sAluni||IR||3155|5106|J|
+sAlva||US||3680|-9867|J|
+sAlvor||PT||3713|-859|J|
+sAm Altamir||IR||3125|4856|J|
+sAmaragui||CI||581|-672|J|
+sAmaral Ferrador||BR||-3088|-5226|J|
+sAmaravati||IN|Andhra Pradeş|1654|8052|J|
+sAmayuca||MX||1872|-9880|J|
+sAmbar||TR|Diyarbakır|3785|4053|J|
+sAmbazac||FR||4596|140|J|
+sAmbepur||IN||1869|7299|J|
+sAmblève||BE||5035|617|J|
+sAmbrolauri||GE||4252|4315|J|
+sAmericano do Brasil||BR||-1625|-4998|J|
+sAmerongen||NL||5200|546|J|
+sAmir Timur||UZ||4102|6894|J|
+sAmiret El Fhoul||TN||3544|1083|J|
+sAmplepuis||FR||4597|433|J|
+sAmurzet||RU||4769|13110|J|
+sAnabar||NR||-51|16695|J|
+sAnacleto Canabal 2da. Sección||MX||1798|-9302|J|
+sAnderstorp||SE||5728|1363|J|
+sAndreas||IM||5437|-443|J|
+sAndreyevo||RU||5595|4115|J|
+sAndrijevica||ME||4273|1979|J|
+sAngamacutiro de la Unión||MX||2015|-10171|J|
+sAngaur State||PW||691|13413|J|
+sAngeiras||PT||4127|-871|J|
+sAngkor Angk||KH||1116|10531|J|
+sAngostura||MX||2537|-10816|J|
+sAnibare||NR||-53|16695|J|
+sAnkaran||SI||4558|1374|J|
+sAnlong Reab||KH||1228|10302|J|
+sAnse||FR||4594|472|J|
+sAnse Boileau||SC||-472|5548|J|
+sAnse La Raye||LC||1395|-6104|J|
+sAnse Royale||SC||-473|5552|J|
+sAnse-Bertrand||GP||1647|-6151|J|
+sAntanhol||PT||4017|-846|J|
+sAntigonish||CA||4562|-6200|J|
+sAntipino||RU||5711|6576|J|
+sAntipolo||PH|Camarines Sur|1353|12316|J|
+sAntonio Escobedo||MX||2080|-10402|J|
+sAouabo||CI||624|-379|J|
+sAousja||TN||3714|1010|J|
+sAparecida do Rio Negro||BR||-995|-4797|J|
+sApače||SI||4670|1591|J|
+sApotgan||GU||1349|14478|J|
+sApple Valley||US|Ohio|4044|-8235|J|
+sAppley Bridge||GB||5358|-272|J|
+sAq Qayeh||IR||3727|5516|J|
+sAquin||HT||1828|-7339|J|
+sArafat||MR||1805|-1597|J|
+sAras-asan||PH||889|12631|J|
+sArbeláez||CO||427|-7442|J|
+sArbizzano-Santa Maria||IT||4549|1094|J|
+sArbolada los Sauces||MX||1982|-9904|J|
+sArbor Creek||CA||5213|-10657|J|
+sArdaq||IR||3605|4982|J|
+sArempudi||IN||1727|8238|J|
+sArkula||IN||1287|7494|J|
+sArnemuiden||NL||5150|368|J|
+sArno||MH||707|17155|J|
+sArpaçay||TR|Kars|4085|4333|J|
+sArradon||FR||4763|-282|J|
+sArs-sur-Moselle||FR||4908|607|J|
+sArteche||PH||1226|12540|J|
+sArthur's Town||BS||2462|-7567|J|
+sAruvankad||IN||1136|7676|J|
+sArès||FR||4477|-113|J|
+sArıcak||TR|Elâzığ|3856|4012|J|
+sAs Ela||DJ||1100|4210|J|
+sAsan-Maina Village||GU||1347|14472|J|
+sAsau Village||TV||-749|17868|J|
+sAsbury||US||4251|-9075|J|
+sAscona||CH||4615|877|J|
+sAsekeyevo||RU||5358|5282|J|
+sAssafarge||PT||4016|-843|J|
+sAssikoun||CI||642|-388|J|
+sAsíni||GR||3754|2286|J|
+sAtafu Village|atafu|TK||-854|-17252|J|
+sAtameken||KZ||4421|8021|J|
+sAthíenou||CY||3506|3354|J|
+sAtkaracalar||TR|Çankırı|4082|3308|J|
+sAtoluca||MX||1986|-9735|J|
+sAtoyac||MX||2001|-10352|J|
+sAttapeu||LA||1481|10683|J|
+sAuburn||US|New Hampshire|4300|-7135|J|
+sAugustusburg||DE||5081|1310|J|
+sAur||MH||815|17117|J|
+sAurec-sur-Loire||FR||4537|420|J|
+sAustevoll||NO||6011|516|J|
+sAustralia||CU||2250|-8114|J|
+sAviamistechko||UA||5046|3038|J|
+sAvsuyu||TR|Hatay|3619|3631|J|
+sAvsyunino||RU||5557|3912|J|
+sAwasi||KE||-17|3508|J|
+sAwjilah|awjila|LY||2911|2129|J|
+sAxams||AT||4723|1128|J|
+sAyabaca||PE||-464|-7971|J|
+sAyask||IR||3389|5838|J|
+sAyden||US||3547|-7742|J|
+sAzinhaga||PT||3905|-935|J|
+sAzovo||RU||5470|7302|J|
+sAñover de Tajo||ES||3999|-377|J|
+sHagåtña|agana|GU||1348|14475|J|
+sÁrvore||PT||4134|-872|J|
+sÁtány||HU||4762|2036|J|
+sÄhtäri||FI||6255|2406|J|
+sÅkrehamn||NO||5926|519|J|

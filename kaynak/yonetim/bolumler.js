@@ -151,8 +151,14 @@ export const ozgecmis = () => belgeSayfasi({
     const unvan = metinAlani('Unvan ve ad', d.unvan, 90), tanitim = metinAlani('Tanıtım', d.tanitim, 500, { satir: 3 }), arastirma = metinAlani('Araştırma alanları', d.arastirma, 700, { satir: 4, ipucu: '{n} yazan yere aşağıdaki makalelerin sayısı gelir.' }), kaynak = metinAlani('Listenin altındaki not', d.kaynak, 200);
     const P = [['yok', 'YÖK Akademik'], ['scholar', 'Google Scholar'], ['orcid', 'ORCID'], ['linkedin', 'LinkedIn'], ['x', 'X'], ['facebook', 'Facebook'], ['notlar', 'Ders notları klasörü']].map(([k, ad]) => ({ k, ...metinAlani(ad, d.profil[k], 500, { tur: 'url' }) }));
     for (const p of P) { p.a.querySelector('.sayac')?.remove(); p.g.placeholder = 'https://'; }
+    let foto = d.foto || null; const fotoYer = h('div', { class: 'foto-sec' }), anaG = h('input', { type: 'checkbox', checked: !!foto?.ana });
+    const fotoCiz = () => fotoYer.replaceChildren(...[foto && h('img', { src: foto.src, alt: 'Seçtiğiniz fotoğraf' }), h('div', null,
+      h('p', { class: 'ipucu' }, foto ? 'Hakkımda sayfasında, tanıtımın yanında durur.' : 'Hakkımda sayfasında, tanıtımın yanında görünür. Dik ya da kare bir fotoğraf en iyi durur. Eklemezseniz sayfa bugünkü gibi kalır.'),
+      h('div', { class: 'dugmeler' }, dugme(foto ? 'Değiştir' : 'Fotoğraf seç', async () => { const { resimSec } = await import('./metin.js'), [r] = await resimSec(false); if (r) { foto = r; fotoCiz(); degisti(); } }, 'kucuk cizgi'), foto && dugme('Kaldır', () => { foto = null; fotoCiz(); degisti(); }, 'kucuk cizgi')),
+      foto && h('label', { class: 'onay' }, anaG, h('span', null, 'Ana sayfadaki tanıtımda da görünsün')))].filter(Boolean)); fotoCiz();
     return {
       dugum: [
+        h('section', { class: 'bolum' }, h('h2', null, 'Fotoğraf'), fotoYer),
         h('section', { class: 'bolum' }, h('h2', null, 'Tanıtım'), unvan.a, tanitim.a, arastirma.a, kaynak.a),
         h('section', { class: 'bolum' }, h('h2', null, 'Bağlantılar'), h('p', { class: 'ipucu' }, 'Boş bıraktığınız bağlantı sitede görünmez.'), h('div', { class: 'iki-alan' }, P.map((p) => p.a))),
         satirlar({ ad: 'Yolculuk', ekleAd: 'Durak ekle', L: d.durak, degisti, goster: (x) => [x.bas, `${x.yil}, ${x.sehir}`], alanlar: (x) => {
@@ -168,7 +174,7 @@ export const ozgecmis = () => belgeSayfasi({
           const ad = metinAlani('Seminerin adı', x?.[2], 160), s = secim(SEHIRLER, x?.[0] ?? 'Samsun'), yil = h('input', { type: 'number', min: 1990, max: 2100, value: x?.[3] ?? new Date().getFullYear() }), y = metinAlani('Üzerine yazdığınız yazı', x?.[4], 200, { ipucu: 'Varsa yazının adresini yapıştırın.' }), dos = dosyaAlani('Sunum ya da program', x?.[5]);
           return { dugum: [ad.a, h('div', { class: 'yil-yan' }, alan('Yıl', yil), alan('Şehir', s, { ipucu: 'Haritada bu şehir işaretlenir.' })), y.a, dos.a], al: () => [s.value, x?.[0] === s.value ? x[1] : s.value, gerek(ad.g, 'Seminerin adı'), +gerek(yil, 'Yıl'), y.g.value.trim(), dos.al()] }; } }),
       ],
-      al: () => ({ unvan: unvan.al(), tanitim: tanitim.al(), arastirma: arastirma.al(), kaynak: kaynak.al(), profil: Object.fromEntries(P.map((p) => [p.k, p.g.value.trim()])), durak: d.durak, seminer: d.seminer, tez: d.tez, makale: d.makale }),
+      al: () => ({ foto: foto && { src: foto.src, en: foto.en, boy: foto.boy, ana: anaG.checked }, unvan: unvan.al(), tanitim: tanitim.al(), arastirma: arastirma.al(), kaynak: kaynak.al(), profil: Object.fromEntries(P.map((p) => [p.k, p.g.value.trim()])), durak: d.durak, seminer: d.seminer, tez: d.tez, makale: d.makale }),
     };
   },
 });

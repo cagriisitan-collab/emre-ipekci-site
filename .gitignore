@@ -3,4 +3,4 @@ node_modules/
 yayin/
 .wrangler/
 .dev.vars*
-kaynak/sunucu/surum.gen.mjs
+kaynak/**/*.gen.mjs

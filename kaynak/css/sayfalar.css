@@ -53,6 +53,16 @@
 
 /* ---------- hakkımda ---------- */
 .hak-giris { padding-block: clamp(1.8rem, 4vw, 3rem) clamp(1.8rem, 4vw, 3rem); display: grid; gap: 1rem; }
+/* hocanın fotoğrafı, konteynerin köşe demirleri arasında durur */
+.hoca-foto { --d: 1.5rem; padding: .55rem; background: linear-gradient(var(--kirmizi) 0 0) 0 0, linear-gradient(var(--kirmizi) 0 0) 100% 0, linear-gradient(var(--kirmizi) 0 0) 0 100%, linear-gradient(var(--kirmizi) 0 0) 100% 100%; background-size: var(--d) var(--d); background-repeat: no-repeat; }
+.hoca-foto img { width: 100%; height: auto; aspect-ratio: var(--o, .8); object-fit: cover; object-position: 50% 28%; background: var(--sis); }
+.hak-giris.fotolu { grid-template-columns: minmax(0, 1fr) clamp(14rem, 26vw, 21rem); column-gap: clamp(2rem, 6vw, 6rem); align-content: center; }
+.hak-giris.fotolu > * { grid-column: 1; }
+.hak-giris.fotolu > .hak-foto { grid-column: 2; grid-row: 1 / span 4; align-self: center; }
+.hak-giris.fotolu > h2 { align-self: end; }
+.hak-giris.fotolu > nav { align-self: start; }
+.ana-foto { width: min(100%, 13rem); margin-bottom: .6rem; }
+@media (max-width: 52rem) { .hak-giris.fotolu { grid-template-columns: minmax(0, 1fr); } .hak-giris.fotolu > .hak-foto { grid-column: 1; grid-row: auto; justify-self: start; width: min(72%, 17rem); } }
 .hak-giris h2 { font-size: calc(clamp(1.8rem, 4.4vw, 3.4rem) * var(--bb, 1)); }
 .hak-giris > p { font-size: clamp(1.12rem, 1.7vw, 1.35rem); line-height: 1.5; max-width: 60ch; }
 .hak-profil { display: flex; flex-wrap: wrap; gap: .1rem 1.6rem; font-weight: 650; }

@@ -1,0 +1,1221 @@
+sŞanghay|shanghai|CN||3122|12146|6|
+sPekin|beijing|CN||3991|11640|5|
+sGuangzhou|dongguan guangdong|CN||2312|11325|4|
+sKinşasa|kinshasa|CD||-433|1531|4|
+sLagos||NG||645|339|4|
+sShenzhen||CN|Guangdong|2255|11407|4|
+sİstanbul||TR||4101|2895|4|
+sChengdu||CN||3067|10407|3|
+sHo Chi Minh City|thanh pho ho chi minh;th nh pho ho chy minh|VN||1082|10663|3|
+sLahor|lahore|PK||3156|7435|3|
+sDelhi||IN||2865|7723|2|
+sKaraçi|karachi|PK||2486|6701|2|
+sMeksiko|mexico city;ciudad de mexico;ciudad de m|MX||1943|-9913|2|
+sMumbai||IN||1907|7288|2|
+sSão Paulo|sao paulo sio paulo|BR||-2355|-4664|2|
+sTianjin||CN||3914|11718|2|
+sDakka|dhaka|BD||2371|9041|1|
+sDongguan||CN||2302|11375|1|
+sHangzhou||CN||3029|12016|1|
+sJohannesburg||ZA||-2620|2804|1|
+sKahire|cairo;al qahirah|EG||3006|3125|1|
+sMoskova|moscow|RU||5575|3762|1|
+sNanjing|nanjing jiangsu|CN||3206|11878|1|
+sSeul|seoul|KR||3757|12698|1|
+sTokyo||JP||3569|13969|1|
+sWuhan||CN||3058|11427|1|
+sXi'an|xi an shaanxi|CN||3426|10893|1|
+sBengaluru||IN||1297|7759|0|
+sCakarta|jakarta|ID||-621|10685|0|
+sFoshan||CN||2303|11313|0|
+sHanoi|ha noi;h|VN||2102|10584|0|
+sLima||PE||-1204|-7703|0|
+sLondra|london|GB||5151|-13|0|
+sNew York|new york city;new york newark|US||4071|-7401|0|
+sTaipei||TW||2505|12153|0|
+sBağdat|baghdad|IQ||3334|4440|z|
+sBogotá||CO||461|-7408|z|
+sChongqing||CN||2956|10656|z|
+sHaydarabad|hyderabad|IN||1738|7846|z|
+sHong Kong||HK||2228|11417|z|
+sPuxi||CN||3124|12147|z|
+sQingdao||CN||3606|12038|z|
+sRio de Janeiro||BR||-2291|-4318|z|
+sShenyang||CN||4179|12343|z|
+sSuzhou|suzhou jiangsu|CN|Jiangsu|3130|12060|z|
+sTahran|tehran|IR||3569|5142|z|
+sWuzhong||CN||3799|10620|z|
+sAbidjan||CI||535|-400|y|
+lAbidjan Limanı||CI||525|-402|y|CIABJ
+sAhmedabad|ahmadabad|IN||2303|7259|y|
+lAnvers Limanı|antwerpen;antwerp;bruksel|BE||5129|428|y|BEANR
+lAuckland Limanı||NZ||-3684|17477|y|NZAKL
+lBaltimore Limanı||US||3927|-7658|y|USBAL
+lBangkok Limanı||TH||1370|10058|y|THBKK
+lBarselona Limanı||ES||4135|217|y|ESBCN
+lBeyrut Limanı|bayrut;beirut|LB||3390|3550|y|LBBEY
+lBoston Limanı||US||4235|-7105|y|USBOS
+lBremerhaven Limanı|bremen|DE||5353|858|y|DEBRV
+lBrisbane Limanı||AU||-2740|15315|y|AUBNE
+lBuenos Aires Limanı||AR||-3460|-5837|y|ARBUE
+lBusan Limanı|pusan|KR||3510|12903|y|KRPUS
+lCakarta Limanı|jakarta|ID||-610|10688|y|IDJKT
+lCape Town Limanı||ZA||-3392|1842|y|ZACPT
+lCebel Ali Limanı|dubai|AE||2502|5505|y|AEJEA
+lCenova Limanı|genova;genoa|IT||4441|886|y|ITGOA
+lCezayir Limanı|algiers;el djazacr|DZ||3677|307|y|DZALG
+lChennai Limanı||IN||1310|8030|y|INMAA
+lDimyat Limanı|damietta;port said|EG||3148|3175|y|EGDAM
+lDurban Limanı||ZA||-2987|3107|y|ZADUR
+lFremantle Limanı|perth|AU||-3205|11575|y|AUFRE
+lGdańsk Limanı|danzig|PL||5435|1867|y|PLGDN
+lGdynia Limanı|gdansk|PL||5453|1855|y|PLGDY
+lGioia Tauro Limanı||IT||3844|1589|y|ITGIT
+lGöteborg Limanı|gothenburg|SE||5771|1195|y|SEGOT
+lHalifax Limanı||CA||4465|-6358|y|CAHAL
+lHamburg Limanı||DE||5353|993|y|DEHAM
+lHavana Limanı||CU||2313|-8237|y|CUHAV
+lHelsinki Limanı||FI||6017|2497|y|FIHEL
+lHong Kong Limanı|shenzhen|HK||2233|11413|y|HKHKG
+lHouston Limanı||US||2968|-9502|y|USHOU
+lKalküta Limanı||IN||2254|8830|y|INCCU
+lKaohsiung Limanı||TW||2262|12025|y|TWKHH
+lKazablanka Limanı|dar el beida;casablanca|MA||3360|-762|y|MACAS
+lKeelung Limanı|taipei|TW||2513|12177|y|TWKEL
+lKlang Limanı|kuala lumpur|MY||300|10140|y|MYPKG
+lKobe Limanı|osaka|JP||3465|13518|y|JPUKB
+lKopenhag Limanı|copenhagen|DK||5570|1262|y|DKCPH
+lKotka Limanı||FI||6047|2697|y|FIKTK
+lLa Spezia Limanı||IT||4410|983|y|ITSPE
+lLagos Limanı||NG||640|340|y|NGLOS
+lLe Havre Limanı||FR||4948|12|y|FRLEH
+lLiverpool Limanı|manchester|GB||5342|-300|y|GBLIV
+lLivorno Limanı||IT||4354|1029|y|ITLIV
+lLizbon Limanı|lisboa;lisbon|PT||3871|-912|y|PTLIS
+lLos Angeles Limanı||US||3375|-11825|y|USLAX
+lManila Limanı|quezon|PH||1458|12097|y|PHMNL
+lMelbourne Limanı||AU||-3783|14497|y|AUMEL
+lMontreal Limanı||CA||4552|-7355|y|CAMTR
+lNagoya Limanı||JP||3507|13687|y|JPNGO
+lNapoli Limanı|naples|IT||4083|1428|y|ITNAP
+lNew Orleans Limanı||US||2995|-9005|y|USMSY
+lNew York Limanı||US||4067|-7414|y|USNYC
+lNorfolk Limanı|virginia beach|US||3685|-7630|y|USORF
+lNovorossiysk Limanı||RU||4472|3778|y|RUNVS
+lOakland Limanı|san jose|US||3782|-12233|y|USOAK
+lOdessa Limanı|odesa|UA||4648|3073|y|UAODS
+lOsaka Limanı|osaka kobe|JP||3465|13543|y|JPOSA
+lOslo Limanı||NO||5990|1075|y|NOOSL
+lPhiladelphia Limanı||US||3995|-7513|y|USPHL
+lPire Limanı|piraievs;piraeus;atina|GR||3793|2365|y|GRPIR
+lPort Said Limanı||EG||3127|3230|y|EGPSD
+sPudong||CN||3124|12150|y|
+lRiga Limanı||LV||5695|2410|y|LVRIX
+lRijeka Limanı||HR||4533|1443|y|HRRJK
+lRio Grande Limanı|pelotas|BR||-3205|-5208|y|BRRIG
+lRio de Janeiro Limanı||BR||-2290|-4317|y|BRRIO
+lRotterdam Limanı||NL||5195|405|y|NLRTM
+lSamsun Limanı||TR||4130|3636|y|TRSSX
+lSantos Limanı|baixada santista;sao paulo|BR||-2395|-4630|y|BRSSZ
+lSeattle Limanı||US||4760|-12233|y|USSEA
+sSidney|sydney|AU||-3387|15121|y|
+lSidney Limanı|sydney|AU||-3387|15120|y|AUSYD
+sSingapur|singapore|SG||129|10385|y|
+lSouthampton Limanı||GB||5090|-142|y|GBSOU
+lSt. Petersburg Limanı|sankt peterburg saint petersburg;saint petersburg|RU||5993|3030|y|RULED
+lStockholm Limanı||SE||5933|1805|y|SESTO
+lTaichung Limanı||TW||2430|12050|y|TWTXG
+lTallinn Limanı||EE||5945|2477|y|EETLL
+lTanca Med Limanı|tanca|MA||3590|-552|y|MAPTM
+lTianjin Limanı|tanggu|CN||3897|11783|y|CNTXG
+lTokyo Limanı||JP||3567|13975|y|JPTYO
+lTrieste Limanı||IT||4565|1375|y|ITTRS
+lVancouver Limanı||CA||4928|-12312|y|CAVAN
+lVarna Limanı||BG||4318|2797|y|BGVAR
+lVenedik Limanı||IT||4542|1243|y|ITVCE
+lVladivostok Limanı||RU||4311|13189|y|RUVVO
+lYokohama Limanı|tokyo|JP||3545|13958|y|JPYOK
+lİncheon Limanı|inch on;seul|KR||3747|12662|y|KRINC
+lİskenderiye Limanı|alexandria;al iskandariyah|EG||3117|2983|y|EGALY
+lİzmir Limanı||TR||3845|2715|y|TRIZM
+sBangkok|krung thep|TH||1375|10050|x|
+sCape Town||ZA||-3393|1842|x|
+sChangchun||CN||4388|12532|x|
+sChennai||IN||1309|8028|x|
+sCidde|jeddah;jiddah|SA||2149|3919|x|
+sDalian||CN||3891|12160|x|
+sDarüsselam|dar es salaam|TZ||-682|3927|x|
+sHarbin|haerbin|CN||4575|12665|x|
+sHefei||CN||3186|11728|x|
+sKalküta|kolkata|IN||2256|8836|x|
+sKano||NG||1200|852|x|
+sMelbourne||AU||-3781|14496|x|
+sPeşaver|peshawar|PK||3401|7158|x|
+sSantiago||CL||-3346|-7065|x|
+sSt. Petersburg|saint petersburg;sankt peterburg saint petersburg|RU||5994|3031|x|
+sSurat||IN||2120|7283|x|
+sXiamen||CN||2448|11808|x|
+sİskenderiye|alexandria;al iskandariyah|EG||3120|2992|x|
+sAddis Ababa||ET||902|3875|w|
+sBamako||ML||1261|-798|w|
+sBao'an||CN||2255|11388|w|
+sChittagong|chattogram|BD||2234|9183|w|
+sGize|giza;el giza|EG||3001|3121|w|
+sJinan|jinan shandong|CN||3667|11700|w|
+sKabil|kabul|AF||3453|6917|w|
+sKunming||CN||2504|10272|w|
+sNairobi||KE||-128|3682|w|
+sNew Taipei|new taipei city|TW||2506|12146|w|
+sNew Territories||HK||2242|11411|w|
+sRiyad|riyadh;ar riyadh|SA||2469|4672|w|
+sShijiazhuang|shijianzhuang|CN||3804|11448|w|
+sTaiyuan|taiyuan shanxi|CN|Şansi|3787|11256|w|
+sWuxi|wuxi jiangsu|CN|Jiangsu|3157|12029|w|
+sYangon||MM||1681|9616|w|
+sZhengzhou||CN||3476|11365|w|
+sAnkara||TR||3992|3285|v|
+sBerlin||DE||5252|1341|v|
+sBusan|pusan|KR||3510|12903|v|
+sChangzhou|changzhou jiangsu|CN||3177|11995|v|
+sDubai||AE||2508|5531|v|
+sDurban||ZA||-2986|3103|v|
+sFaysalabad|faisalabad|PK||3142|7309|v|
+sFuzhou|fuzhou fujian|CN|Fujian|2606|11931|v|
+sIbadan||NG||738|391|v|
+sKazablanka|casablanca;dar el beida|MA||3359|-761|v|
+sLos Angeles|los angeles long beach santa ana|US||3405|-11824|v|
+sLuliang||CN||3752|11114|v|
+sMadrid||ES||4042|-370|v|
+sNanning||CN||2282|10832|v|
+sNingbo||CN||2988|12155|v|
+sPuyang||CN|Zhejiang|2946|11989|v|
+sRawalpindi||PK||3360|7305|v|
+sShantou||CN||2335|11668|v|
+sShiyan||CN|Hubei|3265|11078|v|
+sTangshan|tangshan hebei|CN||3964|11818|v|
+sYokohama||JP||3543|13965|v|
+sZhongshan||CN|Guangdong|2252|11338|v|
+lAarhus Limanı|arhus|DK||5615|1022|u|DKAAR
+lAdelaide Limanı||AU||-3478|13848|u|AUADL
+lAden Limanı||YE||1278|4495|u|YEADE
+lAktau Limanı||KZ||4360|5120|u|KZAAU
+lAlat Limanı|baku|AZ||3993|4942|u|AZALA
+lAlgeciras Limanı|tanca|ES||3613|-543|u|ESALG
+lAliağa Limanı|izmir|TR||3880|2693|u|TRALI
+lAltamira Limanı|tampico|MX||2248|-9785|u|MXATM
+lAmbarlı Limanı|istanbul|TR||4096|2868|u|TRAMR
+lAncona Limanı||IT||4363|1349|u|ITAOI
+lAntalya Limanı||TR||3684|3061|u|TRAYT
+lAyn Suhna Limanı|suveys|EG||2965|3236|u|EGSOK
+lAşdod Limanı|kudus|IL||3182|3465|u|ILASH
+lBahreyn Limanı||BH||2618|5070|u|BHKBS
+lBakü Limanı||AZ||4036|4987|u|AZBAK
+lBalboa Limanı|panama|PA||895|-7957|u|PABLB
+lBandırma Limanı||TR||4035|2797|u|TRBDM
+sBaoding||CN|Hebei|3887|11546|u|
+lBar Limanı||ME||4208|1908|u|MEBAR
+lBari Limanı||IT||4115|1685|u|ITBRI
+lBatum Limanı|batumi;bat umi|GE||4165|4165|u|GEBUS
+lBeira Limanı||MZ||-1983|3483|u|MZBEW
+lBejaia Limanı||DZ||3675|508|u|DZBJA
+lBelawan Limanı|medan|ID||378|9868|u|IDBLW
+sBelo Horizonte||BR||-1992|-4394|u|
+lBender Abbas Limanı|bandar abbas;bandar e abbas|IR||2715|5620|u|IRBND
+lBender Enzeli Limanı|rest|IR||3747|4947|u|IRBAZ
+lBerbera Limanı||SO||1045|4502|u|SOBBO
+lBilbao Limanı||ES||4335|-305|u|ESBIO
+lBingazi Limanı|benghazi|LY||3212|2005|u|LYBEN
+sBrisbane||AU||-2747|15303|u|
+sBrooklyn||US|New York|4065|-7395|u|
+lBuenaventura Limanı||CO||388|-7707|u|COBUN
+sBuenos Aires||AR||-3461|-5838|u|
+lBurgaz Limanı|burgas|BG||4248|2748|u|BGBOJ
+sBursa||TR||4020|2906|u|
+lCallao Limanı|lima|PE||-1205|-7715|u|PECLL
+sCaracas||VE||1049|-6688|u|
+lCartagena Limanı||CO||1042|-7553|u|COCTG
+lCaucedo Limanı|santo domingo|DO||1843|-6963|u|DOCAU
+lChancay Limanı|lima|PE||-1158|-7725|u|PECHY
+sChangsha|changsha hunan|CN|Hunan|2820|11297|u|
+lCharleston Limanı||US||3278|-7992|u|USCHS
+lChittagong Limanı|chattogram|BD||2231|9180|u|BDCGP
+lCibuti Limanı|djibouti|DJ||1160|4313|u|DJJIB
+lCidde Limanı|jiddah;jeddah|SA||2148|3918|u|SAJED
+lColón Limanı|bucaramanga;panama|PA||937|-7988|u|PAONX
+lCotonou Limanı||BJ||635|243|u|BJCOO
+lDa Nang Limanı||VN||1610|10822|u|VNDAD
+lDakar Limanı||SN||1468|-1743|u|SNDKR
+lDalian Limanı||CN||3893|12165|u|CNDLC
+lDammam Limanı|ad dammam|SA||2650|5020|u|SADMM
+lDarüsselam Limanı|dar es salaam|TZ||-682|3930|u|TZDAR
+lDerince Limanı|sancaktepe|TR||4075|2983|u|TRDRC
+lDouala Limanı||CM||405|968|u|CMDLA
+lDublin Limanı||IE||5335|-620|u|IEDUB
+lDıraç Limanı|durres;tiran|AL||4132|1945|u|ALDRZ
+lEmirabad Limanı||IR||3686|5337|u|IRAMD
+lFelixstowe Limanı||GB||5195|132|u|GBFXT
+lFos Limanı|marsilya|FR||4342|488|u|FRFOS
+lFreeport Limanı||BS||2652|-7878|u|BSFPO
+lFuzhou Limanı||CN||2598|11945|u|CNFOC
+lFüceyre Limanı|fujairad;fujairah|AE||2517|5636|u|AEFJR
+lGebze Limanı|istanbul|TR||4077|2952|u|TRGEB
+lGemlik Limanı|bursa|TR||4042|2912|u|TRGEM
+lGqeberha Limanı|port elizabeth|ZA||-3395|2564|u|ZAPLZ
+lGuangzhou Limanı|shenzhen|CN||2268|11363|u|CNGGZ
+sGuayaquil||EC||-220|-7989|u|
+lGuayaquil Limanı||EC||-220|-7988|u|ECGYE
+sGuiyang||CN||2658|10672|u|
+lGwangyang Limanı|changwon|KR||3491|12775|u|KRKAN
+sHaikou||CN|Hainan|2003|11035|u|
+lHaiphong Limanı|hai phong;hai phnng|VN||2092|10668|u|VNHPH
+lHakata Limanı|fukuoka|JP||3360|13040|u|JPHKT
+lHalife Limanı|dubai|AE||2481|5468|u|AEKHL
+lHamad Limanı|doha|QA||2502|5162|u|QAHMD
+lHayfa Limanı|hefa;haifa|IL||3282|3500|u|ILHFA
+lHo Chi Minh Limanı|ho chi minh city|VN||1076|10676|u|VNSGN
+lHonolulu Limanı||US||2130|-15787|u|USHNL
+lHor Fakkan Limanı||AE||2536|5637|u|AEKLF
+sHuizhou||CN||2311|11442|u|
+lItajaí Limanı|blumenau|BR||-2692|-4863|u|BRITJ
+lJacksonville Limanı|jacksonville florida|US||3032|-8165|u|USJAX
+sJaipur||IN||2692|7579|u|
+sKanpur||IN||2647|8035|u|
+sKaohsiung||TW||2262|12031|u|
+lKaraçi Limanı|karachi|PK||2478|6698|u|PKKHI
+sKiev|kyiv|UA||5045|3052|u|
+lKingston Limanı||JM||1797|-7678|u|JMKIN
+lKlaipėda Limanı||LT||5572|2112|u|LTKLJ
+lKocaeli Limanı|umraniye|TR||4076|2972|u|TRIZT
+lKochi (Cochin) Limanı|cochin;kanayannur|IN||997|7626|u|INCOK
+lKolombo Limanı|colombo|LK||695|7985|u|LKCMB
+lKoper Limanı||SI||4555|1373|u|SIKOP
+lKribi Limanı||CM||273|987|u|CMKBI
+lKurık Limanı||KZ||4318|5165|u|KZKUR
+lKöstence Limanı|constanta|RO||4417|2865|u|ROCND
+lLa Guaira Limanı|caracas|VE||1062|-6693|u|VELAG
+lLaem Chabang Limanı||TH||1308|10088|u|THLCH
+sLanzhou||CN||3606|10384|u|
+lLazkiye Limanı|latakia;al ladhiqiyah|SY||3552|3577|u|SYLTK
+lLeixões Limanı||PT||4118|-870|u|PTLEI
+lLekki Limanı|lagos|NG||642|401|u|NGLKK
+lLianyungang Limanı||CN||3473|11945|u|CNLYG
+lLimasol Limanı|lemesos;limassol|CY||3465|3302|u|CYLMS
+sLinyi|linyi shandong|CN||3506|11834|u|
+lLomé Limanı||TG||613|128|u|TGLFW
+lLondra (Gateway) Limanı||GB||5150|48|u|GBLGP
+lLong Beach Limanı|los angeles|US||3377|-11818|u|USLGB
+sLuanda||AO||-884|1323|u|
+lLuanda Limanı||AO||-880|1325|u|AOLAD
+lLyttelton Limanı|christchurch|NZ||-4361|17272|u|NZLYT
+lLázaro Cárdenas Limanı||MX||1793|-10217|u|MXLZC
+lMahaçkale Limanı|machackala;makhachkala|RU||4299|4751|u|RUMCX
+lManaus Limanı||BR||-315|-5995|u|BRMAO
+lManzanillo Limanı||MX||1905|-10432|u|MXZLO
+lMaputo Limanı||MZ||-2596|3254|u|MZMPM
+lMarsaxlokk Limanı||MT||3583|1455|u|MTMAR
+lMarsilya Limanı|marseille aix en provence;marseille|FR||4332|537|u|FRMRS
+lMersin Limanı|adana|TR||3680|3464|u|TRMER
+lMiami Limanı||US||2578|-8018|u|USMIA
+lMisrata Limanı|misurata|LY||3237|1522|u|LYMRA
+lMombasa Limanı||KE||-407|3967|u|KEMBA
+lMontevideo Limanı||UY||-3490|-5622|u|UYMVD
+lMoín Limanı||CR||1000|-8308|u|CRMOB
+lMundra Limanı|jamnagar|IN||2273|6971|u|INMUN
+lNhava Sheva Limanı|mumbai|IN||1895|7295|u|INNSA
+lNingbo Limanı||CN||2994|12185|u|CNNGB
+lOlya Limanı|astrahan|RU||4578|4755|u|RUOYA
+sOsaka|osaka kobe|JP||3469|13550|u|
+lParanaguá Limanı|sao jose dos pinhais|BR||-2550|-4852|u|BRPNG
+lPenang Limanı|kota kuala muda|MY||542|10035|u|MYPEN
+lPipavav Limanı||IN||2092|7152|u|INPAV
+lPointe-Noire Limanı||CG||-478|1183|u|CGPNR
+lPort Louis Limanı||MU||-2015|5750|u|MUPLU
+lPort Qasim Limanı|karaci|PK||2477|6735|u|PKBQM
+lPort Sudan Limanı||SD||1960|3723|u|SDPZU
+lPort of Spain Limanı||TT||1065|-6152|u|TTPOS
+lPoti Limanı||GE||4215|4165|u|GEPTI
+lPrince Rupert Limanı||CA||5432|-13033|u|CAPRR
+lPuerto Quetzal Limanı||GT||1392|-9080|u|GTPRQ
+sPune|poona|IN||1852|7386|u|
+sPyongyang|p yongyang|KP||3903|12575|u|
+lQingdao Limanı||CN||3602|12021|u|CNTAO
+sQuezon|quezon city|PH|Quezon City|1465|12105|u|
+sQuito||EC||-23|-7852|u|
+lRadès Limanı|tunus|TN||3680|1027|u|TNRAD
+lRavenna Limanı||IT||4449|1228|u|ITRAN
+lReykjavík Limanı||IS||6415|-2193|u|ISREY
+lRizhao Limanı||CN||3538|11957|u|CNRZH
+lSalalah Limanı||OM||1695|5403|u|OMSLL
+lSalvador Limanı||BR||-1297|-3852|u|BRSSA
+lSan Antonio Limanı||CL||-3358|-7162|u|CLSAI
+lSan Juan Limanı||PR||1847|-6612|u|PRSJU
+lSavannah Limanı||US||3208|-8108|u|USSAV
+lSelanik Limanı|thessaloniki|GR||4063|2293|u|GRSKG
+lShenzhen Limanı||CN||2256|11427|u|CNSZX
+lSihanoukville Limanı||KH||1063|10350|u|KHKOS
+lSines Limanı||PT||3795|-887|u|PTSIE
+lSingapur Limanı||SG||126|10380|u|SGSIN
+lSohar Limanı||OM||2452|5663|u|OMSOH
+lSuape Limanı|recife|BR||-840|-3497|u|BRSUA
+sSurabaya|surabaja|ID||-725|11275|u|
+lSurabaya Limanı|surabaja|ID||-720|11273|u|IDSUB
+lTacoma Limanı||US||4728|-12242|u|USTIW
+sTaichung|t aichung|TW||2415|12068|u|
+lTanjung Pelepas Limanı|singapur|MY||135|10355|u|MYTPP
+lTauranga Limanı||NZ||-3763|17617|u|NZTRG
+lTekirdağ Limanı||TR||4090|2750|u|TRTEK
+lTema Limanı|akra|GH||563|2|u|GHTEM
+lToamasina Limanı||MG||-1815|4942|u|MGTMM
+sToronto||CA||4371|-7940|u|
+lTrabzon Limanı||TR||4100|3975|u|TRTZX
+lTürkmenbaşı Limanı|turkmenbasy;turkmenbashi|TM||4000|5297|u|TMKRW
+lUmm Kasr Limanı|basra|IQ||3003|4795|u|IQUQR
+sUrumçi|urumqi;rumqi wulumqi|CN||4380|8760|u|
+lValensiya Limanı|valencia|ES||3945|-32|u|ESVLC
+lValparaíso Limanı|vina del mar|CL||-3303|-7162|u|CLVAP
+lVeracruz Limanı||MX||1920|-9613|u|MXVER
+lVisakhapatnam Limanı|rasapudipalem|IN||1769|8329|u|INVTZ
+lVung Tau Limanı||VN||1035|10707|u|VNVUT
+lWalvis Bay Limanı||NA||-2295|1450|u|NAWVB
+lXiamen Limanı||CN||2445|11807|u|CNXMG
+lYangon Limanı||MM||1677|9617|u|MMRGN
+lYantai Limanı||CN||3755|12139|u|CNYNT
+lYingkou Limanı|anshan|CN||4068|12223|u|CNYIK
+lZeebrugge Limanı||BE||5133|320|u|BEZEE
+sZibo||CN||3679|11806|u|
+sİncheon|inch on|KR||3746|12671|u|
+lİskenderun Limanı|antakya|TR||3660|3618|u|TRISK
+sİzmir||TR||3841|2714|u|
+lŞanghay Limanı||CN||3135|12162|u|CNSHA
+lŞuaybe Limanı|ahmedi|KW||2903|4817|u|KWSAA
+lŞuveyh Limanı|ahmedi|KW||2935|4792|u|KWSWK
+sAbuja||NG||906|750|t|
+sBakü||AZ||4038|4989|t|
+sBandung||ID||-692|10761|t|
+sBazhong||CN||3187|10674|t|
+sBekasi||ID||-623|10699|t|
+sCali||CO||343|-7652|t|
+sCezayir|algiers;el djazacr|DZ||3673|309|t|
+sChicago||US||4185|-8765|t|
+sDaegu|taegu|KR||3587|12859|t|
+sDakar||SN||1469|-1744|t|
+sFortaleza||BR||-372|-3854|t|
+sGazipur||BD||2400|9042|t|
+sGujranwala||PK||3216|7419|t|
+sHaiphong|hai phong;hai phnng|VN||2086|10668|t|
+sHohhot|huhot|CN||4081|11165|t|
+sHouston||US||2976|-9536|t|
+sHuai'an||CN||3359|11902|t|
+sKumasi||GH||669|-162|t|
+sLucknow||IN||2684|8092|t|
+sMedan||ID||358|9867|t|
+sMeşhed|mashhad|IR||3630|5961|t|
+sMinhang||CN||3111|12137|t|
+sMogadişu|mogadishu;muqdisho|SO||204|4534|t|
+sNagoya||JP||3518|13691|t|
+sNagpur||IN||2115|7908|t|
+sNanchang||CN||2868|11585|t|
+sNavi Mumbai||IN||1904|7302|t|
+sOuagadougou||BF||1237|-153|t|
+sPerth||AU||-3195|11586|t|
+sQueens||US||4068|-7384|t|
+sRoma|rome|IT||4189|1251|t|
+sSalvador||BR||-1298|-3849|t|
+sShaoxing||CN||3000|12058|t|
+sWenzhou||CN||2800|12067|t|
+sYunfu||CN||2293|11204|t|
+sAkra|accra|GH||556|-20|s|
+sAl Mawsil al Jadidah||IQ||3633|4311|s|
+sAlmatı|almaty|KZ||4325|7691|s|
+sBaoshan||CN|Şanghay|3141|12149|s|
+sBaotou||CN||4065|10984|s|
+sBasra|al basrah al qadimah;al basrah|IQ||3050|4782|s|
+sBrasília||BR||-1578|-4793|s|
+sBrazzaville||CG||-427|1528|s|
+sCoimbatore||IN||1101|7697|s|
+sCuritiba||BR||-2543|-4927|s|
+sCórdoba||AR||-3141|-6419|s|
+sDepok||ID|Batı Cava|-640|10682|s|
+sGanzhou||CN||2585|11493|s|
+sGaziantep|aintab|TR||3706|3738|s|
+sHalep|aleppo;halab|SY||3620|3716|s|
+sHamburg||DE||5355|999|s|
+sHartum|khartoum;al khartum|SD||1555|3253|s|
+sHavana|la habana|CU||2313|-8238|s|
+sIndore||IN||2272|7583|s|
+sKonakri|conakry|GN||954|-1368|s|
+sKowloon||HK||2232|11418|s|
+sKunshan||CN||3138|12095|s|
+sLa Paz||BO||-1650|-6815|s|
+sLianyungang||CN||3460|11922|s|
+sLomé||TG||613|122|s|
+sLubumbashi|lumumbashi|CD||-1166|2748|s|
+sLusaka||ZM||-1541|2829|s|
+sManaus||BR||-310|-6002|s|
+sMbuji-Mayi||CD||-614|2359|s|
+sMedellín||CO||624|-7557|s|
+sMultan||PK||3020|7148|s|
+sNantong||CN|Jiangsu|3203|12087|s|
+sOrdos||CN||3961|10978|s|
+sParis||FR||4885|235|s|
+sPort Harcourt||NG||478|701|s|
+sPretoria||ZA||-2574|2819|s|
+sQingyang||CN|Kansu|3571|10764|s|
+sSana|sanaa;sana a|YE||1535|4421|s|
+sSanto Domingo||DO||1847|-6989|s|
+sSapporo||JP||4307|14135|s|
+sSongjiang||CN||3103|12122|s|
+sTangerang||ID||-618|10663|s|
+sTaşkent|tashkent|UZ||4126|6922|s|
+sWeifang||CN||3671|11910|s|
+sYantai||CN|Şantung|3748|12144|s|
+sZhuhai||CN|Guangdong|2228|11357|s|
+sZunyi||CN||2769|10691|s|
+sAbu Dabi|abu dhabi|AE||2445|5440|r|
+sAdana|seyhan|TR||3699|3533|r|
+sBarselona|barcelona|ES||4139|216|r|
+sBayan Nur||CN||4074|10739|r|
+sBenin City||NG||634|563|r|
+sBeyrut|beirut;bayrut|LB||3389|3550|r|
+sBhopal||IN||2325|7740|r|
+sBudapeşte|budapest|HU||4750|1904|r|
+sBükreş|bucharest|RO||4443|2611|r|
+sCaloocan||PH||1465|12097|r|
+sCamayenne||GN||954|-1369|r|
+sChangshu||CN||3165|12074|r|
+sChaozhou||CN||2365|11662|r|
+sDatong|datong shanxi|CN|Şansi|4009|11329|r|
+sDavao|davao city|PH||707|12561|r|
+sDiyarbakır||TR||3791|4022|r|
+sEcatepec de Morelos||MX||1960|-9906|r|
+sFuyang||CN|Anhui|3290|11582|r|
+sHaydarabad|hyderabad|PK||2540|6838|r|
+sHuainan||CN||3263|11700|r|
+sIztapalapa||MX||1936|-9906|r|
+sJiading||CN||3139|12124|r|
+sJiangmen||CN||2258|11308|r|
+sJiangyin||CN||3191|12026|r|
+sJieyang||CN||2354|11637|r|
+sJilin|jilin city|CN||4385|12656|r|
+sKaduna||NG||1053|744|r|
+sKakamega||KE||28|3475|r|
+sKallakurichi||IN||1173|7896|r|
+sKampala||UG||32|3258|r|
+sLu'an|liuan|CN||3174|11652|r|
+sLudhiana||IN||3091|7585|r|
+sMaracaibo||VE||1064|-7161|r|
+sMinsk||BY||5390|2757|r|
+sMontréal||CA||4551|-7359|r|
+sMusul|mosul;al mawsil|IQ||3634|4312|r|
+sNanchong||CN||3080|10608|r|
+sNanyang|nanyang henan|CN|Henan|3301|11255|r|
+sOmdurman||SD||1564|3248|r|
+sPalembang||ID||-292|10475|r|
+sPatna||IN||2559|8514|r|
+sPhoenix|phoenix mesa|US||3345|-11207|r|
+sPimpri-Chinchwad||IN||1862|7380|r|
+sPuebla|puebla city;puebla de zaragoza|MX||1905|-9821|r|
+sQingyuan||CN|Guangdong|2370|11303|r|
+sRabat||MA||3401|-683|r|
+sRasapudipalem||IN||1773|8332|r|
+sRecife||BR||-805|-3488|r|
+sSanta Cruz de la Sierra||BO||-1779|-6318|r|
+sSemarang||ID||-699|11042|r|
+sShangqiu||CN||3441|11566|r|
+sSoweto||ZA||-2627|2786|r|
+sSuzhou|suzhou anhui|CN|Anhui|3364|11698|r|
+sTai'an|taian shandong|CN|Şantung|3619|11712|r|
+sTainan|t ainan|TW||2299|12021|r|
+sThane||IN||1920|7296|r|
+sTijuana||MX||3250|-11700|r|
+sVadodara|baroda|IN||2230|7321|r|
+sValencia||VE||1016|-6800|r|
+sVarşova|warsaw;warszawa|PL||5223|2101|r|
+sViyana|vienna;wien|AT||4821|1637|r|
+sXining||CN||3663|10176|r|
+sŞarika|sharjah|AE||2533|5541|r|
+sAdelaide||AU||-3493|13860|q|
+sAgra||IN||2718|7802|q|
+sAnshan|anshan liaoning|CN||4112|12299|q|
+sAstana|nur sultan|KZ||5118|7145|q|
+sAsunción||PY||-2529|-5765|q|
+sAuckland||NZ||-3685|17476|q|
+sBaoji||CN||3437|10724|q|
+sBelém||BR|Pará|-146|-4850|q|
+sBozhou||CN||3388|11577|q|
+sCan Tho||VN||1004|10579|q|
+sChangde||CN||2903|11170|q|
+sCiudad Juárez||MX||3172|-10646|q|
+sCixi||CN||3018|12125|q|
+sDaejeon|taejon daejon|KR||3635|12738|q|
+sDaqing||CN||4658|12500|q|
+sDazhou||CN|Siçuan|3121|10746|q|
+sErbil|arbil erbil|IQ||3619|4401|q|
+sFaridabad||IN||2841|7731|q|
+sFukuoka|fukuoka kitakyushu|JP||3360|13042|q|
+sFushun|fushun liaoning|CN||4189|12394|q|
+sGoiânia||BR||-1668|-4925|q|
+sGuadalajara||MX||2068|-10335|q|
+sGuankou||CN||2816|11363|q|
+sGuilin||CN||2528|11030|q|
+sGwangju|kwangju|KR|Güney Jeolla|3515|12692|q|
+sHarare||ZW||-1783|3105|q|
+sHarkov|kharkiv|UA||4998|3625|q|
+sHue||VN||1646|10760|q|
+sJinhua||CN|Zhejiang|2911|11964|q|
+sJinjiang||CN|Fujian|2482|11857|q|
+sKaifeng||CN||3480|11431|q|
+sKatmandu|kathmandu|NP||2770|8532|q|
+sKawasaki||JP|Kanagawa ili|3552|13972|q|
+sKayseri||TR||3873|3549|q|
+sKerec|karaj|IR||3583|5099|q|
+sKetta|quetta|PK||3018|6700|q|
+sKhulna||BD||2281|8956|q|
+sKobe||JP||3469|13518|q|
+sKonya||TR||3787|3248|q|
+sKuala Lumpur||MY||314|10169|q|
+sKyoto||JP||3502|13575|q|
+sLeón de los Aldama|leon de los aldamas|MX||2112|-10168|q|
+sLiuzhou||CN||2432|10941|q|
+sLuoyang||CN|Henan|3467|11244|q|
+sMadurai||IN||992|7812|q|
+sMakassar|kota makassar ujung pandang|ID||-515|11943|q|
+sManhattan||US|New York|4078|-7397|q|
+sManila||PH||1460|12098|q|
+sMekke|makkah;mecca|SA||2143|3983|q|
+sMianyang|mianyang sichuan|CN|Siçuan|3147|10468|q|
+sMilano|milan|IT||4546|919|q|
+sMonrovia||LR||630|-1080|q|
+sMünih|munich;munchen|DE||4814|1158|q|
+sNajafgarh||IN||2861|7698|q|
+sNashik||IN||2000|7379|q|
+sNovosibirsk||RU||5502|8293|q|
+sOnitsha||NG||615|679|q|
+sPhiladelphia||US|Pensilvanya|3995|-7516|q|
+sPhnom Penh|phnum penh|KH||1156|10492|q|
+sPorto Alegre||BR||-3003|-5123|q|
+sPutian||CN||2544|11901|q|
+sQuanzhou||CN||2491|11859|q|
+sQujing||CN||2548|10378|q|
+sRajkot||IN||2229|7079|q|
+sSan Antonio||US||2942|-9849|q|
+sSan Diego||US||3272|-11716|q|
+sSantiago de Querétaro|queretaro|MX||2059|-10039|q|
+sSouth Tangerang||ID||-629|10672|q|
+sStockholm||SE||5933|1807|q|
+sSuqian||CN||3395|11830|q|
+sTaizhou||CN|Jiangsu|3249|11991|q|
+sTaizhou||CN|Zhejiang|2866|12143|q|
+sTebriz|tabriz|IR||3808|4629|q|
+sThe Bronx||US||4085|-7387|q|
+sTirunelveli||IN||873|7768|q|
+sWanzhou||CN||3076|10840|q|
+sWuhu|wuhu anhui|CN||3135|11843|q|
+sYancheng|yancheng jiangsu|CN||3336|12016|q|
+sYangzhou||CN|Jiangsu|3240|11944|q|
+sYekaterinburg|sverdlovsk|RU||5686|6062|q|
+sYinchuan||CN||3847|10627|q|
+sYiwu||CN||2932|12008|q|
+sZapopan||MX||2072|-10339|q|
+sZhangjiagang||CN||3186|12054|q|
+sZhanjiang||CN||2123|11039|q|
+sZhaoqing||CN||2305|11246|q|
+sİsfahan|esfahan|IR||3265|5167|q|
+sŞam|damascus;dimashq|SY||3351|3629|q|
+sAba||NG||511|737|p|
+sAbobo||CI||542|-402|p|
+sAd Dammam|dammam|SA||2643|5010|p|
+sAmman||JO||3196|3595|p|
+sAmritsar||IN||3162|7488|p|
+sAntalya||TR||3691|3070|p|
+sAntananarivo||MG||-1891|4754|p|
+sAnyang||CN||3610|11438|p|
+sArequipa||PE||-1640|-7154|p|
+sAurangabad||IN|Maharaştra|1988|7534|p|
+sBandar Lampung||ID||-543|10526|p|
+sBannu||PK||3299|7060|p|
+sBarquisimeto||VE||1006|-6936|p|
+sBarranquilla||CO||1097|-7478|p|
+sBasrah||IQ||3051|4778|p|
+sBatam||ID||115|10402|p|
+sBelgrad|belgrade|RS||4480|2047|p|
+sBien Hoa||VN||1094|10682|p|
+sBirmingham||GB||5248|-190|p|
+sBudta||PH||720|12444|p|
+sCalgary||CA||5105|-11409|p|
+sCallao||PE||-1205|-7713|p|
+sChangzhi||CN|Şansi|3618|11311|p|
+sDa Nang||VN||1607|10822|p|
+sDallas|dallas fort worth|US|Teksas|3278|-9681|p|
+sDhanbad||IN||2380|8643|p|
+sDombivali||IN||1922|7308|p|
+sDouala||CM||405|970|p|
+sErivan|yerevan|AM||4018|4451|p|
+sFes|fez;fes f s|MA||3403|-500|p|
+sGhaziabad||IN||2867|7744|p|
+sGorakhpur||IN|Haryana|2945|7567|p|
+sGuarulhos||BR||-2346|-4653|p|
+sGustavo Adolfo Madero||MX||1949|-9911|p|
+sHandan||CN||3661|11449|p|
+sHeshan|yiyang;yiyang hunan|CN|Hunan|2857|11235|p|
+sHeze||CN||3524|11547|p|
+sHiroşima|hiroshima|JP||3440|13245|p|
+sHong Kong Island||HK||2226|11418|p|
+sJamshedpur||IN||2280|8619|p|
+sJepara||ID||-659|11067|p|
+sJiaxing||CN||3075|12075|p|
+sJining|jining shandong|CN|Şantung|3540|11658|p|
+sJinzhong||CN||3768|11275|p|
+sJiujiang||CN||2970|11600|p|
+sKalyan||IN||1924|7314|p|
+sKananga||CD||-590|2242|p|
+sKazan||RU||5579|4912|p|
+sKerbela|karbala|IQ||3262|4402|p|
+sKisangani||CD||52|2519|p|
+sKopenhag|copenhagen|DK||5568|1257|p|
+sLiaocheng||CN||3645|11600|p|
+sLiupanshui||CN||2659|10483|p|
+sLuohe||CN||3357|11403|p|
+sLuohu District||CN||2255|11413|p|
+sMandalay||MM||2197|9608|p|
+sMaoming||CN||2167|11091|p|
+sMaputo||MZ||-2597|3258|p|
+sMatola||MZ||-2596|3246|p|
+sMedine|madinah;medina;al madinah|SA||2447|3961|p|
+sMeerut||IN||2898|7771|p|
+sMombasa||KE||-405|3966|p|
+sMontevideo||UY||-3490|-5619|p|
+sMérida||MX||2097|-8962|p|
+sN'Djamena|n djamnna|TD||1211|1504|p|
+sNeijiang||CN||2958|10506|p|
+sNiamey||NE||1351|211|p|
+sNijniy Novgorod|nizhniy novgorod;nizhny novgorod;gor kiy nizhniy novgorod novgorod|RU||5633|4400|p|
+sNowrangapur||IN||1923|8255|p|
+sNuakşot|nouakchott|MR||1809|-1598|p|
+sOmsk||RU||5499|7337|p|
+sPanjin||CN||4112|12207|p|
+sPekanbaru|pekanbaru pekan baru|ID||52|10144|p|
+sPikine||SN||1476|-1739|p|
+sPimpri||IN||1862|7381|p|
+sPort-au-Prince||HT||1854|-7234|p|
+sPrague||CZ||5009|1442|p|
+sPutuo||CN||3125|12139|p|
+sQingpu||CN||3115|12111|p|
+sQinzhou||CN||2198|10865|p|
+sRa's Bayrut||LB||3390|3548|p|
+sSadr City||IQ||3339|4446|p|
+sSaitama||JP||3591|13966|p|
+sSamara|kuybyskev|RU||5321|5014|p|
+sSantiago de los Caballeros||DO||1945|-7069|p|
+sShubra al Khaymah||EG||3013|3125|p|
+sSofya|sofia|BG||4270|2332|p|
+sSrinagar||IN|Cemmu ve Keşmir|3409|7481|p|
+sSuwon|suweon|KR||3729|12701|p|
+sTaguig||PH||1452|12108|p|
+sTianshui||CN||3458|10574|p|
+sTrablus|tripoli;tarabulus tripoli|LY||3289|1319|p|
+sVaranasi|benares|IN||2532|8301|p|
+sVirar||IN||1946|7281|p|
+sWeinan||CN||3450|10951|p|
+sXiangyang|xiangfan|CN||3204|11214|p|
+sXinyang||CN||3212|11407|p|
+sXuchang||CN||3403|11386|p|
+sXuzhou||CN||3420|11728|p|
+sYangjiang||CN||2186|11196|p|
+sYangpu||CN||3126|12152|p|
+sYaoundé||CM||387|1152|p|
+sYichang||CN||3071|11128|p|
+sYixing||CN||3136|11982|p|
+sZhongwei||CN||3751|10519|p|
+sZigong||CN||2934|10478|p|
+sÇelyabinsk|chelyabinsk|RU||5516|6143|p|
+sÇimkent|shymkent|KZ||4231|6960|p|
+sŞiraz|shiraz|IR||2961|5253|p|
+sAden||YE||1278|4504|o|
+sAustin||US|Teksas|3027|-9774|o|
+sAşkabat|ashgabat|TM||3795|5838|o|
+sBengbu||CN||3294|11736|o|
+sBenxi||CN||4129|12376|o|
+sBijie||CN||2730|10529|o|
+sBogor||ID||-659|10679|o|
+sBrüksel|brussels;brussel;bruxelles brussel|BE||5085|435|o|
+sCampinas||BR|São Paulo|-2291|-4706|o|
+sCebu|cebu city|PH||1032|12389|o|
+sChandigarh||IN|Çhandigarh|3074|7679|o|
+sChangwon||KR||3523|12868|o|
+sChiba||JP||3560|14012|o|
+sCiudad Guayana||VE||835|-6264|o|
+sCiudad Nezahualcoyotl|nezahualcoyotl|MX||1940|-9901|o|
+sDnipro|dnipropetrovsk|UA||4847|3504|o|
+sDongying||CN||3746|11849|o|
+sDublin||IE||5333|-625|o|
+sEdmonton||CA||5355|-11347|o|
+sEsenyurt||TR|İstanbul|4103|2868|o|
+sFengxiang||CN|Şanghay|3086|12147|o|
+sFort Worth||US||3273|-9732|o|
+sFuzhou||CN|Jiangxi|2796|11633|o|
+sGoyang|goyang si;koyang|KR||3766|12684|o|
+sGqeberha|port elizabeth|ZA||-3396|2561|o|
+sGuatemala|guatemala city;ciudad de guatemala guatemala city|GT||1464|-9051|o|
+sGuigang||CN||2312|10959|o|
+sGuwahati||IN||2618|9175|o|
+sGwalior||IN||2623|7817|o|
+sHanzhong||CN||3308|10702|o|
+sHengyang||CN||2689|11262|o|
+sHezhou||CN||2440|11157|o|
+sHowrah||IN||2258|8832|o|
+sHuaibei||CN||3397|11679|o|
+sHuzhou||CN||3087|12009|o|
+sIlorin||NG||850|454|o|
+sJabalpur||IN||2317|7995|o|
+sJacksonville|jacksonville florida|US|Florida|3033|-8166|o|
+sJingzhou||CN||3035|11219|o|
+sJodhpur||IN|Racasthan|2627|7301|o|
+sJos||NG||993|889|o|
+sKennedy||CO||462|-7415|o|
+sKerkük|kirkuk|IQ||3547|4439|o|
+sKhartoum North||SD||1565|3253|o|
+sKigali||RW||-195|3006|o|
+sKota||IN|Racasthan|2518|7584|o|
+sKrasnoyarsk||RU||5604|9293|o|
+sKudüs|jerusalem|IL||3177|3522|o|
+sKöln|cologne|DE||5093|695|o|
+sLaiwu||CN||3619|11766|o|
+sLilongwe||MW||-1397|3379|o|
+sLongyan||CN||2507|11702|o|
+sLuzhou||CN||2889|10543|o|
+sMaceió||BR||-967|-3574|o|
+sMaiduguri||NG||1185|1316|o|
+sMalingao||PH||716|12448|o|
+sManagua||NI||1213|-8625|o|
+sMarakeş|marrakesh;marrakech|MA||3163|-800|o|
+sMeishan||CN||3004|10384|o|
+sMeizhou||CN||2429|11612|o|
+sMexicali||MX||3263|-11545|o|
+sMonterrey||MX||2568|-10032|o|
+sMwanza||TZ||-252|3290|o|
+sOdessa|odesa|UA||4649|3074|o|
+sOslo||NO||5991|1075|o|
+sOttawa|ottawa gatineau|CA||4541|-7570|o|
+sPerm||RU||5801|5625|o|
+sPest||HU||4750|1908|o|
+sPingdingshan|pingdingshan henan|CN||3373|11332|o|
+sPointe-Noire||CG||-478|1186|o|
+sPrayagraj|allahabad|IN||2544|8184|o|
+sRaipur||IN|Chhattisgarh|2123|8163|o|
+sRanchi||IN||2334|8531|o|
+sRangpur||BD||2575|8925|o|
+sRostov-na-Donu|rostov on don;rostov on don rostov na donu|RU||4722|3971|o|
+sSale||MA||3405|-680|o|
+sSan Jose||US||3734|-12189|o|
+sSanhe||CN|Hebei|3998|11707|o|
+sSanya||CN||1825|10951|o|
+sSargodha||PK||3209|7267|o|
+sSendai||JP|Miyagi|3827|14087|o|
+sShangrao||CN||2845|11794|o|
+sShaoguan||CN||2480|11358|o|
+sShivaji Nagar||IN|Maharaştra|1853|7385|o|
+sSholapur|solapur|IN||1767|7591|o|
+sSokoto||NG||1306|524|o|
+sTanca|tangier|MA||3577|-580|o|
+sTeni||IN||1001|7748|o|
+sTiflis|tbilisi;t bilisi|GE||4169|4483|o|
+sTiruchirappalli|trichy;trichinopoly tiruchirappalli|IN||1082|7870|o|
+sTiruppur|tirupur|IN||1112|7735|o|
+sTouba||SN||1486|-1588|o|
+sTrujillo||PE||-812|-7903|o|
+sUfa||RU||5474|5597|o|
+sUlsan||KR||3554|12932|o|
+sVijayawada|bezwada bezawada|IN||1651|8065|o|
+sVisakhapatnam||IN||1768|8320|o|
+sVolgograd||RU||4871|4450|o|
+sVoronej|voronezh|RU||5167|3919|o|
+sWuwei||CN||3793|10263|o|
+sXianyang||CN||3434|10870|o|
+sXinxiang||CN|Henan|3519|11380|o|
+sXuhui||CN||3120|12145|o|
+sYichun|yichun jiangxi|CN|Jiangxi|2783|11440|o|
+sYongzhou||CN||2642|11161|o|
+sYueyang||CN||2937|11309|o|
+sYulin|yulin guangxi|CN|Guangxi Zhuang Özerk Bölgesi|2263|11015|o|
+sZamboanga|zamboanga city|PH||691|12207|o|
+sZaria||NG||1111|772|o|
+sZhu Cheng City||CN||3600|11940|o|
+sZhuzhou||CN||2783|11315|o|
+sAbu Ghurayb||IQ||3331|4418|n|
+sAl Ain|al ain city|AE||2419|5576|n|
+sAntipolo||PH|Marikina|1463|12112|n|
+sBahawalpur||PK||2940|7168|n|
+sBaoshan||CN|Yünnan|2512|9916|n|
+sBişkek|bishkek|KG||4287|7459|n|
+sBlantyre||MW||-1578|3501|n|
+sBobo-Dioulasso||BF||1118|-429|n|
+sCampo Grande||BR|Mato Grosso do Sul|-2044|-5465|n|
+sCartagena||CO||1040|-7549|n|
+sCharlotte||US|Kuzey Karolina|3523|-8084|n|
+sChihuahua|chihuahua city|MX||2864|-10609|n|
+sColumbus|columbus ohio|US|Ohio|3996|-8300|n|
+sDonetsk|donets k|UA||4802|3780|n|
+sEnugu||NG||644|750|n|
+sEskişehir||TR||3978|3052|n|
+sHubballi|hubli|IN||1535|7513|n|
+sHuludao||CN||4075|12084|n|
+sJing'an||CN|Şanghay|3122|12142|n|
+sKingston||JM||1800|-7679|n|
+sKitakyushu||JP||3385|13085|n|
+sKraków||PL||5006|1994|n|
+sKum|qom|IR||3464|5088|n|
+sLaibin||CN||2375|10922|n|
+sLinfen||CN||3609|11152|n|
+sMarsilya|marseille;marseille aix en provence|FR||4330|538|n|
+sMysuru|mysore|IN||1230|7664|n|
+sNapoli|naples|IT||4085|1427|n|
+sNay Pyi Taw|naypyidaw|MM||1974|9613|n|
+sPadang||ID||-95|10035|n|
+sQuzhou||CN||2896|11887|n|
+sRosario||AR||-3295|-6064|n|
+sRotterdam||NL||5192|448|n|
+sRui'an||CN||2778|12066|n|
+sSalem||IN||1165|7816|n|
+sSeongnam|seongnam si|KR||3744|12714|n|
+sSetagaya||JP||3564|13965|n|
+sSialkot||PK||3249|7453|n|
+sSultanah||SA||2449|3959|n|
+sSão Luís|grande s|BR||-253|-4430|n|
+sTaiz|ta izz|YE||1358|4402|n|
+sTorino|turin|IT||4507|769|n|
+sValensiya|valencia|ES||3947|-38|n|
+sVictoria||HK||2229|11414|n|
+sWarri||NG||552|575|n|
+sXiangtan||CN||2785|11290|n|
+sXiaogan||CN||3093|11392|n|
+sZhenjiang|zhenjiang jiangsu|CN||3221|11946|n|
+sZiyang||CN||3012|10465|n|
+sAgadir||MA||3042|-960|m|
+sAmsterdam||NL||5237|489|m|
+sBağcılar||TR|İstanbul|4104|2886|m|
+sBureyde|buraydah;buraidah|SA||2633|4397|m|
+sErzurum||TR||3991|4128|m|
+sKüçükçekmece||TR|İstanbul|4099|2877|m|
+sMalatya||TR||3835|3832|m|
+sPort Said||EG||3127|3230|m|
+sSaraybosna|sarajevo|BA||4385|1836|m|
+sSevilla|seville|ES||3738|-597|m|
+sSüveyş|suez|EG||2997|3253|m|
+sTaif|ta if|SA||2127|4042|m|
+sTunus|tunis|TN||3682|1017|m|
+sZaragoza||ES||4166|-88|m|
+sÇankaya||TR|Ankara|3992|3286|m|
+sAl Mahallah al Kubra||EG||3097|3117|l|
+sAtina|athens;athinai|GR||3798|2373|l|
+sBahçelievler||TR|İstanbul|4100|2886|l|
+sCenova|genoa;genova|IT||4440|894|l|
+sDortmund||DE||5151|747|l|
+sDüsseldorf||DE||5122|678|l|
+sEssen||DE|Kuzey Ren-Vestfalya|5146|701|l|
+sFrankfurt|frankfurt am main|DE||5012|868|l|
+sGlasgow||GB||5587|-426|l|
+sGöteborg|gothenburg|SE||5771|1197|l|
+sHail|ha il;saudi arabia|SA||2752|4169|l|
+sHelsinki||FI||6017|2494|l|
+sMadinat an Nasr||EG||3007|3130|l|
+sMansure|al mansurah;sharkia|EG||3104|3138|l|
+sMálaga||ES||3672|-442|l|
+sPalermo||IT||3812|1336|l|
+sStuttgart||DE||4878|918|l|
+sTanta||EG||3079|3100|l|
+sTebük|tabuk|SA||2840|3657|l|
+sWrocław||PL||5110|1703|l|
+sZagreb||HR||4581|1598|l|
+sÜmraniye||TR|İstanbul|4102|2912|l|
+sŁódź||PL||5177|1947|l|
+sAjman||AE||2540|5548|k|
+sAl Khusus||EG||3015|3132|k|
+sAnvers|antwerp;antwerpen|BE||5122|440|k|
+sAsyut|assiut|EG||2718|3118|k|
+sBremen||DE||5308|881|k|
+sBuda||HU||4750|1903|k|
+sDresden||DE||5105|1374|k|
+sDuisburg||DE||5143|677|k|
+sEdinburgh||GB||5595|-320|k|
+sEsenler||TR|İstanbul|4104|2888|k|
+sFeyyum|al fayyum;faiyum|EG||2931|3084|k|
+sGdańsk|danzig|PL||5435|1865|k|
+sHannover|hanover|DE||5237|973|k|
+sLeeds|west yorkshire|GB||5380|-155|k|
+sLeipzig||DE||5134|1237|k|
+sLiverpool||GB||5341|-298|k|
+sLizbon|lisbon;lisboa|PT||3873|-915|k|
+sLyon||FR||4575|485|k|
+sManchester||GB||5348|-224|k|
+sMeknes||MA||3389|-555|k|
+sMersin||TR||3681|3464|k|
+sNecran|najran|SA||1749|4413|k|
+sNilüfer||TR|Bursa|4021|2892|k|
+sNürnberg|nuremberg|DE||4945|1108|k|
+sPoznań||PL||5241|1693|k|
+sSancaktepe||TR|İstanbul|4100|2923|k|
+sSheffield||GB||5338|-147|k|
+sToulouse||FR||4360|144|k|
+sUcda|oujda;taza|MA||3468|-191|k|
+sVan||TR||3849|4338|k|
+sÜsküdar||TR|İstanbul|4102|2901|k|
+sBatman||TR||3789|4113|j|
+sBeylikdüzü||TR|İstanbul|4098|2864|j|
+sBristol||GB||5146|-260|j|
+sEl-Harc|al kharj;al kharj governorate|SA||2416|4733|j|
+sElazığ||TR|Elâzığ|3867|3922|j|
+sEsna||EG||2529|3255|j|
+sKarabağlar||TR|İzmir|3838|2713|j|
+sKenitra||MA||3426|-658|j|
+sKom Ombo||EG||2448|3295|j|
+sLahey|the hague;den haag|NL||5208|430|j|
+sLuksor|luxor|EG||2570|3264|j|
+sMaltepe||TR|İstanbul|4094|2916|j|
+sMuratpaşa||TR|Antalya|3689|3076|j|
+sMurcia||ES||3799|-113|j|
+sPalma de Mallorca|palma|ES||3957|265|j|
+sSultangazi||TR|İstanbul|4111|2887|j|
+sSumgayıt|sumqayit|AZ||4059|4967|j|
+sTel Aviv||IL||3208|3478|j|
+sTetouan||MA||3558|-537|j|
+sTiran|tirana|AL||4133|1982|j|
+sWandsbek||DE||5358|1008|j|
+sZagazig||EG||3059|3150|j|
+sZürih|zurich|CH||4737|855|j|
+sÜsküp|skopje|MK||4200|2143|j|
+sİsmailiye|ismailia|EG||3060|3227|j|
+sŞanlıurfa|sanhurfa|TR||3717|3879|j|
+s6th of October City||EG||2982|3105|i|
+hAdnan Menderes Havalimanı|menderes;gaziemir|TR|Gaziemir|3829|2716|i|ADB
+sAl Hoceima||MA||3525|-394|i|
+sAlanya||TR|Antalya|3654|3200|i|
+sAlicante||ES||3835|-48|i|
+sAntakya|antioch|TR|Hatay|3621|3616|i|
+hAntalya Havalimanı||TR||3690|3080|i|AYT
+sAsvan|aswan|EG||2409|3290|i|
+sAtaşehir||TR|İstanbul|4098|2912|i|
+hBalıkesir Koca Seyit Havalimanı|seyit;koca;edremit|TR|Edremit|3955|2701|i|EDO
+sBelfast||GB||5460|-593|i|
+sBilbao||ES||4326|-293|i|
+sBochum||DE||5148|722|i|
+sBologna||IT||4449|1134|i|
+sBradford||GB||5379|-175|i|
+sBrno||CZ||4920|1661|i|
+sCardiff||GB||5148|-318|i|
+sCoventry||GB||5241|-151|i|
+hDalaman Havalimanı||TR||3671|2879|i|DLM
+sDayrah||AE||2527|5530|i|
+hEsenboğa Havalimanı|ankara|TR|Ankara|4013|3300|i|ESB
+sFatih||TR|İstanbul|4102|2894|i|
+sFloransa|florence;firenze|IT||4378|1125|i|
+hGaziantep Oğuzeli Havalimanı|oguzeli|TR||3695|3748|i|GZT
+hHasan Polatkan Havalimanı|polatkan;eskisehir|TR|Eskişehir|3981|3052|i|AOE
+sIaşi||RO||4717|2760|i|
+sKahramanmaraş||TR||3758|3693|i|
+hKayseri Erkilet Havalimanı|erkilet|TR||3877|3550|i|ASR
+sKhamis Mushait||SA||1830|4273|i|
+hKonya Havalimanı||TR||3798|3256|i|KYA
+sLas Palmas de Gran Canaria||ES||2810|-1542|i|
+sLeicester||GB||5264|-113|i|
+sMalmö||SE||5561|1300|i|
+hMilas Bodrum Havalimanı|bodrum|TR||3725|2766|i|BJV
+hNevşehir Kapadokya Havalimanı|kapadokya|TR||3877|3453|i|NAV
+sNice|nice cannes|FR||4370|727|i|
+sRas el-Hayme|ras al khaimah;ra s al khaymah|AE||2579|5594|i|
+sSamsun||TR||4128|3634|i|
+sSector 3||RO||4442|2617|i|
+sSector 6||RO||4444|2602|i|
+sSultanbeyli||TR|İstanbul|4096|2927|i|
+sSzczecin||PL||5343|1455|i|
+sTarsus||TR|Mersin|3692|3489|i|
+sTemara||MA||3393|-691|i|
+sUtrecht||NL||5209|512|i|
+sUşak||TR||3867|2941|i|
+sWest Jerusalem||IL||3178|3522|i|
+sWuppertal||DE||5126|715|i|
+hÇukurova Havalimanı|tarsus|TR|Tarsus|3689|3507|i|COV
+hİstanbul Havalimanı||TR||4127|2873|i|IST
+hİstanbul Sabiha Gökçen Havalimanı|sabiha;pendik;gokcen|TR|Pendik|4090|2931|i|SAW
+hŞanlıurfa GAP Havalimanı||TR||3745|3890|i|GNY
+sAdapazarı||TR|Sakarya|4078|3040|h|
+sAdıyaman||TR||3776|3828|h|
+sAksaray||TR||3837|3403|h|
+sAl Mubarraz||SA||2541|4959|h|
+sAl Qahirah al Jadidah||EG||3004|3144|h|
+sAugsburg||DE||4837|1090|h|
+sBari||IT||4112|1687|h|
+sBatıkent||TR|Ankara|3997|3273|h|
+sBergen||NO||6039|532|h|
+sBiałystok||PL||5313|2316|h|
+sBielefeld||DE||5203|853|h|
+sBirkenhead||GB||5339|-301|h|
+sBonn||DE||5073|710|h|
+sBrent||GB||5155|-30|h|
+sBydgoszcz||PL||5312|1801|h|
+sCluj-Napoca||RO||4677|2360|h|
+sCórdoba||ES||3789|-477|h|
+sDemenhur|damanhur|EG||3103|3047|h|
+sDenizli||TR||3777|2909|h|
+sDimyat|damietta|EG||3142|3181|h|
+sEspoo||FI||6021|2465|h|
+sFilibe|plovdiv|BG||4215|2475|h|
+sGence|ganja|AZ||4068|4636|h|
+sGraz||AT||4707|1544|h|
+sHada'iq al Qubbah||EG||3009|3128|h|
+sHamburg-Mitte||DE||5355|1002|h|
+sHamburg-Nord||DE||5359|998|h|
+sHufuf|al hufuf;hofuf|SA||2536|4959|h|
+sIslington||GB||5154|-10|h|
+sKarşıyaka||TR|İzmir|3846|2711|h|
+sKatanya|catania|IT||3749|1507|h|
+sKatowice||PL||5026|1902|h|
+sKingston upon Hull||GB||5374|-34|h|
+sKonak||TR|İzmir|3840|2710|h|
+sKöstence|constanta|RO||4418|2863|h|
+sLublin||PL||5125|2257|h|
+sMannheim||DE||4949|847|h|
+sMarienthal||DE||5357|1008|h|
+sMarne La Vallée||FR||4884|264|h|
+sMünster||DE|Kuzey Ren-Vestfalya|5196|763|h|
+sNantes||FR||4722|-155|h|
+sNew Cairo||EG||3003|3147|h|
+sNewcastle upon Tyne||GB||5497|-161|h|
+sNottingham||GB||5295|-115|h|
+sPreston||GB||5376|-270|h|
+sReading||GB||5146|-97|h|
+sReşid|rosetta|EG||3140|3042|h|
+sSafi||MA||3230|-924|h|
+sSector 2||RO||4445|2613|h|
+sSector 4||RO||4438|2612|h|
+sSelanik|thessaloniki|GR||4064|2293|h|
+sSouthend-on-Sea|southend|GB||5154|71|h|
+sSwansea||GB||5162|-394|h|
+sValladolid||ES||4166|-472|h|
+sVarna||BG||4322|2791|h|
+sVigo||ES||4223|-872|h|
+sWiesbaden||DE||5009|824|h|
+sŞişli||TR|İstanbul|4106|2899|h|
+sA Coruña|la coruna|ES||4337|-840|g|
+sAachen||DE||5078|608|g|
+sAarhus|arhus|DK||5616|1021|g|
+sAfyonkarahisar||TR||3876|3054|g|
+sAltona||DE||5355|993|g|
+sBeni Süveyf|bani suwayf;beni suef|EG||2907|3110|g|
+sBordeaux||FR||4484|-58|g|
+sBraşov||RO||4565|2561|g|
+sBrighton||GB||5083|-14|g|
+sCarabanchel||ES||4039|-372|g|
+sDerby||GB||5292|-148|g|
+sEimsbüttel||DE||5357|996|g|
+sEixample||ES||4139|216|g|
+sEl Minye|minya|EG||2809|3076|g|
+sGdynia||PL||5452|1853|g|
+sGebze||TR|Kocaeli|4080|2943|g|
+sGelsenkirchen||DE||5151|710|g|
+sGent|ghent;gand|BE||5105|372|g|
+sGijón||ES||4354|-566|g|
+sHafar El-Batin|hafar al batin;hafar al batin governorate|SA||2843|4597|g|
+sHayfa|haifa;hefa|IL||3281|3500|g|
+sKarlsruhe||DE||4901|840|g|
+sKiel||DE||5432|1013|g|
+sKina|qina;qena|EG||2616|3273|g|
+sL'Hospitalet de Llobregat||ES||4136|210|g|
+sLatina||ES||4039|-375|g|
+sLjubljana||SI||4605|1451|g|
+sManisa||TR||3861|2743|g|
+sMerkezefendi||TR|Denizli|3781|2904|g|
+sMilton Keynes||GB||5204|-76|g|
+sMönchengladbach||DE||5119|644|g|
+sNiş||RS||4332|2190|g|
+sOstrava||CZ||4983|1828|g|
+sPetah Tiqva||IL||3209|3489|g|
+sPlymouth||GB||5037|-414|g|
+sPorto||PT||4115|-861|g|
+sRishon LeTsiyyon||IL||3197|3479|g|
+sSafakes|sfax|TN||3474|1076|g|
+sSector 5||RO||4439|2607|g|
+sSevhac|sohag|EG||2656|3169|g|
+sSivas||TR||3975|3702|g|
+sSouthampton||GB||5090|-140|g|
+sStoke-on-Trent||GB||5300|-219|g|
+sStrazburg|strasbourg|FR||4858|775|g|
+sTampere||FI||6150|2379|g|
+sTemeşvar|timisoara|RO||4575|2123|g|
+sTrabzon||TR||4100|3973|g|
+sVantaa||FI||6029|2504|g|
+sVerona||IT||4544|1099|g|
+sVitoria-Gasteiz|gasteiz vitoria;vitoria;grande vitpria|ES||4285|-267|g|
+sWolverhampton||GB||5259|-212|g|
+sZeytinburnu||TR|İstanbul|4099|2890|g|
+sÇorum||TR||4055|3495|g|
+sİskenderun||TR|Hatay|3659|3617|g|
+sŞibin el-Kom|shibin al kawm|EG||3055|3101|g|
+sBalıkesir||TR||3965|2789|f|
+sOrdu||TR||4098|3789|f|
+sOsmaniye||TR||3707|3625|f|
+sÇiğli||TR|İzmir|3850|2707|f|
+sÇorlu||TR|Tekirdağ|4116|2780|f|
+sArnavutköy||TR|İstanbul|4118|2874|e|
+sBaşakşehir||TR|İstanbul|4111|2879|e|
+sBolu||TR||4074|3161|e|
+sDüzce||TR||4084|3116|e|
+sEdirne||TR||4168|2656|e|
+sIsparta||TR||3776|3055|e|
+sKaraman||TR||3718|3322|e|
+sKütahya||TR||3942|2998|e|
+sKırıkkale||TR||3985|3351|e|
+sLefkoşa|nicosia|XN||3517|3335|e|
+sSiverek||TR|Şanlıurfa|3776|3932|e|
+sİzmit|kocaeli|TR|Kocaeli|4076|2993|e|
+sAydın||TR||3785|2784|d|
+sBüyükçekmece||TR|İstanbul|4102|2859|d|
+sEreğli||TR|Konya|3751|3405|d|
+sErzincan||TR||3974|3949|d|
+sGölbaşı||TR|Ankara|3979|3281|d|
+sKırşehir||TR||3915|3416|d|
+sKızıltepe||TR|Mardin|3719|4058|d|
+sViranşehir||TR|Şanlıurfa|3722|3976|d|
+sÇanakkale||TR||4016|2641|d|
+sAğrı||TR||3971|4304|c|
+sBingöl||TR||3888|4049|c|
+sCizre||TR|Şırnak|3733|4218|c|
+sDerince||TR|Kocaeli|4076|2981|c|
+sGiresun||TR||4092|3839|c|
+sKarabük||TR||4120|3263|c|
+sKastamonu||TR||4138|3378|c|
+sMardin||TR||3731|4074|c|
+sSamandağ||TR|Hatay|3608|3598|c|
+sSilifke||TR|Mersin|3638|3393|c|
+sTekirdağ||TR||4098|2751|c|
+sTokat||TR||4031|3655|c|
+sİnegöl||TR|Bursa|4008|2951|c|
+sAmasya||TR||4065|3583|b|
+sArsuz||TR|Hatay|3641|3589|b|
+sBandırma||TR|Balıkesir|4035|2798|b|
+sIğdır||TR||3992|4404|b|
+sKilis||TR||3672|3712|b|
+sMustafakemalpaşa||TR|Bursa|4004|2841|b|
+sNazilli||TR|Aydın|3792|2832|b|
+sRize||TR||4102|4052|b|
+sSalihli||TR|Manisa|3848|2815|b|
+sSiirt||TR||3793|4194|b|
+sSilopi||TR|Şırnak|3724|4246|b|
+sSuruç||TR|Şanlıurfa|3698|3843|b|
+sTurgutlu||TR|Manisa|3850|2770|b|
+sTurhal||TR|Tokat|4039|3608|b|
+sZonguldak||TR||4145|3179|b|
+sBafra||TR|Samsun|4157|3590|a|
+sBurdur||TR||3772|3029|a|
+sCeyhan||TR|Adana|3702|3582|a|
+sErciş||TR|Van|3903|4336|a|
+sKars||TR||4060|4309|a|
+sKâhta||TR|Adıyaman|3779|3862|a|
+sKörfez||TR|Kocaeli|4077|2978|a|
+sLüleburgaz||TR|Kırklareli|4140|2736|a|
+sManavgat||TR|Antalya|3679|3144|a|
+sMuğla||TR||3722|2837|a|
+sNiğde||TR||3797|3468|a|
+sPolatlı||TR|Ankara|3958|3214|a|
+sSoma||TR|Manisa|3919|2761|a|
+sÇankırı||TR||4060|3362|a|

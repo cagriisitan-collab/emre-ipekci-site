@@ -8,13 +8,19 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 
 | Adres | İçerik |
 | --- | --- |
-| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, dönen haber manşeti, arama, araçlar, gemi haritası, yazılar |
+| `/` | Bir çuval fındığın Çarşamba Ovası'ndan Avrupa'ya üç boyutlu yolculuğu, dönen haber manşeti, arama, araçlar, gemi haritası ve yanında rota hesabı, yazılar |
 | `/yazilar/` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi. Her yazı eski sitedeki adresinde durur |
 | `/haberler/` | Haberler: fotoğraflı kartlar, arama, tarih süzgeci, sayfa numaraları. Yayında haber yoksa menüde görünmez |
+| `/araclar/` | Bütün araçlar bir arada |
+| `/rota/` | Dünyanın iki noktası arasında deniz, demir, kara ve hava yolu: mesafe, süre, CO₂ |
 | `/konteyner-yukleme/` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
 | `/incoterms/` | On bir teslim şeklinde masraf ve risk |
 | `/ucrete-esas-agirlik/` | Deniz, kara ve hava yolu için ücrete esas ağırlık |
 | `/konteyner-no/` | ISO 6346 numarası ve kontrol basamağı |
+| `/parsiyel-yuk/` | Aynı konteyneri paylaşan yüklerin masrafı; teslim şekline göre satıcı ve alıcı payı |
+| `/liman-masrafi/` | Liman masrafları, ardiye, demuraj ve detention günleri |
+| `/gemide-yer/` | Konteynerin gemideki yeri: bay, row, tier ve beş soruluk alıştırma |
+| `/terminal-plani/` | Rıhtım süresi, ekipman sayısı ve saha büyüklüğü; beş saha düzeni ölçekli çizimle |
 | `/gemi-haritasi/` | Canlı gemi haritası (MarineTraffic) ve haritanın nasıl okunduğu |
 | `/sozluk/` | Lojistik sözlüğü (taslak tanımlar) |
 | `/hakkimda/` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
@@ -29,6 +35,14 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 - Girişte şifrenin yanında telefondaki doğrulama uygulamasının kodu da sorulur. Telefon yoksa hesap açılırken verilen tek kullanımlık yedek kodlar geçer.
 - Yeni kişi, Güvenlik bölümünden tek kullanımlık davet bağlantısıyla eklenir. “Sahip” her şeyi, “yazar” yalnız içeriği yönetir.
 - Sahip hem telefonunu hem yedek kodlarını kaybederse Cloudflare'de `KURULUM_KODU` için yeni bir değer tanımlanır ve `/yonetim/kurulum#kod` adresi açılır. Aynı kullanıcı adı yazılırsa o hesabın şifresi ve telefonu yenilenir, içeriğe dokunulmaz.
+
+### Giriş ekranı
+
+Giriş, mühürlü bir konteyner kapısıdır. Şifre doğruysa mühür kopar, kapaklar açılır ve panele konteynerin içinden girilir; yanlışsa kart sallanır, mühür yerinde kalır. Ekrana dokununca ya da bir tuşa basınca geçiş atlanır, hareketi azaltmayı seçmiş aygıtta hiç oynamaz. Giriş denetimi bu gösteriden ayrıdır, sunucuda yapılır (`kaynak/yonetim/giris.js`).
+
+### Özgeçmiş fotoğrafı
+
+Özgeçmiş bölümündeki “Fotoğraf” alanından eklenir, değiştirilir, kaldırılır. Hakkımda sayfasında görünür; istenirse ana sayfadaki tanıtımda da.
 
 ### Görünüm
 
@@ -67,6 +81,19 @@ Yönetimdeki “Haberler” bölümünden eklenir. Yayında haber yoksa site men
 - Haritanın altında sağlayıcının adı ve “eğitim içindir, ticari amaçla kullanılmaz” yazar, Türkçe ve İngilizce.
 - Sayfanın güvenlik kuralı MarineTraffic'e yalnız bu adreste izin verir (`kaynak/sunucu/site.mjs`).
 
+## Rota ve CO₂ hesabı
+
+Ana sayfada gemi haritasının sağındaki kutu ve `/rota/` sayfası. Yaklaşık 70 bin kent, 1.300 liman ve 3.200 havalimanı aranabilir. Yol tarayıcıda hesaplanır, yazılan yerler sunucuya gitmez.
+
+- Deniz, demir, kara, hava yolu ve bunların birleşimleri aktarma süreleriyle karşılaştırılır. Süveyş, Panama, Türk Boğazları gibi geçitler kapatılıp yeni yol görülebilir.
+- Süreler ortalama hızlardan, salım GLEC Framework'ün genel değerlerinden hesaplanır; istenirse Avrupa Çevre Ajansı'nın değerleri seçilir. Hızlar ve katsayılar `kaynak/js/parca/rota-motor.js` ile `kaynak/veri/rota.mjs` içinde, sayfanın altında da yazılı.
+- Sonucun bağlantısı paylaşılabilir: `/rota/?n=Samsun&v=Hamburg&t=40`.
+- Dünya verisinin nereden geldiği ve nasıl yeniden kurulduğu: [`kaynak/rota-veri/OKU.md`](kaynak/rota-veri/OKU.md).
+
+## Ders notundan araçlar
+
+Parsiyel yük, liman masrafı, bay-row-tier ve terminal planı araçlarının kuralları ve değerleri Emre İpekçi'nin Konteyner Operasyonları ders notundan alındı. Hesaplar `kaynak/js/parca/` içinde `parsiyel.js`, `liman.js`, `gemi-yeri.js` ve `terminal.js`. Liman masraflarındaki tutarlar örnektir.
+
 ## Klasörler
 
 | Klasör | Ne var |
@@ -76,6 +103,7 @@ Yönetimdeki “Haberler” bölümünden eklenir. Yayında haber yoksa site men
 | `kaynak/js/`, `kaynak/css/` | Tarayıcı betikleri ve stiller; üç boyutlu sahne `kaynak/js/sahne/` içinde |
 | `kaynak/sunucu/` | Cloudflare Worker: sayfalar, giriş, içerik, mesajlar |
 | `kaynak/yonetim/` | Yönetim sayfası ve eski siteyi taşıyan araç |
+| `kaynak/rota-veri/` | Rota hesabının dünya verisini kuran betikler |
 | `varlik/` | Resimler, yazı tipleri ve derlenmiş betikler |
 
 Kökteki `.html` dosyaları ile `varlik/js` ve `varlik/css` klasörleri `npm run derle` ile üretilir, elle düzenlenmez.
@@ -111,13 +139,15 @@ Aygıt koyu moddaysa site kendi koyu temasını kullanır. Samsung İnternet ise
 ## Kaynaklar
 
 - Görevler, tezler ve makaleler: [YÖK Akademik](https://akademik.yok.gov.tr/academician-details?authorGuidId=24AA1C34910080D0), 23 Aralık 2026
-- Emisyon değerleri: [Avrupa Çevre Ajansı](https://www.eea.europa.eu/en/analysis/publications/rail-and-waterborne-best-for-low-carbon-motorised-transport), AB-27 ortalaması, 2018
+- Rota hesabının emisyon değerleri: GLEC Framework v3.2 (Smart Freight Centre, 2025)
+- Ana sayfadaki emisyon karşılaştırması ve rota hesabının ikinci seçeneği: [Avrupa Çevre Ajansı](https://www.eea.europa.eu/en/analysis/publications/rail-and-waterborne-best-for-low-carbon-motorised-transport), AB-27 ortalaması, 2018
 - Konteyner iç ölçüleri: Hapag-Lloyd'un örnek değerleri
 - Teslim şekilleri: ICC Incoterms 2020 kurallarından sadeleştirildi
 - Harita sınırları: Natural Earth (kamu malı)
 
 ## Lisanslar
 
+- Rota hesabının deniz ağı (`varlik/veri/rota/deniz.txt`, `acik.txt`), Eurostat [SeaRoute](https://github.com/eurostat/searoute) ağından değiştirilerek türetildi ve EUPL 1.2 ile verilir; metni `varlik/lisans/eupl-1.2.txt`. Yer adları [GeoNames](https://www.geonames.org/), CC BY 4.0. Limanlar NGA World Port Index, havalimanları OurAirports, kara ve demir yolları Natural Earth, kamu malı. Dosya dosya dökümü `varlik/veri/rota/LISANS.txt`
 - Özgün yazı tipleri [Anybody](https://github.com/Etcetera-Type-Co/Anybody) ve [Archivo](https://github.com/Omnibus-Type/Archivo), SIL Open Font License 1.1; metinleri `varlik/yazi/` klasöründe
 - Görünüm bölümünde seçilebilen öteki yazı tipleri (Arimo, Big Shoulders, Bitter, Bodoni Moda, Bricolage Grotesque, Caveat, EB Garamond, Gelasio, Inter, Literata, Montserrat, Nunito, Open Sans, Oswald, Poppins, Roboto, Saira, Source Serif 4, Tinos), SIL Open Font License 1.1; metinleri `varlik/lisans/yazi/` klasöründe. Dosyalar Türkçe ve Batı Avrupa harfleriyle sınırlandı, boyları birbirine yaklaştırıldı
 - Üç boyutlu çizim [three.js](https://threejs.org/), MIT; metni `varlik/lisans/` klasöründe

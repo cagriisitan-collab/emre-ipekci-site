@@ -11,6 +11,7 @@
   /* temaya göre değişenler */
   --zemin: #fff; --yuzey: #fff; --yazi: #10242b; --ikinci: #40565e; --soluk: #5d7077; --cizgi: #bccdd0; --sis: #e4eeee; --sis-koyu: #cfdedf;
   --saha: #d5e6e7; --sahne: #dfecec; --su: #cfe5e8; --komsu: #dde9e6; --kara: #fff; --secim: #10242b; --secili: #fdf3d9; --cubuk: #0b3f47; --cubuk-yol: rgb(11 63 71 / .16); --petrol-dugme: #0b3f47;
+  --yol-deniz: #1f63a8; --yol-demir: #2f7d52; --yol-kara: #cf3a21; --yol-hava: #c78300; /* taşıma türleri */
   color-scheme: light dark;
   --kenar: clamp(1.15rem, 4.6vw, 4.5rem); --ust-boy: 4rem;
   --bas: Baslik, "Arial Black", Arial, sans-serif; --met: Metin, Arial, sans-serif; --ara: var(--bas); --mrk: var(--bas); /* başlık, metin, küçük başlık, site adı */
@@ -21,6 +22,7 @@
   :root {
     --zemin: #0b181c; --yuzey: #14272d; --yazi: #e8f1f2; --ikinci: #a6babf; --soluk: #90a6ac; --cizgi: #2d464d; --sis: #14282e; --sis-koyu: #1f3b43;
     --saha: #0e2329; --sahne: #10272d; --su: #0e242a; --komsu: #14303a; --kara: #26474f; --secim: #cf3a21; --secili: #2c2b18; --cubuk: #83bcc2; --cubuk-yol: rgb(131 188 194 / .2); --petrol-dugme: #14606b;
+    --yol-deniz: #62a8ec; --yol-demir: #58b986; --yol-kara: #f2694d; --yol-hava: #efb32a;
   }
 }
 *, ::before, ::after { box-sizing: border-box; }
