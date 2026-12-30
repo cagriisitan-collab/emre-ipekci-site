@@ -3,7 +3,7 @@ import { kacir } from '../js/parca/metin.js';
 import { DURAKLAR } from '../veri/duraklar.mjs';
 import { saha } from './_saha.mjs';
 import { r } from '../veri/renk.mjs';
-import { tezgah, rotaKutu } from './_araclar.mjs';
+import { tezgah, rotaKutu, oyunKutu } from './_araclar.mjs';
 import { hocaFoto } from './hakkimda.mjs';
 import { manset, mansetBol, haberIzgara } from './_haber.mjs';
 import { TERCIH } from '../veri/site.mjs';
@@ -103,7 +103,7 @@ ${haberler(v)}<section class="merak" aria-labelledby="merak-b">
 <section class="tezgah" aria-labelledby="tezgah-b">
 <div class="orta">
 <header class="bolum-bas"><h2 id="tezgah-b">${v.metin('tezgahb')}</h2><p>${v.metin('tezgahp')}</p></header>
-${tezgah()}
+${tezgah(`${oyunKutu(v)}\n`)}
 </div>
 </section>
 

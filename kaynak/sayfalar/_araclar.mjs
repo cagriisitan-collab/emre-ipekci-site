@@ -29,6 +29,8 @@ export const rotaKutu = (v) => `<div class="rota-kutu" style="${kutuRenk('rota')
 <form class="rk-form" action="${v.canli ? '/rota/' : 'rota.html'}" data-rota-kutu>${rotaYerleri(RO.nereden, RO.nereye)}<button class="dugme sari">Yolları karşılaştırın</button></form></div>
 <table class="rk-ornek"><caption>${RO.nereden} – ${RO.nereye}, ${RO.ton} ton yük</caption><thead class="gizli"><tr><th scope="col">Yol</th><th scope="col">Süre</th><th scope="col">Salım</th></tr></thead><tbody>${RO.satir.map(([t, saat, , co2]) => `<tr data-t="${t}" style="${yolRenk(t)}"><th scope="row">${TUR[t][0]}</th><td>${sureYaz(saat)}</td><td>${salimYaz(co2)} CO₂</td></tr>`).join('')}</tbody></table>
 </div>`;
+/** Ana sayfada ve Araçlar sayfasında en üstte duran oyun kutusu */
+export const oyunKutu = (v) => `<a class="oyun-kutu" href="lojistik-oyunu.html" style="${kutuRenk('oyun')}"><img data-canli src="varlik/gorsel/oyun-gumruk.webp" alt="Oyundan bir an: gümrük memuru masasında evrakları bekliyor, arkasında yüklü konteyner" width="1440" height="800" loading="lazy"><span class="oyk-ic"><span class="tz-ad">${v.metin('oyunb')}</span><span>${v.metin('oyunp')}</span><span class="dugme sari">Oyunu açın</span></span></a>`;
 export const KONT = [
   ['20’lik', '5,900 m', '2,352 m', '2,395 m', '2,340 × 2,292 m', '33,2 m³', '28.130 kg'],
   ['40’lık', '12,032 m', '2,352 m', '2,395 m', '2,340 × 2,292 m', '67,7 m³', '28.750 kg'],
@@ -38,7 +40,7 @@ export const KONT = [
 /** Sayfanın altındaki araç bağlantıları; araç sayfasında kendisi dışındakiler */
 function araclarSirasi(bu) {
   const L = ARACLAR.filter((a) => a.dosya !== bu);
-  return `<nav class="oteki${L.length > 3 ? ' dort' : ''}" aria-label="${L.length > 3 ? 'Araçlar' : 'Diğer araçlar'}"><div class="orta">${L.map((a) => `<a href="${a.dosya}"><b>${a.ad}</b><span>${a.kisa}</span></a>`).join('')}</div></nav>`;
+  return `<nav class="oteki${L.length > 3 && L.length % 3 ? ' dort' : ''}" aria-label="${L.length > 3 ? 'Araçlar' : 'Diğer araçlar'}"><div class="orta">${L.map((a) => `<a href="${a.dosya}"><b>${a.ad}</b><span>${a.kisa}</span></a>`).join('')}</div></nav>`;
 }
 /** Araç sayfalarının ortak alt bölümü: açıklama, tablo, ilgili yazılar, öteki araçlar */
 export const aracAlt = (v, { baslik, metin, tablo = '', yazilar, bu }) => `<section class="arac-alt"><div class="orta arac-alt-ic">

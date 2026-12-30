@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="#e6dccb" d="M0 0h64v64H0z"/>
+<path fill="#1f1712" d="M15 24c0-12 7-18 17-18s17 6 17 18v20H15z"/>
+<path fill="#14606b" d="M5 64c0-13 9-18 27-18s27 5 27 18z"/><path fill="#dfae84" d="M26 38h12v10l-6 4-6-4z"/><path fill="#000" fill-opacity=".14" d="M26 41h12v3l-6 4-6-4z"/>
+<path fill="#dfae84" d="M19 17h26v14c0 7-5 12-13 12s-13-5-13-12z"/><path fill="#000" fill-opacity=".08" d="M32 17h13v14c0 7-5 12-13 12z"/>
+<path fill="#1f1712" d="M18 25V15c0-7 6-10 14-10s14 3 14 10v10l-2.5-7H20.5z"/>
+<path fill="#1c1a19" d="M24.5 26h3.6v4h-3.6zM35.9 26h3.6v4h-3.6z"/><path fill="none" stroke="#8d3f33" stroke-width="1.8" stroke-linecap="round" d="M27.5 35.5c2.5 2.3 6.5 2.3 9 0"/><path fill="#fffdf6" d="m25 47 7 8 7-8 3 2-10 13-10-13z"/><path fill="none" stroke="#10242b" stroke-width="2.6" d="M16 27V19C16 9 23 5 32 5s16 4 16 14v8"/><path fill="#10242b" d="M13.5 24h5v9h-5zM45.5 24h5v9h-5z"/><path fill="none" stroke="#10242b" stroke-width="1.8" d="M47.5 32c0 5-5 7-10 7"/></svg>

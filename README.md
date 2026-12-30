@@ -12,6 +12,7 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 | `/yazilar/` | Konuya, yıla ve sözcüğe göre süzülen yazı listesi. Her yazı eski sitedeki adresinde durur |
 | `/haberler/` | Haberler: fotoğraflı kartlar, arama, tarih süzgeci, sayfa numaraları. Yayında haber yoksa menüde görünmez |
 | `/araclar/` | Bütün araçlar bir arada |
+| `/lojistik-oyunu/` | Lojistik oyunu: şirket kuruluşu, yükleme, gümrük, yolculuk ve teslim; üç boyutlu |
 | `/rota/` | Dünyanın iki noktası arasında deniz, demir, kara ve hava yolu: mesafe, süre, CO₂ |
 | `/konteyner-yukleme/` | Kolinin ya da paletin konteynere kaç tane sığdığını hesaplayan üç boyutlu araç |
 | `/incoterms/` | On bir teslim şeklinde masraf ve risk |
@@ -80,6 +81,17 @@ Yönetimdeki “Haberler” bölümünden eklenir. Yayında haber yoksa site men
 - Bir yere doğrudan bağlantı verilebilir: `/gemi-haritasi/#suveys`, `/gemi-haritasi/#samsun`.
 - Haritanın altında sağlayıcının adı ve “eğitim içindir, ticari amaçla kullanılmaz” yazar, Türkçe ve İngilizce.
 - Sayfanın güvenlik kuralı MarineTraffic'e yalnız bu adreste izin verir (`kaynak/sunucu/site.mjs`).
+
+## Lojistik oyunu
+
+`/lojistik-oyunu/`. Öğrenci şirketine ad ve renk verir, panodan iş seçer; taşıma yolunu ve aracı belirler, yükleme talimatını doldurur, gümrük memuruna evrakları verir, yolda çıkan olaya karar verir, malı teslim edip karnesini alır. Oyun tarayıcıda çalışır, ad ve yıldızlar yalnız o tarayıcıda saklanır.
+
+- **İşler, yükler, belgeler, sorular:** `kaynak/veri/oyun.mjs`. Yeni iş eklemek için `ISLER` listesine bir satır yazmak yeter; yeni bir varış yeri `YER` listesine eklenir, süresini, uzunluğunu ve salımını derleme rota hesabından çıkarır (`kaynak/veri/oyun-yol.gen.mjs`).
+- **Kurallar:** `kaynak/js/parca/oyun-kural.js`. Hangi aracın yüke uyduğu, hangi belgenin gerektiği, memurun geri verme nedenleri, masraf ve puan burada hesaplanır.
+- **Ekranlar:** `kaynak/js/lojistik-oyunu.js`. **Üç boyutlu sahne:** `kaynak/js/sahne/oyun.js`, araçlar `oyun-parca.js`, yerler `oyun-yer.js`.
+- Üç boyut açılamayan aygıtta oyun resimsiz sürer; `/lojistik-oyunu/?duz` aynı hâli gösterir.
+- Navlun, ceza ve ücretler örnektir, belge listeleri eğitim için sadeleştirilmiştir.
+- Kişi, etiket ve koli işareti resimleri `node kaynak/oyun-gorsel.mjs` ile yenilenir.
 
 ## Rota ve CO₂ hesabı
 

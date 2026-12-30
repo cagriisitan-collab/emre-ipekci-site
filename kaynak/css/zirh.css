@@ -26,8 +26,8 @@
 
 
 /* rengi alt katmana alınan yüzeyler */
-.sam :is(.kutu, .oluk, .ad-onizle, .tz-no, .tz-inco, .gemi-kutu, .rota-kutu, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p, .yk-bar i) { background: none; position: relative; isolation: isolate; }
-.sam :is(.kutu, .oluk, .ad-onizle, .tz-no, .tz-inco, .gemi-kutu, .rota-kutu, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p)::before { content: ""; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: #000; filter: var(--c); }
+.sam :is(.kutu, .oluk, .ad-onizle, .tz-no, .tz-inco, .gemi-kutu, .oyun-kutu, .rota-kutu, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p, .yk-bar i) { background: none; position: relative; isolation: isolate; }
+.sam :is(.kutu, .oluk, .ad-onizle, .tz-no, .tz-inco, .gemi-kutu, .oyun-kutu, .rota-kutu, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p)::before { content: ""; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: #000; filter: var(--c); }
 .sam .tz-inco { --c: url(#r-kirmizi); } .sam :is(.ad-onizle, .S) { --c: url(#s-kirmizi); }
 .sam :is(.tz-no, .ogrenci, .hak-sem) { --c: url(#r-sari); } .sam :is(.A, .K) { --c: url(#s-sari); }
 .sam .inco-sec span { --c: url(#r-dugme); }
@@ -80,6 +80,24 @@
 .sam .tp-sec input:checked + span { background: none; color: inherit; box-shadow: inset 0 0 0 3px #6f8a92; }
 .sam .tp-sec input:checked + span i { background: #000; filter: url(#s-sari); }
 .sam .hoca-foto { background: none; }
+
+/* lojistik oyunu: şirket rengi, belge şeritleri, damgalar, göstergeler */
+.sam .oy-renk span { background: #000; color: #fff; filter: var(--c); }
+.sam .oy-renk input:checked + span { outline-color: #000; }
+.sam .oy-kutu.dolu { background: #000; filter: var(--c); }
+.sam .oy-cubuk { background: linear-gradient(#000, #000) 0 0 / var(--p) 100% no-repeat, rgb(0 0 0 / .25); filter: url(#s-sari); }
+.sam .oy-bar i { background: linear-gradient(#000, #000) 0 0 / var(--p, 0%) 100% no-repeat, rgb(0 0 0 / .25); filter: url(#r-cubuk2); }
+.sam .oy-yildizlar .dolu { fill: #000; stroke: none; filter: url(#s-sari); }
+.sam :is(.oy-sahne button, .oy-gosterge > span, .oy-alt, .oy-etki em, .oy-adim li) { background: #000; color: #fff; filter: url(#z-gece); }
+.sam :is(.oy-adim .simdi, .oy-hiz [aria-pressed=true], .oy-kose [aria-pressed=true], .oy-terfi) { background: #000; color: #fff; filter: url(#z-sari); }
+.sam .oy-adim .bitti { box-shadow: none; }
+.sam .oy-gosterge .kotu b { color: #fff; text-decoration: underline; }
+.sam .oy-yol b i { background: #000; filter: var(--c); }
+.sam .oy-yol input:checked + span { background: #000; color: #fff; filter: url(#z-gece); } .sam .oy-yol input:checked + span i { filter: none; background: #fff; }
+.sam .oy-kagit:not(.oy-emir) header { background: #000; color: #fff; filter: var(--c); }
+.sam .oy-kontrol li::before { background: #000; filter: var(--c); }
+.sam .oy-canta i { background: #000; box-shadow: none; filter: var(--c); }
+.sam :is(.oy-sec button:is(.dogru, .cozum), .oy-canta .masada) { box-shadow: inset 0 0 0 3px #2f7d52; }
 
 /* haber manşeti */
 .sam .manset { background: none; isolation: isolate; }

@@ -14,7 +14,7 @@ const isikli = (k) => { const m = k.mesh(isikMat, { at: false, al: false }); m.r
 
 /* ---------- konteyner ---------- */
 
-function nervur(c, w, h, renk, n) {
+export function nervur(c, w, h, renk, n) {
   c.fillStyle = renk; c.fillRect(0, 0, w, h);
   const a = w / n;
   for (let i = 0; i < n; i++) {
@@ -24,7 +24,7 @@ function nervur(c, w, h, renk, n) {
     c.fillStyle = 'rgba(255,255,255,.14)'; c.fillRect(x + a * 0.88, 0, a * 0.12, h);
   }
 }
-function cerceve(c, w, h, k) {
+export function cerceve(c, w, h, k) {
   c.fillStyle = 'rgba(0,0,0,.26)';
   c.fillRect(0, 0, w, h * 0.05); c.fillRect(0, h * 0.94, w, h * 0.06); c.fillRect(0, 0, k, h); c.fillRect(w - k, 0, k, h);
 }
@@ -42,12 +42,12 @@ function yazili(renk, yazi, no) {
     }
   });
 }
-const kapi = (renk) => doku(420, 488, (c, w, h) => {
+export const kapi = (renk) => doku(420, 488, (c, w, h) => {
   c.fillStyle = renk; c.fillRect(0, 0, w, h); cerceve(c, w, h, 18);
   c.fillStyle = 'rgba(0,0,0,.35)'; c.fillRect(w / 2 - 3, 0, 6, h);
   for (const x of [0.16, 0.36, 0.64, 0.84]) { c.fillStyle = 'rgba(0,0,0,.3)'; c.fillRect(w * x - 3, 0, 14, h); c.fillStyle = '#d9d4c6'; c.fillRect(w * x - 6, h * 0.03, 9, h * 0.94); c.fillRect(w * x - 6, h * 0.52, 46, 9); }
 });
-const ustu = (renk) => doku(1024, 220, (c, w, h) => { nervur(c, w, h, renk, 30); cerceve(c, w, h, 12); });
+export const ustu = (renk) => doku(1024, 220, (c, w, h) => { nervur(c, w, h, renk, 30); cerceve(c, w, h, 12); });
 
 export function konteyner(renk, yazi, no) {
   const m = (map) => new T.MeshLambertMaterial({ map });
@@ -75,7 +75,7 @@ export function istif(liste) {
 
 /* ---------- küçük parçalar ---------- */
 
-function tekerler(yerler, r, en = 0.34) {
+export function tekerler(yerler, r, en = 0.34) {
   const k = new Kur(3);
   k.ekle(new T.CylinderGeometry(r, r, en, 12).rotateX(Math.PI / 2), '#1b2225', 0, 0, 0, { golge: 0, oyna: 0 });
   k.ekle(new T.CylinderGeometry(r * 0.52, r * 0.52, en + 0.03, 5).rotateX(Math.PI / 2), '#aeb4b0', 0, 0, 0, { golge: 0, oyna: 0 });

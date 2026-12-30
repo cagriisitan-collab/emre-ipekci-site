@@ -23,6 +23,14 @@ const uretilen = (d, yeni) => { const y = join(KAYNAK, d); if (!existsSync(y) ||
 /** Rota hesabının veri dosyaları: içerik değişince adresleri de değişsin */
 const veriOzet = (k) => { const h = createHash('sha1'), gez = (y) => { for (const d of readdirSync(y, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) d.isDirectory() ? gez(join(y, d.name)) : h.update(d.name).update(readFileSync(join(y, d.name))); }; gez(k); return h.digest('hex').slice(0, 8); };
 
+/* lojistik oyununun yolları: süre, uzunluk, salım ve haritadaki çizgi rota hesabından çıkar. Uzun sürer; yer listesi, katsayılar ya da yol ağı değişmediyse yeniden hesaplanmaz.
+   Oyunun betiği bu dosyayı içine aldığı için betiklerden önce üretilir */
+{
+  const { YER, ISLER, SERBEST } = await import('./veri/oyun.mjs'), cift = [...new Set([...ISLER.map((i) => `${i.n}-${i.v}`), ...SERBEST.yer.map((k) => `samsun-${k}`)])], d = 'veri/oyun-yol.gen.mjs', y = join(KAYNAK, d);
+  const imza = createHash('sha1').update(JSON.stringify([cift, YER])).update(readFileSync(join(KAYNAK, 'js/parca/rota-motor.js'))).update(readFileSync(join(KAYNAK, 'oyun-yol.mjs'))).update(veriOzet(join(KOK, 'varlik/veri/rota'))).digest('hex').slice(0, 12);
+  if (!existsSync(y) || !readFileSync(y, 'utf8').startsWith(`// derle.mjs üretti ${imza}`)) uretilen(d, `// derle.mjs üretti ${imza}\n${(await import('./oyun-yol.mjs')).uret(cift, YER, join(KOK, 'varlik/veri/rota'))}`);
+}
+
 const giris = readdirSync(join(KAYNAK, 'js')).filter((d) => d.endsWith('.js')).map((d) => join(KAYNAK, 'js', d));
 const ortak = { bundle: true, minify: true, target: ['es2021', 'safari15.4', 'chrome100', 'firefox100'], logLevel: 'warning', legalComments: 'none', define: { __ROTA__: JSON.stringify(veriOzet(join(KOK, 'varlik/veri/rota'))) } };
 const [j, c] = await Promise.all([

@@ -172,6 +172,12 @@ html:not(.js) :is(.takip, .pus, .sahne, [data-oynat], [data-ad-ac], [data-hatira
 .tz-kucuk :is(img, canvas) { width: 100%; height: auto; margin-bottom: .5rem; }
 .tz-kucuk .tz-ad { font-size: calc(1.32rem * var(--ab, 1)); }
 .tz-kucuk:hover .tz-ad { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.tezgah-ic > .oyun-kutu { grid-column: 1 / -1; display: grid; grid-template-columns: 1.45fr 1fr; padding: 0; overflow: hidden; background: var(--renk); color: var(--kyz); }
+.oyun-kutu > :is(img, canvas) { width: 100%; height: 100%; min-height: 20rem; max-width: none; object-fit: cover; object-position: 50% 40%; }
+.oyk-ic { display: grid; align-content: center; justify-items: start; gap: .9rem; padding: clamp(1.4rem, 3vw, 2.6rem); font-size: 1.1rem; line-height: 1.45; }
+.oyk-ic .tz-ad { font-size: calc(clamp(1.75rem, 2.75vw, 2.45rem) * var(--bb, 1)); }
+.oyk-ic .dugme { margin-top: .4rem; font-size: 1.0625rem; } .oyun-kutu:hover .dugme { transform: translateY(-2px); }
+@media (max-width: 52rem) { .tezgah-ic > .oyun-kutu { grid-template-columns: minmax(0, 1fr); } .oyun-kutu > :is(img, canvas) { min-height: 0; aspect-ratio: 1.55; height: auto; } }
 .tezgah-ic > .rota-kutu { grid-column: 1 / -1; grid-template-columns: 1.25fr 1fr; gap: 1.6rem clamp(1.6rem, 4vw, 3.6rem); align-items: end; align-content: normal; padding: clamp(1.3rem, 2.6vw, 2.3rem); }
 .tz-harf { grid-column: 2; grid-row: 1 / span 2; display: flex; gap: .35rem; justify-content: flex-end; align-items: flex-end; height: 8.4rem; }
 .tz-harf i { flex: 1 1 0; min-width: 0; max-width: 5rem; font: .8rem/1 Konteyner, var(--bas); display: grid; place-items: end center; padding-bottom: .5rem; height: calc(22% + var(--y) * 7.8%); background: linear-gradient(90deg, transparent 48%, rgb(0 0 0 / .16) 0 63%, transparent 0) 0 0 / 9px 100%, color-mix(in srgb, currentColor 16%, transparent); }

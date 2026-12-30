@@ -20,6 +20,8 @@ export const METINLER = [
   ['merakb', 'Konular', 'Başlık', 'Neyi merak ediyorsunuz?', 60],
   ['tezgahb', 'Araçlar', 'Başlık', 'Okumak\u00a0yetmez, deneyin', 60],
   ['tezgahp', 'Araçlar', 'Metin', 'Derste ve stajda işe yarayacak hesaplar ve çizimler. Hepsi tarayıcınızda çalışır, girdiğiniz bilgi hiçbir yere gitmez.', 240],
+  ['oyunb', 'Oyun kutusu', 'Başlık', 'Kendi lojistik şirketinizi kurun', 60],
+  ['oyunp', 'Oyun kutusu', 'Metin', 'Siparişi okuyun, aracı seçin, yükletin, gümrük memuruna doğru evrakları verin. Öğrenciler için üç boyutlu bir operasyon oyunu.', 240],
   ['gemib', 'Gemi haritası', 'Başlık', 'Gemiler şu anda nerede?', 60],
   ['gemip', 'Gemi haritası', 'Metin', 'Karadeniz’den Süveyş’e, Samsun Limanı’ndan Şanghay’a, gemileri canlı haritada izleyin.', 240],
   ['rotab', 'Rota kutusu', 'Başlık', 'Hangi yoldan gitsin?', 60],

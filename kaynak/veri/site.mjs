@@ -31,6 +31,7 @@ export const YAN_MENU = [
   ['sor', 'Soru sor', 'Soru formuna götüren kutu.'],
 ];
 export const ARACLAR = [
+  { dosya: 'lojistik-oyunu.html', ad: 'Lojistik oyunu', kisa: 'Şirketinizi kurun, yükü yükletin, gümrükten geçirin, zamanında teslim edin.', ara: 'oyun simülasyon simülatör eğitim operasyon yöneticisi gümrük memuru evrak atr eur1 cmr tır ata karnesi menşe şahadetnamesi konşimento ordino yükleme talimatı lowbed frigo konteyner sipariş' },
   { dosya: 'rota.html', ad: 'Rota ve CO₂ hesabı', kisa: 'Dünyanın iki noktası arasında deniz, demir, kara ve hava yolunu karşılaştırın.', ara: 'rota hesaplama güzergah mesafe karbon salımı emisyon co2 karbon ayak izi kaç gün kaç km navigasyon süveyş kapanırsa ümit burnu intermodal liman havalimanı demiryolu orta koridor' },
   { dosya: 'konteyner-yukleme.html', ad: 'Konteyner yükleme', kisa: 'Kolinizin ölçüsünü yazın, konteynere kaç tane sığdığını üç boyutlu görün.', ara: 'yükleme simülasyonu palet koli kaç tane sığar doluluk 20lik 40lık high cube dorse istif' },
   { dosya: 'incoterms.html', ad: 'Incoterms 2020', kisa: 'On bir teslim şeklinde masrafı ve riski kimin, nereye kadar taşıdığını izleyin.', ara: 'teslim şekilleri exw fca fas fob cfr cif cpt cip dap dpu ddp risk masraf sigorta' },
