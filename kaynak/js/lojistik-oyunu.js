@@ -22,11 +22,13 @@ const sakla = () => { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit))
 const biten = () => ISLER.filter((i) => kayit.isler[i.kimlik]).length, yildiz = () => ISLER.reduce((s, i) => s + (kayit.isler[i.kimlik]?.n || 0), 0), kasa = () => ISLER.reduce((s, i) => s + (kayit.isler[i.kimlik]?.kar || 0), kayit.serbestKar);
 const renkKodu = () => SIRKET_RENK.find((r) => r[0] === kayit.renk)[2], sirketAdi = () => BUYUK(kayit.ad.trim());
 
-/* ---------- sahne: üç boyut açılamazsa aynı adımlar kısa beklemelerle geçer ---------- */
+/* ---------- sahne: üç boyut açılana kadar, açılamazsa hep, aynı adımlar durgun resimlerle geçer ---------- */
 const ses = sesKur(), HIZ = () => (kayit.hizli ? 2.6 : 1); let kosu = 0, hiz = HIZ();
 const bekle = (ms) => { const bu = kosu; return new Promise((c) => setTimeout(() => bu === kosu && c(), ms)); };
 const UZUN = { arac: 500, yukle: 1800, kapa: 300, gumruge: 1100, masa: 200, evrakVer: 250, bak: 420, muayene: 600, gec: 300, cikis: 1200, sonraki: 500, yola: 1500, surdur: 1200, teslim: 900 };
-const DUZ = new Proxy({}, { get: (_, k) => (k === 'sayac' ? (sure, f) => ilerlet(sure * 320, f) : k === 'yukle' ? ({ sayac }) => ilerlet(UZUN.yukle, sayac) : k === 'duz' ? true : (...a) => (UZUN[k] ? bekle(UZUN[k] / (hiz > 20 ? 20 : hiz)) : a && Promise.resolve())) });
+const RESIM = { avlu: (n, o) => (o?.yakin ? '' : 'depo'), arac: () => 'depo', yukle: () => 'yukleme', gumruge: () => 'gumruk', cikis: (m) => (m === 'kara' ? '' : `cikis-${m}`), sonraki: () => 'cikis-hava', yola: (m) => `yol-${m}`, teslim: () => 'teslim' }, afis = $('.oy-afis', kap);
+function resimle(ad) { if (!ad || afis.dataset.ad === ad) return; afis.dataset.ad = ad; const r = new Image(); r.src = new URL(`../gorsel/oyun/${ad}.webp`, import.meta.url).href; r.decode().then(() => { if (afis.dataset.ad === ad) { $('source', kap)?.remove(); afis.src = r.src; } }, () => {}); }
+const DUZ = new Proxy({}, { get: (_, k) => (k === 'sayac' ? (sure, f) => ilerlet(sure * 320, f) : k === 'yukle' ? ({ sayac }) => { resimle('yukleme'); return ilerlet(UZUN.yukle, sayac); } : (...a) => { resimle(RESIM[k]?.(...a)); return UZUN[k] ? bekle(UZUN[k] / (hiz > 20 ? 20 : hiz)) : Promise.resolve(); }) });
 function ilerlet(ms, f) { const bu = kosu, t0 = performance.now(), son = ms / (hiz > 20 ? 20 : hiz); return new Promise((c) => { const g = (t) => { if (bu !== kosu) return; const q = Math.min(1, Math.max(0, (t - t0) / son)); f(q); q < 1 ? requestAnimationFrame(g) : c(); }; requestAnimationFrame(g); }); }
 let S = DUZ, gelen = null, D = null;
 /** Hazır olan sahneye yalnız iş başlamamışken geçilir */
@@ -243,15 +245,14 @@ if (kayit.ses) addEventListener('pointerdown', () => ses.ayarla(true).then(sesYa
 /* ---------- üç boyutlu sahne ---------- */
 const kucuk = matchMedia('(pointer: coarse)').matches || innerWidth < 900, SEV = kucuk ? [[1, 1.75], [1, 1.25], [0, 1]] : [[2, 2], [1, 1.5], [1, 1], [0, 1]]; let sv = (navigator.deviceMemory || 8) <= 3 || (navigator.hardwareConcurrency || 8) <= 3 ? SEV.length - 1 : 0;
 async function sahneAc() {
-  if (/[?&]duz\b/.test(location.search)) throw new Error('resimsiz istendi');
+  if (/[?&]duz\b/.test(location.search)) throw new Error('durgun resim istendi');
   const dene = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: !/[?&]3b/.test(location.search) }); if (!dene) throw new Error('webgl2 yok'); dene.getExtension('WEBGL_lose_context')?.loseContext();
   const [{ oyunSahne }] = await Promise.all([import('./sahne/oyun.js'), document.fonts.load('40px Konteyner', 'İĞŞ')]), koyu = () => SAM || matchMedia('(prefers-color-scheme: dark)').matches, s = oyunSahne(tuval, { kalite: SEV[sv][0], enCokDpr: SEV[sv][1], sakin: SAKIN, zemin: renk('--sahne'), soyle: (m) => { if (oy.hasAttribute('data-izle')) alt.textContent = m; }, ses: ses.cal });
   const olc = () => s.boyut(kap.clientWidth, kap.clientHeight, devicePixelRatio); olc(); new ResizeObserver(olc).observe(kap); s.zemin(renk('--sahne'), koyu()); temaDegisince(() => s.zemin(renk('--sahne'), koyu()));
-  tuval.addEventListener('webglcontextlost', (e) => { e.preventDefault(); if (S === s) { S = DUZ; resimsiz(); if (D) pano(); } }); s.hizOlc((o) => { if (hiz < 20 && o > 0.03 && sv < SEV.length - 1) { sv++; s.seviye(...SEV[sv]); olc(); } });
+  tuval.addEventListener('webglcontextlost', (e) => { e.preventDefault(); if (S === s) { S = DUZ; kap.classList.remove('hazir'); if (D) pano(); } }); s.hizOlc((o) => { if (hiz < 20 && o > 0.03 && sv < SEV.length - 1) { sv++; s.seviye(...SEV[sv]); olc(); } });
   let ekranda = true; const gorunur = () => s.gorunur(ekranda && !document.hidden); new IntersectionObserver(([e]) => { ekranda = e.isIntersecting; gorunur(); }).observe(kap); document.addEventListener('visibilitychange', gorunur);
   if (!kucuk) { kap.addEventListener('pointermove', (e) => { const k = kap.getBoundingClientRect(); s.imlec(((e.clientX - k.left) / k.width) * 2 - 1, ((e.clientY - k.top) / k.height) * 2 - 1); }); kap.addEventListener('pointerleave', () => s.imlec(0, 0)); }
   await s.hazirla(); gelen = s; sahneyeGec(); window.__oy.S = s;
 }
-const resimsiz = () => { oy.classList.add('resimsiz'); kap.classList.remove('hazir'); };
 window.__oy = { get D() { return D; }, K, get kayit() { return kayit; } };
-if (kayit.ad) pano(); else kur(false); sahneAc().catch(resimsiz);
+if (kayit.ad) pano(); else kur(false); sahneAc().catch(() => {}); // açılamazsa durgun resimler kalır

@@ -89,7 +89,7 @@ Yönetimdeki “Haberler” bölümünden eklenir. Yayında haber yoksa site men
 - **İşler, yükler, belgeler, sorular:** `kaynak/veri/oyun.mjs`. Yeni iş eklemek için `ISLER` listesine bir satır yazmak yeter; yeni bir varış yeri `YER` listesine eklenir, süresini, uzunluğunu ve salımını derleme rota hesabından çıkarır (`kaynak/veri/oyun-yol.gen.mjs`).
 - **Kurallar:** `kaynak/js/parca/oyun-kural.js`. Hangi aracın yüke uyduğu, hangi belgenin gerektiği, memurun geri verme nedenleri, masraf ve puan burada hesaplanır.
 - **Ekranlar:** `kaynak/js/lojistik-oyunu.js`. **Üç boyutlu sahne:** `kaynak/js/sahne/oyun.js`, araçlar `oyun-parca.js`, yerler `oyun-yer.js`.
-- Üç boyut açılamayan aygıtta oyun resimsiz sürer; `/lojistik-oyunu/?duz` aynı hâli gösterir.
+- Üç boyut açılamayan aygıtta sahnenin yerini durgun resimler alır (`varlik/gorsel/oyun/*.webp`); `/lojistik-oyunu/?duz` bu hâli gösterir.
 - Navlun, ceza ve ücretler örnektir, belge listeleri eğitim için sadeleştirilmiştir.
 - Kişi, etiket ve koli işareti resimleri `node kaynak/oyun-gorsel.mjs` ile yenilenir.
 

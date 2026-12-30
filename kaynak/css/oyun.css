@@ -18,7 +18,7 @@
 /* sahne */
 .oy-sahne { position: sticky; top: var(--ust-boy); height: calc(100svh - var(--ust-boy)); min-height: 24rem; overflow: hidden; background: var(--sahne); }
 .oy-sahne :is(canvas, .oy-afis) { position: absolute; inset: 0; width: 100%; height: 100%; }
-.oy-afis { object-fit: cover; object-position: 40% 60%; }
+.oy-afis { object-fit: cover; object-position: 45% 55%; }
 .oy-sahne canvas { opacity: 0; }
 .oy-sahne.hazir canvas { opacity: 1; transition: opacity .3s; }
 .oy-sahne.hazir .oy-afis { visibility: hidden; transition: visibility 0s .35s; }
@@ -43,7 +43,6 @@
 .oy[data-izle] .oy-hiz { display: flex; } .oy[data-izle] .oy-kose { display: none; }
 .oy-hiz [aria-pressed=true] { background: var(--sari); color: var(--sari-y); }
 .oy-kose { position: absolute; right: .9rem; bottom: .9rem; display: flex; gap: 3px; }
-.resimsiz .oy-sahne { height: auto; min-height: 0; padding: .9rem; } .resimsiz .oy-sahne :is(canvas, .oy-afis, [data-tam]) { display: none; } .resimsiz .oy-sahne > * { position: static; } .resimsiz .oy-sahne { display: grid; gap: .8rem; justify-items: start; } .resimsiz .oy-alt { max-width: none; }
 .oy:fullscreen { height: 100vh; } .oy:fullscreen .oy-panel { height: 100vh; min-height: 0; overflow: auto; } .oy:fullscreen .oy-sahne { top: 0; height: 100vh; }
 
 /* kuruluş */
@@ -96,12 +95,12 @@
 .oy-harita { width: 100%; height: clamp(11rem, 26vh, 16rem); background: var(--su); }
 .oy-yol { display: block; position: relative; border-bottom: 1px solid var(--cizgi); cursor: pointer; }
 .oy-yol input { position: absolute; opacity: 0; }
-.oy-yol > span, .oy-yol-bas { display: grid; grid-template-columns: minmax(7.6rem, 1.7fr) minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, .85fr); gap: .3rem; align-items: center; }
+.oy-yol > span, .oy-yol-bas { display: grid; grid-template-columns: minmax(8rem, 1.7fr) minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, .85fr); gap: .3rem; align-items: center; }
 .oy-yol > span { min-height: 3.1rem; padding: .3rem .7rem; font-variant-numeric: tabular-nums; }
 .oy-yol-bas { padding: 0 .7rem .3rem; border-bottom: 2px solid var(--yazi); font-size: .93rem; color: var(--ikinci); }
 .oy-yol-bas span + span, .oy-yol em { text-align: right; font-style: normal; font-weight: 600; } .oy-yol-bas span + span { font-weight: 400; }
-.oy-yol b { display: flex; align-items: center; gap: .6rem; }
-.oy-yol b i { flex: none; width: 1.5rem; height: .38rem; background: var(--r); }
+.oy-yol b { display: flex; align-items: center; gap: .5rem; }
+.oy-yol b i { flex: none; width: 1.3rem; height: .38rem; background: var(--r); }
 .oy-yol:hover > span { background: var(--sis); }
 .oy-yol input:checked + span { background: var(--secim); color: var(--secim-y); } .oy-yol input:checked + span i { outline: 1.5px solid #fff; }
 .oy-yol input:focus-visible + span { outline: 3px solid var(--sari); outline-offset: 2px; }
