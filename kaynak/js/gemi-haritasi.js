@@ -66,7 +66,7 @@ T.addEventListener('pointerleave', () => { if (ust) { ust = null; if (!sira) ciz
 T.addEventListener('click', (e) => { const m = enYakin(e, 44); if (m) { ust = null; sec(m); } });
 
 /* ---------- canlı harita ---------- */
-const AC = $('[data-ac]'), TAM = $('[data-tam]'), KAPAT = $('[data-kapat-harita]'), BEKLE = $('[data-bekle]'), NOT = $('[data-not]'), HEPSI = $('[data-hep]'), ILK_NOT = NOT.textContent;
+const AC = $('[data-ac]'), TAM = $('[data-tam]'), KAPAT = $('[data-kapat-harita]'), BEKLE = $('[data-bekle]'), NOT = $('[data-not]'), HEPSI = $('[data-hep]'), DIS = $('[data-dis]'), ILK_NOT = NOT.textContent, ILK_DIS = DIS.textContent;
 let acik = false, saat = 0;
 const hal = (h, yazisi = '') => { K.dataset.hal = h; BEKLE.textContent = yazisi; if (h === 'geliyor' && !sakin) oynat(); };
 function getir() {
@@ -82,6 +82,8 @@ function getir() {
 }
 function acKapat(a) {
   acik = a; AC.hidden = a; KAPAT.hidden = !a; TAM.hidden = !a || !document.fullscreenEnabled; NOT.textContent = a ? 'Bir geminin üstüne gelin ya da tıklayın: adı, bayrağı, hızı ve varış yeri çıkar. Haritanın dili İngilizcedir.' : ILK_NOT;
+  // MarineTraffic bazı bağlantılara (VPN gibi) önce insan doğrulaması sorar; o sayfa başka sitede açılmadığı için çerçeve boş kalır ve buradan anlaşılamaz
+  DIS.textContent = a ? 'Harita açılmadıysa MarineTraffic’in sitesinde açın' : ILK_DIS;
   if (a) getir(); else { clearTimeout(saat); H.querySelector('iframe')?.remove(); hal('kapali'); if (document.fullscreenElement) document.exitFullscreen(); }
 }
 AC.addEventListener('click', () => { acKapat(true); KAPAT.focus({ preventScroll: true }); if (innerWidth < 832) H.scrollIntoView({ block: 'nearest', behavior: sakin ? 'auto' : 'smooth' }); });
@@ -95,7 +97,7 @@ function sec(n, { adres = true } = {}) {
   if (n === yer && adres) return; const once = yer; yer = n;
   const r = kutular.find((x) => x.value === n.kisa); r.checked = true;
   const L = r.closest('.gh-liste'), e = r.parentElement; if (L.scrollWidth > L.clientWidth) L.scrollTo({ left: e.offsetLeft - (L.clientWidth - e.offsetWidth) / 2, behavior: sakin ? 'auto' : 'smooth' }); // telefonda yerler yana kayan bir sıradadır
-  $('[data-ad]').textContent = n.ad; $('[data-metin]').textContent = n.metin; $('[data-dis]').href = disAdres(n);
+  $('[data-ad]').textContent = n.ad; $('[data-metin]').textContent = n.metin; DIS.href = disAdres(n);
   if (adres) history.replaceState(history.state, '', n === N[0] ? location.pathname + location.search : `#${n.kisa}`);
   if (sakin || once === n) { kutu = { x: n.x, y: n.y }; ciz(); } else { const [a, b] = [nokta(kutu), nokta(n)]; yol = { a: kutu, b: { x: n.x, y: n.y }, sure: 320 + Math.min(500, Math.hypot(a[0] - b[0], a[1] - b[1])) }; oynat(); }
   if (acik) getir();
