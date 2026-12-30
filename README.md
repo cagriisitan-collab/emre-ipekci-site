@@ -15,6 +15,7 @@ Aynı kaynak, içeriksiz bir tasarım önerisi de üretir: https://cagriisitan-c
 | `/incoterms/` | On bir teslim şeklinde masraf ve risk |
 | `/ucrete-esas-agirlik/` | Deniz, kara ve hava yolu için ücrete esas ağırlık |
 | `/konteyner-no/` | ISO 6346 numarası ve kontrol basamağı |
+| `/gemi-haritasi/` | Canlı gemi haritası (MarineTraffic) ve haritanın nasıl okunduğu |
 | `/sozluk/` | Lojistik sözlüğü (taslak tanımlar) |
 | `/hakkimda/` | Özgeçmiş haritası, tezler, makaleler, seminer yazıları |
 | `/soru-sor/` | Soru ve kulüp formu |
@@ -46,6 +47,14 @@ PDF, Word, Excel ve PowerPoint dosyaları haberlere, yazılara, makalelere, tezl
 - “Dosyalar” bölümü yüklenenleri, nerede kullanıldıklarını ve ne kadar yer kaldığını gösterir. Silinen dosyanın bağlantısı hemen kapanır.
 - Dosyalar resimlerle birlikte Cloudflare KV'de durur: dosya başına en çok 25 MB, toplam 1 GB. İkisi de ücretsiz planın sınırıdır ve `kaynak/dosya.mjs` içinde yazılıdır. Yer yetmezse depo Cloudflare R2'ye taşınabilir.
 - Sunucu dosyanın türünü hem adından hem ilk baytlarından denetler. PDF tarayıcıda açılır, ötekiler iner.
+
+## Gemi haritası
+
+Sayfa önce sitenin kendi dünya haritasını gösterir. “Canlı haritayı aç” düğmesine basılınca seçili yerin [MarineTraffic](https://www.marinetraffic.com/en/p/embed-map) haritası onun üstüne açılır; basılmadan MarineTraffic'e istek gitmez. “Bundan sonra kendiliğinden açılsın” seçimi yalnız ziyaretçinin tarayıcısında durur.
+
+- Yerler, koordinatları, anlatımları ve renklerin Türkçesi `kaynak/veri/gemi.mjs` dosyasındadır. Yeni yer eklendikten sonra `node kaynak/dunya.mjs` araç kutusundaki resmi yeniler.
+- Bir yere doğrudan bağlantı verilebilir: `/gemi-haritasi/#suveys`, `/gemi-haritasi/#samsun`.
+- Sayfanın güvenlik kuralı MarineTraffic'e yalnız bu adreste izin verir (`kaynak/sunucu/site.mjs`).
 
 ## Klasörler
 

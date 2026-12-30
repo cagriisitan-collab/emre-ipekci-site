@@ -29,7 +29,8 @@ caption { text-align: left; font-weight: 700; padding-bottom: .6rem; }
 .arac-tablo th, .arac-tablo td { text-align: left; padding: .65rem 1rem .65rem 0; border-bottom: 1px solid var(--cizgi); white-space: nowrap; }
 .arac-tablo thead th { border-bottom: 2px solid var(--yazi); }
 .oteki { background: var(--sis); padding-block: 1.6rem; }
-.oteki .orta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.4rem; overflow-wrap: anywhere; }
+.oteki .orta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 2.2rem; overflow-wrap: anywhere; }
+@media (max-width: 72rem) { .oteki .orta { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .oteki a { display: grid; gap: .2rem; padding-block: 1rem; text-decoration: none; align-content: start; }
 .oteki b { font: var(--aw, 800) calc(1.25rem * var(--ab, 1))/1.15 var(--ara); font-stretch: var(--as, 100%); font-style: var(--ae, normal); letter-spacing: var(--aa, inherit); text-transform: var(--at, none); color: var(--ac, currentColor); }
 .oteki a:hover b { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 3px; }

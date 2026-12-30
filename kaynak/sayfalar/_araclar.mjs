@@ -13,6 +13,7 @@ export const ucretFormu = (mini) => `<form class="ucret-form${mini ? ' mini' : '
 import { tarih } from '../veri/konu.mjs';
 import { kacir } from '../js/parca/metin.js';
 import { ARACLAR } from '../veri/site.mjs';
+import { r } from '../veri/renk.mjs';
 export const KONT = [
   ['20’lik', '5,900 m', '2,352 m', '2,395 m', '2,340 × 2,292 m', '33,2 m³', '28.130 kg'],
   ['40’lık', '12,032 m', '2,352 m', '2,395 m', '2,340 × 2,292 m', '67,7 m³', '28.750 kg'],
@@ -27,10 +28,12 @@ ${tablo ? `<div class="arac-tablo">${tablo}</div>` : ''}
 </div></section>
 <nav class="oteki" aria-label="Diğer araçlar"><div class="orta">${ARACLAR.filter((a) => a.dosya !== bu).map((a) => `<a href="${a.dosya}"><b>${a.ad}</b><span>${a.kisa}</span></a>`).join('')}</div></nav>`;
 
-/** Dört aracın tanıtımı: ikisi çalışan küçük hâliyle */
+const aracKisa = (d) => ARACLAR.find((a) => a.dosya === d).kisa;
+/** Beş aracın tanıtımı: ikisi çalışan küçük hâliyle */
 export const tezgah = () => `<div class="tezgah-ic">
-<a class="tz-yukle" href="konteyner-yukleme.html"><img data-canli src="varlik/gorsel/yukleme.webp" alt="Kolilerle dolmakta olan açık kapılı bir konteyner" width="1200" height="800" loading="lazy"><span class="tz-ad">Konteyner yükleme</span><span class="tz-kisa">${ARACLAR[0].kisa}</span></a>
+<a class="tz-yukle" href="konteyner-yukleme.html"><img data-canli src="varlik/gorsel/yukleme.webp" alt="Kolilerle dolmakta olan açık kapılı bir konteyner" width="1200" height="800" loading="lazy"><span class="tz-ad">Konteyner yükleme</span><span class="tz-kisa">${aracKisa('konteyner-yukleme.html')}</span></a>
 <div class="tz-no" id="mini-no"><h3><a href="konteyner-no.html">Konteyner numarası</a></h3>${noFormu(true)}</div>
 <div class="tz-ucret" id="mini-ucret"><h3><a href="ucrete-esas-agirlik.html">Ücrete esas ağırlık</a></h3>${ucretFormu(true)}</div>
-<a class="tz-inco" href="incoterms.html"><span class="tz-ad">Incoterms 2020</span><span class="tz-harf" aria-hidden="true">${['EXW', 'FCA', 'FAS', 'FOB', 'CFR', 'CIF', 'CPT', 'CIP', 'DAP', 'DPU', 'DDP'].map((t, i) => `<i style="--y:${i}">${t}</i>`).join('')}</span><span class="tz-kisa">${ARACLAR[1].kisa}</span></a>
+<a class="tz-gemi" href="gemi-haritasi.html" style="${r('D')}"><img data-canli src="varlik/gorsel/dunya.svg" alt="" width="1080" height="500" loading="lazy"><span class="tz-ad">Gemi haritası</span><span class="tz-kisa">${aracKisa('gemi-haritasi.html')}</span></a>
+<a class="tz-inco" href="incoterms.html"><span class="tz-ad">Incoterms 2020</span><span class="tz-harf" aria-hidden="true">${['EXW', 'FCA', 'FAS', 'FOB', 'CFR', 'CIF', 'CPT', 'CIP', 'DAP', 'DPU', 'DDP'].map((t, i) => `<i style="--y:${i}">${t}</i>`).join('')}</span><span class="tz-kisa">${aracKisa('incoterms.html')}</span></a>
 </div>`;

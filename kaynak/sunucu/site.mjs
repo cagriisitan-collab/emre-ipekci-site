@@ -19,8 +19,8 @@ import { YAPI, DOSYA, BETIK } from './surum.gen.mjs';
 export const RESMI = 'www.emreipekci.com';
 const surum = (y) => DOSYA[y] || y;
 
-/** Sayfanın güvenlik kuralı. ata: sayfayı içinde gösterebilecek yer */
-const kural = (ata) => `default-src 'none'; script-src 'self' ${BETIK.map((b) => `'${b}'`).join(' ')}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors ${ata}; object-src 'none'`;
+/** Sayfanın güvenlik kuralı. ata: sayfayı içinde gösterebilecek yer, cerceve: sayfanın içinde açılabilecek ek site (yalnız gemi haritasında MarineTraffic) */
+const kural = (ata, cerceve = '') => `default-src 'none'; script-src 'self' ${BETIK.map((b) => `'${b}'`).join(' ')}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com${cerceve ? ` ${cerceve}` : ''}; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors ${ata}; object-src 'none'`;
 const GUVENLI = {
   'content-security-policy': kural("'none'"),
   'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'referrer-policy': 'strict-origin-when-cross-origin', 'cross-origin-opener-policy': 'same-origin',
@@ -103,7 +103,7 @@ export async function site(istek, env, ctx, url) {
   if (yol === '/rss.xml') return json(() => rss(v, url.origin), 'application/rss+xml');
 
   if (yol === '/' && /[?&](p|page_id)=\d/.test(url.search)) { const y = await yeniAdres(env, v, yol, url); if (y) return yonlen(y); }
-  if (SAYFA[yol]) { if (ayni) return new Response(null, { status: 304, headers: baslik }); return sakla(html(kabuk(SAYFA[yol](v), v, { surum }), 200, baslik), v.canli.surum); }
+  if (SAYFA[yol]) { if (ayni) return new Response(null, { status: 304, headers: baslik }); const s = SAYFA[yol](v); return sakla(html(kabuk(s, v, { surum }), 200, s.cerceve ? { ...baslik, 'content-security-policy': kural("'none'", s.cerceve) } : baslik), v.canli.surum); }
   if (yol === '/' || yol === '') return yonlen('/');
 
   // yazılar ve haberler

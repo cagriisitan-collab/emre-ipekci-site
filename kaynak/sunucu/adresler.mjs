@@ -6,6 +6,7 @@ import yukleme from '../sayfalar/konteyner-yukleme.mjs';
 import incoterms from '../sayfalar/incoterms.mjs';
 import ucret from '../sayfalar/ucrete-esas-agirlik.mjs';
 import no from '../sayfalar/konteyner-no.mjs';
+import gemi from '../sayfalar/gemi-haritasi.mjs';
 import sozluk from '../sayfalar/sozluk.mjs';
 import hakkimda from '../sayfalar/hakkimda.mjs';
 import soruSor from '../sayfalar/soru-sor.mjs';
@@ -14,7 +15,7 @@ import { haberlerSayfasi } from '../sayfalar/_yazi.mjs';
 /** adres → şablon */
 export const SAYFA = {
   '/': index, '/yazilar/': yazilar, '/araclar/': araclar, '/konteyner-yukleme/': yukleme, '/incoterms/': incoterms, '/ucrete-esas-agirlik/': ucret,
-  '/konteyner-no/': no, '/sozluk/': sozluk, '/hakkimda/': hakkimda, '/soru-sor/': soruSor, '/haberler/': haberlerSayfasi,
+  '/konteyner-no/': no, '/gemi-haritasi/': gemi, '/sozluk/': sozluk, '/hakkimda/': hakkimda, '/soru-sor/': soruSor, '/haberler/': haberlerSayfasi,
 };
 /** Yazıların alamayacağı kısa adresler */
 export const SAYFALAR = new Set([...Object.keys(SAYFA).map((a) => a.slice(1, -1)).filter(Boolean), 'haber', 'yonetim', 'api', 'varlik', 'medya', 'dosya', 'index', 'category', 'kategori', 'etiket', 'icerik', 'tag', 'author', 'page', 'feed', 'iletisim', 'wp-json', 'wp-content', 'wp-admin', 'ders-notlari', 'lojistik-terimleri-sozlugum', 'lojistik-kulubunu-kaydet']);

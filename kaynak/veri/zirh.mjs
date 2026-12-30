@@ -3,12 +3,14 @@
 // Tek renkli süzgeç ne gelirse o renge, iki renkli süzgeç (z-…) siyah zemini birinciye, beyaz yazıyı ikinciye çevirir.
 import { KONULAR } from './konu.mjs';
 import { KUTULAR } from './renk.mjs';
+import { RENKLER } from './gemi.mjs';
 
 const SUZGEC = {
   'r-petrol': '0b3f47', 'r-kirmizi': 'cf3a21', 'r-sari': 'efb32a', 'r-dugme': '14606b', 'r-mavi': '1f63a8', 'r-yesil': '2f7d52', 'r-gri': '40565e', 'r-cubuk': '17808a', 'r-cubuk2': '6f969c', 'r-beyaz': 'ffffff', 'r-murekkep': '10242b',
   's-kirmizi': 'cf3a21', 's-sari': 'efb32a', // yolculuk sahnesinin değişmeyen renkleri
   'z-kirmizi': 'cf3a21:ffffff', 'z-dugme': '14606b:ffffff', 'z-sari': 'efb32a:10242b', 'z-secim': 'cf3a21:ffffff', 'y-sari': '10242b',
   'z-PDF': 'cf3a21:ffffff', 'z-WORD': '1f63a8:ffffff', 'z-EXCEL': '2a7049:ffffff', 'z-SUNUM': 'b4531c:ffffff', // dosya türleri
+  ...Object.fromEntries(RENKLER.map(([k, x]) => [`g-${k}`, x.slice(1)])), // gemi türleri
   ...Object.fromEntries(Object.entries(KUTULAR).map(([k, x]) => [`k-${k}`, x[1].slice(1)])), ...Object.fromEntries(Object.entries(KONULAR).map(([k, x]) => [`t-${k}`, x[2].slice(1)])),
 };
 /** Betiğin metni sabittir (güvenlik kuralı özetini tanır); değiştirilmiş renkler <html data-z="kimlik:renk …"> ile gelir */

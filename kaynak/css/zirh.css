@@ -4,7 +4,7 @@
 .sam .dugme.petrol { background: #000; color: #fff; filter: url(#z-dugme); }
 .sam :is(.dugme.sari, .takip-oynat) { background: #000; color: #fff; filter: url(#z-sari); }
 .sam .ok { filter: url(#r-beyaz); }
-.sam :is(.sec input:checked + span, .yz-konular button[aria-pressed=true]) { background: #000; color: #fff; box-shadow: none; filter: url(#z-secim); }
+.sam :is(.sec input:checked + span, .gh-yer input:checked + span, .yz-konular button[aria-pressed=true]) { background: #000; color: #fff; box-shadow: none; filter: url(#z-secim); }
 .sam .dugme.cizgi { box-shadow: inset 0 0 0 2px #6f8a92; }
 
 /* koyu modda gidilmiş bağlantı ve simge soluklaşır; üst bantta parlak kalsın */
@@ -26,8 +26,8 @@
 
 
 /* rengi alt katmana alınan yüzeyler */
-.sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p, .yk-bar i) { background: none; position: relative; isolation: isolate; }
-.sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p)::before { content: ""; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: #000; filter: var(--c); }
+.sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-gemi, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p, .yk-bar i) { background: none; position: relative; isolation: isolate; }
+.sam :is(.kutu, .ad-onizle, .tz-no, .tz-inco, .tz-gemi, .tz-harf i, .ogrenci, .hak-sem, .istif a, .inco-sec span, .inco-adim i, .inco-tablo tbody td, .kn-parca p)::before { content: ""; position: absolute; inset: 0; z-index: -2; border-radius: inherit; background: #000; filter: var(--c); }
 .sam .tz-inco { --c: url(#r-kirmizi); } .sam :is(.ad-onizle, .S) { --c: url(#s-kirmizi); }
 .sam :is(.tz-no, .ogrenci, .hak-sem) { --c: url(#r-sari); } .sam :is(.A, .K) { --c: url(#s-sari); }
 .sam .inco-sec span { --c: url(#r-dugme); }
@@ -55,6 +55,13 @@
 .sam .yk-bar i::before { background: #000; z-index: 1; filter: url(#r-cubuk); }
 .sam .yk-bar i::after { content: ""; position: absolute; inset: 0; background: #000; opacity: .3; filter: url(#r-cubuk2); }
 .sam .hak-acik i { background: #000; box-shadow: none; filter: url(#s-sari); }
+
+/* gemi haritası: yer listesinin noktaları ve renk anahtarı */
+.sam .gh-yer span::before { background: #000; box-shadow: none; filter: url(#r-sari); }
+.sam .gh-yer input:checked + span::before { background: #fff; filter: none; }
+.sam .gh-renk svg { fill: #000; stroke: none; filter: var(--c); }
+.sam .gh-sekil b { background: #000; box-shadow: none; filter: url(#r-beyaz); }
+.sam .gh-bekle { background: #000; color: #fff; filter: url(#z-dugme); }
 
 /* altındaki yazıyla kaynaşsın diye konan gölge, karartılmış sayfada ışık gibi parlar */
 .sam .hak-harita { box-shadow: none; }

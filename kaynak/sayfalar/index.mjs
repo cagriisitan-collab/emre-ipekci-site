@@ -28,7 +28,7 @@ const metinler = (v) => {
 <p class="baglar">${yazi('dahilde-isleme-rejimi-html', 'Dahilde işleme rejimi')}<a href="incoterms.html">Masraf ve risk kimde?</a></p>`,
     `<h2>${m('d4b')}</h2>
 <p>${m('d4p')}</p>
-<p class="baglar">${yazi('tasimacilik-modelleri-ve-intermodal-tasimacilik', 'Taşıma modelleri')}<a href="konteyner-no.html">Kutunun numarası ne anlatır?</a></p>`,
+<p class="baglar">${yazi('tasimacilik-modelleri-ve-intermodal-tasimacilik', 'Taşıma modelleri')}<a href="gemi-haritasi.html">Canlı gemi haritası</a><a href="konteyner-no.html">Kutunun numarası ne anlatır?</a></p>`,
     `<h2>${m('d5b')}</h2>
 <p>${m('d5p')}</p>
 <p class="baglar">${konu('H', 'Hava yolu üzerine')}</p>`,

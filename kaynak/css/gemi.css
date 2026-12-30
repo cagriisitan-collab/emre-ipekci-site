@@ -1,0 +1,72 @@
+/* ---------- gemi haritası ---------- */
+.gh { display: grid; grid-template: "liste harita" minmax(0, 1fr) "liste cubuk" auto / calc(var(--kenar) + 15.2rem) minmax(0, 1fr); min-height: max(35rem, calc(100svh - var(--ust-boy))); background: var(--sahne); }
+.gh-sol { grid-area: liste; padding: clamp(1.1rem, 2.6vh, 2rem) 1.2rem 1.2rem var(--kenar); display: grid; align-content: start; gap: clamp(.5rem, 1.7vh, 1.2rem); min-width: 0; }
+.gh-sol h1 { font-size: calc(clamp(1.7rem, 2.6vw, 2.3rem) * var(--bb, 1)); }
+.gh-liste { display: grid; gap: .55rem; min-width: 0; }
+.gh-liste legend { margin: 0 0 .15rem; font-size: .95rem; font-weight: 650; color: var(--ikinci); }
+.gh-yer { display: block; position: relative; cursor: pointer; }
+.gh-yer input { position: absolute; opacity: 0; pointer-events: none; }
+.gh-yer span { display: flex; align-items: center; gap: .7rem; min-height: 2.05rem; padding: .15rem .8rem .15rem .55rem; margin-left: -.55rem; border-radius: var(--kose); font-weight: 600; line-height: 1.2; transition: background-color .15s, color .15s; }
+.gh-yer span::before { content: ""; flex: none; width: .62rem; height: .62rem; margin-inline: .3rem; border-radius: 50%; background: var(--sari); box-shadow: 0 0 0 2px var(--murekkep); }
+.gh-yer:hover span { background: color-mix(in srgb, var(--yazi) 9%, transparent); }
+.gh-yer input:checked + span { background: var(--secim); color: var(--secim-y); }
+.gh-yer input:checked + span::before { width: 1.22rem; height: .6rem; margin-inline: 0; border-radius: 0; background: repeating-linear-gradient(90deg, rgb(0 0 0 / .28) 0 2px, transparent 0 4px) var(--kirmizi); box-shadow: 0 0 0 1.5px #fff; }
+.gh-yer input:focus-visible + span { outline: 3px solid var(--sari); outline-offset: 2px; }
+
+.gh-harita { grid-area: harita; position: relative; min-height: 15rem; overflow: hidden; background: var(--su); }
+.gh-harita canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gh-harita iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; pointer-events: none; transition: opacity .5s; }
+.gh[data-hal=acik] iframe { opacity: 1; pointer-events: auto; }
+.gh-bekle { position: absolute; left: 1rem; bottom: .9rem; padding: .45rem .9rem; background: var(--murekkep); color: #fff; border-radius: var(--kose); font-weight: 650; }
+.gh-bekle:empty { display: none; }
+
+.gh-cubuk { grid-area: cubuk; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 2rem; align-items: center; padding: .95rem var(--kenar) .8rem 1.4rem; background: var(--zemin); }
+.gh-anlat h2 { font-size: calc(1.55rem * var(--bb, 1)); line-height: 1.15; }
+.gh-anlat p { max-width: 66ch; min-height: 3.2em; margin-top: .2rem; }
+.gh-dugme { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: flex-end; }
+.gh-dugme .dugme.cizgi { min-height: 2.75rem; padding-inline: 1rem; }
+.gh-not { font-size: .95rem; line-height: 1.45; color: var(--ikinci); }
+.gh-hep { min-height: 2.2rem; font-size: .95rem; justify-self: end; }
+/* betik çalışmıyorsa yerler MarineTraffic'e giden bağlantılardır */
+html:not(.js) .gh { display: block; min-height: 0; }
+html:not(.js) :is(.gh-liste, .gh-harita, .gh-cubuk) { display: none; }
+.gh-bag { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; padding: 0 var(--kenar) 1.6rem; font-weight: 650; line-height: 2.2; }
+
+@media (min-width: 52rem) and (max-height: 43rem) { .gh-liste { gap: .35rem; } .gh-yer span { min-height: 1.78rem; } .gh-cubuk { padding-block: .7rem .5rem; } }
+.gh:fullscreen { min-height: 100vh; height: 100vh; overflow: auto; }
+
+@media (max-width: 72rem) { .gh-cubuk { grid-template-columns: minmax(0, 1fr); } .gh-dugme { justify-content: flex-start; } .gh-hep { justify-self: start; } .gh-anlat p { min-height: 0; } }
+@media (max-width: 52rem) {
+  .gh { grid-template: "liste" auto "harita" auto "cubuk" auto / minmax(0, 1fr); min-height: 0; }
+  .gh-sol { padding: 1rem 0 .85rem; gap: .7rem; }
+  .gh-sol h1 { padding-inline: var(--kenar); font-size: calc(1.7rem * var(--bb, 1)); }
+  .gh-liste { display: flex; gap: .45rem; overflow-x: auto; overscroll-behavior-x: contain; padding: .25rem var(--kenar); scrollbar-width: none; position: relative; }
+  .gh-liste::-webkit-scrollbar { display: none; }
+  .gh-liste fieldset { display: flex; flex: none; gap: .45rem; }
+  .gh-liste legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .gh-yer span { min-height: 2.75rem; margin: 0; padding: .3rem .95rem .3rem .7rem; gap: .55rem; white-space: nowrap; background: var(--yuzey); box-shadow: inset 0 0 0 2px var(--cizgi); }
+  .gh-yer:hover span { background: var(--yuzey); }
+  .gh-yer input:checked + span { box-shadow: none; }
+  .gh-harita { min-height: 0; height: min(66vw, 24rem); }
+  .gh:not([data-hal=kapali]) .gh-harita { height: min(64svh, 36rem); }
+  .gh-cubuk { padding: 1.1rem var(--kenar) 1rem; gap: .8rem; }
+  .gh-dugme .dugme { flex: 1 1 auto; justify-content: center; }
+}
+
+/* haritanın okunuşu */
+.gh-oku { padding-top: clamp(2.6rem, 6vw, 4.5rem); }
+.gh-oku > h2 { font-size: calc(clamp(1.7rem, 3.4vw, 2.7rem) * var(--bb, 1)); }
+.gh-uc { display: grid; grid-template-columns: 1.15fr 1fr 1.15fr; gap: 2rem clamp(1.6rem, 4vw, 3.6rem); margin-top: 1.6rem; }
+.gh-uc > div { display: grid; align-content: start; gap: .9rem; }
+.gh-renk, .gh-sekil { display: grid; gap: .5rem; line-height: 1.4; }
+.gh-renk li, .gh-sekil li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: .7rem; align-items: start; }
+.gh-renk svg { fill: var(--r); stroke: #10242b; stroke-width: 1.2; stroke-linejoin: round; }
+.gh-sekil svg { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; }
+.gh-renk span span { color: var(--ikinci); }
+.gh-sekil :is(i, b) { width: 1.05rem; height: 1.05rem; margin: .18rem 0 0 .15rem; border-radius: 50%; box-shadow: inset 0 0 0 2.2px currentColor; }
+.gh-sekil b { border-radius: 0; box-shadow: 0 0 0 1.5px var(--ikinci); background: linear-gradient(90deg, #f3f5f5 50%, #b5c4cd 0); }
+.gh-soz { line-height: 1.45; }
+.gh-soz dt { font-weight: 700; }
+.gh-soz dd { margin-bottom: .7rem; }
+@media (max-width: 68rem) { .gh-uc { grid-template-columns: 1fr 1fr; } .gh-uc > div:last-child { grid-column: 1 / -1; } .gh-soz { columns: 2; column-gap: 3rem; } .gh-soz dt { break-after: avoid; } .gh-soz dd { break-inside: avoid; } }
+@media (max-width: 40rem) { .gh-uc { grid-template-columns: minmax(0, 1fr); } .gh-soz { columns: 1; } }

@@ -20,7 +20,7 @@ addEventListener('keydown', (e) => {
 
 /* Samsung İnternet koyu modda resimleri soldurur; tanıtım görselini tuvale alınca soldurmaz */
 if (document.documentElement.classList.contains('sam')) for (const r of $$('img[data-canli]')) {
-  const yap = () => { const t = document.createElement('canvas'); t.width = r.naturalWidth; t.height = r.naturalHeight; t.className = r.className; t.setAttribute('role', 'img'); t.setAttribute('aria-label', r.alt); t.getContext('2d').drawImage(r, 0, 0); r.replaceWith(t); };
+  const yap = () => { const t = document.createElement('canvas'); t.width = r.naturalWidth; t.height = r.naturalHeight; t.className = r.className; r.alt ? (t.setAttribute('role', 'img'), t.setAttribute('aria-label', r.alt)) : t.setAttribute('aria-hidden', 'true'); t.getContext('2d').drawImage(r, 0, 0); r.replaceWith(t); };
   r.complete && r.naturalWidth ? yap() : r.addEventListener('load', yap, { once: true });
 }
 
