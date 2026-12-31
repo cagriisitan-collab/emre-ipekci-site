@@ -32,7 +32,7 @@ const DUZ = new Proxy({}, { get: (_, k) => (k === 'sayac' ? (sure, f) => ilerlet
 function ilerlet(ms, f) { const bu = kosu, t0 = performance.now(), son = ms / (hiz > 20 ? 20 : hiz); return new Promise((c) => { const g = (t) => { if (bu !== kosu) return; const q = Math.min(1, Math.max(0, (t - t0) / son)); f(q); q < 1 ? requestAnimationFrame(g) : c(); }; requestAnimationFrame(g); }); }
 let S = DUZ, gelen = null, D = null;
 /** Hazır olan sahneye yalnız iş başlamamışken geçilir */
-const sahneyeGec = () => { if (gelen && (!D || !D.arac)) { S = gelen; gelen = null; S.hiz(hiz); S.sirket(sirketAdi() || 'ŞİRKETİNİZ', renkKodu()); S.avlu(biten(), { yakin: oy.dataset.ekran === 'kurulus', hemen: true }); if (D?.mod === 'hava') D.gelis = S.arac('kamyon', {}); kap.classList.add('hazir'); } };
+const sahneyeGec = () => { if (gelen && (!D || !D.arac)) { S = gelen; gelen = null; S.hiz(hiz); S.sirket(sirketAdi() || 'ŞİRKETİNİZ', renkKodu()); S.avlu(biten(), { yakin: oy.dataset.ekran === 'kurulus', hemen: true }); if (D?.mod === 'hava') D.gelis = S.arac('kamyon', {}); const s = S; s.ilkKare().then(() => { if (S === s) kap.classList.add('hazir'); }); /* o ana kadar durgun resim görünür */ } };
 const hizla = (n) => { hiz = n; S.hiz(n); };
 
 /* ---------- ekran ---------- */

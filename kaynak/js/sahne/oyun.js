@@ -51,12 +51,12 @@ export function oyunSahne(tuval, { kalite = 2, enCokDpr = 2, sakin = false, zemi
   const konfeti = (() => { const n = 150, q = rast(9), R = ['#cf3a21', '#efb32a', '#1f63a8', '#2f7d52', '#fffdf6'], m = new T.InstancedMesh(new T.PlaneGeometry(0.42, 0.26), new T.MeshBasicMaterial({ side: T.DoubleSide }), n), o = new T.Object3D(), c = new T.Color(), D = Array.from({ length: n }, () => [q(), q(), q(), q()]); for (let i = 0; i < n; i++) m.setColorAt(i, c.set(R[i % 5])); m.frustumCulled = false; m.visible = false; m.adim = (x, z, f) => { D.forEach(([a, b, d, e], i) => { const ya = f * 5.2, yy = 1 + (13 + b * 9) * ya * 0.42 - 4.6 * ya * ya * 0.42; o.position.set(x + (a - 0.5) * 26 * Math.min(1, ya), Math.max(0.05, yy), z + (d - 0.5) * 14 * Math.min(1, ya)); o.rotation.set(ya * (3 + e * 5), ya * (2 + a * 5), e * 6); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); m.instanceMatrix.needsUpdate = true; }; return m; })(); s.add(konfeti);
 
   /* ---------- kare ---------- */
-  let sayac = 0, sureT = 0, kaldir = 0, izle = null;
+  let sayac = 0, sureT = 0, kaldir = 0, izle = null, ilk = null;
   function ciz(dt) { for (const f of SUREKLI) f(t, dt); isikla(dt ? 1 - Math.exp(-dt * 2.2) : 1); kamera(dt); if (yagmur.visible) yagmur.adim(dt); r.render(s, kam); }
   function kare(simdi) {
     calisiyor = false; if (kapandi) return; const dt0 = (simdi - sonKare) / 1000; if (dt0 < 0.036 && !TW.size && !sakin && Math.abs(K.g - H.g) < 0.2 && Math.abs(K.a - H.a) < 0.1) { iste(); return; } /* boştayken saniyede 25 kare yeter */ sonKare = simdi; const dt = Math.min(0.05, Math.max(0.001, dt0 || 0.016)); t += dt;
     for (const x of [...TW]) { x.t += dt * hizi; const q = Math.min(1, x.t / x.sure); x.f(x.e(q), q); while (x.an.length && q >= x.an[0][0]) x.an.shift()[1](); if (q >= 1) { TW.delete(x); x.coz(); } }
-    ciz(dt); if (izle && TW.size && dt0 < 0.5) { sayac++; sureT += dt0; if (sayac > 40) { izle(sureT / sayac); sayac = 0; sureT = 0; } }
+    ciz(dt); if (ilk) { ilk(); ilk = null; } if (izle && TW.size && dt0 < 0.5) { sayac++; sureT += dt0; if (sayac > 40) { izle(sureT / sayac); sayac = 0; sureT = 0; } }
     if (sakin) { if (++kaldir < 3) iste(); } else if (gorunur) iste();
   }
   function iste() { if (sakin) kaldir = 0; if (!calisiyor && !kapandi && gorunur) { calisiyor = true; requestAnimationFrame((x) => { if (!sonKare || x - sonKare > 400) sonKare = x - 16; kare(x); }); } }
@@ -89,7 +89,7 @@ export function oyunSahne(tuval, { kalite = 2, enCokDpr = 2, sakin = false, zemi
   const api = {
     r, boyut(W, Hh, dpr = 1) { w = Math.max(2, W); h = Math.max(2, Hh); r.setPixelRatio(Math.min(dpr, enCokDpr)); r.setSize(w, h, false); kam.aspect = w / h; const g = kalite === 2 ? 2048 : 1024; if (gunes.shadow.mapSize.x !== g) { gunes.shadow.mapSize.set(g, g); gunes.shadow.map?.dispose(); gunes.shadow.map = null; } gunes.castShadow = kalite > 0; iste(); },
     seviye(k, d) { kalite = k; enCokDpr = d; }, hizOlc(f) { izle = f; }, zemin(renk, koyuMu) { zr.set(renk); koyu = koyuMu; if (!hedefHal.zemin) s.background.set(renk); isikla(1); iste(); }, imlec(x, y) { hi[0] = x; hi[1] = y; if (!sakin) iste(); },
-    gorunur(a) { gorunur = a; sonKare = 0; if (a) iste(); }, hiz(n) { hizi = n; }, get mesgul() { return TW.size > 0; }, /** Süren sahneyi bırakır; bekleyen sözler hiç tutulmaz */ birak() { TW.clear(); tuval.classList.remove('kararti'); S.forEach(at); S = []; }, hazirla: () => r.compileAsync(s, kam), kapat() { kapandi = true; r.dispose(); r.forceContextLoss(); }, bilgi: () => ({ cizim: r.info.render.calls, ucgen: r.info.render.triangles, doku: r.info.memory.textures, geo: r.info.memory.geometries }),
+    gorunur(a) { gorunur = a; sonKare = 0; if (a) iste(); }, hiz(n) { hizi = n; }, get mesgul() { return TW.size > 0; }, /** Süren sahneyi bırakır; bekleyen sözler hiç tutulmaz */ birak() { TW.clear(); tuval.classList.remove('kararti'); S.forEach(at); S = []; }, hazirla: () => r.compileAsync(s, kam), /** İlk kare çizilince tutulur; sekme arka plandaysa öne gelene kadar bekler */ ilkKare: () => new Promise((c) => { ilk = c; iste(); }), kapat() { kapandi = true; r.dispose(); r.forceContextLoss(); }, bilgi: () => ({ cizim: r.info.render.calls, ucgen: r.info.render.triangles, doku: r.info.memory.textures, geo: r.info.memory.geometries }),
     /** Şirketin adı ve rengi: depo, tabela, kapıdaki aracın kasası */
     sirket(ad, renk) { const y = ad || 'ŞİRKETİNİZ', rd = renk !== sirket.renk; sirket = { ad: y, renk }; renkMat.color.set(renk); D.tabela.yaz(y); if (V && rd) { const { k, bilgi, g } = V, x = g.position.x; aracAt(); V = aracYap(k, bilgi); V.g.position.x = x; s.add(V.g); } else V?.kasa?.boya?.({ yazi: y }); iste(); },
     /** Deponun tabelası (ithalatta mal satıcının deposundan yüklenir) */
