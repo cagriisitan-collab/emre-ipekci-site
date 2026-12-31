@@ -88,6 +88,8 @@ Yönetimdeki “Haberler” bölümünden eklenir. Yayında haber yoksa site men
 
 - **İşler, yükler, belgeler, sorular:** `kaynak/veri/oyun.mjs`. Yeni iş eklemek için `ISLER` listesine bir satır yazmak yeter; yeni bir varış yeri `YER` listesine eklenir, süresini, uzunluğunu ve salımını derleme rota hesabından çıkarır (`kaynak/veri/oyun-yol.gen.mjs`).
 - **Kurallar:** `kaynak/js/parca/oyun-kural.js`. Hangi aracın yüke uyduğu, hangi belgenin gerektiği, memurun geri verme nedenleri, masraf ve puan burada hesaplanır.
+- **Yola göre değişen sözler:** Aynı iş dört yoldan da gidebilir. FOB, CFR ve CIF deniz dışındaki yolda FCA, CPT ve CIP'e döner (`DENIZ_SEKLI`), varışta anlatılan hasar gidilen yola göre yazılır (`HASAR`). Olay metinlerindeki süslü ayraçlar (`{e}`, `{kg}`, `{birim}`) işe göre dolar.
+- **Deneme:** `node kaynak/oyun-dene.mjs` bütün işleri ve 1.500 rastgele siparişi gidebildikleri her yolda dolaşır; o yola uymayan söz, eksik neden ya da uygun aracı olmayan iş varsa yazar. İş, olay ya da soru eklendikten sonra çalıştırılmalı.
 - **Ekranlar:** `kaynak/js/lojistik-oyunu.js`. **Üç boyutlu sahne:** `kaynak/js/sahne/oyun.js`, araçlar `oyun-parca.js`, yerler `oyun-yer.js`.
 - Üç boyut açılamayan aygıtta sahnenin yerini durgun resimler alır (`varlik/gorsel/oyun/*.webp`); `/lojistik-oyunu/?duz` bu hâli gösterir.
 - Navlun, ceza ve ücretler örnektir, belge listeleri eğitim için sadeleştirilmiştir.

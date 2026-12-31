@@ -1,5 +1,5 @@
 // Lojistik oyununun kuralları: hangi araç uyar, hangi evrak gerekir, masraf, süre, puan. Ekrandan ve üç boyutlu sahneden bağımsızdır.
-import { YER, MOD, ARAC, ARACLARI, YUK, EVRAK, ISLER, SERBEST, OLAY, OLAY_HAVUZ, VARIS, ACILIR, DUZEY } from '../../veri/oyun.mjs';
+import { YER, MOD, ARAC, ARACLARI, YUK, EVRAK, ISLER, SERBEST, OLAY, OLAY_HAVUZ, VARIS, HASAR, DENIZ_SEKLI, ACILIR, DUZEY } from '../../veri/oyun.mjs';
 import { YOL } from '../../veri/oyun-yol.gen.mjs';
 import { kontrol } from '../../veri/konu.mjs';
 import { sayi } from './metin.js';
@@ -26,11 +26,17 @@ export const SABIT = { depo: 180, musavir: 150 };
 /** Bu iş bu yoldan gidebilir mi: '' ya da nedeni */
 export function yolEngel(is, mod) {
   const y = YUK[is.yuk], Y = yolu(is);
+  const kapali = YER[is.v].yok?.[mod] || YER[is.n].yok?.[mod]; if (kapali) return kapali;
   if (!Y[mod]) return mod === 'deniz' ? `${YER[is.v].ulke} denize kıyısı olmayan bir ülke; gemi oraya kadar gitmez.` : `Bu iki yer arasında ${MOD[mod].ad.toLocaleLowerCase('tr')} bağlantısı yok.`;
   if (y.tek && y.tek[1] > 3.15 && mod === 'demir') return `Yük ${metre(y.tek[1])} m eninde. Trenin geçebileceği genişlik 3,15 m; tünele ve perona çarpar.`;
+  if (y.un && mod === 'hava') return 'Varil dolusu alevlenir sıvı yolcu uçağına alınmaz; bu hatta kargo uçağı da çalışmıyor.';
   if (y.tek && y.tek[2] > 3 && mod === 'hava') return `Yük ${metre(y.tek[2])} m yüksekliğinde. Kargo uçağının kapısından geçmez.`;
   return '';
 }
+/** Bu yolda geçerli teslim şekli: deniz kuralları (FOB, CFR, CIF) öteki yollarda karşılığına döner */
+export const teslimi = (is, mod) => (mod && mod !== 'deniz' && DENIZ_SEKLI[is.teslim]) || is.teslim;
+/** "FOB Samsun", "CPT Almatı" */
+export const teslimYaz = (is, mod) => { const t = teslimi(is, mod); return t ? `${t}\u00a0${YER[['FOB', 'FCA', 'EXW'].includes(t) ? is.n : is.v].ad}` : ''; };
 /** Ana taşıma ücreti (€). arac verilmezse uyan en ucuz araçla */
 export function navlun(is, mod, arac) {
   const Y = yolu(is)[mod], y = YUK[is.yuk]; if (!Y) return Infinity;
@@ -54,7 +60,7 @@ export function aracUyar(is, mod, k) {
   if (mod === 'hava') {
     if (y.isi && !a.soguk) return olmaz(`Yük ${derece(y.isi)} derecede kalmalı. Bu ambalaj soğutmaz, uçak pistte beklerken balık çözülür.`);
     if (a.soguk && !y.isi) return olmaz('Yükünüz soğuk istemiyor. Bu konteynerin kirası boşa gider.');
-    if (y.kap === 1) { if (k === 'karton') return olmaz(`${kg(y.kg)} ağırlığında çelik parça kartonu patlatır.`); if (k === 'sandik0') return olmaz('İhracatta kullanılan ahşap ambalaj ısıl işlem görmüş ve ISPM 15 damgalı olmalı. Damgasız sandığı varışta geri çevirirler.'); if (k === 'palet') return olmaz('Palet ve ağ uçağa ait. Parçanın önce kendi ambalajı olmalı.'); return { ok: 'iyi', neden: 'Isıl işlem görmüş, damgalı sandık. İçindeki parça sabitlenmiş, forklift altından girebiliyor.' }; }
+    if (y.kap === 1) { if (k === 'karton') return olmaz(`${kg(y.kg)} ağırlığında tek parça, kartonun dibini patlatır.`); if (k === 'sandik0') return olmaz('İhracatta kullanılan ahşap ambalaj ısıl işlem görmüş ve ISPM 15 damgalı olmalı. Damgasız sandığı varışta geri çevirirler.'); if (k === 'palet') return olmaz('Palet ve ağ uçağa ait. Parçanın önce kendi ambalajı olmalı.'); return { ok: 'iyi', neden: 'Isıl işlem görmüş, damgalı sandık. İçindeki parça sabitlenmiş, forklift altından girebiliyor.' }; }
     if (k !== 'palet' && !a.soguk) return olmaz(`${sayi(y.kap)} ${y.birim} için tek tek ambalaj olmaz. Koliler hava kargo paletine dizilip ağla bağlanır.`);
     return { ok: 'iyi', neden: 'Koliler palete dizildi, ağla bağlandı. Uçağın zemindeki kilitlerine oturur.' };
   }
@@ -83,36 +89,36 @@ export const uyanlar = (is, mod) => ARACLARI[mod].map((k) => [k, aracUyar(is, mo
 /* ---------- evrak ---------- */
 
 export const TASIMA = { kara: 'cmr', demir: 'cim', hava: 'awb' }; // deniz yolunda konşimento yüklemeden sonra çıkar
-const yonu = (is) => YER[is.ithalat ? is.n : is.v];
+const yonu = (is) => YER[is.ithalat ? is.n : is.v], ortakTransit = (k) => k.grup === 'ab' || !!k.transit;
 /** Gümrükte istenen belgeler */
 export function gerekli(is, mod) {
   const y = YUK[is.yuk], k = yonu(is), T = is.ithalat ? { ...TASIMA, deniz: 'konsimento' }[mod] : TASIMA[mod];
   if (y.gecici) return ['ata', ...(T ? [T] : [])];
-  return ['fatura', 'ceki', mense(is), ...(T ? [T] : []), ...(mod === 'kara' && k.grup === 'dis' ? ['tir'] : []), ...(y.tur === 'hayvansal' ? ['saglik'] : []), ...(y.un ? ['tehlike', ...(mod === 'deniz' ? ['istif'] : [])] : []), ...(mod === 'kara' && y.tek && y.tek[1] > 2.55 ? ['izin'] : [])];
+  return ['fatura', 'ceki', mense(is), ...(T ? [T] : []), ...(mod === 'kara' && !ortakTransit(k) ? ['tir'] : []), ...(y.tur === 'hayvansal' ? ['saglik'] : []), ...(y.un ? ['tehlike', ...(mod === 'deniz' ? ['istif'] : [])] : []), ...(mod === 'kara' && y.tek && y.tek[1] > 2.55 ? ['izin'] : [])];
 }
 /** Vergi ve menşe için hangi belge: AB'ye sanayi ve işlenmiş tarım ürünü A.TR, tarım ürünü EUR.1; anlaşmalı ülkeye EUR.1; ötekilere menşe şahadetnamesi */
 export function mense(is) { const g = yonu(is).grup, t = YUK[is.yuk].tur; return is.ithalat ? 'mense' : g === 'ab' ? (t === 'sanayi' || t === 'islenmis' ? 'atr' : 'eur1') : g === 'sta' ? 'eur1' : 'mense'; }
 
 /** Gereksiz ya da yanlış belgeyi memur neden geri verir */
 export function iade(is, mod, b) {
-  const y = YUK[is.yuk], k = yonu(is), ad = y.kisa, ile = MOD[mod].ile, tarim = y.tur === 'tarim' || y.tur === 'hayvansal';
+  const y = YUK[is.yuk], k = yonu(is), ad = y.kisa, ile = `${MOD[mod].ile} ${is.ithalat ? 'geldi' : 'gidiyor'}`, tarim = y.tur === 'tarim' || y.tur === 'hayvansal';
   switch (b) {
     case 'atr': return is.ithalat ? `Mal ${k.ulke} çıkışlı. A.TR yalnız Türkiye ile Avrupa Birliği arasında kullanılır.` : y.gecici ? 'Bu mal satılmıyor, geri dönecek. Dolaşım belgesi yerine karne kullanılır.' : k.grup !== 'ab' ? `A.TR yalnız Avrupa Birliği ile ticarette kullanılır. ${k.ulke} gümrük birliğinde değil.` : tarim ? `${ad} tarım ürünü. A.TR sanayi ürünü ile işlenmiş tarım ürünü içindir; tarım ürünü AB’ye EUR.1 ile gider.` : '';
     case 'eur1': return is.ithalat ? `Bizim EUR.1’imiz ihracatta kullanılır. ${k.ulke} ile bu belgenin geçtiği bir anlaşma yok.` : y.gecici ? 'Satış yok ki vergi indirimi olsun. Mal geri dönecek.' : k.grup === 'ab' ? `${ad} AB’ye A.TR ile gider. EUR.1, AB’ye giden tarım ve kömür-çelik ürünleri içindir.` : `EUR.1, serbest ticaret anlaşmamız olan ülkelerde geçer. ${k.ulke} bunlardan biri değil.`;
     case 'mense': return y.gecici ? 'Karnedeki eşya listesi yeter, menşe şahadetnamesi istemiyorum.' : k.grup === 'ab' && !tarim ? 'AB’de vergiyi düşüren belge A.TR’dir. Menşe şahadetnamesi bu işi görmez.' : 'EUR.1 menşeyi zaten kanıtlıyor ve vergi indirimi sağlıyor. Menşe şahadetnamesi onun yerini tutmaz.';
-    case 'cmr': return `CMR uluslararası kara taşımasının senedidir. Bu yük ${ile} gidiyor.`;
-    case 'cim': return `CIM/SMGS demir yolu taşımasının senedidir. Bu yük ${ile} gidiyor.`;
-    case 'awb': return `Hava konşimentosu uçak yükü içindir. Bu yük ${ile} gidiyor.`;
-    case 'konsimento': return mod === 'deniz' ? 'Konşimentoyu, yük gemiye bindikten sonra acente düzenler. Yük daha rıhtımda, bu belge nasıl çıktı?' : `Konşimento deniz taşımasının senedidir. Bu yük ${ile} gidiyor.`;
-    case 'ordino': return is.ithalat ? 'Ordinoyu ben istemem. Onu acenteden alır, konteyneri çekerken limana verirsiniz.' : 'Ordino varış limanında malı çekerken gerekir. İhracatta işi yok.';
-    case 'tir': return mod === 'kara' ? 'Bu güzergâhta transit, ortak transit beyannamesiyle yürüyor. Karneye gerek yok.' : `TIR karnesi mühürlü kara taşıtı içindir. Bu yük ${ile} gidiyor.`;
+    case 'cmr': return `CMR uluslararası kara taşımasının senedidir. Bu yük ${ile}.`;
+    case 'cim': return `CIM/SMGS demir yolu taşımasının senedidir. Bu yük ${ile}.`;
+    case 'awb': return `Hava konşimentosu uçak yükü içindir. Bu yük ${ile}.`;
+    case 'konsimento': return mod === 'deniz' ? 'Konşimentoyu, yük gemiye bindikten sonra acente düzenler. Yük daha rıhtımda, bu belge nasıl çıktı?' : `Konşimento deniz taşımasının senedidir. Bu yük ${ile}.`;
+    case 'ordino': return is.ithalat ? (mod === 'deniz' ? 'Ordinoyu ben istemem. Onu acenteden alır, konteyneri çekerken limana verirsiniz.' : 'Ordinoyu ben istemem. Onu taşıyanın acentesi düzenler, malı teslim alırken gösterirsiniz.') : 'Ordino varışta malı çekerken gerekir. İhracatta işi yok.';
+    case 'tir': return mod === 'kara' ? 'Bu güzergâhta transit, ortak transit beyannamesiyle yürüyor. Karneye gerek yok.' : `TIR karnesi mühürlü kara taşıtı içindir. Bu yük ${ile}.`;
     case 'ata': return is.ithalat ? 'ATA karnesi geri dönecek eşya içindir. Bu malı satın aldınız.' : 'ATA karnesi geri dönecek eşya içindir: fuar malı, numune, mesleki alet. Bu mal satıldı, dönmeyecek.';
     case 'fatura': return 'Ortada satış yok ki satış faturası olsun. Eşyanın değeri karnenin listesinde yazıyor.';
     case 'ceki': return 'Karnenin genel listesi çeki listesinin yerini tutuyor.';
     case 'proforma': return 'Proforma bir tekliftir, satışı göstermez. Ben kesin faturayı isterim.';
     case 'saglik': return `Bu sertifika hayvansal ürünler için. ${ad} için gerekmez.`;
     case 'bitki': return `Bu sertifika taze meyve, sebze ve bitki için. ${ad} için gerekmez.`;
-    case 'tehlike': return 'Yükünüz tehlikeli madde değil. Bu beyan limanı ayağa kaldırır.';
+    case 'tehlike': return 'Yükünüz tehlikeli madde değil. Bu beyan boşuna alarm verir.';
     case 'izin': return 'Yükünüz ölçü sınırlarının içinde, özel izin gerekmez.';
     default: return 'Bu belge bu sevkiyatta gerekmiyor.';
   }
@@ -120,7 +126,7 @@ export function iade(is, mod, b) {
 /** Eksik belge için memurun ipucu: adını söylemez, ne aradığını söyler */
 export function ipucu(is, mod, b) {
   const y = YUK[is.yuk], k = yonu(is);
-  return { fatura: 'Malın bedelini ve teslim şeklini nereden göreceğim?', ceki: `Kaç ${y.birim} var, kaç kilo? Bunu gösteren liste yok.`, atr: 'Mal AB’ye vergisiz girecek. Serbest dolaşımda olduğunu gösteren belge nerede?', eur1: k.grup === 'ab' ? `${y.kisa} tarım ürünü. AB’deki alıcının vergi indirimi alması için menşeini kanıtlayan bir belge gerekir.` : `${k.ulke} ile serbest ticaret anlaşmamız var. İndirimden yararlanacak belge eksik.`, mense: is.ithalat ? 'Malın nerede üretildiğini gösteren, oradaki odanın onayladığı belge eksik.' : 'Malın nerede üretildiğini gösteren, odanın onayladığı belge eksik.', cmr: 'Kara yoluyla gidiyorsunuz. Taşımacının imzaladığı senet nerede?', cim: 'Trenin taşıma senedi eksik.', awb: 'Uçağın taşıma senedi eksik.', konsimento: 'Malın size ait olduğunu gösteren deniz taşıma senedi nerede?', tir: 'Birkaç ülkeden geçeceksiniz. Oralardaki vergiyi teminat altına alan karne nerede?', saglik: 'Bu bir gıda. İnsan tüketimine uygun olduğunu kim onayladı?', tehlike: `Üstünde ${y.un} yazıyor. Tehlike sınıfını ve acil durum telefonunu gösteren beyan nerede?`, istif: 'Tehlikeli yükün konteynere kurallara uygun dizildiğini kim imzaladı?', izin: `${y.tek ? metre(y.tek[1]) : ''} metre eninde yükle bu yola çıkmanız için bir izin gerekir.`, ata: 'Mal geri dönecekse vergisiz girip çıkmasını sağlayan bir karne olmalı.' }[b];
+  return { fatura: 'Malın bedelini ve teslim şeklini nereden göreceğim?', ceki: `Kaç ${y.birim} var, kaç kilo? Bunu gösteren liste yok.`, atr: 'Mal AB’ye vergisiz girecek. Serbest dolaşımda olduğunu gösteren belge nerede?', eur1: k.grup === 'ab' ? `${y.kisa} tarım ürünü. AB’deki alıcının vergi indirimi alması için menşeini kanıtlayan bir belge gerekir.` : `${k.ulke} ile serbest ticaret anlaşmamız var. İndirimden yararlanacak belge eksik.`, mense: is.ithalat ? 'Malın nerede üretildiğini gösteren, oradaki odanın onayladığı belge eksik.' : 'Malın nerede üretildiğini gösteren, odanın onayladığı belge eksik.', cmr: `Kara yoluyla ${is.ithalat ? 'geldiniz' : 'gidiyorsunuz'}. Taşımacının imzaladığı senet nerede?`, cim: 'Trenin taşıma senedi eksik.', awb: 'Uçağın taşıma senedi eksik.', konsimento: 'Malın size ait olduğunu gösteren deniz taşıma senedi nerede?', tir: `Birkaç ülkeden ${is.ithalat ? 'geçtiniz' : 'geçeceksiniz'}. Oralardaki vergiyi teminat altına alan karne nerede?`, saglik: 'Bu bir gıda. İnsan tüketimine uygun olduğunu kim onayladı?', tehlike: `Üstünde ${y.un} yazıyor. Tehlike sınıfını ve acil durum telefonunu gösteren beyan nerede?`, istif: 'Tehlikeli yükün konteynere kurallara uygun dizildiğini kim imzaladı?', izin: `${y.tek ? metre(y.tek[1]) : ''} metre eninde yükle bu yola çıkmanız için bir izin gerekir.`, ata: 'Mal geri dönecekse vergisiz girip çıkmasını sağlayan bir karne olmalı.' }[b];
 }
 const CEZBEDEN = ['atr', 'eur1', 'mense', 'proforma', 'konsimento', 'cmr', 'ordino', 'ata', 'awb', 'tir', 'cim', 'bitki', 'saglik', 'fatura', 'ceki'];
 /** Evrak çantası: gerekenler ile akla yatkın yanlışlar, karışık sırada */
@@ -139,7 +145,7 @@ export const birimNo = (is, sira, arac) => { if (!ARAC[arac]?.kod) return plaka;
 const basamakBoz = (s) => { const R = [...s].map((c, i) => [c, i]).filter(([c]) => /\d/.test(c)); for (let i = R.length - 2; i >= 0; i--) if (R[i][0] !== R[i + 1][0] && !(R[i + 1][0] === '0' && i === 0)) { const d = [...s]; [d[R[i][1]], d[R[i + 1][1]]] = [d[R[i + 1][1]], d[R[i][1]]]; return d.join(''); } return s.replace(/0/, '1'); };
 /** Doğru bilgiler ve bir belgede yanlış yazılan: {belge, alan, yanlis} */
 export function bilgiler(is, mod, arac, sira, sirket) {
-  const y = YUK[is.yuk], n = YER[is.n], v = YER[is.v], B = { kap: `${sayi(y.kap)} ${y.birim}`, kg: kg(y.kg), birim: birimNo(is, sira, arac), varis: `${v.ad}, ${v.ulke}`, cikis: `${n.ad}, ${n.ulke}`, mal: y.ad, m3: m3(y.m3), un: y.un ? `${y.un}, sınıf ${y.sinif}` : '', teslim: is.teslim ? `${is.teslim} ${['FOB', 'FCA', 'EXW'].includes(is.teslim) ? n.ad : v.ad}` : '', sirket,
+  const y = YUK[is.yuk], n = YER[is.n], v = YER[is.v], B = { kap: `${sayi(y.kap)} ${y.birim}`, kg: kg(y.kg), birim: birimNo(is, sira, arac), varis: `${v.ad}, ${v.ulke}`, cikis: `${n.ad}, ${n.ulke}`, mal: y.ad, m3: m3(y.m3), un: y.un ? `${y.un}, sınıf ${y.sinif}` : '', teslim: teslimYaz(is, mod), sirket,
     taraf: `${n.ad} → ${v.ad}`, taraf1: is.musteri, mensei: is.ithalat ? n.ulke : 'Türkiye', kapkg: `${sayi(y.kap)} ${y.birim}, ${kg(y.kg)}`, isi: y.isi ? `${derece(y.isi)} °C` : '', en: y.tek ? `${metre(y.tek[1])} m` : '', boyu: y.tek ? `${metre(0.9 + y.tek[2])} m` : '', yon: `${n.ad} – ${v.ad}` };
   const g = gerekli(is, mod), h = is.hata && g.includes(is.hata[0]) ? is.hata : null;
   return { B, hata: h ? { belge: h[0], alan: h[1], yanlis: basamakBoz(B[h[1]]) } : null };
@@ -183,8 +189,8 @@ export function talimat(is, mod, arac) {
     { y: 'Bu yüzü yukarı', e: 'yukari', iyi: 2, s: 'Dolap yatırılırsa kompresördeki yağ boruya kaçar. Hep dik durmalı.' }, { y: 'Kuru tutun', e: 'semsiye', iyi: 0, s: 'Bu da doğru bir işaret ama dolabı bozan ıslanmak değil, yatmaktır. Ekibi uyardım.' }, { y: 'İstif sınırı', e: 'istif', iyi: 0, s: 'Kaç kat dizileceğini söyler. Asıl tehlike yatırılması. Ekibi uyardım.' }] });
   if (y.kirilir) L.push({ k: 'isaret', ad: 'Koli işareti', soru: 'Cam eşya kolisinde hangi işaret olmalı?', gor: 'isaret', secenek: [
     { y: 'Kuru tutun', e: 'semsiye', iyi: 0, s: 'Cam sudan korkmaz, darbeden korkar. Kadeh işaretiyle değiştirdim.' }, { y: 'Kırılacak eşya', e: 'kadeh', iyi: 2, s: 'Kadeh işareti: dikkatli taşıyın.' }, { y: 'İstif sınırı', e: 'istif', iyi: 0, s: 'Kaç kat dizileceğini söyler. Kırılacak eşyanın işareti kadehtir, ekledim.' }] });
-  if (y.nem && a.kod) L.push({ k: 'nem', ad: 'Nem', soru: 'Konteyner sıcak denizden soğuğa geçerken tavanı terler. Fındığı nasıl korursunuz?', secenek: [
-    { y: 'Tavana ve yanlara nem tutucu torba astırırım.', iyi: 2, s: 'Torbalar yol boyunca havadaki nemi çeker.' }, { y: 'Vakumlu koliye nem işlemez, bir şey yapmam.', iyi: 0, s: 'Vakum fındığı korur ama ıslanan karton çöker, koliler devrilir. Torba astırdım.' }, { y: 'Kapıyı aralık bıraktırırım, hava alsın.', iyi: 0, s: 'Kapısı açık konteyner mühürlenmez, gemiye alınmaz. Kapattırıp torba astırdım.' }] });
+  if (y.nem && a.kod) L.push({ k: 'nem', ad: 'Nem', soru: `${mod === 'demir' ? 'Konteyner gündüz ısınıp gece soğurken' : 'Konteyner sıcak denizden soğuğa geçerken'} tavanı terler. Fındığı nasıl korursunuz?`, secenek: [
+    { y: 'Tavana ve yanlara nem tutucu torba astırırım.', iyi: 2, s: 'Torbalar yol boyunca havadaki nemi çeker.' }, { y: 'Vakumlu koliye nem işlemez, bir şey yapmam.', iyi: 0, s: 'Vakum fındığı korur ama ıslanan karton çöker, koliler devrilir. Torba astırdım.' }, { y: 'Kapıyı aralık bıraktırırım, hava alsın.', iyi: 0, s: `Kapısı açık konteyner mühürlenmez, ${mod === 'demir' ? 'trene' : 'gemiye'} alınmaz. Kapattırıp torba astırdım.` }] });
   if (y.tek && y.tek[1] > 2.34) L.push({ k: 'bag', ad: 'Sabitleme', soru: '28 tonluk makine tabana nasıl bağlansın?', secenek: [
     { y: 'Zincir ve gergiyle, altına kaymaz mat serilerek.', iyi: 2, s: 'Fren anında yük öne doğru ağırlığının yüzde sekseni kadar bir kuvvetle kayar. Zincir bunu karşılar.' }, { y: 'Dört köşeden halatla.', iyi: 0, s: 'Halat gerilir ve uzar, makine ilk frende oynar. Zincirle bağlattım.' }, { y: 'Ağır zaten, kendi yerinde durur.', iyi: 0, s: 'Ağırlık arttıkça frende iten kuvvet de artar. Zincirle bağlattım.' }] });
   if (arac === 'tente') L.push({ k: 'muhur', ad: 'Mühür', soru: 'Tenteli dorse gümrükte nasıl mühürlenir?', secenek: [
@@ -198,15 +204,27 @@ export function talimat(is, mod, arac) {
 
 /* ---------- olaylar, varış ---------- */
 
+const COK = { koli: 'koliler', varil: 'variller', sandık: 'sandıklar', parça: 'parçalar' };
+/** Süslü ayraçları doldurur; bilinmeyeni olduğu gibi bırakır */
+const doldur = (s, D) => s.replace(/\{(\w+)\}/g, (h, k) => D[k] ?? h);
 /** Bu işte bu yolda ne olacak: yolda, muayenede ya da varışta */
 export function olayi(is, mod) {
-  const k = mod === is.mod || OLAY[is.olay].an !== 'yol' ? is.olay : OLAY_HAVUZ[mod][0], o = OLAY[k], Y = yolu(is)[mod], uzar = Y.kapali ? Math.round(Y.kapali - Y.gun) : 19;
-  const g = (x) => (x === 'uzar' ? uzar : x === 'uzar2' ? uzar + 9 : x || 0);
-  return { ...o, k, metin: o.metin.replace('{uzar}', sayi(uzar)), secenek: o.secenek.map((s) => ({ ...s, gun: g(s.gun), para: s.para || 0 })) };
+  const k = mod === is.mod || OLAY[is.olay].an !== 'yol' ? is.olay : OLAY_HAVUZ[mod][0], o = OLAY[k], Y = yolu(is)[mod], y = YUK[is.yuk], uzar = Y.kapali ? Math.round(Y.kapali - Y.gun) : 19;
+  const g = (x) => (x === 'uzar' ? uzar : x === 'uzar2' ? uzar + 9 : x || 0), B = { uzar: sayi(uzar), e: YER[is.v].e, kg: kg(y.kg), birim: y.birim, Kaplar: bas(COK[y.birim]), sonuc: is.sonuc ? ` ${is.sonuc}` : '', ...o.yol?.[mod] }, d = (s) => doldur(s, B);
+  return { ...o, k, metin: d(o.metin), secenek: o.secenek.map((s) => ({ ...s, y: d(s.y), s: d(s.s), gun: g(s.gun), para: s.para || 0 })) };
 }
 /** Sorunun seçenekleri her işte başka sırada: [ilk sıradaki yeri, seçenek] */
 export const karistir = (L, tohum) => { const r = rast(tohum), S = L.map((s, i) => ({ ...s, i })); for (let i = S.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [S[i], S[j]] = [S[j], S[i]]; } return S; };
-export const varisi = (is) => { const v = VARIS[is.varis || is.teslim], n = YER[is.n], d = is.varis || is.teslim === 'FOB' ? n.ad : n.d, y = (s) => s.replace('{yer}', d); return { ...v, soru: y(v.soru), secenek: v.secenek.map((s) => ({ ...s, y: y(s.y) })) }; };
+/** Malın varışta görülen hasarı: gittiği yola, yolda çıkan olaya ve yüke göre bir cümle */
+export function hasar(is, mod, olay) {
+  const y = YUK[is.yuk], tek = y.kap === 1, k = olay === 'firtina' && y.birim !== 'varil' ? 'firtina' : olay === 'ray' ? 'ray' : mod;
+  return doldur(HASAR[k], { ezik: tek ? (y.birim === 'sandık' ? 'sandığın bir köşesi kırılmış' : 'kapağı ezilmiş') : `birkaç ${y.birim} ezilmiş`, islak: tek ? `${y.birim} ıslanmış` : `birkaç ${y.birim} ıslanmış` });
+}
+/** Varışta sorulan soru. Teslim şekli yola göre değişmişse yeni şekil sorulur */
+export function varisi(is, mod = is.mod, olay = '', tohum = 0) {
+  const t = teslimi(is, mod), n = YER[is.n], v = VARIS[is.varis === 'karne' || (is.varis && mod === 'deniz') ? is.varis : t === 'FCA' && (t !== is.teslim || tohum % 2) ? 'FCA_risk' : t], d = (s) => doldur(s, { yer: n.ad, yerde: n.d, hasar: hasar(is, mod, olay) });
+  return { ...v, metin: d(v.metin), soru: d(v.soru), secenek: v.secenek.map((s) => ({ ...s, y: d(s.y) })) };
+}
 
 /* ---------- puan ---------- */
 
@@ -233,7 +251,7 @@ export function serbest(tohum) {
     const is = { kimlik: `s${tohum}`, serbest: true, yuk, n: 'samsun', v, musteri: `${YER[v].d}ki alıcı` }, S = yollar(is).filter((s) => !s.engel); if (S.length < 2) continue;
     const acil = y.kap === 1 || r() < 0.3, P = [...S].sort((p, q) => p.para - q.para), H = [...S].filter((s) => s.mod !== 'hava' || y.kap === 1).sort((p, q) => p.gun - q.gun), sec = acil ? H[0] : P[0]; if (!sec) continue;
     is.mod = sec.mod; is.sure = Math.max(2, Math.ceil(sec.gun + (acil ? 0.9 : Math.max(2.5, sec.gun * 0.25)))); is.gelir = Math.ceil((sec.para + SABIT.depo + SABIT.musavir) * (1.28 + r() * 0.12) / 50) * 50 + 250;
-    is.teslim = sec.mod === 'deniz' ? al(['FOB', 'CFR', 'CIF']) : al(['FCA', 'CPT', 'CIP', 'DAP', 'DDP']); is.olay = OLAY_HAVUZ[sec.mod][0]; if (sec.mod === 'kara' && g === 'ab') is.olay = r() < 0.5 ? 'kuyruk' : 'sofor'; if (sec.mod === 'demir' && g === 'dis') is.olay = 'ray'; if (y.isi && sec.mod === 'deniz') is.olay = 'isi'; if (sec.mod === 'hava') is.olay = r() < 0.5 ? 'yer' : 'sis';
+    is.teslim = sec.mod === 'deniz' ? al(['FOB', 'CFR', 'CIF']) : al(['FCA', 'CPT', 'CIP', 'DAP', 'DDP']); is.olay = OLAY_HAVUZ[sec.mod][0]; if (sec.mod === 'kara' && g === 'ab') is.olay = r() < 0.5 && v !== 'kostence' ? 'kuyruk' : 'sofor'; /* Köstence’ye Trieste’den gidilmez */ if (sec.mod === 'demir' && g === 'dis') is.olay = 'ray'; if (y.isi && sec.mod === 'deniz') is.olay = 'isi'; if (sec.mod === 'hava') is.olay = r() < 0.5 ? 'yer' : 'sis';
     const G = gerekli(is, sec.mod).filter((b) => ALANLAR[b].some(([, a]) => a === 'kap' || a === 'kg')); if (r() < 0.7) { const b = al(G); is.hata = [b, ALANLAR[b].some(([, a]) => a === 'kg') && r() < 0.5 ? 'kg' : ALANLAR[b].some(([, a]) => a === 'kap') && y.kap > 9 ? 'kap' : 'kg']; if (!ALANLAR[b].some(([, a]) => a === is.hata[1])) delete is.hata; }
     is.kapi = [y.tur === 'hayvansal' ? 'BALIK HALİ' : 'TESLİMAT DEPOSU', 'depo', '#1f63a8']; is.ad = `${y.kisa}, ${YER[v].ad}`; is.mektup = `${sayi(y.kap)} ${y.birim} ${y.ad}, ${kg(y.kg)}, ${m3(y.m3)}. ${bas(gunYaz(is.sure))} içinde ${YER[v].e} varmalı. ${acil ? 'Alıcı bekliyor, gecikme olmasın.' : 'Süre rahat, navlun uygun olsun.'}`;
     return is;

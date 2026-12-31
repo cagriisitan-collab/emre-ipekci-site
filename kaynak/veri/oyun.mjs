@@ -2,7 +2,7 @@
 // Hangi belgenin gerektiği, hangi aracın uyduğu, masraf ve puan burada yazmaz; js/parca/oyun-kural.js hesaplar.
 // Yolların uzunluğu, süresi ve salımı rota hesabından gelir: derle.mjs → veri/oyun-yol.gen.mjs
 
-/** grup: ab gümrük birliği, sta serbest ticaret anlaşması (EUR.1), dis öteki ülkeler. e: "…’ya", d: "…’da" */
+/** grup: ab gümrük birliği, sta serbest ticaret anlaşması (EUR.1), dis öteki ülkeler. e: "…’ya", d: "…’da". transit: AB dışında olup ortak transit sözleşmesine taraf; yok: haritada yol çıksa da kullanılmayan taşıma yolları ve nedeni */
 export const YER = {
   samsun: { ad: 'Samsun', ulke: 'Türkiye', cc: 'TR', y: 41.29, x: 36.34, grup: 'tr', e: 'Samsun’a', d: 'Samsun’da' },
   hamburg: { ad: 'Hamburg', ulke: 'Almanya', cc: 'DE', y: 53.55, x: 9.99, grup: 'ab', e: 'Hamburg’a', d: 'Hamburg’da' },
@@ -19,9 +19,9 @@ export const YER = {
   milano: { ad: 'Milano', ulke: 'İtalya', cc: 'IT', y: 45.46, x: 9.19, grup: 'ab', e: 'Milano’ya', d: 'Milano’da' },
   varsova: { ad: 'Varşova', ulke: 'Polonya', cc: 'PL', y: 52.23, x: 21.01, grup: 'ab', e: 'Varşova’ya', d: 'Varşova’da' },
   barselona: { ad: 'Barselona', ulke: 'İspanya', cc: 'ES', y: 41.39, x: 2.17, grup: 'ab', e: 'Barselona’ya', d: 'Barselona’da' },
-  belgrad: { ad: 'Belgrad', ulke: 'Sırbistan', cc: 'RS', y: 44.79, x: 20.45, grup: 'sta', e: 'Belgrad’a', d: 'Belgrad’da' },
-  kazablanka: { ad: 'Kazablanka', ulke: 'Fas', cc: 'MA', y: 33.57, x: -7.59, grup: 'sta', e: 'Kazablanka’ya', d: 'Kazablanka’da' },
-  iskenderiye: { ad: 'İskenderiye', ulke: 'Mısır', cc: 'EG', y: 31.2, x: 29.92, grup: 'sta', e: 'İskenderiye’ye', d: 'İskenderiye’de' },
+  belgrad: { ad: 'Belgrad', ulke: 'Sırbistan', cc: 'RS', y: 44.79, x: 20.45, grup: 'sta', transit: true, e: 'Belgrad’a', d: 'Belgrad’da' },
+  kazablanka: { ad: 'Kazablanka', ulke: 'Fas', cc: 'MA', y: 33.57, x: -7.59, grup: 'sta', e: 'Kazablanka’ya', d: 'Kazablanka’da', yok: { demir: 'Raylar İspanya’da biter, Fas’a tren geçmez.' } },
+  iskenderiye: { ad: 'İskenderiye', ulke: 'Mısır', cc: 'EG', y: 31.2, x: 29.92, grup: 'sta', e: 'İskenderiye’ye', d: 'İskenderiye’de', yok: { demir: 'Mısır’a kadar kesintisiz ray yok.', kara: 'Mısır’a kara yoluyla gidecek bir taşımacı bulamadınız.' } },
   newyork: { ad: 'New York', ulke: 'ABD', cc: 'US', y: 40.71, x: -74.01, grup: 'dis', e: 'New York’a', d: 'New York’ta' },
 };
 
@@ -103,7 +103,7 @@ export const ISLER = [
     mektup: 'Merhaba, Çarşamba’dan 17,5 ton kavrulmuş fındık aldık. Mal vakumlu kolilerde, deponuza teslim edildi. Yirmi gün içinde Hamburg’daki fabrikamızda olsun. Stokumuz var, acelemiz yok; navlunun düşük kalması bizim için daha önemli.' },
   { kimlik: 'tisort', ad: 'Raflar boş kalmasın', yuk: 'tisort', n: 'samsun', v: 'munih', teslim: 'DAP', sure: 7, gelir: 4700, mod: 'kara', olay: 'kuyruk', hata: ['ceki', 'kg'], musteri: 'Münih’teki giyim zinciri', kapi: ['GİYİM DEPOSU', 'magaza', '#1f63a8'],
     mektup: 'Yaz koleksiyonundan 600 koli tişört hazır. Mağazalarımız açılışı ilan etti. Mal yedi gün içinde Münih’teki depoda olmazsa raflar boş kalır.' },
-  { kimlik: 'disli', ad: 'Fabrika durdu', yuk: 'disli', n: 'samsun', v: 'stuttgart', teslim: 'CIP', sure: 2, gelir: 1900, mod: 'hava', olay: 'yer', musteri: 'Stuttgart’taki otomotiv fabrikası', kapi: ['OTOMOTİV FABRİKASI', 'fabrika', '#14606b'],
+  { kimlik: 'disli', ad: 'Fabrika durdu', yuk: 'disli', n: 'samsun', v: 'stuttgart', teslim: 'CIP', sure: 2, gelir: 1900, mod: 'hava', olay: 'yer', sonuc: 'Üretim öğleden sonra başladı.', musteri: 'Stuttgart’taki otomotiv fabrikası', kapi: ['OTOMOTİV FABRİKASI', 'fabrika', '#14606b'],
     mektup: 'Presin dişlisi kırıldı, baskı hattı durdu. Her saat para kaybediyoruz. Yedek parça Samsun’daki tedarikçimizde, tek sandık. İki gün içinde Stuttgart’ta lazım.' },
   { kimlik: 'buzdolabi', ad: 'Buzdolapları ayakta gitsin', yuk: 'buzdolabi', n: 'samsun', v: 'almati', teslim: 'CPT', sure: 16, gelir: 5200, mod: 'demir', olay: 'ray', hata: ['mense', 'kap'], musteri: 'Almatı’daki beyaz eşya mağazası', kapi: ['BEYAZ EŞYA', 'magaza', '#17808a'],
     mektup: 'Almatı’daki mağazamıza 64 buzdolabı göndereceğiz. On altı günümüz var. Kolilerin üstündeki işaretlere lütfen dikkat edin, geçen sefer yan yatırmışlardı.' },
@@ -130,11 +130,12 @@ export const SERBEST = {
 /**
  * Yolda çıkan olaylar. an: yol | muayene | varis. iyi: 2 doğru, 1 olur, 0 yanlış; gun ve para eklenir.
  * kim: konuşan (depocu, memur, kaptan, sofor, makinist, acente, musteri, polis)
+ * Süslü ayraçlar işe göre dolar (oyun-kural.js olayi): {e} varış yeri, {kg} ağırlık, {birim} koli, {Kaplar} Koliler, {sonuc} işin sonucu; yol: taşıma yoluna göre değişen sözler
  */
 export const OLAY = {
   firtina: { an: 'yol', kim: 'kaptan', ad: 'Fırtına', gor: 'firtina', metin: 'Yolumuzun üstünde fırtına var. İki gün korunaklı suda bekleyeceğiz.', soru: 'Ne yaparsınız?', secenek: [
-    { y: 'Müşteriyi hemen arar, yeni varış gününü söylerim.', iyi: 2, gun: 2, s: 'Müşteri üretim planını iki gün kaydırdı, haber verdiğiniz için teşekkür etti.' },
-    { y: 'Varınca söylerim, belki farkı kapatır.', iyi: 0, gun: 2, para: -250, s: 'Müşteri gecikmeyi limandan öğrendi. Fabrikadaki vardiya boş bekledi, bunu faturadan kesti.' },
+    { y: 'Müşteriyi hemen arar, yeni varış gününü söylerim.', iyi: 2, gun: 2, s: 'Müşteri planını iki gün kaydırdı, haber verdiğiniz için teşekkür etti.' },
+    { y: 'Varınca söylerim, belki farkı kapatır.', iyi: 0, gun: 2, para: -250, s: 'Müşteri gecikmeyi limandan öğrendi. Boşaltma ekibi boşuna bekledi, parasını faturadan kesti.' },
     { y: 'Kaptana yola devam etmesini söylerim.', iyi: 0, gun: 2, s: 'Geminin emniyetine kaptan karar verir, kimse ona karışamaz. Gemi yine bekledi, müşteri de haber alamadı.' }],
     ogret: 'Gecikme olur. Müşteriye ilk haberi sizin vermeniz, gecikmenin kendisinden önemlidir.' },
   kanal: { an: 'yol', kim: 'kaptan', ad: 'Kızıldeniz kapalı', gor: 'kanal', metin: 'Babülmendep geçişe kapatıldı. Ne zaman açılacağını bilen yok. Afrika’yı dolanırsak {uzar} gün geç varırız.', soru: 'Hatta ne söylersiniz?', secenek: [
@@ -164,13 +165,13 @@ export const OLAY = {
     ogret: 'Gabari dışı yükte yol önceden gezilir: köprü, tünel, tel ve viraj ölçülür. İzin belgesinde yazmayan yola girilmez.' },
   ray: { an: 'yol', kim: 'makinist', ad: 'Ray genişliği değişiyor', gor: 'ray', metin: 'Gürcistan sınırına geldik. Bizim ray 1.435 milimetre, buradan sonrası 1.520. Vagon devam edemez.', soru: 'Yük nasıl ilerler?', secenek: [
     { y: 'Konteyner vinçle geniş hattın vagonuna aktarılır.', iyi: 2, gun: 0.3, s: 'Ahılkelek’teki terminalde konteyner yarım saatte öteki vagona geçti. Mühür açılmadı.' },
-    { y: 'Koliler elle boşaltılıp öteki vagona dizilir.', iyi: 0, gun: 2, para: -600, s: 'İki gün sürdü, dört dolap ezildi. Konteynerin asıl faydası bu işi gereksiz kılmasıdır.' },
+    { y: '{Kaplar} elle boşaltılıp öteki vagona dizilir.', iyi: 0, gun: 2, para: -600, s: 'İki gün sürdü, dört {birim} ezildi. Konteynerin asıl faydası bu işi gereksiz kılmasıdır.' },
     { y: 'Yavaş gidilirse aynı vagon devam eder.', iyi: 0, gun: 1, para: -300, s: 'Aradaki fark 85 milimetre; tekerlekler raya oturmaz. Vagon sınırda kaldı, sonra yine aktarma yapıldı.' }],
     ogret: 'Türkiye ve Avrupa’da ray açıklığı 1.435, Gürcistan’dan doğuya 1.520 milimetredir. Bakü-Tiflis-Kars hattında yük Ahılkelek’te vagon değiştirir.' },
-  yer: { an: 'yol', kim: 'acente', ad: 'Uçakta yer kalmadı', gor: 'sira', metin: 'Yolcu bavulları çok çıktı, sandığınız doğrudan uçuştan indirildi. Yarın aynı saatte yeni uçuş var.', soru: 'Ne yaparsınız?', secenek: [
-    { y: 'İstanbul aktarmalı akşam uçuşuna aldırırım.', iyi: 2, gun: 0.3, para: -180, s: 'Sandık gece İstanbul’da uçak değiştirdi, sabah Stuttgart’a indi. Üretim öğleden sonra başladı.' },
-    { y: 'Yarınki uçuşu beklerim.', iyi: 0, gun: 1, s: 'Navlun değişmedi. Fabrika bir gün daha durdu, müşteri bir daha aramadı.' },
-    { y: 'Yalnız bu sandık için kargo uçağı kiralarım.', iyi: 1, para: -9500, s: 'Parça erken vardı. 180 kiloluk sandık için koca bir uçak uçtu.' }],
+  yer: { an: 'yol', kim: 'acente', ad: 'Uçakta yer kalmadı', gor: 'sira', metin: 'Yolcu bavulları çok çıktı, yükünüz doğrudan uçuştan indirildi. Yarın aynı saatte yeni uçuş var.', soru: 'Ne yaparsınız?', secenek: [
+    { y: 'İstanbul aktarmalı akşam uçuşuna aldırırım.', iyi: 2, gun: 0.3, para: -180, s: 'Yük gece İstanbul’da uçak değiştirdi, sabah {e} indi.{sonuc}' },
+    { y: 'Yarınki uçuşu beklerim.', iyi: 0, gun: 1, s: 'Navlun değişmedi. Müşteri bir gün daha bekledi, bir daha da aramadı.' },
+    { y: 'Yalnız bu yük için kargo uçağı kiralarım.', iyi: 1, para: -9500, s: 'Yük erken vardı. {kg} için koca bir uçak uçtu.' }],
     ogret: 'Yolcu uçağının altında önce bavula yer ayrılır. Acil yükte aktarmalı ikinci uçuş baştan araştırılır.' },
   sis: { an: 'yol', kim: 'acente', ad: 'Sis', gor: 'sis', metin: 'Varış havalimanı sis yüzünden kapandı. Uçak iki saat uzaktaki havalimanına indi.', soru: 'Yükü nasıl ulaştırırsınız?', secenek: [
     { y: 'Hava yolunun kamyonuyla kara yolundan devam ettiririm.', iyi: 2, gun: 0.2, para: -160, s: 'Kamyon yükü aynı gün getirdi. Hava yolları kısa aktarmaları zaten böyle yapar.' },
@@ -182,11 +183,12 @@ export const OLAY = {
     { y: 'Tamirin bitmesini beklerim.', iyi: 0, gun: 3, s: 'Vagon üç gün sonra yola çıktı.' },
     { y: 'Konteyneri tıra yükletip kalan yolu kara yolundan giderim.', iyi: 1, gun: 0.6, para: -1300, s: 'Yük hızlandı, bütçe zorlandı.' }],
     ogret: 'Konteyner taşıttan taşıta içi açılmadan geçer. Vagon, gemi ya da tır değişir, mühür yerinde kalır.' },
-  muayene: { an: 'muayene', kim: 'memur', ad: 'Kırmızı hat', gor: 'muayene', metin: 'Kapıyı açtık: iki palet arasında boşluk var, variller bağlanmamış. Bu hâliyle gemiye binemez.', soru: 'Ne yaparsınız?', secenek: [
+  muayene: { an: 'muayene', kim: 'memur', ad: 'Kırmızı hat', gor: 'muayene', metin: 'Kapıyı açtık: iki palet arasında boşluk var, variller bağlanmamış. Bu hâliyle {binis}.', soru: 'Ne yaparsınız?', secenek: [
     { y: 'Boşluğa hava yastığı koydurur, varilleri kayışla bağlatırım.', iyi: 2, gun: 0.5, para: -140, s: 'Ekip iki saatte sabitledi. Muayene kapandı, kapı yeniden mühürlendi.' },
-    { y: 'Yol kısa, bir şey olmaz; kapıyı kapatalım.', iyi: 0, gun: 1.5, para: -450, s: 'Liman yükü kabul etmedi. Ertesi gün yine sabitleme yaptırdınız, üstüne bekleme parası ödediniz.' },
-    { y: 'Varilleri boşaltıp boyayı tanka doldururum.', iyi: 0, gun: 1.5, para: -900, s: 'Yanıcı sıvıyı limanda açıkta aktarmak yasaktır. Ekip sizi durdurdu, variller geri dizildi.' }],
-    ogret: 'Kırmızı hatta belgelerle birlikte mal da muayene edilir. Tehlikeli yükte sabitleme, etiket kadar önemlidir.' },
+    { y: 'Yol kısa, bir şey olmaz; kapıyı kapatalım.', iyi: 0, gun: 1.5, para: -450, s: '{ret} Ertesi gün yine sabitleme yaptırdınız, üstüne bekleme parası ödediniz.' },
+    { y: 'Varilleri boşaltıp boyayı tanka doldururum.', iyi: 0, gun: 1.5, para: -900, s: 'Yanıcı sıvıyı gümrük sahasında aktarmak yasaktır. Ekip sizi durdurdu, variller geri dizildi.' }],
+    ogret: 'Kırmızı hatta belgelerle birlikte mal da muayene edilir. Tehlikeli yükte sabitleme, etiket kadar önemlidir.',
+    yol: { deniz: { binis: 'gemiye binemez', ret: 'Liman yükü kabul etmedi.' }, demir: { binis: 'trene binemez', ret: 'Demir yolu yükü kabul etmedi.' }, kara: { binis: 'yola çıkamaz', ret: 'İlk yol denetiminde araç durduruldu.' } } },
   fuar: { an: 'varis', kim: 'musteri', ad: 'Fuarda bir alıcı çıktı', gor: 'fuar', metin: 'Fuarın ikinci günü. Bir firma sergi makinemizi yerinde satın almak istiyor, parası hazır.', soru: 'Müşterinize ne önerirsiniz?', secenek: [
     { y: 'Karneyle geri getirelim, sonra normal ihracatla satalım.', iyi: 2, s: 'Makine karneyle döndü, karne kapandı. İki hafta sonra faturası ve A.TR’siyle satıldı.' },
     { y: 'Hemen teslim edin, alıcı kaçmasın.', iyi: 0, para: -1800, s: 'Makine dönmeyince Alman gümrüğü vergiyi karneye kefil olan odadan istedi. Oda da sizden aldı.' },
@@ -196,9 +198,19 @@ export const OLAY = {
 /** Serbest işte ve önerilmeyen yolda çıkan olaylar */
 export const OLAY_HAVUZ = { deniz: ['firtina'], kara: ['sofor'], demir: ['vagon'], hava: ['sis'] };
 
-/** Varışta sorulan: teslim şekline göre masraf ve risk. {yer}: çıkış yeri */
+/** Yalnız deniz ve iç su yolunda kullanılan teslim şekilleri ile öteki yollarda kullanılan karşılıkları (Incoterms 2020) */
+export const DENIZ_SEKLI = { FOB: 'FCA', CFR: 'CPT', CIF: 'CIP' };
+export const DENIZ_NOT = 'FOB, CFR ve CIF yalnız deniz ve iç su yolunda kullanılır. Kara, demir ve hava yolundaki karşılıkları FCA, CPT ve CIP’tir.';
+
+/** Varışta görülen hasar, yükün gittiği yola göre; fırtına ve ray değişimi yolda çıktıysa onlar. {ezik}: "birkaç koli ezilmiş", {islak}: "birkaç koli ıslanmış" */
+export const HASAR = {
+  firtina: 'Fırtınada konteynere su girmiş, {islak}.', deniz: 'Konteyner limanda sert indirilmiş, {ezik}.', ray: 'Vagon değişirken {ezik}.', demir: 'Garda vagonlar birbirine sert çarpmış, {ezik}.',
+  kara: 'Yolda sert bir frende yük kaymış, {ezik}.', hava: 'Havalimanında yük düşürülmüş, {ezik}.',
+};
+
+/** Varışta sorulan: teslim şekline göre masraf ve risk. {hasar}: HASAR, {yer}: çıkış yeri, {yerde}: "Samsun’da" */
 export const VARIS = {
-  FOB: { kim: 'musteri', metin: 'Koliler denizde ıslanmış. Zararı satıcı ödesin.', soru: 'Teslim şekli FOB {yer}. Zarar kimin?', secenek: [
+  FOB: { kim: 'musteri', metin: '{hasar} Zararı satıcı ödesin.', soru: 'Teslim şekli FOB\u00a0{yer}. Zarar kimin?', secenek: [
     { y: 'Alıcının. Risk, yük gemiye yüklenince ona geçti.', iyi: 2, s: 'Doğru. Alıcı kendi sigortasına başvurdu.' },
     { y: 'Satıcının. Mal alıcının eline geçene kadar o sorumludur.', iyi: 0, s: 'FOB’da risk varışta değil, yükleme limanında el değiştirir.' },
     { y: 'Yarısı satıcının, yarısı alıcının.', iyi: 0, s: 'Teslim şekilleri riski bölmez; belli bir noktada bütünüyle devreder.' }], ogret: 'FOB’da satıcının sorumluluğu, mal yükleme limanında gemiye yüklenince biter. Konteyner yükünde Milletlerarası Ticaret Odası bunun yerine FCA’yı önerir; kutu limana teslim edilince satıcının elinden zaten çıkmıştır.' },
@@ -206,30 +218,34 @@ export const VARIS = {
     { y: 'Kimse zorunlu değildi. Denizdeki risk sizde olduğu için yaptırmak size düşerdi.', iyi: 2, s: 'Doğru. CFR’de satıcı navlunu öder, sigorta yaptırmaz.' },
     { y: 'Satıcı yaptırmalıydı, navlunu o ödedi.', iyi: 0, s: 'Satıcının sigorta yaptırdığı kural CIF’tir. CFR’de böyle bir yükümlülük yok.' },
     { y: 'Gemi hattı her yükü sigortalar.', iyi: 0, s: 'Hattın sorumluluğu sınırlıdır ve yük sigortası yerine geçmez.' }], ogret: 'CFR’de navlunu satıcı öder, risk ise yükleme limanında alıcıya geçer. Sigorta isteyen alıcı kendisi yaptırır.' },
-  CIF: { kim: 'musteri', metin: 'Bir varil ezilmiş, poliçeye bakacağız. Sigortayı kim yaptırmıştı?', soru: 'Teslim şekli CIF. Ne dersiniz?', secenek: [
+  CIF: { kim: 'musteri', metin: '{hasar} Poliçeye bakacağız. Sigortayı kim yaptırmıştı?', soru: 'Teslim şekli CIF. Ne dersiniz?', secenek: [
     { y: 'Satıcı, sizin adınıza. En az dar kapsamlı bir poliçe.', iyi: 2, s: 'Doğru. Dar kapsam her hasarı karşılamaz; geniş kapsam istenirse sözleşmeye yazılır.' },
     { y: 'Siz yaptırmalıydınız, risk sizdeydi.', iyi: 0, s: 'Risk alıcıdadır ama CIF’te poliçeyi onun adına satıcı yaptırır.' },
     { y: 'Taşıyıcı hat.', iyi: 0, s: 'CIF’teki I harfi sigortadır ve satıcının borcudur.' }], ogret: 'CIF’te satıcı navlunu da öder, alıcı adına sigorta da yaptırır. Risk yine yükleme limanında geçer.' },
-  CPT: { kim: 'musteri', metin: 'Vagon değişirken bir koli ezilmiş. Navlunu satıcı ödedi, zararı da o ödesin.', soru: 'Teslim şekli CPT. Zarar kimin?', secenek: [
-    { y: 'Alıcının. Risk, mal {yer} ilk taşıyıcıya verilince geçti.', iyi: 2, s: 'Doğru. CPT’de masraf ile risk aynı yerde el değiştirmez.' },
+  CPT: { kim: 'musteri', metin: '{hasar} Navlunu satıcı ödedi, zararı da o ödesin.', soru: 'Teslim şekli CPT. Zarar kimin?', secenek: [
+    { y: 'Alıcının. Risk, mal {yerde} ilk taşıyıcıya verilince geçti.', iyi: 2, s: 'Doğru. CPT’de masraf ile risk aynı yerde el değiştirmez.' },
     { y: 'Satıcının. Navlunu kim öderse risk ondadır.', iyi: 0, s: 'C ile başlayan kurallarda navlunu satıcı öder ama risk çok daha önce geçer.' },
-    { y: 'Demir yolu işletmesinin, her durumda.', iyi: 0, s: 'Taşıyıcıdan ayrıca istenebilir; satıcı ile alıcı arasında risk alıcıdadır.' }], ogret: 'CPT’de satıcı navlunu varış yerine kadar öder. Risk, mal ilk taşıyıcıya teslim edildiği anda alıcıya geçer.' },
+    { y: 'Taşıyıcının, her durumda.', iyi: 0, s: 'Taşıyıcıdan ayrıca istenebilir; satıcı ile alıcı arasında risk alıcıdadır.' }], ogret: 'CPT’de satıcı navlunu varış yerine kadar öder. Risk, mal ilk taşıyıcıya teslim edildiği anda alıcıya geçer.' },
   CIP: { kim: 'musteri', metin: 'Sigortacımız soruyor: bu yükün poliçesini kim yaptırdı?', soru: 'Teslim şekli CIP. Ne dersiniz?', secenek: [
     { y: 'Satıcı, sizin adınıza ve geniş kapsamlı.', iyi: 2, s: 'Doğru. CIP’te en geniş kapsam aranır (A klozu).' },
     { y: 'Satıcı, dar kapsamlı.', iyi: 0, s: 'Dar kapsam CIF’in en azıdır. CIP’te geniş kapsam aranır.' },
     { y: 'Siz yaptırmalıydınız.', iyi: 0, s: 'CIP’teki I harfi sigortadır ve satıcının borcudur.' }], ogret: 'CIP’te satıcı navlunu öder ve alıcı adına geniş kapsamlı sigorta yaptırır.' },
-  DAP: { kim: 'musteri', metin: 'Tır kapıda. İthalat gümrüğünü siz mi yapıyorsunuz, biz mi?', soru: 'Teslim şekli DAP. Ne dersiniz?', secenek: [
+  DAP: { kim: 'musteri', metin: 'Araç kapıda. İthalat gümrüğünü siz mi yapıyorsunuz, biz mi?', soru: 'Teslim şekli DAP. Ne dersiniz?', secenek: [
     { y: 'Siz. Biz malı kapınıza kadar getirdik, ithalat gümrüğü ve vergi alıcınındır.', iyi: 2, s: 'Doğru. Alıcının müşaviri beyannameyi aynı gün verdi.' },
     { y: 'Biz. Satıcı kapıda teslim ediyorsa her masraf onundur.', iyi: 0, s: 'Vergiyi de satıcının ödediği kural DDP’dir.' },
     { y: 'Taşımacı yapar.', iyi: 0, s: 'Taşımacı sözleşmenin tarafı değildir; gümrük işini alıcı ya da satıcı yürütür.' }], ogret: 'DAP’ta satıcı malı varış yerine kadar götürür. Boşaltma, ithalat gümrüğü ve vergi alıcınındır.' },
   DDP: { kim: 'memur', metin: 'İthalat vergisi çıktı. Kimin adına yazayım?', soru: 'Teslim şekli DDP. Ne dersiniz?', secenek: [
-    { y: 'Satıcının. DDP’de ithalat vergisi de onundur.', iyi: 2, s: 'Doğru. Vergi ödendi, araç fabrikaya devam etti.' },
+    { y: 'Satıcının. DDP’de ithalat vergisi de onundur.', iyi: 2, s: 'Doğru. Vergi ödendi, alıcı malı teslim aldı.' },
     { y: 'Alıcının. İthalat vergisini hep alıcı öder.', iyi: 0, s: 'On bir kuraldan yalnız DDP’de ithalat vergisi satıcınındır.' },
     { y: 'Vergi yok, mal satıldı bile.', iyi: 0, s: 'Satış, vergiyi ortadan kaldırmaz.' }], ogret: 'DDP satıcının yükü en ağır kuraldır: taşıma, risk, ithalat gümrüğü ve vergi onundur.' },
   FCA: { kim: 'musteri', metin: 'Yurt dışına çıkış gümrüğünü kim yapacaktı?', soru: 'Teslim şekli FCA. Ne dersiniz?', secenek: [
     { y: 'Satıcı. İhracat gümrüğü onundur, ana taşıma sizindir.', iyi: 2, s: 'Doğru. Satıcı malı gümrüklenmiş olarak taşıyıcınıza teslim eder.' },
     { y: 'Siz. Taşıyıcıyı siz seçtiniz.', iyi: 0, s: 'İhracat gümrüğünün alıcıda olduğu tek kural EXW’dir.' },
     { y: 'Taşıyıcı.', iyi: 0, s: 'Taşıyıcı gümrük borcunun tarafı değildir.' }], ogret: 'FCA’da satıcı ihracat gümrüğünü yapar, malı alıcının seçtiği taşıyıcıya teslim eder.' },
+  FCA_risk: { kim: 'musteri', metin: '{hasar} Zararı satıcı ödesin.', soru: 'Teslim şekli FCA\u00a0{yer}. Zarar kimin?', secenek: [
+    { y: 'Alıcının. Risk, mal {yerde} taşıyıcıya verilince ona geçti.', iyi: 2, s: 'Doğru. Alıcı kendi sigortasına başvurdu.' },
+    { y: 'Satıcının. Mal alıcının eline geçene kadar o sorumludur.', iyi: 0, s: 'FCA’da risk varışta değil, mal taşıyıcıya verilince el değiştirir.' },
+    { y: 'Yarısı satıcının, yarısı alıcının.', iyi: 0, s: 'Teslim şekilleri riski bölmez; belli bir noktada bütünüyle devreder.' }], ogret: 'FCA’da satıcının sorumluluğu, malı alıcının seçtiği taşıyıcıya teslim edince biter. Tır, tren, uçak ya da gemi fark etmez.' },
   karne: { kim: 'musteri', metin: 'Makineyi buradan başka bir fuara da götürmek istiyoruz. Karne ne kadar geçerli?', soru: 'Ne dersiniz?', secenek: [
     { y: 'Verildiği günden başlayarak en çok bir yıl.', iyi: 2, s: 'Doğru. Bu süre içinde karneyi tanıyan başka ülkelere de girebilir.' },
     { y: 'Fuar bittiği gün biter.', iyi: 0, s: 'Karnenin kendi süresi vardır; gümrük girişte daha kısa bir kalış süresi verebilir.' },
